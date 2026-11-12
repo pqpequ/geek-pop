@@ -1,0 +1,44 @@
+---
+import CategoryLayout from "@layouts/CategoryLayout.astro";
+import PlaceholderImage from "@assets/blog-placeholder-3.jpg";
+
+const programs = [
+	{
+		title: "Bruncheando Cine",
+		description: "Un espacio para combatir a la Inteligencia Artificial. Cada sábado nos juntamos a charlar sobre cine, series, comics, y la cultura Geek & Pop. Preparen su café, tostado, huevos revueltos, jugo o lo que quieran…",
+		link: "/programa/bruncheando-cine/",
+		icon: "mdi:coffee",
+	},
+	{
+		title: "D.I.A. (Directores Independientes Argentinos)",
+		description: "Un programa sobre cine, realizado por gente que ama el cine. Un entrevistado repasa su carrera, sus experiencias y su amor por el séptimo arte. Todas las semanas, un nuevo episodio. En esta primera temporada nos acompañan: Laura Casabe, Javier Diment, Andrés Borghi, Mariano Cattaneo, Germán Magariños, Georgina Zanardi, Hernán Sáez, Martín Blousson, Daniel de la Vega y Pablo Parés.",
+		link: "/programa/d-i-a-directores-independientes-argentinos/",
+		icon: "mdi:video-vintage",
+	},
+	{
+		title: "Modelo 82",
+		description: "Podcast con video semanal realizado junto a Cristian Ponce. Cada programa habla de un tema en particular de la cultura geek & pop, con algún invitade. Temas tratados: X-Files, El Planeta de los Simios, Star Wars, Los Simuladores, El Señor de los Anillos, Animaciones de los 90s, Buffy la Caza Vampiros, Twin Peaks, Volver al Futuro, John Carpenter, Freddy Krueger y Star Trek.",
+		link: "/programa/modelo-82/",
+		icon: "mdi:microphone",
+	},
+	{
+		title: "Venus en Fílmico",
+		description: "Todos los viernes Carolina Marenghi (@venus.en.fuego) y Elian Aguilar (@aguilar.elian) fusionan el arte audiovisual, la comunicación y el esoterismo para redescubrir los consumos culturales nuevos y clásicos. Fusionando el cine, las series, la astrología, el tarot y otros alquimizan una nueva forma de ver el mundo.",
+		link: "/programa/venus-en-filmico/",
+		icon: "mdi:crystal-ball",
+	},
+	{
+		title: "Mi Colección Nerd",
+		description: "Un experimento de unboxing en donde Elian abre las puertas de su casa y su colección. La primera temporada de seis episodios muestra su colección de blurays, con artículos de Batman, Buffy, Avengers y más.",
+		link: "/programa/mi-coleccion-nerd/",
+		icon: "mdi:toy-brick",
+	}
+];
+---
+
+<CategoryLayout
+	title="Programas Web"
+	description="Producciones y series online de Cultura Geek & Pop."
+	programs={programs}
+	heroImage={PlaceholderImage.src}
+/>

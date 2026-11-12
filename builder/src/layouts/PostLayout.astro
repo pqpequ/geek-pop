@@ -1,0 +1,21 @@
+---
+import BaseHead from "@components/BaseHead.astro"
+import Header from "@components/Header.astro"
+import Hero from "@components/Hero.astro"
+import Footer from "@components/Footer.astro"
+
+const { title, description, coverUrl } = Astro.props;
+---
+
+<html lang="es">
+	<head>
+		<BaseHead title={title} description={description} />
+		<style> body { min-height: 1000px; } </style>
+	</head>
+	<body>
+		<Header />
+		<Hero image={coverUrl} title={title} description={description} />
+		<slot/>
+		<Footer/>
+	</body>
+</html>

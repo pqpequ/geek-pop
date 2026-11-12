@@ -1,0 +1,86 @@
+---
+import BaseHead from "@components/BaseHead.astro"
+import Header from "@components/Header.astro"
+import Hero from "@components/Hero.astro"
+import Footer from "@components/Footer.astro"
+import CategoryCard from "@components/CategoryCard.astro"
+
+interface Program {
+	title: string;
+	description: string;
+	link: string;
+	icon: string;
+}
+
+interface Props {
+	title: string;
+	description?: string;
+	programs: Program[];
+	heroImage?: string;
+}
+
+const { title, description, programs, heroImage } = Astro.props;
+---
+
+<html lang="es">
+	<head>
+		<BaseHead title={`${title} - Cultura Geek & Pop`} description={description || ""} />
+		<style>
+			body {
+				min-height: 1000px;
+				background: #fafafa;
+			}
+			main.category-layout-main {
+				max-width: 1300px;
+				width: 100%;
+				box-sizing: border-box;
+				margin: 0 auto;
+				padding: 4rem 1.5rem;
+			}
+			.programs-grid {
+				display: grid !important;
+				grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+				gap: 2rem;
+				max-width: 1300px;
+				width: 100%;
+				box-sizing: border-box;
+				margin: 0 auto;
+			}
+
+			@media (max-width: 1200px) {
+				.programs-grid {
+					grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+				}
+			}
+			@media (max-width: 900px) {
+				.programs-grid {
+					grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+					gap: 1.5rem;
+				}
+			}
+			@media (max-width: 600px) {
+				.programs-grid {
+					grid-template-columns: minmax(0, 1fr) !important;
+					gap: 1.5rem;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<Hero image={heroImage} title={title} description={description} />
+		<main class="category-layout-main">
+			<div class="programs-grid" style="display: grid; width: 100%; box-sizing: border-box;">
+				{programs.map((program) => (
+					<CategoryCard
+						title={program.title}
+						description={program.description}
+						link={program.link}
+						icon={program.icon}
+					/>
+				))}
+			</div>
+		</main>
+		<Footer />
+	</body>
+</html>

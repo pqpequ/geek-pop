@@ -1,0 +1,77 @@
+---
+import PostLayout from "@layouts/PostLayout.astro"
+import StrapiBlock from "@components/StrapiBlock.astro"
+import Categories from "@components/Categories.astro"
+import Author from "@components/Author.astro"
+import { fetchAll, fetchOne } from "@lib/article.ts"
+import { fetchOne as fetchAuthor } from "@lib/author.ts"
+import { strapi_image_url } from "@lib/strapi.ts"
+
+const { slug } = Astro.params;
+
+const article = await fetchOne(slug)
+const coverUrl = strapi_image_url(article.cover)
+const author = article.author
+// console.log(article)
+export async function getStaticPaths() {
+  const posts = await fetchAll()
+  return posts.map(post => {
+    return {
+	params: { slug: post.slug }
+    }
+  })
+}
+---
+<PostLayout title={article.title} description={article.description} coverUrl={coverUrl}>
+  <div class="cine">
+    <article>
+      <div class="inner">
+      { 
+        article.blocks.map(block => (
+	<StrapiBlock 
+	  __component={block.__component}
+	  id={block.id}
+	  title={block.title}
+	  body={block.body}
+	  file={block.file}
+	/>
+      ))}
+      </div>
+      <div class="inner">
+	<Categories categories={article.categories}>
+      </div>
+    </article>
+    { 
+      author &&
+	<article>
+	  <Author name={author.name} avatar={author.avatar} synopsis={author.synopsis} />
+	</article>
+    }
+  </div>
+</PostLayout>
+<style>
+  .cine {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 100px;
+  }
+  article {
+    max-width: 1080px;
+    width: 100%;
+    padding: 4rem 3rem;
+    margin-bottom: 40px;
+    box-shadow: 0px 2px 78px 0px rgba(100, 146, 188, 0.2);
+    display: flex;
+    flex-direction: column;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  article .inner {
+    width: 100%;
+    max-width: 60ch;
+    margin-top: 50px;
+  }
+</style>

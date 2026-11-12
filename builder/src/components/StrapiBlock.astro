@@ -1,0 +1,28 @@
+---
+import { parse_markdown } from "@lib/strapi.ts"
+import { fetchById } from "@lib/block.ts"
+import StrapiImage from "@components/StrapiImage.astro"
+
+interface Props {
+	__component: string;
+	id: number;
+	body?: string;
+	title?: string;
+	file?: object;
+}
+
+const { __component, id, body, title, file } = Astro.props
+const body_html = body ? parse_markdown(body) : undefined
+---
+<div class="strapi-block">
+{(() => {
+	if(__component == "shared.quote") return <dl><dt>{title}</dt><dd>{body}</dd></dl>
+	if(__component == "shared.rich-text") return <p set:html={body_html} />
+	if(__component == "shared.media") return <StrapiImage image={file} />
+})()}
+</div>
+<style>
+	.strapi-block blockquote {
+		padding-left: 100px;
+	}
+</style>

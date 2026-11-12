@@ -1,0 +1,7 @@
+---
+import { strapi_image_url } from "@lib/strapi.ts"
+
+const { image, height, width } = Astro.props
+const imageUrl = strapi_image_url(image)
+---
+<img src={imageUrl} alt={image.alternativeText} height={height} width={width}/>

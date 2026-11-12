@@ -1,0 +1,42 @@
+---
+
+const { categories } = Astro.props
+
+---
+<h5>Etiquetas</h5>
+<nav>
+	{ categories.map( category => (
+		<li><a href="/{category.slug}">{category.name}</></li>
+	))}
+</nav>
+<style>
+	h5 {
+		/* color: rgb(var(--gray)); */
+		color: #6C757D;
+		text-align: left;
+		font-size: 1rem;
+		font-weight: 900;
+	}
+	nav {
+		display: flex;
+		flex-direction: row;
+		justify-content: flex-start;
+	}
+	nav li {
+		list-style: none;
+		padding: 0 0.5rem 0 0;
+	}
+	nav li a {
+		background-color: #f1f1f1;
+		padding: 5px 10px;
+		border-radius: 25px;
+		color: rgb(var(--gray));
+		transition: color 300ms ease 0ms;
+		text-decoration: none;
+		font-size: 0.9rem;
+		font-weight: 900;
+	}
+	nav li a:hover {
+		color: var(--accent);
+	}
+</style>

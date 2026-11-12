@@ -1,0 +1,14 @@
+---
+import ContentListLayout from "@layouts/ContentListLayout.astro";
+import { fetchAllPopulated } from "@lib/article.ts";
+import AboutHeroImage from "@assets/blog-placeholder-about.jpg";
+
+const posts = await fetchAllPopulated();
+---
+
+<ContentListLayout
+	title="Notas y pensamientos al azar"
+	description="Cultura Geek & Pop - Reseñas, análisis, videos. Todo lo necesario para entrar de lleno en la cultura de las series, las películas, los comics, los videojuegos y las mejores sagas del mundo mundial."
+	posts={posts}
+	heroImage={AboutHeroImage.src}
+/>

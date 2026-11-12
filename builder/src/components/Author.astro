@@ -1,0 +1,13 @@
+---
+import StrapiImage from "@components/StrapiImage.astro"
+
+const { name, avatar, synopsis } = Astro.props
+---
+
+<div>
+	<StrapiImage image={avatar} height={200} width={200}/>
+</div>
+<div>
+	<span>{name}</span>
+	<p>{synopsis}</p>
+</div>

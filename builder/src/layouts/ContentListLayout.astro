@@ -1,0 +1,93 @@
+---
+import BaseHead from "@components/BaseHead.astro"
+import Header from "@components/Header.astro"
+import Hero from "@components/Hero.astro"
+import Footer from "@components/Footer.astro"
+import PostCard from "@components/PostCard.astro"
+
+interface Props {
+	title: string;
+	description?: string;
+	posts: any[];
+	heroImage?: string;
+}
+
+const { title, description, posts, heroImage } = Astro.props;
+---
+
+<html lang="es">
+	<head>
+		<BaseHead title={`${title} - Cultura Geek & Pop`} description={description || ""} />
+		<style>
+			body {
+				min-height: 1000px;
+				background: #fafafa;
+			}
+			main.content-list-main {
+				max-width: 1200px;
+				width: 100%;
+				box-sizing: border-box;
+				margin: 0 auto;
+				padding: 4rem 1.5rem;
+			}
+			.posts-grid {
+				display: grid;
+				grid-template-columns: repeat(3, minmax(0, 1fr));
+				gap: 2.5rem;
+				max-width: 1200px;
+				margin: 0 auto;
+			}
+			.empty-state {
+				text-align: center;
+				padding: 5rem 2rem;
+				color: var(--gray);
+			}
+			.empty-state h3 {
+				font-size: 1.5rem;
+				font-weight: 700;
+				margin-bottom: 1rem;
+			}
+
+			@media (max-width: 992px) {
+				.posts-grid {
+					grid-template-columns: repeat(2, minmax(0, 1fr));
+					gap: 2rem;
+				}
+			}
+			@media (max-width: 680px) {
+				.posts-grid {
+					grid-template-columns: minmax(0, 1fr);
+					gap: 1.5rem;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<Hero image={heroImage} title={title} description={description} />
+		<main class="content-list-main">
+			{posts && posts.length > 0 ? (
+				<div class="posts-grid">
+					{posts.map((post) => (
+						<PostCard
+							title={post.title}
+							description={post.description}
+							slug={post.slug}
+							cover={post.cover}
+							publishedAt={post.publishedAt}
+							createdAt={post.createdAt}
+							categories={post.categories}
+							author={post.author}
+						/>
+					))}
+				</div>
+			) : (
+				<div class="empty-state">
+					<h3>No se encontraron notas</h3>
+					<p>Vuelve más tarde para leer nuestras últimas publicaciones.</p>
+				</div>
+			)}
+		</main>
+		<Footer />
+	</body>
+</html>

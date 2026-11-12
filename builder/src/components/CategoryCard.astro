@@ -1,0 +1,100 @@
+---
+import { Icon } from "astro-icon/components"
+
+interface Props {
+	title: string;
+	description: string;
+	link: string;
+	icon: string;
+}
+
+const { title, description, link, icon } = Astro.props;
+---
+
+<a href={link} class="category-card">
+	<div class="icon-wrapper">
+		<Icon name={icon} />
+	</div>
+	<h3 class="category-card-title">{title}</h3>
+	<p class="category-card-description">{description}</p>
+	<div class="film-strip"></div>
+</a>
+
+<style>
+	.category-card {
+		background: radial-gradient(circle at 30% 20%, #3e6d6c 0%, #224241 100%);
+		border-radius: 12px;
+		padding: 4rem 1.75rem 5.5rem 1.75rem; /* extra bottom padding for film-strip */
+		text-align: center;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: flex-start;
+		overflow: hidden;
+		box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+		transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.3s ease;
+		min-height: 450px;
+		text-decoration: none;
+		border: 1px solid rgba(255, 255, 255, 0.08);
+		isolation: isolate;
+		position: relative;
+		z-index: 0;
+		width: 100%;
+		box-sizing: border-box;
+	}
+	.category-card::before {
+		content: '';
+		position: absolute;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		background: radial-gradient(circle at 70% 80%, rgba(218, 29, 84, 0.15) 0%, transparent 60%);
+		pointer-events: none;
+	}
+	.category-card:hover {
+		transform: translateY(-8px);
+		box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+	}
+	.icon-wrapper {
+		color: var(--accent); /* #da1d54 */
+		font-size: 5rem;
+		margin-bottom: 2rem;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+		position: relative;
+	}
+	.category-card:hover .icon-wrapper {
+		transform: scale(1.1) rotate(5deg);
+	}
+	.category-card-title {
+		color: white;
+		font-size: 1.8rem;
+		font-weight: 800;
+		margin: 0 0 1.25rem 0;
+		line-height: 1.2;
+		font-family: var(--font-raleway);
+		letter-spacing: -0.5px;
+		position: relative;
+	}
+	.category-card-description {
+		color: rgba(255, 255, 255, 0.85);
+		font-size: 0.95rem;
+		line-height: 1.6;
+		margin: 0;
+		font-weight: 400;
+		position: relative;
+	}
+	.film-strip {
+		width: 100%;
+		height: 32px;
+		background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='32' viewBox='0 0 40 32'%3E%3Crect width='40' height='32' fill='%23142726'/%3E%3Crect x='3' y='3' width='6' height='4' rx='1' fill='%232a4d4b'/%3E%3Crect x='13' y='3' width='6' height='4' rx='1' fill='%232a4d4b'/%3E%3Crect x='23' y='3' width='6' height='4' rx='1' fill='%232a4d4b'/%3E%3Crect x='33' y='3' width='6' height='4' rx='1' fill='%232a4d4b'/%3E%3Crect x='3' y='25' width='6' height='4' rx='1' fill='%232a4d4b'/%3E%3Crect x='13' y='25' width='6' height='4' rx='1' fill='%232a4d4b'/%3E%3Crect x='23' y='25' width='6' height='4' rx='1' fill='%232a4d4b'/%3E%3Crect x='33' y='25' width='6' height='4' rx='1' fill='%232a4d4b'/%3E%3C/svg%3E");
+		background-repeat: repeat-x;
+		position: absolute;
+		bottom: 0;
+		left: 0;
+		border-radius: 0 0 11px 11px;
+	}
+</style>

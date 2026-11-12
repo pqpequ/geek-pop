@@ -1,0 +1,220 @@
+---
+import { Icon } from "astro-icon/components"
+import { strapi_image_url } from "@lib/strapi.ts"
+
+interface Category {
+	name: string;
+	slug: string;
+}
+
+interface Author {
+	name: string;
+}
+
+interface Props {
+	title: string;
+	description: string;
+	slug: string;
+	cover: any;
+	publishedAt?: string;
+	createdAt?: string;
+	categories?: Category[];
+	author?: Author;
+}
+
+const { title, description, slug, cover, publishedAt, createdAt, categories, author } = Astro.props;
+
+const coverUrl = cover ? strapi_image_url(cover) : null;
+const publishedDate = publishedAt || createdAt;
+
+// Format date to DD/MM/YY format exactly like the screenshot
+const dateObj = publishedDate ? new Date(publishedDate) : null;
+const formattedDateBadge = dateObj
+	? `${String(dateObj.getDate()).padStart(2, '0')}/${String(dateObj.getMonth() + 1).padStart(2, '0')}/${String(dateObj.getFullYear()).slice(-2)}`
+	: '';
+---
+
+<article class="post-card">
+	{coverUrl && (
+		<div class="image-wrapper">
+			<a href={`/cine/${slug}`}>
+				<img src={coverUrl} alt={title} class="card-image" loading="lazy" />
+			</a>
+			{formattedDateBadge && (
+				<div class="date-badge">
+					{formattedDateBadge}
+				</div>
+			)}
+		</div>
+	)}
+	<div class="card-content">
+		{categories && categories.length > 0 && (
+			<div class="card-categories">
+				{categories.map((cat) => (
+					<a href={`/category/${cat.slug}`} class="category-badge">
+						{cat.name}
+					</a>
+				))}
+			</div>
+		)}
+		
+		<h3 class="card-title">
+			<a href={`/cine/${slug}`}>{title}</a>
+		</h3>
+		
+		<p class="card-description">{description}</p>
+		
+		<div class="card-footer">
+			<a href={`/cine/${slug}`} class="leer-mas-btn">
+				leer más <span class="btn-icon">&raquo;</span>
+			</a>
+			{author && (
+				<div class="card-author">
+					<Icon name="mdi:account" class="author-icon" />
+					<span class="author-name">{author.name}</span>
+				</div>
+			)}
+		</div>
+	</div>
+</article>
+
+<style>
+	.post-card {
+		background: white;
+		border-radius: 8px;
+		overflow: hidden;
+		box-shadow: 0 4px 20px rgba(100, 146, 188, 0.06);
+		border: 1px solid #eaeaea;
+		display: flex;
+		flex-direction: column;
+		transition: transform 0.3s ease, box-shadow 0.3s ease;
+		height: 100%;
+		isolation: isolate;
+	}
+	.post-card:hover {
+		transform: translateY(-5px);
+		box-shadow: 0 12px 28px rgba(100, 146, 188, 0.12);
+	}
+	.image-wrapper {
+		position: relative;
+		width: 100%;
+		padding-top: 56.25%; /* 16:9 Aspect Ratio */
+		overflow: hidden;
+		background-color: #f0f0f0;
+	}
+	.card-image {
+		position: absolute;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		transition: transform 0.5s ease;
+	}
+	.post-card:hover .card-image {
+		transform: scale(1.05);
+	}
+	.date-badge {
+		position: absolute;
+		top: 15px;
+		left: 0;
+		background-color: #24b404; /* Vibrant green matching screenshot */
+		color: white;
+		font-size: 0.85rem;
+		font-weight: 700;
+		padding: 6px 14px;
+		border-radius: 0 4px 4px 0;
+		letter-spacing: 0.5px;
+	}
+	.card-content {
+		padding: 1.5rem;
+		display: flex;
+		flex-direction: column;
+		flex-grow: 1;
+	}
+	.card-categories {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		margin-bottom: 1rem;
+	}
+	.category-badge {
+		background-color: #0f2d40; /* Dark slate blue matching screenshot */
+		color: white;
+		font-size: 0.75rem;
+		font-weight: 700;
+		text-decoration: none;
+		padding: 4px 10px;
+		border-radius: 4px;
+		transition: background-color 0.2s ease;
+	}
+	.category-badge:hover {
+		background-color: var(--accent);
+	}
+	.card-title {
+		font-size: 1.35rem;
+		font-weight: 700;
+		color: #1a1a1a;
+		margin: 0 0 0.75rem 0;
+		line-height: 1.3;
+	}
+	.card-title a {
+		color: #1a1a1a;
+		text-decoration: none;
+		transition: color 0.2s ease;
+	}
+	.card-title a:hover {
+		color: var(--accent);
+	}
+	.card-description {
+		font-size: 0.9rem;
+		color: #666;
+		line-height: 1.6;
+		margin: 0 0 1.5rem 0;
+		flex-grow: 1;
+		display: -webkit-box;
+		-webkit-line-clamp: 4;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+	}
+	.card-footer {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		margin-top: auto;
+		border-top: 1px solid #f0f0f0;
+		padding-top: 1rem;
+	}
+	.leer-mas-btn {
+		background-color: var(--accent); /* Vibrant pink/red matching screenshot */
+		color: white;
+		font-size: 0.85rem;
+		font-weight: 600;
+		text-decoration: none;
+		padding: 6px 18px;
+		border-radius: 20px;
+		display: inline-flex;
+		align-items: center;
+		gap: 0.5rem;
+		transition: background-color 0.2s ease, transform 0.2s ease;
+	}
+	.leer-mas-btn:hover {
+		background-color: var(--accent-dark);
+		transform: scale(1.03);
+	}
+	.card-author {
+		display: flex;
+		align-items: center;
+		gap: 0.4rem;
+		color: #8c8c8c;
+		font-size: 0.8rem;
+		font-weight: 700;
+	}
+	.author-icon {
+		font-size: 1.1rem;
+		color: #a0a0a0;
+	}
+	.author-name {
+		color: #777;
+	}
+</style>

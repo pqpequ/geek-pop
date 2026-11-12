@@ -1,0 +1,29 @@
+---
+
+const { image, title, description, height } = Astro.props
+---
+<section style={{ backgroundImage: "url("+image+")", height }}>
+	<h1>{ title }</h1>
+	<p>{ description }</p>
+</section>
+<style>
+	section {
+		background-size: cover;
+		background-position: center;
+		min-height: 500px;
+		display: flex;
+		flex-direction: column;
+		justify-content: flex-end;
+		align-items: center;
+	}
+	h1 {
+		font-size: 50px;
+		font-weight: 900;
+		color: white;
+	}
+	p {
+		font-size: 18px;
+		color: white;
+		padding-bottom: 40px;
+	}
+</style>
