@@ -15,23 +15,32 @@ interface Props {
 	title: string;
 	description: string;
 	slug: string;
-	cover: any;
+	cover?: any;
+	coverDirectUrl?: string;
 	publishedAt?: string;
 	createdAt?: string;
 	categories?: Category[];
 	author?: Author;
 }
 
-const { title, description, slug, cover, publishedAt, createdAt, categories, author } = Astro.props;
+const { title, description, slug, cover, coverDirectUrl, publishedAt, createdAt, categories, author } = Astro.props;
 
-const coverUrl = cover ? strapi_image_url(cover) : null;
+const coverUrl = coverDirectUrl || (cover ? strapi_image_url(cover) : null);
 const publishedDate = publishedAt || createdAt;
 
-// Format date to DD/MM/YY format exactly like the screenshot
-const dateObj = publishedDate ? new Date(publishedDate) : null;
-const formattedDateBadge = dateObj
-	? `${String(dateObj.getDate()).padStart(2, '0')}/${String(dateObj.getMonth() + 1).padStart(2, '0')}/${String(dateObj.getFullYear()).slice(-2)}`
-	: '';
+// Format date to DD/MM/YY format exactly like the original site
+let formattedDateBadge = '';
+if (publishedDate) {
+	// If it is already in DD/MM/YY format (e.g. 07/10/26)
+	if (/^\d{2}\/\d{2}\/\d{2}$/.test(publishedDate)) {
+		formattedDateBadge = publishedDate;
+	} else {
+		const dateObj = new Date(publishedDate);
+		if (!isNaN(dateObj.getTime())) {
+			formattedDateBadge = `${String(dateObj.getDate()).padStart(2, '0')}/${String(dateObj.getMonth() + 1).padStart(2, '0')}/${String(dateObj.getFullYear()).slice(-2)}`;
+		}
+	}
+}
 ---
 
 <article class="post-card">

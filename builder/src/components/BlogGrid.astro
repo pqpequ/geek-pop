@@ -1,0 +1,191 @@
+---
+import PostCard from './PostCard.astro';
+
+export interface GridPost {
+	id: string;
+	title: string;
+	slug: string;
+	link?: string;
+	description: string;
+	cover?: any;
+	imageUrl?: string;
+	publishedAt?: string;
+	date?: string;
+	categories?: { name: string; slug: string }[];
+	author?: { name: string };
+}
+
+interface Props {
+	posts?: GridPost[];
+	title?: string;
+}
+
+const defaultPosts: GridPost[] = [
+	{
+		id: "post-15465",
+		title: "Verity: la sombra de un engaño – Mentira la verdad",
+		slug: "verity-la-sombra-de-un-engano-hathaway",
+		description: "Existe un placer en devorarse un thriller narrativo en formato best seller, una suerte de contrato tácito en dónde el subgénero sigue igual desde los tiempos de Agatha Christie y nosotros no podemos dejar de leerlo. Verity: la sombra de un engaño nace de ese seno y da el salto a la gran pantalla.",
+		imageUrl: "https://elian.neftis.tv/wp-content/uploads/verity-la-sombra-del-engano-thumbnail-400x250.jpg",
+		date: "07/10/26",
+		categories: [{ name: "Cine", slug: "cine" }, { name: "Reseñas", slug: "resenas" }],
+		author: { name: "Elian Aguilar" }
+	},
+	{
+		id: "post-15463",
+		title: "Vértigo 2: Punto Muerto – Shots de adrenalina",
+		slug: "vertigo-2-punto-muerto-fall-2-spierig-bros",
+		description: "Dos mujeres, un guía, una montaña imposible y sin control, variadas malas decisiones, y la sensación de que siempre estamos a segundos de una tragedia. Las situaciones límites siempre nos recuerdan lo pequeños y frágiles que somos ante la inmensidad.",
+		imageUrl: "https://elian.neftis.tv/wp-content/uploads/vertigo2-punto-muerto-thumbnail-400x250.jpg",
+		date: "05/10/26",
+		categories: [{ name: "Cine", slug: "cine" }, { name: "Reseñas", slug: "resenas" }],
+		author: { name: "Elian Aguilar" }
+	},
+	{
+		id: "post-15461",
+		title: "Relajadas y muy peligrosas: día de Spa",
+		slug: "relajadas-y-muy-peligrosas-fisher-faris-mann",
+		description: "Cuatro comediantes, cuatro actrices, un montón de gags obvios y la efectividad como punta de lanza. Isla Fisher, Leslie Mann y Jillian Bell se van de despedida de soltera en una comedia que sabe exactamente qué botones apretar.",
+		imageUrl: "https://elian.neftis.tv/wp-content/uploads/relajadas-y-muy-peligrosas-thumbnail-400x250.jpg",
+		date: "02/10/26",
+		categories: [{ name: "Cine", slug: "cine" }, { name: "Reseñas", slug: "resenas" }],
+		author: { name: "Elian Aguilar" }
+	},
+	{
+		id: "post-15458",
+		title: "El Corazón de la Bestia: un perro para vivir",
+		slug: "el-corazon-de-la-bestia-brad-pitt-david-ayer",
+		description: "Las historias sobre supervivencia son muy cinematográficas: el páramo inclemente, las texturas y los colores, los silencios y el vínculo incondicional entre un ex marine y un perro de combate en un relato crudo y emotivo.",
+		imageUrl: "https://elian.neftis.tv/wp-content/uploads/el-corazon-de-la-bestia-thumbnail-400x250.jpg",
+		date: "25/09/26",
+		categories: [{ name: "Cine", slug: "cine" }, { name: "Reseñas", slug: "resenas" }],
+		author: { name: "Elian Aguilar" }
+	},
+	{
+		id: "post-15456",
+		title: "Resident Evil: Noche Cero – Aire fresco zombie",
+		slug: "resident-evil-noche-cero-cregger-zombies",
+		description: "¿Puede el nombre de un director en franco ascenso tener la potencia para agarrar el proyecto más extraño que te podes imaginar y devolverle el pulso? Zach Cregger reinventa la saga de terror más emblemática de los videojuegos.",
+		imageUrl: "https://elian.neftis.tv/wp-content/uploads/resident-evil-noche-cero-thumbnail-400x250.jpg",
+		date: "18/09/26",
+		categories: [{ name: "Cine", slug: "cine" }, { name: "Reseñas", slug: "resenas" }],
+		author: { name: "Elian Aguilar" }
+	},
+	{
+		id: "post-15452",
+		title: "Código: Venganza – Statham, ahora en un barco",
+		slug: "codigo-venganza-statham-ahora-en-un-barco",
+		description: "Jason Statham vuelve a sus orígenes de pura acción física y adrenalina desmedida. Esta vez sobre altamar, con coreografías de combate milimétricas y la infalible fórmula de justicia por mano propia.",
+		imageUrl: "https://elian.neftis.tv/wp-content/uploads/codigo-venganza-thumbnail-400x250.jpg",
+		date: "11/09/26",
+		categories: [{ name: "Cine", slug: "cine" }, { name: "Reseñas", slug: "resenas" }],
+		author: { name: "Elian Aguilar" }
+	},
+	{
+		id: "post-15427",
+		title: "Zona Cero: un desgaste natural",
+		slug: "zona-cero-yeon-sang-ho-gunche-zombies-corea",
+		description: "El director de Train to Busan regresa al género zombi coreano con una propuesta más íntima y claustrofóbica, explorando la degradación psicológica de los sobrevivientes en una base subterránea.",
+		imageUrl: "https://elian.neftis.tv/wp-content/uploads/zona-cero-thumbnail-400x250.jpg",
+		date: "05/09/26",
+		categories: [{ name: "Cine", slug: "cine" }, { name: "Reseñas", slug: "resenas" }],
+		author: { name: "Elian Aguilar" }
+	},
+	{
+		id: "post-15409",
+		title: "La guerra de los últimos: El fin está cerca",
+		slug: "la-guerra-de-los-ultimos-the-dog-stars-elordi",
+		description: "Una visión post-apocalíptica sobria y conmovedora sobre la reconstrucción de la esperanza en un mundo devastado por una pandemia global. Jacob Elordi encarna la resistencia en tiempos de desolación.",
+		imageUrl: "https://elian.neftis.tv/wp-content/uploads/the-dog-stars-thumbnail-400x250.jpg",
+		date: "04/09/26",
+		categories: [{ name: "Cine", slug: "cine" }, { name: "Reseñas", slug: "resenas" }],
+		author: { name: "Elian Aguilar" }
+	},
+	{
+		id: "post-15366",
+		title: "Coyote vs. Acme: correr por tus sueños",
+		slug: "coyote-vs-acme-animacion-dave-green",
+		description: "Tras una larga batalla legal y de distribución que conmovió a Hollywood, la sátira animada del legendario Wile E. Coyote llega finalmente a la pantalla para recordarnos la magia del slapstick clásico.",
+		imageUrl: "https://elian.neftis.tv/wp-content/uploads/coyote-vs-acme-thumbnail-400x250.jpg",
+		date: "28/08/26",
+		categories: [{ name: "Cine", slug: "cine" }, { name: "Reseñas", slug: "resenas" }],
+		author: { name: "Elian Aguilar" }
+	},
+	{
+		id: "post-15352",
+		title: "El final de la calle Oak: lo primero es la familia",
+		slug: "el-final-de-la-calle-oak-hathaway-mcgregor",
+		description: "Anne Hathaway y Ewan McGregor protagonizan un tenso drama de suspenso doméstico sobre secretos del pasado enterrados en un apacible suburbio residencial.",
+		imageUrl: "https://elian.neftis.tv/wp-content/uploads/el-final-de-la-calle-oak-thumbnail-400x250.jpg",
+		date: "14/08/26",
+		categories: [{ name: "Cine", slug: "cine" }, { name: "Reseñas", slug: "resenas" }],
+		author: { name: "Elian Aguilar" }
+	}
+];
+
+const { posts = defaultPosts, title = "Ultimas publicaciones" } = Astro.props;
+---
+
+<section class="blog-grid-section">
+	<div class="section-header">
+		<h2 class="section-title">{title}</h2>
+		<div class="divider-line"></div>
+	</div>
+
+	<div class="posts-grid">
+		{posts.map((post) => (
+			<div class="post-col">
+				<PostCard
+					title={post.title}
+					description={post.description}
+					slug={post.slug}
+					cover={post.cover}
+					coverDirectUrl={post.imageUrl}
+					publishedAt={post.publishedAt || post.date}
+					categories={post.categories}
+					author={post.author}
+				/>
+			</div>
+		))}
+	</div>
+</section>
+
+<style>
+	.blog-grid-section {
+		width: 100%;
+	}
+	.section-header {
+		margin-bottom: 2rem;
+	}
+	.section-title {
+		font-family: var(--font-raleway), sans-serif;
+		font-size: 1.85rem;
+		font-weight: 800;
+		color: #1a1a1a;
+		margin: 0 0 0.5rem 0;
+	}
+	.divider-line {
+		width: 60px;
+		height: 3px;
+		background-color: var(--accent);
+		border-radius: 2px;
+	}
+	.posts-grid {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: 2rem 1.75rem;
+	}
+	.post-col {
+		display: flex;
+	}
+
+	@media (max-width: 768px) {
+		.posts-grid {
+			grid-template-columns: 1fr;
+			gap: 1.5rem;
+		}
+		.section-title {
+			font-size: 1.5rem;
+		}
+	}
+</style>
