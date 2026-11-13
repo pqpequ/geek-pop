@@ -1,0 +1,259 @@
+---
+import { Icon } from 'astro-icon/components';
+
+interface CategoryItem {
+	name: string;
+	slug: string;
+	count?: number;
+}
+
+interface Props {
+	categories?: CategoryItem[];
+}
+
+const defaultCategories: CategoryItem[] = [
+	{ name: "Análisis", slug: "analisis", count: 132 },
+	{ name: "Animación", slug: "animacion", count: 19 },
+	{ name: "Cine", slug: "cine", count: 376 },
+	{ name: "Comics", slug: "comics", count: 68 },
+	{ name: "Cultura Pop", slug: "cultura-pop", count: 173 },
+	{ name: "Documental", slug: "documental", count: 1 },
+	{ name: "Entrevistas", slug: "entrevistas", count: 26 },
+	{ name: "Eventos", slug: "eventos", count: 2 },
+	{ name: "Podcast", slug: "podcast", count: 44 },
+	{ name: "Reseñas", slug: "resenas", count: 413 },
+	{ name: "Series", slug: "series", count: 27 },
+	{ name: "Streaming", slug: "streaming", count: 9 },
+	{ name: "Teatro", slug: "teatro", count: 2 },
+	{ name: "Videojuegos", slug: "videojuegos", count: 14 }
+];
+
+const { categories = defaultCategories } = Astro.props;
+---
+
+<aside class="sidebar-wrapper">
+	<!-- 1. Quien soy Widget -->
+	<section class="sidebar-widget profile-widget">
+		<h3 class="widget-title">¿Quién soy?</h3>
+		<div class="divider-line"></div>
+
+		<div class="profile-card">
+			<div class="avatar-wrapper">
+				<img
+					src="https://elian.neftis.tv/wp-content/uploads/perfil-480x480.jpg"
+					alt="Elian Aguilar"
+					class="profile-avatar"
+					loading="lazy"
+				/>
+			</div>
+			<h4 class="profile-name">Elian Aguilar</h4>
+			<p class="profile-role">Escritor, cineasta, fanático de los comics, las películas y las series.</p>
+			<p class="profile-bio">
+				Geek desde temprana edad, cuando descubrí que los kryptonianos podían morir y que existía la alegría a 24 fotogramas por segundo. Coleccionista acérrimo que no mide el espacio de sus colecciones. La revista Cine Fantástico y Bizarro me hizo feliz y el Festival de Cine de Género Buenos Aires Rojo Sangre es mi lugar en el mundo.
+			</p>
+		</div>
+	</section>
+
+	<!-- 2. Seguime en las redes Widget -->
+	<section class="sidebar-widget social-widget">
+		<h3 class="widget-title">Seguime en las redes</h3>
+		<div class="divider-line"></div>
+
+		<div class="social-icons">
+			<a href="https://www.facebook.com/aguilar.elian" target="_blank" rel="noopener" class="social-btn facebook" title="Facebook" aria-label="Facebook">
+				<Icon name="mdi:facebook" />
+			</a>
+			<a href="https://twitter.com/eaguilar2010" target="_blank" rel="noopener" class="social-btn twitter" title="X (Twitter)" aria-label="X (Twitter)">
+				<Icon name="mdi:twitter" />
+			</a>
+			<a href="https://www.instagram.com/aguilar.elian" target="_blank" rel="noopener" class="social-btn instagram" title="Instagram" aria-label="Instagram">
+				<Icon name="mdi:instagram" />
+			</a>
+			<a href="https://www.youtube.com/user/eaguilar20101" target="_blank" rel="noopener" class="social-btn youtube" title="YouTube" aria-label="YouTube">
+				<Icon name="mdi:youtube" />
+			</a>
+			<a href="https://www.linkedin.com/in/elianaguilar82" target="_blank" rel="noopener" class="social-btn linkedin" title="LinkedIn" aria-label="LinkedIn">
+				<Icon name="mdi:linkedin" />
+			</a>
+		</div>
+
+		<!-- Cafecito Widget -->
+		<div class="cafecito-banner">
+			<a href="https://cafecito.app/aguilar-elian" target="_blank" rel="noopener">
+				<img
+					src="https://cdn.cafecito.app/imgs/buttons/button_1.png"
+					alt="Invitame un café en cafecito.app"
+					class="cafecito-img"
+				/>
+			</a>
+		</div>
+	</section>
+
+	<!-- 3. Categorias Widget -->
+	<section class="sidebar-widget categories-widget">
+		<h3 class="widget-title">Categorias</h3>
+		<div class="divider-line"></div>
+
+		<ul class="categories-list">
+			{categories.map((cat) => (
+				<li class="category-item">
+					<a href={`/category/${cat.slug}`} class="cat-link">
+						<span class="cat-name">{cat.name}</span>
+						{cat.count !== undefined && <span class="cat-count">({cat.count})</span>}
+					</a>
+				</li>
+			))}
+		</ul>
+	</section>
+</aside>
+
+<style>
+	.sidebar-wrapper {
+		width: 100%;
+		display: flex;
+		flex-direction: column;
+		gap: 2.5rem;
+	}
+	.sidebar-widget {
+		background: #ffffff;
+		border-radius: 8px;
+		padding: 1.5rem;
+		box-shadow: 0 4px 18px rgba(100, 146, 188, 0.08);
+		border: 1px solid #f0f0f0;
+	}
+	.widget-title {
+		font-family: var(--font-raleway), sans-serif;
+		font-size: 1.35rem;
+		font-weight: 800;
+		color: #1a1a1a;
+		margin: 0 0 0.5rem 0;
+	}
+	.divider-line {
+		width: 45px;
+		height: 3px;
+		background-color: var(--accent);
+		border-radius: 2px;
+		margin-bottom: 1.25rem;
+	}
+
+	/* Profile */
+	.profile-card {
+		text-align: center;
+	}
+	.avatar-wrapper {
+		width: 130px;
+		height: 130px;
+		margin: 0 auto 1.25rem auto;
+		border-radius: 50%;
+		overflow: hidden;
+		border: 3px solid var(--accent);
+		box-shadow: 0 4px 14px rgba(218, 29, 84, 0.25);
+	}
+	.profile-avatar {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		display: block;
+	}
+	.profile-name {
+		font-family: var(--font-raleway), sans-serif;
+		font-size: 1.3rem;
+		font-weight: 800;
+		color: #1a1a1a;
+		margin: 0 0 0.35rem 0;
+	}
+	.profile-role {
+		font-family: var(--font-raleway), sans-serif;
+		font-size: 0.88rem;
+		font-weight: 600;
+		color: var(--accent);
+		margin: 0 0 1rem 0;
+		line-height: 1.4;
+	}
+	.profile-bio {
+		font-family: var(--font-lato), sans-serif;
+		font-size: 0.9rem;
+		color: #555555;
+		line-height: 1.6;
+		margin: 0;
+		text-align: justify;
+	}
+
+	/* Social */
+	.social-icons {
+		display: flex;
+		justify-content: center;
+		gap: 0.75rem;
+		margin-bottom: 1.5rem;
+		flex-wrap: wrap;
+	}
+	.social-btn {
+		width: 38px;
+		height: 38px;
+		border-radius: 50%;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		color: #ffffff;
+		font-size: 1.2rem;
+		text-decoration: none;
+		transition: transform 0.2s ease, opacity 0.2s ease;
+	}
+	.social-btn:hover {
+		transform: translateY(-3px);
+		opacity: 0.9;
+	}
+	.social-btn.facebook { background: #3b5998; }
+	.social-btn.twitter { background: #000000; }
+	.social-btn.instagram { background: #e1306c; }
+	.social-btn.youtube { background: #ff0000; }
+	.social-btn.linkedin { background: #0077b5; }
+
+	.cafecito-banner {
+		text-align: center;
+		padding-top: 0.5rem;
+		border-top: 1px solid #f0f0f0;
+	}
+	.cafecito-img {
+		max-width: 170px;
+		height: auto;
+		transition: transform 0.2s ease;
+	}
+	.cafecito-img:hover {
+		transform: scale(1.04);
+	}
+
+	/* Categories */
+	.categories-list {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+	.category-item {
+		border-bottom: 1px solid #f2f2f2;
+	}
+	.category-item:last-child {
+		border-bottom: none;
+	}
+	.cat-link {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		padding: 0.55rem 0.25rem;
+		color: #333333;
+		text-decoration: none;
+		font-family: var(--font-raleway), sans-serif;
+		font-size: 0.92rem;
+		font-weight: 600;
+		transition: color 0.2s ease, padding-left 0.2s ease;
+	}
+	.cat-link:hover {
+		color: var(--accent);
+		padding-left: 0.35rem;
+	}
+	.cat-count {
+		font-size: 0.82rem;
+		color: #888888;
+		font-weight: 400;
+	}
+</style>
