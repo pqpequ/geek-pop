@@ -1,0 +1,139 @@
+---
+import { Icon } from 'astro-icon/components';
+
+export interface QuickNavItem {
+	title: string;
+	link: string;
+	icon: string;
+}
+
+interface Props {
+	items?: QuickNavItem[];
+}
+
+const defaultItems: QuickNavItem[] = [
+	{
+		title: "PROGRAMAS WEB",
+		link: "/programas-web",
+		icon: "mdi:television-classic"
+	},
+	{
+		title: "LARGOMETRAJES",
+		link: "/all-largometrajes",
+		icon: "mdi:movie-open"
+	},
+	{
+		title: "MEDIOS DIGITALES",
+		link: "/category/medios-digitales",
+		icon: "mdi:newspaper-variant-outline"
+	},
+	{
+		title: "LIBROS",
+		link: "/all-libros",
+		icon: "mdi:book-open-page-variant"
+	},
+	{
+		title: "CONTACTO",
+		link: "/contacto",
+		icon: "mdi:email-outline"
+	},
+	{
+		title: "QUIEN SOY",
+		link: "/este-soy-yo",
+		icon: "mdi:account-circle-outline"
+	}
+];
+
+const { items = defaultItems } = Astro.props;
+---
+
+<section class="quick-nav-section">
+	<div class="quick-nav-inner">
+		<div class="quick-nav-grid">
+			{items.map((item) => (
+				<a href={item.link} class="quick-nav-card">
+					<div class="card-icon-circle">
+						<Icon name={item.icon} class="card-icon" />
+					</div>
+					<h4 class="card-title">{item.title}</h4>
+				</a>
+			))}
+		</div>
+	</div>
+</section>
+
+<style>
+	.quick-nav-section {
+		width: 100%;
+		background-color: #0f2d40; /* Dark slate blue from original site */
+		padding: 3.5rem 1.5rem;
+		box-sizing: border-box;
+	}
+	.quick-nav-inner {
+		max-width: 1300px;
+		margin: 0 auto;
+	}
+	.quick-nav-grid {
+		display: grid;
+		grid-template-columns: repeat(6, 1fr);
+		gap: 1.5rem;
+	}
+	.quick-nav-card {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		text-align: center;
+		text-decoration: none;
+		group: true;
+		transition: transform 0.3s ease;
+	}
+	.quick-nav-card:hover {
+		transform: translateY(-6px);
+	}
+	.card-icon-circle {
+		width: 72px;
+		height: 72px;
+		border-radius: 50%;
+		background-color: var(--accent); /* Vibrant pink/red #da1d54 */
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		color: #ffffff;
+		margin-bottom: 1.25rem;
+		box-shadow: 0 6px 16px rgba(218, 29, 84, 0.4);
+		transition: background-color 0.3s ease, transform 0.3s ease;
+	}
+	.quick-nav-card:hover .card-icon-circle {
+		background-color: #ffffff;
+		color: var(--accent);
+		transform: scale(1.1);
+	}
+	.card-icon {
+		font-size: 2.2rem;
+	}
+	.card-title {
+		font-family: var(--font-raleway), sans-serif;
+		font-size: 0.95rem;
+		font-weight: 800;
+		color: #ffffff;
+		margin: 0;
+		letter-spacing: 0.5px;
+		transition: color 0.2s ease;
+	}
+	.quick-nav-card:hover .card-title {
+		color: var(--accent);
+	}
+
+	@media (max-width: 1024px) {
+		.quick-nav-grid {
+			grid-template-columns: repeat(3, 1fr);
+			gap: 2rem;
+		}
+	}
+	@media (max-width: 600px) {
+		.quick-nav-grid {
+			grid-template-columns: repeat(2, 1fr);
+			gap: 1.75rem;
+		}
+	}
+</style>
