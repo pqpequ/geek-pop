@@ -1,153 +1,257 @@
 ---
 import { Image } from 'astro:assets';
 import LogoImage from '@assets/cultura-gyp-wh.png';
-import { fetchAll } from '@lib/categories.ts';
+import { Icon } from 'astro-icon/components';
+
+interface CategoryItem {
+	name: string;
+	slug: string;
+}
+
+const defaultCategories: CategoryItem[] = [
+	{ name: "Análisis", slug: "analisis" },
+	{ name: "Animación", slug: "animacion" },
+	{ name: "Cine", slug: "cine" },
+	{ name: "Comics", slug: "comics" },
+	{ name: "Cultura Pop", slug: "cultura-pop" },
+	{ name: "Documental", slug: "documental" },
+	{ name: "Entrevistas", slug: "entrevistas" },
+	{ name: "Eventos", slug: "eventos" },
+	{ name: "Podcast", slug: "podcast" },
+	{ name: "Reseñas", slug: "resenas" },
+	{ name: "Series", slug: "series" },
+	{ name: "Streaming", slug: "streaming" },
+	{ name: "Teatro", slug: "teatro" },
+	{ name: "Videojuegos", slug: "videojuegos" }
+];
+
+let categories: CategoryItem[] = defaultCategories;
+try {
+	const res = await fetch("http://localhost:1337/api/categories", { signal: AbortSignal.timeout(1000) });
+	if (res.ok) {
+		const json = await res.json();
+		if (json.data && json.data.length > 0) {
+			categories = json.data;
+		}
+	}
+} catch (e) {
+	// Fallback to default categories
+}
 
 const today = new Date();
-const categories = await fetchAll();
 ---
 
-<footer>
-	<div class="main">
-		<div class="first-row">
-			<section>
-				<Image src={LogoImage} alt="Cultura Geek y Pop"/>
-				<p>
+<footer class="site-footer">
+	<div class="footer-inner">
+		<div class="footer-columns">
+			<!-- Col 1: Brand & Bio -->
+			<div class="footer-col brand-col">
+				<a href="/" class="footer-logo-link">
+					<Image src={LogoImage} alt="Cultura Geek y Pop" class="footer-logo" />
+				</a>
+				<p class="brand-text">
 					Reseñas, análisis, videos. Todo lo necesario para entrar de lleno en la cultura de las series, las películas, los comics, los videojuegos y las mejores sagas del mundo mundial.
 				</p>
-				<div class="social-links">
-					<a href="https://m.webtoo.ls/@astro" target="_blank">
-						<span class="sr-only">Follow Astro on Mastodon</span>
-						<svg
-							viewBox="0 0 16 16"
-							aria-hidden="true"
-							width="32"
-							height="32"
-							astro-icon="social/mastodon"
-							><path
-								fill="currentColor"
-								d="M11.19 12.195c2.016-.24 3.77-1.475 3.99-2.603.348-1.778.32-4.339.32-4.339 0-3.47-2.286-4.488-2.286-4.488C12.062.238 10.083.017 8.027 0h-.05C5.92.017 3.942.238 2.79.765c0 0-2.285 1.017-2.285 4.488l-.002.662c-.004.64-.007 1.35.011 2.091.083 3.394.626 6.74 3.78 7.57 1.454.383 2.703.463 3.709.408 1.823-.1 2.847-.647 2.847-.647l-.06-1.317s-1.303.41-2.767.36c-1.45-.05-2.98-.156-3.215-1.928a3.614 3.614 0 0 1-.033-.496s1.424.346 3.228.428c1.103.05 2.137-.064 3.188-.189zm1.613-2.47H11.13v-4.08c0-.859-.364-1.295-1.091-1.295-.804 0-1.207.517-1.207 1.541v2.233H7.168V5.89c0-1.024-.403-1.541-1.207-1.541-.727 0-1.091.436-1.091 1.296v4.079H3.197V5.522c0-.859.22-1.541.66-2.046.456-.505 1.052-.764 1.793-.764.856 0 1.504.328 1.933.983L8 4.39l.417-.695c.429-.655 1.077-.983 1.934-.983.74 0 1.336.259 1.791.764.442.505.661 1.187.661 2.046v4.203z"
-							></path></svg
-						>
+				<div class="footer-social-links">
+					<a href="https://www.facebook.com/aguilar.elian" target="_blank" rel="noopener" class="footer-social-btn" title="Facebook" aria-label="Facebook">
+						<Icon name="mdi:facebook" />
 					</a>
-					<a href="https://twitter.com/astrodotbuild" target="_blank">
-						<span class="sr-only">Follow Astro on Twitter</span>
-						<svg viewBox="0 0 16 16" aria-hidden="true" width="32" height="32" astro-icon="social/twitter"
-							><path
-								fill="currentColor"
-								d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"
-							></path></svg
-						>
+					<a href="https://twitter.com/eaguilar2010" target="_blank" rel="noopener" class="footer-social-btn" title="Twitter" aria-label="Twitter">
+						<Icon name="mdi:twitter" />
 					</a>
-					<a href="https://github.com/withastro/astro" target="_blank">
-						<span class="sr-only">Go to Astro's GitHub repo</span>
-						<svg viewBox="0 0 16 16" aria-hidden="true" width="32" height="32" astro-icon="social/github"
-							><path
-								fill="currentColor"
-								d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"
-							></path></svg
-						>
+					<a href="https://www.instagram.com/aguilar.elian" target="_blank" rel="noopener" class="footer-social-btn" title="Instagram" aria-label="Instagram">
+						<Icon name="mdi:instagram" />
+					</a>
+					<a href="https://www.youtube.com/user/eaguilar20101" target="_blank" rel="noopener" class="footer-social-btn" title="YouTube" aria-label="YouTube">
+						<Icon name="mdi:youtube" />
+					</a>
+					<a href="https://www.linkedin.com/in/elianaguilar82" target="_blank" rel="noopener" class="footer-social-btn" title="LinkedIn" aria-label="LinkedIn">
+						<Icon name="mdi:linkedin" />
 					</a>
 				</div>
-			</section>
-			<nav>
-				<h4>Enlaces</h4>
-				<hr/>
-				<ul>
+			</div>
+
+			<!-- Col 2: Navigation Links -->
+			<div class="footer-col nav-col">
+				<h4 class="col-title">Enlaces</h4>
+				<div class="footer-divider"></div>
+				<ul class="footer-links">
 					<li><a href="/">Home</a></li>
-					<li><a href="/">Posts</a></li>
-					<li><a href="/">Libros</a></li>
+					<li><a href="/all-posts">Posts</a></li>
+					<li><a href="/all-libros">Libros</a></li>
 					<li><a href="/programas-web">Programas Web</a></li>
-					<li><a href="/">Largometrajes</a></li>
-					<li><a href="/">Periodismo Geek & Pop</a></li>
-					<li><a href="/">Redes</a></li>
-					<li><a href="/">Acerca de mi</a></li>
-					<li><a href="/">Contacto</a></li>
+					<li><a href="/all-largometrajes">Largometrajes</a></li>
+					<li><a href="/en-otros-medios">Periodismo Geek &amp; Pop</a></li>
+					<li><a href="/redes">Redes</a></li>
+					<li><a href="/este-soy-yo">Acerca de mi</a></li>
+					<li><a href="/contacto">Contacto</a></li>
 				</ul>
-			</nav>
-			<nav>
-				<h4>Categorias</h4>
-				<hr/>
-				<ul>
-					{ categories.map(category => (
-						<li><a href={category.slug}>{category.name}</a></li>
+			</div>
+
+			<!-- Col 3: Categories -->
+			<div class="footer-col cats-col">
+				<h4 class="col-title">Categorias</h4>
+				<div class="footer-divider"></div>
+				<ul class="footer-links two-column-grid">
+					{categories.map((cat) => (
+						<li><a href={`/category/${cat.slug}`}>{cat.name}</a></li>
 					))}
 				</ul>
-			</nav>
-			<section>
-				<h4>Contacto</h4>
-				<hr/>
-				<p>Elian Daniel Aguilar</p>
-				<p>elian_aguilar@yahoo.com</p>
-				<p>Buenos Aires, Argentina</p>
-			</section>
+			</div>
+
+			<!-- Col 4: Contact -->
+			<div class="footer-col contact-col">
+				<h4 class="col-title">Contacto</h4>
+				<div class="footer-divider"></div>
+				<div class="contact-info">
+					<p class="contact-name">Elian Daniel Aguilar</p>
+					<p class="contact-email">
+						<a href="mailto:elian_aguilar@yahoo.com">elian_aguilar@yahoo.com</a>
+					</p>
+					<p class="contact-location">Buenos Aires, Argentina</p>
+				</div>
+			</div>
 		</div>
-		<p class="copyright">
-			&copy; {today.getFullYear()}  Cultura Geek & Pop – Todos los derechos reservados
-		</p>
+
+		<div class="footer-bottom">
+			<p class="copyright">
+				&copy; {today.getFullYear()} Cultura Geek &amp; Pop – Todos los derechos reservados
+			</p>
+		</div>
 	</div>
 </footer>
+
 <style>
-	footer {
-		padding: 4em 1em 6em 1em;
-		background: var(--black);
-		color: var(--white);
+	.site-footer {
+		background-color: #111111;
+		color: #ffffff;
+		padding: 4.5rem 2rem 2.5rem 2rem;
+		border-top: 4px solid var(--accent);
+	}
+	.footer-inner {
+		max-width: 1300px;
+		margin: 0 auto;
+	}
+	.footer-columns {
+		display: grid;
+		grid-template-columns: 1.4fr 1fr 1.3fr 1fr;
+		gap: 3rem;
+		margin-bottom: 3.5rem;
+	}
+	.footer-col {
+		display: flex;
+		flex-direction: column;
+	}
+	.footer-logo {
+		height: 44px;
+		width: auto;
+		object-fit: contain;
+		margin-bottom: 1.25rem;
+	}
+	.brand-text {
+		color: #a0a0a0;
+		font-family: var(--font-lato), sans-serif;
+		font-size: 0.92rem;
+		line-height: 1.65;
+		margin: 0 0 1.5rem 0;
+	}
+	.footer-social-links {
+		display: flex;
+		gap: 0.75rem;
+	}
+	.footer-social-btn {
+		width: 36px;
+		height: 36px;
+		border-radius: 50%;
+		background: #222222;
+		color: #ffffff;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		text-decoration: none;
+		font-size: 1.15rem;
+		transition: background-color 0.2s ease, transform 0.2s ease;
+	}
+	.footer-social-btn:hover {
+		background-color: var(--accent);
+		transform: translateY(-3px);
+	}
+
+	.col-title {
+		font-family: var(--font-raleway), sans-serif;
+		font-size: 1.25rem;
+		font-weight: 700;
+		color: #ffffff;
+		margin: 0 0 0.5rem 0;
+	}
+	.footer-divider {
+		width: 40px;
+		height: 2px;
+		background-color: var(--accent);
+		margin-bottom: 1.25rem;
+	}
+	.footer-links {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 0.55rem;
+	}
+	.footer-links.two-column-grid {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: 0.5rem 1rem;
+	}
+	.footer-links a {
+		color: #b0b0b0;
+		text-decoration: none;
+		font-family: var(--font-lato), sans-serif;
+		font-size: 0.92rem;
+		transition: color 0.2s ease, padding-left 0.2s ease;
+		display: inline-block;
+	}
+	.footer-links a:hover {
+		color: var(--accent);
+		padding-left: 0.25rem;
+	}
+
+	.contact-info p {
+		margin: 0 0 0.5rem 0;
+		color: #b0b0b0;
+		font-family: var(--font-lato), sans-serif;
+		font-size: 0.92rem;
+	}
+	.contact-email a {
+		color: var(--accent);
+		text-decoration: none;
+	}
+	.contact-email a:hover {
+		text-decoration: underline;
+	}
+
+	.footer-bottom {
+		border-top: 1px solid #222222;
+		padding-top: 2rem;
 		text-align: center;
 	}
-	footer .first-row {
-		display: flex;
-		flex-direction: row;
-		justify-content: space-between;
-		align-items: flex-start;
+	.copyright {
+		color: #777777;
+		font-size: 0.88rem;
+		margin: 0;
+		font-family: var(--font-lato), sans-serif;
 	}
-	footer .first-row > section,
-	footer .first-row > nav {
-		width: 20%;
+
+	@media (max-width: 1024px) {
+		.footer-columns {
+			grid-template-columns: repeat(2, 1fr);
+			gap: 2.5rem;
+		}
 	}
-	footer h4 {
-		width: 100%;
-		text-align: left;
-		color: var(--gray-lighter);
-		font-size: 1.5rem;
-		font-weight: 700;
-	}
-	footer hr {
-		height: 1rem;
-		margin: 1rem 0 0;
-		width: 100%;
-	}
-	footer a {
-		font-family: var(--font-lato), "Arial";
-		color: var(--gray-light);
-		font-size: 1rem;
-		font-weight: 400;
-		text-decoration: none;
-	}
-	footer p {
-		color: var(--gray-lighter);
-		text-align: left;
-	}
-	footer nav {
-	}
-	footer nav ul { padding: 0; margin: 0;}
-	footer nav li {
-		list-style: none;
-		text-align: left;
-	}
-	.social-links {
-		display: flex;
-		justify-content: center;
-		gap: 1em;
-		margin-top: 1em;
-	}
-	.social-links a {
-		text-decoration: none;
-		color: rgb(var(--gray));
-	}
-	.social-links a:hover {
-		color: var(--gray-light);
-	}
-	footer .copyright {
-		font-size: 0.9rem;
+	@media (max-width: 600px) {
+		.footer-columns {
+			grid-template-columns: 1fr;
+			gap: 2.25rem;
+		}
 	}
 </style>
