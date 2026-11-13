@@ -1,0 +1,58 @@
+# Original Pages & Content Inventory
+
+Matrix linking original WordPress pages and posts to destination Astro routes and Strapi content types.
+
+## Discovered Internal Pages from Homepage (`https://elian.neftis.tv/`)
+
+| Original WordPress URL | Type / Category | Target Astro Route | Target Strapi Model | Status | Notes / Layout |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `https://elian.neftis.tv/` | Home Page | `/` (`src/pages/index.astro`) | Dynamic / Aggregator | `IN-PROGRESS` | Featured Slider + 3/4 Feed + 1/4 Sidebar + 6 Quick Access Cards |
+| `https://elian.neftis.tv/all-posts/` | Archive / Blog | `/all-posts` | `article` | `TODO` | Full listing archive |
+| `https://elian.neftis.tv/home/all-posts` | Archive / Blog | `/all-posts` | `article` | `TODO` | Alias / Duplicate route |
+| `https://elian.neftis.tv/programas-web/` | Landing / Category | `/programas-web` | `article` / `category` | `TODO` | Web shows & video series catalog |
+| `https://elian.neftis.tv/all-largometrajes/` | Landing / Category | `/all-largometrajes` | `article` / `category` | `TODO` | Feature films catalog |
+| `https://elian.neftis.tv/categorias/medios-digitales` | Category | `/category/medios-digitales` | `category` | `TODO` | Digital media category archive |
+| `https://elian.neftis.tv/all-libros/` | Landing / Category | `/all-libros` | `article` / `category` | `TODO` | Books & literary works catalog |
+| `https://elian.neftis.tv/contacto/` | Page | `/contacto` | `page` / singleton | `TODO` | Contact form & info (Skip form logic initially) |
+| `https://elian.neftis.tv/este-soy-yo/` | About Page | `/about` (`/este-soy-yo`) | `about` (singleton) | `TODO` | Bio, awards, trajectory |
+| `https://elian.neftis.tv/en-otros-medios/` | Page | `/en-otros-medios` | `article` | `TODO` | Periodismo Geek & Pop in external media |
+| `https://elian.neftis.tv/redes/` | Page | `/redes` | `global` / page | `TODO` | Social media link tree |
+| `https://elian.neftis.tv/author/elian/` | Author Archive | `/author/elian` | `author` | `TODO` | Author bio & written articles |
+
+---
+
+## Taxonomies & Categories Discovered
+
+| Original WordPress Category URL | Category Name | Target Astro Route | Status |
+| :--- | :--- | :--- | :--- |
+| `https://elian.neftis.tv/category/cine/` | Cine | `/category/cine` | `TODO` |
+| `https://elian.neftis.tv/category/resenas/` | Reseñas | `/category/resenas` | `TODO` |
+| `https://elian.neftis.tv/category/cultura-pop/` | Cultura Pop | `/category/cultura-pop` | `TODO` |
+| `https://elian.neftis.tv/category/analisis/` | Análisis | `/category/analisis` | `TODO` |
+| `https://elian.neftis.tv/category/comics/` | Comics | `/category/comics` | `TODO` |
+| `https://elian.neftis.tv/category/podcast/` | Podcast | `/category/podcast` | `TODO` |
+| `https://elian.neftis.tv/category/series/` | Series | `/category/series` | `TODO` |
+| `https://elian.neftis.tv/category/entrevistas/` | Entrevistas | `/category/entrevistas` | `TODO` |
+| `https://elian.neftis.tv/category/animacion/` | Animación | `/category/animacion` | `TODO` |
+| `https://elian.neftis.tv/category/videojuegos/` | Videojuegos | `/category/videojuegos` | `TODO` |
+| `https://elian.neftis.tv/category/streaming/` | Streaming | `/category/streaming` | `TODO` |
+| `https://elian.neftis.tv/category/eventos/` | Eventos | `/category/eventos` | `TODO` |
+| `https://elian.neftis.tv/category/teatro/` | Teatro | `/category/teatro` | `TODO` |
+| `https://elian.neftis.tv/category/documental/` | Documental | `/category/documental` | `TODO` |
+
+---
+
+## Sample Recent Articles Discovered on Homepage
+
+| Original Article URL | Target Route | Target Model | Status |
+| :--- | :--- | :--- | :--- |
+| `https://elian.neftis.tv/cine/verity-la-sombra-de-un-engano-hathaway/` | `/cine/verity-la-sombra-de-un-engano-hathaway` | `article` | `TODO` (Cataloged) |
+| `https://elian.neftis.tv/cine/vertigo-2-punto-muerto-fall-2-spierig-bros/` | `/cine/vertigo-2-punto-muerto-fall-2-spierig-bros` | `article` | `TODO` (Cataloged) |
+| `https://elian.neftis.tv/cine/relajadas-y-muy-peligrosas-fisher-faris-mann/` | `/cine/relajadas-y-muy-peligrosas-fisher-faris-mann` | `article` | `TODO` (Cataloged) |
+| `https://elian.neftis.tv/cine/el-corazon-de-la-bestia-brad-pitt-david-ayer/` | `/cine/el-corazon-de-la-bestia-brad-pitt-david-ayer` | `article` | `TODO` (Cataloged) |
+| `https://elian.neftis.tv/cine/resident-evil-noche-cero-cregger-zombies/` | `/cine/resident-evil-noche-cero-cregger-zombies` | `article` | `TODO` (Cataloged) |
+| `https://elian.neftis.tv/cine/codigo-venganza-statham-ahora-en-un-barco/` | `/cine/codigo-venganza-statham-ahora-en-un-barco` | `article` | `TODO` (Cataloged) |
+| `https://elian.neftis.tv/cine/zona-cero-yeon-sang-ho-gunche-zombies-corea/` | `/cine/zona-cero-yeon-sang-ho-gunche-zombies-corea` | `article` | `TODO` (Cataloged) |
+| `https://elian.neftis.tv/cine/la-guerra-de-los-ultimos-the-dog-stars-elordi/` | `/cine/la-guerra-de-los-ultimos-the-dog-stars-elordi` | `article` | `TODO` (Cataloged) |
+| `https://elian.neftis.tv/cine/coyote-vs-acme-animacion-dave-green/` | `/cine/coyote-vs-acme-animacion-dave-green` | `article` | `TODO` (Cataloged) |
+| `https://elian.neftis.tv/cine/el-final-de-la-calle-oak-hathaway-mcgregor/` | `/cine/el-final-de-la-calle-oak-hathaway-mcgregor` | `article` | `TODO` (Cataloged) |
