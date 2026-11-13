@@ -1,103 +1,148 @@
 ---
-import { SITE_TITLE } from '../consts';
 import HeaderLink from './HeaderLink.astro';
 import { Image } from 'astro:assets';
-import Search from '@components/Search.astro'
-
+import Search from '@components/Search.astro';
 import LogoImage from '@assets/cultura-gyp-blue.png';
-import { Icon } from 'astro-icon/components'
+import { Icon } from 'astro-icon/components';
 ---
 
-<header>
-	<div class="main">
-		<Image src={LogoImage} alt="Cultura Geek y Pop"/>
-		<nav>
-			<button data-main-menu-button><Icon name="mdi:hamburger-menu"/></button>
-			<div class="internal-links" data-main-menu>
+<header class="site-header">
+	<div class="header-inner">
+		<a href="/" class="logo-link">
+			<Image src={LogoImage} alt="Cultura Geek y Pop" class="site-logo" />
+		</a>
+		<nav class="nav-container">
+			<button data-main-menu-button class="mobile-menu-btn" aria-label="Abrir menú">
+				<Icon name="mdi:menu" />
+			</button>
+			<div class="nav-links" data-main-menu>
 				<HeaderLink href="/">Home</HeaderLink>
-				<HeaderLink href="/cine">Posts</HeaderLink>
-				<HeaderLink href="/portfolio">Portfolio</HeaderLink>
+				<HeaderLink href="/all-posts">Posts</HeaderLink>
+				<HeaderLink href="/all-libros">Libros</HeaderLink>
+				<HeaderLink href="/programas-web">Programas Web</HeaderLink>
+				<HeaderLink href="/all-largometrajes">Largometrajes</HeaderLink>
+				<HeaderLink href="/en-otros-medios">Periodismo G&amp;P</HeaderLink>
 				<HeaderLink href="/redes">Redes</HeaderLink>
-				<HeaderLink href="/acerca-de-mi">Acerca de mi</HeaderLink>
+				<HeaderLink href="/este-soy-yo">Acerca de mi</HeaderLink>
 				<HeaderLink href="/contacto">Contacto</HeaderLink>
 			</div>
 		</nav>
-		<Search />
+		<div class="search-wrapper">
+			<Search />
+		</div>
 	</div>
 </header>
 
 <script>
-	// Find our component DOM on the page.
-	const button = document.querySelectorAll('[data-main-menu-button]')[0];
-	const mainMenu = document.querySelectorAll('[data-main-menu]')[0];
-
-	button.addEventListener('click', () => mainMenu.classList.toggle('active') );
+	const button = document.querySelector('[data-main-menu-button]');
+	const mainMenu = document.querySelector('[data-main-menu]');
+	if (button && mainMenu) {
+		button.addEventListener('click', () => mainMenu.classList.toggle('active'));
+	}
 </script>
+
 <style>
-	header {
+	.site-header {
 		margin: 0;
-		padding: 1rem 8rem;
-		background: white;
-		box-shadow: 0px 5px 20px 0px rgba(100,146,188,0.4);
+		padding: 0.75rem 2rem;
+		background: #ffffff;
+		box-shadow: 0px 4px 18px rgba(100, 146, 188, 0.16);
 		position: sticky;
 		top: 0;
 		z-index: 999;
 	}
-	header .main {
+	.header-inner {
+		max-width: 1300px;
+		margin: 0 auto;
 		display: flex;
 		justify-content: space-between;
 		align-items: center;
+		gap: 1.5rem;
 	}
-	nav {
+	.logo-link {
 		display: flex;
 		align-items: center;
-		justify-content: space-between;
-	}
-	nav a {
-		padding: 1em 0.5em;
-		color: var(--black);
-		border-bottom: 4px solid transparent;
 		text-decoration: none;
-		font-weight: 600;
-		font-size: 0.95rem;
+		flex-shrink: 0;
 	}
-	nav a:hover {
-		color: var(--accent);
+	.site-logo {
+		height: 48px;
+		width: auto;
+		object-fit: contain;
 	}
-	nav .internal-links {
+	.nav-container {
 		display: flex;
 		align-items: center;
-		justify-content: space-between;
 	}
-	nav button {
+	.nav-links {
+		display: flex;
+		align-items: center;
+		gap: 0.25rem;
+	}
+	.nav-links :global(a) {
+		padding: 0.6rem 0.65rem;
+		color: #212121;
+		text-decoration: none;
+		font-family: var(--font-raleway), sans-serif;
+		font-weight: 700;
+		font-size: 0.88rem;
+		letter-spacing: 0.2px;
+		border-bottom: 3px solid transparent;
+		transition: color 0.2s ease, border-color 0.2s ease;
+		white-space: nowrap;
+	}
+	.nav-links :global(a:hover),
+	.nav-links :global(a.active) {
+		color: var(--accent);
+		border-bottom-color: var(--accent);
+	}
+	.mobile-menu-btn {
 		font-size: 2rem;
 		background: transparent;
 		border: 0;
+		color: #212121;
+		cursor: pointer;
 		display: none;
+		padding: 0.25rem;
 	}
-	@media (max-width: 980px) {
-		header {
-			padding: 0.5rem 1rem;
-			height: 70px;
+	.search-wrapper {
+		display: flex;
+		align-items: center;
+		flex-shrink: 0;
+	}
+
+	@media (max-width: 1100px) {
+		.site-header {
+			padding: 0.6rem 1rem;
 		}
-		header img {
-			max-width: 45%;
+		.site-logo {
+			height: 38px;
 		}
-		header nav button {
+		.mobile-menu-btn {
 			display: block;
 		}
-		header nav .internal-links {
+		.nav-links {
 			display: none;
 		}
-		header nav .internal-links.active {
+		.nav-links.active {
 			display: flex;
 			flex-direction: column;
 			position: fixed;
-			background: white;
-			width: 80%;
-			top: calc(70px + 1rem + 10px);
-			left: 50%;
-			transform: translate(-50%, 0);
+			top: 65px;
+			left: 0;
+			right: 0;
+			background: #ffffff;
+			box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+			padding: 1.5rem 2rem;
+			gap: 0.75rem;
+			align-items: flex-start;
+			z-index: 1000;
+		}
+		.nav-links.active :global(a) {
+			width: 100%;
+			font-size: 1.05rem;
+			padding: 0.5rem 0;
+			border-bottom: 1px solid #f0f0f0;
 		}
 	}
 </style>
