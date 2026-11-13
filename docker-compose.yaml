@@ -1,5 +1,19 @@
-version: "3"
 services:
+  builder:
+    container_name: builder
+    build:
+      context: ./builder
+    restart: unless-stopped
+    volumes:
+      - ./builder/src:/app/src
+      - ./builder/public:/app/public
+    ports:
+      - "4321:4321"
+    environment:
+      - NODE_ENV=development
+    networks:
+      - strapi
+
   strapi:
     container_name: strapi
     build:
