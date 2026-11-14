@@ -1,0 +1,17 @@
+{
+  "secret-leak-guard": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -c 'import sys, json; data = json.loads(sys.stdin.read()); cmd = data.get(\"args\", {}).get(\"CommandLine\", \"\"); forbidden = [\"git add .env\", \"git commit\" if \".env\" in cmd and \"git commit\" in cmd else \"\"]; match = next((f for f in forbidden if f and f in cmd), None); sys.exit(1) if match else sys.exit(0)'"
+          }
+        ]
+      }
+    ]
+  }
+}
+
