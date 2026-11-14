@@ -1,4 +1,6 @@
 ---
+import { strapi_image_url } from '@lib/strapi';
+
 export interface SlideItem {
 	title: string;
 	description: string;
@@ -8,91 +10,58 @@ export interface SlideItem {
 }
 
 interface Props {
-	slides?: SlideItem[];
+	slides: SlideItem[];
 }
 
-const defaultSlides: SlideItem[] = [
-	{
-		title: "Verity: la sombra de un engaño – Mentira la verdad",
-		description: "Existe un placer en devorarse un thriller narrativo en formato best seller, una suerte de contrato tácito en dónde el subgénero sigue igual desde los tiempos de Agatha Christie y nosotros no podemos dejar de leerlo. Verity: la sombra de un engaño nace de ese seno y da el salto a la gran pantalla. ¿Funcionará igual?",
-		link: "/cine/verity-la-sombra-de-un-engano-hathaway/",
-		image: "https://elian.neftis.tv/wp-content/uploads/verity-la-sombra-del-engano-thumbnail.jpg",
-		category: "Cine"
-	},
-	{
-		title: "Vértigo 2: Punto Muerto – Shots de adrenalina",
-		description: "Dos mujeres, un guía, una montaña imposible y sin control, variadas malas decisiones, y la sensación de que siempre estamos a segundos de una tragedia. La secuela del sorpresivo éxito de 2022 redobla la apuesta con más altura y menos oxígeno.",
-		link: "/cine/vertigo-2-punto-muerto-fall-2-spierig-bros/",
-		image: "https://elian.neftis.tv/wp-content/uploads/vertigo2-punto-muerto-thumbnail.jpg",
-		category: "Cine"
-	},
-	{
-		title: "Relajadas y muy peligrosas: día de Spa",
-		description: "Cuatro comediantes, cuatro actrices, un montón de gags obvios y la efectividad como punta de lanza. Isla Fisher, Leslie Mann y Jillian Bell se van de despedida de soltera en una comedia que sabe exactamente qué botones apretar.",
-		link: "/cine/relajadas-y-muy-peligrosas-fisher-faris-mann/",
-		image: "https://elian.neftis.tv/wp-content/uploads/relajadas-y-muy-peligrosas-thumbnail.jpg",
-		category: "Cine"
-	},
-	{
-		title: "El Corazón de la Bestia: un perro para vivir",
-		description: "Las historias sobre supervivencia son muy cinematográficas: el páramo inclemente, las texturas y los colores, los silencios y el vínculo incondicional entre un ex marine y un perro de combate en un relato crudo y emotivo.",
-		link: "/cine/el-corazon-de-la-bestia-brad-pitt-david-ayer/",
-		image: "https://elian.neftis.tv/wp-content/uploads/el-corazon-de-la-bestia-thumbnail.jpg",
-		category: "Cine"
-	},
-	{
-		title: "Resident Evil: Noche Cero – Aire fresco zombie",
-		description: "¿Puede el nombre de un director en franco ascenso tener la potencia para agarrar el proyecto más extraño que te podes imaginar y devolverle el pulso? Zach Cregger reinventa la saga de terror más emblemática de los videojuegos.",
-		link: "/cine/resident-evil-noche-cero-cregger-zombies/",
-		image: "https://elian.neftis.tv/wp-content/uploads/resident-evil-noche-cero-thumbnail.jpg",
-		category: "Cine"
-	}
-];
-
-const { slides = defaultSlides } = Astro.props;
+const { slides = [] } = Astro.props;
 ---
 
-<div class="featured-slider-wrapper" data-featured-slider>
-	<div class="slider-viewport">
-		{slides.map((slide, index) => (
-			<div
-				class={`slide-item ${index === 0 ? 'active' : ''}`}
-				data-slide-index={index}
-				style={`background-image: url('${slide.image}');`}
-			>
-				<div class="slide-overlay"></div>
-				<div class="slide-container">
-					<div class="slide-content">
-						<h2 class="slide-title">
-							<a href={slide.link}>{slide.title}</a>
-						</h2>
-						<p class="slide-description">{slide.description}</p>
-						<div class="slide-actions">
-							<a href={slide.link} class="btn-ver-nota">
-								Ver nota <span class="btn-arrow">&raquo;</span>
-							</a>
+{slides.length > 0 && (
+	<div class="featured-slider-wrapper" data-featured-slider>
+		<div class="slider-viewport">
+			{slides.map((slide, index) => (
+				<div
+					class={`slide-item ${index === 0 ? 'active' : ''}`}
+					data-slide-index={index}
+					style={`background-image: url('${slide.image}');`}
+				>
+					<div class="slide-overlay"></div>
+					<div class="slide-container">
+						<div class="slide-content">
+							<h2 class="slide-title">
+								<a href={slide.link}>{slide.title}</a>
+							</h2>
+							<p class="slide-description">{slide.description}</p>
+							<div class="slide-actions">
+								<a href={slide.link} class="btn-ver-nota">
+									Ver nota <span class="btn-arrow">&raquo;</span>
+								</a>
+							</div>
 						</div>
 					</div>
 				</div>
-			</div>
-		))}
-	</div>
+			))}
+		</div>
 
-	<!-- Slider Controls -->
-	<button class="slider-arrow prev" data-slider-prev aria-label="Anterior">&lsaquo;</button>
-	<button class="slider-arrow next" data-slider-next aria-label="Siguiente">&rsaquo;</button>
+		<!-- Slider Controls -->
+		{slides.length > 1 && (
+			<>
+				<button class="slider-arrow prev" data-slider-prev aria-label="Anterior">&lsaquo;</button>
+				<button class="slider-arrow next" data-slider-next aria-label="Siguiente">&rsaquo;</button>
 
-	<!-- Dot Pagination -->
-	<div class="slider-pagination">
-		{slides.map((_, index) => (
-			<button
-				class={`pagination-dot ${index === 0 ? 'active' : ''}`}
-				data-pagination-dot={index}
-				aria-label={`Ir al slide ${index + 1}`}
-			></button>
-		))}
+				<div class="slider-pagination">
+					{slides.map((_, index) => (
+						<button
+							class={`pagination-dot ${index === 0 ? 'active' : ''}`}
+							data-pagination-dot={index}
+							aria-label={`Ir al slide ${index + 1}`}
+						></button>
+					))}
+				</div>
+			</>
+		)}
 	</div>
-</div>
+)}
 
 <script>
 	function setupFeaturedSlider() {
@@ -106,6 +75,8 @@ const { slides = defaultSlides } = Astro.props;
 
 		let currentIndex = 0;
 		const total = slides.length;
+		if (total <= 1) return;
+
 		let autoplayTimer: any = null;
 
 		function showSlide(index: number) {

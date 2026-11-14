@@ -1,34 +1,16 @@
 ---
 import { Icon } from 'astro-icon/components';
+import type { StrapiCategory } from '@lib/article';
 
-interface CategoryItem {
-	name: string;
-	slug: string;
+interface CategoryWithCount extends StrapiCategory {
 	count?: number;
 }
 
 interface Props {
-	categories?: CategoryItem[];
+	categories: CategoryWithCount[];
 }
 
-const defaultCategories: CategoryItem[] = [
-	{ name: "Análisis", slug: "analisis", count: 132 },
-	{ name: "Animación", slug: "animacion", count: 19 },
-	{ name: "Cine", slug: "cine", count: 376 },
-	{ name: "Comics", slug: "comics", count: 68 },
-	{ name: "Cultura Pop", slug: "cultura-pop", count: 173 },
-	{ name: "Documental", slug: "documental", count: 1 },
-	{ name: "Entrevistas", slug: "entrevistas", count: 26 },
-	{ name: "Eventos", slug: "eventos", count: 2 },
-	{ name: "Podcast", slug: "podcast", count: 44 },
-	{ name: "Reseñas", slug: "resenas", count: 413 },
-	{ name: "Series", slug: "series", count: 27 },
-	{ name: "Streaming", slug: "streaming", count: 9 },
-	{ name: "Teatro", slug: "teatro", count: 2 },
-	{ name: "Videojuegos", slug: "videojuegos", count: 14 }
-];
-
-const { categories = defaultCategories } = Astro.props;
+const { categories = [] } = Astro.props;
 ---
 
 <aside class="sidebar-wrapper">
@@ -90,21 +72,23 @@ const { categories = defaultCategories } = Astro.props;
 	</section>
 
 	<!-- 3. Categorias Widget -->
-	<section class="sidebar-widget categories-widget">
-		<h3 class="widget-title">Categorias</h3>
-		<div class="divider-line"></div>
+	{categories.length > 0 && (
+		<section class="sidebar-widget categories-widget">
+			<h3 class="widget-title">Categorias</h3>
+			<div class="divider-line"></div>
 
-		<ul class="categories-list">
-			{categories.map((cat) => (
-				<li class="category-item">
-					<a href={`/category/${cat.slug}`} class="cat-link">
-						<span class="cat-name">{cat.name}</span>
-						{cat.count !== undefined && <span class="cat-count">({cat.count})</span>}
-					</a>
-				</li>
-			))}
-		</ul>
-	</section>
+			<ul class="categories-list">
+				{categories.map((cat) => (
+					<li class="category-item">
+						<a href={`/category/${cat.slug}`} class="cat-link">
+							<span class="cat-name">{cat.name}</span>
+							{cat.count !== undefined && <span class="cat-count">({cat.count})</span>}
+						</a>
+					</li>
+				))}
+			</ul>
+		</section>
+	)}
 </aside>
 
 <style>

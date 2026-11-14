@@ -2,28 +2,31 @@
 import BaseHead from '../components/BaseHead.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import FeaturedSlider from '../components/FeaturedSlider.astro';
+import FeaturedSlider, { type SlideItem } from '../components/FeaturedSlider.astro';
 import BlogGrid from '../components/BlogGrid.astro';
 import Sidebar from '../components/Sidebar.astro';
 import QuickNavCards from '../components/QuickNavCards.astro';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+import { fetchAllPopulated } from '@lib/article';
+import { fetchAll as fetchAllCategories } from '@lib/categories';
+import { strapi_image_url } from '@lib/strapi';
 
-// Try fetching from Strapi if available
-let strapiPosts: any[] | null = null;
-try {
-	const res = await fetch(
-		"http://localhost:1337/api/articles?populate[cover]=true&populate[author][populate][avatar]=true&populate[categories]=true",
-		{ signal: AbortSignal.timeout(1000) }
-	);
-	if (res.ok) {
-		const json = await res.json();
-		if (json.data && json.data.length > 0) {
-			strapiPosts = json.data;
-		}
-	}
-} catch (e) {
-	// Fallback to default posts catalog
-}
+// Strictly fetch real data from Strapi. No mock fallbacks allowed.
+// If Strapi is down, this will throw an error to prevent false positives.
+const articles = await fetchAllPopulated();
+const categories = await fetchAllCategories();
+
+// Map articles to featured slides (top 3 articles with cover images or recent)
+const slides: SlideItem[] = articles.slice(0, 3).map((article) => {
+	const imageUrl = article.cover ? strapi_image_url(article.cover) : '';
+	return {
+		title: article.title,
+		description: article.description,
+		link: `/blog/${article.slug}/`,
+		image: imageUrl,
+		category: article.categories?.[0]?.name,
+	};
+});
 ---
 
 <!doctype html>
@@ -36,21 +39,23 @@ try {
 
 		<main class="homepage-main">
 			<!-- 1. Post Slider Section (Hero) -->
-			<section class="slider-section">
-				<FeaturedSlider />
-			</section>
+			{slides.length > 0 && (
+				<section class="slider-section">
+					<FeaturedSlider slides={slides} />
+				</section>
+			)}
 
 			<!-- 2. Main Content Layout: 3/4 Feed + 1/4 Sidebar -->
 			<section class="content-container">
 				<div class="content-row">
 					<!-- Main Column (3/4) -->
 					<div class="main-column">
-						<BlogGrid posts={strapiPosts ?? undefined} />
+						<BlogGrid posts={articles} />
 					</div>
 
 					<!-- Sidebar Column (1/4) -->
 					<div class="sidebar-column">
-						<Sidebar />
+						<Sidebar categories={categories} />
 					</div>
 				</div>
 			</section>

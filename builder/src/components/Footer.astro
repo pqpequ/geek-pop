@@ -2,42 +2,10 @@
 import { Image } from 'astro:assets';
 import LogoImage from '@assets/cultura-gyp-wh.png';
 import { Icon } from 'astro-icon/components';
+import { fetchAll as fetchAllCategories } from '@lib/categories';
 
-interface CategoryItem {
-	name: string;
-	slug: string;
-}
-
-const defaultCategories: CategoryItem[] = [
-	{ name: "Análisis", slug: "analisis" },
-	{ name: "Animación", slug: "animacion" },
-	{ name: "Cine", slug: "cine" },
-	{ name: "Comics", slug: "comics" },
-	{ name: "Cultura Pop", slug: "cultura-pop" },
-	{ name: "Documental", slug: "documental" },
-	{ name: "Entrevistas", slug: "entrevistas" },
-	{ name: "Eventos", slug: "eventos" },
-	{ name: "Podcast", slug: "podcast" },
-	{ name: "Reseñas", slug: "resenas" },
-	{ name: "Series", slug: "series" },
-	{ name: "Streaming", slug: "streaming" },
-	{ name: "Teatro", slug: "teatro" },
-	{ name: "Videojuegos", slug: "videojuegos" }
-];
-
-let categories: CategoryItem[] = defaultCategories;
-try {
-	const res = await fetch("http://localhost:1337/api/categories", { signal: AbortSignal.timeout(1000) });
-	if (res.ok) {
-		const json = await res.json();
-		if (json.data && json.data.length > 0) {
-			categories = json.data;
-		}
-	}
-} catch (e) {
-	// Fallback to default categories
-}
-
+// Strictly fetch categories from Strapi (no mock fallbacks)
+const categories = await fetchAllCategories();
 const today = new Date();
 ---
 
