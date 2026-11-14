@@ -4,9 +4,16 @@
   License MIT: https://github.com/HermanMartinus/bearblog/blob/master/LICENSE.md
  */
 
+@import "@fontsource-variable/raleway";
+@import "@fontsource/lato/400.css";
+@import "@fontsource/lato/700.css";
+
 :root {
+	--font-raleway: 'Raleway Variable', 'Raleway', sans-serif;
+	--font-lato: 'Lato', sans-serif;
 	--accent: #da1d54;
-	--accent-dark: #000d8a;
+	--accent-dark: #b81444;
+	--primary: #0f2d40;
 	--white: #ffffff;
 	--black: #212121;
 	--gray: #666;
@@ -18,20 +25,8 @@
 		0 2px 6px var(--gray), 0 8px 24px var(--gray),
 		0 16px 32px var(--gray);
 }
-@font-face {
-	font-family: var(--font-raleway);
-	font-weight: 700;
-	font-style: normal;
-	font-display: swap;
-}
-@font-face {
-	font-family: var(--font-lato);
-	font-weight: 400;
-	font-style: normal;
-	font-display: swap;
-}
 body {
-	font-family: var(--font-raleway), "Atkinson", sans-serif;
+	font-family: var(--font-raleway), sans-serif;
 	margin: 0;
 	padding: 0;
 	text-align: left;
