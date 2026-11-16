@@ -20,35 +20,44 @@ const { title, description, posts, heroImage } = Astro.props;
 		<BaseHead title={`${title} - Cultura Geek & Pop`} description={description || ""} />
 		<style>
 			body {
-				min-height: 1000px;
-				background: #fafafa;
+				min-height: 100vh;
+				background: #f7f9fa;
+				margin: 0;
+				padding: 0;
 			}
 			main.content-list-main {
-				max-width: 1200px;
+				max-width: 1300px;
 				width: 100%;
 				box-sizing: border-box;
 				margin: 0 auto;
-				padding: 4rem 1.5rem;
+				padding: 4rem 1.5rem 5rem 1.5rem;
 			}
 			.posts-grid {
 				display: grid;
 				grid-template-columns: repeat(3, minmax(0, 1fr));
-				gap: 2.5rem;
-				max-width: 1200px;
+				gap: 2.25rem;
+				max-width: 1300px;
 				margin: 0 auto;
 			}
 			.empty-state {
 				text-align: center;
 				padding: 5rem 2rem;
-				color: var(--gray);
+				color: #777777;
 			}
 			.empty-state h3 {
+				font-family: var(--font-raleway), sans-serif;
 				font-size: 1.5rem;
 				font-weight: 700;
-				margin-bottom: 1rem;
+				color: #222222;
+				margin-bottom: 0.75rem;
+			}
+			.empty-state p {
+				font-family: var(--font-lato), sans-serif;
+				font-size: 1rem;
+				color: #666666;
 			}
 
-			@media (max-width: 992px) {
+			@media (max-width: 1024px) {
 				.posts-grid {
 					grid-template-columns: repeat(2, minmax(0, 1fr));
 					gap: 2rem;
@@ -57,7 +66,10 @@ const { title, description, posts, heroImage } = Astro.props;
 			@media (max-width: 680px) {
 				.posts-grid {
 					grid-template-columns: minmax(0, 1fr);
-					gap: 1.5rem;
+					gap: 1.75rem;
+				}
+				main.content-list-main {
+					padding: 2.5rem 1rem 3.5rem 1rem;
 				}
 			}
 		</style>

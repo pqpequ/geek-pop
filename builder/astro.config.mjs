@@ -8,5 +8,8 @@ import icon from "astro-icon";
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://elian.neftis.tv',
-	integrations: [mdx(), sitemap(), icon()]
+	integrations: [mdx(), sitemap(), icon()],
+	redirects: {
+		'/home/all-posts': '/all-posts',
+	},
 });

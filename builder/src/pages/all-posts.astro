@@ -1,8 +1,9 @@
 ---
 import ContentListLayout from "@layouts/ContentListLayout.astro";
 import { fetchAllPopulated } from "@lib/article.ts";
-import AboutHeroImage from "@assets/blog-placeholder-about.jpg";
+import HeroAllPostsImage from "@assets/hero-all-posts.jpg";
 
+// Strictly fetch articles from Strapi
 const posts = await fetchAllPopulated();
 ---
 
@@ -10,5 +11,5 @@ const posts = await fetchAllPopulated();
 	title="Notas y pensamientos al azar"
 	description="Cultura Geek & Pop - Reseñas, análisis, videos. Todo lo necesario para entrar de lleno en la cultura de las series, las películas, los comics, los videojuegos y las mejores sagas del mundo mundial."
 	posts={posts}
-	heroImage={AboutHeroImage.src}
+	heroImage={HeroAllPostsImage.src}
 />
