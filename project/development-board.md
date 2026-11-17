@@ -25,6 +25,7 @@ _No tasks currently in progress._
 - [x] **Footer Component (`Footer.astro`)**: 4-column footer with brand summary, internal links, Strapi categories grid, author contact info, social icons, and copyright.
 - [x] **Homepage Assembly & Strict Data Binding (`index.astro`)**: Complete page layout assembled and strictly bound to live Strapi data. All synthetic mock fallbacks removed to ensure no false positives occur when Strapi is offline. Verified with successful static build against local Strapi instance.
 - [x] **All Posts Archive Page (`/all-posts` & `/home/all-posts`)**: Migrated Divi archive page featuring custom dark-gradient fullwidth hero banner with `dibujo_1.jpg` (`hero-all-posts.jpg`), `#DA1D54` bold title shadow, 3-column responsive post card grid, and `/home/all-posts` 301 alias redirect.
+- [x] **Web Shows Catalog Page (`/programas-web`)**: Divi blurb grid recreation with 5 show cards, film-strip accents, hero banner, and responsive 3-column layout.
 
 ## Blocked
 _No blocked tasks._

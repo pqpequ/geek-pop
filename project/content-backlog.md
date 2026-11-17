@@ -17,3 +17,15 @@
 | `https://elian.neftis.tv/cine/coyote-vs-acme-animacion-dave-green/` | Post (Review) | `article` | `coyote-vs-acme-thumbnail.jpg` | `TODO` | `PENDING-CONFIRMATION` |
 | `https://elian.neftis.tv/cine/el-final-de-la-calle-oak-hathaway-mcgregor/` | Post (Review) | `article` | `el-final-de-la-calle-oak-thumbnail.jpg` | `TODO` | `PENDING-CONFIRMATION` |
 | `https://elian.neftis.tv/este-soy-yo/` | Page (Author Bio) | `about` (singleton) | `perfil.jpg` | `TODO` | `PENDING-CONFIRMATION` |
+
+---
+
+## Cataloged Web Shows & Series Categories (`/programas-web`)
+
+| Source WP Page / URL | Show / Program Title | Target Content-Type | Media / Assets Required | Status | Confirmation Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `https://elian.neftis.tv/programa/bruncheando-cine/` | Bruncheando Cine | `category` / `article` series | Show artwork / episode media | `TODO` | `PENDING-CONFIRMATION` |
+| `https://elian.neftis.tv/programa/d-i-a-directores-independientes-argentinos/` | D.I.A. (Directores Independientes Argentinos) | `category` / `article` series | Show artwork / episode media | `TODO` | `PENDING-CONFIRMATION` |
+| `https://elian.neftis.tv/programa/modelo-82/` | Modelo 82 | `category` / `article` series | Show artwork / episode media | `TODO` | `PENDING-CONFIRMATION` |
+| `https://elian.neftis.tv/programa/venus-en-filmico/` | Venus en Fílmico | `category` / `article` series | Show artwork / episode media | `TODO` | `PENDING-CONFIRMATION` |
+| `https://elian.neftis.tv/programa/mi-coleccion-nerd/` | Mi Colección Nerd | `category` / `article` series | Show artwork / episode media | `TODO` | `PENDING-CONFIRMATION` |

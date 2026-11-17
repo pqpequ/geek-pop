@@ -9,7 +9,7 @@ Matrix linking original WordPress pages and posts to destination Astro routes an
 | `https://elian.neftis.tv/` | Home Page | `/` (`src/pages/index.astro`) | Dynamic / Aggregator | `DONE` | Featured Slider + 3/4 Feed + 1/4 Sidebar + 6 Quick Access Cards |
 | `https://elian.neftis.tv/all-posts/` | Archive / Blog | `/all-posts` | `article` | `DONE` | Full listing archive with Divi hero banner + 3-col grid |
 | `https://elian.neftis.tv/home/all-posts` | Archive / Blog | `/all-posts` | `article` | `DONE` | Alias / 301 redirect to `/all-posts` |
-| `https://elian.neftis.tv/programas-web/` | Landing / Category | `/programas-web` | `article` / `category` | `TODO` | Web shows & video series catalog |
+| `https://elian.neftis.tv/programas-web/` | Landing / Category | `/programas-web` | `article` / `category` | `DONE` | Divi Hero banner (hero-programas-web.jpg) + 5 web show cards with teal radial gradient, film-strip motif & responsive 3-column grid |
 | `https://elian.neftis.tv/all-largometrajes/` | Landing / Category | `/all-largometrajes` | `article` / `category` | `TODO` | Feature films catalog |
 | `https://elian.neftis.tv/categorias/medios-digitales` | Category | `/category/medios-digitales` | `category` | `TODO` | Digital media category archive |
 | `https://elian.neftis.tv/all-libros/` | Landing / Category | `/all-libros` | `article` / `category` | `TODO` | Books & literary works catalog |
