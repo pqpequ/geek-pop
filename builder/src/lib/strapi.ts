@@ -10,9 +10,14 @@ interface StrapiCover {
 	height: number;
 }
 
-export function strapi_image_url(image: StrapiCover) {
-	if (image && image.url)
-		return STRAPI_DOMAIN + image.url
+export function strapi_image_url(image: any) {
+	if (!image) return undefined;
+	const url = typeof image === "string" ? image : image.url;
+	if (!url) return undefined;
+	if (url.startsWith("http://") || url.startsWith("https://")) {
+		return url;
+	}
+	return STRAPI_DOMAIN + url;
 }
 
 export function parse_markdown(md: string) {

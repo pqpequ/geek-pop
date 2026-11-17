@@ -26,7 +26,7 @@ _No tasks currently in progress._
 - [x] **Homepage Assembly & Strict Data Binding (`index.astro`)**: Complete page layout assembled and strictly bound to live Strapi data. All synthetic mock fallbacks removed to ensure no false positives occur when Strapi is offline. Verified with successful static build against local Strapi instance.
 - [x] **All Posts Archive Page (`/all-posts` & `/home/all-posts`)**: Migrated Divi archive page featuring custom dark-gradient fullwidth hero banner with `dibujo_1.jpg` (`hero-all-posts.jpg`), `#DA1D54` bold title shadow, 3-column responsive post card grid, and `/home/all-posts` 301 alias redirect.
 - [x] **Web Shows Catalog Page (`/programas-web`)**: Divi blurb grid recreation with 5 show cards, film-strip accents, hero banner, and responsive 3-column layout.
-- [x] **Feature Films Catalog Page (`/all-largometrajes`)**: Divi layout recreation with 8 feature film cards, film-strip motif, hero banner, live Strapi cine articles, and responsive 3-column layout.
+- [x] **Feature Films Catalog Page (`/all-largometrajes`)**: Divi blog grid layout recreation with ContentListLayout, hero banner (dibujo_3.jpg), PostCard components, and 2 canonical film entries.
 
 ## Blocked
 _No blocked tasks._

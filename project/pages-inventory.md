@@ -10,7 +10,7 @@ Matrix linking original WordPress pages and posts to destination Astro routes an
 | `https://elian.neftis.tv/all-posts/` | Archive / Blog | `/all-posts` | `article` | `DONE` | Full listing archive with Divi hero banner + 3-col grid |
 | `https://elian.neftis.tv/home/all-posts` | Archive / Blog | `/all-posts` | `article` | `DONE` | Alias / 301 redirect to `/all-posts` |
 | `https://elian.neftis.tv/programas-web/` | Landing / Category | `/programas-web` | `article` / `category` | `DONE` | Divi Hero banner (hero-programas-web.jpg) + 5 web show cards with teal radial gradient, film-strip motif & responsive 3-column grid |
-| `https://elian.neftis.tv/all-largometrajes/` | Landing / Category | `/all-largometrajes` | `article` (cine/largometrajes) | `DONE` | Divi Hero banner (hero-all-largometrajes.jpg) + 8 film catalog cards with teal radial gradient, film-strip motif, and live Strapi cine articles feed |
+| `https://elian.neftis.tv/all-largometrajes/` | Landing / Category | `/all-largometrajes` | `article` (cine/largometrajes) | `DONE` | Divi Hero banner (dibujo_3.jpg / hero-all-largometrajes.jpg) + 3-column Divi blog grid (ContentListLayout) with 2 canonical entries: Rojo Sangre and Sangre Negra |
 | `https://elian.neftis.tv/categorias/medios-digitales` | Category | `/category/medios-digitales` | `category` | `TODO` | Digital media category archive |
 | `https://elian.neftis.tv/all-libros/` | Landing / Category | `/all-libros` | `article` / `category` | `TODO` | Books & literary works catalog |
 | `https://elian.neftis.tv/contacto/` | Page | `/contacto` | `page` / singleton | `TODO` | Contact form & info (Skip form logic initially) |

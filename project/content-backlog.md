@@ -32,15 +32,9 @@
 
 ---
 
-## Cataloged Feature Films (`/all-largometrajes`)
+## Cataloged Feature Films (`/all-largometrajes`) — Canonical WP Entries
 
-| Source WP Page / URL | Film Title | Target Content-Type | Media / Assets Required | Status | Confirmation Status |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| `https://elian.neftis.tv/largometrajes/rojo-sangre-10-anos-a-puro-genero/` | Rojo Sangre: 10 años a puro género | `article` (`cine`/`largometrajes`) | Film poster / stills / trailer embed | `TODO` | `PENDING-CONFIRMATION` |
-| `https://elian.neftis.tv/largometrajes/cazador-la-pelicula/` | Cazador la película | `article` (`cine`/`largometrajes`) | Film poster / stills / trailer embed | `TODO` | `PENDING-CONFIRMATION` |
-| `https://elian.neftis.tv/largometrajes/malvineitor/` | Malvineitor | `article` (`cine`/`largometrajes`) | Film poster / stills / trailer embed | `TODO` | `PENDING-CONFIRMATION` |
-| `https://elian.neftis.tv/largometrajes/cult-of-terror/` | Cult of Terror | `article` (`cine`/`largometrajes`) | Film poster / stills / trailer embed | `TODO` | `PENDING-CONFIRMATION` |
-| `https://elian.neftis.tv/largometrajes/born-to-die/` | Born to Die | `article` (`cine`/`largometrajes`) | Film poster / stills / trailer embed | `TODO` | `PENDING-CONFIRMATION` |
-| `https://elian.neftis.tv/largometrajes/grasa/` | Grasa | `article` (`cine`/`largometrajes`) | Film poster / stills / trailer embed | `TODO` | `PENDING-CONFIRMATION` |
-| `https://elian.neftis.tv/largometrajes/2-locos-en-la-mansion-del-terror/` | 2 Locos en la Mansión del Terror | `article` (`cine`/`largometrajes`) | Film poster / stills / trailer embed | `TODO` | `PENDING-CONFIRMATION` |
-| `https://elian.neftis.tv/largometrajes/la-rosa-y-el-ciclon/` | La Rosa y el Ciclón | `article` (`cine`/`largometrajes`) | Film poster / stills / trailer embed | `TODO` | `PENDING-CONFIRMATION` |
+| Source WP Post / ID | Film Title / Slug | Target Content-Type | Taxonomies & Author | Media / Assets Required | Status | Confirmation Status |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `https://elian.neftis.tv/largometrajes/rojo-sangre-10-anos-a-puro-genero/` (ID: 3406) | Rojo Sangre: 10 años a puro género (`rojo-sangre-10-anos-a-puro-genero`) | `article` (CPT: `largometrajes`) | `genero-documental`, `cine` · Author: Elian Aguilar | `rojo-sangre.png` | `TODO` | `PENDING-CONFIRMATION` |
+| `https://elian.neftis.tv/largometrajes/sangre-negra-aldo-knodell-debe-morir/` (ID: 3405) | Sangre Negra: Aldo Knodell debe morir (`sangre-negra-aldo-knodell-debe-morir`) | `article` (CPT: `largometrajes`) | `genero-ficcion`, `cine` · Author: Elian Aguilar | `4472971_Sangre-Negra-Aldo-Knodell-Debe-Morir-2013.jpg` | `TODO` | `PENDING-CONFIRMATION` |
