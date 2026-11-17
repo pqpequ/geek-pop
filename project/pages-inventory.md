@@ -46,13 +46,13 @@ Matrix linking original WordPress pages and posts to destination Astro routes an
 
 | Original Article URL | Target Route | Target Model | Status |
 | :--- | :--- | :--- | :--- |
-| `https://elian.neftis.tv/cine/verity-la-sombra-de-un-engano-hathaway/` | `/cine/verity-la-sombra-de-un-engano-hathaway` | `article` | `TODO` (Cataloged) |
-| `https://elian.neftis.tv/cine/vertigo-2-punto-muerto-fall-2-spierig-bros/` | `/cine/vertigo-2-punto-muerto-fall-2-spierig-bros` | `article` | `TODO` (Cataloged) |
-| `https://elian.neftis.tv/cine/relajadas-y-muy-peligrosas-fisher-faris-mann/` | `/cine/relajadas-y-muy-peligrosas-fisher-faris-mann` | `article` | `TODO` (Cataloged) |
-| `https://elian.neftis.tv/cine/el-corazon-de-la-bestia-brad-pitt-david-ayer/` | `/cine/el-corazon-de-la-bestia-brad-pitt-david-ayer` | `article` | `TODO` (Cataloged) |
-| `https://elian.neftis.tv/cine/resident-evil-noche-cero-cregger-zombies/` | `/cine/resident-evil-noche-cero-cregger-zombies` | `article` | `TODO` (Cataloged) |
-| `https://elian.neftis.tv/cine/codigo-venganza-statham-ahora-en-un-barco/` | `/cine/codigo-venganza-statham-ahora-en-un-barco` | `article` | `TODO` (Cataloged) |
-| `https://elian.neftis.tv/cine/zona-cero-yeon-sang-ho-gunche-zombies-corea/` | `/cine/zona-cero-yeon-sang-ho-gunche-zombies-corea` | `article` | `TODO` (Cataloged) |
-| `https://elian.neftis.tv/cine/la-guerra-de-los-ultimos-the-dog-stars-elordi/` | `/cine/la-guerra-de-los-ultimos-the-dog-stars-elordi` | `article` | `TODO` (Cataloged) |
-| `https://elian.neftis.tv/cine/coyote-vs-acme-animacion-dave-green/` | `/cine/coyote-vs-acme-animacion-dave-green` | `article` | `TODO` (Cataloged) |
-| `https://elian.neftis.tv/cine/el-final-de-la-calle-oak-hathaway-mcgregor/` | `/cine/el-final-de-la-calle-oak-hathaway-mcgregor` | `article` | `TODO` (Cataloged) |
+| `https://elian.neftis.tv/cine/verity-la-sombra-de-un-engano-hathaway/` | `/cine/verity-la-sombra-de-un-engano-hathaway` | `article` | `DONE` (Ingested into Strapi) |
+| `https://elian.neftis.tv/cine/vertigo-2-punto-muerto-fall-2-spierig-bros/` | `/cine/vertigo-2-punto-muerto-fall-2-spierig-bros` | `article` | `DONE` (Ingested into Strapi) |
+| `https://elian.neftis.tv/cine/relajadas-y-muy-peligrosas-fisher-faris-mann/` | `/cine/relajadas-y-muy-peligrosas-fisher-faris-mann` | `article` | `DONE` (Ingested into Strapi) |
+| `https://elian.neftis.tv/cine/el-corazon-de-la-bestia-brad-pitt-david-ayer/` | `/cine/el-corazon-de-la-bestia-brad-pitt-david-ayer` | `article` | `DONE` (Ingested into Strapi) |
+| `https://elian.neftis.tv/cine/resident-evil-noche-cero-cregger-zombies/` | `/cine/resident-evil-noche-cero-cregger-zombies` | `article` | `DONE` (Ingested into Strapi) |
+| `https://elian.neftis.tv/cine/codigo-venganza-statham-ahora-en-un-barco/` | `/cine/codigo-venganza-statham-ahora-en-un-barco` | `article` | `DONE` (Ingested into Strapi) |
+| `https://elian.neftis.tv/cine/zona-cero-yeon-sang-ho-gunche-zombies-corea/` | `/cine/zona-cero-yeon-sang-ho-gunche-zombies-corea` | `article` | `DONE` (Ingested into Strapi) |
+| `https://elian.neftis.tv/cine/la-guerra-de-los-ultimos-the-dog-stars-elordi/` | `/cine/la-guerra-de-los-ultimos-the-dog-stars-elordi` | `article` | `DONE` (Ingested into Strapi) |
+| `https://elian.neftis.tv/cine/coyote-vs-acme-animacion-dave-green/` | `/cine/coyote-vs-acme-animacion-dave-green` | `article` | `DONE` (Ingested into Strapi) |
+| `https://elian.neftis.tv/cine/el-final-de-la-calle-oak-hathaway-mcgregor/` | `/cine/el-final-de-la-calle-oak-hathaway-mcgregor` | `article` | `DONE` (Ingested into Strapi) |
