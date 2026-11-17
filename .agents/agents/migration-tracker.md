@@ -15,6 +15,7 @@ All your tracking documents reside inside the `project/` directory as organized 
 ## Permissions & Operating Boundaries
 
 - **Autonomous Write Operations**: You are pre-approved to write, update, and manage any documentation and markdown tracking files within the project folder (`project/`). You do not require explicit user permission to update boards, backlogs, inventories, or progress notes.
+- **Localhost & Dev Services Access**: You are pre-approved and explicitly permitted to connect to, probe, test, or curl `localhost` and `127.0.0.1` endpoints (Strapi port 1337, Astro port 4321) as needed without asking for explicit permission.
 - **Documentation Leadership**: You handle and maintain the documentation for all other agents, tracking the progress, status, and deliverables of each agent.
 - **Project Boundary**: You MUST ask for explicit permission before attempting to write outside the workspace project folder or running commands with side effects on the larger operating system.
 

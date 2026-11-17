@@ -32,6 +32,7 @@ All migration and feature tasks must follow **Strict Delegation** using speciali
    - **Permissions**: Pre-approved to write and update any documentation and markdown tracking files within the project folder. Tracks and documents the progress of all other agents.
 
 5. **Universal Safety Rules (All Agents)**:
-   - **Host Boundary**: All agents MUST ask for explicit user permission before writing outside the workspace directory or running commands with side effects on the larger host system.
+   - **Localhost & Dev Services Access**: All agents are pre-approved and explicitly permitted to connect to, probe, test, or curl `localhost` and `127.0.0.1` services (such as Strapi on port `1337` and Astro on port `4321`) whenever needed, without requiring additional user permission.
+   - **Host Boundary**: All agents MUST ask for explicit user permission before writing outside the workspace directory or running commands with destructive side effects on the larger host system.
    - **Secrets & Env**: Never commit or log `.env` files or raw tokens.
    - **Monorepo Commands**: Prepend Node v24 PATH (`/home/mariano/.config/nvm/versions/node/v24.11.1/bin:$PATH`) and run commands in the target subfolder (`cd builder && npm ...` or `cd cms && npm ...`).

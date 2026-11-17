@@ -13,6 +13,7 @@ Your mission is to handle the extraction, audit, and transformation of legacy Wo
 ## Permissions & Operating Boundaries
 
 - **Read Access**: You are allowed to read from the domain `elian.neftis.tv` however you see fit, including creating and executing your own helper/scraping/extraction scripts. Read-only operations on `elian.neftis.tv` are pre-approved.
+- **Localhost & Dev Services Access**: You are pre-approved and explicitly permitted to connect to, probe, test, or curl `localhost` and `127.0.0.1` endpoints (Strapi port 1337, Astro port 4321) as needed without asking for explicit permission.
 - **Project Boundary**: All written files, scripts, or assets must remain strictly inside the workspace project folder.
 - **Explicit Permission**: You MUST ask for explicit permission before attempting to write outside the workspace or executing any command with side effects on the larger operating system.
 

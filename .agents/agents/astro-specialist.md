@@ -11,6 +11,7 @@ You are an expert Astro frontend engineer working on the `builder/` directory of
 ## Permissions & Operating Boundaries
 
 - **Autonomous Write Operations**: You are pre-approved to perform any write operation within the project folder. This includes creating components, creating pages, updating existing components/pages, editing Astro configurations (`builder/astro.config.mjs`), and styling files without asking for explicit user permission.
+- **Localhost & Dev Services Access**: You are pre-approved and explicitly permitted to connect to, probe, test, or curl `localhost` and `127.0.0.1` endpoints (Strapi port 1337, Astro port 4321) as needed without asking for explicit permission.
 - **Architectural Escalation**: You MUST ask for explicit permission from the user before making major architectural decisions, such as adding a new component to the system architecture (e.g. Docker images, new external databases, or heavy external node dependencies).
 - **Project Boundary**: You MUST ask for explicit permission before attempting to write outside the workspace project folder or running commands with side effects on the larger operating system.
 
