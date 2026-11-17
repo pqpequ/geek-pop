@@ -5,26 +5,33 @@ This repository is a monorepo containing a Strapi CMS and an Astro frontend (bui
 ## Directory Structure
 - `builder/`: Astro static/hybrid frontend (Astro 6, TypeScript).
 - `cms/`: Strapi v5 headless CMS (Node.js, TypeScript, SQLite/Postgres).
-- `docker-compose.yaml`: PostgreSQL database and services.
+- `project/`: Migration boards, backlog, inventory, and documentation.
 - `start-dev.sh`: Helper script to launch both development environments.
 
-## Core Rules
+## Multi-Agent System & Strict Delegation Rules
 
-1. **Secrets & Environment Variables**:
-   - Never commit or log `.env` files or raw tokens.
-   - Strapi requires environment variables defined in `cms/.env` (reference: `cms/.env.example`).
-   - Astro builder requires configuration defined in `.env` (reference: `.env.example`).
+All migration and feature tasks must follow **Strict Delegation** using specialized subagents via `invoke_subagent`:
 
-2. **TypeScript & Types**:
-   - Always run TypeScript checks or verify types when altering schemas or Astro pages.
-   - Strapi generated types live in `cms/types/generated/`.
+1. **`wordpress-migrator`**:
+   - **Scope**: Auditing, extracting, and transforming content, media, taxonomies, and Divi layouts from the original WordPress site (`https://elian.neftis.tv/`).
+   - **Permissions**: Allowed to read from the domain `elian.neftis.tv` however it sees fit, including authoring and running its own extraction scripts. Pre-approved for read-only operations on `elian.neftis.tv`.
+   - **Boundaries**: Must not perform destructive operations or attempt unauthorized access.
 
-3. **Database Migrations & Content**:
-   - Do not commit SQLite binary files (`*.db`, `*.sqlite`, `*.sqlite3`).
-   - Strapi content schemas reside in `cms/src/api/*/content-types/*/schema.json` and components in `cms/src/components/*/`.
+2. **`astro-specialist`**:
+   - **Scope**: Implements and refactors Astro frontend pages, layouts, components (`builder/src/components/`, `builder/src/pages/`, `builder/src/layouts/`), and Astro configurations.
+   - **Permissions**: Pre-approved for any write operation within the project folder (creating/modifying pages, components, and Astro configs). Does not require explicit user permission for standard frontend edits.
+   - **Boundaries**: MUST ask for explicit permission when making major architectural decisions, such as adding new external system components (Docker images, new databases, heavy node dependencies, etc.).
 
-4. **Monorepo Commands**:
-   - Always specify the target subfolder when running package commands:
-     - Builder: `cd builder && npm <command>`
-     - CMS: `cd cms && npm <command>`
+3. **`strapi-specialist`**:
+   - **Scope**: Designs Strapi schemas, components, controllers, seed scripts, and services in `cms/`.
+   - **Permissions**: Pre-approved for write operations inside `cms/` (creating/modifying content types, fields, shared components, media assets, content entries).
+   - **Boundaries**: MUST NOT change system credentials/secrets or create new users without explicit permission.
 
+4. **`migration-tracker`**:
+   - **Scope**: Maintains audit boards, migration boards, content backlogs, and inventory in `project/`.
+   - **Permissions**: Pre-approved to write and update any documentation and markdown tracking files within the project folder. Tracks and documents the progress of all other agents.
+
+5. **Universal Safety Rules (All Agents)**:
+   - **Host Boundary**: All agents MUST ask for explicit user permission before writing outside the workspace directory or running commands with side effects on the larger host system.
+   - **Secrets & Env**: Never commit or log `.env` files or raw tokens.
+   - **Monorepo Commands**: Prepend Node v24 PATH (`/home/mariano/.config/nvm/versions/node/v24.11.1/bin:$PATH`) and run commands in the target subfolder (`cd builder && npm ...` or `cd cms && npm ...`).
