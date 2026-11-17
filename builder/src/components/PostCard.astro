@@ -22,9 +22,26 @@ interface Props {
 	createdAt?: string;
 	categories?: Category[];
 	author?: Author;
+	showDate?: boolean;
+	showCategories?: boolean;
+	fullHeightImage?: boolean;
 }
 
-const { title, description, slug, link, cover, coverDirectUrl, publishedAt, createdAt, categories, author } = Astro.props;
+const {
+	title,
+	description,
+	slug,
+	link,
+	cover,
+	coverDirectUrl,
+	publishedAt,
+	createdAt,
+	categories,
+	author,
+	showDate = true,
+	showCategories = true,
+	fullHeightImage = false,
+} = Astro.props;
 const postLink = link || `/blog/${slug}`;
 
 const coverUrl = coverDirectUrl || (cover ? strapi_image_url(cover) : null);
@@ -47,11 +64,16 @@ if (publishedDate) {
 
 <article class="post-card">
 	{coverUrl && (
-		<div class="image-wrapper">
+		<div class={`image-wrapper ${fullHeightImage ? 'full-height' : ''}`}>
 			<a href={postLink}>
-				<img src={coverUrl} alt={title} class="card-image" loading="lazy" />
+				<img
+					src={coverUrl}
+					alt={title}
+					class={`card-image ${fullHeightImage ? 'full-height' : ''}`}
+					loading="lazy"
+				/>
 			</a>
-			{formattedDateBadge && (
+			{showDate && formattedDateBadge && (
 				<div class="date-badge">
 					{formattedDateBadge}
 				</div>
@@ -59,7 +81,7 @@ if (publishedDate) {
 		</div>
 	)}
 	<div class="card-content">
-		{categories && categories.length > 0 && (
+		{showCategories && categories && categories.length > 0 && (
 			<div class="card-categories">
 				{categories.map((cat) => (
 					<a href={`/category/${cat.slug}`} class="category-badge">
@@ -113,6 +135,11 @@ if (publishedDate) {
 		overflow: hidden;
 		background-color: #f0f0f0;
 	}
+	.image-wrapper.full-height {
+		padding-top: 0;
+		height: auto;
+		display: block;
+	}
 	.card-image {
 		position: absolute;
 		top: 0;
@@ -121,6 +148,13 @@ if (publishedDate) {
 		height: 100%;
 		object-fit: cover;
 		transition: transform 0.5s ease;
+	}
+	.card-image.full-height {
+		position: static;
+		width: 100%;
+		height: auto;
+		display: block;
+		object-fit: contain;
 	}
 	.post-card:hover .card-image {
 		transform: scale(1.05);

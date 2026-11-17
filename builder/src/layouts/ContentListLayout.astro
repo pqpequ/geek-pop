@@ -10,9 +10,20 @@ interface Props {
 	description?: string;
 	posts: any[];
 	heroImage?: string;
+	showDate?: boolean;
+	showCategories?: boolean;
+	fullHeightImage?: boolean;
 }
 
-const { title, description, posts, heroImage } = Astro.props;
+const {
+	title,
+	description,
+	posts,
+	heroImage,
+	showDate = true,
+	showCategories = true,
+	fullHeightImage = false,
+} = Astro.props;
 ---
 
 <html lang="es">
@@ -92,6 +103,9 @@ const { title, description, posts, heroImage } = Astro.props;
 							createdAt={post.createdAt}
 							categories={post.categories}
 							author={post.author}
+							showDate={post.showDate !== undefined ? post.showDate : showDate}
+							showCategories={post.showCategories !== undefined ? post.showCategories : showCategories}
+							fullHeightImage={post.fullHeightImage !== undefined ? post.fullHeightImage : fullHeightImage}
 						/>
 					))}
 				</div>
