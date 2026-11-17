@@ -29,3 +29,18 @@
 | `https://elian.neftis.tv/programa/modelo-82/` | Modelo 82 | `category` / `article` series | Show artwork / episode media | `TODO` | `PENDING-CONFIRMATION` |
 | `https://elian.neftis.tv/programa/venus-en-filmico/` | Venus en Fílmico | `category` / `article` series | Show artwork / episode media | `TODO` | `PENDING-CONFIRMATION` |
 | `https://elian.neftis.tv/programa/mi-coleccion-nerd/` | Mi Colección Nerd | `category` / `article` series | Show artwork / episode media | `TODO` | `PENDING-CONFIRMATION` |
+
+---
+
+## Cataloged Feature Films (`/all-largometrajes`)
+
+| Source WP Page / URL | Film Title | Target Content-Type | Media / Assets Required | Status | Confirmation Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `https://elian.neftis.tv/largometrajes/rojo-sangre-10-anos-a-puro-genero/` | Rojo Sangre: 10 años a puro género | `article` (`cine`/`largometrajes`) | Film poster / stills / trailer embed | `TODO` | `PENDING-CONFIRMATION` |
+| `https://elian.neftis.tv/largometrajes/cazador-la-pelicula/` | Cazador la película | `article` (`cine`/`largometrajes`) | Film poster / stills / trailer embed | `TODO` | `PENDING-CONFIRMATION` |
+| `https://elian.neftis.tv/largometrajes/malvineitor/` | Malvineitor | `article` (`cine`/`largometrajes`) | Film poster / stills / trailer embed | `TODO` | `PENDING-CONFIRMATION` |
+| `https://elian.neftis.tv/largometrajes/cult-of-terror/` | Cult of Terror | `article` (`cine`/`largometrajes`) | Film poster / stills / trailer embed | `TODO` | `PENDING-CONFIRMATION` |
+| `https://elian.neftis.tv/largometrajes/born-to-die/` | Born to Die | `article` (`cine`/`largometrajes`) | Film poster / stills / trailer embed | `TODO` | `PENDING-CONFIRMATION` |
+| `https://elian.neftis.tv/largometrajes/grasa/` | Grasa | `article` (`cine`/`largometrajes`) | Film poster / stills / trailer embed | `TODO` | `PENDING-CONFIRMATION` |
+| `https://elian.neftis.tv/largometrajes/2-locos-en-la-mansion-del-terror/` | 2 Locos en la Mansión del Terror | `article` (`cine`/`largometrajes`) | Film poster / stills / trailer embed | `TODO` | `PENDING-CONFIRMATION` |
+| `https://elian.neftis.tv/largometrajes/la-rosa-y-el-ciclon/` | La Rosa y el Ciclón | `article` (`cine`/`largometrajes`) | Film poster / stills / trailer embed | `TODO` | `PENDING-CONFIRMATION` |

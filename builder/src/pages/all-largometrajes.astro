@@ -1,0 +1,370 @@
+---
+import BaseHead from "@components/BaseHead.astro";
+import Header from "@components/Header.astro";
+import Hero from "@components/Hero.astro";
+import Footer from "@components/Footer.astro";
+import PostCard from "@components/PostCard.astro";
+import { Icon } from "astro-icon/components";
+import { fetchAllPopulated } from "@lib/article.ts";
+import HeroLargometrajesImage from "@assets/hero-all-largometrajes.jpg";
+
+const title = "Largometrajes";
+const description = "Producciones cinematográficas, cine fantástico y documentales de género de Cultura Geek & Pop.";
+
+// Fetch populated articles strictly from live Strapi
+const allArticles = await fetchAllPopulated();
+
+// Filter by category 'cine', 'largometrajes', or related genre
+const cineArticles = allArticles.filter((article) => {
+	const inCategory = article.categories?.some((cat) => {
+		const name = (cat.name || "").toLowerCase();
+		const slug = (cat.slug || "").toLowerCase();
+		return name.includes("cine") || name.includes("largometraje") || slug.includes("cine") || slug.includes("largometraje");
+	});
+	return inCategory;
+});
+
+// Display cine articles if tagged, otherwise fallback to any cine-relevant articles if present
+const displayArticles = cineArticles.length > 0 
+	? cineArticles 
+	: allArticles.filter((a) => {
+		const text = `${a.title || ""} ${a.description || ""} ${a.slug || ""}`.toLowerCase();
+		return text.includes("cine") || text.includes("pelicula") || text.includes("film");
+	});
+
+// 8 Cataloged Feature Films from original production portfolio
+interface FeatureFilm {
+	title: string;
+	year: number;
+	genre: string;
+	description: string;
+	icon: string;
+	slug: string;
+}
+
+const films: FeatureFilm[] = [
+	{
+		title: "Rojo Sangre: 10 años a puro género",
+		year: 2009,
+		genre: "Documental / Cine Fantástico",
+		description: "El documental definitivo sobre la historia y la pasión detrás del festival Buenos Aires Rojo Sangre, el punto de encuentro por excelencia del cine independiente, fantástico y bizarro en Argentina.",
+		icon: "mdi:movie-open",
+		slug: "rojo-sangre-10-anos-a-puro-genero",
+	},
+	{
+		title: "Cazador, la película",
+		year: 2019,
+		genre: "Acción / Comedia / Fantasía",
+		description: "Adaptación a la pantalla grande del antihéroe más salvaje e icónico del cómic argentino creado por Jorge Lucas. Una aventura desenfrenada llena de humor irreverente, acción visceral y caos.",
+		icon: "mdi:skull-crossbones",
+		slug: "cazador-la-pelicula",
+	},
+	{
+		title: "Malvineitor",
+		year: 2017,
+		genre: "Ciencia Ficción / Acción / Sátira",
+		description: "Una inesperada invasión alienígena en territorio antártico desata una comedia satírica de acción retro, efectos prácticos y homenaje desenfadado al cine fantástico independiente.",
+		icon: "mdi:alien",
+		slug: "malvineitor",
+	},
+	{
+		title: "Cult of Terror",
+		year: 2017,
+		genre: "Documental / Terror de Culto",
+		description: "Un recorrido apasionante por el cine de terror de culto, explorando festivales internacionales, coleccionismo y la devoción incansable de directores y fanáticos del cine fantástico.",
+		icon: "mdi:ghost",
+		slug: "cult-of-terror",
+	},
+	{
+		title: "Born to Die",
+		year: 2014,
+		genre: "Acción / Crimen / Thriller",
+		description: "Largometraje de pura adrenalina independiente, persecuciones, combates y tributo visceral a las películas policiales de acción y tiroteos de los años 80 y 90.",
+		icon: "mdi:crosshairs-gps",
+		slug: "born-to-die",
+	},
+	{
+		title: "Grasa",
+		year: 2015,
+		genre: "Terror / Gore / Comedia",
+		description: "Comedia gore y cine bizarro que rinde culto a la desmesura visual, el humor absurdo y el espíritu contracultural y artesanal del cine de explotación nacional.",
+		icon: "mdi:emoticon-devil-outline",
+		slug: "grasa",
+	},
+	{
+		title: "2 Locos en la Mansión del Terror",
+		year: 2018,
+		genre: "Comedia / Terror / Aventura",
+		description: "Una mansión embrujada, dos protagonistas atrapados entre monstruos y enredos, y un sincero homenaje a las duplas clásicas de la comedia fantástica de medianoche.",
+		icon: "mdi:castle",
+		slug: "2-locos-en-la-mansion-del-terror",
+	},
+	{
+		title: "La Rosa y el Ciclón",
+		year: 2016,
+		genre: "Drama / Cine Independiente",
+		description: "Una historia singular dentro de la producción independiente que navega el pulso humano, la perseverancia creativa y los desafíos de filmar historias a puro pulmón.",
+		icon: "mdi:weather-hurricane",
+		slug: "la-rosa-y-el-ciclon",
+	},
+];
+---
+
+<html lang="es">
+	<head>
+		<BaseHead title={`${title} - Cultura Geek & Pop`} description={description} />
+		<style>
+			body {
+				min-height: 100vh;
+				background: #fafafa;
+				margin: 0;
+				padding: 0;
+			}
+			main.largometrajes-main {
+				max-width: 1300px;
+				width: 100%;
+				box-sizing: border-box;
+				margin: 0 auto;
+				padding: 4rem 1.5rem 5rem 1.5rem;
+			}
+			.section-header {
+				text-align: center;
+				margin-bottom: 3rem;
+			}
+			.section-title {
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 2.25rem;
+				font-weight: 800;
+				color: #1a1a1a;
+				margin: 0 0 0.75rem 0;
+				letter-spacing: -0.5px;
+			}
+			.section-title span {
+				color: #DA1D54;
+			}
+			.section-subtitle {
+				font-family: var(--font-lato), sans-serif;
+				font-size: 1.1rem;
+				color: #666666;
+				max-width: 700px;
+				margin: 0 auto;
+				line-height: 1.6;
+			}
+			.section-divider {
+				width: 60px;
+				height: 4px;
+				background: #DA1D54;
+				margin: 1.25rem auto 0 auto;
+				border-radius: 2px;
+			}
+
+			.films-grid {
+				display: grid;
+				grid-template-columns: repeat(3, minmax(0, 1fr));
+				gap: 2.25rem;
+				max-width: 1300px;
+				width: 100%;
+				box-sizing: border-box;
+				margin: 0 auto;
+			}
+
+			.film-card {
+				background: radial-gradient(circle at 30% 20%, #3e6d6c 0%, #224241 100%);
+				border-radius: 12px;
+				padding: 3.5rem 1.75rem 5.5rem 1.75rem; /* extra bottom padding for film-strip */
+				text-align: center;
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				justify-content: flex-start;
+				overflow: hidden;
+				box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+				transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.3s ease;
+				min-height: 460px;
+				text-decoration: none;
+				border: 1px solid rgba(255, 255, 255, 0.08);
+				isolation: isolate;
+				position: relative;
+				box-sizing: border-box;
+			}
+			.film-card::before {
+				content: '';
+				position: absolute;
+				top: 0;
+				left: 0;
+				width: 100%;
+				height: 100%;
+				background: radial-gradient(circle at 70% 80%, rgba(218, 29, 84, 0.15) 0%, transparent 60%);
+				pointer-events: none;
+			}
+			.film-card:hover {
+				transform: translateY(-8px);
+				box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+			}
+
+			.film-badges {
+				display: flex;
+				align-items: center;
+				gap: 0.5rem;
+				margin-bottom: 1.5rem;
+				position: relative;
+				z-index: 1;
+				flex-wrap: wrap;
+				justify-content: center;
+			}
+			.year-badge {
+				background: #DA1D54;
+				color: white;
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 0.8rem;
+				font-weight: 800;
+				padding: 4px 12px;
+				border-radius: 20px;
+				letter-spacing: 0.5px;
+			}
+			.genre-badge {
+				background: rgba(0, 0, 0, 0.35);
+				color: rgba(255, 255, 255, 0.9);
+				font-family: var(--font-lato), sans-serif;
+				font-size: 0.75rem;
+				font-weight: 600;
+				padding: 4px 10px;
+				border-radius: 20px;
+				border: 1px solid rgba(255, 255, 255, 0.12);
+			}
+
+			.film-icon-wrapper {
+				color: #DA1D54;
+				font-size: 4.5rem;
+				margin-bottom: 1.75rem;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+				position: relative;
+				z-index: 1;
+			}
+			.film-card:hover .film-icon-wrapper {
+				transform: scale(1.1) rotate(5deg);
+			}
+
+			.film-card-title {
+				color: white;
+				font-size: 1.6rem;
+				font-weight: 800;
+				margin: 0 0 1.25rem 0;
+				line-height: 1.25;
+				font-family: var(--font-raleway), sans-serif;
+				letter-spacing: -0.5px;
+				position: relative;
+				z-index: 1;
+			}
+
+			.film-card-description {
+				color: rgba(255, 255, 255, 0.85);
+				font-size: 0.95rem;
+				line-height: 1.6;
+				margin: 0;
+				font-weight: 400;
+				font-family: var(--font-lato), sans-serif;
+				position: relative;
+				z-index: 1;
+			}
+
+			.film-strip {
+				width: 100%;
+				height: 32px;
+				background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='32' viewBox='0 0 40 32'%3E%3Crect width='40' height='32' fill='%23142726'/%3E%3Crect x='3' y='3' width='6' height='4' rx='1' fill='%232a4d4b'/%3E%3Crect x='13' y='3' width='6' height='4' rx='1' fill='%232a4d4b'/%3E%3Crect x='23' y='3' width='6' height='4' rx='1' fill='%232a4d4b'/%3E%3Crect x='33' y='3' width='6' height='4' rx='1' fill='%232a4d4b'/%3E%3Crect x='3' y='25' width='6' height='4' rx='1' fill='%232a4d4b'/%3E%3Crect x='13' y='25' width='6' height='4' rx='1' fill='%232a4d4b'/%3E%3Crect x='23' y='25' width='6' height='4' rx='1' fill='%232a4d4b'/%3E%3Crect x='33' y='25' width='6' height='4' rx='1' fill='%232a4d4b'/%3E%3C/svg%3E");
+				background-repeat: repeat-x;
+				position: absolute;
+				bottom: 0;
+				left: 0;
+				border-radius: 0 0 11px 11px;
+			}
+
+			/* Articles Section */
+			.articles-section {
+				margin-top: 5rem;
+				padding-top: 3.5rem;
+				border-top: 2px solid #eaeaea;
+			}
+			.articles-grid {
+				display: grid;
+				grid-template-columns: repeat(3, minmax(0, 1fr));
+				gap: 2.25rem;
+				max-width: 1300px;
+				margin: 0 auto;
+			}
+
+			@media (max-width: 1024px) {
+				.films-grid,
+				.articles-grid {
+					grid-template-columns: repeat(2, minmax(0, 1fr));
+					gap: 1.75rem;
+				}
+			}
+			@media (max-width: 680px) {
+				.films-grid,
+				.articles-grid {
+					grid-template-columns: minmax(0, 1fr);
+					gap: 1.5rem;
+				}
+				main.largometrajes-main {
+					padding: 2.5rem 1rem 3.5rem 1rem;
+				}
+				.section-title {
+					font-size: 1.75rem;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<Hero image={HeroLargometrajesImage.src} title={title} description={description} />
+		<main class="largometrajes-main">
+			<section class="catalog-section">
+				<div class="films-grid">
+					{films.map((film) => (
+						<article class="film-card">
+							<div class="film-badges">
+								<span class="year-badge">{film.year}</span>
+								<span class="genre-badge">{film.genre}</span>
+							</div>
+							<div class="film-icon-wrapper">
+								<Icon name={film.icon} />
+							</div>
+							<h3 class="film-card-title">{film.title}</h3>
+							<p class="film-card-description">{film.description}</p>
+							<div class="film-strip"></div>
+						</article>
+					))}
+				</div>
+			</section>
+
+			{displayArticles && displayArticles.length > 0 && (
+				<section class="articles-section">
+					<div class="section-header">
+						<h2 class="section-title">Artículos y Reseñas de <span>Cine</span></h2>
+						<p class="section-subtitle">Últimas publicaciones y notas relacionadas con el séptimo arte.</p>
+						<div class="section-divider"></div>
+					</div>
+					<div class="articles-grid">
+						{displayArticles.map((post) => (
+							<PostCard
+								title={post.title}
+								description={post.description}
+								slug={post.slug}
+								cover={post.cover}
+								publishedAt={post.publishedAt}
+								createdAt={post.createdAt}
+								categories={post.categories}
+								author={post.author}
+							/>
+						))}
+					</div>
+				</section>
+			)}
+		</main>
+		<Footer />
+	</body>
+</html>
