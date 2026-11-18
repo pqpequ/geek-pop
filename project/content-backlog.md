@@ -18,7 +18,7 @@
 | `https://elian.neftis.tv/cine/la-guerra-de-los-ultimos-the-dog-stars-elordi/` | Post (Review) | `article` | `the-dog-stars-thumbnail.jpg` (Asset ID: 30) | `DONE` | `INGESTED & VERIFIED` (Authentic cover, responsive formats, Author: Elian Aguilar, Cats: Cine, Reseñas) |
 | `https://elian.neftis.tv/cine/coyote-vs-acme-animacion-dave-green/` | Post (Review) | `article` | `coyote-vs-acme-thumbnail.jpg` (Asset ID: 31) | `DONE` | `INGESTED & VERIFIED` (Authentic cover, responsive formats, Author: Elian Aguilar, Cats: Cine, Reseñas) |
 | `https://elian.neftis.tv/cine/el-final-de-la-calle-oak-hathaway-mcgregor/` | Post (Review) | `article` | `el-final-de-la-calle-oak-thumbnail.jpg` (Asset ID: 32) | `DONE` | `INGESTED & VERIFIED` (Authentic cover, responsive formats, Author: Elian Aguilar, Cats: Cine, Reseñas) |
-| `https://elian.neftis.tv/este-soy-yo/` | Page (Author Bio) | `about` (singleton) | `perfil.jpg` | `TODO` | `PENDING-CONFIRMATION` |
+| `https://elian.neftis.tv/este-soy-yo/` | Page (Author Bio) | Page / Static | `perfil.jpg` | `DONE` | `MIGRATED & VERIFIED` (Built as static page with full bio/trajectory in Astro) |
 
 ---
 

@@ -10,7 +10,7 @@ _No tasks currently in progress._
 - [ ] **Social Share Bar**: Sticky social sharing buttons on articles (Deferred)
 - [ ] **Comments System**: Interactive comment submission & moderation engine (Deferred)
 - [ ] **Dynamic Live Feeds**: Widget `[ff id="2"]` (Deferred until RSS/social API configured)
-- [ ] **Contact Form handler**: Interactive form processing for `/contacto` (Deferred)
+- [ ] **Contact Form Backend Integration**: Strapi `contact-submission` collection type, REST endpoint permissions, submission storage, and email notification handler for `/contacto` (Deferred to post-migration feature wave)
 - [ ] **Cafecito payment embed integration**: Interactive Cafecito widget (Deferred to banner link badge)
 
 ## Done
@@ -33,6 +33,7 @@ _No tasks currently in progress._
 - [x] **Books Catalog Page (`/all-libros`)**: Created `Libros` category and ingested 3 book articles (*Cine Superheroico*, *Buenos Aires Rojo Sangre: 20 años*, *Crianza Consciente*) via `cms/scripts/seed-libros.js`. Implemented `builder/src/pages/all-libros.astro` using `ContentListLayout.astro` and `hero-all-libros.jpg` with simplified vertical book cards (`showDate={false}`, `showCategories={false}`, `fullHeightImage={true}`). Verified clean production build across 57 pages.
 - [x] **Main Category Architecture & Routing Refactor**: Added `mainCategory` (manyToOne relation to `category`) to article schema in Strapi and populated all 18 articles (books -> `libros`, films -> `cine`, digital media -> `medios-digitales`, etc.) via `cms/scripts/populate-main-categories.js`. In Astro, created `builder/src/lib/urls.ts` (`getArticleUrl()`), replaced static `cine/[slug].astro` with dynamic `builder/src/pages/[category]/[slug].astro`, and updated `PostCard.astro`, `BlogGrid.astro`, `FeaturedSlider.astro`, `all-libros.astro`, `all-largometrajes.astro`, and `rss.xml.js`. Verified clean production build with 74 pages generated.
 - [x] **Contact Page (`/contacto`)**: Implemented `builder/src/pages/contacto.astro` using `Hero.astro` with `hero-contacto.jpg`, 2-column layout with Divi-style contact form, direct channels (email, WhatsApp, location), social media links, and Cafecito support banner. Verified clean production build generating `dist/contacto/index.html`.
+- [x] **About Page (`/este-soy-yo` & `/about`)**: Implemented `builder/src/pages/este-soy-yo.astro` using `Hero.astro` (`hero-este-soy-yo.jpg`), profile header (`perfil.jpg`), bio statement, 3-column milestone cards, full trajectory sections (BARS, Cine, Libros, Podcasts), and bottom CTA to `/contacto`. Added 301 permanent redirect from `/about` to `/este-soy-yo`. Verified clean production build generating `dist/este-soy-yo/index.html` and `dist/about/index.html`.
 
 ## Blocked
 _No blocked tasks._

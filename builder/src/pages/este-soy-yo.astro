@@ -1,0 +1,599 @@
+---
+import BaseHead from "@components/BaseHead.astro";
+import Header from "@components/Header.astro";
+import Hero from "@components/Hero.astro";
+import Footer from "@components/Footer.astro";
+import HeroAboutImage from "@assets/hero-este-soy-yo.jpg";
+import PerfilImage from "@assets/perfil.jpg";
+import { Image } from "astro:assets";
+import { Icon } from "astro-icon/components";
+
+const title = "Acerca de mí";
+const description = "Periodista, cineasta, escritor y divulgador de la cultura pop, el cómic y el cine de género.";
+---
+
+<html lang="es">
+	<head>
+		<BaseHead title={`${title} - Cultura Geek & Pop`} description={description} />
+		<style>
+			body {
+				min-height: 100vh;
+				background: #f7f9fa;
+				margin: 0;
+				padding: 0;
+				color: #333333;
+			}
+
+			main.about-main {
+				max-width: 1080px;
+				width: 100%;
+				box-sizing: border-box;
+				margin: 0 auto;
+				padding: 4rem 1.5rem 5rem 1.5rem;
+			}
+
+			/* Bio Profile Card */
+			.profile-card {
+				background: #ffffff;
+				border-radius: 8px;
+				box-shadow: 0 4px 20px rgba(100, 146, 188, 0.12);
+				border: 1px solid #eaeaea;
+				padding: 3.5rem 3rem;
+				box-sizing: border-box;
+				display: flex;
+				flex-direction: column;
+				gap: 3rem;
+			}
+
+			/* Profile Header */
+			.profile-header {
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				text-align: center;
+				padding-bottom: 2.5rem;
+				border-bottom: 1px solid #f0f0f0;
+			}
+
+			.avatar-container {
+				width: 160px;
+				height: 160px;
+				border-radius: 50%;
+				overflow: hidden;
+				border: 4px solid var(--accent);
+				box-shadow: 0 8px 24px rgba(218, 29, 84, 0.25);
+				margin-bottom: 1.5rem;
+				flex-shrink: 0;
+			}
+
+			.avatar-img {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+				display: block;
+			}
+
+			.profile-name {
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 2.25rem;
+				font-weight: 800;
+				color: #1a1a1a;
+				margin: 0 0 0.5rem 0;
+				line-height: 1.2;
+			}
+
+			.profile-subtitle {
+				font-family: var(--font-lato), sans-serif;
+				font-size: 1.15rem;
+				font-weight: 400;
+				color: #555555;
+				margin: 0 0 1.25rem 0;
+				max-width: 650px;
+				line-height: 1.5;
+			}
+
+			.social-icons-list {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				gap: 0.75rem;
+				flex-wrap: wrap;
+				margin-top: 0.5rem;
+			}
+
+			.social-btn {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				width: 42px;
+				height: 42px;
+				border-radius: 50%;
+				background-color: #0f2d40;
+				color: #ffffff;
+				text-decoration: none;
+				font-size: 1.25rem;
+				transition: background-color 0.25s ease, transform 0.2s ease;
+			}
+
+			.social-btn:hover {
+				background-color: var(--accent);
+				transform: translateY(-2px);
+			}
+
+			/* Featured Quote */
+			.quote-card {
+				background: linear-gradient(135deg, #fff5f8 0%, #fdf9f5 100%);
+				border-left: 5px solid var(--accent);
+				border-radius: 0 8px 8px 0;
+				padding: 2rem 2.25rem;
+				position: relative;
+			}
+
+			.quote-text {
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 1.15rem;
+				font-weight: 600;
+				font-style: italic;
+				color: #2c3e50;
+				line-height: 1.7;
+				margin: 0;
+			}
+
+			/* Milestones / Highlight Cards Grid */
+			.milestones-grid {
+				display: grid;
+				grid-template-columns: repeat(3, minmax(0, 1fr));
+				gap: 1.75rem;
+			}
+
+			.milestone-card {
+				background: #fafbfc;
+				border: 1px solid #e9ecef;
+				border-radius: 8px;
+				padding: 1.75rem 1.5rem;
+				display: flex;
+				flex-direction: column;
+				gap: 0.75rem;
+				transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+			}
+
+			.milestone-card:hover {
+				transform: translateY(-4px);
+				box-shadow: 0 8px 24px rgba(100, 146, 188, 0.15);
+				border-color: var(--accent);
+			}
+
+			.milestone-icon-wrap {
+				width: 48px;
+				height: 48px;
+				border-radius: 8px;
+				background: #fdf0f4;
+				color: var(--accent);
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				font-size: 1.5rem;
+				margin-bottom: 0.25rem;
+			}
+
+			.milestone-title {
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 1.2rem;
+				font-weight: 700;
+				color: #1a1a1a;
+				margin: 0;
+			}
+
+			.milestone-tag {
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 0.75rem;
+				font-weight: 700;
+				text-transform: uppercase;
+				letter-spacing: 0.5px;
+				color: var(--accent);
+			}
+
+			.milestone-desc {
+				font-family: var(--font-lato), sans-serif;
+				font-size: 0.9rem;
+				color: #555555;
+				line-height: 1.6;
+				margin: 0;
+			}
+
+			/* Trajectory Section Articles */
+			.trajectory-container {
+				display: flex;
+				flex-direction: column;
+				gap: 2.75rem;
+			}
+
+			.section-block {
+				display: flex;
+				flex-direction: column;
+				gap: 1rem;
+			}
+
+			.section-header {
+				display: flex;
+				flex-direction: column;
+				gap: 0.4rem;
+			}
+
+			.section-title {
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 1.65rem;
+				font-weight: 800;
+				color: #1a1a1a;
+				margin: 0;
+			}
+
+			.divider-line {
+				width: 45px;
+				height: 3px;
+				background-color: var(--accent);
+				border-radius: 2px;
+			}
+
+			.section-content {
+				font-family: var(--font-lato), sans-serif;
+				font-size: 1rem;
+				line-height: 1.8;
+				color: #444444;
+				margin: 0;
+			}
+
+			.section-content p {
+				margin: 0 0 1.25rem 0;
+			}
+
+			.section-content p:last-child {
+				margin-bottom: 0;
+			}
+
+			.section-action {
+				margin-top: 0.5rem;
+			}
+
+			.text-link-btn {
+				display: inline-flex;
+				align-items: center;
+				gap: 0.5rem;
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 0.95rem;
+				font-weight: 700;
+				color: var(--accent);
+				text-decoration: none;
+				transition: color 0.2s ease, transform 0.2s ease;
+			}
+
+			.text-link-btn:hover {
+				color: #0d3045;
+				transform: translateX(4px);
+			}
+
+			/* Bottom CTA Box */
+			.cta-box {
+				background: linear-gradient(135deg, #0f2d40 0%, #173f5a 100%);
+				border-radius: 8px;
+				padding: 2.5rem;
+				text-align: center;
+				color: #ffffff;
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				gap: 1.25rem;
+			}
+
+			.cta-title {
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 1.65rem;
+				font-weight: 800;
+				margin: 0;
+				color: #ffffff;
+			}
+
+			.cta-desc {
+				font-family: var(--font-lato), sans-serif;
+				font-size: 1.05rem;
+				color: #d1e2ee;
+				max-width: 680px;
+				line-height: 1.6;
+				margin: 0;
+			}
+
+			.cta-btn {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				gap: 0.5rem;
+				background-color: var(--accent);
+				color: #ffffff;
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 1rem;
+				font-weight: 700;
+				text-decoration: none;
+				padding: 0.85rem 2.25rem;
+				border-radius: 30px;
+				transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+				box-shadow: 0 4px 14px rgba(218, 29, 84, 0.35);
+			}
+
+			.cta-btn:hover {
+				background-color: #ffffff;
+				color: #0f2d40;
+				transform: translateY(-2px);
+				box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+			}
+
+			/* Responsive */
+			@media (max-width: 900px) {
+				.milestones-grid {
+					grid-template-columns: 1fr;
+					gap: 1.5rem;
+				}
+				.profile-card {
+					padding: 2.5rem 1.75rem;
+					gap: 2.25rem;
+				}
+				.profile-name {
+					font-size: 1.85rem;
+				}
+				.section-title {
+					font-size: 1.45rem;
+				}
+			}
+
+			@media (max-width: 600px) {
+				main.about-main {
+					padding: 2.5rem 1rem 3.5rem 1rem;
+				}
+				.avatar-container {
+					width: 130px;
+					height: 130px;
+				}
+				.cta-box {
+					padding: 2rem 1.25rem;
+				}
+				.cta-btn {
+					width: 100%;
+					box-sizing: border-box;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<Hero image={HeroAboutImage.src} title={title} description={description} />
+
+		<main class="about-main">
+			<article class="profile-card">
+				<!-- 1. Profile Header -->
+				<div class="profile-header">
+					<div class="avatar-container">
+						<Image
+							src={PerfilImage}
+							alt="Elian Daniel Aguilar"
+							class="avatar-img"
+							width={320}
+							height={320}
+							loading="eager"
+						/>
+					</div>
+					<h1 class="profile-name">Elian Daniel Aguilar</h1>
+					<p class="profile-subtitle">
+						Escritor, cineasta, fanático de los comics, las películas y las series.
+					</p>
+
+					<div class="social-icons-list">
+						<a
+							href="https://www.facebook.com/aguilar.elian"
+							target="_blank"
+							rel="noopener"
+							class="social-btn"
+							title="Facebook"
+							aria-label="Facebook"
+						>
+							<Icon name="mdi:facebook" />
+						</a>
+						<a
+							href="https://twitter.com/eaguilar2010"
+							target="_blank"
+							rel="noopener"
+							class="social-btn"
+							title="Twitter / X"
+							aria-label="Twitter / X"
+						>
+							<Icon name="mdi:twitter" />
+						</a>
+						<a
+							href="https://www.instagram.com/aguilar.elian"
+							target="_blank"
+							rel="noopener"
+							class="social-btn"
+							title="Instagram"
+							aria-label="Instagram"
+						>
+							<Icon name="mdi:instagram" />
+						</a>
+						<a
+							href="https://www.youtube.com/user/eaguilar20101"
+							target="_blank"
+							rel="noopener"
+							class="social-btn"
+							title="YouTube"
+							aria-label="YouTube"
+						>
+							<Icon name="mdi:youtube" />
+						</a>
+						<a
+							href="https://www.linkedin.com/in/elianaguilar82"
+							target="_blank"
+							rel="noopener"
+							class="social-btn"
+							title="LinkedIn"
+							aria-label="LinkedIn"
+						>
+							<Icon name="mdi:linkedin" />
+						</a>
+					</div>
+				</div>
+
+				<!-- 2. Featured Quote Blockquote -->
+				<div class="quote-card">
+					<p class="quote-text">
+						&ldquo;Geek desde temprana edad, cuando descubrí que los kryptonianos podían morir y que existía la alegría a 24 fotogramas por segundo. Coleccionista acérrimo que no mide el espacio de sus colecciones. La revista Cine Fantástico y Bizarro me hizo feliz y el Festival de Cine de Género Buenos Aires Rojo Sangre es mi lugar en el mundo.&rdquo;
+					</p>
+				</div>
+
+				<!-- 3. Milestones / Highlight Cards (3-column grid) -->
+				<div class="milestones-grid">
+					<div class="milestone-card">
+						<div class="milestone-icon-wrap">
+							<Icon name="mdi:ticket-confirmation-outline" />
+						</div>
+						<span class="milestone-tag">Curaduría &amp; Gestión</span>
+						<h3 class="milestone-title">Festival BARS</h3>
+						<p class="milestone-desc">
+							Integrante del comité directivo, jurado y equipo curatorial del Buenos Aires Rojo Sangre, el festival de cine fantástico más longevo de América Latina.
+						</p>
+					</div>
+
+					<div class="milestone-card">
+						<div class="milestone-icon-wrap">
+							<Icon name="mdi:movie-open-outline" />
+						</div>
+						<span class="milestone-tag">Dirección &amp; Postproducción</span>
+						<h3 class="milestone-title">Cine de Género</h3>
+						<p class="milestone-desc">
+							Director de los largometrajes <em>Rojo Sangre: 10 años</em> y <em>Sangre Negra</em>. Participación técnica y efectos visuales en <em>Cazador</em> y <em>Malvineitor</em>.
+						</p>
+					</div>
+
+					<div class="milestone-card">
+						<div class="milestone-icon-wrap">
+							<Icon name="mdi:book-open-page-variant-outline" />
+						</div>
+						<span class="milestone-tag">Autoría &amp; Medios</span>
+						<h3 class="milestone-title">Libros y Prensa</h3>
+						<p class="milestone-desc">
+							Autor de <em>Cine Superheroico</em> y <em>Crianza Consciente</em>. Conductor y realizador de series web como <em>Modelo 82</em> y <em>Bruncheando Cine</em>.
+						</p>
+					</div>
+				</div>
+
+				<!-- 4. Full Trajectory Sections -->
+				<div class="trajectory-container">
+					<!-- Section: Quién soy -->
+					<div class="section-block">
+						<div class="section-header">
+							<h2 class="section-title">Quién soy</h2>
+							<div class="divider-line"></div>
+						</div>
+						<div class="section-content">
+							<p>
+								Mi nombre es Elian Daniel Aguilar. Nací en Buenos Aires y desde muy chico encontré en los cómics de superhéroes, los videoclubs barriales y el cine fantástico un lenguaje inagotable para entender el mundo y compartir historias.
+							</p>
+							<p>
+								A lo largo de más de dos décadas me he desempeñado como realizador audiovisual, docente, ensayista y periodista cultural. Mi trabajo siempre ha estado atravesado por una misma búsqueda: reivindicar la cultura pop, la historieta y el cine independiente de género no como un mero entretenimiento de consumo pasajero, sino como mitologías vivas con un poder transformador y una identidad estética irremplazable.
+							</p>
+						</div>
+					</div>
+
+					<!-- Section: Buenos Aires Rojo Sangre (BARS) -->
+					<div class="section-block">
+						<div class="section-header">
+							<h2 class="section-title">Buenos Aires Rojo Sangre (BARS)</h2>
+							<div class="divider-line"></div>
+						</div>
+						<div class="section-content">
+							<p>
+								El festival <strong>Buenos Aires Rojo Sangre (BARS)</strong> ha sido y continúa siendo mi hogar cinematográfico. Fundado hace más de dos décadas, se consolidó como el bastión primordial para la exhibición, debate y estímulo del cine fantástico, bizarro, de suspenso y terror en Argentina e Iberoamérica.
+							</p>
+							<p>
+								Formo parte activa de su equipo de programación, jurados y organización general, promoviendo el encuentro entre directores noveles y realizadores de culto, así como la publicación de memorias y libros antológicos que salvaguardan la memoria viva de nuestra autogestión audiovisual.
+							</p>
+						</div>
+					</div>
+
+					<!-- Section: Cine y Realizaciones Audiovisuales -->
+					<div class="section-block">
+						<div class="section-header">
+							<h2 class="section-title">Cine y Realizaciones Audiovisuales</h2>
+							<div class="divider-line"></div>
+						</div>
+						<div class="section-content">
+							<p>
+								En el terreno de la dirección cinematográfica, dirigí el largometraje documental <em>Rojo Sangre: 10 años a puro género</em> (2009), obra que documenta los orígenes y la épica independiente de los pioneros del festival. También dirigí el largometraje de ficción y acción sobrenatural <em>Sangre Negra: Aldo Knodell debe morir</em> (2013).
+							</p>
+							<p>
+								Asimismo, he colaborado en la asistencia de dirección, efectos especiales digitales (VFX) y postproducción de hitos del cine de género nacional como <em>Cazador, la película</em> (2019) y <em>Malvineitor</em> (2017).
+							</p>
+						</div>
+						<div class="section-action">
+							<a href="/all-largometrajes" class="text-link-btn">
+								<span>Ver catálogo de largometrajes y realizaciones</span>
+								<Icon name="mdi:arrow-right" />
+							</a>
+						</div>
+					</div>
+
+					<!-- Section: Publicaciones y Libros -->
+					<div class="section-block">
+						<div class="section-header">
+							<h2 class="section-title">Publicaciones y Libros</h2>
+							<div class="divider-line"></div>
+						</div>
+						<div class="section-content">
+							<p>
+								Como escritor e investigador, publiqué en 2011 <em>Cine Superheroico: Adaptación de cómics americanos</em> (Fan Ediciones), un estudio sobre la traslación del noveno arte a la pantalla grande antes del estallido comercial contemporáneo.
+							</p>
+							<p>
+								En 2019 coordiné y coescribí el volumen <em>Buenos Aires Rojo Sangre: 20 años de cine, hemoglobina y autogestión</em>, reuniendo testimonios y ensayos históricos. Más recientemente publiqué <em>Crianza Consciente: Guía práctica para la era digital</em> (2021), ofreciendo reflexiones y herramientas para familias frente al impacto de pantallas y nuevas tecnologías en las infancias.
+							</p>
+						</div>
+						<div class="section-action">
+							<a href="/all-libros" class="text-link-btn">
+								<span>Explorar todos los libros y publicaciones</span>
+								<Icon name="mdi:arrow-right" />
+							</a>
+						</div>
+					</div>
+
+					<!-- Section: Medios Digitales y Podcasts -->
+					<div class="section-block">
+						<div class="section-header">
+							<h2 class="section-title">Medios Digitales y Podcasts</h2>
+							<div class="divider-line"></div>
+						</div>
+						<div class="section-content">
+							<p>
+								A través de <strong>Cultura Geek &amp; Pop</strong> genero análisis semanales, ensayos y coberturas de festivales y convenciones. En formato audiovisual y podcast produzco y conduzco ciclos como <em>Modelo 82</em>, <em>Bruncheando Cine</em>, <em>D.I.A. (Directores Independientes Argentinos)</em>, <em>Venus en Fílmico</em> y <em>Mi Colección Nerd</em>.
+							</p>
+						</div>
+						<div class="section-action">
+							<a href="/programas-web" class="text-link-btn">
+								<span>Descubrir todos los programas web y series online</span>
+								<Icon name="mdi:arrow-right" />
+							</a>
+						</div>
+					</div>
+				</div>
+
+				<!-- 5. Bottom CTA Box -->
+				<div class="cta-box">
+					<h3 class="cta-title">¿Tenés una propuesta o proyecto?</h3>
+					<p class="cta-desc">
+						Estoy a disposición para coordinar entrevistas, coberturas periodísticas de festivales, curadurías, proyecciones especiales o colaboraciones audiovisuales y editoriales.
+					</p>
+					<a href="/contacto" class="cta-btn">
+						<span>Ponete en contacto</span>
+						<Icon name="mdi:arrow-right" />
+					</a>
+				</div>
+			</article>
+		</main>
+
+		<Footer />
+	</body>
+</html>

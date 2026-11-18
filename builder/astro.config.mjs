@@ -12,5 +12,6 @@ export default defineConfig({
 	redirects: {
 		'/home/all-posts': '/all-posts',
 		'/categorias/medios-digitales': '/category/medios-digitales',
+		'/about': '/este-soy-yo',
 	},
 });
