@@ -43,6 +43,11 @@
       "relation": "oneToMany",
       "target": "api::category.category"
     },
+    "mainCategory": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::category.category"
+    },
     "blocks": {
       "type": "dynamiczone",
       "components": [

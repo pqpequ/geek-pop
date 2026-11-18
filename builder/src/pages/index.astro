@@ -10,6 +10,7 @@ import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 import { fetchAllPopulated } from '@lib/article';
 import { fetchAll as fetchAllCategories } from '@lib/categories';
 import { strapi_image_url } from '@lib/strapi';
+import { getArticleUrl } from '@lib/urls';
 
 // Strictly fetch real data from Strapi. No mock fallbacks allowed.
 // If Strapi is down, this will throw an error to prevent false positives.
@@ -22,9 +23,9 @@ const slides: SlideItem[] = articles.slice(0, 3).map((article) => {
 	return {
 		title: article.title,
 		description: article.description,
-		link: `/cine/${article.slug}/`,
+		link: getArticleUrl(article),
 		image: imageUrl,
-		category: article.categories?.[0]?.name,
+		category: article.mainCategory?.name || article.categories?.[0]?.name,
 	};
 });
 ---

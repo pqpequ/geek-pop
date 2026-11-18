@@ -27,6 +27,7 @@ export interface StrapiArticle {
 	cover?: any;
 	author?: StrapiAuthor;
 	categories?: StrapiCategory[];
+	mainCategory?: StrapiCategory | null;
 	blocks?: any[];
 }
 
@@ -42,7 +43,7 @@ export async function fetchAllArticles(): Promise<StrapiArticle[]> {
 export const fetchAll = fetchAllArticles;
 
 export async function fetchAllPopulated(): Promise<StrapiArticle[]> {
-	const url = `${STRAPI_DOMAIN}/api/articles?populate[cover]=true&populate[author][populate][avatar]=true&populate[categories]=true`;
+	const url = `${STRAPI_DOMAIN}/api/articles?populate[cover]=true&populate[author][populate][avatar]=true&populate[categories]=true&populate[mainCategory]=true`;
 	const res = await fetch(url);
 	if (!res.ok) {
 		throw new Error(`Failed to fetch populated articles from Strapi: ${res.status} ${res.statusText}`);
@@ -52,7 +53,7 @@ export async function fetchAllPopulated(): Promise<StrapiArticle[]> {
 }
 
 export async function fetchOne(slug: string): Promise<StrapiArticle | undefined> {
-	const url = `${STRAPI_DOMAIN}/api/articles?filters[slug]=${slug}&populate[cover]=true&populate[author][populate][avatar]=true&populate[categories]=true&populate[blocks][populate]=*`;
+	const url = `${STRAPI_DOMAIN}/api/articles?filters[slug]=${slug}&populate[cover]=true&populate[author][populate][avatar]=true&populate[categories]=true&populate[mainCategory]=true&populate[blocks][populate]=*`;
 	const res = await fetch(url);
 	if (!res.ok) {
 		throw new Error(`Failed to fetch article '${slug}' from Strapi: ${res.status} ${res.statusText}`);

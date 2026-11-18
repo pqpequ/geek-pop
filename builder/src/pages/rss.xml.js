@@ -1,16 +1,31 @@
 import { getCollection } from 'astro:content';
 import rss from '@astrojs/rss';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+import { fetchAllPopulated } from '../lib/article';
+import { getArticleUrl } from '../lib/urls';
 
 export async function GET(context) {
-	const posts = await getCollection('blog');
+	let items = [];
+	try {
+		const strapiArticles = await fetchAllPopulated();
+		items = strapiArticles.map((article) => ({
+			title: article.title,
+			description: article.description,
+			pubDate: article.publishedAt || article.createdAt,
+			link: getArticleUrl(article),
+		}));
+	} catch (e) {
+		const posts = await getCollection('blog');
+		items = posts.map((post) => ({
+			...post.data,
+			link: `/cine/${post.id}/`,
+		}));
+	}
+
 	return rss({
 		title: SITE_TITLE,
 		description: SITE_DESCRIPTION,
 		site: context.site,
-		items: posts.map((post) => ({
-			...post.data,
-			link: `/cine/${post.id}/`,
-		})),
+		items,
 	});
 }

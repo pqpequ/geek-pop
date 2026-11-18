@@ -6,14 +6,15 @@ import HeroAllLargometrajesImage from "@assets/hero-all-largometrajes.jpg";
 // Query populated articles from live Strapi CMS
 const allArticles = await fetchAllPopulated();
 
-// Filter articles matching category 'largometrajes' or 'cine'
-const cineArticles = allArticles.filter((article) =>
-	article.categories?.some((cat) => {
+// Filter articles matching category 'largometrajes' or 'cine', excluding books
+const cineArticles = allArticles.filter((article) => {
+	if (article.mainCategory?.slug === "libros") return false;
+	return article.categories?.some((cat) => {
 		const name = (cat.name || "").toLowerCase();
 		const slug = (cat.slug || "").toLowerCase();
 		return name.includes("largometraje") || name.includes("cine") || slug.includes("largometraje") || slug.includes("cine");
-	})
-);
+	});
+});
 
 // The 2 canonical feature films from the original WordPress production archive
 const realLargometrajes = [
@@ -26,6 +27,7 @@ const realLargometrajes = [
 			{ name: "Documental", slug: "documental" },
 			{ name: "Cine", slug: "cine" },
 		],
+		mainCategory: { name: "Cine", slug: "cine" },
 		author: { name: "Elian Aguilar" },
 		publishedAt: "2018-02-01T00:00:00.000Z",
 	},
@@ -38,6 +40,7 @@ const realLargometrajes = [
 			{ name: "Ficción", slug: "ficcion" },
 			{ name: "Cine", slug: "cine" },
 		],
+		mainCategory: { name: "Cine", slug: "cine" },
 		author: { name: "Elian Aguilar" },
 		publishedAt: "2018-02-01T00:00:00.000Z",
 	},
@@ -46,7 +49,10 @@ const realLargometrajes = [
 // Combine Strapi results with catalog entries, ensuring the 2 real entries are represented without duplicate slugs
 const existingSlugs = new Set(cineArticles.map((a) => a.slug));
 const missingEntries = realLargometrajes.filter((item) => !existingSlugs.has(item.slug));
-const posts = [...cineArticles, ...missingEntries];
+const posts = [...cineArticles, ...missingEntries].map((post) => ({
+	...post,
+	mainCategory: { name: "Cine", slug: "cine" },
+}));
 ---
 
 <ContentListLayout

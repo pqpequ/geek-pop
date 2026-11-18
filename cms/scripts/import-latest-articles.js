@@ -222,6 +222,8 @@ async function importLatestArticles() {
       });
 
       // 5. Create published article
+      const mainCat = categoryDocs.find((c) => c.slug === 'cine') || categoryDocs[0];
+
       const created = await strapi.documents('api::article.article').create({
         data: {
           title: article.title,
@@ -230,6 +232,7 @@ async function importLatestArticles() {
           cover: coverFile ? coverFile.id : null,
           author: authorDoc.documentId,
           categories: categoryDocIds,
+          mainCategory: mainCat ? mainCat.documentId : null,
           blocks: article.blocks || [],
         },
         status: 'published',

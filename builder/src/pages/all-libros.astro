@@ -31,6 +31,7 @@ const canonicalBooks = [
 			{ name: "Libros", slug: "libros" },
 			{ name: "Cine", slug: "cine" },
 		],
+		mainCategory: { name: "Libros", slug: "libros" },
 		author: { name: "Elian Aguilar" },
 		publishedAt: "2018-05-15T00:00:00.000Z",
 	},
@@ -43,6 +44,7 @@ const canonicalBooks = [
 			{ name: "Libros", slug: "libros" },
 			{ name: "Cine", slug: "cine" },
 		],
+		mainCategory: { name: "Libros", slug: "libros" },
 		author: { name: "Elian Aguilar" },
 		publishedAt: "2019-11-20T00:00:00.000Z",
 	},
@@ -55,13 +57,18 @@ const canonicalBooks = [
 			{ name: "Libros", slug: "libros" },
 			{ name: "Sociedad", slug: "sociedad" },
 		],
+		mainCategory: { name: "Libros", slug: "libros" },
 		author: { name: "Elian Aguilar" },
 		publishedAt: "2020-05-10T00:00:00.000Z",
 	},
 ];
 
 // If Strapi has libro articles, prioritize them; otherwise use canonical fallback books
-const posts = libroArticles.length > 0 ? libroArticles : canonicalBooks;
+const rawPosts = libroArticles.length > 0 ? libroArticles : canonicalBooks;
+const posts = rawPosts.map((post) => ({
+	...post,
+	mainCategory: post.mainCategory || { name: "Libros", slug: "libros" },
+}));
 ---
 
 <ContentListLayout

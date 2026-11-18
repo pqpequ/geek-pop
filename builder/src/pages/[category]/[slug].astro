@@ -3,21 +3,22 @@ import PostLayout from "@layouts/PostLayout.astro";
 import StrapiBlock from "@components/StrapiBlock.astro";
 import Categories from "@components/Categories.astro";
 import Author from "@components/Author.astro";
-import { fetchAll, fetchOne } from "@lib/article.ts";
+import { fetchAllPopulated, fetchOne } from "@lib/article.ts";
 import { strapi_image_url } from "@lib/strapi.ts";
 
-const { slug } = Astro.params;
+const { category, slug } = Astro.params;
 
-if (!slug) {
+if (!slug || !category) {
   return Astro.redirect('/404');
 }
 
-const canonicalFilms: Record<string, any> = {
+const canonicalEntries: Record<string, any> = {
   "rojo-sangre-10-anos-a-puro-genero": {
     title: "Rojo Sangre: 10 años a puro género",
     description: "Largometraje Documental sobre el cine de género en Argentina. A modo de registro de los primeros diez años del festival Buenos Aires Rojo Sangre...",
     cover: { url: "https://elian.neftis.tv/wp-content/uploads/2018/02/rojo-sangre.png" },
     categories: [{ name: "Documental", slug: "documental" }, { name: "Cine", slug: "cine" }],
+    mainCategory: { name: "Cine", slug: "cine" },
     author: { name: "Elian Aguilar" },
     blocks: [
       {
@@ -32,6 +33,7 @@ const canonicalFilms: Record<string, any> = {
     description: "Franco, Hernán, Milagros y Daniel enfrentarán a Aldo Knodell, un demonio peligroso que amenaza con destruir todo...",
     cover: { url: "https://elian.neftis.tv/wp-content/uploads/2018/02/4472971_Sangre-Negra-Aldo-Knodell-Debe-Morir-2013.jpg" },
     categories: [{ name: "Ficción", slug: "ficcion" }, { name: "Cine", slug: "cine" }],
+    mainCategory: { name: "Cine", slug: "cine" },
     author: { name: "Elian Aguilar" },
     blocks: [
       {
@@ -46,6 +48,7 @@ const canonicalFilms: Record<string, any> = {
     description: "Un recorrido histórico y analítico exhaustivo sobre la evolución del subgénero de superhéroes en el cine, desde los primeros seriales cinematográficos hasta los megauniversos compartidos contemporáneos.",
     cover: { url: "https://elian.neftis.tv/wp-content/uploads/2018/02/cine-superheroico.jpg" },
     categories: [{ name: "Libros", slug: "libros" }, { name: "Cine", slug: "cine" }],
+    mainCategory: { name: "Libros", slug: "libros" },
     author: { name: "Elian Aguilar" },
     blocks: [
       {
@@ -60,6 +63,7 @@ const canonicalFilms: Record<string, any> = {
     description: "Libro antológico oficial conmemorativo que recopila dos décadas de historia, anécdotas, películas destacadas y testimonios clave del festival de cine fantástico y bizarro más longevo de Latinoamérica.",
     cover: { url: "https://elian.neftis.tv/wp-content/uploads/2019/11/bars-20-anos.jpg" },
     categories: [{ name: "Libros", slug: "libros" }, { name: "Cine", slug: "cine" }],
+    mainCategory: { name: "Libros", slug: "libros" },
     author: { name: "Elian Aguilar" },
     blocks: [
       {
@@ -74,6 +78,7 @@ const canonicalFilms: Record<string, any> = {
     description: "Una mirada humana, cercana y reflexiva sobre los desafíos de acompañar a las infancias en la era digital, fomentando el desarrollo emocional y el juego compartido en familia.",
     cover: { url: "https://elian.neftis.tv/wp-content/uploads/2020/05/crianza-consciente.jpg" },
     categories: [{ name: "Libros", slug: "libros" }, { name: "Sociedad", slug: "sociedad" }],
+    mainCategory: { name: "Libros", slug: "libros" },
     author: { name: "Elian Aguilar" },
     blocks: [
       {
@@ -92,8 +97,8 @@ try {
   // If not found in Strapi, check canonical fallback
 }
 
-if (!article && canonicalFilms[slug]) {
-  article = canonicalFilms[slug];
+if (!article && canonicalEntries[slug]) {
+  article = canonicalEntries[slug];
 }
 
 if (!article) {
@@ -104,22 +109,38 @@ const coverUrl = article.cover ? strapi_image_url(article.cover) : undefined;
 const author = article.author;
 
 export async function getStaticPaths() {
-  const posts = await fetchAll();
-  const strapiSlugs = new Set(posts.map(p => p.slug));
-  const paths = posts.map(post => ({
-    params: { slug: post.slug }
-  }));
+  let posts: any[] = [];
+  try {
+    posts = await fetchAllPopulated();
+  } catch (e) {
+    posts = [];
+  }
 
-  const canonicalSlugs = [
-    "rojo-sangre-10-anos-a-puro-genero",
-    "sangre-negra-aldo-knodell-debe-morir",
-    "cine-superheroico",
-    "buenos-aires-rojo-sangre-20-anos",
-    "crianza-consciente"
+  const paths: any[] = [];
+  const handled = new Set<string>();
+
+  for (const post of posts) {
+    const catSlug = post.mainCategory?.slug || post.categories?.[0]?.slug || 'cine';
+    paths.push({
+      params: { category: catSlug, slug: post.slug }
+    });
+    handled.add(`${catSlug}/${post.slug}`);
+  }
+
+  const canonicalItems = [
+    { category: "cine", slug: "rojo-sangre-10-anos-a-puro-genero" },
+    { category: "cine", slug: "sangre-negra-aldo-knodell-debe-morir" },
+    { category: "libros", slug: "cine-superheroico" },
+    { category: "libros", slug: "buenos-aires-rojo-sangre-20-anos" },
+    { category: "libros", slug: "crianza-consciente" },
   ];
-  for (const cSlug of canonicalSlugs) {
-    if (!strapiSlugs.has(cSlug)) {
-      paths.push({ params: { slug: cSlug } });
+
+  for (const item of canonicalItems) {
+    if (!handled.has(`${item.category}/${item.slug}`)) {
+      paths.push({
+        params: { category: item.category, slug: item.slug }
+      });
+      handled.add(`${item.category}/${item.slug}`);
     }
   }
 

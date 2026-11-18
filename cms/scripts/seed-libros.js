@@ -191,6 +191,7 @@ async function seedLibros() {
           description: item.description,
           author: author.documentId,
           categories: catDocIds,
+          mainCategory: librosCategory.documentId,
           cover: defaultCover ? defaultCover.id : null,
           blocks: item.blocks,
         },
