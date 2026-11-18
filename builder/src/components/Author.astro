@@ -4,10 +4,36 @@ import StrapiImage from "@components/StrapiImage.astro"
 const { name, avatar, synopsis } = Astro.props
 ---
 
-<div>
-	<StrapiImage image={avatar} height={200} width={200}/>
+<div class="author-box">
+	{avatar && (
+		<div class="author-avatar">
+			<StrapiImage image={avatar} height={200} width={200} alt={name}/>
+		</div>
+	)}
+	<div class="author-details">
+		<span class="author-name">{name}</span>
+		{synopsis && <p class="author-synopsis">{synopsis}</p>}
+	</div>
 </div>
-<div>
-	<span>{name}</span>
-	<p>{synopsis}</p>
-</div>
+
+<style>
+	.author-box {
+		display: flex;
+		align-items: center;
+		gap: 1.5rem;
+		width: 100%;
+		max-width: 60ch;
+	}
+	.author-name {
+		font-family: var(--font-raleway), sans-serif;
+		font-weight: 700;
+		font-size: 1.2rem;
+		color: #1a1a1a;
+	}
+	.author-synopsis {
+		font-family: var(--font-lato), sans-serif;
+		color: #666666;
+		margin: 0.5rem 0 0 0;
+		line-height: 1.5;
+	}
+</style>

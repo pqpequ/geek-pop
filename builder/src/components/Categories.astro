@@ -5,8 +5,8 @@ const { categories } = Astro.props
 ---
 <h5>Etiquetas</h5>
 <nav>
-	{ categories.map( category => (
-		<li><a href="/{category.slug}">{category.name}</></li>
+	{ categories && categories.map((category: any) => (
+		<li><a href={`/category/${category.slug}`}>{category.name}</a></li>
 	))}
 </nav>
 <style>

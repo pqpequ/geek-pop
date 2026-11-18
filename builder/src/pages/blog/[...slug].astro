@@ -1,20 +1,32 @@
 ---
-import { type CollectionEntry, getCollection, render } from 'astro:content';
-import BlogPost from '../../layouts/PostLayout.astro';
+import { fetchAll } from '@lib/article';
+import { getCollection } from 'astro:content';
 
 export async function getStaticPaths() {
-	const posts = await getCollection('blog');
-	return posts.map((post) => ({
-		params: { slug: post.id },
-		props: post,
-	}));
+	const paths: { params: { slug: string } }[] = [];
+	try {
+		const strapiPosts = await fetchAll();
+		for (const p of strapiPosts) {
+			paths.push({ params: { slug: p.slug } });
+		}
+	} catch (e) {
+		// Ignore if Strapi is offline
+	}
+
+	try {
+		const localPosts = await getCollection('blog');
+		for (const p of localPosts) {
+			if (!paths.some((item) => item.params.slug === p.id)) {
+				paths.push({ params: { slug: p.id } });
+			}
+		}
+	} catch (e) {
+		// Ignore
+	}
+
+	return paths;
 }
-type Props = CollectionEntry<'blog'>;
 
-const post = Astro.props;
-const { Content } = await render(post);
+const { slug } = Astro.params;
+return Astro.redirect(`/cine/${slug}/`, 301);
 ---
-
-<BlogPost {...post.data}>
-	<Content />
-</BlogPost>

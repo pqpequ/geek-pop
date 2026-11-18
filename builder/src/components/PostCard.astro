@@ -42,7 +42,7 @@ const {
 	showCategories = true,
 	fullHeightImage = false,
 } = Astro.props;
-const postLink = link || `/blog/${slug}`;
+const postLink = link || `/cine/${slug}`;
 
 const coverUrl = coverDirectUrl || (cover ? strapi_image_url(cover) : null);
 const publishedDate = publishedAt || createdAt;
