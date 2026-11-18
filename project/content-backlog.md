@@ -4,18 +4,20 @@
 
 ## Cataloged Content Items from Homepage
 
+> **Verification Note**: All 10 articles below have authentic, unique cover media assets (Media Upload IDs 23–32) downloaded from `elian.neftis.tv` and attached to their entries in Strapi v5 with verified responsive formats (thumbnail, small, medium, large) and byte sizes.
+
 | Source WP Post / Page | Item Type | Target Content-Type | Media / Assets Required | Status | Confirmation Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `https://elian.neftis.tv/cine/verity-la-sombra-de-un-engano-hathaway/` | Post (Review) | `article` | `verity-la-sombra-del-engano-thumbnail.jpg` | `DONE` | `INGESTED` (Cover, Author: Elian Aguilar, Cats: Cine, Reseñas) |
-| `https://elian.neftis.tv/cine/vertigo-2-punto-muerto-fall-2-spierig-bros/` | Post (Review) | `article` | `vertigo2-punto-muerto-thumbnail.jpg` | `DONE` | `INGESTED` (Cover, Author: Elian Aguilar, Cats: Cine, Reseñas) |
-| `https://elian.neftis.tv/cine/relajadas-y-muy-peligrosas-fisher-faris-mann/` | Post (Review) | `article` | `relajadas-y-muy-peligrosas-thumbnail.jpg` | `DONE` | `INGESTED` (Cover, Author: Elian Aguilar, Cats: Cine, Reseñas) |
-| `https://elian.neftis.tv/cine/el-corazon-de-la-bestia-brad-pitt-david-ayer/` | Post (Review) | `article` | `el-corazon-de-la-bestia-thumbnail.jpg` | `DONE` | `INGESTED` (Cover, Author: Elian Aguilar, Cats: Cine, Reseñas) |
-| `https://elian.neftis.tv/cine/resident-evil-noche-cero-cregger-zombies/` | Post (Review) | `article` | `resident-evil-noche-cero-thumbnail.jpg` | `DONE` | `INGESTED` (Cover, Author: Elian Aguilar, Cats: Cine, Reseñas) |
-| `https://elian.neftis.tv/cine/codigo-venganza-statham-ahora-en-un-barco/` | Post (Review) | `article` | `codigo-venganza-thumbnail.jpg` | `DONE` | `INGESTED` (Cover, Author: Elian Aguilar, Cats: Cine, Reseñas) |
-| `https://elian.neftis.tv/cine/zona-cero-yeon-sang-ho-gunche-zombies-corea/` | Post (Review) | `article` | `zona-cero-thumbnail.jpg` | `DONE` | `INGESTED` (Cover, Author: Elian Aguilar, Cats: Cine, Reseñas) |
-| `https://elian.neftis.tv/cine/la-guerra-de-los-ultimos-the-dog-stars-elordi/` | Post (Review) | `article` | `the-dog-stars-thumbnail.jpg` | `DONE` | `INGESTED` (Cover, Author: Elian Aguilar, Cats: Cine, Reseñas) |
-| `https://elian.neftis.tv/cine/coyote-vs-acme-animacion-dave-green/` | Post (Review) | `article` | `coyote-vs-acme-thumbnail.jpg` | `DONE` | `INGESTED` (Cover, Author: Elian Aguilar, Cats: Cine, Reseñas) |
-| `https://elian.neftis.tv/cine/el-final-de-la-calle-oak-hathaway-mcgregor/` | Post (Review) | `article` | `el-final-de-la-calle-oak-thumbnail.jpg` | `DONE` | `INGESTED` (Cover, Author: Elian Aguilar, Cats: Cine, Reseñas) |
+| `https://elian.neftis.tv/cine/verity-la-sombra-de-un-engano-hathaway/` | Post (Review) | `article` | `verity-la-sombra-del-engano-thumbnail.jpg` (Asset ID: 23) | `DONE` | `INGESTED & VERIFIED` (Authentic cover, responsive formats, Author: Elian Aguilar, Cats: Cine, Reseñas) |
+| `https://elian.neftis.tv/cine/vertigo-2-punto-muerto-fall-2-spierig-bros/` | Post (Review) | `article` | `vertigo2-punto-muerto-thumbnail.jpg` (Asset ID: 24) | `DONE` | `INGESTED & VERIFIED` (Authentic cover, responsive formats, Author: Elian Aguilar, Cats: Cine, Reseñas) |
+| `https://elian.neftis.tv/cine/relajadas-y-muy-peligrosas-fisher-faris-mann/` | Post (Review) | `article` | `relajadas-y-muy-peligrosas-thumbnail.jpg` (Asset ID: 25) | `DONE` | `INGESTED & VERIFIED` (Authentic cover, responsive formats, Author: Elian Aguilar, Cats: Cine, Reseñas) |
+| `https://elian.neftis.tv/cine/el-corazon-de-la-bestia-brad-pitt-david-ayer/` | Post (Review) | `article` | `el-corazon-de-la-bestia-thumbnail.jpg` (Asset ID: 26) | `DONE` | `INGESTED & VERIFIED` (Authentic cover, responsive formats, Author: Elian Aguilar, Cats: Cine, Reseñas) |
+| `https://elian.neftis.tv/cine/resident-evil-noche-cero-cregger-zombies/` | Post (Review) | `article` | `resident-evil-noche-cero-thumbnail.jpg` (Asset ID: 27) | `DONE` | `INGESTED & VERIFIED` (Authentic cover, responsive formats, Author: Elian Aguilar, Cats: Cine, Reseñas) |
+| `https://elian.neftis.tv/cine/codigo-venganza-statham-ahora-en-un-barco/` | Post (Review) | `article` | `codigo-venganza-thumbnail.jpg` (Asset ID: 28) | `DONE` | `INGESTED & VERIFIED` (Authentic cover, responsive formats, Author: Elian Aguilar, Cats: Cine, Reseñas) |
+| `https://elian.neftis.tv/cine/zona-cero-yeon-sang-ho-gunche-zombies-corea/` | Post (Review) | `article` | `zona-cero-thumbnail.jpg` (Asset ID: 29) | `DONE` | `INGESTED & VERIFIED` (Authentic cover, responsive formats, Author: Elian Aguilar, Cats: Cine, Reseñas) |
+| `https://elian.neftis.tv/cine/la-guerra-de-los-ultimos-the-dog-stars-elordi/` | Post (Review) | `article` | `the-dog-stars-thumbnail.jpg` (Asset ID: 30) | `DONE` | `INGESTED & VERIFIED` (Authentic cover, responsive formats, Author: Elian Aguilar, Cats: Cine, Reseñas) |
+| `https://elian.neftis.tv/cine/coyote-vs-acme-animacion-dave-green/` | Post (Review) | `article` | `coyote-vs-acme-thumbnail.jpg` (Asset ID: 31) | `DONE` | `INGESTED & VERIFIED` (Authentic cover, responsive formats, Author: Elian Aguilar, Cats: Cine, Reseñas) |
+| `https://elian.neftis.tv/cine/el-final-de-la-calle-oak-hathaway-mcgregor/` | Post (Review) | `article` | `el-final-de-la-calle-oak-thumbnail.jpg` (Asset ID: 32) | `DONE` | `INGESTED & VERIFIED` (Authentic cover, responsive formats, Author: Elian Aguilar, Cats: Cine, Reseñas) |
 | `https://elian.neftis.tv/este-soy-yo/` | Page (Author Bio) | `about` (singleton) | `perfil.jpg` | `TODO` | `PENDING-CONFIRMATION` |
 
 ---

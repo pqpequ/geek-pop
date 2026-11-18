@@ -35,17 +35,27 @@ async function setPublicPermissions(strapi, permissionsMap) {
   }
 }
 
-async function ensureFileUploaded(strapi, fileName) {
+async function ensureFileUploaded(strapi, fileName, forceUpload = true) {
   if (!fileName) return null;
 
   const nameWithoutExt = fileName.replace(/\.[^/.]+$/, '');
-  let file = await strapi.query('plugin::upload.file').findOne({
+  const existingFiles = await strapi.query('plugin::upload.file').findMany({
     where: { name: nameWithoutExt },
   });
 
-  if (file) {
-    console.log(`Media file already exists in library: ${fileName} (id: ${file.id})`);
-    return file;
+  if (forceUpload && existingFiles.length > 0) {
+    for (const f of existingFiles) {
+      console.log(`Replacing media file: ${f.name} (id: ${f.id}). Removing previous file...`);
+      try {
+        await strapi.plugin('upload').service('upload').remove(f);
+      } catch (err) {
+        console.warn(`Could not remove old file via service: ${err.message}. Deleting record...`);
+        await strapi.query('plugin::upload.file').delete({ where: { id: f.id } });
+      }
+    }
+  } else if (!forceUpload && existingFiles.length > 0) {
+    console.log(`Media file already exists in library: ${fileName} (id: ${existingFiles[0].id})`);
+    return existingFiles[0];
   }
 
   const filePath = path.join(__dirname, '..', 'data', 'uploads', fileName);
@@ -79,7 +89,7 @@ async function ensureFileUploaded(strapi, fileName) {
       },
     });
 
-  console.log(`Uploaded media file: ${fileName} -> id: ${uploaded.id}`);
+  console.log(`Uploaded media file: ${fileName} -> id: ${uploaded.id} (${uploaded.size} KB, url: ${uploaded.url})`);
   return uploaded;
 }
 

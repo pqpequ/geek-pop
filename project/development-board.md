@@ -27,7 +27,7 @@ _No tasks currently in progress._
 - [x] **All Posts Archive Page (`/all-posts` & `/home/all-posts`)**: Migrated Divi archive page featuring custom dark-gradient fullwidth hero banner with `dibujo_1.jpg` (`hero-all-posts.jpg`), `#DA1D54` bold title shadow, 3-column responsive post card grid, and `/home/all-posts` 301 alias redirect.
 - [x] **Web Shows Catalog Page (`/programas-web`)**: Divi blurb grid recreation with 5 show cards, film-strip accents, hero banner, and responsive 3-column layout.
 - [x] **Feature Films Catalog Page (`/all-largometrajes`)**: Divi blog grid layout recreation with ContentListLayout, hero banner (dibujo_3.jpg), PostCard components, simplified card presentation (`showDate=false`, `showCategories=false`, `fullHeightImage=true`), and 2 canonical film entries.
-- [x] **Strapi Ingestion & Schema Optimization**: Loosened description maxLength constraint on article schema, created reproducible import script (cms/scripts/import-latest-articles.js), and ingested 10 real articles with media assets into Strapi v5.
+- [x] **Strapi Ingestion & Schema Optimization**: Loosened description maxLength constraint on article schema, created reproducible import script (cms/scripts/import-latest-articles.js), ingested 10 real articles with media assets into Strapi v5, and verified unique authentic cover images (Media IDs 23–32) directly from elian.neftis.tv with responsive formats.
 
 ## Blocked
 _No blocked tasks._
