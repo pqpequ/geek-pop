@@ -41,6 +41,48 @@ const canonicalFilms: Record<string, any> = {
       }
     ],
   },
+  "cine-superheroico": {
+    title: "Cine Superheroico",
+    description: "Un recorrido histórico y analítico exhaustivo sobre la evolución del subgénero de superhéroes en el cine, desde los primeros seriales cinematográficos hasta los megauniversos compartidos contemporáneos.",
+    cover: { url: "https://elian.neftis.tv/wp-content/uploads/2018/02/cine-superheroico.jpg" },
+    categories: [{ name: "Libros", slug: "libros" }, { name: "Cine", slug: "cine" }],
+    author: { name: "Elian Aguilar" },
+    blocks: [
+      {
+        __component: "shared.rich-text",
+        id: 103,
+        body: "Un recorrido histórico y analítico exhaustivo sobre la evolución del subgénero de superhéroes en el cine, desde los primeros seriales cinematográficos hasta los megauniversos compartidos contemporáneos.",
+      }
+    ],
+  },
+  "buenos-aires-rojo-sangre-20-anos": {
+    title: "Buenos Aires Rojo Sangre: 20 años",
+    description: "Libro antológico oficial conmemorativo que recopila dos décadas de historia, anécdotas, películas destacadas y testimonios clave del festival de cine fantástico y bizarro más longevo de Latinoamérica.",
+    cover: { url: "https://elian.neftis.tv/wp-content/uploads/2019/11/bars-20-anos.jpg" },
+    categories: [{ name: "Libros", slug: "libros" }, { name: "Cine", slug: "cine" }],
+    author: { name: "Elian Aguilar" },
+    blocks: [
+      {
+        __component: "shared.rich-text",
+        id: 104,
+        body: "Libro antológico oficial conmemorativo que recopila dos décadas de historia, anécdotas, películas destacadas y testimonios clave del festival de cine fantástico y bizarro más longevo de Latinoamérica.",
+      }
+    ],
+  },
+  "crianza-consciente": {
+    title: "Crianza Consciente",
+    description: "Una mirada humana, cercana y reflexiva sobre los desafíos de acompañar a las infancias en la era digital, fomentando el desarrollo emocional y el juego compartido en familia.",
+    cover: { url: "https://elian.neftis.tv/wp-content/uploads/2020/05/crianza-consciente.jpg" },
+    categories: [{ name: "Libros", slug: "libros" }, { name: "Sociedad", slug: "sociedad" }],
+    author: { name: "Elian Aguilar" },
+    blocks: [
+      {
+        __component: "shared.rich-text",
+        id: 105,
+        body: "Una mirada humana, cercana y reflexiva sobre los desafíos de acompañar a las infancias en la era digital, fomentando el desarrollo emocional y el juego compartido en familia.",
+      }
+    ],
+  },
 };
 
 let article: any = null;
@@ -70,7 +112,10 @@ export async function getStaticPaths() {
 
   const canonicalSlugs = [
     "rojo-sangre-10-anos-a-puro-genero",
-    "sangre-negra-aldo-knodell-debe-morir"
+    "sangre-negra-aldo-knodell-debe-morir",
+    "cine-superheroico",
+    "buenos-aires-rojo-sangre-20-anos",
+    "crianza-consciente"
   ];
   for (const cSlug of canonicalSlugs) {
     if (!strapiSlugs.has(cSlug)) {

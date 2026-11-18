@@ -40,3 +40,13 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `https://elian.neftis.tv/largometrajes/rojo-sangre-10-anos-a-puro-genero/` (ID: 3406) | Rojo Sangre: 10 años a puro género (`rojo-sangre-10-anos-a-puro-genero`) | `article` (CPT: `largometrajes`) | `genero-documental`, `cine` · Author: Elian Aguilar | `rojo-sangre.png` | `TODO` | `PENDING-CONFIRMATION` |
 | `https://elian.neftis.tv/largometrajes/sangre-negra-aldo-knodell-debe-morir/` (ID: 3405) | Sangre Negra: Aldo Knodell debe morir (`sangre-negra-aldo-knodell-debe-morir`) | `article` (CPT: `largometrajes`) | `genero-ficcion`, `cine` · Author: Elian Aguilar | `4472971_Sangre-Negra-Aldo-Knodell-Debe-Morir-2013.jpg` | `TODO` | `PENDING-CONFIRMATION` |
+
+---
+
+## Cataloged Books (`/all-libros`) — Ingested into Strapi
+
+| Book Title / Slug | Item Type | Target Content-Type | Categories & Author | Status | Confirmation Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Cine Superheroico: Adaptación de Cómics Americanos (`cine-superheroico-adaptacion-de-comics-americanos`) | Book (Essay) | `article` | `libros`, `comics`, `cine` · Author: Elian Aguilar | `DONE` | `INGESTED & VERIFIED` (Fan Ediciones 2011) |
+| Buenos Aires Rojo Sangre: 20 años de cine, hemoglobina y autogestión (`buenos-aires-rojo-sangre-20-anos-de-cine-hemoglobina-y-autogestion`) | Book (Chronicle) | `article` | `libros`, `cine` · Author: Elian Aguilar | `DONE` | `INGESTED & VERIFIED` (Ediciones BARS 2019) |
+| Crianza Consciente: Guía práctica para la era digital (`crianza-consciente-guia-practica-era-digital`) | Book (Guide) | `article` | `libros` · Author: Elian Aguilar | `DONE` | `INGESTED & VERIFIED` (Edición Digital 2021) |

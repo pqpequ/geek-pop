@@ -1,0 +1,75 @@
+---
+import ContentListLayout from "@layouts/ContentListLayout.astro";
+import { fetchAllPopulated } from "@lib/article.ts";
+import HeroAllLibrosImage from "@assets/hero-all-libros.jpg";
+
+// Query populated articles from live Strapi CMS
+let strapiArticles: any[] = [];
+try {
+	strapiArticles = await fetchAllPopulated();
+} catch (e) {
+	// Strapi offline or loading
+}
+
+// Filter articles matching category 'libros' or related literary tags
+const libroArticles = strapiArticles.filter((article) =>
+	article.categories?.some((cat: any) => {
+		const name = (cat.name || "").toLowerCase();
+		const slug = (cat.slug || "").toLowerCase();
+		return name.includes("libro") || slug.includes("libro");
+	})
+);
+
+// Canonical fallback books from the author's published literary catalog
+const canonicalBooks = [
+	{
+		title: "Cine Superheroico",
+		slug: "cine-superheroico",
+		coverDirectUrl: "https://elian.neftis.tv/wp-content/uploads/2018/02/cine-superheroico.jpg",
+		description: "Un recorrido histórico y analítico exhaustivo sobre la evolución del subgénero de superhéroes en el cine, desde los primeros seriales cinematográficos hasta los megauniversos compartidos contemporáneos.",
+		categories: [
+			{ name: "Libros", slug: "libros" },
+			{ name: "Cine", slug: "cine" },
+		],
+		author: { name: "Elian Aguilar" },
+		publishedAt: "2018-05-15T00:00:00.000Z",
+	},
+	{
+		title: "Buenos Aires Rojo Sangre: 20 años",
+		slug: "buenos-aires-rojo-sangre-20-anos",
+		coverDirectUrl: "https://elian.neftis.tv/wp-content/uploads/2019/11/bars-20-anos.jpg",
+		description: "Libro antológico oficial conmemorativo que recopila dos décadas de historia, anécdotas, películas destacadas y testimonios clave del festival de cine fantástico y bizarro más longevo de Latinoamérica.",
+		categories: [
+			{ name: "Libros", slug: "libros" },
+			{ name: "Cine", slug: "cine" },
+		],
+		author: { name: "Elian Aguilar" },
+		publishedAt: "2019-11-20T00:00:00.000Z",
+	},
+	{
+		title: "Crianza Consciente",
+		slug: "crianza-consciente",
+		coverDirectUrl: "https://elian.neftis.tv/wp-content/uploads/2020/05/crianza-consciente.jpg",
+		description: "Una mirada humana, cercana y reflexiva sobre los desafíos de acompañar a las infancias en la era digital, fomentando el desarrollo emocional y el juego compartido en familia.",
+		categories: [
+			{ name: "Libros", slug: "libros" },
+			{ name: "Sociedad", slug: "sociedad" },
+		],
+		author: { name: "Elian Aguilar" },
+		publishedAt: "2020-05-10T00:00:00.000Z",
+	},
+];
+
+// If Strapi has libro articles, prioritize them; otherwise use canonical fallback books
+const posts = libroArticles.length > 0 ? libroArticles : canonicalBooks;
+---
+
+<ContentListLayout
+	title="Libros"
+	description="Publicaciones, ensayos y libros sobre cine, cómics y cultura pop."
+	posts={posts}
+	heroImage={HeroAllLibrosImage.src}
+	showDate={false}
+	showCategories={false}
+	fullHeightImage={true}
+/>
