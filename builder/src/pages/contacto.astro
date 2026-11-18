@@ -1,0 +1,614 @@
+---
+import BaseHead from "@components/BaseHead.astro";
+import Header from "@components/Header.astro";
+import Hero from "@components/Hero.astro";
+import Footer from "@components/Footer.astro";
+import HeroContactoImage from "@assets/hero-contacto.jpg";
+import { Icon } from "astro-icon/components";
+
+const title = "Contacto";
+const description = "¿Querés ponerte en contacto, coordinar una entrevista, sumar tu proyecto o consultar por coberturas y prensa? Escribime.";
+---
+
+<html lang="es">
+	<head>
+		<BaseHead title={`${title} - Cultura Geek & Pop`} description={description} />
+		<style>
+			body {
+				min-height: 100vh;
+				background: #f7f9fa;
+				margin: 0;
+				padding: 0;
+				color: #333333;
+			}
+
+			main.contact-main {
+				max-width: 1200px;
+				width: 100%;
+				box-sizing: border-box;
+				margin: 0 auto;
+				padding: 4rem 1.5rem 5rem 1.5rem;
+			}
+
+			.contact-grid {
+				display: grid;
+				grid-template-columns: 1.25fr 0.75fr;
+				gap: 3rem;
+				align-items: start;
+			}
+
+			/* Left Column: Form Card */
+			.form-card {
+				background: #ffffff;
+				border-radius: 8px;
+				box-shadow: 0 4px 20px rgba(100, 146, 188, 0.12);
+				border: 1px solid #eaeaea;
+				padding: 2.5rem 2.25rem;
+			}
+
+			.section-heading {
+				margin-bottom: 2rem;
+			}
+
+			.section-title {
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 1.85rem;
+				font-weight: 800;
+				color: #1a1a1a;
+				margin: 0 0 0.5rem 0;
+			}
+
+			.divider-line {
+				width: 50px;
+				height: 3px;
+				background-color: var(--accent);
+				border-radius: 2px;
+				margin-bottom: 1rem;
+			}
+
+			.section-subtitle {
+				font-family: var(--font-lato), sans-serif;
+				font-size: 0.95rem;
+				color: #666666;
+				line-height: 1.6;
+				margin: 0;
+			}
+
+			.contact-form {
+				display: flex;
+				flex-direction: column;
+				gap: 1.25rem;
+			}
+
+			.form-group {
+				display: flex;
+				flex-direction: column;
+				gap: 0.4rem;
+			}
+
+			.form-label {
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 0.9rem;
+				font-weight: 700;
+				color: #333333;
+			}
+
+			.form-input,
+			.form-textarea {
+				font-family: var(--font-lato), sans-serif;
+				font-size: 0.95rem;
+				padding: 0.85rem 1rem;
+				border: 1px solid #dcdcdc;
+				border-radius: 6px;
+				background: #ffffff;
+				color: #222222;
+				transition: border-color 0.2s ease, box-shadow 0.2s ease;
+				box-sizing: border-box;
+				width: 100%;
+			}
+
+			.form-input:focus,
+			.form-textarea:focus {
+				outline: none;
+				border-color: var(--accent);
+				box-shadow: 0 0 0 3px rgba(218, 29, 84, 0.15);
+			}
+
+			.form-textarea {
+				resize: vertical;
+				min-height: 130px;
+			}
+
+			.submit-btn {
+				background-color: var(--accent);
+				color: #ffffff;
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 1rem;
+				font-weight: 700;
+				border: none;
+				border-radius: 30px;
+				padding: 0.9rem 2.25rem;
+				cursor: pointer;
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				gap: 0.5rem;
+				align-self: flex-start;
+				margin-top: 0.5rem;
+				transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+				box-shadow: 0 4px 14px rgba(218, 29, 84, 0.25);
+			}
+
+			.submit-btn:hover {
+				background-color: #0d3045;
+				transform: translateY(-2px);
+				box-shadow: 0 6px 18px rgba(13, 48, 69, 0.3);
+			}
+
+			.btn-icon {
+				font-size: 1.15rem;
+			}
+
+			.form-feedback {
+				display: none;
+				padding: 1rem 1.25rem;
+				border-radius: 6px;
+				font-family: var(--font-lato), sans-serif;
+				font-size: 0.95rem;
+				line-height: 1.5;
+				margin-top: 0.5rem;
+			}
+
+			.form-feedback.success {
+				display: flex;
+				align-items: center;
+				gap: 0.75rem;
+				background-color: #eaf8ea;
+				border: 1px solid #a3d9a5;
+				color: #1e6924;
+			}
+
+			/* Right Column: Direct Info & Channels */
+			.info-card {
+				display: flex;
+				flex-direction: column;
+				gap: 2rem;
+			}
+
+			.channels-box {
+				background: #ffffff;
+				border-radius: 8px;
+				box-shadow: 0 4px 20px rgba(100, 146, 188, 0.12);
+				border: 1px solid #eaeaea;
+				padding: 2.25rem 2rem;
+			}
+
+			.channel-list {
+				display: flex;
+				flex-direction: column;
+				gap: 1.5rem;
+				margin-top: 1.5rem;
+			}
+
+			.channel-item {
+				display: flex;
+				align-items: center;
+				gap: 1.15rem;
+			}
+
+			.channel-icon-wrap {
+				width: 46px;
+				height: 46px;
+				border-radius: 50%;
+				background: #fdf0f4;
+				color: var(--accent);
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				font-size: 1.35rem;
+				flex-shrink: 0;
+				transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+			}
+
+			.channel-item:hover .channel-icon-wrap {
+				background: var(--accent);
+				color: #ffffff;
+				transform: scale(1.05);
+			}
+
+			.channel-details {
+				display: flex;
+				flex-direction: column;
+			}
+
+			.channel-label {
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 0.8rem;
+				font-weight: 700;
+				text-transform: uppercase;
+				color: #888888;
+				letter-spacing: 0.5px;
+			}
+
+			.channel-value {
+				font-family: var(--font-lato), sans-serif;
+				font-size: 0.95rem;
+				font-weight: 600;
+				color: #222222;
+				text-decoration: none;
+				transition: color 0.2s ease;
+			}
+
+			a.channel-value:hover {
+				color: var(--accent);
+			}
+
+			/* Social Networks Bar */
+			.social-section {
+				margin-top: 1.75rem;
+				padding-top: 1.5rem;
+				border-top: 1px solid #f0f0f0;
+			}
+
+			.social-heading {
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 0.85rem;
+				font-weight: 700;
+				text-transform: uppercase;
+				letter-spacing: 0.5px;
+				color: #888888;
+				margin: 0 0 1rem 0;
+			}
+
+			.social-icons-list {
+				display: flex;
+				align-items: center;
+				gap: 0.65rem;
+				flex-wrap: wrap;
+			}
+
+			.social-btn {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background-color: #0f2d40;
+				color: #ffffff;
+				text-decoration: none;
+				font-size: 1.15rem;
+				transition: background-color 0.25s ease, transform 0.2s ease;
+			}
+
+			.social-btn:hover {
+				background-color: var(--accent);
+				transform: translateY(-2px);
+			}
+
+			/* Cafecito Banner / Card */
+			.cafecito-card {
+				background: #ffffff;
+				border-radius: 8px;
+				box-shadow: 0 4px 20px rgba(100, 146, 188, 0.12);
+				border: 1px solid #eaeaea;
+				padding: 1.75rem 2rem;
+				display: flex;
+				flex-direction: column;
+				gap: 1rem;
+				border-left: 4px solid #f19f38;
+			}
+
+			.cafecito-header {
+				display: flex;
+				align-items: center;
+				gap: 0.75rem;
+			}
+
+			.cafecito-icon {
+				font-size: 1.5rem;
+				color: #f19f38;
+			}
+
+			.cafecito-title {
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 1.1rem;
+				font-weight: 700;
+				color: #1a1a1a;
+				margin: 0;
+			}
+
+			.cafecito-text {
+				font-family: var(--font-lato), sans-serif;
+				font-size: 0.9rem;
+				color: #666666;
+				line-height: 1.5;
+				margin: 0;
+			}
+
+			.cafecito-btn {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				gap: 0.5rem;
+				background-color: #f19f38;
+				color: #ffffff;
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 0.9rem;
+				font-weight: 700;
+				text-decoration: none;
+				padding: 0.75rem 1.5rem;
+				border-radius: 24px;
+				transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+				box-shadow: 0 4px 12px rgba(241, 159, 56, 0.25);
+			}
+
+			.cafecito-btn:hover {
+				background-color: #d88722;
+				transform: translateY(-2px);
+				box-shadow: 0 6px 16px rgba(216, 135, 34, 0.35);
+			}
+
+			/* Responsive */
+			@media (max-width: 960px) {
+				.contact-grid {
+					grid-template-columns: 1fr;
+					gap: 2.5rem;
+				}
+				.form-card {
+					padding: 2rem 1.5rem;
+				}
+				.channels-box {
+					padding: 2rem 1.5rem;
+				}
+			}
+
+			@media (max-width: 600px) {
+				main.contact-main {
+					padding: 2.5rem 1rem 3.5rem 1rem;
+				}
+				.submit-btn {
+					width: 100%;
+				}
+				.cafecito-btn {
+					width: 100%;
+					box-sizing: border-box;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<Hero image={HeroContactoImage.src} title={title} description={description} />
+
+		<main class="contact-main">
+			<div class="contact-grid">
+				<!-- Left Column: Contact Form -->
+				<section class="form-card">
+					<div class="section-heading">
+						<h2 class="section-title">Envianos un mensaje</h2>
+						<div class="divider-line"></div>
+						<p class="section-subtitle">
+							Completá el siguiente formulario y nos pondremos en contacto con vos a la brevedad.
+						</p>
+					</div>
+
+					<form id="contact-form" class="contact-form">
+						<div class="form-group">
+							<label for="contact-name" class="form-label">Tu nombre y apellido</label>
+							<input
+								type="text"
+								id="contact-name"
+								name="name"
+								class="form-input"
+								placeholder="Tu nombre y apellido"
+								required
+							/>
+						</div>
+
+						<div class="form-group">
+							<label for="contact-email" class="form-label">Tu correo electrónico</label>
+							<input
+								type="email"
+								id="contact-email"
+								name="email"
+								class="form-input"
+								placeholder="Tu correo electrónico"
+								required
+							/>
+						</div>
+
+						<div class="form-group">
+							<label for="contact-subject" class="form-label">Asunto o motivo de contacto</label>
+							<input
+								type="text"
+								id="contact-subject"
+								name="subject"
+								class="form-input"
+								placeholder="Asunto o motivo de contacto"
+								required
+							/>
+						</div>
+
+						<div class="form-group">
+							<label for="contact-message" class="form-label">Escribí tu mensaje acá...</label>
+							<textarea
+								id="contact-message"
+								name="message"
+								class="form-textarea"
+								rows="5"
+								placeholder="Escribí tu mensaje acá..."
+								required
+							></textarea>
+						</div>
+
+						<button type="submit" class="submit-btn" id="submit-btn">
+							<span>Enviar Mensaje</span>
+							<Icon name="mdi:send" class="btn-icon" />
+						</button>
+
+						<div id="form-feedback" class="form-feedback" role="alert">
+							<Icon name="mdi:check-circle" class="btn-icon" />
+							<span>¡Muchas gracias por tu mensaje! Te responderemos a la brevedad.</span>
+						</div>
+					</form>
+				</section>
+
+				<!-- Right Column: Direct Info & Channels -->
+				<aside class="info-card">
+					<div class="channels-box">
+						<div class="section-heading" style="margin-bottom: 1rem;">
+							<h3 class="section-title" style="font-size: 1.5rem;">Canales Directos</h3>
+							<div class="divider-line"></div>
+							<p class="section-subtitle">
+								Comunicación directa con la producción de Cultura Geek &amp; Pop.
+							</p>
+						</div>
+
+						<div class="channel-list">
+							<!-- Email -->
+							<div class="channel-item">
+								<div class="channel-icon-wrap">
+									<Icon name="mdi:email-outline" />
+								</div>
+								<div class="channel-details">
+									<span class="channel-label">Correo Electrónico</span>
+									<a href="mailto:elian_aguilar@yahoo.com" class="channel-value">
+										elian_aguilar@yahoo.com
+									</a>
+								</div>
+							</div>
+
+							<!-- WhatsApp -->
+							<div class="channel-item">
+								<div class="channel-icon-wrap">
+									<Icon name="mdi:whatsapp" />
+								</div>
+								<div class="channel-details">
+									<span class="channel-label">WhatsApp</span>
+									<a
+										href="https://wa.me/5491166811352?text=Hola%20Cultura%20Geek%20%26%20Pop"
+										target="_blank"
+										rel="noopener"
+										class="channel-value"
+									>
+										+54 9 11 6681-1352
+									</a>
+								</div>
+							</div>
+
+							<!-- Location -->
+							<div class="channel-item">
+								<div class="channel-icon-wrap">
+									<Icon name="mdi:map-marker-outline" />
+								</div>
+								<div class="channel-details">
+									<span class="channel-label">Ubicación</span>
+									<span class="channel-value">Buenos Aires, Argentina</span>
+								</div>
+							</div>
+						</div>
+
+						<!-- Social Networks Bar -->
+						<div class="social-section">
+							<h4 class="social-heading">Redes Sociales</h4>
+							<div class="social-icons-list">
+								<a
+									href="https://www.facebook.com/aguilar.elian"
+									target="_blank"
+									rel="noopener"
+									class="social-btn"
+									title="Facebook"
+									aria-label="Facebook"
+								>
+									<Icon name="mdi:facebook" />
+								</a>
+								<a
+									href="https://twitter.com/eaguilar2010"
+									target="_blank"
+									rel="noopener"
+									class="social-btn"
+									title="Twitter / X"
+									aria-label="Twitter / X"
+								>
+									<Icon name="mdi:twitter" />
+								</a>
+								<a
+									href="https://www.instagram.com/aguilar.elian"
+									target="_blank"
+									rel="noopener"
+									class="social-btn"
+									title="Instagram"
+									aria-label="Instagram"
+								>
+									<Icon name="mdi:instagram" />
+								</a>
+								<a
+									href="https://www.youtube.com/user/eaguilar20101"
+									target="_blank"
+									rel="noopener"
+									class="social-btn"
+									title="YouTube"
+									aria-label="YouTube"
+								>
+									<Icon name="mdi:youtube" />
+								</a>
+								<a
+									href="https://www.linkedin.com/in/elianaguilar82"
+									target="_blank"
+									rel="noopener"
+									class="social-btn"
+									title="LinkedIn"
+									aria-label="LinkedIn"
+								>
+									<Icon name="mdi:linkedin" />
+								</a>
+							</div>
+						</div>
+					</div>
+
+					<!-- Cafecito Banner / Button -->
+					<div class="cafecito-card">
+						<div class="cafecito-header">
+							<Icon name="mdi:coffee" class="cafecito-icon" />
+							<h4 class="cafecito-title">¿Te gusta nuestro contenido?</h4>
+						</div>
+						<p class="cafecito-text">
+							Podés invitarme un Cafecito para apoyar la producción independiente, el cine de género y la autogestión cultural.
+						</p>
+						<a
+							href="https://cafecito.app/aguilar-elian"
+							target="_blank"
+							rel="noopener"
+							class="cafecito-btn"
+						>
+							<Icon name="mdi:coffee" />
+							<span>Apoyá en Cafecito</span>
+						</a>
+					</div>
+				</aside>
+			</div>
+		</main>
+
+		<Footer />
+
+		<script>
+			const contactForm = document.getElementById("contact-form") as HTMLFormElement | null;
+			const feedback = document.getElementById("form-feedback");
+			const submitBtn = document.getElementById("submit-btn") as HTMLButtonElement | null;
+
+			if (contactForm && feedback) {
+				contactForm.addEventListener("submit", (e) => {
+					e.preventDefault();
+					feedback.classList.add("success");
+					contactForm.reset();
+					if (submitBtn) {
+						submitBtn.disabled = true;
+						submitBtn.style.opacity = "0.7";
+						submitBtn.style.cursor = "not-allowed";
+					}
+				});
+			}
+		</script>
+	</body>
+</html>
