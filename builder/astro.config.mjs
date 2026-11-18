@@ -11,5 +11,6 @@ export default defineConfig({
 	integrations: [mdx(), sitemap(), icon()],
 	redirects: {
 		'/home/all-posts': '/all-posts',
+		'/categorias/medios-digitales': '/category/medios-digitales',
 	},
 });

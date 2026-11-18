@@ -1,0 +1,19 @@
+---
+import { fetchAll as fetchAllCategories } from '@lib/categories';
+
+export async function getStaticPaths() {
+	try {
+		const categories = await fetchAllCategories();
+		return categories
+			.filter((c) => c.slug !== 'medios-digitales')
+			.map((c) => ({
+				params: { slug: c.slug },
+			}));
+	} catch (e) {
+		return [];
+	}
+}
+
+const { slug } = Astro.params;
+return Astro.redirect(`/category/${slug}/`, 301);
+---

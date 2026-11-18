@@ -158,10 +158,16 @@ async function importLatestArticles() {
       author: ['find', 'findOne'],
     });
 
-    console.log('\n--- Ensuring Categories ("Cine", "Reseñas") ---');
+    console.log('\n--- Ensuring Categories ("Cine", "Reseñas", "Medios Digitales") ---');
     const requiredCategories = [
       { name: 'Cine', slug: 'cine' },
       { name: 'Reseñas', slug: 'resenas' },
+      {
+        name: 'Medios Digitales',
+        slug: 'medios-digitales',
+        description:
+          'Artículos, crónicas de periodismo digital, análisis de medios online, podcasts y producciones para plataformas de streaming.',
+      },
     ];
     await ensureCategories(strapi, requiredCategories);
 
