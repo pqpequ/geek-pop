@@ -1,7 +1,15 @@
 ---
 import StrapiImage from "@components/StrapiImage.astro"
 
-const { name, avatar, synopsis } = Astro.props
+interface Props {
+	name: string;
+	avatar?: any;
+	synopsis?: string;
+	slug?: string;
+}
+
+const { name, avatar, synopsis, slug } = Astro.props;
+const authorSlug = slug || (name && name.toLowerCase().includes("elian") ? "elian" : (name ? name.toLowerCase().replace(/[^a-z0-9]+/g, '-') : "elian"));
 ---
 
 <div class="author-box">
@@ -11,7 +19,7 @@ const { name, avatar, synopsis } = Astro.props
 		</div>
 	)}
 	<div class="author-details">
-		<span class="author-name">{name}</span>
+		<a href={`/author/${authorSlug}`} class="author-name">{name}</a>
 		{synopsis && <p class="author-synopsis">{synopsis}</p>}
 	</div>
 </div>
@@ -29,6 +37,11 @@ const { name, avatar, synopsis } = Astro.props
 		font-weight: 700;
 		font-size: 1.2rem;
 		color: #1a1a1a;
+		text-decoration: none;
+		transition: color 0.2s ease;
+	}
+	.author-name:hover {
+		color: #DA1D54;
 	}
 	.author-synopsis {
 		font-family: var(--font-lato), sans-serif;

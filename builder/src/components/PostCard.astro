@@ -10,6 +10,7 @@ interface Category {
 
 interface Author {
 	name: string;
+	slug?: string;
 }
 
 interface Props {
@@ -107,7 +108,12 @@ if (publishedDate) {
 			{author && (
 				<div class="card-author">
 					<Icon name="mdi:account" class="author-icon" />
-					<span class="author-name">{author.name}</span>
+					<a
+						href={`/author/${author.slug || (author.name && author.name.toLowerCase().includes('elian') ? 'elian' : author.name ? author.name.toLowerCase().replace(/[^a-z0-9]+/g, '-') : 'elian')}`}
+						class="author-name"
+					>
+						{author.name}
+					</a>
 				</div>
 			)}
 		</div>
@@ -264,5 +270,10 @@ if (publishedDate) {
 	}
 	.author-name {
 		color: #777;
+		text-decoration: none;
+		transition: color 0.2s ease;
+	}
+	.author-name:hover {
+		color: var(--accent);
 	}
 </style>
