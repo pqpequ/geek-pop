@@ -1,0 +1,529 @@
+---
+import BaseHead from "@components/BaseHead.astro";
+import Header from "@components/Header.astro";
+import Hero from "@components/Hero.astro";
+import Footer from "@components/Footer.astro";
+import HeroRedesImage from "@assets/hero-redes.jpg";
+import PerfilImage from "@assets/perfil.jpg";
+import { Image } from "astro:assets";
+import { Icon } from "astro-icon/components";
+
+const title = "Redes Sociales";
+const description = "Conectemos en todas las plataformas y comunidades de Cultura Geek & Pop.";
+
+const socialLinks = [
+	{
+		platform: "YouTube",
+		url: "https://www.youtube.com/user/eaguilar20101",
+		icon: "mdi:youtube",
+		brandColor: "#FF0000",
+		bgLight: "#fff0f0",
+		description: "Canal oficial: Análisis de cine, Bruncheando Cine, Novedades Comiqueras y entrevistas",
+		badge: "Videos & Series",
+	},
+	{
+		platform: "Instagram",
+		url: "https://www.instagram.com/aguilar.elian",
+		icon: "mdi:instagram",
+		brandColor: "#E1306C",
+		bgLight: "#fdf0f5",
+		description: "@aguilar.elian: Cobertura de festivales, novedades diarias, fotos y micro-reseñas",
+		badge: "Comunidad & Fotos",
+	},
+	{
+		platform: "X / Twitter",
+		url: "https://twitter.com/eaguilar2010",
+		icon: "mdi:twitter",
+		brandColor: "#1DA1F2",
+		bgLight: "#f0f8ff",
+		description: "@eaguilar2010: Noticias al instante, hilos de debate sobre cine y cultura pop",
+		badge: "Noticias & Hilos",
+	},
+	{
+		platform: "Facebook",
+		url: "https://www.facebook.com/aguilar.elian",
+		icon: "mdi:facebook",
+		brandColor: "#1877F2",
+		bgLight: "#f0f5ff",
+		description: "Página de la comunidad cinéfila, publicaciones y transmisiones en vivo",
+		badge: "Página Oficial",
+	},
+	{
+		platform: "LinkedIn",
+		url: "https://www.linkedin.com/in/elianaguilar82",
+		icon: "mdi:linkedin",
+		brandColor: "#0A66C2",
+		bgLight: "#f0f6fc",
+		description: "Perfil profesional: Realización cinematográfica, docencia universitaria y producción",
+		badge: "Perfil Profesional",
+	},
+	{
+		platform: "Comunidad WhatsApp",
+		url: "https://chat.whatsapp.com/EQuPUtcPzEdIZVlT8JyyNw",
+		icon: "mdi:whatsapp",
+		brandColor: "#25D366",
+		bgLight: "#f0fbf4",
+		description: "Grupo oficial de difusión y debate directo con la comunidad Geek & Pop",
+		badge: "Chat Directo",
+	},
+	{
+		platform: "Cafecito",
+		url: "https://cafecito.app/aguilar-elian",
+		icon: "mdi:coffee",
+		brandColor: "#00B4D8",
+		bgLight: "#eff9fc",
+		description: "Apoyá el periodismo y la creación de contenidos independiente invitando un café",
+		badge: "Apoyo Creador",
+	},
+	{
+		platform: "Contacto Directo",
+		url: "mailto:elian_aguilar@yahoo.com",
+		icon: "mdi:email-outline",
+		brandColor: "#DA1D54",
+		bgLight: "#fdf0f4",
+		description: "elian_aguilar@yahoo.com: Prensa, acreditaciones y propuestas profesionales",
+		badge: "Prensa & Trabajo",
+	},
+];
+
+const ecosystemLinks = [
+	{
+		title: "Programas Web",
+		url: "/programas-web",
+		icon: "mdi:television-play",
+		description: "Series, podcasts y ciclos de streaming",
+	},
+	{
+		title: "Largometrajes",
+		url: "/all-largometrajes",
+		icon: "mdi:filmstrip",
+		description: "Producciones de cine de género y documental",
+	},
+	{
+		title: "Libros",
+		url: "/all-libros",
+		icon: "mdi:book-open-page-variant",
+		description: "Publicaciones y ensayos culturales",
+	},
+	{
+		title: "Periodismo G&P",
+		url: "/en-otros-medios",
+		icon: "mdi:newspaper-variant-outline",
+		description: "Coberturas y participaciones en medios",
+	},
+];
+---
+
+<html lang="es">
+	<head>
+		<BaseHead title={`${title} - Cultura Geek & Pop`} description={description} />
+		<style>
+			body {
+				min-height: 100vh;
+				background: #f7f9fa;
+				margin: 0;
+				padding: 0;
+				color: #333333;
+			}
+
+			main.redes-main {
+				max-width: 1080px;
+				width: 100%;
+				box-sizing: border-box;
+				margin: 0 auto;
+				padding: 3rem 1.5rem 5rem 1.5rem;
+				display: flex;
+				flex-direction: column;
+				gap: 3rem;
+			}
+
+			/* Centered Profile Card */
+			.profile-card {
+				background: #ffffff;
+				border-radius: 12px;
+				box-shadow: 0 6px 25px rgba(100, 146, 188, 0.12);
+				border: 1px solid #eaeaea;
+				padding: 2.75rem 2rem;
+				text-align: center;
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				box-sizing: border-box;
+			}
+
+			.avatar-wrap {
+				width: 120px;
+				height: 120px;
+				border-radius: 50%;
+				overflow: hidden;
+				border: 4px solid #ffffff;
+				box-shadow: 0 6px 20px rgba(0, 0, 0, 0.14);
+				margin-bottom: 1.25rem;
+				flex-shrink: 0;
+			}
+
+			.avatar-img {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+				display: block;
+			}
+
+			.profile-name {
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 1.75rem;
+				font-weight: 800;
+				color: #1a1a1a;
+				margin: 0 0 0.5rem 0;
+				line-height: 1.2;
+			}
+
+			.handle-pill {
+				display: inline-block;
+				background-color: #fdf0f4;
+				color: #da1d54;
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 0.85rem;
+				font-weight: 700;
+				padding: 5px 16px;
+				border-radius: 20px;
+				letter-spacing: 0.3px;
+				margin-bottom: 1.15rem;
+			}
+
+			.bio-summary {
+				font-family: var(--font-lato), sans-serif;
+				font-size: 1.05rem;
+				line-height: 1.6;
+				color: #555555;
+				max-width: 580px;
+				margin: 0 auto;
+			}
+
+			/* Social Links Grid */
+			.section-header {
+				text-align: center;
+				margin-bottom: 0.5rem;
+			}
+
+			.section-title {
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 1.5rem;
+				font-weight: 800;
+				color: #1a1a1a;
+				margin: 0 0 0.4rem 0;
+			}
+
+			.divider-center {
+				width: 50px;
+				height: 3px;
+				background-color: var(--accent);
+				border-radius: 2px;
+				margin: 0 auto 0.5rem auto;
+			}
+
+			.social-grid {
+				display: grid;
+				grid-template-columns: repeat(2, minmax(0, 1fr));
+				gap: 1.5rem;
+				width: 100%;
+			}
+
+			.social-card {
+				background: #ffffff;
+				border: 1px solid #eaeaea;
+				border-radius: 10px;
+				padding: 1.4rem 1.5rem;
+				display: flex;
+				align-items: center;
+				gap: 1.25rem;
+				text-decoration: none;
+				box-shadow: 0 4px 16px rgba(100, 146, 188, 0.08);
+				transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+				position: relative;
+				overflow: hidden;
+			}
+
+			.social-card:hover {
+				transform: translateY(-3px);
+				box-shadow: 0 8px 26px rgba(100, 146, 188, 0.18);
+			}
+
+			.icon-box {
+				width: 54px;
+				height: 54px;
+				border-radius: 12px;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				font-size: 1.85rem;
+				flex-shrink: 0;
+				transition: transform 0.2s ease;
+			}
+
+			.social-card:hover .icon-box {
+				transform: scale(1.08);
+			}
+
+			.card-info {
+				display: flex;
+				flex-direction: column;
+				flex-grow: 1;
+				min-width: 0;
+			}
+
+			.card-header-row {
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				gap: 0.5rem;
+				margin-bottom: 0.35rem;
+			}
+
+			.platform-name {
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 1.15rem;
+				font-weight: 700;
+				color: #1a1a1a;
+				margin: 0;
+			}
+
+			.card-badge {
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 0.72rem;
+				font-weight: 700;
+				text-transform: uppercase;
+				letter-spacing: 0.5px;
+				padding: 3px 8px;
+				border-radius: 4px;
+				background-color: #f4f6f8;
+				color: #666666;
+				flex-shrink: 0;
+			}
+
+			.card-desc {
+				font-family: var(--font-lato), sans-serif;
+				font-size: 0.88rem;
+				line-height: 1.45;
+				color: #666666;
+				margin: 0;
+				display: -webkit-box;
+				-webkit-line-clamp: 2;
+				-webkit-box-orient: vertical;
+				overflow: hidden;
+			}
+
+			.arrow-icon {
+				font-size: 1.25rem;
+				color: #bbbbbb;
+				flex-shrink: 0;
+				transition: transform 0.2s ease, color 0.2s ease;
+			}
+
+			.social-card:hover .arrow-icon {
+				transform: translateX(3px);
+				color: var(--accent);
+			}
+
+			/* Ecosystem Navigation Section */
+			.ecosystem-section {
+				background: #ffffff;
+				border: 1px solid #eaeaea;
+				border-radius: 12px;
+				padding: 2.25rem 2rem;
+				box-shadow: 0 4px 20px rgba(100, 146, 188, 0.08);
+			}
+
+			.ecosystem-heading {
+				text-align: center;
+				margin-bottom: 1.75rem;
+			}
+
+			.ecosystem-title {
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 1.35rem;
+				font-weight: 800;
+				color: #1a1a1a;
+				margin: 0 0 0.4rem 0;
+			}
+
+			.ecosystem-grid {
+				display: grid;
+				grid-template-columns: repeat(4, minmax(0, 1fr));
+				gap: 1.25rem;
+			}
+
+			.ecosystem-card {
+				background: #fafbfc;
+				border: 1px solid #eef1f4;
+				border-radius: 8px;
+				padding: 1.25rem 1rem;
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				text-align: center;
+				text-decoration: none;
+				gap: 0.5rem;
+				transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+			}
+
+			.ecosystem-card:hover {
+				transform: translateY(-3px);
+				box-shadow: 0 6px 18px rgba(100, 146, 188, 0.15);
+				border-color: var(--accent);
+			}
+
+			.ecosystem-icon-wrap {
+				width: 44px;
+				height: 44px;
+				border-radius: 50%;
+				background: #fdf0f4;
+				color: var(--accent);
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				font-size: 1.35rem;
+				margin-bottom: 0.25rem;
+				transition: background-color 0.2s ease, color 0.2s ease;
+			}
+
+			.ecosystem-card:hover .ecosystem-icon-wrap {
+				background-color: var(--accent);
+				color: #ffffff;
+			}
+
+			.ecosystem-card-title {
+				font-family: var(--font-raleway), sans-serif;
+				font-size: 0.95rem;
+				font-weight: 700;
+				color: #1a1a1a;
+				margin: 0;
+			}
+
+			.ecosystem-card-desc {
+				font-family: var(--font-lato), sans-serif;
+				font-size: 0.8rem;
+				color: #777777;
+				line-height: 1.35;
+				margin: 0;
+			}
+
+			/* Responsive */
+			@media (max-width: 900px) {
+				.social-grid {
+					grid-template-columns: 1fr;
+					gap: 1.25rem;
+				}
+				.ecosystem-grid {
+					grid-template-columns: repeat(2, minmax(0, 1fr));
+					gap: 1rem;
+				}
+				.profile-card {
+					padding: 2.25rem 1.5rem;
+				}
+			}
+
+			@media (max-width: 600px) {
+				main.redes-main {
+					padding: 2rem 1rem 3.5rem 1rem;
+					gap: 2.25rem;
+				}
+				.social-card {
+					padding: 1.15rem 1.25rem;
+				}
+				.ecosystem-grid {
+					grid-template-columns: 1fr;
+					gap: 0.85rem;
+				}
+				.profile-name {
+					font-size: 1.5rem;
+				}
+				.bio-summary {
+					font-size: 0.95rem;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<Hero image={HeroRedesImage.src} title={title} description={description} />
+
+		<main class="redes-main">
+			<!-- 1. Centered Profile Card -->
+			<section class="profile-card">
+				<div class="avatar-wrap">
+					<Image
+						src={PerfilImage}
+						alt="Elian Aguilar"
+						class="avatar-img"
+						width={240}
+						height={240}
+						loading="eager"
+					/>
+				</div>
+				<h1 class="profile-name">Elian Aguilar</h1>
+				<span class="handle-pill">@aguilar.elian · Cultura Geek &amp; Pop</span>
+				<p class="bio-summary">
+					Escritor, realizador audiovisual y comunicador geek. Seguime para debates cinéfilos, reseñas de cómics, cobertura de festivales y cultura pop.
+				</p>
+			</section>
+
+			<!-- 2. Social Links Grid -->
+			<section class="social-section-wrapper">
+				<div class="section-header">
+					<h2 class="section-title">Nuestras Comunidades y Plataformas</h2>
+					<div class="divider-center"></div>
+				</div>
+
+				<div class="social-grid">
+					{socialLinks.map((link) => (
+						<a
+							href={link.url}
+							target={link.url.startsWith("mailto:") ? "_self" : "_blank"}
+							rel={link.url.startsWith("mailto:") ? "" : "noopener"}
+							class="social-card"
+							style={`--card-hover-border: ${link.brandColor};`}
+						>
+							<div
+								class="icon-box"
+								style={`background-color: ${link.bgLight}; color: ${link.brandColor};`}
+							>
+								<Icon name={link.icon} />
+							</div>
+							<div class="card-info">
+								<div class="card-header-row">
+									<h3 class="platform-name">{link.platform}</h3>
+									<span class="card-badge">{link.badge}</span>
+								</div>
+								<p class="card-desc">{link.description}</p>
+							</div>
+							<Icon name="mdi:chevron-right" class="arrow-icon" />
+						</a>
+					))}
+				</div>
+			</section>
+
+			<!-- 3. Ecosystem Navigation Bar -->
+			<section class="ecosystem-section">
+				<div class="ecosystem-heading">
+					<h2 class="ecosystem-title">Explorá el Ecosistema Geek &amp; Pop</h2>
+					<div class="divider-center"></div>
+				</div>
+
+				<div class="ecosystem-grid">
+					{ecosystemLinks.map((item) => (
+						<a href={item.url} class="ecosystem-card">
+							<div class="ecosystem-icon-wrap">
+								<Icon name={item.icon} />
+							</div>
+							<h3 class="ecosystem-card-title">{item.title}</h3>
+							<p class="ecosystem-card-desc">{item.description}</p>
+						</a>
+					))}
+				</div>
+			</section>
+		</main>
+
+		<Footer />
+	</body>
+</html>
