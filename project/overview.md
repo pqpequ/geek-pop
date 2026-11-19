@@ -6,7 +6,7 @@ Executive status dashboard tracking the transition from WordPress (Divi) to Stra
 | :--- | :--- | :--- | :--- |
 | **TODO** | 6 | 7 | 13 |
 | **IN-PROGRESS** | 0 | 0 | 0 |
-| **DONE** | 20 | 14 | 34 |
+| **DONE** | 21 | 14 | 35 |
 | **BLOCKED** | 0 | 0 | 0 |
 | **CANCELED** | 0 | 0 | 0 |
 

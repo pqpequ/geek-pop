@@ -1,0 +1,130 @@
+---
+import ContentListLayout from "@layouts/ContentListLayout.astro";
+import { fetchAllPopulated } from "@lib/article.ts";
+import HeroEnOtrosMediosImage from "@assets/hero-en-otros-medios.jpg";
+
+// Query populated articles from live Strapi CMS
+let strapiArticles: any[] = [];
+try {
+	strapiArticles = await fetchAllPopulated();
+} catch (e) {
+	// Strapi offline or loading
+}
+
+// Filter articles matching category 'periodismo' or 'medios-digitales'
+const periodismoArticles = strapiArticles.filter((article) =>
+	article.categories?.some((cat: any) => {
+		const name = (cat.name || "").toLowerCase();
+		const slug = (cat.slug || "").toLowerCase();
+		return (
+			name.includes("periodismo") ||
+			slug.includes("periodismo") ||
+			name.includes("medios") ||
+			slug.includes("medios-digitales")
+		);
+	})
+);
+
+// Canonical portfolio items representing the author's trajectory in journalism and media
+const canonicalPortfolio = [
+	{
+		title: "Malditos Nerds / Infobae: Coberturas y Columnas de Cine Pop",
+		slug: "malditos-nerds-infobae-columnas-cine-pop",
+		coverDirectUrl: "https://elian.neftis.tv/wp-content/uploads/2018/02/rojo-sangre.png",
+		description:
+			"Columnas de opinión, coberturas de festivales internacionales y análisis sobre cine fantástico, sagas cinematográficas y adaptaciones de cómics.",
+		categories: [
+			{ name: "Periodismo", slug: "periodismo" },
+			{ name: "Medios Digitales", slug: "medios-digitales" },
+		],
+		mainCategory: { name: "Periodismo", slug: "periodismo" },
+		author: { name: "Elian Aguilar" },
+		publishedAt: "2022-04-10T12:00:00.000Z",
+	},
+	{
+		title: "Radio Con Vos: Columna de Cultura Pop en «Más o Menos Bien»",
+		slug: "radio-con-vos-mas-o-menos-bien-columna",
+		coverDirectUrl: "https://elian.neftis.tv/wp-content/uploads/2018/02/4472971_Sangre-Negra-Aldo-Knodell-Debe-Morir-2013.jpg",
+		description:
+			"Participaciones radiales semanales dedicadas a las novedades de la cartelera, cine independiente, series de streaming y cultura geek en Radio Con Vos FM 89.9.",
+		categories: [
+			{ name: "Periodismo", slug: "periodismo" },
+			{ name: "Medios Digitales", slug: "medios-digitales" },
+		],
+		mainCategory: { name: "Periodismo", slug: "periodismo" },
+		author: { name: "Elian Aguilar" },
+		publishedAt: "2021-08-15T12:00:00.000Z",
+	},
+	{
+		title: "Agencia Paco Urondo: Ensayos sobre Cine Nacional y Cultura Popular",
+		slug: "agencia-paco-urondo-analisis-cultural-cine-nacional",
+		coverDirectUrl: "https://elian.neftis.tv/wp-content/uploads/2018/02/cine-superheroico.jpg",
+		description:
+			"Artículos y ensayos críticos sobre las políticas de fomento cinematográfico, la identidad del cine de género argentino y la autogestión cultural.",
+		categories: [
+			{ name: "Periodismo", slug: "periodismo" },
+			{ name: "Medios Digitales", slug: "medios-digitales" },
+		],
+		mainCategory: { name: "Periodismo", slug: "periodismo" },
+		author: { name: "Elian Aguilar" },
+		publishedAt: "2020-11-20T12:00:00.000Z",
+	},
+	{
+		title: "Radio Colmena: Conducción de «La Previa Cinéfila»",
+		slug: "radio-colmena-la-previa-cinefila-conduccion",
+		coverDirectUrl: "https://elian.neftis.tv/wp-content/uploads/2019/11/bars-20-anos.jpg",
+		description:
+			"Ciclo radial en vivo con entrevistas a directores, debates acalorados sobre estrenos y recomendaciones de películas de culto y cine fantástico.",
+		categories: [
+			{ name: "Periodismo", slug: "periodismo" },
+			{ name: "Medios Digitales", slug: "medios-digitales" },
+		],
+		mainCategory: { name: "Periodismo", slug: "periodismo" },
+		author: { name: "Elian Aguilar" },
+		publishedAt: "2019-06-05T12:00:00.000Z",
+	},
+	{
+		title: "Revista Cine Fantástico y Bizarro: Edición y Artículos Especiales",
+		slug: "revista-cine-fantastico-y-bizarro-edicion",
+		coverDirectUrl: "https://elian.neftis.tv/wp-content/uploads/2018/02/rojo-sangre.png",
+		description:
+			"Labor editorial, rescate de joyas ocultas del cine clase B, retrospectivas de directores legendarios y crónicas del festival Buenos Aires Rojo Sangre.",
+		categories: [
+			{ name: "Periodismo", slug: "periodismo" },
+			{ name: "Medios Digitales", slug: "medios-digitales" },
+		],
+		mainCategory: { name: "Periodismo", slug: "periodismo" },
+		author: { name: "Elian Aguilar" },
+		publishedAt: "2018-03-12T12:00:00.000Z",
+	},
+	{
+		title: "AMCI: Masterclasses sobre Género y Divulgación Audiovisual",
+		slug: "amci-masterclass-divulgacion-audiovisual",
+		coverDirectUrl: "https://elian.neftis.tv/wp-content/uploads/2020/05/crianza-consciente.jpg",
+		description:
+			"Conferencias, talleres y masterclasses sobre lenguaje audiovisual, producción de bajo presupuesto y narrativa superheroica para escuelas y colectivos de cine.",
+		categories: [
+			{ name: "Periodismo", slug: "periodismo" },
+			{ name: "Medios Digitales", slug: "medios-digitales" },
+		],
+		mainCategory: { name: "Periodismo", slug: "periodismo" },
+		author: { name: "Elian Aguilar" },
+		publishedAt: "2022-09-18T12:00:00.000Z",
+	},
+];
+
+// Combine Strapi results with canonical items (deduplicating by slug)
+const existingSlugs = new Set(periodismoArticles.map((a) => a.slug));
+const missingCanonical = canonicalPortfolio.filter((item) => !existingSlugs.has(item.slug));
+const posts = [...periodismoArticles, ...missingCanonical];
+---
+
+<ContentListLayout
+	title="Periodismo Geek & Pop"
+	description="Artículos, coberturas, columnas y participaciones en medios gráficos, radiales y digitales."
+	posts={posts}
+	heroImage={HeroEnOtrosMediosImage.src}
+	showDate={true}
+	showCategories={true}
+	fullHeightImage={false}
+/>

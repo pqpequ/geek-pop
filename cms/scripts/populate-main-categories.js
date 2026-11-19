@@ -124,6 +124,11 @@ async function populateMainCategories() {
       { name: 'Cómics', slug: 'comics' },
       { name: 'Documental', slug: 'documental' },
       { name: 'Ficción', slug: 'ficcion' },
+      {
+        name: 'Periodismo',
+        slug: 'periodismo',
+        description: 'Artículos, coberturas, columnas y participaciones en medios gráficos, radiales y digitales.',
+      },
     ];
 
     for (const ec of essentialCategories) {
