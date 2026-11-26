@@ -31,7 +31,15 @@ All migration and feature tasks must follow **Strict Delegation** using speciali
    - **Scope**: Maintains audit boards, migration boards, content backlogs, and inventory in `project/`.
    - **Permissions**: Pre-approved to write and update any documentation and markdown tracking files within the project folder. Tracks and documents the progress of all other agents.
 
-5. **Universal Safety Rules (All Agents)**:
+5. **`infra-specialist`**:
+   - **Scope**: Authors, structures, and tests Infrastructure as Code (IaC) using Terraform for Google Cloud Platform.
+   - **Permissions**: Pre-approved to write Terraform scripts (in `infra/`), run `terraform init`, `terraform fmt`, `terraform validate`, and `terraform plan`.
+   - **Boundaries**:
+     - MUST NEVER run `terraform apply` or `terraform destroy` without explicit user permission.
+     - MUST NOT put passwords, API keys, or raw credentials in scripts (use sensitive variables or Secret Manager).
+     - MUST mind costs and proactively suggest cheaper alternatives.
+
+6. **Universal Safety Rules (All Agents)**:
    - **Localhost & Dev Services Access**: All agents are pre-approved and explicitly permitted to connect to, probe, test, or curl `localhost` and `127.0.0.1` services (such as Strapi on port `1337` and Astro on port `4321`) whenever needed, without requiring additional user permission.
    - **Host Boundary**: All agents MUST ask for explicit user permission before writing outside the workspace directory or running commands with destructive side effects on the larger host system.
    - **Secrets & Env**: Never commit or log `.env` files or raw tokens.
