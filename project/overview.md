@@ -6,7 +6,7 @@ Executive status dashboard tracking the transition from WordPress (Divi) to Stra
 | :--- | :--- | :--- | :--- |
 | **TODO** | 5 | 7 | 12 |
 | **IN-PROGRESS** | 0 | 0 | 0 |
-| **DONE** | 24 | 14 | 38 |
+| **DONE** | 25 | 14 | 39 |
 | **BLOCKED** | 0 | 0 | 0 |
 | **CANCELED** | 0 | 0 | 0 |
 
@@ -20,3 +20,4 @@ Executive status dashboard tracking the transition from WordPress (Divi) to Stra
 4. **[Site Map & URL Architecture](./sitemap.md)**: Master routing reference, URL patterns, taxonomies, and 301 redirect matrix.
 5. **[Routes Simplification Proposal](./routes-proposal.csv)**: Proposed streamlined Spanish routing architecture removing hybrid/English prefixes and unifying taxonomy/author namespaces.
 6. **[GCP Deployment Guide](./gcp-deployment-guide.md)**: Cloud Run architecture, Cloud SQL (PostgreSQL), Cloud Storage, container Dockerfiles, build commands, and environment configuration.
+7. **[Terraform Infrastructure (GCP)](../infra/README.md)**: Complete modular HCL IaC for GCP Option 2 (Cloud Run v2, Cloud SQL, Cloud Storage, Secret Manager, Artifact Registry, IAM).

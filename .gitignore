@@ -65,3 +65,11 @@ Desktop.ini
 .eslintcache
 .tsbuildinfo
 
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+!**/terraform.tfvars.example
+

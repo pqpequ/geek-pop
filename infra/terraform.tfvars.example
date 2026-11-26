@@ -1,0 +1,36 @@
+# ==============================================================================
+# Geek-Pop Infrastructure Sample Variables
+# Copy to `terraform.tfvars` and customize for your GCP environment.
+# ==============================================================================
+
+# Google Cloud Project Configuration
+project_id  = "your-gcp-project-id"
+region      = "us-central1"
+environment = "production"
+app_name    = "geek-pop"
+
+# Cloud SQL PostgreSQL Configuration
+db_tier             = "db-f1-micro"
+db_disk_size_gb     = 10
+db_name             = "strapi"
+db_user             = "strapi"
+deletion_protection = false
+
+# Container Images (Use defaults for initial plan/apply, then update with built images)
+# e.g., us-central1-docker.pkg.dev/<project_id>/geek-pop-repo/cms:latest
+cms_image     = "us-docker.pkg.dev/cloudrun/container/hello"
+builder_image = "us-docker.pkg.dev/cloudrun/container/hello"
+
+# Cloud Run Scaling & Resources (scale-to-zero enabled by default)
+cms_min_instances = 0
+cms_max_instances = 3
+cms_cpu           = "1"
+cms_memory        = "1Gi"
+
+builder_min_instances = 0
+builder_max_instances = 5
+builder_cpu           = "1"
+builder_memory        = "512Mi"
+
+allow_unauthenticated_cms     = true
+allow_unauthenticated_builder = true
