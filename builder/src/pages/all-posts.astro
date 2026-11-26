@@ -3,6 +3,8 @@ import ContentListLayout from "@layouts/ContentListLayout.astro";
 import { fetchAllPopulated } from "@lib/article.ts";
 import HeroAllPostsImage from "@assets/hero-all-posts.jpg";
 
+export const prerender = true;
+
 // Strictly fetch articles from Strapi
 const posts = await fetchAllPopulated();
 ---

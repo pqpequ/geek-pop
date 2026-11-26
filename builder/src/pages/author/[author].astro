@@ -10,6 +10,8 @@ import { Image } from "astro:assets";
 import { Icon } from "astro-icon/components";
 import { fetchAllPopulated } from "@lib/article";
 
+export const prerender = true;
+
 export async function getStaticPaths() {
 	let articles = [];
 	try {

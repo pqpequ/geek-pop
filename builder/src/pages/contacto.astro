@@ -6,6 +6,8 @@ import Footer from "@components/Footer.astro";
 import HeroContactoImage from "@assets/hero-contacto.jpg";
 import { Icon } from "astro-icon/components";
 
+export const prerender = true;
+
 const title = "Contacto";
 const description = "¿Querés ponerte en contacto, coordinar una entrevista, sumar tu proyecto o consultar por coberturas y prensa? Escribime.";
 ---
@@ -166,6 +168,15 @@ const description = "¿Querés ponerte en contacto, coordinar una entrevista, su
 				background-color: #eaf8ea;
 				border: 1px solid #a3d9a5;
 				color: #1e6924;
+			}
+
+			.form-feedback.error {
+				display: flex;
+				align-items: center;
+				gap: 0.75rem;
+				background-color: #fde8e8;
+				border: 1px solid #f8b4b4;
+				color: #9b1c1c;
 			}
 
 			/* Right Column: Direct Info & Channels */
@@ -598,14 +609,68 @@ const description = "¿Querés ponerte en contacto, coordinar una entrevista, su
 			const submitBtn = document.getElementById("submit-btn") as HTMLButtonElement | null;
 
 			if (contactForm && feedback) {
-				contactForm.addEventListener("submit", (e) => {
+				contactForm.addEventListener("submit", async (e) => {
 					e.preventDefault();
-					feedback.classList.add("success");
-					contactForm.reset();
+
+					const originalBtnText = submitBtn ? submitBtn.innerHTML : "";
 					if (submitBtn) {
 						submitBtn.disabled = true;
 						submitBtn.style.opacity = "0.7";
-						submitBtn.style.cursor = "not-allowed";
+						submitBtn.style.cursor = "wait";
+						submitBtn.innerHTML = `<span>Enviando...</span>`;
+					}
+
+					feedback.className = "form-feedback";
+					feedback.style.display = "none";
+
+					const formData = new FormData(contactForm);
+					const payload = {
+						name: formData.get("name")?.toString().trim() || "",
+						email: formData.get("email")?.toString().trim() || "",
+						subject: formData.get("subject")?.toString().trim() || "",
+						message: formData.get("message")?.toString().trim() || "",
+					};
+
+					try {
+						const res = await fetch("/api/contacto", {
+							method: "POST",
+							headers: {
+								"Content-Type": "application/json",
+							},
+							body: JSON.stringify(payload),
+						});
+
+						const json = await res.json();
+						if (res.ok && json.success) {
+							feedback.className = "form-feedback success";
+							feedback.style.display = "flex";
+							const msgSpan = feedback.querySelector("span");
+							if (msgSpan) {
+								msgSpan.textContent = "¡Muchas gracias por tu mensaje! Te responderemos a la brevedad.";
+							}
+							contactForm.reset();
+							if (submitBtn) {
+								submitBtn.disabled = true;
+								submitBtn.style.opacity = "0.7";
+								submitBtn.style.cursor = "not-allowed";
+								submitBtn.innerHTML = `<span>Mensaje Enviado</span>`;
+							}
+						} else {
+							throw new Error(json.error || "No se pudo enviar el mensaje.");
+						}
+					} catch (err: any) {
+						feedback.className = "form-feedback error";
+						feedback.style.display = "flex";
+						const msgSpan = feedback.querySelector("span");
+						if (msgSpan) {
+							msgSpan.textContent = err.message || "Ocurrió un error al enviar el mensaje. Por favor intenta nuevamente.";
+						}
+						if (submitBtn) {
+							submitBtn.disabled = false;
+							submitBtn.style.opacity = "1";
+							submitBtn.style.cursor = "pointer";
+							submitBtn.innerHTML = originalBtnText;
+						}
 					}
 				});
 			}

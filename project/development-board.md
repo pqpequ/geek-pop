@@ -10,7 +10,6 @@ _No tasks currently in progress._
 - [ ] **Social Share Bar**: Sticky social sharing buttons on articles (Deferred)
 - [ ] **Comments System**: Interactive comment submission & moderation engine (Deferred)
 - [ ] **Dynamic Live Feeds**: Widget `[ff id="2"]` (Deferred until RSS/social API configured)
-- [ ] **Contact Form Backend Integration**: Strapi `contact-submission` collection type, REST endpoint permissions, submission storage, and email notification handler for `/contacto` (Deferred to post-migration feature wave)
 - [ ] **Cafecito payment embed integration**: Interactive Cafecito widget (Deferred to banner link badge)
 
 ## Done
@@ -37,6 +36,7 @@ _No tasks currently in progress._
 - [x] **In Other Media Page (`/en-otros-medios`)**: Created `Periodismo` category in Strapi (`slug: periodismo`) and associated digital journalism articles via `cms/scripts/ensure-periodismo-category.js`. Implemented `builder/src/pages/en-otros-medios.astro` with `ContentListLayout.astro` and `hero-en-otros-medios.jpg`, incorporating 6 canonical portfolio items (Infobae, Radio Con Vos, Paco Urondo, Radio Colmena, Revista Cine Fantástico, AMCI). Updated `[category]/[slug].astro` to generate `/periodismo/[slug]/` detail routes. Verified clean production build generating 84 pages.
 - [x] **Social Link Tree Page (`/redes`)**: Implemented `builder/src/pages/redes.astro` with `Hero.astro` (`hero-redes.jpg`), centered profile header card (`perfil.jpg`), 8-channel social media grid (YouTube, Instagram, Twitter/X, Facebook, LinkedIn, WhatsApp Community, Cafecito, Email), and ecosystem quick-links bar. Verified clean production build generating `dist/redes/index.html` across 85 pages.
 - [x] **Author Archive Page (`/author/elian` / `/author/[author]`)**: Implemented dynamic author archive route at `builder/src/pages/author/[author].astro` with `Hero.astro` (`hero-author.jpg`), author profile card (`perfil.jpg`, bio, social channels bar), and 3-column article archive grid with `PostCard.astro`. Aligned `Author.astro` and `PostCard.astro` bylines to link to `/author/[slug]`. Verified clean production build generating `dist/author/elian/index.html` across 87 pages.
+- [x] **GCP Option 2 Hybrid Deployment Setup**: Configured Astro with `@astrojs/node` standalone server adapter, added `export const prerender = true` across all 87 static routes, created `/api/contacto` server endpoint with validation and Strapi forwarding, connected `/contacto` form to `/api/contacto`, added production multi-stage Dockerfiles for `builder/` and `cms/`, installed `pg` in `cms/`, created `contact-submission` Strapi schema, and authored `project/gcp-deployment-guide.md`. Verified clean hybrid build with 0 errors.
 
 ## Blocked
 _No blocked tasks._

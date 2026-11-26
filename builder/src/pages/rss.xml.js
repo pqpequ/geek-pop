@@ -4,6 +4,8 @@ import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 import { fetchAllPopulated } from '../lib/article';
 import { getArticleUrl } from '../lib/urls';
 
+export const prerender = true;
+
 export async function GET(context) {
 	let items = [];
 	try {

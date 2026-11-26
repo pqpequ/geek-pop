@@ -3,6 +3,8 @@ import { fetchAllPopulated } from '@lib/article';
 import { getArticleUrl } from '@lib/urls';
 import { getCollection } from 'astro:content';
 
+export const prerender = true;
+
 export async function getStaticPaths() {
 	const paths: { params: { slug: string }; props: { targetUrl: string } }[] = [];
 	try {

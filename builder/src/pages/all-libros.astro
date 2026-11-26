@@ -3,6 +3,8 @@ import ContentListLayout from "@layouts/ContentListLayout.astro";
 import { fetchAllPopulated } from "@lib/article.ts";
 import HeroAllLibrosImage from "@assets/hero-all-libros.jpg";
 
+export const prerender = true;
+
 // Query populated articles from live Strapi CMS
 let strapiArticles: any[] = [];
 try {

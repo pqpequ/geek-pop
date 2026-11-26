@@ -6,6 +6,8 @@ import Author from "@components/Author.astro";
 import { fetchAllPopulated, fetchOne } from "@lib/article.ts";
 import { strapi_image_url } from "@lib/strapi.ts";
 
+export const prerender = true;
+
 const { category, slug } = Astro.params;
 
 if (!slug || !category) {

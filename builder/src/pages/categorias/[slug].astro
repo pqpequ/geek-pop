@@ -1,6 +1,8 @@
 ---
 import { fetchAll as fetchAllCategories } from '@lib/categories';
 
+export const prerender = true;
+
 export async function getStaticPaths() {
 	try {
 		const categories = await fetchAllCategories();

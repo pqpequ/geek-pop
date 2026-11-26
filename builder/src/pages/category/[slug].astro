@@ -4,6 +4,8 @@ import { fetchAll as fetchAllCategories } from "@lib/categories";
 import { fetchAllPopulated } from "@lib/article";
 import HeroAllPostsImage from "@assets/hero-all-posts.jpg";
 
+export const prerender = true;
+
 export async function getStaticPaths() {
 	const categories = await fetchAllCategories();
 	const articles = await fetchAllPopulated();

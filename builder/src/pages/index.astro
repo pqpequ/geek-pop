@@ -8,6 +8,8 @@ import Sidebar from '../components/Sidebar.astro';
 import QuickNavCards from '../components/QuickNavCards.astro';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 import { fetchAllPopulated } from '@lib/article';
+
+export const prerender = true;
 import { fetchAll as fetchAllCategories } from '@lib/categories';
 import { strapi_image_url } from '@lib/strapi';
 import { getArticleUrl } from '@lib/urls';
