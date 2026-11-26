@@ -57,10 +57,6 @@ resource "google_cloud_run_v2_service" "strapi" {
         value = "0.0.0.0"
       }
       env {
-        name  = "PORT"
-        value = "1337"
-      }
-      env {
         name  = "DATABASE_CLIENT"
         value = "postgres"
       }
@@ -197,10 +193,6 @@ resource "google_cloud_run_v2_service" "builder" {
       env {
         name  = "HOST"
         value = "0.0.0.0"
-      }
-      env {
-        name  = "PORT"
-        value = "4321"
       }
       env {
         name  = "STRAPI_URL"
