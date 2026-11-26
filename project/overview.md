@@ -18,3 +18,4 @@ Executive status dashboard tracking the transition from WordPress (Divi) to Stra
 2. **[Content Backlog](./content-backlog.md)**: Catalog of copy, images, and entries to be ingested into the target Strapi instance upon confirmation.
 3. **[Pages Inventory](./pages-inventory.md)**: Mapping matrix of legacy WordPress/Divi URLs to destination Astro routes.
 4. **[Site Map & URL Architecture](./sitemap.md)**: Master routing reference, URL patterns, taxonomies, and 301 redirect matrix.
+5. **[Routes Simplification Proposal](./routes-proposal.csv)**: Proposed streamlined Spanish routing architecture removing hybrid/English prefixes and unifying taxonomy/author namespaces.
