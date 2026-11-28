@@ -49,19 +49,25 @@ resource "google_cloudbuild_trigger" "builder_on_demand" {
   description = "On-demand trigger to build the Astro Builder Docker image and deploy to Cloud Run"
   location    = var.region
 
-  filename = "cloudbuild-builder.yaml"
+  service_account = "projects/${var.project_id}/serviceAccounts/${local.cloudbuild_sa}"
+
+  source_to_build {
+    uri       = "https://github.com/pqpequ/geek-pop"
+    ref       = "refs/heads/main"
+    repo_type = "GITHUB"
+  }
+
+  git_file_source {
+    path      = "cloudbuild-builder.yaml"
+    uri       = "https://github.com/pqpequ/geek-pop"
+    revision  = "refs/heads/main"
+    repo_type = "GITHUB"
+  }
 
   substitutions = {
     _REGION       = var.region
     _REPO_NAME    = google_artifact_registry_repository.docker_repo.name
     _SERVICE_NAME = google_cloud_run_v2_service.builder.name
-  }
-
-  # Source repository configuration
-  source_to_build {
-    uri       = "https://github.com/pqpequ/geek-pop"
-    ref       = "refs/heads/main"
-    repo_type = "GITHUB"
   }
 
   tags = ["astro", "builder", "frontend"]
