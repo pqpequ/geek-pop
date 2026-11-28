@@ -14,7 +14,8 @@ resource "google_cloud_run_v2_service" "strapi" {
   ingress  = "INGRESS_TRAFFIC_ALL"
 
   template {
-    service_account = google_service_account.strapi_sa.email
+    execution_environment = "EXECUTION_ENVIRONMENT_GEN2"
+    service_account       = google_service_account.strapi_sa.email
 
     scaling {
       min_instance_count = var.cms_min_instances
@@ -165,7 +166,8 @@ resource "google_cloud_run_v2_service" "builder" {
   ingress  = "INGRESS_TRAFFIC_ALL"
 
   template {
-    service_account = google_service_account.builder_sa.email
+    execution_environment = "EXECUTION_ENVIRONMENT_GEN2"
+    service_account       = google_service_account.builder_sa.email
 
     scaling {
       min_instance_count = var.builder_min_instances
