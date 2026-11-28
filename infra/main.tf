@@ -9,7 +9,8 @@ locals {
     "secretmanager.googleapis.com",    # Secret Manager API
     "artifactregistry.googleapis.com", # Artifact Registry API
     "storage.googleapis.com",          # Cloud Storage API
-    "iam.googleapis.com"               # Identity and Access Management API
+    "iam.googleapis.com",              # Identity and Access Management API
+    "cloudbuild.googleapis.com"        # Cloud Build API
   ]
 }
 
