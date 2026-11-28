@@ -45,4 +45,4 @@ USER node
 
 EXPOSE 1337
 
-CMD ["node_modules/.bin/strapi", "start"]
+CMD ["npm", "run", "start"]
