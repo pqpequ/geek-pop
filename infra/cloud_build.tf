@@ -84,6 +84,7 @@ resource "google_cloudbuild_trigger" "builder_on_demand" {
     _REGION       = var.region
     _REPO_NAME    = google_artifact_registry_repository.docker_repo.name
     _SERVICE_NAME = google_cloud_run_v2_service.builder.name
+    _STRAPI_URL   = google_cloud_run_v2_service.strapi.uri
   }
 
   tags = ["astro", "builder", "frontend"]

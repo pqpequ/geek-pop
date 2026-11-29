@@ -8,6 +8,8 @@ steps:
       - 'build'
       - '--platform'
       - 'linux/amd64'
+      - '--build-arg'
+      - 'STRAPI_URL=${_STRAPI_URL}'
       - '-t'
       - '${_REGION}-docker.pkg.dev/${PROJECT_ID}/${_REPO_NAME}/builder:${SHORT_SHA}'
       - '-t'
@@ -46,6 +48,7 @@ substitutions:
   _REGION: 'us-central1'
   _REPO_NAME: 'geek-pop-repo'
   _SERVICE_NAME: 'geek-pop-builder'
+  _STRAPI_URL: 'https://geek-pop-cms-jnhshd7swa-uc.a.run.app'
 
 images:
   - '${_REGION}-docker.pkg.dev/${PROJECT_ID}/${_REPO_NAME}/builder:${SHORT_SHA}'

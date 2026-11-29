@@ -9,6 +9,8 @@ RUN npm ci
 
 COPY . .
 
+ARG STRAPI_URL
+ENV STRAPI_URL=${STRAPI_URL}
 ENV NODE_ENV=production
 RUN npm run build
 
