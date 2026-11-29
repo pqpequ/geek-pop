@@ -1,37 +1,49 @@
 # ==============================================================================
-# Cloud Build Service Account & Permissions for Deploying to Cloud Run
+# User-Managed Service Account for Cloud Build
+# (Google Cloud now requires user-managed service accounts for Build triggers)
 # ==============================================================================
 
-data "google_project" "current" {
-  project_id = var.project_id
+resource "google_service_account" "cloudbuild_sa" {
+  account_id   = "${var.app_name}-cloudbuild-sa"
+  display_name = "Geek-Pop Cloud Build Service Account"
+  description  = "Dedicated user-managed service account for Cloud Build triggers to build and deploy to Cloud Run"
 }
 
-# The default Cloud Build service account format: <PROJECT_NUMBER>@cloudbuild.gserviceaccount.com
-locals {
-  cloudbuild_sa = "${data.google_project.current.number}@cloudbuild.gserviceaccount.com"
-}
-
-# Allow Cloud Build to administer/update Cloud Run services
-resource "google_project_iam_member" "cloudbuild_run_admin" {
+# 1. Logging permissions: Write logs to Google Cloud Logging
+resource "google_project_iam_member" "cloudbuild_log_writer" {
   project = var.project_id
-  role    = "roles/run.admin"
-  member  = "serviceAccount:${local.cloudbuild_sa}"
+  role    = "roles/logging.logWriter"
+  member  = "serviceAccount:${google_service_account.cloudbuild_sa.email}"
 }
 
-# Allow Cloud Build to act as the Cloud Run runtime Service Account (builder_sa)
-resource "google_service_account_iam_member" "cloudbuild_actas_builder_sa" {
-  service_account_id = google_service_account.builder_sa.name
-  role               = "roles/iam.serviceAccountUser"
-  member             = "serviceAccount:${local.cloudbuild_sa}"
+# 2. Cloud Build Builder permission: Execute Cloud Build workflows
+resource "google_project_iam_member" "cloudbuild_build_worker" {
+  project = var.project_id
+  role    = "roles/cloudbuild.builds.builder"
+  member  = "serviceAccount:${google_service_account.cloudbuild_sa.email}"
 }
 
-# Allow Cloud Build to push images to Artifact Registry
+# 3. Artifact Registry: Read & write Docker images
 resource "google_artifact_registry_repository_iam_member" "cloudbuild_artifact_writer" {
   project    = var.project_id
   location   = var.region
   repository = google_artifact_registry_repository.docker_repo.name
   role       = "roles/artifactregistry.writer"
-  member     = "serviceAccount:${local.cloudbuild_sa}"
+  member     = "serviceAccount:${google_service_account.cloudbuild_sa.email}"
+}
+
+# 4. Cloud Run Admin: Deploy and update Cloud Run services
+resource "google_project_iam_member" "cloudbuild_run_admin" {
+  project = var.project_id
+  role    = "roles/run.admin"
+  member  = "serviceAccount:${google_service_account.cloudbuild_sa.email}"
+}
+
+# 5. Service Account User (actAs): Act as the runtime service account (builder_sa)
+resource "google_service_account_iam_member" "cloudbuild_actas_builder_sa" {
+  service_account_id = google_service_account.builder_sa.name
+  role               = "roles/iam.serviceAccountUser"
+  member             = "serviceAccount:${google_service_account.cloudbuild_sa.email}"
 }
 
 # ==============================================================================
@@ -42,14 +54,18 @@ resource "google_cloudbuild_trigger" "builder_on_demand" {
   depends_on = [
     google_project_service.enabled_apis,
     google_artifact_registry_repository.docker_repo,
-    google_cloud_run_v2_service.builder
+    google_cloud_run_v2_service.builder,
+    google_project_iam_member.cloudbuild_log_writer,
+    google_project_iam_member.cloudbuild_run_admin,
+    google_service_account_iam_member.cloudbuild_actas_builder_sa,
+    google_artifact_registry_repository_iam_member.cloudbuild_artifact_writer
   ]
 
   name        = "${var.app_name}-builder-deploy"
   description = "On-demand trigger to build the Astro Builder Docker image and deploy to Cloud Run"
   location    = var.region
 
-  service_account = "projects/${var.project_id}/serviceAccounts/${local.cloudbuild_sa}"
+  service_account = google_service_account.cloudbuild_sa.id
 
   source_to_build {
     uri       = "https://github.com/pqpequ/geek-pop"

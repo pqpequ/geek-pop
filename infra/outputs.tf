@@ -69,6 +69,11 @@ output "builder_service_account" {
   value       = google_service_account.builder_sa.email
 }
 
+output "cloudbuild_service_account" {
+  description = "The dedicated user-managed service account executing Cloud Build triggers."
+  value       = google_service_account.cloudbuild_sa.email
+}
+
 output "secret_manager_secret_ids" {
   description = "Secret Manager secret IDs storing the credentials."
   value = {
