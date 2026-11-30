@@ -30,6 +30,8 @@ exports/
 # Uploaded files
 public/uploads/*
 !public/uploads/.gitkeep
+cms/data/uploads/*
+!cms/data/uploads/.gitkeep
 
 # Database & SQLite files
 *.sql
