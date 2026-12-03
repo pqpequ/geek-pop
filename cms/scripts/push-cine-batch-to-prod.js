@@ -441,10 +441,19 @@ function extractMarkdownImageUrls(blocks) {
   return urls;
 }
 
+function normalizeIsoDate(raw) {
+  if (!raw) return null;
+  const d = new Date(raw);
+  if (Number.isNaN(d.getTime())) return null;
+  return d.toISOString();
+}
+
 /**
  * Build the verified Strapi v5 REST API payload for POST /api/articles and PUT /api/articles/:documentId.
  *
  * Verified against Strapi 5.40.0 core internals:
+ * - `date` (type: datetime) stores the original WordPress publication timestamp independently
+ *   of Strapi's system `publishedAt` (which Strapi v5 overwrites on every publish/re-publish).
  * - `cover` (type: media) expects the numeric `id` from `plugin::upload.file`.
  * - `author` / `mainCategory` (manyToOne relations) use LongHand `{ documentId }` to avoid the
  *   Strapi v5 `map-relation.js` `isNumeric()` quirk when a `documentId` begins with a digit.
@@ -460,6 +469,8 @@ function buildStrapiArticlePayload(article, { coverId, authorDocumentId, cineDoc
     uniqueCategoryDocIds.unshift(cineDocumentId);
   }
 
+  const editorialDate = normalizeIsoDate(article.publishedAt || article.createdAt);
+
   const data = {
     title: article.title,
     slug: normalizeStrapiUid(article.slug, article.title),
@@ -471,6 +482,10 @@ function buildStrapiArticlePayload(article, { coverId, authorDocumentId, cineDoc
     },
     blocks,
   };
+
+  if (editorialDate) {
+    data.date = editorialDate;
+  }
 
   if (coverId !== null && coverId !== undefined) {
     data.cover = coverId;
@@ -807,6 +822,9 @@ function runDryRun(batchData, articles, config) {
     if ('createdAt' in samplePayload.data || 'publishedAt' in samplePayload.data) {
       errors.push('Payload must not include non-writable timestamps (createdAt/publishedAt)');
     }
+    if (!samplePayload.data.date || !normalizeIsoDate(samplePayload.data.date)) {
+      errors.push('Payload missing valid ISO 8601 `date` (from article.publishedAt / article.createdAt)');
+    }
     if (!samplePayload.data.mainCategory?.documentId) {
       errors.push('Payload missing mainCategory.documentId');
     }
@@ -819,6 +837,7 @@ function runDryRun(batchData, articles, config) {
 
     console.log(
       `[${status}] [${i + 1}/${articles.length}] #${article.wp_id} ${article.slug} | ` +
+        `date=${samplePayload.data.date ? samplePayload.data.date.slice(0, 10) : 'MISSING'} | ` +
         `cover=${article.cover?.filename || 'NONE'} | inline=${(article.inlineImages || []).length} | ` +
         `mergedCats=${mergedCats.length} (${(article.categories || []).length} wpCats + ${(article.tags || []).length} wpTags) | ` +
         `blocks=${resolvedBlocks.length}`
@@ -832,12 +851,13 @@ function runDryRun(batchData, articles, config) {
   console.log(`Media files verified:    ${totalCoverFiles} cover + ${totalInlineFiles} inline = ${totalCoverFiles + totalInlineFiles} files`);
   console.log(`Unique categories+tags:  ${allUniqueTaxonomies.size} (deduplicated across batch)`);
   console.log(`Strapi v5 payload check: POST/PUT /api/articles?status=published`);
+  console.log(`  - date:         ISO 8601 datetime (original WordPress publishedAt)`);
   console.log(`  - cover:        numeric upload file id`);
   console.log(`  - author:       { documentId }`);
   console.log(`  - mainCategory: { documentId } (always 'cine')`);
   console.log(`  - categories:   { set: [{ documentId }, ...] }`);
   console.log(`  - blocks:       dynamic zone with live Strapi upload URLs substituted`);
-  console.log(`  - timestamps:   omitted from body (Strapi v5 stamps publishedAt on publish)`);
+  console.log(`  - timestamps:   system createdAt/publishedAt omitted (original WP date saved to 'date')`);
 
   if (failureCount > 0) {
     console.error(`\nDRY RUN FAILED with ${failureCount} article error(s).`);
@@ -879,6 +899,17 @@ async function verifyArticlesInProd(client, articles) {
       // 1. Published check
       if (!doc.publishedAt) {
         errors.push(`Article has null publishedAt (not published)`);
+      }
+
+      // 1b. Editorial `date` matches original WordPress publishedAt
+      const expectedDateIso = normalizeIsoDate(article.publishedAt || article.createdAt);
+      const actualDateIso = normalizeIsoDate(doc.date);
+      if (!actualDateIso) {
+        errors.push(`Missing or invalid custom 'date' field on published article (expected ${expectedDateIso || 'ISO datetime'})`);
+      } else if (expectedDateIso && new Date(actualDateIso).getTime() !== new Date(expectedDateIso).getTime()) {
+        errors.push(
+          `Editorial 'date' mismatch: expected "${expectedDateIso}", got "${actualDateIso}"`
+        );
       }
 
       // 2. mainCategory === 'cine'
@@ -960,7 +991,8 @@ async function verifyArticlesInProd(client, articles) {
     const tag = passed ? 'PASS' : 'FAIL';
     console.log(
       `[${tag}] [${i + 1}/${articles.length}] ${article.slug} ` +
-        `(docId=${doc?.documentId || 'N/A'}, mainCat=${doc?.mainCategory?.slug || 'N/A'}, ` +
+        `(docId=${doc?.documentId || 'N/A'}, date=${doc?.date ? doc.date.slice(0, 10) : 'MISSING'}, ` +
+        `mainCat=${doc?.mainCategory?.slug || 'N/A'}, ` +
         `cats=${doc?.categories?.length ?? 0}/${expectedSlugs.length}, ` +
         `inlineImgs=${doc ? extractMarkdownImageUrls(doc.blocks).length : 0}/${(article.inlineImages || []).length})`
     );
@@ -1029,7 +1061,7 @@ async function runLivePush(client, batchData, articles, args) {
   console.log(`Batch:           ${batchData.batch} (${articles.length} article(s))`);
   console.log(`Skip existing:   ${args.skipExisting ? 'yes' : 'no'}`);
   console.log(
-    `Note:            Strapi v5 REST API stamps publishedAt on publish; original WP dates remain in batch JSON & cine-inventory.json.\n`
+    `Note:            Original WordPress dates are persisted to the custom 'date' field (independent of Strapi's system publishedAt).\n`
   );
 
   // 1. Pre-load all existing categories into cache: slugLower -> category
@@ -1269,6 +1301,7 @@ async function runLivePush(client, batchData, articles, args) {
 
     console.log(
       `  -> ${action.toUpperCase()} & PUBLISHED: docId=${savedDoc.documentId} | ` +
+        `date=${savedDoc.date || payload.data.date || 'N/A'} | ` +
         `mainCategory=cine | categories=${categoryDocIds.length} | blocks=${resolvedBlocks.length}`
     );
 

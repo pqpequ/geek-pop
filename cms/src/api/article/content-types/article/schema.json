@@ -22,6 +22,10 @@
       "type": "uid",
       "targetField": "title"
     },
+    "date": {
+      "type": "datetime",
+      "required": false
+    },
     "cover": {
       "type": "media",
       "multiple": false,
