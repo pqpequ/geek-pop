@@ -11,3 +11,8 @@ yarn-error.log*
 .env
 .env.*
 *.db
+data/uploads
+data/batches
+data/*.sql
+public/uploads/*
+!public/uploads/.gitkeep
