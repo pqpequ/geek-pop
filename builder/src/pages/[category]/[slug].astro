@@ -3,7 +3,7 @@ import PostLayout from "@layouts/PostLayout.astro";
 import StrapiBlock from "@components/StrapiBlock.astro";
 import Categories from "@components/Categories.astro";
 import Author from "@components/Author.astro";
-import { fetchAllPopulated, fetchOne } from "@lib/article.ts";
+import { fetchAllPopulated, fetchOne, getArticleDate } from "@lib/article.ts";
 import { strapi_image_url } from "@lib/strapi.ts";
 
 export const prerender = true;
@@ -204,7 +204,7 @@ const metaParts: string[] = [];
 if (author?.name) {
   metaParts.push(`por ${author.name}`);
 }
-const rawDate = article.publishedAt || article.createdAt;
+const rawDate = getArticleDate(article);
 if (rawDate) {
   const parsedDate = new Date(rawDate);
   if (!Number.isNaN(parsedDate.getTime())) {

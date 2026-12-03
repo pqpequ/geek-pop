@@ -8,7 +8,7 @@ import HeroAuthorImage from "@assets/hero-author.jpg";
 import PerfilImage from "@assets/perfil.jpg";
 import { Image } from "astro:assets";
 import { Icon } from "astro-icon/components";
-import { fetchAllPopulated } from "@lib/article";
+import { fetchAllPopulated, sortArticlesByDateDesc } from "@lib/article";
 
 export const prerender = true;
 
@@ -21,12 +21,14 @@ export async function getStaticPaths() {
 	}
 
 	// Filter articles by author Elian (or fallback to all if author is not explicitly defined)
-	const elianPosts = articles.filter(
-		(post) =>
-			!post.author ||
-			post.author.name?.toLowerCase().includes("elian") ||
-			post.author.id === 2 ||
-			(post.author as any).slug === "elian"
+	const elianPosts = sortArticlesByDateDesc(
+		articles.filter(
+			(post) =>
+				!post.author ||
+				post.author.name?.toLowerCase().includes("elian") ||
+				post.author.id === 2 ||
+				(post.author as any).slug === "elian"
+		)
 	);
 
 	const authorPaths = [
@@ -34,7 +36,7 @@ export async function getStaticPaths() {
 			params: { author: "elian" },
 			props: {
 				authorName: "Elian Aguilar",
-				posts: elianPosts.length > 0 ? elianPosts : articles,
+				posts: elianPosts.length > 0 ? elianPosts : sortArticlesByDateDesc(articles),
 			},
 		},
 	];
@@ -57,7 +59,7 @@ export async function getStaticPaths() {
 	for (const [slug, data] of additionalAuthors.entries()) {
 		authorPaths.push({
 			params: { author: slug },
-			props: { authorName: data.authorName, posts: data.posts },
+			props: { authorName: data.authorName, posts: sortArticlesByDateDesc(data.posts) },
 		});
 	}
 
@@ -188,6 +190,7 @@ const socialLinks = [
 								description={post.description}
 								slug={post.slug}
 								cover={post.cover}
+								date={post.date}
 								publishedAt={post.publishedAt}
 								createdAt={post.createdAt}
 								categories={post.categories}

@@ -27,7 +27,9 @@ const { posts = [], title = "Ultimas publicaciones" } = Astro.props;
 						description={post.description}
 						slug={post.slug}
 						cover={post.cover}
-						publishedAt={post.publishedAt || post.createdAt}
+						date={post.date}
+						publishedAt={post.publishedAt}
+						createdAt={post.createdAt}
 						categories={post.categories}
 						mainCategory={post.mainCategory}
 						author={post.author}

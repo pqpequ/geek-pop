@@ -20,8 +20,9 @@ interface Props {
 	link?: string;
 	cover?: any;
 	coverDirectUrl?: string;
-	publishedAt?: string;
-	createdAt?: string;
+	date?: string | null;
+	publishedAt?: string | null;
+	createdAt?: string | null;
 	categories?: Category[];
 	mainCategory?: Category | null;
 	author?: Author;
@@ -37,6 +38,7 @@ const {
 	link,
 	cover,
 	coverDirectUrl,
+	date,
 	publishedAt,
 	createdAt,
 	categories,
@@ -49,16 +51,16 @@ const {
 const postLink = link || getArticleUrl({ slug, mainCategory, categories });
 
 const coverUrl = coverDirectUrl || (cover ? strapi_image_url(cover) : null);
-const publishedDate = publishedAt || createdAt;
+const displayDate = date || publishedAt || createdAt;
 
 // Format date to DD/MM/YY format exactly like the original site
 let formattedDateBadge = '';
-if (publishedDate) {
+if (displayDate) {
 	// If it is already in DD/MM/YY format (e.g. 07/10/26)
-	if (/^\d{2}\/\d{2}\/\d{2}$/.test(publishedDate)) {
-		formattedDateBadge = publishedDate;
+	if (/^\d{2}\/\d{2}\/\d{2}$/.test(displayDate)) {
+		formattedDateBadge = displayDate;
 	} else {
-		const dateObj = new Date(publishedDate);
+		const dateObj = new Date(displayDate);
 		if (!isNaN(dateObj.getTime())) {
 			formattedDateBadge = `${String(dateObj.getDate()).padStart(2, '0')}/${String(dateObj.getMonth() + 1).padStart(2, '0')}/${String(dateObj.getFullYear()).slice(-2)}`;
 		}

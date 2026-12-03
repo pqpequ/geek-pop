@@ -21,6 +21,7 @@ export interface StrapiArticle {
 	title: string;
 	description: string;
 	slug: string;
+	date?: string | null;
 	createdAt: string;
 	updatedAt: string;
 	publishedAt: string;
@@ -31,25 +32,52 @@ export interface StrapiArticle {
 	blocks?: any[];
 }
 
+export function getArticleDate(article: {
+	date?: string | null;
+	publishedAt?: string | null;
+	createdAt?: string | null;
+}): string | undefined {
+	return article.date || article.publishedAt || article.createdAt || undefined;
+}
+
+export function sortArticlesByDateDesc<
+	T extends { date?: string | null; publishedAt?: string | null; createdAt?: string | null }
+>(articles: T[]): T[] {
+	return [...articles].sort((a, b) => {
+		const timeA = new Date(getArticleDate(a) || 0).getTime();
+		const timeB = new Date(getArticleDate(b) || 0).getTime();
+		return (Number.isNaN(timeB) ? 0 : timeB) - (Number.isNaN(timeA) ? 0 : timeA);
+	});
+}
+
 export async function fetchAllArticles(): Promise<StrapiArticle[]> {
-	const res = await fetch(`${STRAPI_DOMAIN}/api/articles`);
+	const baseUrl = `${STRAPI_DOMAIN}/api/articles`;
+	const sortedUrl = `${baseUrl}?sort[0]=date:desc&sort[1]=publishedAt:desc`;
+	let res = await fetch(sortedUrl);
+	if (res.status === 400) {
+		res = await fetch(baseUrl);
+	}
 	if (!res.ok) {
 		throw new Error(`Failed to fetch articles from Strapi: ${res.status} ${res.statusText}`);
 	}
 	const json = await res.json();
-	return json.data || [];
+	return sortArticlesByDateDesc(json.data || []);
 }
 
 export const fetchAll = fetchAllArticles;
 
 export async function fetchAllPopulated(): Promise<StrapiArticle[]> {
-	const url = `${STRAPI_DOMAIN}/api/articles?populate[cover]=true&populate[author][populate][avatar]=true&populate[categories]=true&populate[mainCategory]=true`;
-	const res = await fetch(url);
+	const baseUrl = `${STRAPI_DOMAIN}/api/articles?populate[cover]=true&populate[author][populate][avatar]=true&populate[categories]=true&populate[mainCategory]=true`;
+	const sortedUrl = `${baseUrl}&sort[0]=date:desc&sort[1]=publishedAt:desc`;
+	let res = await fetch(sortedUrl);
+	if (res.status === 400) {
+		res = await fetch(baseUrl);
+	}
 	if (!res.ok) {
 		throw new Error(`Failed to fetch populated articles from Strapi: ${res.status} ${res.statusText}`);
 	}
 	const json = await res.json();
-	return json.data || [];
+	return sortArticlesByDateDesc(json.data || []);
 }
 
 export async function fetchOne(slug: string): Promise<StrapiArticle | undefined> {

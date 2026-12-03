@@ -1,7 +1,7 @@
 import { getCollection } from 'astro:content';
 import rss from '@astrojs/rss';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
-import { fetchAllPopulated } from '../lib/article';
+import { fetchAllPopulated, getArticleDate, sortArticlesByDateDesc } from '../lib/article';
 import { getArticleUrl } from '../lib/urls';
 
 export const prerender = true;
@@ -9,11 +9,11 @@ export const prerender = true;
 export async function GET(context) {
 	let items = [];
 	try {
-		const strapiArticles = await fetchAllPopulated();
+		const strapiArticles = sortArticlesByDateDesc(await fetchAllPopulated());
 		items = strapiArticles.map((article) => ({
 			title: article.title,
 			description: article.description,
-			pubDate: article.publishedAt || article.createdAt,
+			pubDate: getArticleDate(article),
 			link: getArticleUrl(article),
 		}));
 	} catch (e) {
