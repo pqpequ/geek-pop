@@ -5,7 +5,8 @@ Tasks covering Strapi schemas, Astro frontend components, styling, routing, and 
 ## In Progress
 _No tasks currently in progress._
 
-## Todo (Functionality-Heavy Components Deferred)
+## Todo
+- [ ] **Strapi API Pagination in Astro Builder (`builder/src/lib/article.ts`)**: `fetchAllPopulated()` and `fetchAllArticles()` currently query `/api/articles` without Strapi pagination parameters (`pagination[page]` / `pagination[pageSize]`), causing Strapi v5 to cap responses at its default 25 articles. Implement a full pagination loop across all Strapi pages so Astro builds include all migrated articles (329+ `cine` articles and counting).
 - [ ] **Interactive Search modal / dropdown**: Advanced search with filtering (Deferred - placeholder input in header)
 - [ ] **Social Share Bar**: Sticky social sharing buttons on articles (Deferred)
 - [ ] **Comments System**: Interactive comment submission & moderation engine (Deferred)
