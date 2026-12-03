@@ -29,6 +29,15 @@ resource "google_storage_bucket_iam_member" "strapi_media_user" {
   member = "serviceAccount:${google_service_account.strapi_sa.email}"
 }
 
+# Grant Storage Legacy Bucket Reader on the media uploads bucket for storage.buckets.get
+# Required by @strapi-community/strapi-provider-upload-google-cloud-storage; grants only
+# bucket metadata read and object/multipart upload listing (zero bucket admin/delete rights)
+resource "google_storage_bucket_iam_member" "strapi_media_bucket_reader" {
+  bucket = google_storage_bucket.media.name
+  role   = "roles/storage.legacyBucketReader"
+  member = "serviceAccount:${google_service_account.strapi_sa.email}"
+}
+
 # ==============================================================================
 # Service Account: Astro Builder Frontend
 # ==============================================================================
