@@ -1,0 +1,816 @@
+[
+  {
+    "wp_id": 15343,
+    "slug": "engendro-nightborn-terror-sobrenatural-grint",
+    "title": "Engendro: el oficio de ser mamá",
+    "publishedAt": "2026-08-08T19:00:00.000Z",
+    "batch": "Batch 1",
+    "excerpt_length": 261,
+    "audit": {
+      "length": 6539,
+      "imgCount": 4,
+      "lazyDataSrcCount": 0,
+      "srcsetCount": 4,
+      "figureCount": 4,
+      "figcaptionCount": 0,
+      "wpCaptionCount": 0,
+      "galleryCount": 0,
+      "diviShortcodeMatches": [],
+      "diviClassMatches": [],
+      "otherShortcodes": [],
+      "iframeSrcs": [],
+      "oembedBlocks": 0,
+      "blockquoteCount": 1,
+      "headings": {
+        "h2": 1
+      },
+      "ulCount": 0,
+      "olCount": 0,
+      "linkCount": 0,
+      "internalLinkCount": 0,
+      "externalLinkCount": 0,
+      "htmlEntities": [
+        "&#8230;"
+      ],
+      "spacingIssues": [
+        {
+          "type": "trailing_space_in_em_or_i",
+          "count": 1,
+          "examples": [
+            "o </em>"
+          ]
+        },
+        {
+          "type": "trailing_space_in_strong_or_b",
+          "count": 1,
+          "examples": [
+            "t </strong>"
+          ]
+        },
+        {
+          "type": "nested_em_strong",
+          "count": 2,
+          "examples": [
+            "<strong><em>",
+            "<strong><em>"
+          ]
+        }
+      ],
+      "gutenbergBlocks": [
+        "wp-block-heading",
+        "wp-block-paragraph",
+        "wp-block-quote",
+        "wp-block-quote-is-layout-flow",
+        "wp-block-image"
+      ],
+      "inlineStylesCount": 0,
+      "nbspCount": 0,
+      "brCount": 0,
+      "hrCount": 0,
+      "tableCount": 0,
+      "audioVideoCount": 0,
+      "scriptCount": 0,
+      "sampleImgTags": [
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/engendro-03-1024x576.jpg\" alt=\"\" class=\"wp-image-15337\" srcset=\"https://elian.neftis.tv/wp-content/uploads/engendro-03-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/engendro-03-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/engendro-03-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />",
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/engendro-02-1024x576.jpg\" alt=\"\" class=\"wp-image-15336\" srcset=\"https://elian.neftis.tv/wp-content/uploads/engendro-02-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/engendro-02-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/engendro-02-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />",
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/engendro-04-1024x576.jpg\" alt=\"\" class=\"wp-image-15338\" srcset=\"https://elian.neftis.tv/wp-content/uploads/engendro-04-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/engendro-04-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/engendro-04-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />"
+      ],
+      "sampleBlockquotes": [
+        "<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\">\n<p class=\"wp-block-paragraph\">La película sigue a una madre que comienza a sospechar que algo no está bien con su bebé recién nacido. Lo que al principio parece una inquietud prop"
+      ]
+    }
+  },
+  {
+    "wp_id": 15340,
+    "slug": "la-invitacion-invite-wilde-cruz-rogen-norton",
+    "title": "La Invitación: amor en tiempos de desconexión",
+    "publishedAt": "2026-08-07T16:00:00.000Z",
+    "batch": "Batch 1",
+    "excerpt_length": 273,
+    "audit": {
+      "length": 6776,
+      "imgCount": 4,
+      "lazyDataSrcCount": 0,
+      "srcsetCount": 4,
+      "figureCount": 4,
+      "figcaptionCount": 0,
+      "wpCaptionCount": 0,
+      "galleryCount": 0,
+      "diviShortcodeMatches": [],
+      "diviClassMatches": [],
+      "otherShortcodes": [],
+      "iframeSrcs": [],
+      "oembedBlocks": 0,
+      "blockquoteCount": 1,
+      "headings": {
+        "h2": 1
+      },
+      "ulCount": 0,
+      "olCount": 0,
+      "linkCount": 0,
+      "internalLinkCount": 0,
+      "externalLinkCount": 0,
+      "htmlEntities": [
+        "&#8230;"
+      ],
+      "spacingIssues": [
+        {
+          "type": "leading_space_in_em_or_i",
+          "count": 3,
+          "examples": [
+            "<em> L",
+            "<em> L",
+            "<em> L"
+          ]
+        },
+        {
+          "type": "trailing_space_in_em_or_i",
+          "count": 1,
+          "examples": [
+            "e </em>"
+          ]
+        },
+        {
+          "type": "leading_space_in_strong_or_b",
+          "count": 1,
+          "examples": [
+            "<strong> J"
+          ]
+        },
+        {
+          "type": "trailing_space_in_strong_or_b",
+          "count": 2,
+          "examples": [
+            ") </strong>",
+            ") </strong>"
+          ]
+        },
+        {
+          "type": "nested_em_strong",
+          "count": 3,
+          "examples": [
+            "<strong><em>",
+            "<strong><em>",
+            "<strong><em>"
+          ]
+        }
+      ],
+      "gutenbergBlocks": [
+        "wp-block-heading",
+        "wp-block-paragraph",
+        "wp-block-quote",
+        "wp-block-quote-is-layout-flow",
+        "wp-block-image"
+      ],
+      "inlineStylesCount": 0,
+      "nbspCount": 0,
+      "brCount": 0,
+      "hrCount": 0,
+      "tableCount": 0,
+      "audioVideoCount": 0,
+      "scriptCount": 0,
+      "sampleImgTags": [
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/la-invitacion-04-1024x576.jpg\" alt=\"\" class=\"wp-image-15333\" srcset=\"https://elian.neftis.tv/wp-content/uploads/la-invitacion-04-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/la-invitacion-04-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/la-invitacion-04-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />",
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/la-invitacion-02-1024x576.jpg\" alt=\"\" class=\"wp-image-15331\" srcset=\"https://elian.neftis.tv/wp-content/uploads/la-invitacion-02-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/la-invitacion-02-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/la-invitacion-02-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />",
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/la-invitacion-01-1024x576.jpg\" alt=\"\" class=\"wp-image-15330\" srcset=\"https://elian.neftis.tv/wp-content/uploads/la-invitacion-01-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/la-invitacion-01-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/la-invitacion-01-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />"
+      ],
+      "sampleBlockquotes": [
+        "<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\">\n<p class=\"wp-block-paragraph\">Joe y Angela están en una situación de pareja muy delicada y esta noche podría ser cuando todo se termine de derrumbar. Sus vecinos de arriba llegan "
+      ]
+    }
+  },
+  {
+    "wp_id": 14920,
+    "slug": "nada-es-lo-que-parece-3-resena-pelicula",
+    "title": "Nada es lo que parece 3: es exactamente lo que parece",
+    "publishedAt": "2025-11-13T18:56:36.000Z",
+    "batch": "Batch 4",
+    "excerpt_length": 295,
+    "audit": {
+      "length": 7037,
+      "imgCount": 4,
+      "lazyDataSrcCount": 0,
+      "srcsetCount": 4,
+      "figureCount": 4,
+      "figcaptionCount": 0,
+      "wpCaptionCount": 0,
+      "galleryCount": 0,
+      "diviShortcodeMatches": [],
+      "diviClassMatches": [],
+      "otherShortcodes": [],
+      "iframeSrcs": [],
+      "oembedBlocks": 0,
+      "blockquoteCount": 1,
+      "headings": {
+        "h2": 1
+      },
+      "ulCount": 0,
+      "olCount": 0,
+      "linkCount": 0,
+      "internalLinkCount": 0,
+      "externalLinkCount": 0,
+      "htmlEntities": [
+        "&#8230;"
+      ],
+      "spacingIssues": [
+        {
+          "type": "trailing_space_in_em_or_i",
+          "count": 1,
+          "examples": [
+            "s </em>"
+          ]
+        },
+        {
+          "type": "trailing_space_in_strong_or_b",
+          "count": 1,
+          "examples": [
+            "a </strong>"
+          ]
+        },
+        {
+          "type": "nested_em_strong",
+          "count": 4,
+          "examples": [
+            "<strong><em>",
+            "<strong><em>",
+            "<strong><em>"
+          ]
+        }
+      ],
+      "gutenbergBlocks": [
+        "wp-block-heading",
+        "wp-block-paragraph",
+        "wp-block-quote",
+        "wp-block-quote-is-layout-flow",
+        "wp-block-image"
+      ],
+      "inlineStylesCount": 0,
+      "nbspCount": 0,
+      "brCount": 0,
+      "hrCount": 0,
+      "tableCount": 0,
+      "audioVideoCount": 0,
+      "scriptCount": 0,
+      "sampleImgTags": [
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/nada-es-lo-que-parece-3-01-1024x576.jpg\" alt=\"\" class=\"wp-image-14910\" srcset=\"https://elian.neftis.tv/wp-content/uploads/nada-es-lo-que-parece-3-01-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/nada-es-lo-que-parece-3-01-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/nada-es-lo-que-parece-3-01-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />",
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/nada-es-lo-que-parece-3-04-1024x576.jpg\" alt=\"\" class=\"wp-image-14913\" srcset=\"https://elian.neftis.tv/wp-content/uploads/nada-es-lo-que-parece-3-04-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/nada-es-lo-que-parece-3-04-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/nada-es-lo-que-parece-3-04-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />",
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/nada-es-lo-que-parece-3-03-1024x576.jpg\" alt=\"\" class=\"wp-image-14912\" srcset=\"https://elian.neftis.tv/wp-content/uploads/nada-es-lo-que-parece-3-03-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/nada-es-lo-que-parece-3-03-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/nada-es-lo-que-parece-3-03-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />"
+      ],
+      "sampleBlockquotes": [
+        "<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\">\n<p class=\"wp-block-paragraph\">En esta tercera entrega de la franquicia, los Cuatro Jinetes regresan, pero no están solos. Una nueva generación de ilusionistas se une a ellos para "
+      ]
+    }
+  },
+  {
+    "wp_id": 14446,
+    "slug": "until-dawn-noche-de-terror-el-morbo-muerte",
+    "title": "Until Dawn – Noche de terror: el morbo del espectáculo de la muerte",
+    "publishedAt": "2025-04-25T16:00:00.000Z",
+    "batch": "Batch 8",
+    "excerpt_length": 222,
+    "audit": {
+      "length": 7154,
+      "imgCount": 4,
+      "lazyDataSrcCount": 0,
+      "srcsetCount": 4,
+      "figureCount": 4,
+      "figcaptionCount": 0,
+      "wpCaptionCount": 0,
+      "galleryCount": 0,
+      "diviShortcodeMatches": [],
+      "diviClassMatches": [],
+      "otherShortcodes": [],
+      "iframeSrcs": [],
+      "oembedBlocks": 0,
+      "blockquoteCount": 1,
+      "headings": {
+        "h2": 1
+      },
+      "ulCount": 0,
+      "olCount": 0,
+      "linkCount": 0,
+      "internalLinkCount": 0,
+      "externalLinkCount": 0,
+      "htmlEntities": [
+        "&#8211;",
+        "&#8230;"
+      ],
+      "spacingIssues": [
+        {
+          "type": "trailing_space_in_em_or_i",
+          "count": 2,
+          "examples": [
+            "n </em>",
+            "d </em>"
+          ]
+        },
+        {
+          "type": "nested_em_strong",
+          "count": 2,
+          "examples": [
+            "<strong><em>",
+            "<strong><em>"
+          ]
+        }
+      ],
+      "gutenbergBlocks": [
+        "wp-block-heading",
+        "wp-block-paragraph",
+        "wp-block-quote",
+        "wp-block-quote-is-layout-flow",
+        "wp-block-image"
+      ],
+      "inlineStylesCount": 0,
+      "nbspCount": 0,
+      "brCount": 0,
+      "hrCount": 0,
+      "tableCount": 0,
+      "audioVideoCount": 0,
+      "scriptCount": 0,
+      "sampleImgTags": [
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/until-dawn-03-1024x576.jpg\" alt=\"\" class=\"wp-image-14443\" srcset=\"https://elian.neftis.tv/wp-content/uploads/until-dawn-03-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/until-dawn-03-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/until-dawn-03-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />",
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/until-dawn-01-1024x576.jpg\" alt=\"\" class=\"wp-image-14441\" srcset=\"https://elian.neftis.tv/wp-content/uploads/until-dawn-01-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/until-dawn-01-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/until-dawn-01-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />",
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/until-dawn-04-1024x576.jpg\" alt=\"\" class=\"wp-image-14444\" srcset=\"https://elian.neftis.tv/wp-content/uploads/until-dawn-04-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/until-dawn-04-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/until-dawn-04-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />"
+      ],
+      "sampleBlockquotes": [
+        "<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\">\n<p class=\"wp-block-paragraph\">Un año después de que su hermana Melanie desapareciera misteriosamente, Clover y sus amigos se dirigen al remoto valle donde desapareció en busca de "
+      ]
+    }
+  },
+  {
+    "wp_id": 13989,
+    "slug": "kill-bienvenidos-al-tren",
+    "title": "Kill:  Bienvenidos al tren",
+    "publishedAt": "2024-09-06T16:00:00.000Z",
+    "batch": "Batch 11",
+    "excerpt_length": 269,
+    "audit": {
+      "length": 6210,
+      "imgCount": 4,
+      "lazyDataSrcCount": 0,
+      "srcsetCount": 4,
+      "figureCount": 4,
+      "figcaptionCount": 0,
+      "wpCaptionCount": 0,
+      "galleryCount": 0,
+      "diviShortcodeMatches": [],
+      "diviClassMatches": [],
+      "otherShortcodes": [],
+      "iframeSrcs": [],
+      "oembedBlocks": 0,
+      "blockquoteCount": 1,
+      "headings": {
+        "h2": 1
+      },
+      "ulCount": 0,
+      "olCount": 0,
+      "linkCount": 0,
+      "internalLinkCount": 0,
+      "externalLinkCount": 0,
+      "htmlEntities": [],
+      "spacingIssues": [
+        {
+          "type": "trailing_space_in_em_or_i",
+          "count": 3,
+          "examples": [
+            "l </em>",
+            "d </em>",
+            "a </em>"
+          ]
+        },
+        {
+          "type": "trailing_space_in_strong_or_b",
+          "count": 1,
+          "examples": [
+            "l </strong>"
+          ]
+        },
+        {
+          "type": "nested_em_strong",
+          "count": 1,
+          "examples": [
+            "<strong><em>"
+          ]
+        }
+      ],
+      "gutenbergBlocks": [
+        "wp-block-heading",
+        "wp-block-paragraph",
+        "wp-block-quote",
+        "wp-block-quote-is-layout-flow",
+        "wp-block-image"
+      ],
+      "inlineStylesCount": 0,
+      "nbspCount": 0,
+      "brCount": 0,
+      "hrCount": 0,
+      "tableCount": 0,
+      "audioVideoCount": 0,
+      "scriptCount": 0,
+      "sampleImgTags": [
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/kill-04-1024x576.jpg\" alt=\"\" class=\"wp-image-13987\" srcset=\"https://elian.neftis.tv/wp-content/uploads/kill-04-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/kill-04-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/kill-04-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />",
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/kill-03-1024x576.jpg\" alt=\"\" class=\"wp-image-13986\" srcset=\"https://elian.neftis.tv/wp-content/uploads/kill-03-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/kill-03-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/kill-03-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />",
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/kill-01-1024x576.jpg\" alt=\"\" class=\"wp-image-13984\" srcset=\"https://elian.neftis.tv/wp-content/uploads/kill-01-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/kill-01-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/kill-01-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />"
+      ],
+      "sampleBlockquotes": [
+        "<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\"><p>Cuando el comando de las fuerzas especiales Amrit (Lakshya) descubre que su verdadero amor, Tulika (Tanya Maniktala), está comprometida en contra de su voluntad, aborda un tren "
+      ]
+    }
+  },
+  {
+    "wp_id": 13357,
+    "slug": "anatomia-de-una-caida-la-unica-verdad-es-la-realidad",
+    "title": "Anatomía de una caída: la única verdad es la realidad",
+    "publishedAt": "2024-01-25T22:13:00.000Z",
+    "batch": "Batch 15",
+    "excerpt_length": 367,
+    "audit": {
+      "length": 9130,
+      "imgCount": 4,
+      "lazyDataSrcCount": 0,
+      "srcsetCount": 4,
+      "figureCount": 4,
+      "figcaptionCount": 0,
+      "wpCaptionCount": 0,
+      "galleryCount": 0,
+      "diviShortcodeMatches": [],
+      "diviClassMatches": [],
+      "otherShortcodes": [],
+      "iframeSrcs": [],
+      "oembedBlocks": 0,
+      "blockquoteCount": 1,
+      "headings": {
+        "h2": 1,
+        "h3": 3
+      },
+      "ulCount": 0,
+      "olCount": 0,
+      "linkCount": 0,
+      "internalLinkCount": 0,
+      "externalLinkCount": 0,
+      "htmlEntities": [
+        "&#8217;",
+        "&nbsp;"
+      ],
+      "spacingIssues": [
+        {
+          "type": "nested_em_strong",
+          "count": 2,
+          "examples": [
+            "<strong><em>",
+            "<strong><em>"
+          ]
+        }
+      ],
+      "gutenbergBlocks": [
+        "wp-block-heading",
+        "wp-block-paragraph",
+        "wp-block-quote",
+        "wp-block-quote-is-layout-flow",
+        "wp-block-image"
+      ],
+      "inlineStylesCount": 0,
+      "nbspCount": 1,
+      "brCount": 0,
+      "hrCount": 0,
+      "tableCount": 0,
+      "audioVideoCount": 0,
+      "scriptCount": 0,
+      "sampleImgTags": [
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/anatomia-de-una-caida-02-1024x576.jpg\" alt=\"\" class=\"wp-image-13328\" srcset=\"https://elian.neftis.tv/wp-content/uploads/anatomia-de-una-caida-02-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/anatomia-de-una-caida-02-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/anatomia-de-una-caida-02-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />",
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/anatomia-de-una-caida-03-1024x576.jpg\" alt=\"\" class=\"wp-image-13329\" srcset=\"https://elian.neftis.tv/wp-content/uploads/anatomia-de-una-caida-03-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/anatomia-de-una-caida-03-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/anatomia-de-una-caida-03-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />",
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/anatomia-de-una-caida-04-1024x576.jpg\" alt=\"\" class=\"wp-image-13330\" srcset=\"https://elian.neftis.tv/wp-content/uploads/anatomia-de-una-caida-04-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/anatomia-de-una-caida-04-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/anatomia-de-una-caida-04-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />"
+      ],
+      "sampleBlockquotes": [
+        "<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\"><p>Sandra (Sandra Hüller) es una escritora alemana que vive con su esposo francés, Samuel (Samuel Theis) y su hijo Daniel (Milo Machado Graner) de 11 años, quienes durante el últim"
+      ]
+    }
+  },
+  {
+    "wp_id": 12988,
+    "slug": "saw-x-el-juego-del-miedo-aqui-vamos-de-nuevo-con-sangre-y-tripas",
+    "title": "Saw X: El juego del miedo – Aquí vamos de nuevo con sangre y tripas",
+    "publishedAt": "2023-09-29T02:36:00.000Z",
+    "batch": "Batch 18",
+    "excerpt_length": 571,
+    "audit": {
+      "length": 10934,
+      "imgCount": 4,
+      "lazyDataSrcCount": 0,
+      "srcsetCount": 4,
+      "figureCount": 4,
+      "figcaptionCount": 0,
+      "wpCaptionCount": 0,
+      "galleryCount": 0,
+      "diviShortcodeMatches": [],
+      "diviClassMatches": [],
+      "otherShortcodes": [],
+      "iframeSrcs": [],
+      "oembedBlocks": 0,
+      "blockquoteCount": 1,
+      "headings": {
+        "h2": 1,
+        "h3": 5
+      },
+      "ulCount": 0,
+      "olCount": 0,
+      "linkCount": 0,
+      "internalLinkCount": 0,
+      "externalLinkCount": 0,
+      "htmlEntities": [
+        "&nbsp;"
+      ],
+      "spacingIssues": [
+        {
+          "type": "leading_space_in_em_or_i",
+          "count": 1,
+          "examples": [
+            "<em> p"
+          ]
+        },
+        {
+          "type": "trailing_space_in_em_or_i",
+          "count": 1,
+          "examples": [
+            "a </em>"
+          ]
+        },
+        {
+          "type": "no_space_before_inline_tag",
+          "count": 1,
+          "examples": [
+            "n<em> "
+          ]
+        },
+        {
+          "type": "nested_em_strong",
+          "count": 2,
+          "examples": [
+            "<strong><em>",
+            "<strong><em>"
+          ]
+        }
+      ],
+      "gutenbergBlocks": [
+        "wp-block-heading",
+        "wp-block-paragraph",
+        "wp-block-quote",
+        "wp-block-quote-is-layout-flow",
+        "wp-block-image"
+      ],
+      "inlineStylesCount": 0,
+      "nbspCount": 1,
+      "brCount": 0,
+      "hrCount": 0,
+      "tableCount": 0,
+      "audioVideoCount": 0,
+      "scriptCount": 0,
+      "sampleImgTags": [
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/Saw-X-03-1024x576.jpg\" alt=\"\" class=\"wp-image-12991\" srcset=\"https://elian.neftis.tv/wp-content/uploads/Saw-X-03-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/Saw-X-03-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/Saw-X-03-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />",
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/Saw-X-04-1024x576.jpg\" alt=\"\" class=\"wp-image-12992\" srcset=\"https://elian.neftis.tv/wp-content/uploads/Saw-X-04-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/Saw-X-04-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/Saw-X-04-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />",
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/Saw-X-02-1024x576.jpg\" alt=\"\" class=\"wp-image-12990\" srcset=\"https://elian.neftis.tv/wp-content/uploads/Saw-X-02-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/Saw-X-02-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/Saw-X-02-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />"
+      ],
+      "sampleBlockquotes": [
+        "<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\"><p>John Kramer (Tobin Bell) está de vuelta. La entrega más perturbadora de la franquicia de “SAW” explora el capítulo nunca antes contado del juego más personal de Jigsaw. Un enfer"
+      ]
+    }
+  },
+  {
+    "wp_id": 12376,
+    "slug": "matrix-resurrecciones-deja-vu-eterno",
+    "title": "Matrix Resurrecciones: Deja Vú eterno",
+    "publishedAt": "2021-12-23T20:27:00.000Z",
+    "batch": "Batch 22",
+    "excerpt_length": 236,
+    "audit": {
+      "length": 7180,
+      "imgCount": 4,
+      "lazyDataSrcCount": 0,
+      "srcsetCount": 4,
+      "figureCount": 4,
+      "figcaptionCount": 0,
+      "wpCaptionCount": 0,
+      "galleryCount": 0,
+      "diviShortcodeMatches": [],
+      "diviClassMatches": [],
+      "otherShortcodes": [],
+      "iframeSrcs": [],
+      "oembedBlocks": 0,
+      "blockquoteCount": 1,
+      "headings": {
+        "h2": 1
+      },
+      "ulCount": 0,
+      "olCount": 0,
+      "linkCount": 0,
+      "internalLinkCount": 0,
+      "externalLinkCount": 0,
+      "htmlEntities": [
+        "&#8230;"
+      ],
+      "spacingIssues": [
+        {
+          "type": "trailing_space_in_strong_or_b",
+          "count": 2,
+          "examples": [
+            "n </strong>",
+            "y </strong>"
+          ]
+        }
+      ],
+      "gutenbergBlocks": [
+        "wp-block-heading",
+        "wp-block-paragraph",
+        "wp-block-quote",
+        "wp-block-quote-is-layout-flow",
+        "wp-block-image"
+      ],
+      "inlineStylesCount": 0,
+      "nbspCount": 0,
+      "brCount": 0,
+      "hrCount": 0,
+      "tableCount": 0,
+      "audioVideoCount": 0,
+      "scriptCount": 0,
+      "sampleImgTags": [
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/matrix-resurrecciones-03-1024x576.jpg\" alt=\"\" class=\"wp-image-12380\" srcset=\"https://elian.neftis.tv/wp-content/uploads/matrix-resurrecciones-03-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/matrix-resurrecciones-03-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/matrix-resurrecciones-03-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />",
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/matrix-resurrecciones-02-1024x576.jpg\" alt=\"\" class=\"wp-image-12379\" srcset=\"https://elian.neftis.tv/wp-content/uploads/matrix-resurrecciones-02-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/matrix-resurrecciones-02-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/matrix-resurrecciones-02-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />",
+        "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://elian.neftis.tv/wp-content/uploads/matrix-resurrecciones-04-1024x576.jpg\" alt=\"\" class=\"wp-image-12381\" srcset=\"https://elian.neftis.tv/wp-content/uploads/matrix-resurrecciones-04-1024x576.jpg 1024w, https://elian.neftis.tv/wp-content/uploads/matrix-resurrecciones-04-980x551.jpg 980w, https://elian.neftis.tv/wp-content/uploads/matrix-resurrecciones-04-480x270.jpg 480w\" sizes=\"auto, (min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) 1024px, 100vw\" />"
+      ],
+      "sampleBlockquotes": [
+        "<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\"><p>En Matrix Resurrecciones, regresa a un mundo de dos realidades: una, la vida cotidiana; la otra, lo que hay detrás. Para descubrir si su realidad es una construcción física o me"
+      ]
+    }
+  },
+  {
+    "wp_id": 2482,
+    "slug": "35o-festival-de-cine-de-mar-del-plata-shiva-baby",
+    "title": "35º Festival de cine de Mar del Plata – Shiva Baby",
+    "publishedAt": "2020-11-29T18:03:56.000Z",
+    "batch": "Batch 25",
+    "excerpt_length": 391,
+    "audit": {
+      "length": 3304,
+      "imgCount": 2,
+      "lazyDataSrcCount": 0,
+      "srcsetCount": 0,
+      "figureCount": 0,
+      "figcaptionCount": 0,
+      "wpCaptionCount": 0,
+      "galleryCount": 0,
+      "diviShortcodeMatches": [],
+      "diviClassMatches": [],
+      "otherShortcodes": [],
+      "iframeSrcs": [],
+      "oembedBlocks": 0,
+      "blockquoteCount": 0,
+      "headings": {},
+      "ulCount": 0,
+      "olCount": 0,
+      "linkCount": 0,
+      "internalLinkCount": 0,
+      "externalLinkCount": 0,
+      "htmlEntities": [
+        "&#8230;"
+      ],
+      "spacingIssues": [
+        {
+          "type": "leading_space_in_strong_or_b",
+          "count": 1,
+          "examples": [
+            "<strong> E"
+          ]
+        },
+        {
+          "type": "no_space_before_inline_tag",
+          "count": 1,
+          "examples": [
+            "r<strong> "
+          ]
+        },
+        {
+          "type": "nested_em_strong",
+          "count": 1,
+          "examples": [
+            "<em><strong>"
+          ]
+        }
+      ],
+      "gutenbergBlocks": [],
+      "inlineStylesCount": 0,
+      "nbspCount": 0,
+      "brCount": 1,
+      "hrCount": 0,
+      "tableCount": 0,
+      "audioVideoCount": 0,
+      "scriptCount": 0,
+      "sampleImgTags": [
+        "<img loading=\"lazy\" decoding=\"async\" class=\"aligncenter size-full wp-image-2483\" src=\"https://elian.neftis.tv/wp-content/uploads/2020/11/SHIVABABY_EMMA.SELIGMAN_1.jpg\" alt=\"\" width=\"2048\" height=\"768\" />",
+        "<img loading=\"lazy\" decoding=\"async\" class=\"aligncenter size-full wp-image-2484\" src=\"https://elian.neftis.tv/wp-content/uploads/2020/11/SHIVABABY_EMMA.SELIGMAN_4-copy.png\" alt=\"\" width=\"2048\" height=\"858\" />"
+      ],
+      "sampleBlockquotes": []
+    }
+  },
+  {
+    "wp_id": 2099,
+    "slug": "video-resena-el-aro-capitulo-final",
+    "title": "Video Reseña: El aro – Capítulo final",
+    "publishedAt": "2020-01-10T18:42:12.000Z",
+    "batch": "Batch 29",
+    "excerpt_length": 226,
+    "audit": {
+      "length": 1467,
+      "imgCount": 0,
+      "lazyDataSrcCount": 0,
+      "srcsetCount": 0,
+      "figureCount": 0,
+      "figcaptionCount": 0,
+      "wpCaptionCount": 0,
+      "galleryCount": 0,
+      "diviShortcodeMatches": [],
+      "diviClassMatches": [],
+      "otherShortcodes": [],
+      "iframeSrcs": [
+        "https://www.youtube.com/embed/nI_kTQovyXQ?feature=oembed"
+      ],
+      "oembedBlocks": 1,
+      "blockquoteCount": 0,
+      "headings": {
+        "h3": 1
+      },
+      "ulCount": 0,
+      "olCount": 0,
+      "linkCount": 0,
+      "internalLinkCount": 0,
+      "externalLinkCount": 0,
+      "htmlEntities": [
+        "&quot;",
+        "&#8211;"
+      ],
+      "spacingIssues": [],
+      "gutenbergBlocks": [],
+      "inlineStylesCount": 3,
+      "nbspCount": 0,
+      "brCount": 1,
+      "hrCount": 0,
+      "tableCount": 0,
+      "audioVideoCount": 0,
+      "scriptCount": 0,
+      "sampleImgTags": [],
+      "sampleBlockquotes": []
+    }
+  },
+  {
+    "wp_id": 385,
+    "slug": "the-man-from-earth-el-contenido-por-sobre-la-forma",
+    "title": "«The Man from Earth», el contenido por sobre la forma",
+    "publishedAt": "2018-03-01T19:02:38.000Z",
+    "batch": "Batch 32",
+    "excerpt_length": 313,
+    "audit": {
+      "length": 4385,
+      "imgCount": 0,
+      "lazyDataSrcCount": 0,
+      "srcsetCount": 0,
+      "figureCount": 0,
+      "figcaptionCount": 0,
+      "wpCaptionCount": 0,
+      "galleryCount": 0,
+      "diviShortcodeMatches": [],
+      "diviClassMatches": [],
+      "otherShortcodes": [],
+      "iframeSrcs": [],
+      "oembedBlocks": 0,
+      "blockquoteCount": 0,
+      "headings": {
+        "h2": 2
+      },
+      "ulCount": 0,
+      "olCount": 0,
+      "linkCount": 0,
+      "internalLinkCount": 0,
+      "externalLinkCount": 0,
+      "htmlEntities": [],
+      "spacingIssues": [
+        {
+          "type": "nested_em_strong",
+          "count": 2,
+          "examples": [
+            "<em><strong>",
+            "<em><strong>"
+          ]
+        }
+      ],
+      "gutenbergBlocks": [],
+      "inlineStylesCount": 0,
+      "nbspCount": 0,
+      "brCount": 2,
+      "hrCount": 0,
+      "tableCount": 0,
+      "audioVideoCount": 0,
+      "scriptCount": 0,
+      "sampleImgTags": [],
+      "sampleBlockquotes": []
+    }
+  }
+]

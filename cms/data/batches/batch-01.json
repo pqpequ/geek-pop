@@ -1,0 +1,1300 @@
+{
+  "batch": "Batch 1",
+  "batchNumber": 1,
+  "generatedAt": "2026-12-03T13:50:51.554Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-01",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 15343,
+      "title": "Engendro: el oficio de ser mamá",
+      "slug": "engendro-nightborn-terror-sobrenatural-grint",
+      "originalUrl": "https://elian.neftis.tv/cine/engendro-nightborn-terror-sobrenatural-grint/",
+      "publishedAt": "2026-08-08T19:00:00.000Z",
+      "createdAt": "2026-08-08T19:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Engendro",
+          "slug": "engendro"
+        },
+        {
+          "name": "Hanna Bergholm",
+          "slug": "hanna-bergholm"
+        },
+        {
+          "name": "Nightborn",
+          "slug": "nightborn"
+        },
+        {
+          "name": "Rupert Grint",
+          "slug": "rupert-grint"
+        },
+        {
+          "name": "Seidi Haarla",
+          "slug": "seidi-haarla"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "terror sobrenatural",
+          "slug": "terror-sobrenatural"
+        },
+        {
+          "name": "Yon Lapsi",
+          "slug": "yon-lapsi"
+        }
+      ],
+      "description": "Directo desde Europa llega una película de terror sobrenatural que es también un estudio sobre la condición de maternar por primera vez. Rupert Grint y Seidi Haarla son padres primerizos de un niño que podría ser o no una entidad del bosque en Engendro.",
+      "cover": {
+        "filename": "engendro-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-01/engendro-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/engendro-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/engendro-thumbnail.jpg",
+        "alt": "",
+        "bytes": 117953
+      },
+      "inlineImages": [
+        {
+          "filename": "engendro-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/engendro-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/engendro-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/engendro-03-1024x576.jpg",
+          "bytes": 173109
+        },
+        {
+          "filename": "engendro-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/engendro-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/engendro-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/engendro-02-1024x576.jpg",
+          "bytes": 89582
+        },
+        {
+          "filename": "engendro-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/engendro-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/engendro-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/engendro-04-1024x576.jpg",
+          "bytes": 74690
+        },
+        {
+          "filename": "engendro-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/engendro-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/engendro-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/engendro-01-1024x576.jpg",
+          "bytes": 114966
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Los miedos primerizos\n\nDirecto desde Europa llega una película de terror sobrenatural que es también un estudio sobre la condición de maternar por primera vez. **Rupert Grint** y **Seidi Haarla** son padres primerizos de un niño que podría ser o no una entidad del bosque en ***Engendro***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La película sigue a una madre que comienza a sospechar que algo no está bien con su bebé recién nacido. Lo que al principio parece una inquietud propia de la maternidad pronto se transforma en una pesadilla, cuando un antiguo secreto emerge para convertir el amor en miedo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "A primera vista, podría sentirse como una película yanqui de A24, pero estamos frente a una coproducción de Finlandia, Lituania, Francia y Reino Unido, que con un espíritu muy independiente logra conectar con los tropos del subgénero «hay algo en el bosque», con una vuelta de tuerca.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/engendro-03-1024x576.jpg)\n\n**Saga (Seidi Haarla)** y **Jon (Rupert Grint)** son padres por primera vez, con una edad avanzada para sus allegados. Jon decidió dejar de lado su vida y acompañar a su mujer a una casa en el medio del bosque, una casa que fue de su familia y que hay que restaurar.\n\nEl bosque parece estar habitado por seres que arrastran palabras con el viento, y que ayudan a Saga a concebir luego de tener relaciones al aire libre. La figura de los árboles, similares a las de gigantes del pasado, permite jugar en el fleje todo el tiempo. ¿Es un mito o es una verdad? ¿Por qué no ambas?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/engendro-02-1024x576.jpg)\n\nLa construcción siempre juega en ese aspecto, el niño nace con un tamaño antinatural y pelos en la espalda. ¿Pero esto es así o sólo lo ve la madre?. El niño llora cuando no le da sangre, mientras que el resto le explica que los bebés suelen tardar en agarrar el pecho y saciarse. ¿Es puerperio o una entidad sobrenatural?\n\nEl personaje de Jon se lleva la peor parte, con una personalidad dócil y agradable, tiene que convivir con el malestar de Saga y una constante necesidad a querer hacerse cargo ella sola del niño. Cada una de las discusiones de pareja a la hora de ser padres primerizos aparecen, pero con un detonante de género fantástico, otro de sus aciertos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/engendro-04-1024x576.jpg)\n\nLa falta de sueño, de sexo, las opiniones de todo el mundo sobre la crianza, la diferencia familiar con niños rubios y menemistas que parecen ser perfectos… todo se va cocinando a fuego lento para llevar a un espiral de locura a ambos padres. En el medio, con menos de un año, el bebé comienza a caminar y a morder cuerpos buscando sangre, pero esos son detalles (?)\n\nLa construcción del espacio del bosque y la casa antigua, potencia esta situación de inevitabilidad y encierro. Ambos padres son a la vez víctimas y victimarios, sufren las consecuencias de lo que sucede pero a la vez con su inexperiencia son los culpables. Una sutileza que nunca permite enojarse con su accionar, y a empatizar con lo que les pasa.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/engendro-01-1024x576.jpg)\n\n***Engendro*** no es una película de fácil visualización, es incómoda como la vida. Los personajes no caen en los lugares comunes del subgénero, a la vez que la directora no escatima en hemoglobina cuando es necesario. Los efectos visuales, son pocos pero efectivos, al igual que las grandes interpretaciones de sus protagonistas.\n\nEl cine de terror como parábola de la vida, como espejo para discutir el difícil momento del puerperio y de la depresión que algunas mujeres sufren luego del parto. Y la cara de idiota que tiene cualquier padre que no sabe como hacer para ayudar. Y en el medio seres mágicos y oscuros del bosque, pero todos pasamos por eso, ¿n0?."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Los miedos primerizos\n\nDirecto desde Europa llega una película de terror sobrenatural que es también un estudio sobre la condición de maternar por primera vez. **Rupert Grint** y **Seidi Haarla** son padres primerizos de un niño que podría ser o no una entidad del bosque en ***Engendro***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La película sigue a una madre que comienza a sospechar que algo no está bien con su bebé recién nacido. Lo que al principio parece una inquietud propia de la maternidad pronto se transforma en una pesadilla, cuando un antiguo secreto emerge para convertir el amor en miedo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "A primera vista, podría sentirse como una película yanqui de A24, pero estamos frente a una coproducción de Finlandia, Lituania, Francia y Reino Unido, que con un espíritu muy independiente logra conectar con los tropos del subgénero «hay algo en el bosque», con una vuelta de tuerca.\n\n![]({{INLINE_IMAGE:engendro-03-1024x576.jpg}})\n\n**Saga (Seidi Haarla)** y **Jon (Rupert Grint)** son padres por primera vez, con una edad avanzada para sus allegados. Jon decidió dejar de lado su vida y acompañar a su mujer a una casa en el medio del bosque, una casa que fue de su familia y que hay que restaurar.\n\nEl bosque parece estar habitado por seres que arrastran palabras con el viento, y que ayudan a Saga a concebir luego de tener relaciones al aire libre. La figura de los árboles, similares a las de gigantes del pasado, permite jugar en el fleje todo el tiempo. ¿Es un mito o es una verdad? ¿Por qué no ambas?\n\n![]({{INLINE_IMAGE:engendro-02-1024x576.jpg}})\n\nLa construcción siempre juega en ese aspecto, el niño nace con un tamaño antinatural y pelos en la espalda. ¿Pero esto es así o sólo lo ve la madre?. El niño llora cuando no le da sangre, mientras que el resto le explica que los bebés suelen tardar en agarrar el pecho y saciarse. ¿Es puerperio o una entidad sobrenatural?\n\nEl personaje de Jon se lleva la peor parte, con una personalidad dócil y agradable, tiene que convivir con el malestar de Saga y una constante necesidad a querer hacerse cargo ella sola del niño. Cada una de las discusiones de pareja a la hora de ser padres primerizos aparecen, pero con un detonante de género fantástico, otro de sus aciertos.\n\n![]({{INLINE_IMAGE:engendro-04-1024x576.jpg}})\n\nLa falta de sueño, de sexo, las opiniones de todo el mundo sobre la crianza, la diferencia familiar con niños rubios y menemistas que parecen ser perfectos… todo se va cocinando a fuego lento para llevar a un espiral de locura a ambos padres. En el medio, con menos de un año, el bebé comienza a caminar y a morder cuerpos buscando sangre, pero esos son detalles (?)\n\nLa construcción del espacio del bosque y la casa antigua, potencia esta situación de inevitabilidad y encierro. Ambos padres son a la vez víctimas y victimarios, sufren las consecuencias de lo que sucede pero a la vez con su inexperiencia son los culpables. Una sutileza que nunca permite enojarse con su accionar, y a empatizar con lo que les pasa.\n\n![]({{INLINE_IMAGE:engendro-01-1024x576.jpg}})\n\n***Engendro*** no es una película de fácil visualización, es incómoda como la vida. Los personajes no caen en los lugares comunes del subgénero, a la vez que la directora no escatima en hemoglobina cuando es necesario. Los efectos visuales, son pocos pero efectivos, al igual que las grandes interpretaciones de sus protagonistas.\n\nEl cine de terror como parábola de la vida, como espejo para discutir el difícil momento del puerperio y de la depresión que algunas mujeres sufren luego del parto. Y la cara de idiota que tiene cualquier padre que no sabe como hacer para ayudar. Y en el medio seres mágicos y oscuros del bosque, pero todos pasamos por eso, ¿n0?."
+        }
+      ]
+    },
+    {
+      "wp_id": 15340,
+      "title": "La Invitación: amor en tiempos de desconexión",
+      "slug": "la-invitacion-invite-wilde-cruz-rogen-norton",
+      "originalUrl": "https://elian.neftis.tv/cine/la-invitacion-invite-wilde-cruz-rogen-norton/",
+      "publishedAt": "2026-08-07T16:00:00.000Z",
+      "createdAt": "2026-08-07T16:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Edward Norton",
+          "slug": "edward-norton"
+        },
+        {
+          "name": "Invite",
+          "slug": "invite"
+        },
+        {
+          "name": "La invitación",
+          "slug": "la-invitacion"
+        },
+        {
+          "name": "Olivia Wilde",
+          "slug": "olivia-wilde"
+        },
+        {
+          "name": "Penélope Cruz",
+          "slug": "penelope-cruz"
+        },
+        {
+          "name": "Seth Rogen",
+          "slug": "seth-rogen"
+        },
+        {
+          "name": "The Invite",
+          "slug": "the-invite"
+        }
+      ],
+      "description": "La actriz y directora Olivia Wilde adapta una obra española y suma a tres grandes actores (Penélope Cruz, Edward Norton y Seth Rogen) para discutir cómo evoluciona el amor a medida que pasa el tiempo. La Invitación es una montaña rusa de risas y verdades incómodas.",
+      "cover": {
+        "filename": "la-invitacion-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-01/la-invitacion-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-invitacion-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-invitacion-thumbnail.jpg",
+        "alt": "",
+        "bytes": 75819
+      },
+      "inlineImages": [
+        {
+          "filename": "la-invitacion-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-invitacion-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-invitacion-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/la-invitacion-04-1024x576.jpg",
+          "bytes": 61867
+        },
+        {
+          "filename": "la-invitacion-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-invitacion-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-invitacion-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/la-invitacion-02-1024x576.jpg",
+          "bytes": 61495
+        },
+        {
+          "filename": "la-invitacion-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-invitacion-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-invitacion-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/la-invitacion-01-1024x576.jpg",
+          "bytes": 48169
+        },
+        {
+          "filename": "la-invitacion-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-invitacion-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-invitacion-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/la-invitacion-03-1024x576.jpg",
+          "bytes": 91518
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Olivia Wilde se viste de Woody Allen\n\nLa actriz y directora **Olivia Wilde** adapta una obra española y suma a tres grandes actores (**Penélope Cruz, Edward Norton** y **Seth Rogen**) para discutir cómo evoluciona el amor a medida que pasa el tiempo. ***La Invitación*** es una montaña rusa de risas y verdades incómodas.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Joe y Angela están en una situación de pareja muy delicada y esta noche podría ser cuando todo se termine de derrumbar. Sus vecinos de arriba llegan para cenar y todo lo que puede salir mal, sale aún peor."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Al igual que nadie puede detener al tiempo, la rutina es de esas asesinas silenciosas que se acomoda al costado de la cama de una pareja de muchos años. Las deudas, los dolores del cuerpo, las vergüenzas cotidianas, lo que se calla… todo se vuelve un manojo de incomodidades similares a una olla a presión.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-invitacion-04-1024x576.jpg)\n\nEn ***La Invitación*** ese es el detonante. **Joe (Seth Rogen)** y **Angela (Olivia Wilde)** son una pareja desgastada, aburrida, derrotada. Viven en un departamento que heredaron -uno que no podrían pagar- y trabajan en cosas que no los completan ni les ofrece dignidad. Pero todo cambia en una noche.\n\nUna pareja que se mudó hace relativamente poco, **Piña (Penélope Cruz)** y **Hawk (Edward Norton)**, y que Joe detesta por sus ruidos nocturnos, son invitados por Angela a cenar. Y comienza la incomodidad, y los trapitos al sol. El dueño de casa no es de esos seres que se ubican por el temor social, y su esposa está demasiada cansada de él para filtrarse.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-invitacion-02-1024x576.jpg)\n\nOlivia Wilde construye con pedacitos pequeños, y a través de ellos crea todo un universo. Un departamento es toda la locación que vamos a conocer, pero sus cuartos, sus ventanas, sus alfombras y sus muebles terminan configurando un continente en sí mismo. Y todo eso apoyado en la gran labor actoral.\n\nWilde y Rogen cumplen, logrando personajes similares a ellos, que vimos varias veces y tan bien funcionan. Norton presenta al personaje con más matices -y que más cambios presenta a medida que avanza el relato-, mientras que Cruz es una bomba sexy, poderosa, indomable y fascinante. La pareja invitada es el fuego que viene a cambiar el mundo, la división del átomo que llevará a una fusión nuclear.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-invitacion-01-1024x576.jpg)\n\nLa incomodidad es el tono general, pero con un acento en el primer y segundo acto. A partir que las parejas entran en confianza, el humor picaresco y *naive* se vuelve insignia, para finalizar con un sabor agridulce y realista que nos hace entender la razón de la historia.\n\nVivir encerrados en ese mundo, en ese departamento, hizo que Joe y Angela se achanchen, se resignen a un mundo gris y frustrante; y una sola charla pone en crisis eso. Una charla con un timing perfecto, musical, que nos hace reír fuerte para esconder la incomodidad de sentirnos, en mucho, reflejados. El cine como espejo, como terapia de choque, como apertura a nuevas preguntas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-invitacion-03-1024x576.jpg)\n\nEl sexo, el disfrute, la culpa, los hijos, los mandatos sociales y de pareja, el luto, las segundas oportunidades, las frustraciones, la crisis de los cuarenta.. cada uno de esos temas son abordados con inteligencia y sorpresa, haciéndonos perder en un vendaval que no permite el control. ***La Invitación*** es un tratado sobre la adultez, y como re-encontrar la niñez en las propias decisiones.\n\nEntre tanto tanque franquicial, la brisa de aire fresco de esta ¿comedia? se convierte en un bálsamo, en una mascarilla fresca que nos colocamos en el rostro cuando nos acostamos, porque mañana hay que ir al proctólogo, luego a buscar a los chicos al colegio y llevar al perro al veterinario. La adultez apesta."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Olivia Wilde se viste de Woody Allen\n\nLa actriz y directora **Olivia Wilde** adapta una obra española y suma a tres grandes actores (**Penélope Cruz, Edward Norton** y **Seth Rogen**) para discutir cómo evoluciona el amor a medida que pasa el tiempo. ***La Invitación*** es una montaña rusa de risas y verdades incómodas.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Joe y Angela están en una situación de pareja muy delicada y esta noche podría ser cuando todo se termine de derrumbar. Sus vecinos de arriba llegan para cenar y todo lo que puede salir mal, sale aún peor."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Al igual que nadie puede detener al tiempo, la rutina es de esas asesinas silenciosas que se acomoda al costado de la cama de una pareja de muchos años. Las deudas, los dolores del cuerpo, las vergüenzas cotidianas, lo que se calla… todo se vuelve un manojo de incomodidades similares a una olla a presión.\n\n![]({{INLINE_IMAGE:la-invitacion-04-1024x576.jpg}})\n\nEn ***La Invitación*** ese es el detonante. **Joe (Seth Rogen)** y **Angela (Olivia Wilde)** son una pareja desgastada, aburrida, derrotada. Viven en un departamento que heredaron -uno que no podrían pagar- y trabajan en cosas que no los completan ni les ofrece dignidad. Pero todo cambia en una noche.\n\nUna pareja que se mudó hace relativamente poco, **Piña (Penélope Cruz)** y **Hawk (Edward Norton)**, y que Joe detesta por sus ruidos nocturnos, son invitados por Angela a cenar. Y comienza la incomodidad, y los trapitos al sol. El dueño de casa no es de esos seres que se ubican por el temor social, y su esposa está demasiada cansada de él para filtrarse.\n\n![]({{INLINE_IMAGE:la-invitacion-02-1024x576.jpg}})\n\nOlivia Wilde construye con pedacitos pequeños, y a través de ellos crea todo un universo. Un departamento es toda la locación que vamos a conocer, pero sus cuartos, sus ventanas, sus alfombras y sus muebles terminan configurando un continente en sí mismo. Y todo eso apoyado en la gran labor actoral.\n\nWilde y Rogen cumplen, logrando personajes similares a ellos, que vimos varias veces y tan bien funcionan. Norton presenta al personaje con más matices -y que más cambios presenta a medida que avanza el relato-, mientras que Cruz es una bomba sexy, poderosa, indomable y fascinante. La pareja invitada es el fuego que viene a cambiar el mundo, la división del átomo que llevará a una fusión nuclear.\n\n![]({{INLINE_IMAGE:la-invitacion-01-1024x576.jpg}})\n\nLa incomodidad es el tono general, pero con un acento en el primer y segundo acto. A partir que las parejas entran en confianza, el humor picaresco y *naive* se vuelve insignia, para finalizar con un sabor agridulce y realista que nos hace entender la razón de la historia.\n\nVivir encerrados en ese mundo, en ese departamento, hizo que Joe y Angela se achanchen, se resignen a un mundo gris y frustrante; y una sola charla pone en crisis eso. Una charla con un timing perfecto, musical, que nos hace reír fuerte para esconder la incomodidad de sentirnos, en mucho, reflejados. El cine como espejo, como terapia de choque, como apertura a nuevas preguntas.\n\n![]({{INLINE_IMAGE:la-invitacion-03-1024x576.jpg}})\n\nEl sexo, el disfrute, la culpa, los hijos, los mandatos sociales y de pareja, el luto, las segundas oportunidades, las frustraciones, la crisis de los cuarenta.. cada uno de esos temas son abordados con inteligencia y sorpresa, haciéndonos perder en un vendaval que no permite el control. ***La Invitación*** es un tratado sobre la adultez, y como re-encontrar la niñez en las propias decisiones.\n\nEntre tanto tanque franquicial, la brisa de aire fresco de esta ¿comedia? se convierte en un bálsamo, en una mascarilla fresca que nos colocamos en el rostro cuando nos acostamos, porque mañana hay que ir al proctólogo, luego a buscar a los chicos al colegio y llevar al perro al veterinario. La adultez apesta."
+        }
+      ]
+    },
+    {
+      "wp_id": 15327,
+      "title": "Spider-Man: Un nuevo día – Urbanidad superheroíca",
+      "slug": "spider-man-un-nuevo-dia-holland-punisher",
+      "originalUrl": "https://elian.neftis.tv/cine/spider-man-un-nuevo-dia-holland-punisher/",
+      "publishedAt": "2026-07-31T23:30:07.000Z",
+      "createdAt": "2026-07-31T23:30:07.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "marvel",
+          "slug": "marvel"
+        },
+        {
+          "name": "Marvel Cinematic Universe",
+          "slug": "marvel-cinematic-universe"
+        },
+        {
+          "name": "MCU",
+          "slug": "mcu"
+        },
+        {
+          "name": "spider-man",
+          "slug": "spider-man"
+        },
+        {
+          "name": "spider-man brand new day",
+          "slug": "spider-man-brand-new-day"
+        },
+        {
+          "name": "Spider-Man: Un nuevo día",
+          "slug": "spider-man-un-nuevo-dia"
+        },
+        {
+          "name": "spiderman",
+          "slug": "spiderman"
+        },
+        {
+          "name": "spiderman no way home",
+          "slug": "spiderman-no-way-home"
+        },
+        {
+          "name": "Tom Holland",
+          "slug": "tom-holland"
+        },
+        {
+          "name": "Zendaya",
+          "slug": "zendaya"
+        }
+      ],
+      "description": "Cinco años pasaron desde que el multiverso unió a todos los arácnidos cinematográficos en una experiencia que asentó las bases de grabar las reacciones en una sala de cine. En solitario, Peter Parker quiere recuperar cosas de su vida, y eso lleva a evolucionar. Spider-Man: Un nuevo día termina siendo un comienzo importante en el MCU.",
+      "cover": {
+        "filename": "spiderman-un-nuevo-dia-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-01/spiderman-un-nuevo-dia-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/spiderman-un-nuevo-dia-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/spiderman-un-nuevo-dia-thumb.jpg",
+        "alt": "",
+        "bytes": 142801
+      },
+      "inlineImages": [
+        {
+          "filename": "spiderman-un-nuevo-dia-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/spiderman-un-nuevo-dia-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/spiderman-un-nuevo-dia-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/spiderman-un-nuevo-dia-01-1024x576.jpg",
+          "bytes": 71034
+        },
+        {
+          "filename": "spiderman-un-nuevo-dia-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/spiderman-un-nuevo-dia-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/spiderman-un-nuevo-dia-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/spiderman-un-nuevo-dia-04-1024x576.jpg",
+          "bytes": 89239
+        },
+        {
+          "filename": "spiderman-un-nuevo-dia-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/spiderman-un-nuevo-dia-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/spiderman-un-nuevo-dia-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/spiderman-un-nuevo-dia-02-1024x576.jpg",
+          "bytes": 81212
+        },
+        {
+          "filename": "spiderman-un-nuevo-dia-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/spiderman-un-nuevo-dia-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/spiderman-un-nuevo-dia-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/spiderman-un-nuevo-dia-03-1024x576.jpg",
+          "bytes": 81685
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Peter «Solo» Parker\n\nCinco años pasaron desde que el multiverso unió a todos los arácnidos cinematográficos en una experiencia que asentó las bases de grabar las reacciones en una sala de cine. En solitario, **Peter Parker** quiere recuperar cosas de su vida, y eso lleva a evolucionar. ***Spider-Man: Un nuevo día*** termina siendo un comienzo importante en el MCU.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Han pasado cuatro años desde los acontecimientos de Sin regreso a casa, y Peter ahora es un adulto que vive completamente solo, habiéndose borrado voluntariamente de la vida y los recuerdos de sus seres queridos. Combatiendo el crimen en una Nueva York que ya no lo conoce, se ha dedicado por completo a proteger su ciudad —un Spider-Man a tiempo completo—, pero a medida que las exigencias se intensifican, la presión desencadena una sorprendente evolución física que amenaza su existencia, al tiempo que un nuevo y extraño patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado jamás."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay algo en el personaje del amistoso vecino Spider-Man que enamora a todas las generaciones. Es una de las pocas interpretaciones que en el rango de 25 años tuvo tres actores diferentes, y sigue funcionando, evolucionando…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/spiderman-un-nuevo-dia-01-1024x576.jpg)\n\nY «evolución» parece ser la palabra clave de ***Spider-Man: Un nuevo día***, la cuarta película en solitario del Spidey de **Tom Holland**, que viene a resistir las críticas de un MCU (*Marvel Cinematic Universe*) algo gastado, a fuerza de solvencia actoral y carisma despampanante.\n\nAdaptando (con comillas gigantes) la saga comiquera *The Other* (dónde cómo sucede en esta película, Peter Parker adquiere telaraña orgánica y un avance en sus poderes), la narración se sostiene en las consecuencias del deseo final a **Doctor Strange** en *No way home*, dónde nadie recuerda al joven héroe y decide proteger a New York totalmente en solitario, como un héroe urbano más.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/spiderman-un-nuevo-dia-04-1024x576.jpg)\n\nAcá no hay naves espaciales, bichos del exterior o dioses de Asgard, Peter Parker pasa cuatro años protegiendo una ciudad que lo abrazó, sin recursos más que su astucia y conocimientos científicos. Esto es quizás el valor más importante de la nueva pieza franquicial. Porque el resto, es un diorama armado con cartón y plasticola, si lo mirás rápido se ve bonito, pero si cruza un viento se hace pedazos.\n\nEl conflicto nunca se termina de resolver de manera lógica, incluso ***Spider-Man: Un nuevo día*** tiene varios clímax, pero no por una búsqueda oriental de tener cuatro actos, sino por una pérdida de visión narrativa coherente. La ¿villana? es **Sadie Sink**, la pelirroja de *Stranger Things*, que acá introduce a los mutantes que en futuro serán los X-Men.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/spiderman-un-nuevo-dia-02-1024x576.jpg)\n\nEn su venganza usa al amigable vecino arácnido, pero nunca es tan mala. Realmente está en dolor. Y por eso también usa a **Hulk**, que hacía mucho no aparece, pero que en nada se parece a su versión de *She-Hulk*. Y también aparece **Punisher**, que en nada se parece a su última aparición en su especial.\n\nY también está **Black Widow,** que quizás sí se parece pero sólo está para aparecer desnuda y dar información que no aporta nada. Salvo recordar que hay más películas por vender. ¿Para qué? La potencia de tener un héroe olvidado, hasta por sus amores más profundos, ¿no es lo suficientemente fuerte para llevar la trama? Bueno, también aparecen los de *The Hand*, pero no son los aguerridos soldados que vimos en *Daredevil*, sino sicarios dóciles.\n\n***Spider-Man: Un nuevo día*** termina siendo un pastiche de dos horas y media, demasiado largo para lo que cuenta, dónde todo se sostiene por el ángel de su protagonista y la adición de ciertos personajes como la **Detective Jean DeWolff** (**Liza Colón-Zayas** de *The Bear*), que demuestra cuánta más potencia y efectividad hubiese tenido el relato si elegía una sola batalla.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/spiderman-un-nuevo-dia-03-1024x576.jpg)\n\n¿Sobre la evolución pasa algo? No, queda olvidado y no se termina de entender si es un cambio de paradigma del personaje. ¿Sobre **Punisher**, **Hulk** o **Black Widow** pasa algo? No, cómo sucede en el mundo de los cómics, su participación ayuda a establecer un mundo conectado de una New York llena de gente con poderes. Pero Hulk retrocede al caer otra vez en su estado de *Avengers: Age of Ultron*, mientras que Castle se hace amiguísimo de Spidey, a pesar que lo vimos siendo un asesino loco y sádico en su serie.\n\n¿Y la mutante? Bueno, deja establecido lo que es un «mutante omega», y hay una suerte de reminiscencia a lo sucedido en *Logan*, pero las bases son extrañas. ¿Se puede convertir una persona que atravesó una crisis tan potente en una potencial heroína? Si estamos hablando del personaje en su correlación de los cómics… permitime dudar.\n\n***Spider-Man: Un nuevo día*** termina siendo irregular y larga. Nunca llega a ser aburrida, porque hacer una película aburrida con el arácnido sería una falta de respeto total y una tarea hercúlea por demás. Sin embargo, con personajes que rompen el verosímil de su propia construcción en estos años, y una historia que no llega a funcionar bien en términos narrativos, es una experiencia algo frustrante."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Peter «Solo» Parker\n\nCinco años pasaron desde que el multiverso unió a todos los arácnidos cinematográficos en una experiencia que asentó las bases de grabar las reacciones en una sala de cine. En solitario, **Peter Parker** quiere recuperar cosas de su vida, y eso lleva a evolucionar. ***Spider-Man: Un nuevo día*** termina siendo un comienzo importante en el MCU.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Han pasado cuatro años desde los acontecimientos de Sin regreso a casa, y Peter ahora es un adulto que vive completamente solo, habiéndose borrado voluntariamente de la vida y los recuerdos de sus seres queridos. Combatiendo el crimen en una Nueva York que ya no lo conoce, se ha dedicado por completo a proteger su ciudad —un Spider-Man a tiempo completo—, pero a medida que las exigencias se intensifican, la presión desencadena una sorprendente evolución física que amenaza su existencia, al tiempo que un nuevo y extraño patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado jamás."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay algo en el personaje del amistoso vecino Spider-Man que enamora a todas las generaciones. Es una de las pocas interpretaciones que en el rango de 25 años tuvo tres actores diferentes, y sigue funcionando, evolucionando…\n\n![]({{INLINE_IMAGE:spiderman-un-nuevo-dia-01-1024x576.jpg}})\n\nY «evolución» parece ser la palabra clave de ***Spider-Man: Un nuevo día***, la cuarta película en solitario del Spidey de **Tom Holland**, que viene a resistir las críticas de un MCU (*Marvel Cinematic Universe*) algo gastado, a fuerza de solvencia actoral y carisma despampanante.\n\nAdaptando (con comillas gigantes) la saga comiquera *The Other* (dónde cómo sucede en esta película, Peter Parker adquiere telaraña orgánica y un avance en sus poderes), la narración se sostiene en las consecuencias del deseo final a **Doctor Strange** en *No way home*, dónde nadie recuerda al joven héroe y decide proteger a New York totalmente en solitario, como un héroe urbano más.\n\n![]({{INLINE_IMAGE:spiderman-un-nuevo-dia-04-1024x576.jpg}})\n\nAcá no hay naves espaciales, bichos del exterior o dioses de Asgard, Peter Parker pasa cuatro años protegiendo una ciudad que lo abrazó, sin recursos más que su astucia y conocimientos científicos. Esto es quizás el valor más importante de la nueva pieza franquicial. Porque el resto, es un diorama armado con cartón y plasticola, si lo mirás rápido se ve bonito, pero si cruza un viento se hace pedazos.\n\nEl conflicto nunca se termina de resolver de manera lógica, incluso ***Spider-Man: Un nuevo día*** tiene varios clímax, pero no por una búsqueda oriental de tener cuatro actos, sino por una pérdida de visión narrativa coherente. La ¿villana? es **Sadie Sink**, la pelirroja de *Stranger Things*, que acá introduce a los mutantes que en futuro serán los X-Men.\n\n![]({{INLINE_IMAGE:spiderman-un-nuevo-dia-02-1024x576.jpg}})\n\nEn su venganza usa al amigable vecino arácnido, pero nunca es tan mala. Realmente está en dolor. Y por eso también usa a **Hulk**, que hacía mucho no aparece, pero que en nada se parece a su versión de *She-Hulk*. Y también aparece **Punisher**, que en nada se parece a su última aparición en su especial.\n\nY también está **Black Widow,** que quizás sí se parece pero sólo está para aparecer desnuda y dar información que no aporta nada. Salvo recordar que hay más películas por vender. ¿Para qué? La potencia de tener un héroe olvidado, hasta por sus amores más profundos, ¿no es lo suficientemente fuerte para llevar la trama? Bueno, también aparecen los de *The Hand*, pero no son los aguerridos soldados que vimos en *Daredevil*, sino sicarios dóciles.\n\n***Spider-Man: Un nuevo día*** termina siendo un pastiche de dos horas y media, demasiado largo para lo que cuenta, dónde todo se sostiene por el ángel de su protagonista y la adición de ciertos personajes como la **Detective Jean DeWolff** (**Liza Colón-Zayas** de *The Bear*), que demuestra cuánta más potencia y efectividad hubiese tenido el relato si elegía una sola batalla.\n\n![]({{INLINE_IMAGE:spiderman-un-nuevo-dia-03-1024x576.jpg}})\n\n¿Sobre la evolución pasa algo? No, queda olvidado y no se termina de entender si es un cambio de paradigma del personaje. ¿Sobre **Punisher**, **Hulk** o **Black Widow** pasa algo? No, cómo sucede en el mundo de los cómics, su participación ayuda a establecer un mundo conectado de una New York llena de gente con poderes. Pero Hulk retrocede al caer otra vez en su estado de *Avengers: Age of Ultron*, mientras que Castle se hace amiguísimo de Spidey, a pesar que lo vimos siendo un asesino loco y sádico en su serie.\n\n¿Y la mutante? Bueno, deja establecido lo que es un «mutante omega», y hay una suerte de reminiscencia a lo sucedido en *Logan*, pero las bases son extrañas. ¿Se puede convertir una persona que atravesó una crisis tan potente en una potencial heroína? Si estamos hablando del personaje en su correlación de los cómics… permitime dudar.\n\n***Spider-Man: Un nuevo día*** termina siendo irregular y larga. Nunca llega a ser aburrida, porque hacer una película aburrida con el arácnido sería una falta de respeto total y una tarea hercúlea por demás. Sin embargo, con personajes que rompen el verosímil de su propia construcción en estos años, y una historia que no llega a funcionar bien en términos narrativos, es una experiencia algo frustrante."
+        }
+      ]
+    },
+    {
+      "wp_id": 15309,
+      "title": "La Odisea: viejos / nuevos mitos",
+      "slug": "la-odisea-christopher-nolan-imax-mitologia",
+      "originalUrl": "https://elian.neftis.tv/cine/la-odisea-christopher-nolan-imax-mitologia/",
+      "publishedAt": "2026-07-17T20:00:00.000Z",
+      "createdAt": "2026-07-17T20:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Anne Hathaway",
+          "slug": "anne-hathaway"
+        },
+        {
+          "name": "Christopher Nolan",
+          "slug": "christopher-nolan"
+        },
+        {
+          "name": "La Odisea",
+          "slug": "la-odisea"
+        },
+        {
+          "name": "Matt Damon",
+          "slug": "matt-damon"
+        },
+        {
+          "name": "robert pattinson",
+          "slug": "robert-pattinson"
+        },
+        {
+          "name": "The Odyssey",
+          "slug": "the-odyssey"
+        },
+        {
+          "name": "Tom Holland",
+          "slug": "tom-holland"
+        }
+      ],
+      "description": "Los nenazos están de parabienes, volvió Christopher Nolan y los emojis de «puchito-puchito-puchito» se multiplican al infinito. El retorno definitivo, la historia mitológica que modificó para siempre a los dioses en Occidente. Llega La Odisea al cine, y el celuloide en 70mm sonríe.",
+      "cover": {
+        "filename": "la-odisea-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-01/la-odisea-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-odisea-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-odisea-thumbnail.jpg",
+        "alt": "",
+        "bytes": 74866
+      },
+      "inlineImages": [
+        {
+          "filename": "la-odisea-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-odisea-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-odisea-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/la-odisea-01-1024x576.jpg",
+          "bytes": 79710
+        },
+        {
+          "filename": "la-odisea-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-odisea-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-odisea-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/la-odisea-03-1024x576.jpg",
+          "bytes": 92156
+        },
+        {
+          "filename": "la-odisea-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-odisea-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-odisea-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/la-odisea-04-1024x576.jpg",
+          "bytes": 55572
+        },
+        {
+          "filename": "la-odisea-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-odisea-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-odisea-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/la-odisea-02-1024x576.jpg",
+          "bytes": 93339
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una reinterpretación gigante como el caballo de Troya\n\nLos nenazos están de parabienes, volvió **Christopher Nolan** y los emojis de «puchito-puchito-puchito» se multiplican al infinito. El retorno definitivo, la historia mitológica que modificó para siempre a los dioses en Occidente. Llega ***La Odisea*** al cine, y el celuloide en 70mm sonríe.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La Odisea, de Christopher Nolan, es una epopeya de acción mítica filmada en distintas locaciones alrededor del mundo utilizando una nueva tecnología de cámaras IMAX®. La película lleva a la pantalla grande la obra fundacional de Homero y se convierte en el primer largometraje de la historia rodado íntegramente con cámaras IMAX®."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Christopher Nolan** es una de las grandes figuras de séptimo arte en este milenio. Con sus adoradores y detractores, con sus claros y oscuros… pero nunca con indiferencia. Un fanático del formato físico que hace de la grandilocuencia su marca registrada, y que poco extrañó cuando se anunció su gran apuesta: el poema de **Homero**, ***La Odisea***.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-odisea-01-1024x576.jpg)\n\nUna empresa por demás complicada: un texto mastodóntico, lleno de simbolismos y hasta un espíritu de fantasía y aventura con magia, que es algo esquivo para el director. Y eso aderezado con locaciones diversas y estados que muchas veces rozan lo onírico. Para quienes aman innovar en una adaptación es un sueño húmedo, para aquel al que todo le piden puede ser un calvario.\n\nEn este caso Nolan oficia de director y de guionista, lo que permite manejar la masilla con más libertad, y ese es uno de los puntos más fuertes: tiene sentido una nueva versión. Es tanto una épica sobre el regreso de un héroe de guerra, como el cambio de paradigma de un tiempo histórico. ¿El cine analógico vs el cine digital desechable? ¿Las salas de cine vs el streaming?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-odisea-03-1024x576.jpg)\n\nLo más interesante de esta versión de ***La Odisea*** no son las escenas espectaculares y gigantes, o la tensión constante en el tercer acto, o un reparto soñado dónde algunas caras sólo participan por escasos minutos, sino la sensación cuando finaliza que algo te dejó.\n\nUna semilla implantada que no viste venir, las razones de **Odiseo** para no volver, el stress post-traumático y un mundo roto. Postales de un pasado que se parece demasiado a nuestro presente. ¿Hoy sería posible aplicar la *Ley de Zeus*? ¿Cómo tratamos a nuestros iguales de otras regiones? ¿Qué puede decir de esto Palestina, África o incluso los no documentados que huyen de ICE?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-odisea-04-1024x576.jpg)\n\nY también es un culebrón. Uno de esos que harían ruborizar a la *Virgen de Guadalupe*, lleno de rimbombantes y exagerados momentos. Los malos son muy malos, y los buenos muy estoicos. Los traidores hablan siseando, y ponen gestos que los venden a kilómetros de distancia. Los bondadosos (y ciegos, en algún caso) tienen que quemar a sus perros.\n\nNolan no teme ir a fondo con ese acento, porque tiene un reparto soñado, exageradamente talentoso. Tan talentoso que se nota una falta de dirección que hace erráticas e incongruentes algunas interpretaciones. Eso sí, tanto **Matt Damon** como **Anne Hathaway**, **Tom Holland** y **Robert Pattinson** se ponen al hombro el protagonismo, siendo los elegidos de la adaptación y llevándolo con hidalguía.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-odisea-02-1024x576.jpg)\n\nVisualmente espectacular, con un diseño de sonido que te acomoda vértebras, adolece (sobre todo en su primera mitad) de algunos cortes a planos desprolijos y extraños, y cierta repitencia entre lo que se muestra y se cuenta, pero que a partir del punto medio se acomoda -o lo hacemos nosotros-. Para el final, estamos con el puño cerrado, vistiendo una camiseta que atrás reza **Odiseo**, esperando que logre su Mundial.\n\n***La Odisea*** son tres horas de una experiencia cinematográfica que si te gusta el séptimo arte no te podes perder. Te puede no gustar, incluso odiar, pero no podes quedarte afuera. Son de esas películas que en 20 años vas a rememorar haberla visto en una pantalla gigante, quizás hasta en el IMAX, a diferencia de otras obras… no va a ser olvidada. Y tarde o temprano, como nuestro protagonista, el vino o el tango, va a llegar a su destino."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una reinterpretación gigante como el caballo de Troya\n\nLos nenazos están de parabienes, volvió **Christopher Nolan** y los emojis de «puchito-puchito-puchito» se multiplican al infinito. El retorno definitivo, la historia mitológica que modificó para siempre a los dioses en Occidente. Llega ***La Odisea*** al cine, y el celuloide en 70mm sonríe.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La Odisea, de Christopher Nolan, es una epopeya de acción mítica filmada en distintas locaciones alrededor del mundo utilizando una nueva tecnología de cámaras IMAX®. La película lleva a la pantalla grande la obra fundacional de Homero y se convierte en el primer largometraje de la historia rodado íntegramente con cámaras IMAX®."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Christopher Nolan** es una de las grandes figuras de séptimo arte en este milenio. Con sus adoradores y detractores, con sus claros y oscuros… pero nunca con indiferencia. Un fanático del formato físico que hace de la grandilocuencia su marca registrada, y que poco extrañó cuando se anunció su gran apuesta: el poema de **Homero**, ***La Odisea***.\n\n![]({{INLINE_IMAGE:la-odisea-01-1024x576.jpg}})\n\nUna empresa por demás complicada: un texto mastodóntico, lleno de simbolismos y hasta un espíritu de fantasía y aventura con magia, que es algo esquivo para el director. Y eso aderezado con locaciones diversas y estados que muchas veces rozan lo onírico. Para quienes aman innovar en una adaptación es un sueño húmedo, para aquel al que todo le piden puede ser un calvario.\n\nEn este caso Nolan oficia de director y de guionista, lo que permite manejar la masilla con más libertad, y ese es uno de los puntos más fuertes: tiene sentido una nueva versión. Es tanto una épica sobre el regreso de un héroe de guerra, como el cambio de paradigma de un tiempo histórico. ¿El cine analógico vs el cine digital desechable? ¿Las salas de cine vs el streaming?\n\n![]({{INLINE_IMAGE:la-odisea-03-1024x576.jpg}})\n\nLo más interesante de esta versión de ***La Odisea*** no son las escenas espectaculares y gigantes, o la tensión constante en el tercer acto, o un reparto soñado dónde algunas caras sólo participan por escasos minutos, sino la sensación cuando finaliza que algo te dejó.\n\nUna semilla implantada que no viste venir, las razones de **Odiseo** para no volver, el stress post-traumático y un mundo roto. Postales de un pasado que se parece demasiado a nuestro presente. ¿Hoy sería posible aplicar la *Ley de Zeus*? ¿Cómo tratamos a nuestros iguales de otras regiones? ¿Qué puede decir de esto Palestina, África o incluso los no documentados que huyen de ICE?\n\n![]({{INLINE_IMAGE:la-odisea-04-1024x576.jpg}})\n\nY también es un culebrón. Uno de esos que harían ruborizar a la *Virgen de Guadalupe*, lleno de rimbombantes y exagerados momentos. Los malos son muy malos, y los buenos muy estoicos. Los traidores hablan siseando, y ponen gestos que los venden a kilómetros de distancia. Los bondadosos (y ciegos, en algún caso) tienen que quemar a sus perros.\n\nNolan no teme ir a fondo con ese acento, porque tiene un reparto soñado, exageradamente talentoso. Tan talentoso que se nota una falta de dirección que hace erráticas e incongruentes algunas interpretaciones. Eso sí, tanto **Matt Damon** como **Anne Hathaway**, **Tom Holland** y **Robert Pattinson** se ponen al hombro el protagonismo, siendo los elegidos de la adaptación y llevándolo con hidalguía.\n\n![]({{INLINE_IMAGE:la-odisea-02-1024x576.jpg}})\n\nVisualmente espectacular, con un diseño de sonido que te acomoda vértebras, adolece (sobre todo en su primera mitad) de algunos cortes a planos desprolijos y extraños, y cierta repitencia entre lo que se muestra y se cuenta, pero que a partir del punto medio se acomoda -o lo hacemos nosotros-. Para el final, estamos con el puño cerrado, vistiendo una camiseta que atrás reza **Odiseo**, esperando que logre su Mundial.\n\n***La Odisea*** son tres horas de una experiencia cinematográfica que si te gusta el séptimo arte no te podes perder. Te puede no gustar, incluso odiar, pero no podes quedarte afuera. Son de esas películas que en 20 años vas a rememorar haberla visto en una pantalla gigante, quizás hasta en el IMAX, a diferencia de otras obras… no va a ser olvidada. Y tarde o temprano, como nuestro protagonista, el vino o el tango, va a llegar a su destino."
+        }
+      ]
+    },
+    {
+      "wp_id": 15307,
+      "title": "Minions & Monstruos: amor al cine total",
+      "slug": "minions-monstruos-amor-al-cine-pierre-coffin",
+      "originalUrl": "https://elian.neftis.tv/cine/minions-monstruos-amor-al-cine-pierre-coffin/",
+      "publishedAt": "2026-07-03T15:00:00.000Z",
+      "createdAt": "2026-07-03T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "animación",
+          "slug": "animacion-2"
+        },
+        {
+          "name": "Mi Villano Favorito",
+          "slug": "mi-villano-favorito"
+        },
+        {
+          "name": "Minions",
+          "slug": "minions"
+        },
+        {
+          "name": "Minions & Monsters",
+          "slug": "minions-monsters"
+        },
+        {
+          "name": "Minions & Monstruos",
+          "slug": "minions-monstruos"
+        },
+        {
+          "name": "Pierre Coffin",
+          "slug": "pierre-coffin"
+        }
+      ],
+      "description": "En un mundo extraño, cerca a las vacaciones de invierno se estrena una película animada franquicial que termina siendo una mágica carta de amor al celuloide y a la historia del cine. Minions & Monstruos nos lleva a un mundo donde la magia es posible.",
+      "cover": {
+        "filename": "minions-y-monstruos-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-01/minions-y-monstruos-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/minions-y-monstruos-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/minions-y-monstruos-thumbnail.jpg",
+        "alt": "",
+        "bytes": 104527
+      },
+      "inlineImages": [
+        {
+          "filename": "minions-y-monstruos-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/minions-y-monstruos-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/minions-y-monstruos-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/minions-y-monstruos-01-1024x576.jpg",
+          "bytes": 82907
+        },
+        {
+          "filename": "minions-y-monstruos-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/minions-y-monstruos-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/minions-y-monstruos-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/minions-y-monstruos-04-1024x576.jpg",
+          "bytes": 84259
+        },
+        {
+          "filename": "minions-y-monstruos-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/minions-y-monstruos-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/minions-y-monstruos-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/minions-y-monstruos-02-1024x576.jpg",
+          "bytes": 69150
+        },
+        {
+          "filename": "minions-y-monstruos-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/minions-y-monstruos-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/minions-y-monstruos-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/minions-y-monstruos-03-1024x576.jpg",
+          "bytes": 92012
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Animación ¿para chicos?\n\nEn un mundo extraño, cerca a las vacaciones de invierno se estrena una película animada franquicial que termina siendo una mágica carta de amor al celuloide y a la historia del cine. ***Minions & Monstruos*** nos lleva a un mundo donde la magia es posible.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Esta es la historia desenfrenada, ridícula y totalmente real de cómo los Minions conquistaron Hollywood, se convirtieron en estrellas de cine, perdieron todo, desataron monstruos sobre el mundo y luego unieron fuerzas para intentar salvar al planeta del caos que ellos mismos crearon."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En esta época del año, las películas ATP (Apta para todo público) inundan las salas intentando que padres lleven a sus hijos con sendos baldes de pochoclo para mantener en pie una industria que se está despedazando de a poco. Y a veces hay sorpresas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/minions-y-monstruos-01-1024x576.jpg)\n\n***Minions & Monstruos*** no es lo que uno se podía imaginar teniendo en cuenta todo lo anteriormente visto en el universo de esta franquicia, en una jugada arriesgada, lo nuevo de los chizitos graciosillos termina siendo una misiva inundada de amor hacia el mundo en 24 fotogramas por segundo.\n\nUna empleada de un museo del cine presenta a tres Minions que fueron fundamentales para el desarrollo del audiovisual durante el paso del cine mudo al sonoro. Y la sorpresa embarga a todos. Y también hay un chistazo sobre **George Lucas**. Y ahí comienza la historia, una historia que empieza como *La Odisea*, y termina en el Hollywood de *Babylon* con *kaijus* gigantes y monstruos lovecraftianos.\n\nSí, así como suena…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/minions-y-monstruos-04-1024x576.jpg)\n\nLa actitud *naive*, y a la vez rebeldona de los personajes los convierten en estrellas indiscutibles de un Estados Unidos que estaba en medio de la *Gran Depresión* y necesitaba distraerse de un mundo que le era hostil. **Pierre Coffin**, director y voz de todos los Minions, afina el idioma que mezcla varios lenguajes, para que termine siendo una suerte de Esperanto aniñado y febril.\n\nLa cantidad de chistes cinéfilos por segundo es altísima, desde los más obvios hasta cosas muy del nicho de estudiante de la ENERC. El conocimiento y amor por el séptimo arte se respira constantemente, pero eso no hace que la acción se detenga, el desarrollo simple e infantil de una historia para vacaciones de invierno continúa bajo esa fachada.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/minions-y-monstruos-02-1024x576.jpg)\n\n¿Y por qué lleva el nombre ***Minions & Monstruos***? Bueno, eso llega en el tercer acto, cuando uno de los protagonistas -al que le regalan una cámara como a **Spielberg**– decide que quiere ser director y hacer una película gigante con monstruos, y para eso despierta a criaturas de un libro parecido al *Necronomicón*, que le robaron a un brujo medieval conocido.\n\nEl final, con enfrentamientos a monstruos/kaijus -que se parecen mucho a *Monsters vs Aliens*, de la misma productora-, cierra una historia que necesita pochoclo para entretener a los más pequeños, mientras que los adultos con nuestra *totebag* de *Mubi* ya estamos hechos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/minions-y-monstruos-03-1024x576.jpg)\n\nSeguramente la nueva iteración no tenga la potencia en taquilla de sus predecesoras, muchas veces por el agotamiento natural, otras por ser demasiada críptica en algunos aspectos de la historia del cine, o por preocuparse más por encantar a los mayores. Las reseñas en el sitio *Rotten Tomatoes* parecen indicar que a estos últimos, la jugada les cayó bien. Queda esperar que dicen los niños y niñas.\n\n***Minions & Monstruos*** es graciosa, tiene corazón, plantea la potencia de seguir los sueños, de ser creativo a pesar que el sistema quiere que sigas al pie de la letra las órdenes, que es natural ser distinto, y que si dejás a un pequeño ser amarillo abrir su imaginación, tu ciudad va a ser aplastada por un monstruo gigante. Pero que lindo va a verse…"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Animación ¿para chicos?\n\nEn un mundo extraño, cerca a las vacaciones de invierno se estrena una película animada franquicial que termina siendo una mágica carta de amor al celuloide y a la historia del cine. ***Minions & Monstruos*** nos lleva a un mundo donde la magia es posible.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Esta es la historia desenfrenada, ridícula y totalmente real de cómo los Minions conquistaron Hollywood, se convirtieron en estrellas de cine, perdieron todo, desataron monstruos sobre el mundo y luego unieron fuerzas para intentar salvar al planeta del caos que ellos mismos crearon."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En esta época del año, las películas ATP (Apta para todo público) inundan las salas intentando que padres lleven a sus hijos con sendos baldes de pochoclo para mantener en pie una industria que se está despedazando de a poco. Y a veces hay sorpresas.\n\n![]({{INLINE_IMAGE:minions-y-monstruos-01-1024x576.jpg}})\n\n***Minions & Monstruos*** no es lo que uno se podía imaginar teniendo en cuenta todo lo anteriormente visto en el universo de esta franquicia, en una jugada arriesgada, lo nuevo de los chizitos graciosillos termina siendo una misiva inundada de amor hacia el mundo en 24 fotogramas por segundo.\n\nUna empleada de un museo del cine presenta a tres Minions que fueron fundamentales para el desarrollo del audiovisual durante el paso del cine mudo al sonoro. Y la sorpresa embarga a todos. Y también hay un chistazo sobre **George Lucas**. Y ahí comienza la historia, una historia que empieza como *La Odisea*, y termina en el Hollywood de *Babylon* con *kaijus* gigantes y monstruos lovecraftianos.\n\nSí, así como suena…\n\n![]({{INLINE_IMAGE:minions-y-monstruos-04-1024x576.jpg}})\n\nLa actitud *naive*, y a la vez rebeldona de los personajes los convierten en estrellas indiscutibles de un Estados Unidos que estaba en medio de la *Gran Depresión* y necesitaba distraerse de un mundo que le era hostil. **Pierre Coffin**, director y voz de todos los Minions, afina el idioma que mezcla varios lenguajes, para que termine siendo una suerte de Esperanto aniñado y febril.\n\nLa cantidad de chistes cinéfilos por segundo es altísima, desde los más obvios hasta cosas muy del nicho de estudiante de la ENERC. El conocimiento y amor por el séptimo arte se respira constantemente, pero eso no hace que la acción se detenga, el desarrollo simple e infantil de una historia para vacaciones de invierno continúa bajo esa fachada.\n\n![]({{INLINE_IMAGE:minions-y-monstruos-02-1024x576.jpg}})\n\n¿Y por qué lleva el nombre ***Minions & Monstruos***? Bueno, eso llega en el tercer acto, cuando uno de los protagonistas -al que le regalan una cámara como a **Spielberg**– decide que quiere ser director y hacer una película gigante con monstruos, y para eso despierta a criaturas de un libro parecido al *Necronomicón*, que le robaron a un brujo medieval conocido.\n\nEl final, con enfrentamientos a monstruos/kaijus -que se parecen mucho a *Monsters vs Aliens*, de la misma productora-, cierra una historia que necesita pochoclo para entretener a los más pequeños, mientras que los adultos con nuestra *totebag* de *Mubi* ya estamos hechos.\n\n![]({{INLINE_IMAGE:minions-y-monstruos-03-1024x576.jpg}})\n\nSeguramente la nueva iteración no tenga la potencia en taquilla de sus predecesoras, muchas veces por el agotamiento natural, otras por ser demasiada críptica en algunos aspectos de la historia del cine, o por preocuparse más por encantar a los mayores. Las reseñas en el sitio *Rotten Tomatoes* parecen indicar que a estos últimos, la jugada les cayó bien. Queda esperar que dicen los niños y niñas.\n\n***Minions & Monstruos*** es graciosa, tiene corazón, plantea la potencia de seguir los sueños, de ser creativo a pesar que el sistema quiere que sigas al pie de la letra las órdenes, que es natural ser distinto, y que si dejás a un pequeño ser amarillo abrir su imaginación, tu ciudad va a ser aplastada por un monstruo gigante. Pero que lindo va a verse…"
+        }
+      ]
+    },
+    {
+      "wp_id": 15286,
+      "title": "Supergirl: la prima punk",
+      "slug": "supergirl-milly-alcock-dc-comics",
+      "originalUrl": "https://elian.neftis.tv/cine/supergirl-milly-alcock-dc-comics/",
+      "publishedAt": "2026-06-26T21:00:00.000Z",
+      "createdAt": "2026-06-26T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "dc comics",
+          "slug": "dc-comics"
+        },
+        {
+          "name": "jason momoa",
+          "slug": "jason-momoa"
+        },
+        {
+          "name": "Milly Alcock",
+          "slug": "milly-alcock"
+        },
+        {
+          "name": "supergirl",
+          "slug": "supergirl"
+        },
+        {
+          "name": "superheroes",
+          "slug": "superheroes"
+        }
+      ],
+      "description": "En tiempos donde el género superheroíco ya no es tendencia, llega una historia en solitario de una mujer heroína. ¿Es inteligente la movida? Lo único que importan son las historias, y bueno… Krypto. Aliens, stress post-traumático y muchos colores en Supergirl.",
+      "cover": {
+        "filename": "supergirl-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-01/supergirl-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/supergirl-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/supergirl-thumbnail.jpg",
+        "alt": "",
+        "bytes": 95749
+      },
+      "inlineImages": [
+        {
+          "filename": "supergirl-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/supergirl-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/supergirl-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/supergirl-03-1024x576.jpg",
+          "bytes": 62065
+        },
+        {
+          "filename": "supergirl-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/supergirl-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/supergirl-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/supergirl-01-1024x576.jpg",
+          "bytes": 103052
+        },
+        {
+          "filename": "supergirl-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/supergirl-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/supergirl-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/supergirl-04-1024x576.jpg",
+          "bytes": 44111
+        },
+        {
+          "filename": "supergirl-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/supergirl-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/supergirl-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/supergirl-02-1024x576.jpg",
+          "bytes": 33262
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Otro escalón en la épica de DC Comics\n\nEn tiempos donde el género superheroíco ya no es tendencia, llega una historia en solitario de una mujer heroína. ¿Es inteligente la movida? Lo único que importan son las historias, y bueno… **Krypto**. Aliens, stress post-traumático y muchos colores en ***Supergirl***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cuando un enemigo inesperado y despiadado golpea demasiado cerca, Kara Zor-El, también conocida como Supergirl, se ve obligada a unir fuerzas con un acompañante improbable en un épico viaje interestelar de venganza y justicia."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En 2012, cuando estrenó la primera película de *Avengers*, el mundo del cine de entretenimiento se modificó, mutó a una fiebre de universos compartidos y subproductos franquiciales a mansalva. Mucha agua pasó debajo del puente, y mucho agotamiento. Le pasó al *western*, te va a pasar a tí…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/supergirl-03-1024x576.jpg)\n\nCuando *Warner* / *DC Comics* falló en su construcción del *Snyderverse*, se encontró con la difícil tarea de querer construir algo a largo plazo sobre una audiencia cansina y sin paciencia. «No sé lo que quiero, pero lo quiero ya», clamó la platea. Y si a eso se le suma una película protagonizada por una mujer… bueno, todo se vuelve cuesta arriba.\n\n***Supergirl***, protagonizada por una muuuuuuy correcta **Milly Alcock**, se basa en un cómic llamado *Supergirl: Woman of Tomorrow*, que tiene en su concepción elementos de ciencia ficción y magia (**Kara** termina arriba de un caballo alado en el espacio) y colores estridentes, que se parece mucho a la forma de ver el cine de **James Gunn**. La elección parecía natural.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/supergirl-01-1024x576.jpg)\n\nPero no sólo eso, **Tom King** (el escritor del cómic) es conocido por sus historias donde los personajes atraviesan stress post-traumático y siempre son bastante oscuros. Un punto de difícil adaptación en los albores de una franquicia. La solución también fue endógena: la participación de **Krypto**, el súper perro, tanto en la historia original cómo los buenos resultados en *Superman*.\n\nMantener la participación del cánido permitía sumar *cuteness* y darle potencia narrativa, al ponerlo en peligro y motivar al personaje a la vez que hace empatizar al público. Pero no fue suficiente: ***Supergirl*** se siente algo endeble, pero en su tono.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/supergirl-04-1024x576.jpg)\n\nAunque busca tener potencia propia para contar su propia épica, termina siendo funcional al mundo que construye, agregando al personaje de **Lobo** -interpretado por **Jason Momoa**– que es divertido pero no suma nada. Y a eso se le suma un villano inferior, que parece una excusa argumental antes que un antagonista. No tiene NADA especial, distintivo o recordable.\n\nY luego, la historia termina siendo adulta y oscura. Hay violencia, alcoholismo, drogas, tráfico de personas, incluso se deja entrever violaciones a mujeres menores de edad. Y la protagonista, inmersa en una depresión con síndrome del sobreviviente, toma decisiones de dudosa «heroicidad» que plantea preguntas válidas pero algo tétricas para niños.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/supergirl-02-1024x576.jpg)\n\n¿Es entonces una mala propuesta? En lo absoluto, pero tiene inconsistencias. El mundo extraterrestre se lo ve vasto y colorido, dónde el idioma yanqui es el principal lenguaje sin explicación. Ese tipo de pereza demuestra la falta de inspiración en productos como *Doctor Who*, que con gracia y una pizca de juego, saltea y justifica esas cosas.\n\n***Supergirl*** plantea cuestiones que luego no «defiende» en la longitud de su metraje. No termina de convertirse en un producto adulto en el verosímil, a la vez que se vuelve demasiada lúgubre para las infancias. Las escenas de acción se sienten algo estáticas, pero lo contrarresta con una protagonista que se mete de lleno en el personaje y brilla en sus contradicciones.\n\nUna historia dentro de un universo gigante, que lleva el complicado peso de ser la segunda piedra en la construcción de una franquicia. Una pieza audiovisual que no dejan que sea analizada en su unicidad. Y además, protagonizada por una mujer que es algo que los *incels* de internet no perdonan. Todo en contra, como una buena heroína sabe que es."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Otro escalón en la épica de DC Comics\n\nEn tiempos donde el género superheroíco ya no es tendencia, llega una historia en solitario de una mujer heroína. ¿Es inteligente la movida? Lo único que importan son las historias, y bueno… **Krypto**. Aliens, stress post-traumático y muchos colores en ***Supergirl***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cuando un enemigo inesperado y despiadado golpea demasiado cerca, Kara Zor-El, también conocida como Supergirl, se ve obligada a unir fuerzas con un acompañante improbable en un épico viaje interestelar de venganza y justicia."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En 2012, cuando estrenó la primera película de *Avengers*, el mundo del cine de entretenimiento se modificó, mutó a una fiebre de universos compartidos y subproductos franquiciales a mansalva. Mucha agua pasó debajo del puente, y mucho agotamiento. Le pasó al *western*, te va a pasar a tí…\n\n![]({{INLINE_IMAGE:supergirl-03-1024x576.jpg}})\n\nCuando *Warner* / *DC Comics* falló en su construcción del *Snyderverse*, se encontró con la difícil tarea de querer construir algo a largo plazo sobre una audiencia cansina y sin paciencia. «No sé lo que quiero, pero lo quiero ya», clamó la platea. Y si a eso se le suma una película protagonizada por una mujer… bueno, todo se vuelve cuesta arriba.\n\n***Supergirl***, protagonizada por una muuuuuuy correcta **Milly Alcock**, se basa en un cómic llamado *Supergirl: Woman of Tomorrow*, que tiene en su concepción elementos de ciencia ficción y magia (**Kara** termina arriba de un caballo alado en el espacio) y colores estridentes, que se parece mucho a la forma de ver el cine de **James Gunn**. La elección parecía natural.\n\n![]({{INLINE_IMAGE:supergirl-01-1024x576.jpg}})\n\nPero no sólo eso, **Tom King** (el escritor del cómic) es conocido por sus historias donde los personajes atraviesan stress post-traumático y siempre son bastante oscuros. Un punto de difícil adaptación en los albores de una franquicia. La solución también fue endógena: la participación de **Krypto**, el súper perro, tanto en la historia original cómo los buenos resultados en *Superman*.\n\nMantener la participación del cánido permitía sumar *cuteness* y darle potencia narrativa, al ponerlo en peligro y motivar al personaje a la vez que hace empatizar al público. Pero no fue suficiente: ***Supergirl*** se siente algo endeble, pero en su tono.\n\n![]({{INLINE_IMAGE:supergirl-04-1024x576.jpg}})\n\nAunque busca tener potencia propia para contar su propia épica, termina siendo funcional al mundo que construye, agregando al personaje de **Lobo** -interpretado por **Jason Momoa**– que es divertido pero no suma nada. Y a eso se le suma un villano inferior, que parece una excusa argumental antes que un antagonista. No tiene NADA especial, distintivo o recordable.\n\nY luego, la historia termina siendo adulta y oscura. Hay violencia, alcoholismo, drogas, tráfico de personas, incluso se deja entrever violaciones a mujeres menores de edad. Y la protagonista, inmersa en una depresión con síndrome del sobreviviente, toma decisiones de dudosa «heroicidad» que plantea preguntas válidas pero algo tétricas para niños.\n\n![]({{INLINE_IMAGE:supergirl-02-1024x576.jpg}})\n\n¿Es entonces una mala propuesta? En lo absoluto, pero tiene inconsistencias. El mundo extraterrestre se lo ve vasto y colorido, dónde el idioma yanqui es el principal lenguaje sin explicación. Ese tipo de pereza demuestra la falta de inspiración en productos como *Doctor Who*, que con gracia y una pizca de juego, saltea y justifica esas cosas.\n\n***Supergirl*** plantea cuestiones que luego no «defiende» en la longitud de su metraje. No termina de convertirse en un producto adulto en el verosímil, a la vez que se vuelve demasiada lúgubre para las infancias. Las escenas de acción se sienten algo estáticas, pero lo contrarresta con una protagonista que se mete de lleno en el personaje y brilla en sus contradicciones.\n\nUna historia dentro de un universo gigante, que lleva el complicado peso de ser la segunda piedra en la construcción de una franquicia. Una pieza audiovisual que no dejan que sea analizada en su unicidad. Y además, protagonizada por una mujer que es algo que los *incels* de internet no perdonan. Todo en contra, como una buena heroína sabe que es."
+        }
+      ]
+    },
+    {
+      "wp_id": 15275,
+      "title": "Toy Story 5: sigo siendo tu amigo fiel",
+      "slug": "toy-story-5-disney-pixar-animacion",
+      "originalUrl": "https://elian.neftis.tv/cine/toy-story-5-disney-pixar-animacion/",
+      "publishedAt": "2026-06-19T15:00:00.000Z",
+      "createdAt": "2026-06-19T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "disney",
+          "slug": "disney"
+        },
+        {
+          "name": "pixar",
+          "slug": "pixar"
+        },
+        {
+          "name": "toy story",
+          "slug": "toy-story"
+        },
+        {
+          "name": "Toy Story 5",
+          "slug": "toy-story-5"
+        }
+      ],
+      "description": "«¿Otra más de Toy Story?» Es la primera pregunta que surge al llegar a su quinta parte. Y a confesión de parte: es necesaria. Jessie pasa a ser la protagonista, y la saga se renueva con mucha potencia en Toy Story 5.",
+      "cover": {
+        "filename": "toy-story-5-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-01/toy-story-5-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/toy-story-5-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/toy-story-5-thumbnail.jpg",
+        "alt": "",
+        "bytes": 115075
+      },
+      "inlineImages": [
+        {
+          "filename": "toy-story-5-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/toy-story-5-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/toy-story-5-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/toy-story-5-01-1024x576.jpg",
+          "bytes": 92606
+        },
+        {
+          "filename": "toy-story-5-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/toy-story-5-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/toy-story-5-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/toy-story-5-04-1024x576.jpg",
+          "bytes": 78712
+        },
+        {
+          "filename": "toy-story-5-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/toy-story-5-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/toy-story-5-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/toy-story-5-02-1024x576.jpg",
+          "bytes": 48991
+        },
+        {
+          "filename": "toy-story-5-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/toy-story-5-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/toy-story-5-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/toy-story-5-03-1024x576.jpg",
+          "bytes": 94276
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vuelve la saga que habla sobre el crecer\n\n«¿Otra más de *Toy Story*?» Es la primera pregunta que surge al llegar a su quinta parte. Y a confesión de parte: es necesaria. **Jessie** pasa a ser la protagonista, y la saga se renueva con mucha potencia en ***Toy Story 5***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Los juguetes están de regreso en TOY STORY 5 de Disney y Pixar, y esta vez, se encuentran con la tecnología. El propósito de jugar de Woody (voz en inglés de Tom Hanks), Buzz Lightyear (voz en inglés de Tim Allen), Jessie (voz en inglés de Joan Cusack) y el resto del grupo se ve amenazado cuando se enfrentan a Lilypad (con la voz en inglés de Greta Lee), una nueva tableta que llega con sus propias ideas disruptivas sobre lo que es mejor para su niña, Bonnie. ¿Volverá el juego a ser como antes?"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Cuando una franquicia se vuelve tan inmensa como es el caso de la primera película animada completamente hecha en digital, es fácil perder el camino y equivocarse. Pero *Toy Story* supo encontrar sus huecos. Con una trilogía inicial casi perfecta, y una cuarta parte que pareció una despedida, ahora llega otro inicio.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/toy-story-5-01-1024x576.jpg)\n\nLa protagonista ahora es **Jessie**, que quedó liderando el grupo de juguetes entregados a **Bonnie** luego de la despedida de **Woody**. **Buzz** sigue buscando la manera de declararle su amor, y **Forky** se está por casar. Y llega el villano: la socialización en tiempos de pantallas.\n\nBonnie es de la vieja escuela, le gusta jugar con sus muñecos y crear historias, pero todas las personas de su edad se encuentran zombificadas frente a una tablet, y eso hace que los padres le compren una al notar que su hija se «está quedando sola».\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/toy-story-5-04-1024x576.jpg)\n\nUna buena discusión coyuntural. ¿Jugar con la imaginación está mal? ¿Crecer entendiendo la importancia de lo lúdico merece ser exterminado? Lo cierto es que con la tablet -que no es tanto la antagonista de la historia, sino el vehículo de la conversación- aparecen otros enemigos como el cyberbullying.\n\n**Jessie** entonces se va a embarcar en una misión casi imposible: conseguir una amiga para **Bonnie** «a la vieja usanza» en tiempos de soledades tecnificadas. Y para eso pide ayuda a un más anciano **Woody** y a su co-equiper eterno **Buzz**, que ahora además cuenta con un ejército de *Buzzes* con acceso a internet\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/toy-story-5-02-1024x576.jpg)\n\n***Toy Story 5*** maneja muy bien el fino equilibrio entre la aventura, la risa, la emoción y la nostalgia. Nunca se pone demasiado en golpe bajo, y aunque la acción no es tan épica como las anteriores (la segunda y el cruce de la avenida sigue siendo un clásico), logra momentos de despliegue e imaginación acertados.\n\nY por sobre todas las cosas, parece ser la primera de la saga exclusivamente como material de estudio para los nuevos padres. Es un *vademécum* de cómo sobrevivir a la educación y crianza de un niño hoy día. Una suerte de libro de **Gabriel Rolón** para quienes nacieron con la saga y crecieron con ella.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/toy-story-5-03-1024x576.jpg)\n\nEl apartado gráfico sigue siendo de excelencia, mejorando las texturas pero sin perder el espíritu original (te estoy mirando a vos, *Shrek*), y la incorporación de animales -como los caballos- desbloquea un nuevo nivel de maravillas gráficas. El protagonismo de **Jessie**, y el *flashback* más potente sobre su origen, se siente lógico y fluido, levantando aún más su estelaridad.\n\n***Toy Story 5*** llegó sin que nadie la pida, y sin embargo logró encontrar un resquicio en las dificultades de atravesar la niñez, y se pone al día, y se burla de la tecnología pero a la vez pone el acento en la discusión necesaria de su existencia. Una brisa suave de nostalgia, con algunas cachetadas de actualidad, en un universo por demás lúdico."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vuelve la saga que habla sobre el crecer\n\n«¿Otra más de *Toy Story*?» Es la primera pregunta que surge al llegar a su quinta parte. Y a confesión de parte: es necesaria. **Jessie** pasa a ser la protagonista, y la saga se renueva con mucha potencia en ***Toy Story 5***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Los juguetes están de regreso en TOY STORY 5 de Disney y Pixar, y esta vez, se encuentran con la tecnología. El propósito de jugar de Woody (voz en inglés de Tom Hanks), Buzz Lightyear (voz en inglés de Tim Allen), Jessie (voz en inglés de Joan Cusack) y el resto del grupo se ve amenazado cuando se enfrentan a Lilypad (con la voz en inglés de Greta Lee), una nueva tableta que llega con sus propias ideas disruptivas sobre lo que es mejor para su niña, Bonnie. ¿Volverá el juego a ser como antes?"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Cuando una franquicia se vuelve tan inmensa como es el caso de la primera película animada completamente hecha en digital, es fácil perder el camino y equivocarse. Pero *Toy Story* supo encontrar sus huecos. Con una trilogía inicial casi perfecta, y una cuarta parte que pareció una despedida, ahora llega otro inicio.\n\n![]({{INLINE_IMAGE:toy-story-5-01-1024x576.jpg}})\n\nLa protagonista ahora es **Jessie**, que quedó liderando el grupo de juguetes entregados a **Bonnie** luego de la despedida de **Woody**. **Buzz** sigue buscando la manera de declararle su amor, y **Forky** se está por casar. Y llega el villano: la socialización en tiempos de pantallas.\n\nBonnie es de la vieja escuela, le gusta jugar con sus muñecos y crear historias, pero todas las personas de su edad se encuentran zombificadas frente a una tablet, y eso hace que los padres le compren una al notar que su hija se «está quedando sola».\n\n![]({{INLINE_IMAGE:toy-story-5-04-1024x576.jpg}})\n\nUna buena discusión coyuntural. ¿Jugar con la imaginación está mal? ¿Crecer entendiendo la importancia de lo lúdico merece ser exterminado? Lo cierto es que con la tablet -que no es tanto la antagonista de la historia, sino el vehículo de la conversación- aparecen otros enemigos como el cyberbullying.\n\n**Jessie** entonces se va a embarcar en una misión casi imposible: conseguir una amiga para **Bonnie** «a la vieja usanza» en tiempos de soledades tecnificadas. Y para eso pide ayuda a un más anciano **Woody** y a su co-equiper eterno **Buzz**, que ahora además cuenta con un ejército de *Buzzes* con acceso a internet\n\n![]({{INLINE_IMAGE:toy-story-5-02-1024x576.jpg}})\n\n***Toy Story 5*** maneja muy bien el fino equilibrio entre la aventura, la risa, la emoción y la nostalgia. Nunca se pone demasiado en golpe bajo, y aunque la acción no es tan épica como las anteriores (la segunda y el cruce de la avenida sigue siendo un clásico), logra momentos de despliegue e imaginación acertados.\n\nY por sobre todas las cosas, parece ser la primera de la saga exclusivamente como material de estudio para los nuevos padres. Es un *vademécum* de cómo sobrevivir a la educación y crianza de un niño hoy día. Una suerte de libro de **Gabriel Rolón** para quienes nacieron con la saga y crecieron con ella.\n\n![]({{INLINE_IMAGE:toy-story-5-03-1024x576.jpg}})\n\nEl apartado gráfico sigue siendo de excelencia, mejorando las texturas pero sin perder el espíritu original (te estoy mirando a vos, *Shrek*), y la incorporación de animales -como los caballos- desbloquea un nuevo nivel de maravillas gráficas. El protagonismo de **Jessie**, y el *flashback* más potente sobre su origen, se siente lógico y fluido, levantando aún más su estelaridad.\n\n***Toy Story 5*** llegó sin que nadie la pida, y sin embargo logró encontrar un resquicio en las dificultades de atravesar la niñez, y se pone al día, y se burla de la tecnología pero a la vez pone el acento en la discusión necesaria de su existencia. Una brisa suave de nostalgia, con algunas cachetadas de actualidad, en un universo por demás lúdico."
+        }
+      ]
+    },
+    {
+      "wp_id": 15267,
+      "title": "El día de la revelación: Elvis está vivo",
+      "slug": "el-dia-de-la-revelacion-aliens-spielberg",
+      "originalUrl": "https://elian.neftis.tv/cine/el-dia-de-la-revelacion-aliens-spielberg/",
+      "publishedAt": "2026-06-12T15:00:00.000Z",
+      "createdAt": "2026-06-12T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "aliens",
+          "slug": "aliens"
+        },
+        {
+          "name": "Colin Firth",
+          "slug": "colin-firth"
+        },
+        {
+          "name": "Colman Domingo",
+          "slug": "colman-domingo"
+        },
+        {
+          "name": "David Koepp",
+          "slug": "david-koepp"
+        },
+        {
+          "name": "Disclosure Day",
+          "slug": "disclosure-day"
+        },
+        {
+          "name": "El día de la revelación",
+          "slug": "el-dia-de-la-revelacion"
+        },
+        {
+          "name": "Emily Blunt",
+          "slug": "emily-blunt"
+        },
+        {
+          "name": "Josh O'Connor",
+          "slug": "josh-oconnor"
+        },
+        {
+          "name": "sci-fi",
+          "slug": "sci-fi"
+        },
+        {
+          "name": "steven spielberg",
+          "slug": "steven-spielberg"
+        }
+      ],
+      "description": "Steven Spielberg es una de las leyendas vivas del séptimo arte, un eterno niño propenso a maravillarse. Y esa maravilla hizo que siempre mirara hacia arriba, hacia lo que existía más allá de nuestro cielo. Hoy nos volvemos a encontrar con otra historia de aliens, esto es El día de la revelación.",
+      "cover": {
+        "filename": "el-dia-de-la-revelacion-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-01/el-dia-de-la-revelacion-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-dia-de-la-revelacion-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-dia-de-la-revelacion-thumbnail.jpg",
+        "alt": "",
+        "bytes": 66678
+      },
+      "inlineImages": [
+        {
+          "filename": "el-dia-de-la-revelacion-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-dia-de-la-revelacion-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-dia-de-la-revelacion-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/el-dia-de-la-revelacion-01-1024x576.jpg",
+          "bytes": 116351
+        },
+        {
+          "filename": "el-dia-de-la-revelacion-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-dia-de-la-revelacion-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-dia-de-la-revelacion-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/el-dia-de-la-revelacion-02-1024x576.jpg",
+          "bytes": 63265
+        },
+        {
+          "filename": "el-dia-de-la-revelacion-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-dia-de-la-revelacion-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-dia-de-la-revelacion-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/el-dia-de-la-revelacion-04-1024x576.jpg",
+          "bytes": 66535
+        },
+        {
+          "filename": "el-dia-de-la-revelacion-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-dia-de-la-revelacion-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-dia-de-la-revelacion-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/el-dia-de-la-revelacion-03-1024x576.jpg",
+          "bytes": 47667
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "**Steven Spielberg** es una de las leyendas vivas del séptimo arte, un eterno niño propenso a maravillarse. Y esa maravilla hizo que siempre mirara hacia arriba, hacia lo que existía más allá de nuestro cielo. Hoy nos volvemos a encontrar con otra historia de aliens, esto es ***El día de la revelación***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Si descubrieras que no estamos solos, si alguien te lo mostrara, te lo demostrara: ¿sentirías miedo?Ahora, la verdad le pertenece a ocho mil millones de personas. Hoy es… El Día de la Revelación."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay retornos que siempre son celebratorios, y entre ellos el regreso de uno de los más grandes contadores de leyendas y nuevos mitos de nuestro tiempo: **Steven Spielberg**. El mismo que fue mutando su fascinación por el recorrido ufológico, y ahora decide apostar por abrir la caja de Pandora. ¿Estamos solos?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-dia-de-la-revelacion-01-1024x576.jpg)\n\nEs casi imposible negar la existencia de seres extraterrestres, la amplitud inacabable del universo estadísticamente no puede asegurar que seamos la única especie «evolucionada» habitándolo. Pero siempre se pueden contar historias, y el director de ***El día de la revelación*** tiene un historial\n\nDesde su primer largometraje perdido en el tiempo, hasta su debut en las ligas mayores de la ciencia ficción con *Close Encounters of the Third Kind*, pasando por la infantil e inolvidable *E.T.*, y luego -como consecuencia del 9/11- la belicosa *War of the Worlds*, Esteban constantemente encontró algo de la coyuntura para convertirlo en material cultural y de debate.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-dia-de-la-revelacion-02-1024x576.jpg)\n\nY esta vez lo hace poniendo más el foco en «la gente», en lo que sucede con los terráqueos y la eterna discusión a propósito del «¿estamos solos?». En un mundo globalizado, hiperconectado y en plena travesía hacia la guerra nuclear definitiva, el debate pasa por otro lado: ¿Queremos saber? ¿Estamos preparados para eso?\n\nEl día de la revelación es una mezcla de subgéneros, comienza con una trama de conspiración (quizás la más floja) protagonizada por el actor **Josh O’Connor,** sigue con una aventura con tintes de humor (quizás la más efectiva) corporizada por **Emily Blunt**, para terminar en una trama de *heist* (tipo *Ocean´s Eleven*) guiada por **Colman Domingo**. En el medio, el antagonista **Colin Firth** intentando que esos hilos no se crucen.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-dia-de-la-revelacion-04-1024x576.jpg)\n\nEstá clara la superioridad estética y de lenguaje audiovisual que tiene Spielberg, pero también aparecen vicios que le restan a la obra. El guion, basado en su historia y escrito por el eterno **David Koepp** (*Jurassic Park*) tiene momentos de un excelente ritmo -todo el tercer acto-, pero también agujeros y flojeras que parecen estar trabajadas con algo de desidia.\n\nY la fotografía, del ya adherido **Janusz Kaminski** (que lo ilumina hace décadas) termina conspirando en contra, con luces azuladas y *flares* de cámara que para muchas secuencias le ponen un halo de frialdad que va en detrimento del espíritu que el director quiere imbuir, más cercano a lo acogedor y la empatía.\n\nPero si en algo falla es en la construcción de algunos efectos CGI de dudosa terminación, como los animales que aparecen (ay ese zorro), y también en la construcción de una abducción (que se ve en el trailer) que parece ser protagonizada con dos niños hechos totalmente de manera digital.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-dia-de-la-revelacion-03-1024x576.jpg)\n\nAhora bien, como expresé arriba, el tercer acto es una catarata de emociones y situaciones de tensión que dejan un buen sabor de boca al terminar el visionado. Lo dicho siempre: una buena película con un mal final nos deja pensando «no está buena», mientras que una película floja pero con un buen final nos hace perdonar ciertos desaciertos.\n\nSiempre es una celebración volver a ver a las leyendas trabajando, divertirse como niños y generando historias originales. Quizás el efecto marketinero de salir a decir «esto es en realidad el ensayo para contar la verdad» empantane el análisis cinematográfico en sí, en tiempos de post-verdad todo se licúa más.\n\nQueda masticar luego de la proyección ciertos conceptos, la lucha por «la verdad» (concepto abstracto y discutible), la tensión con la religión y la idea de un Dios… pero quizás el sincretismo se resuma en una frase: «Sólo el amor salvará el mundo». La empatía como bandera, escudo y visión a futuro. Incluso en tiempos oscuros como estos."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "**Steven Spielberg** es una de las leyendas vivas del séptimo arte, un eterno niño propenso a maravillarse. Y esa maravilla hizo que siempre mirara hacia arriba, hacia lo que existía más allá de nuestro cielo. Hoy nos volvemos a encontrar con otra historia de aliens, esto es ***El día de la revelación***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Si descubrieras que no estamos solos, si alguien te lo mostrara, te lo demostrara: ¿sentirías miedo?Ahora, la verdad le pertenece a ocho mil millones de personas. Hoy es… El Día de la Revelación."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay retornos que siempre son celebratorios, y entre ellos el regreso de uno de los más grandes contadores de leyendas y nuevos mitos de nuestro tiempo: **Steven Spielberg**. El mismo que fue mutando su fascinación por el recorrido ufológico, y ahora decide apostar por abrir la caja de Pandora. ¿Estamos solos?\n\n![]({{INLINE_IMAGE:el-dia-de-la-revelacion-01-1024x576.jpg}})\n\nEs casi imposible negar la existencia de seres extraterrestres, la amplitud inacabable del universo estadísticamente no puede asegurar que seamos la única especie «evolucionada» habitándolo. Pero siempre se pueden contar historias, y el director de ***El día de la revelación*** tiene un historial\n\nDesde su primer largometraje perdido en el tiempo, hasta su debut en las ligas mayores de la ciencia ficción con *Close Encounters of the Third Kind*, pasando por la infantil e inolvidable *E.T.*, y luego -como consecuencia del 9/11- la belicosa *War of the Worlds*, Esteban constantemente encontró algo de la coyuntura para convertirlo en material cultural y de debate.\n\n![]({{INLINE_IMAGE:el-dia-de-la-revelacion-02-1024x576.jpg}})\n\nY esta vez lo hace poniendo más el foco en «la gente», en lo que sucede con los terráqueos y la eterna discusión a propósito del «¿estamos solos?». En un mundo globalizado, hiperconectado y en plena travesía hacia la guerra nuclear definitiva, el debate pasa por otro lado: ¿Queremos saber? ¿Estamos preparados para eso?\n\nEl día de la revelación es una mezcla de subgéneros, comienza con una trama de conspiración (quizás la más floja) protagonizada por el actor **Josh O’Connor,** sigue con una aventura con tintes de humor (quizás la más efectiva) corporizada por **Emily Blunt**, para terminar en una trama de *heist* (tipo *Ocean´s Eleven*) guiada por **Colman Domingo**. En el medio, el antagonista **Colin Firth** intentando que esos hilos no se crucen.\n\n![]({{INLINE_IMAGE:el-dia-de-la-revelacion-04-1024x576.jpg}})\n\nEstá clara la superioridad estética y de lenguaje audiovisual que tiene Spielberg, pero también aparecen vicios que le restan a la obra. El guion, basado en su historia y escrito por el eterno **David Koepp** (*Jurassic Park*) tiene momentos de un excelente ritmo -todo el tercer acto-, pero también agujeros y flojeras que parecen estar trabajadas con algo de desidia.\n\nY la fotografía, del ya adherido **Janusz Kaminski** (que lo ilumina hace décadas) termina conspirando en contra, con luces azuladas y *flares* de cámara que para muchas secuencias le ponen un halo de frialdad que va en detrimento del espíritu que el director quiere imbuir, más cercano a lo acogedor y la empatía.\n\nPero si en algo falla es en la construcción de algunos efectos CGI de dudosa terminación, como los animales que aparecen (ay ese zorro), y también en la construcción de una abducción (que se ve en el trailer) que parece ser protagonizada con dos niños hechos totalmente de manera digital.\n\n![]({{INLINE_IMAGE:el-dia-de-la-revelacion-03-1024x576.jpg}})\n\nAhora bien, como expresé arriba, el tercer acto es una catarata de emociones y situaciones de tensión que dejan un buen sabor de boca al terminar el visionado. Lo dicho siempre: una buena película con un mal final nos deja pensando «no está buena», mientras que una película floja pero con un buen final nos hace perdonar ciertos desaciertos.\n\nSiempre es una celebración volver a ver a las leyendas trabajando, divertirse como niños y generando historias originales. Quizás el efecto marketinero de salir a decir «esto es en realidad el ensayo para contar la verdad» empantane el análisis cinematográfico en sí, en tiempos de post-verdad todo se licúa más.\n\nQueda masticar luego de la proyección ciertos conceptos, la lucha por «la verdad» (concepto abstracto y discutible), la tensión con la religión y la idea de un Dios… pero quizás el sincretismo se resuma en una frase: «Sólo el amor salvará el mundo». La empatía como bandera, escudo y visión a futuro. Incluso en tiempos oscuros como estos."
+        }
+      ]
+    },
+    {
+      "wp_id": 15257,
+      "title": "Scary Movie 6: un viaje al pasado",
+      "slug": "scary-movie-6-faris-wayans-parodia-comedia",
+      "originalUrl": "https://elian.neftis.tv/cine/scary-movie-6-faris-wayans-parodia-comedia/",
+      "publishedAt": "2026-06-05T15:00:00.000Z",
+      "createdAt": "2026-06-05T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Anna Faris",
+          "slug": "anna-faris"
+        },
+        {
+          "name": "comedia",
+          "slug": "comedia"
+        },
+        {
+          "name": "Marlon Wayans",
+          "slug": "marlon-wayans"
+        },
+        {
+          "name": "Parodia",
+          "slug": "parodia"
+        },
+        {
+          "name": "Regina Hall",
+          "slug": "regina-hall"
+        },
+        {
+          "name": "Scary Movie",
+          "slug": "scary-movie"
+        },
+        {
+          "name": "Scary Movie 6",
+          "slug": "scary-movie-6"
+        },
+        {
+          "name": "Shawn Wayans",
+          "slug": "shawn-wayans"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        }
+      ],
+      "description": "Luego del buen recibimiento de The Naked Gun, parece que la comedia paródica está de regreso. ¿Pero es Scary Movie 6 un nuevo eslabón, o sólo un festejo de tiempos mejores? El elenco original vuelve, y lo hace riéndose de todo el cine de terror actual.",
+      "cover": {
+        "filename": "scary-movie-6-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-01/scary-movie-6-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/scary-movie-6-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/scary-movie-6-thumbnail.jpg",
+        "alt": "",
+        "bytes": 104578
+      },
+      "inlineImages": [
+        {
+          "filename": "scary-movie-6-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/scary-movie-6-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/scary-movie-6-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/scary-movie-6-03-1024x576.jpg",
+          "bytes": 75164
+        },
+        {
+          "filename": "scary-movie-6-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/scary-movie-6-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/scary-movie-6-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/scary-movie-6-01-1024x576.jpg",
+          "bytes": 68586
+        },
+        {
+          "filename": "scary-movie-6-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/scary-movie-6-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/scary-movie-6-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/scary-movie-6-04-1024x576.jpg",
+          "bytes": 59626
+        },
+        {
+          "filename": "scary-movie-6-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/scary-movie-6-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/scary-movie-6-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/scary-movie-6-02-1024x576.jpg",
+          "bytes": 58991
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vuelven los Wayans a la parodia\n\nLuego del buen recibimiento de *The Naked Gun*, parece que la comedia paródica está de regreso. ¿Pero es ***Scary Movie 6*** un nuevo eslabón, o sólo un festejo de tiempos mejores? El elenco original vuelve, y lo hace riéndose de todo el cine de terror actual.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Veintiséis años después de escapar de un asesino enmascarado sospechosamente familiar («Ghostface»), los Cuatro del Núcleo están de vuelta en la mira del asesino y ninguna propiedad intelectual del cine de terror está a salvo. Marlon Wayans («Shorty»), Shawn Wayans («Ray»), Anna Faris («Cindy») y Regina Hall («Brenda») se reúnen en Scary Movie junto a los favoritos que regresan y caras nuevas para abrirse paso a través de reinicios, remakes, secuelas, precuelas, secuelas, spin-offs, terror elevado, historias de origen, cualquier cosa que tenga la palabra legado en ella, y cada «capítulo final» que no sea absolutamente definitivo. Nada es sagrado. Ningún tropo sobrevive. Cada línea se cruza. Los Wayans están de vuelta para cancelar la Cultura de la Cancelación."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay algo mágico y catártico en juntarte en una sala a reírte, a compartir con otros la incontrolable pulsión de la carcajada. Al humor no se le puede juzgar política, cultural o sociológicamente… ¿o sí? La saga *Scary Movie*, subiéndose al cine de terror renacido post *Scream*, sigue demostrando que no siempre algo de culto se puede explicar,\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/scary-movie-6-03-1024x576.jpg)\n\n***Scary Movie 6*** sigue el patrón de la franquicia: una historia que no tiene sentido ni razón, acumula un número alto de secuencias paródicas de los últimos estrenos de terror. Una suerte de muestrario de lo que se volvió «popular», la confirmación de que esa pieza rompió el techo de cristal de un género algo subestimado por la alta alcurnia cinéfila.\n\nY el juego es que no tenga ningún sentido, es la forma cómo un niño encara una anécdota: el fuerte está en el remate, o en algo asqueroso, o en lo sorpresivo… ¿el resto? Algo que rellene lo que realmente quiere contar. Algo que las dos primeras entregas de la saga tenían y luego se perdió un poco cuando se fueron los hermanos **Wayans**.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/scary-movie-6-01-1024x576.jpg)\n\nLos creadores de *¿Y dónde están las rubias?* estaban distanciados de la saga, luego que Weinstein y demases los sacaran para hacerse cargo de la franquicia. Y algo de eso también hay, algo combativo y contestatario, un «dejame romper las bolas con esta estupidez en paz», que parece haber indignado a muchos.\n\n***Scary Movie 6*** sigue siendo un festival de malos chistes sobre drogas, sexo y conflictos raciales. Y a eso se le suman cuestiones coyunturales de la cultura pop, como el *streaming* y otras yerbas. Cosas que básicamente no molestan a nadie, incluso todo lo que tiene que ver con **Epstein** y sus documentos, está bastante edulcorado.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/scary-movie-6-04-1024x576.jpg)\n\n¿Entonces que es lo que molesta tanto? Son un grupo de fanáticos de los chistes de pedos que quieren seguir riéndose de sus consumos. Quizás lo más discutible es que no estamos frente a una pieza internacionalista, ***Scary Movie 6*** habla sobre EE.UU. para los yanquis. No parece existir puente a otras latitudes, si no estás al tanto de su cultura quedás afuera.\n\nY esto siempre fue así, ¿por qué ahora es un problema? Quizás porque estamos navegando en nuevos océanos, mares que no habían sido interpelados en estos tiempos de sobre-conexión. Siempre hubo indignado sobre esta saga, pero no los escuchábamos tanto. Los malos puntajes sólo hablaban de los críticos, un público para nada objetivo de esta saga.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/scary-movie-6-02-1024x576.jpg)\n\nAhora muchos en redes quieren gritar «soy demasiado cool para ver esto», y allí no queda más que insertar el meme de «andá máquina, nadie te detiene». *Scary Movie* siempre fue lo mismo, un escaparate dónde abandonar el cerebro un rato y reírse de flatulencias o pésimos chistes sobre consumos problemáticos. Ni siquiera los *easter eggs* fueron sutiles jamás.\n\n***Scary Movie 6*** sigue siendo fiel a su ADN, sobre todo el de las primeras dos partes. Se ríe del sistema, del propio ecosistema que habita, de sí misma, y hasta de su lugar en el entorno audiovisual. Pero nunca deja de ser ella, orgullosa pieza de crapulencia para tiempos dónde no nos detenemos a pensar, así que por lo menos… riámonos."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vuelven los Wayans a la parodia\n\nLuego del buen recibimiento de *The Naked Gun*, parece que la comedia paródica está de regreso. ¿Pero es ***Scary Movie 6*** un nuevo eslabón, o sólo un festejo de tiempos mejores? El elenco original vuelve, y lo hace riéndose de todo el cine de terror actual.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Veintiséis años después de escapar de un asesino enmascarado sospechosamente familiar («Ghostface»), los Cuatro del Núcleo están de vuelta en la mira del asesino y ninguna propiedad intelectual del cine de terror está a salvo. Marlon Wayans («Shorty»), Shawn Wayans («Ray»), Anna Faris («Cindy») y Regina Hall («Brenda») se reúnen en Scary Movie junto a los favoritos que regresan y caras nuevas para abrirse paso a través de reinicios, remakes, secuelas, precuelas, secuelas, spin-offs, terror elevado, historias de origen, cualquier cosa que tenga la palabra legado en ella, y cada «capítulo final» que no sea absolutamente definitivo. Nada es sagrado. Ningún tropo sobrevive. Cada línea se cruza. Los Wayans están de vuelta para cancelar la Cultura de la Cancelación."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay algo mágico y catártico en juntarte en una sala a reírte, a compartir con otros la incontrolable pulsión de la carcajada. Al humor no se le puede juzgar política, cultural o sociológicamente… ¿o sí? La saga *Scary Movie*, subiéndose al cine de terror renacido post *Scream*, sigue demostrando que no siempre algo de culto se puede explicar,\n\n![]({{INLINE_IMAGE:scary-movie-6-03-1024x576.jpg}})\n\n***Scary Movie 6*** sigue el patrón de la franquicia: una historia que no tiene sentido ni razón, acumula un número alto de secuencias paródicas de los últimos estrenos de terror. Una suerte de muestrario de lo que se volvió «popular», la confirmación de que esa pieza rompió el techo de cristal de un género algo subestimado por la alta alcurnia cinéfila.\n\nY el juego es que no tenga ningún sentido, es la forma cómo un niño encara una anécdota: el fuerte está en el remate, o en algo asqueroso, o en lo sorpresivo… ¿el resto? Algo que rellene lo que realmente quiere contar. Algo que las dos primeras entregas de la saga tenían y luego se perdió un poco cuando se fueron los hermanos **Wayans**.\n\n![]({{INLINE_IMAGE:scary-movie-6-01-1024x576.jpg}})\n\nLos creadores de *¿Y dónde están las rubias?* estaban distanciados de la saga, luego que Weinstein y demases los sacaran para hacerse cargo de la franquicia. Y algo de eso también hay, algo combativo y contestatario, un «dejame romper las bolas con esta estupidez en paz», que parece haber indignado a muchos.\n\n***Scary Movie 6*** sigue siendo un festival de malos chistes sobre drogas, sexo y conflictos raciales. Y a eso se le suman cuestiones coyunturales de la cultura pop, como el *streaming* y otras yerbas. Cosas que básicamente no molestan a nadie, incluso todo lo que tiene que ver con **Epstein** y sus documentos, está bastante edulcorado.\n\n![]({{INLINE_IMAGE:scary-movie-6-04-1024x576.jpg}})\n\n¿Entonces que es lo que molesta tanto? Son un grupo de fanáticos de los chistes de pedos que quieren seguir riéndose de sus consumos. Quizás lo más discutible es que no estamos frente a una pieza internacionalista, ***Scary Movie 6*** habla sobre EE.UU. para los yanquis. No parece existir puente a otras latitudes, si no estás al tanto de su cultura quedás afuera.\n\nY esto siempre fue así, ¿por qué ahora es un problema? Quizás porque estamos navegando en nuevos océanos, mares que no habían sido interpelados en estos tiempos de sobre-conexión. Siempre hubo indignado sobre esta saga, pero no los escuchábamos tanto. Los malos puntajes sólo hablaban de los críticos, un público para nada objetivo de esta saga.\n\n![]({{INLINE_IMAGE:scary-movie-6-02-1024x576.jpg}})\n\nAhora muchos en redes quieren gritar «soy demasiado cool para ver esto», y allí no queda más que insertar el meme de «andá máquina, nadie te detiene». *Scary Movie* siempre fue lo mismo, un escaparate dónde abandonar el cerebro un rato y reírse de flatulencias o pésimos chistes sobre consumos problemáticos. Ni siquiera los *easter eggs* fueron sutiles jamás.\n\n***Scary Movie 6*** sigue siendo fiel a su ADN, sobre todo el de las primeras dos partes. Se ríe del sistema, del propio ecosistema que habita, de sí misma, y hasta de su lugar en el entorno audiovisual. Pero nunca deja de ser ella, orgullosa pieza de crapulencia para tiempos dónde no nos detenemos a pensar, así que por lo menos… riámonos."
+        }
+      ]
+    },
+    {
+      "wp_id": 15249,
+      "title": "Dolly – Juega contigo: viaje en el tiempo",
+      "slug": "dolly-juega-contigo-pelicula-terror-slasher",
+      "originalUrl": "https://elian.neftis.tv/cine/dolly-juega-contigo-pelicula-terror-slasher/",
+      "publishedAt": "2026-05-30T15:00:00.000Z",
+      "createdAt": "2026-05-30T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Dolly",
+          "slug": "dolly"
+        },
+        {
+          "name": "Dolly - Juega Conmigo",
+          "slug": "dolly-juega-conmigo"
+        },
+        {
+          "name": "Seann William Scott",
+          "slug": "seann-william-scott"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        }
+      ],
+      "description": "En tiempos de franquicias mastodónticas, universos compartidos y proyectos 360, aparece un proyecto pequeño y simple: tres personajes con proyección de asesinados y una máquina de matar que no parece detenerse. Ah, y mucho ruido de imagen setentosa en Dolly – Juega contigo.",
+      "cover": {
+        "filename": "dolly-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-01/dolly-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dolly-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dolly-thumbnail.jpg",
+        "alt": "",
+        "bytes": 85901
+      },
+      "inlineImages": [
+        {
+          "filename": "dolly-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dolly-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dolly-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/dolly-03-1024x576.jpg",
+          "bytes": 88936
+        },
+        {
+          "filename": "dolly-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dolly-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dolly-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/dolly-02-1024x576.jpg",
+          "bytes": 103104
+        },
+        {
+          "filename": "dolly-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dolly-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dolly-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/dolly-01-1024x576.jpg",
+          "bytes": 100543
+        },
+        {
+          "filename": "dolly-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dolly-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dolly-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-01/dolly-04-1024x576.jpg",
+          "bytes": 60376
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Slashers con espíritu setentista\n\nEn tiempos de franquicias mastodónticas, universos compartidos y proyectos 360, aparece un proyecto pequeño y simple: tres personajes con proyección de asesinados y una máquina de matar que no parece detenerse. Ah, y mucho ruido de imagen setentosa en ***Dolly – Juega contigo***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En lo profundo de los bosques de Tennessee, entre árboles cubiertos de muñecas rotas y sucias, algo espera. Algo llora. Algo busca una hija."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Está siendo un gran año el 2026 para el cine de terror. Mientras que varios youtubers están pegando el salto a la pantalla grande, renovando un subgénero algo adormecido, otros realizan homenajes que respiran no sólo amor por el horror, sino registros de cuando el cine estaba más vivo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dolly-03-1024x576.jpg)\n\n***Dolly – Juega contigo*** es muy simple, son siete u ocho secuencias en total, con pocos (muy pocos) personajes, en exteriores o en la única casona que sirve de locación. ¿El resto? Tensión, miedo, sangre, vísceras y gritos que evitan la pantalla verde y el CGI.\n\nPorque una de las características con las que se «vendió» la película es que el 100% de lo que se ve fue creado sólo con efectos prácticos, y se nota, se sienten, y terminan siendo un soplo de aire fresco. Lo viejo funciona, Juan.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dolly-02-1024x576.jpg)\n\n**Fabianne Therese** (a quien varios recordarán de *John Dies at the End*) hace a la perfección el papel de la *Final Girl*, pero quienes realmente se destacan son **Seann William Scott** (el **Stifler** de *American Pie*) cómo la pareja sufriente de la protagonista, y el luchador profesional **Max the Impaler** que personifica a la **Dolly** en cuestión.\n\n¿Quién es Dolly? Un ser perverso y oscuro, que se esconde tras una careta de cerámica que emula las muñecas que ama, muñecas que decoran todo a su alrededor. De esas figuras que parecen mirar a la oscuridad del abismo en sus ojos sin vida. Y a eso se le suma su deseo de ser madre, que lleva a amamantar a sus víctimas con mamaderas asquerosas en una estructura corporal, para imitar los pechos de una madre.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dolly-01-1024x576.jpg)\n\nY luego el apartado visual. ***Dolly – Juega contigo*** se ve y se siente como filmada en 16mm, formato ya extinto, que no sólo carga una cantidad de grano evidente, sino que permitía cámaras más pequeñas y transportables, haciendo que estén en mano moviéndose en todas las direcciones.\n\nUn registro pseudo-documental que acercan a esta película a gemas como *The Texas Chain Saw Massacre*, de **Tobe Hopper**. Pero no busca imitar, acá Dolly tiene peso propio, es una asesina que gana su lugar a fuerza de escenas asquerosas y tensionantes. Mientras que, la imagen setentosa nos lleva a un estado similar a la somnolencia, todo es como una gran pesadilla.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dolly-04-1024x576.jpg)\n\n***Dolly – Juega contigo*** es una fiesta para el amante del cine de terror, aquel que festeja cada cuchillazo como un gol y que cierra los ojos cuando de la nada aparece el asesino. Y la película lo paga con creces, como ver al novio protagonista con toda la quijada abierta queriendo sobrevivir y salvar a su pareja.\n\nQuizás su única crítica es que apunta a su nicho y nada más que a ellos, por su prototipo de homenaje y su especificidad en el subgénero. Pero siendo algo casi extinto en la pantalla grande, sólo queda celebrarlo, y vivirlo en el cine, que es dónde la magia ocurre.\n\nQue para el resto del horror, tenemos el día a día."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Slashers con espíritu setentista\n\nEn tiempos de franquicias mastodónticas, universos compartidos y proyectos 360, aparece un proyecto pequeño y simple: tres personajes con proyección de asesinados y una máquina de matar que no parece detenerse. Ah, y mucho ruido de imagen setentosa en ***Dolly – Juega contigo***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En lo profundo de los bosques de Tennessee, entre árboles cubiertos de muñecas rotas y sucias, algo espera. Algo llora. Algo busca una hija."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Está siendo un gran año el 2026 para el cine de terror. Mientras que varios youtubers están pegando el salto a la pantalla grande, renovando un subgénero algo adormecido, otros realizan homenajes que respiran no sólo amor por el horror, sino registros de cuando el cine estaba más vivo.\n\n![]({{INLINE_IMAGE:dolly-03-1024x576.jpg}})\n\n***Dolly – Juega contigo*** es muy simple, son siete u ocho secuencias en total, con pocos (muy pocos) personajes, en exteriores o en la única casona que sirve de locación. ¿El resto? Tensión, miedo, sangre, vísceras y gritos que evitan la pantalla verde y el CGI.\n\nPorque una de las características con las que se «vendió» la película es que el 100% de lo que se ve fue creado sólo con efectos prácticos, y se nota, se sienten, y terminan siendo un soplo de aire fresco. Lo viejo funciona, Juan.\n\n![]({{INLINE_IMAGE:dolly-02-1024x576.jpg}})\n\n**Fabianne Therese** (a quien varios recordarán de *John Dies at the End*) hace a la perfección el papel de la *Final Girl*, pero quienes realmente se destacan son **Seann William Scott** (el **Stifler** de *American Pie*) cómo la pareja sufriente de la protagonista, y el luchador profesional **Max the Impaler** que personifica a la **Dolly** en cuestión.\n\n¿Quién es Dolly? Un ser perverso y oscuro, que se esconde tras una careta de cerámica que emula las muñecas que ama, muñecas que decoran todo a su alrededor. De esas figuras que parecen mirar a la oscuridad del abismo en sus ojos sin vida. Y a eso se le suma su deseo de ser madre, que lleva a amamantar a sus víctimas con mamaderas asquerosas en una estructura corporal, para imitar los pechos de una madre.\n\n![]({{INLINE_IMAGE:dolly-01-1024x576.jpg}})\n\nY luego el apartado visual. ***Dolly – Juega contigo*** se ve y se siente como filmada en 16mm, formato ya extinto, que no sólo carga una cantidad de grano evidente, sino que permitía cámaras más pequeñas y transportables, haciendo que estén en mano moviéndose en todas las direcciones.\n\nUn registro pseudo-documental que acercan a esta película a gemas como *The Texas Chain Saw Massacre*, de **Tobe Hopper**. Pero no busca imitar, acá Dolly tiene peso propio, es una asesina que gana su lugar a fuerza de escenas asquerosas y tensionantes. Mientras que, la imagen setentosa nos lleva a un estado similar a la somnolencia, todo es como una gran pesadilla.\n\n![]({{INLINE_IMAGE:dolly-04-1024x576.jpg}})\n\n***Dolly – Juega contigo*** es una fiesta para el amante del cine de terror, aquel que festeja cada cuchillazo como un gol y que cierra los ojos cuando de la nada aparece el asesino. Y la película lo paga con creces, como ver al novio protagonista con toda la quijada abierta queriendo sobrevivir y salvar a su pareja.\n\nQuizás su única crítica es que apunta a su nicho y nada más que a ellos, por su prototipo de homenaje y su especificidad en el subgénero. Pero siendo algo casi extinto en la pantalla grande, sólo queda celebrarlo, y vivirlo en el cine, que es dónde la magia ocurre.\n\nQue para el resto del horror, tenemos el día a día."
+        }
+      ]
+    }
+  ]
+}

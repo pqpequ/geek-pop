@@ -1,0 +1,1236 @@
+{
+  "batch": "Batch 2",
+  "batchNumber": 2,
+  "generatedAt": "2026-12-03T16:19:39.730Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-02",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 15238,
+      "title": "Backrooms – Sin Salida: Espacios liminales",
+      "slug": "backrooms-sin-salida-espacios-liminales-cine",
+      "originalUrl": "https://elian.neftis.tv/cine/backrooms-sin-salida-espacios-liminales-cine/",
+      "publishedAt": "2026-05-29T22:00:00.000Z",
+      "createdAt": "2026-05-29T22:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Backrooms",
+          "slug": "backrooms"
+        },
+        {
+          "name": "Backrooms - Sin Salida",
+          "slug": "backrooms-sin-salida"
+        },
+        {
+          "name": "Chiwetel Ejiofor",
+          "slug": "chiwetel-ejiofor"
+        },
+        {
+          "name": "Kane Parsons",
+          "slug": "kane-parsons"
+        },
+        {
+          "name": "Renate Reinsve",
+          "slug": "renate-reinsve"
+        }
+      ],
+      "description": "El creepypasta viral de Backrooms es un buen ejemplo de eso, y de allí se desprende este largometraje, realizado por el mismo niño que se volvió conocido, y que tuvo que decidir entre ir a la universidad o hacer Backrooms – Sin Salida.",
+      "cover": {
+        "filename": "backrooms-sin-salida-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-02/backrooms-sin-salida-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/backrooms-sin-salida-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/backrooms-sin-salida-thumbnail.jpg",
+        "alt": "",
+        "bytes": 70769
+      },
+      "inlineImages": [
+        {
+          "filename": "backrooms-sin-salida-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/backrooms-sin-salida-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/backrooms-sin-salida-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/backrooms-sin-salida-01-1024x576.jpg",
+          "bytes": 76401
+        },
+        {
+          "filename": "backrooms-sin-salida-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/backrooms-sin-salida-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/backrooms-sin-salida-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/backrooms-sin-salida-03-1024x576.jpg",
+          "bytes": 73996
+        },
+        {
+          "filename": "backrooms-sin-salida-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/backrooms-sin-salida-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/backrooms-sin-salida-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/backrooms-sin-salida-02-1024x576.jpg",
+          "bytes": 73589
+        },
+        {
+          "filename": "backrooms-sin-salida-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/backrooms-sin-salida-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/backrooms-sin-salida-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/backrooms-sin-salida-04-1024x576.jpg",
+          "bytes": 41275
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El fenómeno viral llega a las salas\n\nHay ideas que por sí solas ya valen, que sólo resta decorarlas un poco para salir al mundo. El creepypasta viral de *Backrooms* es un buen ejemplo de eso, y de allí se desprende este largometraje, realizado por el mismo niño que se volvió conocido, y que tuvo que decidir entre ir a la universidad o hacer ***Backrooms – Sin Salida***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Ambientada en 1990, la película sigue a Clark (Ejiofor), un vendedor de muebles que descubre en el sótano de su tienda un portal hacia un inquietante laberinto de espacios interminables, similares a oficinas vacías. Fascinado y perturbado, convence a su empleada Kat (Lukita Maxwell) y al novio de ella, Bobby (Finn Bennett), de ayudarlo a mapear esa extensión imposible de salas y corredores de arquitectura surrealista, donde extraños ruidos sugieren que algo de otro mundo podría estar acechando. Cuando Clark desaparece, su terapeuta, la Dra. Mary Kline (Reinsve), termina adentrándose ella misma en los Backrooms en busca de respuestas y una salida."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine tiene la capacidad de generar a través de diferentes estímulos: una buena historia / un buen guion, una interpretación que emociona, una imagen que te moviliza, una música que te recuerda algo, un sonido que te inquieta, o una imagen que penetra en el subconsciente y te muestra expuesto en tu humanidad.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/backrooms-sin-salida-01-1024x576.jpg)\n\nLa webserie *Backrooms* apelaba a ese último eslabón, la creación de un extrañamiento a través de la navegación por espacios liminales (lugares de transición que aparecen vacíos, y crean una sensación de inquietud), que terminó forjando su propio *lore* y volviéndose una *creepy pasta*.\n\n¿Qué quiero decir con eso? Terminó convirtiéndose en una suerte de leyenda urbana web, con su propia mitología, y que hizo que muchísimos más lo imitaran. El nombre del niño (porque cuando estrenó la serie en 2022 tenía 17 años) que hizo el *Backrooms* original es **Kane Parsons**. Y ahora es el responsable de su adaptación en formato cine.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/backrooms-sin-salida-03-1024x576.jpg)\n\nUna jugada arriesgada, ya que el novel llevó a cabo la realización de la serie sin experiencia académica e industrial -como *Farsa Producciones* acá- y tuvo que enfrentar una primera película desde esa base. Algo bastante inaudito en estos tiempos.\n\nY eso se ve en la obra final, se nota el desparpajo, la sangre fresca, la cabeza no pre-formateada; con todo lo bueno y malo del caso. ***Backrooms – Sin Salida*** es un experimento performático, sensorial, que busca incomodar o generar ALGO, a pesar que la narrativa no vaya siempre de la mano.\n\nEs una película a contramarcha del presente. Te requiere presente y atento, y con paciencia para ser llevado de la mano por esa experiencia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/backrooms-sin-salida-02-1024x576.jpg)\n\nDesde lo interpretativo, **Chiwetel Ejiofor** vuelve a construir a un personaje exagerado, pero que en este caso funciona, ya que es la mecha que enciende el descubrimiento, el primero que cruza el portal hacia un mundo parecido al nuestro pero a la vez distinto. Es el loco a los gritos en la plaza, nadie le cree pero tiene razón.\n\nMientras que **Renate Reinsve** sigue funcionando, siempre funciona. La protagonista de *Sentimental Value* puede jugar en cualquier cancha, y aunque la historia es más una excusa para colocar a gente en un universo diferente para asustarlos y confundirlos, ella siempre logra transportarnos y empatizar con lo que sucede.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/backrooms-sin-salida-04-1024x576.jpg)\n\n***Backrooms – Sin Salida*** es una *rara avis*, un experimento realizado por un menor de 21 años que tuvo una idea, y fue tan potente que el sistema se puso a su disposición. Es extraña y te va envolviendo, para trastabillar desde lo narrativo hacia el tercer acto, porque lo peor que puede pasar es que el mago nos explique el truco.\n\nCon un final que deja abierto el juego para que el espectador complete el acertijo -que tanto no importa-, salimos de la sala con una sensación extraña en el pecho y la cabeza maquinando sin poder olvidar lo que vimos. Y en tiempos de sobre-estimulación y scrolleo, no existe resistencia más grande."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El fenómeno viral llega a las salas\n\nHay ideas que por sí solas ya valen, que sólo resta decorarlas un poco para salir al mundo. El creepypasta viral de *Backrooms* es un buen ejemplo de eso, y de allí se desprende este largometraje, realizado por el mismo niño que se volvió conocido, y que tuvo que decidir entre ir a la universidad o hacer ***Backrooms – Sin Salida***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Ambientada en 1990, la película sigue a Clark (Ejiofor), un vendedor de muebles que descubre en el sótano de su tienda un portal hacia un inquietante laberinto de espacios interminables, similares a oficinas vacías. Fascinado y perturbado, convence a su empleada Kat (Lukita Maxwell) y al novio de ella, Bobby (Finn Bennett), de ayudarlo a mapear esa extensión imposible de salas y corredores de arquitectura surrealista, donde extraños ruidos sugieren que algo de otro mundo podría estar acechando. Cuando Clark desaparece, su terapeuta, la Dra. Mary Kline (Reinsve), termina adentrándose ella misma en los Backrooms en busca de respuestas y una salida."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine tiene la capacidad de generar a través de diferentes estímulos: una buena historia / un buen guion, una interpretación que emociona, una imagen que te moviliza, una música que te recuerda algo, un sonido que te inquieta, o una imagen que penetra en el subconsciente y te muestra expuesto en tu humanidad.\n\n![]({{INLINE_IMAGE:backrooms-sin-salida-01-1024x576.jpg}})\n\nLa webserie *Backrooms* apelaba a ese último eslabón, la creación de un extrañamiento a través de la navegación por espacios liminales (lugares de transición que aparecen vacíos, y crean una sensación de inquietud), que terminó forjando su propio *lore* y volviéndose una *creepy pasta*.\n\n¿Qué quiero decir con eso? Terminó convirtiéndose en una suerte de leyenda urbana web, con su propia mitología, y que hizo que muchísimos más lo imitaran. El nombre del niño (porque cuando estrenó la serie en 2022 tenía 17 años) que hizo el *Backrooms* original es **Kane Parsons**. Y ahora es el responsable de su adaptación en formato cine.\n\n![]({{INLINE_IMAGE:backrooms-sin-salida-03-1024x576.jpg}})\n\nUna jugada arriesgada, ya que el novel llevó a cabo la realización de la serie sin experiencia académica e industrial -como *Farsa Producciones* acá- y tuvo que enfrentar una primera película desde esa base. Algo bastante inaudito en estos tiempos.\n\nY eso se ve en la obra final, se nota el desparpajo, la sangre fresca, la cabeza no pre-formateada; con todo lo bueno y malo del caso. ***Backrooms – Sin Salida*** es un experimento performático, sensorial, que busca incomodar o generar ALGO, a pesar que la narrativa no vaya siempre de la mano.\n\nEs una película a contramarcha del presente. Te requiere presente y atento, y con paciencia para ser llevado de la mano por esa experiencia.\n\n![]({{INLINE_IMAGE:backrooms-sin-salida-02-1024x576.jpg}})\n\nDesde lo interpretativo, **Chiwetel Ejiofor** vuelve a construir a un personaje exagerado, pero que en este caso funciona, ya que es la mecha que enciende el descubrimiento, el primero que cruza el portal hacia un mundo parecido al nuestro pero a la vez distinto. Es el loco a los gritos en la plaza, nadie le cree pero tiene razón.\n\nMientras que **Renate Reinsve** sigue funcionando, siempre funciona. La protagonista de *Sentimental Value* puede jugar en cualquier cancha, y aunque la historia es más una excusa para colocar a gente en un universo diferente para asustarlos y confundirlos, ella siempre logra transportarnos y empatizar con lo que sucede.\n\n![]({{INLINE_IMAGE:backrooms-sin-salida-04-1024x576.jpg}})\n\n***Backrooms – Sin Salida*** es una *rara avis*, un experimento realizado por un menor de 21 años que tuvo una idea, y fue tan potente que el sistema se puso a su disposición. Es extraña y te va envolviendo, para trastabillar desde lo narrativo hacia el tercer acto, porque lo peor que puede pasar es que el mago nos explique el truco.\n\nCon un final que deja abierto el juego para que el espectador complete el acertijo -que tanto no importa-, salimos de la sala con una sensación extraña en el pecho y la cabeza maquinando sin poder olvidar lo que vimos. Y en tiempos de sobre-estimulación y scrolleo, no existe resistencia más grande."
+        }
+      ]
+    },
+    {
+      "wp_id": 15235,
+      "title": "Amarga Navidad: volviendo como parodia",
+      "slug": "amarga-navidad-almodovar-sbaraglia-pelicula",
+      "originalUrl": "https://elian.neftis.tv/cine/amarga-navidad-almodovar-sbaraglia-pelicula/",
+      "publishedAt": "2026-05-28T21:00:00.000Z",
+      "createdAt": "2026-05-28T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Almodóvar",
+          "slug": "almodovar"
+        },
+        {
+          "name": "Amarga Navidad",
+          "slug": "amarga-navidad"
+        },
+        {
+          "name": "Leonardo Sbaraglia",
+          "slug": "leonardo-sbaraglia"
+        },
+        {
+          "name": "Pedro Almodóvar",
+          "slug": "pedro-almodovar"
+        }
+      ],
+      "description": "Existen ciertos directores que su sólo apellido puede crear instantánea fascinación o rechazo, Pedro Almodóvar es uno de ellos. El español continúa trabajando el duelo, la inspiración y el juego narrativo en Amarga Navidad, protagonizada por el argentino Leonardo Sbaraglia.",
+      "cover": {
+        "filename": "amarga-navidad-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-02/amarga-navidad-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/amarga-navidad-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/amarga-navidad-thumbnail.jpg",
+        "alt": "",
+        "bytes": 86188
+      },
+      "inlineImages": [
+        {
+          "filename": "amarga-navidad-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/amarga-navidad-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/amarga-navidad-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/amarga-navidad-01-1024x576.jpg",
+          "bytes": 92871
+        },
+        {
+          "filename": "amarga-navidad-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/amarga-navidad-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/amarga-navidad-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/amarga-navidad-02-1024x576.jpg",
+          "bytes": 87419
+        },
+        {
+          "filename": "amarga-navidad-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/amarga-navidad-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/amarga-navidad-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/amarga-navidad-04-1024x576.jpg",
+          "bytes": 76570
+        },
+        {
+          "filename": "amarga-navidad-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/amarga-navidad-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/amarga-navidad-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/amarga-navidad-03-1024x576.jpg",
+          "bytes": 117985
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Almodóvar regresa a la pantalla grande\n\nExisten ciertos directores que su sólo apellido puede crear instantánea fascinación o rechazo, **Pedro Almodóvar** es uno de ellos. El español continúa trabajando el duelo, la inspiración y el juego narrativo en ***Amarga Navidad***, protagonizada por el argentino **Leonardo Sbaraglia**.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Amarga Navidad narra la alternancia de dos historias, una protagonizada por Elsa (Bárbara Lennie), directora de publicidad, en 2004, durante el largo puente de la Constitución de diciembre. La segunda ocurre en 2025, la protagoniza Raúl (Leonardo Sbaraglia), un guionista y director que está escribiendo un guion que pronto descubriremos que es la historia de Elsa, su novio Bonifacio (Patrick Criado) y sus amigas Patricia (Victoria Luengo) y Natalia (Milena Smit). Mezclada con ficción, Elsa, de algún modo, es el alter ego de Raúl, que recurre a la autoficción como solución a una larga temporada de sequía creativa. Mira dentro de sí, y no puede evitar mirar también a las personas que componen su universo más íntimo, su compañero (Quim Gutiérrez) y su ayudante (Aitana Sánchez -Gijón)."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "La inspiración es una de las simplificaciones más tóxicas de la creación artística. La idea que baje desde el éter una musa para dar luz, olvida la cuestión programática y continua del hacer. Y parece ser que Almodóvar está atravesando esas preguntas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/amarga-navidad-01-1024x576.jpg)\n\n***Amarga Navidad*** es una caja de china de historias dentro de historias, dónde el pasado y el presente se dan la mano -o se golpean detrás de la cabeza-. Es un tratado sobre la creación y la inspiración, y la discusión eterna sobre usar o no lo que ocurre alrededor de un artista.\n\nY en la génesis de esa idea platónica hay visos de una discusión sana y metatextual que puede ser a la vez inspiración para las generaciones más jóvenes. Pero el producto final, sobre todo por su propio peso específico, termina naufragando en discusiones tautológicas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/amarga-navidad-02-1024x576.jpg)\n\nSí, se ven trazos de lo que hace único al cine del director español, pero se lo nota achanchado y algo repetitivo, tanto que termina reutilizando la misma historia que contó en su última película. Parece ser que la muerte y la compañía durante ella es una problemática personal para Almodóvar. Y no está mal, pero repetir locación y situación se siente… poco inspirado.\n\nEl trabajo de fotografía es precioso, con primeros planos que parecen salidos de una ensoñación y una paleta de colores electrizante y saturada que ayuda a no perder detalle a pesar de sólo observar a dos personas conversando en un comedor.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/amarga-navidad-04-1024x576.jpg)\n\nEl trabajo interpretativo está muy parejo, con la excepción de Sbaraglia que parece estar en otro registro. Puede ser una búsqueda -ya que la mayoría de lo que se ve sale de su cabeza- pero cuando su pareja o su asistente interactúan con él, ellos mantienen el tono de los personajes ficcionales.\n\nY es complicado encontrar un protagonista que no se decide entre hablar en español de España o en rioplatense Argento, porque ya desde su manera de expresarse es divergente, si a eso se le agrega una diferencia interpretativa… hace mucho ruido en relación al resto.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/amarga-navidad-03-1024x576.jpg)\n\nAlgunas de las relaciones entre personajes se van edificando en base a causalidades e información consistente, mientras que otras parecen etéreas y trastabillantes. Como el protagonista, Almodóvar parece no terminar de entrar en el modelo que él mismo creó, perdiéndose en un torbellino de emocionalidad extrañamente dosificada.\n\n***Amarga Navidad*** no es la mejor pieza del autor, quizás sea el paso del tiempo o un proceso personal que no parece finalizar. Pero sí seguimos encontrando en sus fotogramas el amor por el arte (con la oportunidad de disfrutar de la música de **Chavela Vargas**), las relaciones sin importar el género o la edad, o la eterna discusión sobre la creación artística. Algo tan antiguo como la humanidad misma."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Almodóvar regresa a la pantalla grande\n\nExisten ciertos directores que su sólo apellido puede crear instantánea fascinación o rechazo, **Pedro Almodóvar** es uno de ellos. El español continúa trabajando el duelo, la inspiración y el juego narrativo en ***Amarga Navidad***, protagonizada por el argentino **Leonardo Sbaraglia**.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Amarga Navidad narra la alternancia de dos historias, una protagonizada por Elsa (Bárbara Lennie), directora de publicidad, en 2004, durante el largo puente de la Constitución de diciembre. La segunda ocurre en 2025, la protagoniza Raúl (Leonardo Sbaraglia), un guionista y director que está escribiendo un guion que pronto descubriremos que es la historia de Elsa, su novio Bonifacio (Patrick Criado) y sus amigas Patricia (Victoria Luengo) y Natalia (Milena Smit). Mezclada con ficción, Elsa, de algún modo, es el alter ego de Raúl, que recurre a la autoficción como solución a una larga temporada de sequía creativa. Mira dentro de sí, y no puede evitar mirar también a las personas que componen su universo más íntimo, su compañero (Quim Gutiérrez) y su ayudante (Aitana Sánchez -Gijón)."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "La inspiración es una de las simplificaciones más tóxicas de la creación artística. La idea que baje desde el éter una musa para dar luz, olvida la cuestión programática y continua del hacer. Y parece ser que Almodóvar está atravesando esas preguntas.\n\n![]({{INLINE_IMAGE:amarga-navidad-01-1024x576.jpg}})\n\n***Amarga Navidad*** es una caja de china de historias dentro de historias, dónde el pasado y el presente se dan la mano -o se golpean detrás de la cabeza-. Es un tratado sobre la creación y la inspiración, y la discusión eterna sobre usar o no lo que ocurre alrededor de un artista.\n\nY en la génesis de esa idea platónica hay visos de una discusión sana y metatextual que puede ser a la vez inspiración para las generaciones más jóvenes. Pero el producto final, sobre todo por su propio peso específico, termina naufragando en discusiones tautológicas.\n\n![]({{INLINE_IMAGE:amarga-navidad-02-1024x576.jpg}})\n\nSí, se ven trazos de lo que hace único al cine del director español, pero se lo nota achanchado y algo repetitivo, tanto que termina reutilizando la misma historia que contó en su última película. Parece ser que la muerte y la compañía durante ella es una problemática personal para Almodóvar. Y no está mal, pero repetir locación y situación se siente… poco inspirado.\n\nEl trabajo de fotografía es precioso, con primeros planos que parecen salidos de una ensoñación y una paleta de colores electrizante y saturada que ayuda a no perder detalle a pesar de sólo observar a dos personas conversando en un comedor.\n\n![]({{INLINE_IMAGE:amarga-navidad-04-1024x576.jpg}})\n\nEl trabajo interpretativo está muy parejo, con la excepción de Sbaraglia que parece estar en otro registro. Puede ser una búsqueda -ya que la mayoría de lo que se ve sale de su cabeza- pero cuando su pareja o su asistente interactúan con él, ellos mantienen el tono de los personajes ficcionales.\n\nY es complicado encontrar un protagonista que no se decide entre hablar en español de España o en rioplatense Argento, porque ya desde su manera de expresarse es divergente, si a eso se le agrega una diferencia interpretativa… hace mucho ruido en relación al resto.\n\n![]({{INLINE_IMAGE:amarga-navidad-03-1024x576.jpg}})\n\nAlgunas de las relaciones entre personajes se van edificando en base a causalidades e información consistente, mientras que otras parecen etéreas y trastabillantes. Como el protagonista, Almodóvar parece no terminar de entrar en el modelo que él mismo creó, perdiéndose en un torbellino de emocionalidad extrañamente dosificada.\n\n***Amarga Navidad*** no es la mejor pieza del autor, quizás sea el paso del tiempo o un proceso personal que no parece finalizar. Pero sí seguimos encontrando en sus fotogramas el amor por el arte (con la oportunidad de disfrutar de la música de **Chavela Vargas**), las relaciones sin importar el género o la edad, o la eterna discusión sobre la creación artística. Algo tan antiguo como la humanidad misma."
+        }
+      ]
+    },
+    {
+      "wp_id": 15214,
+      "title": "El Pasajero del Diablo: demonios del camino",
+      "slug": "el-pasajero-del-diablo-demonios-del-camino",
+      "originalUrl": "https://elian.neftis.tv/cine/el-pasajero-del-diablo-demonios-del-camino/",
+      "publishedAt": "2026-05-23T15:00:00.000Z",
+      "createdAt": "2026-05-23T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "André Øvredal",
+          "slug": "andre-ovredal"
+        },
+        {
+          "name": "El Pasajero del Diablo",
+          "slug": "el-pasajero-del-diablo"
+        },
+        {
+          "name": "Passenger",
+          "slug": "passenger"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "terror religioso",
+          "slug": "terror-religioso"
+        }
+      ],
+      "description": "El terror está de parabienes en el cine este año, y el regreso de André Øvredal a la dirección lo confirma. Dos protagonistas en una furgoneta, y una leyenda urbana mezclada con misticismo religioso hacen rodar a El Pasajero del Diablo.",
+      "cover": {
+        "filename": "el-pasajero-del-diablo-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-02/el-pasajero-del-diablo-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-pasajero-del-diablo-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-pasajero-del-diablo-thumbnail.jpg",
+        "alt": "",
+        "bytes": 95017
+      },
+      "inlineImages": [
+        {
+          "filename": "el-pasajero-del-diablo-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-pasajero-del-diablo-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-pasajero-del-diablo-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/el-pasajero-del-diablo-03-1024x576.jpg",
+          "bytes": 76277
+        },
+        {
+          "filename": "el-pasajero-del-diablo-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-pasajero-del-diablo-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-pasajero-del-diablo-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/el-pasajero-del-diablo-02-1024x576.jpg",
+          "bytes": 47236
+        },
+        {
+          "filename": "el-pasajero-del-diablo-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-pasajero-del-diablo-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-pasajero-del-diablo-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/el-pasajero-del-diablo-01-1024x576.jpg",
+          "bytes": 40350
+        },
+        {
+          "filename": "el-pasajero-del-diablo-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-pasajero-del-diablo-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-pasajero-del-diablo-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/el-pasajero-del-diablo-04-1024x576.jpg",
+          "bytes": 44482
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vuelve André Øvredal a las salas\n\nEl terror está de parabienes en el cine este año, y el regreso de **André Øvredal** a la dirección lo confirma. Dos protagonistas en una furgoneta, y una leyenda urbana mezclada con misticismo religioso hacen rodar a ***El Pasajero del Diablo***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después de que una joven pareja sea testigo de un espantoso accidente en la autopista, pronto se dan cuenta de que no se han marchado solos del lugar del siniestro, ya que una presencia demoníaca llamada «El Pasajero», que no descansará hasta acabar con ambos, convierte su aventura en furgoneta en una pesadilla."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El género del horror se niega a desaparecer, y aunque el mundo audiovisual está en una transformación que aún no podemos dimensionar, el terror sigue filtrándose entre los estrenos, a fuerza de historias más chicas pero igual de espeluznantes.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-pasajero-del-diablo-03-1024x576.jpg)\n\n**André Øvredal** es ya un peso pesado, de la experimental *Trolljegeren*, al hoy clásico de culto *The Autopsy of Jane Doe*; el director supo ingresar al *mainstream* de la mano de **Guillermo del Toro** con *Scary Stories to Tell in the Dark*, para luego volverse profesional en el género con *The Last Voyage of the Demeter*.\n\nCon cada obra demostró la capacidad de adaptarse a las reglas de cada sub-género, quedando en estrenos algo irregulares pero con mucha presencia como el visionario en cuestión. Trolls, vampiros, fantasmas, leyendas urbanas… todo puede acomodarse a su trabajo como director.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-pasajero-del-diablo-02-1024x576.jpg)\n\nAhora con ***El Pasajero del Diablo***, se mete en el terror religioso.\n\nLa película es una suerte de *road movie*, con una pareja de protagonistas poco conocidos que son el talón de Aquiles de la cinta. Se entiende apelar a ignotos para que la historia se sienta más «real», pero la química entre **Jacob Scipio** y **Lou Llobell** es bastante floja al igual que sus capacidades interpretativas. Tanto que cada vez que **Melissa Leo** aparece, la pantalla se ilumina más.\n\nAdemás, la focalización se concentra 100% en la pareja, haciendo más evidente la falta de herramientas y presencia en la historia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-pasajero-del-diablo-01-1024x576.jpg)\n\n***El Pasajero del Diablo*** mezcla la mitología urbana de quienes viven su vida arriba de cuatro -o más- ruedas con el terror religioso, apelando a la historia de **San Cristóbal de Licia**, patrono de los viajeros. Y ahí se encuentra lo más interesante de la película, un sincretismo entre el presente y el pasado, mezclando *Jeeper Creepers* con la serie *Supernatural* y *Stigmata*.\n\nPocos personajes y mucho exterior, un modelo de rodaje que -lamentablemente- está quedando en desuso frente al «lo hacemos en postpro», que termina saliendo más costoso y se ve peor. Y por debajo, la idea de tribus y el traspaso de los mitos como sucedía en *Farenheit 451*, de boca en boca.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-pasajero-del-diablo-04-1024x576.jpg)\n\n***El Pasajero del Diablo*** es una película irregular, pero que logra momentos de verdadero terror: algunos *jumpscares* (lamentablemente algo repetidos) y una secuencia en particular al aire libre con un proyector, que logra equilibrar lo poco que nos importan los personajes. Y todos sabemos lo que pesa eso en una obra de terror. ¿De qué nos vamos a asustar si nos son indiferentes los protagonistas?\n\nDemonios del camino, la sociedad organizada como faro de rescate y la religión como cascada de nuevos mitos son algunas de cosas positivas de la nueva película de **Øvredal**. Otra muestra de que siempre vamos a tener películas de terror para no poder dormir por las noches."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vuelve André Øvredal a las salas\n\nEl terror está de parabienes en el cine este año, y el regreso de **André Øvredal** a la dirección lo confirma. Dos protagonistas en una furgoneta, y una leyenda urbana mezclada con misticismo religioso hacen rodar a ***El Pasajero del Diablo***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después de que una joven pareja sea testigo de un espantoso accidente en la autopista, pronto se dan cuenta de que no se han marchado solos del lugar del siniestro, ya que una presencia demoníaca llamada «El Pasajero», que no descansará hasta acabar con ambos, convierte su aventura en furgoneta en una pesadilla."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El género del horror se niega a desaparecer, y aunque el mundo audiovisual está en una transformación que aún no podemos dimensionar, el terror sigue filtrándose entre los estrenos, a fuerza de historias más chicas pero igual de espeluznantes.\n\n![]({{INLINE_IMAGE:el-pasajero-del-diablo-03-1024x576.jpg}})\n\n**André Øvredal** es ya un peso pesado, de la experimental *Trolljegeren*, al hoy clásico de culto *The Autopsy of Jane Doe*; el director supo ingresar al *mainstream* de la mano de **Guillermo del Toro** con *Scary Stories to Tell in the Dark*, para luego volverse profesional en el género con *The Last Voyage of the Demeter*.\n\nCon cada obra demostró la capacidad de adaptarse a las reglas de cada sub-género, quedando en estrenos algo irregulares pero con mucha presencia como el visionario en cuestión. Trolls, vampiros, fantasmas, leyendas urbanas… todo puede acomodarse a su trabajo como director.\n\n![]({{INLINE_IMAGE:el-pasajero-del-diablo-02-1024x576.jpg}})\n\nAhora con ***El Pasajero del Diablo***, se mete en el terror religioso.\n\nLa película es una suerte de *road movie*, con una pareja de protagonistas poco conocidos que son el talón de Aquiles de la cinta. Se entiende apelar a ignotos para que la historia se sienta más «real», pero la química entre **Jacob Scipio** y **Lou Llobell** es bastante floja al igual que sus capacidades interpretativas. Tanto que cada vez que **Melissa Leo** aparece, la pantalla se ilumina más.\n\nAdemás, la focalización se concentra 100% en la pareja, haciendo más evidente la falta de herramientas y presencia en la historia.\n\n![]({{INLINE_IMAGE:el-pasajero-del-diablo-01-1024x576.jpg}})\n\n***El Pasajero del Diablo*** mezcla la mitología urbana de quienes viven su vida arriba de cuatro -o más- ruedas con el terror religioso, apelando a la historia de **San Cristóbal de Licia**, patrono de los viajeros. Y ahí se encuentra lo más interesante de la película, un sincretismo entre el presente y el pasado, mezclando *Jeeper Creepers* con la serie *Supernatural* y *Stigmata*.\n\nPocos personajes y mucho exterior, un modelo de rodaje que -lamentablemente- está quedando en desuso frente al «lo hacemos en postpro», que termina saliendo más costoso y se ve peor. Y por debajo, la idea de tribus y el traspaso de los mitos como sucedía en *Farenheit 451*, de boca en boca.\n\n![]({{INLINE_IMAGE:el-pasajero-del-diablo-04-1024x576.jpg}})\n\n***El Pasajero del Diablo*** es una película irregular, pero que logra momentos de verdadero terror: algunos *jumpscares* (lamentablemente algo repetidos) y una secuencia en particular al aire libre con un proyector, que logra equilibrar lo poco que nos importan los personajes. Y todos sabemos lo que pesa eso en una obra de terror. ¿De qué nos vamos a asustar si nos son indiferentes los protagonistas?\n\nDemonios del camino, la sociedad organizada como faro de rescate y la religión como cascada de nuevos mitos son algunas de cosas positivas de la nueva película de **Øvredal**. Otra muestra de que siempre vamos a tener películas de terror para no poder dormir por las noches."
+        }
+      ]
+    },
+    {
+      "wp_id": 15208,
+      "title": "The Mandalorian & Grogu: abstinencia de Star Wars",
+      "slug": "the-mandalorian-grogu-pelicula-star-wars",
+      "originalUrl": "https://elian.neftis.tv/cine/the-mandalorian-grogu-pelicula-star-wars/",
+      "publishedAt": "2026-05-22T15:00:00.000Z",
+      "createdAt": "2026-05-22T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Dave Filoni",
+          "slug": "dave-filoni"
+        },
+        {
+          "name": "Grogu",
+          "slug": "grogu"
+        },
+        {
+          "name": "Jon Favreau",
+          "slug": "jon-favreau"
+        },
+        {
+          "name": "pedro pascal",
+          "slug": "pedro-pascal"
+        },
+        {
+          "name": "star wars",
+          "slug": "star-wars"
+        },
+        {
+          "name": "The Mandalorian",
+          "slug": "the-mandalorian"
+        },
+        {
+          "name": "The mandalorian & Grogu",
+          "slug": "the-mandalorian-grogu"
+        }
+      ],
+      "description": "Siete años desde la última vez que vimos algo del universo creado por George Lucas en cines. Pasaron demasiadas cosas: pandemia, guerras, anarco-capitalismo… pero queda la esperanza de curarnos a través de las historias. Y allí aparecen The Mandalorian & Grogu para llenar esa necesidad.",
+      "cover": {
+        "filename": "mandalorian-grogu-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-02/mandalorian-grogu-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mandalorian-grogu-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mandalorian-grogu-thumbnail.jpg",
+        "alt": "",
+        "bytes": 117273
+      },
+      "inlineImages": [
+        {
+          "filename": "mandalorian-grogu-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mandalorian-grogu-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mandalorian-grogu-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/mandalorian-grogu-04-1024x576.jpg",
+          "bytes": 98824
+        },
+        {
+          "filename": "mandalorian-grogu-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mandalorian-grogu-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mandalorian-grogu-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/mandalorian-grogu-02-1024x576.jpg",
+          "bytes": 46871
+        },
+        {
+          "filename": "mandalorian-grogu-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mandalorian-grogu-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mandalorian-grogu-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/mandalorian-grogu-03-1024x576.jpg",
+          "bytes": 48115
+        },
+        {
+          "filename": "mandalorian-grogu-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mandalorian-grogu-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mandalorian-grogu-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/mandalorian-grogu-01-1024x576.jpg",
+          "bytes": 97767
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La saga definitiva vuelve a los cines\n\nSiete años desde la última vez que vimos algo del universo creado por **George Lucas** en cines. Pasaron demasiadas cosas: pandemia, guerras, anarco-capitalismo… pero queda la esperanza de curarnos a través de las historias. Y allí aparecen ***The Mandalorian & Grogu*** para llenar esa necesidad.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El cruel Imperio ha caído, pero los señores de la guerra imperiales siguen dispersos por toda la Galaxia. La incipiente Nueva República trabaja para proteger las conquistas de la Rebelión con la ayuda del legendario cazarrecompensas mandaloriano, Din Djarin (Pedro Pascal), y su joven aprendiz, Grogu."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hubo un tiempo que suponía iba a ser luminoso, y se estrenaba un largometraje dentro del universo de *Star Wars* por año. Pero todo eso era una mentira, una estrategia de los *Siths* para exterminar cualquier atisbo de esperanza y divertimento. Fueron tiempos oscuros. Y recién, siete años después, vuelve a las pantallas otro ladrillo dentro de una galaxia muy, muy lejana.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/mandalorian-grogu-04-1024x576.jpg)\n\nHoy **Dave Filoni** (creador de todo el universo animado que arranco con *Clone Wars*) es el responsable de que todo funcione dentro de la franquicia. Fue armando un rompecabezas que arrancó con las tres temporadas de *The Mandalorian*, una de *The Book of Bobba Fett*, una de *Ahsoka*, una nueva temporada de la ya mencionada *Clone Wars* y *The Bad Batch*.\n\nCon todo eso, se decidió contar qué sucedía en la galaxia luego de los hechos ocurridos en *Episode 6: Return of the Jedi*. La *Nueva República* tiene la difícil tarea de arreglar un entuerto creado por El *Imperio Galáctico*, y además se encuentra tan debilitada como un bebé recién nacido. Y en ese interregno es cuando nacen los monstruos, y un antihéroe inesperado: **The Mandalorian**.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/mandalorian-grogu-02-1024x576.jpg)\n\nApelando al espíritu inicial de George Lucas, y su pasión por la cultura oriental, **The Mandalorian** (**Pedro Pascal**) es una suerte de *samurai* regido por el *Bushidō* (camino del guerrero), que decide dejar de hacer misiones por dinero, y limpiar los residuos del Imperio. Y para eso arregla políticamente con la Nueva República, con **Sigourney Weaver** como su representante.\n\nY tiene un hijo del corazón, el pequeño **Grogu**, una suerte de «Mini Yoda», al que salvó en su serie y que decidió adoptar. Un infante de muchos años, con una potente conexión con la Fuerza, que usará sus capacidades de *Deus Ex Machina* para resolver cualquier conflicto que pueda aparecer. Puede no saber tocar un botón de una nave, pero puede levantar con la Fuerza pesos inimaginables, conectar con animales como **Ezra** (de *Rebels*) o curar a velocidades mágicas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/mandalorian-grogu-03-1024x576.jpg)\n\n***The Mandalorian & Grogu*** es (y por suerte) una película de aventuras y ciencia ficción para los más pequeños y pequeñas. Una puerta de entrada para una nueva generación, a la que Disney necesita más que respirar. Pero para llegar a ese resultado comete el peor de los pecados: no ser efectiva, inteligente y compleja en el guion. Las cosas pasan porque sí y para avanzar la trama, las casualidades evitan largas esperas narrativas, y los personajes parecen sólo ser reactivos, con una magia que los hace hacer lo que pide la historia,\n\nDesde la imagen, aunque se ve una búsqueda por dejar las pantallas verdes (o las pantallas de LED en este caso), recae en pobres efectos digitales. Se nota mucho la diferencia entre ambas técnicas. CLARAMENTE cuando algo es real, se siente así. Además, cuando hay mucha acción la cámara se mueve demasiado, y los cortes son muy abruptos, haciendo que no se termine de entender del todo que está sucediendo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/mandalorian-grogu-01-1024x576.jpg)\n\nPero a los chicos le va a encantar, y quizás sean el vector de contagio que los acerque al mundo de *Star Wars*. Acá no hay sables de luz, grandes estamentos políticos o villanos demasiado oscuros para dar miedo. **The Mandalorian** quiere hacer las cosas bien, y lo acompaña un pequeño, poderoso y sobre todo querible -hasta el paroxismo-, niño.\n\n***The Mandalorian & Grogu*** puede ser el inicio de una nueva generación para *Star Wars*, donde los personajes son importantes y tridimensionales. Pero visualmente, termina siendo un episodio o miniserie estirada a largometraje, que no se siente del todo *CINE*, y esconde la mitología para no complejizar y que «lo entiendan los niños».\n\nEl camino así no es, y esperemos que lo que venga sea mucho mejor. Hay con qué."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La saga definitiva vuelve a los cines\n\nSiete años desde la última vez que vimos algo del universo creado por **George Lucas** en cines. Pasaron demasiadas cosas: pandemia, guerras, anarco-capitalismo… pero queda la esperanza de curarnos a través de las historias. Y allí aparecen ***The Mandalorian & Grogu*** para llenar esa necesidad.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El cruel Imperio ha caído, pero los señores de la guerra imperiales siguen dispersos por toda la Galaxia. La incipiente Nueva República trabaja para proteger las conquistas de la Rebelión con la ayuda del legendario cazarrecompensas mandaloriano, Din Djarin (Pedro Pascal), y su joven aprendiz, Grogu."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hubo un tiempo que suponía iba a ser luminoso, y se estrenaba un largometraje dentro del universo de *Star Wars* por año. Pero todo eso era una mentira, una estrategia de los *Siths* para exterminar cualquier atisbo de esperanza y divertimento. Fueron tiempos oscuros. Y recién, siete años después, vuelve a las pantallas otro ladrillo dentro de una galaxia muy, muy lejana.\n\n![]({{INLINE_IMAGE:mandalorian-grogu-04-1024x576.jpg}})\n\nHoy **Dave Filoni** (creador de todo el universo animado que arranco con *Clone Wars*) es el responsable de que todo funcione dentro de la franquicia. Fue armando un rompecabezas que arrancó con las tres temporadas de *The Mandalorian*, una de *The Book of Bobba Fett*, una de *Ahsoka*, una nueva temporada de la ya mencionada *Clone Wars* y *The Bad Batch*.\n\nCon todo eso, se decidió contar qué sucedía en la galaxia luego de los hechos ocurridos en *Episode 6: Return of the Jedi*. La *Nueva República* tiene la difícil tarea de arreglar un entuerto creado por El *Imperio Galáctico*, y además se encuentra tan debilitada como un bebé recién nacido. Y en ese interregno es cuando nacen los monstruos, y un antihéroe inesperado: **The Mandalorian**.\n\n![]({{INLINE_IMAGE:mandalorian-grogu-02-1024x576.jpg}})\n\nApelando al espíritu inicial de George Lucas, y su pasión por la cultura oriental, **The Mandalorian** (**Pedro Pascal**) es una suerte de *samurai* regido por el *Bushidō* (camino del guerrero), que decide dejar de hacer misiones por dinero, y limpiar los residuos del Imperio. Y para eso arregla políticamente con la Nueva República, con **Sigourney Weaver** como su representante.\n\nY tiene un hijo del corazón, el pequeño **Grogu**, una suerte de «Mini Yoda», al que salvó en su serie y que decidió adoptar. Un infante de muchos años, con una potente conexión con la Fuerza, que usará sus capacidades de *Deus Ex Machina* para resolver cualquier conflicto que pueda aparecer. Puede no saber tocar un botón de una nave, pero puede levantar con la Fuerza pesos inimaginables, conectar con animales como **Ezra** (de *Rebels*) o curar a velocidades mágicas.\n\n![]({{INLINE_IMAGE:mandalorian-grogu-03-1024x576.jpg}})\n\n***The Mandalorian & Grogu*** es (y por suerte) una película de aventuras y ciencia ficción para los más pequeños y pequeñas. Una puerta de entrada para una nueva generación, a la que Disney necesita más que respirar. Pero para llegar a ese resultado comete el peor de los pecados: no ser efectiva, inteligente y compleja en el guion. Las cosas pasan porque sí y para avanzar la trama, las casualidades evitan largas esperas narrativas, y los personajes parecen sólo ser reactivos, con una magia que los hace hacer lo que pide la historia,\n\nDesde la imagen, aunque se ve una búsqueda por dejar las pantallas verdes (o las pantallas de LED en este caso), recae en pobres efectos digitales. Se nota mucho la diferencia entre ambas técnicas. CLARAMENTE cuando algo es real, se siente así. Además, cuando hay mucha acción la cámara se mueve demasiado, y los cortes son muy abruptos, haciendo que no se termine de entender del todo que está sucediendo.\n\n![]({{INLINE_IMAGE:mandalorian-grogu-01-1024x576.jpg}})\n\nPero a los chicos le va a encantar, y quizás sean el vector de contagio que los acerque al mundo de *Star Wars*. Acá no hay sables de luz, grandes estamentos políticos o villanos demasiado oscuros para dar miedo. **The Mandalorian** quiere hacer las cosas bien, y lo acompaña un pequeño, poderoso y sobre todo querible -hasta el paroxismo-, niño.\n\n***The Mandalorian & Grogu*** puede ser el inicio de una nueva generación para *Star Wars*, donde los personajes son importantes y tridimensionales. Pero visualmente, termina siendo un episodio o miniserie estirada a largometraje, que no se siente del todo *CINE*, y esconde la mitología para no complejizar y que «lo entiendan los niños».\n\nEl camino así no es, y esperemos que lo que venga sea mucho mejor. Hay con qué."
+        }
+      ]
+    },
+    {
+      "wp_id": 15200,
+      "title": "El Partido: el arte como vehículo histórico",
+      "slug": "el-partido-pelicula-mundial-maradona-malvinas",
+      "originalUrl": "https://elian.neftis.tv/cine/el-partido-pelicula-mundial-maradona-malvinas/",
+      "publishedAt": "2026-05-21T18:00:00.000Z",
+      "createdAt": "2026-05-21T18:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "argentina",
+          "slug": "argentina"
+        },
+        {
+          "name": "documental",
+          "slug": "documental"
+        },
+        {
+          "name": "El partido",
+          "slug": "el-partido"
+        },
+        {
+          "name": "futbol",
+          "slug": "futbol"
+        },
+        {
+          "name": "maradona",
+          "slug": "maradona"
+        }
+      ],
+      "description": "El Mundial de fútbol de 1986 nos encontró con dos buenas nuevas: el regreso de la democracia plena, y Diego Maradona. Pero esa fecha contra Inglaterra, también gritaba por la historia y por los pibes de Malvinas que varios olvidaron en menos de 2 años. Esto es El Partido.",
+      "cover": {
+        "filename": "el-partido-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-02/el-partido-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-partido-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-partido-thumbnail.jpg",
+        "alt": "",
+        "bytes": 74716
+      },
+      "inlineImages": [
+        {
+          "filename": "el-partido-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-partido-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-partido-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/el-partido-02-1024x576.jpg",
+          "bytes": 26336
+        },
+        {
+          "filename": "el-partido-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-partido-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-partido-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/el-partido-03-1024x576.jpg",
+          "bytes": 45033
+        },
+        {
+          "filename": "el-partido-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-partido-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-partido-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/el-partido-04-1024x576.jpg",
+          "bytes": 51532
+        },
+        {
+          "filename": "el-partido-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-partido-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-partido-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/el-partido-01-1024x576.jpg",
+          "bytes": 25126
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La segunda batalla por Las Malvinas\n\nEl Mundial de fútbol de 1986 nos encontró con dos buenas nuevas: el regreso de la democracia plena, y **Diego Maradona**. Pero esa fecha contra Inglaterra, también gritaba por la historia y por los pibes de Malvinas que varios olvidaron en menos de 2 años. Esto es ***El Partido***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Con una duración de 91 minutos – igual que el partido de 1986 – el largometraje reúne por primera vez a jugadores de ambos equipos para reconstruir no solo el partido, sino los sucesos históricos que se pusieron en marcha siglos antes. Junto a testimonios de sus protagonistas y archivos nunca vistos de entrenadores, árbitros, hinchas, músicos, y políticos, la película logra capturar la belleza del juego y lo absurdo de la guerra. Basada en el libro “El Partido” de Andrés Burgo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay una constante que se repite tanto en el fútbol como en el cine (y el arte en general, bah), es la de menospreciarlos como meros entes de entretenimiento. Pero son catalizadores de respuesta, despertadores áuricos buscando a sus presas humanas, motores de cambio. Y tanto el criado en las canchas de tierra de Fiorito como el Mundial 86 son muestras de esto.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-partido-02-1024x576.jpg)\n\n***El Partido*** es un documental hecho y derecho. Cabezas hablando, relatando lo sucedido en 1986 cuando Argentina (ya en plena democracia) se encontraba con Inglaterra (aquel pirata que nos robó las Malvinas) y marcaba un enfrentamiento muy por fuera del deportivo.\n\nEso se engalana con mucho material en blanco y negro, voces en off tanto en español como en inglés, y jugadores de ambos equipos volviendo a ver el partido y reaccionando, cómo si fueran *streamers*. La estructura temporal se rompe yendo y viniendo, para poner en contexto todo lo que sucedía dentro de los corazones de un pueblo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-partido-03-1024x576.jpg)\n\n***El Partido*** es una experiencia catártica, tanto de lo bueno cómo lo malo. Y hay villanos de esos que parecen escaparse de los cuentos antiguos que nos contaban para ir -o no- a dormir. Los ojos inyectados de odio y soberbia de **Margareth Tatcher**, y la palabra emborrachada de **Leopoldo Fortunato Galtieri** dialogan con una época que es lejana pero sigue doliendo.\n\nY del otro lado algunos loquitos con **Diego Armando** como referente, **Bilardo** y su locura (y a la vez sensatez) extrema, y un equipo de argentinos que no tenían ni dinero para comprar camisetas alternativas. Pero había fútbol y sentimiento de revancha, aunque el partido -todos decían- «no era político».\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-partido-04-1024x576.jpg)\n\nLos constantes ir y venir en el tiempo, con el pormenorizado de (por ejemplo) qué pasaba por la cabeza de los árbitros ese día, se vuelven una partitura que va encastrando los *highlights* como en una sinfonía diáfana y barroca. Nada se oculta, todo es un bardo. Así somos. Eran más que sólo 11 jugadores en ese campo.\n\n¿Y cómo no llorar de bronca e impotencia cuándo se habla de la guerra de Malvinas? Una «batalla» que fue un capricho de un poder en decadencia, y que mató -y sigue matando hoy- a camaradas, familiares, amigos, que nunca más pudieron volver a sentir el calor de un abrazo o un mate argento. Cada imagen, además de un recuerdo, es una daga en la historia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-partido-01-1024x576.jpg)\n\nY al final, las joyas de la corona: la Mano de Dios y el mejor gol de la historia. Un pormenorizado detalle de ambos, que nos hacen sentir que los estamos viendo por primera vez. La imagen y el relato como motor de sanación, y de un nuevo observar. La potencia de las historias como vectores de contagio de la memoria. Y el llanto, tanto de alegría, dolor o melancolía.\n\n***El Partido*** es entender porqué el fútbol es tan importante para nuestra sociedad; porqué TODO es político, aunque algunos lo niegan (siempre los que te quieren cagar); y porqué es importante el cine. Juntarnos en una sala a oscuras, con un halo de luz que no nos permite olvidar, es contestatario porque este presente no nos quiere unidos, sino dominados."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La segunda batalla por Las Malvinas\n\nEl Mundial de fútbol de 1986 nos encontró con dos buenas nuevas: el regreso de la democracia plena, y **Diego Maradona**. Pero esa fecha contra Inglaterra, también gritaba por la historia y por los pibes de Malvinas que varios olvidaron en menos de 2 años. Esto es ***El Partido***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Con una duración de 91 minutos – igual que el partido de 1986 – el largometraje reúne por primera vez a jugadores de ambos equipos para reconstruir no solo el partido, sino los sucesos históricos que se pusieron en marcha siglos antes. Junto a testimonios de sus protagonistas y archivos nunca vistos de entrenadores, árbitros, hinchas, músicos, y políticos, la película logra capturar la belleza del juego y lo absurdo de la guerra. Basada en el libro “El Partido” de Andrés Burgo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay una constante que se repite tanto en el fútbol como en el cine (y el arte en general, bah), es la de menospreciarlos como meros entes de entretenimiento. Pero son catalizadores de respuesta, despertadores áuricos buscando a sus presas humanas, motores de cambio. Y tanto el criado en las canchas de tierra de Fiorito como el Mundial 86 son muestras de esto.\n\n![]({{INLINE_IMAGE:el-partido-02-1024x576.jpg}})\n\n***El Partido*** es un documental hecho y derecho. Cabezas hablando, relatando lo sucedido en 1986 cuando Argentina (ya en plena democracia) se encontraba con Inglaterra (aquel pirata que nos robó las Malvinas) y marcaba un enfrentamiento muy por fuera del deportivo.\n\nEso se engalana con mucho material en blanco y negro, voces en off tanto en español como en inglés, y jugadores de ambos equipos volviendo a ver el partido y reaccionando, cómo si fueran *streamers*. La estructura temporal se rompe yendo y viniendo, para poner en contexto todo lo que sucedía dentro de los corazones de un pueblo.\n\n![]({{INLINE_IMAGE:el-partido-03-1024x576.jpg}})\n\n***El Partido*** es una experiencia catártica, tanto de lo bueno cómo lo malo. Y hay villanos de esos que parecen escaparse de los cuentos antiguos que nos contaban para ir -o no- a dormir. Los ojos inyectados de odio y soberbia de **Margareth Tatcher**, y la palabra emborrachada de **Leopoldo Fortunato Galtieri** dialogan con una época que es lejana pero sigue doliendo.\n\nY del otro lado algunos loquitos con **Diego Armando** como referente, **Bilardo** y su locura (y a la vez sensatez) extrema, y un equipo de argentinos que no tenían ni dinero para comprar camisetas alternativas. Pero había fútbol y sentimiento de revancha, aunque el partido -todos decían- «no era político».\n\n![]({{INLINE_IMAGE:el-partido-04-1024x576.jpg}})\n\nLos constantes ir y venir en el tiempo, con el pormenorizado de (por ejemplo) qué pasaba por la cabeza de los árbitros ese día, se vuelven una partitura que va encastrando los *highlights* como en una sinfonía diáfana y barroca. Nada se oculta, todo es un bardo. Así somos. Eran más que sólo 11 jugadores en ese campo.\n\n¿Y cómo no llorar de bronca e impotencia cuándo se habla de la guerra de Malvinas? Una «batalla» que fue un capricho de un poder en decadencia, y que mató -y sigue matando hoy- a camaradas, familiares, amigos, que nunca más pudieron volver a sentir el calor de un abrazo o un mate argento. Cada imagen, además de un recuerdo, es una daga en la historia.\n\n![]({{INLINE_IMAGE:el-partido-01-1024x576.jpg}})\n\nY al final, las joyas de la corona: la Mano de Dios y el mejor gol de la historia. Un pormenorizado detalle de ambos, que nos hacen sentir que los estamos viendo por primera vez. La imagen y el relato como motor de sanación, y de un nuevo observar. La potencia de las historias como vectores de contagio de la memoria. Y el llanto, tanto de alegría, dolor o melancolía.\n\n***El Partido*** es entender porqué el fútbol es tan importante para nuestra sociedad; porqué TODO es político, aunque algunos lo niegan (siempre los que te quieren cagar); y porqué es importante el cine. Juntarnos en una sala a oscuras, con un halo de luz que no nos permite olvidar, es contestatario porque este presente no nos quiere unidos, sino dominados."
+        }
+      ]
+    },
+    {
+      "wp_id": 15180,
+      "title": "Estelares, nuestros días en mi memoria: la música como salvación",
+      "slug": "estelares-nuestros-dias-en-mi-memoria-musica",
+      "originalUrl": "https://elian.neftis.tv/cine/estelares-nuestros-dias-en-mi-memoria-musica/",
+      "publishedAt": "2026-05-15T21:00:00.000Z",
+      "createdAt": "2026-05-15T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "documental",
+          "slug": "documental"
+        },
+        {
+          "name": "estelares",
+          "slug": "estelares"
+        },
+        {
+          "name": "Estelares nuestros días en mi memoria",
+          "slug": "estelares-nuestros-dias-en-mi-memoria"
+        },
+        {
+          "name": "Música",
+          "slug": "musica-2"
+        },
+        {
+          "name": "Nuestros días en mi memoria",
+          "slug": "nuestros-dias-en-mi-memoria"
+        }
+      ],
+      "description": "Cuando el éxito llega, la mayor cantidad de gente cree que es un proceso corto y mágico guiado por «el talento». El documental Estelares, nuestros días en mi memoria viene a contar el empinado y doloroso camino a ser una banda popular.",
+      "cover": {
+        "filename": "nuestros-dias-en-mi-memoria-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-02/nuestros-dias-en-mi-memoria-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/nuestros-dias-en-mi-memoria-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/nuestros-dias-en-mi-memoria-thumbnail.jpg",
+        "alt": "",
+        "bytes": 72721
+      },
+      "inlineImages": [
+        {
+          "filename": "nuestros-dias-en-mi-memoria-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/nuestros-dias-en-mi-memoria-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/nuestros-dias-en-mi-memoria-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/nuestros-dias-en-mi-memoria-01-1024x576.jpg",
+          "bytes": 89197
+        },
+        {
+          "filename": "nuestros-dias-en-mi-memoria-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/nuestros-dias-en-mi-memoria-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/nuestros-dias-en-mi-memoria-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/nuestros-dias-en-mi-memoria-02-1024x576.jpg",
+          "bytes": 37590
+        },
+        {
+          "filename": "nuestros-dias-en-mi-memoria-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/nuestros-dias-en-mi-memoria-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/nuestros-dias-en-mi-memoria-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/nuestros-dias-en-mi-memoria-04-1024x576.jpg",
+          "bytes": 53790
+        },
+        {
+          "filename": "nuestros-dias-en-mi-memoria-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/nuestros-dias-en-mi-memoria-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/nuestros-dias-en-mi-memoria-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/nuestros-dias-en-mi-memoria-03-1024x576.jpg",
+          "bytes": 32141
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una canción para curar\n\nCuando el éxito llega, la mayor cantidad de gente cree que es un proceso corto y mágico guiado por «el talento». El documental ***Estelares, nuestros días en mi memoria*** viene a contar el empinado y doloroso camino a ser una banda popular.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La Plata es una ciudad de la música. En sus calles universitarias y cosmopolitas, conviven géneros diversos y letras entrañables, que marcaron una huella incomparable en la escena nacional. “Nuestros días en mi memoria” es una postal de esta identidad platense expresada a través de la historia de Estelares, que sintetiza estos rasgos característicos y únicos de la ciudad. Narra el contexto musical de los 90 y la evolución artística de la banda, que se convirtió en una de las referencias más importantes de la Argentina. Un relato íntimo, con material inédito de archivo y entrevistas a los protagonistas, que abre un abanico de baladas y poesías llenas de amor y melancolía."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "La Plata, 2004. Uno de mis compañeros de departamento había bajado del *Ares* una nueva canción de una banda que los que recorríamos las diagonales o destruíamos una hamburguesa en una plaza a las 2 am conocíamos: **Estelares**. Era *Moneda Corriente*, y fue de esos momentos donde al escucharla dije «esta música va a acompañarme toda la vida». Y así fue.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/nuestros-dias-en-mi-memoria-01-1024x576.jpg)\n\nEl documental, dirigido y guionado por **Gonza López,** no buscar romper las reglas propias del subgénero. Cabezas parlantes, una línea del tiempo consistente y ordenada, y material de archivo para condimentar lo relatado. Pero lo que sí logra destrabar es ese sentimiento atávico: entender como la humanidad se completa a través del arte.\n\nEn ***Estelares, nuestros días en mi memoria*** el mercantilismo está en una necesidad básica: poder ganar plata para comer. Pero nunca la banda relata -como algunos referentes hoy de la música urbana- que quiere dinero por el dinero mismo, que busca lujos o sentirse superior por un reloj costoso o un auto de Elon Musk. No, lo que siempre está en la palestra es el deseo de trascender.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/nuestros-dias-en-mi-memoria-02-1024x576.jpg)\n\nNacido como un proyecto de documentar un recital, terminó germinando en otras cabezas como la Hidra, y mostrando un momento de la música (los 90s en La Plata, con todos sus referentes), la crisis del 2001 y las mieles de un éxito que literalmente costó sudor y lágrimas. **Manuel Moretti**, como el juglar moderno que es, termina siendo un *Forrest Gump* sin pretenderlo.\n\nLas diagonales marcando el rumbo del rock chabón que vendría en los 2000, **El Cielito** (hogar de **Los Piojos**) cómo una de las casas que apostó por la banda, la visión y afabilidad de **Juanchi Baleiron** y la necesidad de contar algo que es tan imperioso como respirar son algunos de los ladrillos dónde se va construyendo esta Torre de Babel tan dolorosa como reconfortante.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/nuestros-dias-en-mi-memoria-04-1024x576.jpg)\n\nEn ***Estelares, nuestros días en mi memoria*** nada es *Glam, cool o chick*. Todo cuesta horrores, en esa tormenta perfecta y continua llamada Argentina. Y teniendo los pies de plomo cargados de canciones es la única manera de sobrevivir. Y eso es lo que se cuenta: nada está dado de facto, nada está regalado, ni entregado «por el talento». Todo requiere trabajo, oportunidad, y paciencia.\n\nPomelo, movete que estamos viendo donde nace el verdadero rock.\n\nY en el centro: las canciones. Un repertorio que ya caló hondo en el inconsciente colectivo y se convirtió en canciones de cancha o propuestas de amor. Un constante mover la cabeza o marcar el ritmo con el pie, y un fuego fatuo que surge de las tripas, la necesidad de cantar a los gritos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/nuestros-dias-en-mi-memoria-03-1024x576.jpg)\n\n***Estelares, nuestros días en mi memoria*** tiene un buen material de archivo, las entrevistas se ven bien y es escuchan genial, pero su genoma se termina de configurar con todo lo que rodea a lo que se cuenta. Lo humano dentro de la alquimia musical, del truco para ser famoso haciendo música. El truco más explicado del mundo: no hay truco.\n\nHay canciones urgentes, trabajo, decepciones, mucho dinero invertido, otro tanto perdido, pero la constancia, el compañerismo y la certeza que hay ciertas letras y melodías que necesitan salir de la caja de Pandora. Especialmente el corazón. El corazón sobre todo."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una canción para curar\n\nCuando el éxito llega, la mayor cantidad de gente cree que es un proceso corto y mágico guiado por «el talento». El documental ***Estelares, nuestros días en mi memoria*** viene a contar el empinado y doloroso camino a ser una banda popular.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La Plata es una ciudad de la música. En sus calles universitarias y cosmopolitas, conviven géneros diversos y letras entrañables, que marcaron una huella incomparable en la escena nacional. “Nuestros días en mi memoria” es una postal de esta identidad platense expresada a través de la historia de Estelares, que sintetiza estos rasgos característicos y únicos de la ciudad. Narra el contexto musical de los 90 y la evolución artística de la banda, que se convirtió en una de las referencias más importantes de la Argentina. Un relato íntimo, con material inédito de archivo y entrevistas a los protagonistas, que abre un abanico de baladas y poesías llenas de amor y melancolía."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "La Plata, 2004. Uno de mis compañeros de departamento había bajado del *Ares* una nueva canción de una banda que los que recorríamos las diagonales o destruíamos una hamburguesa en una plaza a las 2 am conocíamos: **Estelares**. Era *Moneda Corriente*, y fue de esos momentos donde al escucharla dije «esta música va a acompañarme toda la vida». Y así fue.\n\n![]({{INLINE_IMAGE:nuestros-dias-en-mi-memoria-01-1024x576.jpg}})\n\nEl documental, dirigido y guionado por **Gonza López,** no buscar romper las reglas propias del subgénero. Cabezas parlantes, una línea del tiempo consistente y ordenada, y material de archivo para condimentar lo relatado. Pero lo que sí logra destrabar es ese sentimiento atávico: entender como la humanidad se completa a través del arte.\n\nEn ***Estelares, nuestros días en mi memoria*** el mercantilismo está en una necesidad básica: poder ganar plata para comer. Pero nunca la banda relata -como algunos referentes hoy de la música urbana- que quiere dinero por el dinero mismo, que busca lujos o sentirse superior por un reloj costoso o un auto de Elon Musk. No, lo que siempre está en la palestra es el deseo de trascender.\n\n![]({{INLINE_IMAGE:nuestros-dias-en-mi-memoria-02-1024x576.jpg}})\n\nNacido como un proyecto de documentar un recital, terminó germinando en otras cabezas como la Hidra, y mostrando un momento de la música (los 90s en La Plata, con todos sus referentes), la crisis del 2001 y las mieles de un éxito que literalmente costó sudor y lágrimas. **Manuel Moretti**, como el juglar moderno que es, termina siendo un *Forrest Gump* sin pretenderlo.\n\nLas diagonales marcando el rumbo del rock chabón que vendría en los 2000, **El Cielito** (hogar de **Los Piojos**) cómo una de las casas que apostó por la banda, la visión y afabilidad de **Juanchi Baleiron** y la necesidad de contar algo que es tan imperioso como respirar son algunos de los ladrillos dónde se va construyendo esta Torre de Babel tan dolorosa como reconfortante.\n\n![]({{INLINE_IMAGE:nuestros-dias-en-mi-memoria-04-1024x576.jpg}})\n\nEn ***Estelares, nuestros días en mi memoria*** nada es *Glam, cool o chick*. Todo cuesta horrores, en esa tormenta perfecta y continua llamada Argentina. Y teniendo los pies de plomo cargados de canciones es la única manera de sobrevivir. Y eso es lo que se cuenta: nada está dado de facto, nada está regalado, ni entregado «por el talento». Todo requiere trabajo, oportunidad, y paciencia.\n\nPomelo, movete que estamos viendo donde nace el verdadero rock.\n\nY en el centro: las canciones. Un repertorio que ya caló hondo en el inconsciente colectivo y se convirtió en canciones de cancha o propuestas de amor. Un constante mover la cabeza o marcar el ritmo con el pie, y un fuego fatuo que surge de las tripas, la necesidad de cantar a los gritos.\n\n![]({{INLINE_IMAGE:nuestros-dias-en-mi-memoria-03-1024x576.jpg}})\n\n***Estelares, nuestros días en mi memoria*** tiene un buen material de archivo, las entrevistas se ven bien y es escuchan genial, pero su genoma se termina de configurar con todo lo que rodea a lo que se cuenta. Lo humano dentro de la alquimia musical, del truco para ser famoso haciendo música. El truco más explicado del mundo: no hay truco.\n\nHay canciones urgentes, trabajo, decepciones, mucho dinero invertido, otro tanto perdido, pero la constancia, el compañerismo y la certeza que hay ciertas letras y melodías que necesitan salir de la caja de Pandora. Especialmente el corazón. El corazón sobre todo."
+        }
+      ]
+    },
+    {
+      "wp_id": 15160,
+      "title": "Mortal Kombat 2: Regreso a la fuente",
+      "slug": "mortal-kombat-2-pelicula-karl-urban-gaming",
+      "originalUrl": "https://elian.neftis.tv/cine/mortal-kombat-2-pelicula-karl-urban-gaming/",
+      "publishedAt": "2026-05-08T20:00:00.000Z",
+      "createdAt": "2026-05-08T20:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Karl Urban",
+          "slug": "karl-urban"
+        },
+        {
+          "name": "Mortal Kombat",
+          "slug": "mortal-kombat"
+        },
+        {
+          "name": "Mortal Kombat 2",
+          "slug": "mortal-kombat-2"
+        },
+        {
+          "name": "Simon McQuoid",
+          "slug": "simon-mcquoid"
+        }
+      ],
+      "description": "Pasó un tiempo entre su primera parte y esta continuación, pero el torneo definitivo vuelve a la pantalla grande más sangriento y divertido que nunca. Mortal Kombat 2 se revuelca en el charco de lo lúdico, para ofrecer un espectáculo de esos que te hacen sonreír.",
+      "cover": {
+        "filename": "mortal-kombat-2-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-02/mortal-kombat-2-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mortal-kombat-2-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mortal-kombat-2-thumbnail.jpg",
+        "alt": "",
+        "bytes": 127531
+      },
+      "inlineImages": [
+        {
+          "filename": "mortal-kombat-2-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mortal-kombat-2-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mortal-kombat-2-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/mortal-kombat-2-01-1024x576.jpg",
+          "bytes": 86534
+        },
+        {
+          "filename": "mortal-kombat-2-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mortal-kombat-2-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mortal-kombat-2-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/mortal-kombat-2-03-1024x576.jpg",
+          "bytes": 55539
+        },
+        {
+          "filename": "mortal-kombat-2-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mortal-kombat-2-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mortal-kombat-2-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/mortal-kombat-2-02-1024x576.jpg",
+          "bytes": 95660
+        },
+        {
+          "filename": "mortal-kombat-2-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mortal-kombat-2-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mortal-kombat-2-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/mortal-kombat-2-04-1024x576.jpg",
+          "bytes": 65030
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Your soul is mine!\n\nPasó un tiempo entre su primera parte y esta continuación, pero el torneo definitivo vuelve a la pantalla grande más sangriento y divertido que nunca. ***Mortal Kombat 2*** se revuelca en el charco de lo lúdico, para ofrecer un espectáculo de esos que te hacen sonreír.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "De la mano de New Line Cinema llega la más reciente y explosiva entrega de la exitosa franquicia de videojuegos, en todo su brutal esplendor: **Mortal Kombat II**. Esta vez, los campeones favoritos de los fans —ahora acompañados por el mismísimo Johnny Cage— se enfrentan entre sí en la batalla definitiva, sangrienta y sin reglas, para derrotar el oscuro dominio de Shao Kahn, que amenaza con destruir el Reino de la Tierra y a sus defensores."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Cuando en 2021 se estrenó *Mortal Kombat* en cines, aún vivíamos con el stress post-traumático de la pandemia, y de ver a un personaje inventado siendo protagonista de un universo que tiene cientos de otras opciones más épicas. El golpe fue duro, pero a la vez había ALGO que murmuraba «acá hay potencial», lo que llevó a repetir a **Simon McQuoid** en la dirección.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/mortal-kombat-2-01-1024x576.jpg)\n\nEstamos frente a una *rara avis*: una secuela que es mejor que su original. ***Mortal Kombat 2*** es un espectáculo de luces y sonidos que sincretiza el espíritu del juego, la compleja mitología alrededor de su universo y una buena puesta de cámara. Y por sobre todas las cosas, es DIVERTIDA.\n\nUno de los problemas a la hora de «vender» una película basada en videojuegos es la perversión del concepto lúdico hacia lo «que se entienda todo y sea simple, como jugar un jueguito». Y de ese pantano muchas franquicias nunca pudieron escapar. *Mortal Kombat* pudo experimentar en su segunda intervención (recordemos las dos películas de los noventa), y remontar una primera parte polémica.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/mortal-kombat-2-03-1024x576.jpg)\n\nArrojado el pesado lastre de ser solemne o «adulta-para-atraer-más-y-mejor-público», el torneo multidimensional puede explotar sus mejores herramientas y contradicciones, con el agregado de no desperdiciar en sangre y vísceras, *pos de* respetar la condición primordial gore que tiene el videojuego desde sus inicios.\n\nY a esa desfachatez se le suma la presencia de **Karl Urban,** que estrena su **Johnny Cage** en el *live-action*, luego que el personaje haya tenido una introducción en los desprendimientos animados de *Mortal Kombat Legends*. Su adición le agrega unas buenas notas de «The Boys, Primera Temporada» a esta segunda parte.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/mortal-kombat-2-02-1024x576.jpg)\n\nEl equilibrio, entre la compleja y desordenada mitología (que ahora los chetos le dicen *lore*) y la presentación corta de varios personajes nuevos, permite no caer en sobre-explicaciones, que -dado el material de origen- siempre abrevan en lo *cringe*. El cine y los videojuegos tienen construcciones discursivas y narrativas diferentes, y es menester adaptar.\n\nAplauso y medalla para el equipo de arte y maquillaje. La construcción de los escenarios míticos de todos los juegos y su iluminación exagerada, recogen personajes que logran un sutil *mashup* entre lo *cosplayer* y lo solemne, y que repelen en su mayoría el uso excesivo de CGI. Son uniformes que no escapan del espíritu original, comiquero y oriental.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/mortal-kombat-2-04-1024x576.jpg)\n\n¿Algunas situaciones parecen inexplicables o difusas? Sí, hay rastros de una dificultad por amasar tantos conceptos del juego y su historia. Pero también se pueden justificar como pequeños regalos (hoy llamados *easter eggs*) para los fans más acérrimos. Nada desde lo narrativo detiene el carnaval de hemoglobina y muertes.\n\n***Mortal Kombat 2*** es un oasis de piña-patada-abajo-arriba-arriba que se extrañaba en las pantallas grandes. Ese acercamiento a mundos extraños, muchas veces vergonzantes o *kitsch*, pero que nos devuelven a la génesis del dispositivo como faro de entretenimiento. Personajes exagerados, conceptos más grandes que la vida, villanos re villanescos y mucha (MUCHA) sangre colocan a esta secuela en un espacio de celebración.\n\n¡FIGHT!"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Your soul is mine!\n\nPasó un tiempo entre su primera parte y esta continuación, pero el torneo definitivo vuelve a la pantalla grande más sangriento y divertido que nunca. ***Mortal Kombat 2*** se revuelca en el charco de lo lúdico, para ofrecer un espectáculo de esos que te hacen sonreír.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "De la mano de New Line Cinema llega la más reciente y explosiva entrega de la exitosa franquicia de videojuegos, en todo su brutal esplendor: **Mortal Kombat II**. Esta vez, los campeones favoritos de los fans —ahora acompañados por el mismísimo Johnny Cage— se enfrentan entre sí en la batalla definitiva, sangrienta y sin reglas, para derrotar el oscuro dominio de Shao Kahn, que amenaza con destruir el Reino de la Tierra y a sus defensores."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Cuando en 2021 se estrenó *Mortal Kombat* en cines, aún vivíamos con el stress post-traumático de la pandemia, y de ver a un personaje inventado siendo protagonista de un universo que tiene cientos de otras opciones más épicas. El golpe fue duro, pero a la vez había ALGO que murmuraba «acá hay potencial», lo que llevó a repetir a **Simon McQuoid** en la dirección.\n\n![]({{INLINE_IMAGE:mortal-kombat-2-01-1024x576.jpg}})\n\nEstamos frente a una *rara avis*: una secuela que es mejor que su original. ***Mortal Kombat 2*** es un espectáculo de luces y sonidos que sincretiza el espíritu del juego, la compleja mitología alrededor de su universo y una buena puesta de cámara. Y por sobre todas las cosas, es DIVERTIDA.\n\nUno de los problemas a la hora de «vender» una película basada en videojuegos es la perversión del concepto lúdico hacia lo «que se entienda todo y sea simple, como jugar un jueguito». Y de ese pantano muchas franquicias nunca pudieron escapar. *Mortal Kombat* pudo experimentar en su segunda intervención (recordemos las dos películas de los noventa), y remontar una primera parte polémica.\n\n![]({{INLINE_IMAGE:mortal-kombat-2-03-1024x576.jpg}})\n\nArrojado el pesado lastre de ser solemne o «adulta-para-atraer-más-y-mejor-público», el torneo multidimensional puede explotar sus mejores herramientas y contradicciones, con el agregado de no desperdiciar en sangre y vísceras, *pos de* respetar la condición primordial gore que tiene el videojuego desde sus inicios.\n\nY a esa desfachatez se le suma la presencia de **Karl Urban,** que estrena su **Johnny Cage** en el *live-action*, luego que el personaje haya tenido una introducción en los desprendimientos animados de *Mortal Kombat Legends*. Su adición le agrega unas buenas notas de «The Boys, Primera Temporada» a esta segunda parte.\n\n![]({{INLINE_IMAGE:mortal-kombat-2-02-1024x576.jpg}})\n\nEl equilibrio, entre la compleja y desordenada mitología (que ahora los chetos le dicen *lore*) y la presentación corta de varios personajes nuevos, permite no caer en sobre-explicaciones, que -dado el material de origen- siempre abrevan en lo *cringe*. El cine y los videojuegos tienen construcciones discursivas y narrativas diferentes, y es menester adaptar.\n\nAplauso y medalla para el equipo de arte y maquillaje. La construcción de los escenarios míticos de todos los juegos y su iluminación exagerada, recogen personajes que logran un sutil *mashup* entre lo *cosplayer* y lo solemne, y que repelen en su mayoría el uso excesivo de CGI. Son uniformes que no escapan del espíritu original, comiquero y oriental.\n\n![]({{INLINE_IMAGE:mortal-kombat-2-04-1024x576.jpg}})\n\n¿Algunas situaciones parecen inexplicables o difusas? Sí, hay rastros de una dificultad por amasar tantos conceptos del juego y su historia. Pero también se pueden justificar como pequeños regalos (hoy llamados *easter eggs*) para los fans más acérrimos. Nada desde lo narrativo detiene el carnaval de hemoglobina y muertes.\n\n***Mortal Kombat 2*** es un oasis de piña-patada-abajo-arriba-arriba que se extrañaba en las pantallas grandes. Ese acercamiento a mundos extraños, muchas veces vergonzantes o *kitsch*, pero que nos devuelven a la génesis del dispositivo como faro de entretenimiento. Personajes exagerados, conceptos más grandes que la vida, villanos re villanescos y mucha (MUCHA) sangre colocan a esta secuela en un espacio de celebración.\n\n¡FIGHT!"
+        }
+      ]
+    },
+    {
+      "wp_id": 15149,
+      "title": "La Frecuencia Kirlian: el poder de las historias",
+      "slug": "la-frecuencia-kirlian-pelicula-cristian-ponce",
+      "originalUrl": "https://elian.neftis.tv/cine/la-frecuencia-kirlian-pelicula-cristian-ponce/",
+      "publishedAt": "2026-05-01T20:00:00.000Z",
+      "createdAt": "2026-05-01T20:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "cristian jesus ponce",
+          "slug": "cristian-jesus-ponce"
+        },
+        {
+          "name": "cristian ponce",
+          "slug": "cristian-ponce"
+        },
+        {
+          "name": "kirlian",
+          "slug": "kirlian"
+        },
+        {
+          "name": "kirlian frequence",
+          "slug": "kirlian-frequence"
+        },
+        {
+          "name": "la frecuencia kirlian",
+          "slug": "la-frecuencia-kirlian"
+        }
+      ],
+      "description": "Una historia similar a Cenicienta: una serie web gratuita con un equipo reducido, que la compra Netflix y luego del éxito llega a convertirse en un evento cinematográfico. Y si a eso le sumamos que el país donde sucede es Argentina, es algo más parecido a un milagro. La Frecuencia Kirlian resiste a fuerza de sus historias.",
+      "cover": {
+        "filename": "la-frecuencia-kirlian-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-02/la-frecuencia-kirlian-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-frecuencia-kirlian-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-frecuencia-kirlian-thumbnail.jpg",
+        "alt": "",
+        "bytes": 128858
+      },
+      "inlineImages": [
+        {
+          "filename": "la-frecuencia-kirlian-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-frecuencia-kirlian-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-frecuencia-kirlian-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/la-frecuencia-kirlian-01-1024x576.jpg",
+          "bytes": 85577
+        },
+        {
+          "filename": "la-frecuencia-kirlian-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-frecuencia-kirlian-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-frecuencia-kirlian-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/la-frecuencia-kirlian-03-1024x576.jpg",
+          "bytes": 117360
+        },
+        {
+          "filename": "la-frecuencia-kirlian-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-frecuencia-kirlian-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-frecuencia-kirlian-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/la-frecuencia-kirlian-02-1024x576.jpg",
+          "bytes": 92914
+        },
+        {
+          "filename": "la-frecuencia-kirlian-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-frecuencia-kirlian-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-frecuencia-kirlian-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/la-frecuencia-kirlian-04-1024x576.jpg",
+          "bytes": 78985
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Aún queda tiempo para una historia más\n\nUna historia similar a Cenicienta: una serie web gratuita con un equipo reducido, que la compra *Netflix* y luego del éxito llega a convertirse en un evento cinematográfico. Y si a eso le sumamos que el país donde sucede es Argentina, es algo más parecido a un milagro. ***La Frecuencia Kirlian*** resiste a fuerza de sus historias.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En la pequeña localidad de Kirlian ocurren cosas extrañas. Y lo que es más, un programa en una radio que transmite solamente de noche se dedica a recopilar dichos eventos, incluso a provocarlos. Una revista pornográfica poseída por una entidad oscura; un monstruo que asesina niños que no le importan a nadie; y un cometa que amenaza con destruir a la ciudad, son solo algunos de los males que acechan desde las sombras durante la última noche al aire de La Frecuencia Kirlian."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "*Aviso parroquial: siendo amigo del creador de esta obra audiovisual, esta reseña puede contener visos de subjetividad, pero serán mínimos. En mi pacto como reseñador, juro solemnemente intentar transitar la ancha avenida de la objetividad periodística.*\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-frecuencia-kirlian-01-1024x576.jpg)\n\n9 años atrás, un 30 de abril, salía a la luz una serie online sobre una radio de un pueblo perdido de Buenos Aires, que como en *Creepshow*, contaba pequeñas historias de horror y seres extraños con una técnica de animación rudimentaria pero efectiva. Su creador, **Cristian Ponce**, rompería el molde al conseguir que la misma llegue a *Netflix*.\n\nLuego seguirían *Historia de lo Oculto* (2020) y *Abraço de Mãe* (Abrazo de Madre, 2024), dos largometrajes live action, en la plataforma de la N roja, que posicionaron a su director como uno de los referentes del fantástico actual. Y que en ***La Frecuencia Kirlian***, como sucedió con los largometrajes de **Demian Rugna**, apuesta por un verosímil del interior profundo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-frecuencia-kirlian-03-1024x576.jpg)\n\nCómo sucede en la serie (que pueden ver en la plataforma *Flixxo*), somos testigos de varias historias que en un principio parecen desconectadas, pero como sucede siempre con los guiones de Ponce, terminan siendo el telar de un desarrollo más grande y potente de lo que se ve a primera vista. Y a eso se le suma la sorpresa: todas las secuencias dentro de la radio son *live action*.\n\nLa capacidad del equipo técnico para trasladar la animación de la radio y su presentador, a un escenario de carne y hueso es mayúscula, creando un espacio liminal entre la fantasía y realidad donde queremos quedarnos a vivir. Y mientras las historias se desarrollan, todo se está terminando porque llega lo prometido hace tiempo: La noche del cometa.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-frecuencia-kirlian-02-1024x576.jpg)\n\nRevistas pornográficas con monstruos de estilo oriental, aliens como moscas que hacen negocios inmobiliarios, la policía siendo monstruosa para con los pibes, la batalla por el poder político de Kirlian… cada una de las historias que forman el mosaico de ***La Frecuencia Kirlian*** nos hacen desear estar alrededor de un fuego con una taza caliente de chocolatada para escuchar y maravillarnos sin parar.\n\nLas animaciones tienen un *upgrade* interesante, con texturas y movimientos que no acostumbrábamos a ver en la serie original, pero sin dejar de sentirse como propias de ese universo. Vivimos en un lugar donde ocurren cosas extraordinarias y, aunque se puedan ver calles comunes a cualquier barrio, nos transporta a una sinfonía de fantasía, que es donde habitan esas historias que nos hacían temblar de chicos, *alla* **Elsa Bornemann**.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-frecuencia-kirlian-04-1024x576.jpg)\n\nY la pregunta del millón: ¿se explica qué sucede con «La noche del cometa»? ¿Por qué desapareció Kirlian? Y sí, eso encuentra su respuesta, y conecta con las cintas originales, con cosas que vimos en la serie y sobre todo con la potencia que tienen las historias y sus ideas. Porque desde ahí se apoya para crear o destruir universos. Y con un epílogo con los creadores originales, muy hermoso.\n\n***La Frecuencia Kirlian*** es un milagro. Un *glitch* en un sistema que no apuesta por historias originales, algo incómodas, fantasiosas y a veces *naive* y *kitsch*. Son **Merry** y **Pippin** corriendo antes que todos para enfrentar a las hordas de **Sauron** por **Frodo**. Es confiar en la fuerza de algo que nos une y constituye como sociedad: los relatos y su fortaleza, incluso en tiempos aciagos."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Aún queda tiempo para una historia más\n\nUna historia similar a Cenicienta: una serie web gratuita con un equipo reducido, que la compra *Netflix* y luego del éxito llega a convertirse en un evento cinematográfico. Y si a eso le sumamos que el país donde sucede es Argentina, es algo más parecido a un milagro. ***La Frecuencia Kirlian*** resiste a fuerza de sus historias.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En la pequeña localidad de Kirlian ocurren cosas extrañas. Y lo que es más, un programa en una radio que transmite solamente de noche se dedica a recopilar dichos eventos, incluso a provocarlos. Una revista pornográfica poseída por una entidad oscura; un monstruo que asesina niños que no le importan a nadie; y un cometa que amenaza con destruir a la ciudad, son solo algunos de los males que acechan desde las sombras durante la última noche al aire de La Frecuencia Kirlian."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "*Aviso parroquial: siendo amigo del creador de esta obra audiovisual, esta reseña puede contener visos de subjetividad, pero serán mínimos. En mi pacto como reseñador, juro solemnemente intentar transitar la ancha avenida de la objetividad periodística.*\n\n![]({{INLINE_IMAGE:la-frecuencia-kirlian-01-1024x576.jpg}})\n\n9 años atrás, un 30 de abril, salía a la luz una serie online sobre una radio de un pueblo perdido de Buenos Aires, que como en *Creepshow*, contaba pequeñas historias de horror y seres extraños con una técnica de animación rudimentaria pero efectiva. Su creador, **Cristian Ponce**, rompería el molde al conseguir que la misma llegue a *Netflix*.\n\nLuego seguirían *Historia de lo Oculto* (2020) y *Abraço de Mãe* (Abrazo de Madre, 2024), dos largometrajes live action, en la plataforma de la N roja, que posicionaron a su director como uno de los referentes del fantástico actual. Y que en ***La Frecuencia Kirlian***, como sucedió con los largometrajes de **Demian Rugna**, apuesta por un verosímil del interior profundo.\n\n![]({{INLINE_IMAGE:la-frecuencia-kirlian-03-1024x576.jpg}})\n\nCómo sucede en la serie (que pueden ver en la plataforma *Flixxo*), somos testigos de varias historias que en un principio parecen desconectadas, pero como sucede siempre con los guiones de Ponce, terminan siendo el telar de un desarrollo más grande y potente de lo que se ve a primera vista. Y a eso se le suma la sorpresa: todas las secuencias dentro de la radio son *live action*.\n\nLa capacidad del equipo técnico para trasladar la animación de la radio y su presentador, a un escenario de carne y hueso es mayúscula, creando un espacio liminal entre la fantasía y realidad donde queremos quedarnos a vivir. Y mientras las historias se desarrollan, todo se está terminando porque llega lo prometido hace tiempo: La noche del cometa.\n\n![]({{INLINE_IMAGE:la-frecuencia-kirlian-02-1024x576.jpg}})\n\nRevistas pornográficas con monstruos de estilo oriental, aliens como moscas que hacen negocios inmobiliarios, la policía siendo monstruosa para con los pibes, la batalla por el poder político de Kirlian… cada una de las historias que forman el mosaico de ***La Frecuencia Kirlian*** nos hacen desear estar alrededor de un fuego con una taza caliente de chocolatada para escuchar y maravillarnos sin parar.\n\nLas animaciones tienen un *upgrade* interesante, con texturas y movimientos que no acostumbrábamos a ver en la serie original, pero sin dejar de sentirse como propias de ese universo. Vivimos en un lugar donde ocurren cosas extraordinarias y, aunque se puedan ver calles comunes a cualquier barrio, nos transporta a una sinfonía de fantasía, que es donde habitan esas historias que nos hacían temblar de chicos, *alla* **Elsa Bornemann**.\n\n![]({{INLINE_IMAGE:la-frecuencia-kirlian-04-1024x576.jpg}})\n\nY la pregunta del millón: ¿se explica qué sucede con «La noche del cometa»? ¿Por qué desapareció Kirlian? Y sí, eso encuentra su respuesta, y conecta con las cintas originales, con cosas que vimos en la serie y sobre todo con la potencia que tienen las historias y sus ideas. Porque desde ahí se apoya para crear o destruir universos. Y con un epílogo con los creadores originales, muy hermoso.\n\n***La Frecuencia Kirlian*** es un milagro. Un *glitch* en un sistema que no apuesta por historias originales, algo incómodas, fantasiosas y a veces *naive* y *kitsch*. Son **Merry** y **Pippin** corriendo antes que todos para enfrentar a las hordas de **Sauron** por **Frodo**. Es confiar en la fuerza de algo que nos une y constituye como sociedad: los relatos y su fortaleza, incluso en tiempos aciagos."
+        }
+      ]
+    },
+    {
+      "wp_id": 15141,
+      "title": "El diablo viste a la moda 2: Evolución",
+      "slug": "el-diablo-viste-a-la-moda-2-pelicula-cine",
+      "originalUrl": "https://elian.neftis.tv/cine/el-diablo-viste-a-la-moda-2-pelicula-cine/",
+      "publishedAt": "2026-05-01T15:00:00.000Z",
+      "createdAt": "2026-05-01T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Anne Hathaway",
+          "slug": "anne-hathaway"
+        },
+        {
+          "name": "Devil wears Prada 2",
+          "slug": "devil-wears-prada-2"
+        },
+        {
+          "name": "el diablo viste a la moda",
+          "slug": "el-diablo-viste-a-la-moda"
+        },
+        {
+          "name": "El diablo viste a la moda 2",
+          "slug": "el-diablo-viste-a-la-moda-2"
+        },
+        {
+          "name": "Emily Blunt",
+          "slug": "emily-blunt"
+        },
+        {
+          "name": "meryl streep",
+          "slug": "meryl-streep"
+        },
+        {
+          "name": "Stanley Tucci",
+          "slug": "stanley-tucci"
+        }
+      ],
+      "description": "En este universo audiovisual cíclico en el que vivimos, nos volvemos a cruzar con el mundo de Runway y sus historias, 20 años después. Todo cambió demasiado, no sólo los personajes sino también lo que los rodea. De eso habla El diablo viste a la moda 2.",
+      "cover": {
+        "filename": "el-diablo-viste-a-la-moda-2-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-02/el-diablo-viste-a-la-moda-2-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-diablo-viste-a-la-moda-2-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-diablo-viste-a-la-moda-2-thumbnail.jpg",
+        "alt": "",
+        "bytes": 103284
+      },
+      "inlineImages": [
+        {
+          "filename": "el-diablo-viste-a-la-moda-2-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-diablo-viste-a-la-moda-2-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-diablo-viste-a-la-moda-2-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/el-diablo-viste-a-la-moda-2-01-1024x576.jpg",
+          "bytes": 105868
+        },
+        {
+          "filename": "el-diablo-viste-a-la-moda-2-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-diablo-viste-a-la-moda-2-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-diablo-viste-a-la-moda-2-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/el-diablo-viste-a-la-moda-2-02-1024x576.jpg",
+          "bytes": 66777
+        },
+        {
+          "filename": "el-diablo-viste-a-la-moda-2-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-diablo-viste-a-la-moda-2-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-diablo-viste-a-la-moda-2-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/el-diablo-viste-a-la-moda-2-03-1024x576.jpg",
+          "bytes": 124136
+        },
+        {
+          "filename": "el-diablo-viste-a-la-moda-2-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-diablo-viste-a-la-moda-2-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-diablo-viste-a-la-moda-2-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/el-diablo-viste-a-la-moda-2-04-1024x576.jpg",
+          "bytes": 56911
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vuelven Miranda, Andy, Emily y Nigel\n\nEn este universo audiovisual cíclico en el que vivimos, nos volvemos a cruzar con el mundo de *Runway* y sus historias, 20 años después. Todo cambió demasiado, no sólo los personajes sino también lo que los rodea. De eso habla ***El diablo viste a la moda 2***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "20 años después de interpretar a los icónicos personajes de Miranda, Andy, Emily y Nigel, Meryl Streep, Anne Hathaway, Emily Blunt y Stanley Tucci regresan a las elegantes calles de Nueva York y a las sofisticadas oficinas de la revista Runway en la esperada secuela del fenómeno de 2006 que definió a toda una generación."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Fue **Joaquín Sabina** el que escribió «al lugar donde has sido feliz, no debieras tratar de volver». Una frase que sólo se vuelve real cuando los años se vienen encima, y cuando la experiencia se cruza con el existir diario. Y algo de eso se discute en la secuela del éxito que fue ***El diablo viste a la moda***.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-diablo-viste-a-la-moda-2-01-1024x576.jpg)\n\n***El diablo viste a la moda 2*** apareció de sorpresa, parecía una historia que no iba a tener continuación (a pesar de su trilogía madre en libros), pero la nostalgia -y el dinero- todo lo pueden. Y así se juntó el equipo original completo (**Meryl Streep, Anne Hathaway, Emily Blunt** y **Stanley Tucci**) para volver y hablar sobre cómo pesan los años.\n\n20 años después todo sigue bastante parecido: **Andy** logró ser una periodista de nivel que ve como se derrumba todo frente a la IA, **Miranda** tiene que cuidarse de los comentarios de Recursos Humanos en *Runway*, **Emily** es responsable de una de las marcas de ropa más conocidas y **Nigel** sigue siendo la piedra basal de todo. ¿Entonces qué importa contar?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-diablo-viste-a-la-moda-2-02-1024x576.jpg)\n\nLa película pierde la frescura y sorpresa de su predecesora, sobre todo teniendo en cuenta que todo se volvió tan memético y propio de la cultura del presente que se siente como una suerte de parodia. Quizás no del todo efectiva, pero confortable. La acción es simple: reencontrarnos y entender cómo funciona el paso del tiempo, es celebratorio antes que un espíritu de contar una historia interesante.\n\n*Runway* va a desaparecer. Como toda revista de papel, como todo proyecto mastodóntico y costoso en tiempos de virtualidad, tiene sus días contados. Pero Miranda resiste, porque la cultura importa, como así también la fotografía, la escritura y el vestuario. ***El diablo viste a la moda 2*** es un manifiesto de defensa, es **Homero Simpson** enfrentando el espejo de su padre gritando: «y lo mismo va a ocurrirte a tí».\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-diablo-viste-a-la-moda-2-03-1024x576.jpg)\n\nLa dinámica se modifica bastante y ahí es dónde para mí están los puntos más flacos. Estamos demasiado acostumbrados al juego del poder, que ahora se modificó, pero seguimos esperando y construyendo algo similar «por los buenos tiempos». El que mejor entiende esa dinámica sin dudas es **Nigel**, que es el personaje con el mejor arco y crecimiento. Sigue siendo igual, pero con más experiencia.\n\nAndy, como sucedió con **Indy Jones** en su primera película, no hace demasiado para avanzar la historia. Simplemente está ahí, siendo divina y luminosa, demostrando la potencia de estrella que tiene **Anne Hathaway**. Su personaje incluso tiene una insípida «historia de amor» con menos química que el matrimonio de **Adriana Aguirre y Ricardo García**. Pasó el wokismo y dijo que no es necesario.\n\n**Emily** tiene un arco bastante particular, que podría ser interesante pero termina siendo tan exagerado y marcado, con un final similar a un *Deus Ex Machina*, que desestima la idea inicial. Las personalidades parecen haberse escrito como una exacerbación del molde original de hace 20 años, y no como humanos que evolucionan a pedir de las vivencias del presente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-diablo-viste-a-la-moda-2-04-1024x576.jpg)\n\n***El diablo viste a la moda 2*** es una reunión con ex-compañeros del colegio, dónde esperamos que el resto haga sus monerías, porque nos da nostalgia y un momento de serotonina, pero a la vez da cringe porque ya estamos más grandes. Es una declaración de principios sobre un presente tóxico de corporaciones hambrientas, despidos masivos e inteligencia artificial, pero también sobre como el humano tiene la capacidad de enfrentarlo.\n\nEs asomarte por un portal a tiempos mejores, y darte cuenta que hoy no te podes reír tanto, que los problemas (el trabajo, el alquiler, el paso del tiempo, la búsqueda del amor) ya no son tanto quimeras a las que enfrentamos con épica, sino el día a día que ofrece la adultez. Pero yo buscaba disociar más, y meterme en un mundo de fantasía con ropas extrañas, botas largas como la cordillera y champagne. Quizás tenga que volver a la primera.\n\nEso es todo. Pueden dejar de leer."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vuelven Miranda, Andy, Emily y Nigel\n\nEn este universo audiovisual cíclico en el que vivimos, nos volvemos a cruzar con el mundo de *Runway* y sus historias, 20 años después. Todo cambió demasiado, no sólo los personajes sino también lo que los rodea. De eso habla ***El diablo viste a la moda 2***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "20 años después de interpretar a los icónicos personajes de Miranda, Andy, Emily y Nigel, Meryl Streep, Anne Hathaway, Emily Blunt y Stanley Tucci regresan a las elegantes calles de Nueva York y a las sofisticadas oficinas de la revista Runway en la esperada secuela del fenómeno de 2006 que definió a toda una generación."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Fue **Joaquín Sabina** el que escribió «al lugar donde has sido feliz, no debieras tratar de volver». Una frase que sólo se vuelve real cuando los años se vienen encima, y cuando la experiencia se cruza con el existir diario. Y algo de eso se discute en la secuela del éxito que fue ***El diablo viste a la moda***.\n\n![]({{INLINE_IMAGE:el-diablo-viste-a-la-moda-2-01-1024x576.jpg}})\n\n***El diablo viste a la moda 2*** apareció de sorpresa, parecía una historia que no iba a tener continuación (a pesar de su trilogía madre en libros), pero la nostalgia -y el dinero- todo lo pueden. Y así se juntó el equipo original completo (**Meryl Streep, Anne Hathaway, Emily Blunt** y **Stanley Tucci**) para volver y hablar sobre cómo pesan los años.\n\n20 años después todo sigue bastante parecido: **Andy** logró ser una periodista de nivel que ve como se derrumba todo frente a la IA, **Miranda** tiene que cuidarse de los comentarios de Recursos Humanos en *Runway*, **Emily** es responsable de una de las marcas de ropa más conocidas y **Nigel** sigue siendo la piedra basal de todo. ¿Entonces qué importa contar?\n\n![]({{INLINE_IMAGE:el-diablo-viste-a-la-moda-2-02-1024x576.jpg}})\n\nLa película pierde la frescura y sorpresa de su predecesora, sobre todo teniendo en cuenta que todo se volvió tan memético y propio de la cultura del presente que se siente como una suerte de parodia. Quizás no del todo efectiva, pero confortable. La acción es simple: reencontrarnos y entender cómo funciona el paso del tiempo, es celebratorio antes que un espíritu de contar una historia interesante.\n\n*Runway* va a desaparecer. Como toda revista de papel, como todo proyecto mastodóntico y costoso en tiempos de virtualidad, tiene sus días contados. Pero Miranda resiste, porque la cultura importa, como así también la fotografía, la escritura y el vestuario. ***El diablo viste a la moda 2*** es un manifiesto de defensa, es **Homero Simpson** enfrentando el espejo de su padre gritando: «y lo mismo va a ocurrirte a tí».\n\n![]({{INLINE_IMAGE:el-diablo-viste-a-la-moda-2-03-1024x576.jpg}})\n\nLa dinámica se modifica bastante y ahí es dónde para mí están los puntos más flacos. Estamos demasiado acostumbrados al juego del poder, que ahora se modificó, pero seguimos esperando y construyendo algo similar «por los buenos tiempos». El que mejor entiende esa dinámica sin dudas es **Nigel**, que es el personaje con el mejor arco y crecimiento. Sigue siendo igual, pero con más experiencia.\n\nAndy, como sucedió con **Indy Jones** en su primera película, no hace demasiado para avanzar la historia. Simplemente está ahí, siendo divina y luminosa, demostrando la potencia de estrella que tiene **Anne Hathaway**. Su personaje incluso tiene una insípida «historia de amor» con menos química que el matrimonio de **Adriana Aguirre y Ricardo García**. Pasó el wokismo y dijo que no es necesario.\n\n**Emily** tiene un arco bastante particular, que podría ser interesante pero termina siendo tan exagerado y marcado, con un final similar a un *Deus Ex Machina*, que desestima la idea inicial. Las personalidades parecen haberse escrito como una exacerbación del molde original de hace 20 años, y no como humanos que evolucionan a pedir de las vivencias del presente.\n\n![]({{INLINE_IMAGE:el-diablo-viste-a-la-moda-2-04-1024x576.jpg}})\n\n***El diablo viste a la moda 2*** es una reunión con ex-compañeros del colegio, dónde esperamos que el resto haga sus monerías, porque nos da nostalgia y un momento de serotonina, pero a la vez da cringe porque ya estamos más grandes. Es una declaración de principios sobre un presente tóxico de corporaciones hambrientas, despidos masivos e inteligencia artificial, pero también sobre como el humano tiene la capacidad de enfrentarlo.\n\nEs asomarte por un portal a tiempos mejores, y darte cuenta que hoy no te podes reír tanto, que los problemas (el trabajo, el alquiler, el paso del tiempo, la búsqueda del amor) ya no son tanto quimeras a las que enfrentamos con épica, sino el día a día que ofrece la adultez. Pero yo buscaba disociar más, y meterme en un mundo de fantasía con ropas extrañas, botas largas como la cordillera y champagne. Quizás tenga que volver a la primera.\n\nEso es todo. Pueden dejar de leer."
+        }
+      ]
+    },
+    {
+      "wp_id": 15127,
+      "title": "La Posesión De La Momia: terror cómo antes",
+      "slug": "la-posesion-de-la-momia-terror-blum-wan",
+      "originalUrl": "https://elian.neftis.tv/cine/la-posesion-de-la-momia-terror-blum-wan/",
+      "publishedAt": "2026-04-16T15:00:00.000Z",
+      "createdAt": "2026-04-16T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "james wan",
+          "slug": "james-wan"
+        },
+        {
+          "name": "Jason Blum",
+          "slug": "jason-blum"
+        },
+        {
+          "name": "La momia",
+          "slug": "la-momia"
+        },
+        {
+          "name": "La posesión de la Momia",
+          "slug": "la-posesion-de-la-momia"
+        },
+        {
+          "name": "Lee Cronin",
+          "slug": "lee-cronin"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "The Mummy",
+          "slug": "the-mummy"
+        }
+      ],
+      "description": "Una familia latina estadounidense viaja por trabajo a Egipto, y su hija menor desaparece. Vuelve ocho años después pero… distinta. Lee Cronin (director de Evil Dead Rise) reinterpreta el mito del monstruo clásico en La posesión de la Momia.",
+      "cover": {
+        "filename": "la-posesion-de-la-momia-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-02/la-posesion-de-la-momia-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-posesion-de-la-momia-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-posesion-de-la-momia-thumbnail.jpg",
+        "alt": "",
+        "bytes": 79899
+      },
+      "inlineImages": [
+        {
+          "filename": "la-posesion-de-la-momia-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-posesion-de-la-momia-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-posesion-de-la-momia-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/la-posesion-de-la-momia-01-1024x576.jpg",
+          "bytes": 44718
+        },
+        {
+          "filename": "la-posesion-de-la-momia-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-posesion-de-la-momia-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-posesion-de-la-momia-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/la-posesion-de-la-momia-02-1024x576.jpg",
+          "bytes": 61712
+        },
+        {
+          "filename": "la-posesion-de-la-momia-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-posesion-de-la-momia-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-posesion-de-la-momia-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/la-posesion-de-la-momia-04-1024x576.jpg",
+          "bytes": 96920
+        },
+        {
+          "filename": "la-posesion-de-la-momia-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-posesion-de-la-momia-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-posesion-de-la-momia-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-02/la-posesion-de-la-momia-03-1024x576.jpg",
+          "bytes": 57943
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Horror oscuro\n\nUna familia latina estadounidense viaja por trabajo a Egipto, y su hija menor desaparece. Vuelve ocho años después pero… distinta. **Lee Cronin** (director de *Evil Dead Rise*) reinterpreta el mito del monstruo clásico en ***La posesión de la Momia***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La joven hija de un periodista desaparece en el desierto sin dejar rastro. Ocho años después, la familia devastada queda en shock cuando la niña regresa, y lo que debería ser un reencuentro feliz se convierte en una pesadilla viviente."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El director irlandés **Lee Cronin** se une a dos de los productores más grandes del terror actual (**James Wan** y **Jason Blum**) para continuar su camino al estrellato luego de los buenos resultados de *Evil Dead Rise.* ¿Está justificado que ya firme con su nombre antes del título de la película? Lo descubriremos a continuación.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-posesion-de-la-momia-01-1024x576.jpg)\n\nComo sucedió con su anterior película, si algo no tiene ***La posesión de la Momia*** es tibieza. No busca esconderse tras el velo del «Terror Sofisticado» para evitar ser tildada de horror. Cada uno de los planos busca incomodar y generar un sano malestar en la butaca.\n\nLas imágenes asquerosas, o aquellas salidas de las pesadillas se multiplican, explotando de la cabeza del director como sucede con nuestro **Demian Rugna**. La manufactura del horror en su máxima expresión, recordando esas películas de antaño que alquilábamos en el videoclub.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-posesion-de-la-momia-02-1024x576.jpg)\n\nLo más interesante se da en el primer acto, porque se construye la situación del secuestro y desaparición de un hijo, y cómo eso reconfigura la vida familiar. Asentando las bases, lo que ocurre luego puede tener una repercusión más potente en el conflicto.\n\nY de la nada, ocho años después, un avión cae en la mitad de un campo de Egipto, y dentro de un féretro reaparece la niña que había sido abducida. Y allí comienzan las lagunas argumentales: los padres -la española **Laia Costa** y el irlandes **Jack Reynor**– traen desde Egipto en avión a escondidas a una niña que claramente no se encuentra bien de salud. ¿La de los virus tipo COVID-19 no se la sabían?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-posesion-de-la-momia-04-1024x576.jpg)\n\nY a partir de eso, todo es un descalabre horrorífico que evade continuamente la construcción verosímil en post de ofrecer imágenes pesadillescas y momentos escalofriantes. Pero si nos detenemos dos minutos a pensar la película, sale volando como arena en una tormenta.\n\nA nivel imagen ***La posesión de la Momia*** continúa con una estética similar a Evil Dead Rise, con un estilo que parece ser un sincretismo entre el cine de terror yanqui de los ochenta, y el J-Horror de principios del milenio. Sin duda, varios de los planos se van a quedar pegados en tu cabeza una vez que salgas del cine.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-posesion-de-la-momia-03-1024x576.jpg)\n\nPero todo tiene una salvedad: como sucedía en los noventas, que los efectos prácticos no tenían suficiente presupuesto y terminaban siendo inferiores en calidad expulsándonos de la historia, algo similar sucede con los vfxs en ***La posesión de la Momia***. Algunos son tan enrevesados que terminan quedando falsos y rompiendo el pacto. Tampoco ayuda la construcción de algunos planos muy barrocos.\n\nNo obstante, ***La posesión de la Momia*** es un oasis en un desierto de correctitud. Una cinta mala leche que no teme mostrar el dolor de y hacia un niño, que se ríe de los ritos de pasaje, que apela a la incomodidad, y que todo lo hacer por el terror puro. Si esa es la búsqueda, ahí estaremos bancando."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Horror oscuro\n\nUna familia latina estadounidense viaja por trabajo a Egipto, y su hija menor desaparece. Vuelve ocho años después pero… distinta. **Lee Cronin** (director de *Evil Dead Rise*) reinterpreta el mito del monstruo clásico en ***La posesión de la Momia***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La joven hija de un periodista desaparece en el desierto sin dejar rastro. Ocho años después, la familia devastada queda en shock cuando la niña regresa, y lo que debería ser un reencuentro feliz se convierte en una pesadilla viviente."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El director irlandés **Lee Cronin** se une a dos de los productores más grandes del terror actual (**James Wan** y **Jason Blum**) para continuar su camino al estrellato luego de los buenos resultados de *Evil Dead Rise.* ¿Está justificado que ya firme con su nombre antes del título de la película? Lo descubriremos a continuación.\n\n![]({{INLINE_IMAGE:la-posesion-de-la-momia-01-1024x576.jpg}})\n\nComo sucedió con su anterior película, si algo no tiene ***La posesión de la Momia*** es tibieza. No busca esconderse tras el velo del «Terror Sofisticado» para evitar ser tildada de horror. Cada uno de los planos busca incomodar y generar un sano malestar en la butaca.\n\nLas imágenes asquerosas, o aquellas salidas de las pesadillas se multiplican, explotando de la cabeza del director como sucede con nuestro **Demian Rugna**. La manufactura del horror en su máxima expresión, recordando esas películas de antaño que alquilábamos en el videoclub.\n\n![]({{INLINE_IMAGE:la-posesion-de-la-momia-02-1024x576.jpg}})\n\nLo más interesante se da en el primer acto, porque se construye la situación del secuestro y desaparición de un hijo, y cómo eso reconfigura la vida familiar. Asentando las bases, lo que ocurre luego puede tener una repercusión más potente en el conflicto.\n\nY de la nada, ocho años después, un avión cae en la mitad de un campo de Egipto, y dentro de un féretro reaparece la niña que había sido abducida. Y allí comienzan las lagunas argumentales: los padres -la española **Laia Costa** y el irlandes **Jack Reynor**– traen desde Egipto en avión a escondidas a una niña que claramente no se encuentra bien de salud. ¿La de los virus tipo COVID-19 no se la sabían?\n\n![]({{INLINE_IMAGE:la-posesion-de-la-momia-04-1024x576.jpg}})\n\nY a partir de eso, todo es un descalabre horrorífico que evade continuamente la construcción verosímil en post de ofrecer imágenes pesadillescas y momentos escalofriantes. Pero si nos detenemos dos minutos a pensar la película, sale volando como arena en una tormenta.\n\nA nivel imagen ***La posesión de la Momia*** continúa con una estética similar a Evil Dead Rise, con un estilo que parece ser un sincretismo entre el cine de terror yanqui de los ochenta, y el J-Horror de principios del milenio. Sin duda, varios de los planos se van a quedar pegados en tu cabeza una vez que salgas del cine.\n\n![]({{INLINE_IMAGE:la-posesion-de-la-momia-03-1024x576.jpg}})\n\nPero todo tiene una salvedad: como sucedía en los noventas, que los efectos prácticos no tenían suficiente presupuesto y terminaban siendo inferiores en calidad expulsándonos de la historia, algo similar sucede con los vfxs en ***La posesión de la Momia***. Algunos son tan enrevesados que terminan quedando falsos y rompiendo el pacto. Tampoco ayuda la construcción de algunos planos muy barrocos.\n\nNo obstante, ***La posesión de la Momia*** es un oasis en un desierto de correctitud. Una cinta mala leche que no teme mostrar el dolor de y hacia un niño, que se ríe de los ritos de pasaje, que apela a la incomodidad, y que todo lo hacer por el terror puro. Si esa es la búsqueda, ahí estaremos bancando."
+        }
+      ]
+    }
+  ]
+}
