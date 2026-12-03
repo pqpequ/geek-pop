@@ -4,13 +4,16 @@ interface Props {
 	description?: string;
 	image?: string;
 	height?: string;
+	variant?: 'default' | 'article';
+	meta?: string;
 }
 
-const { image, title, description, height } = Astro.props;
+const { image, title, description, height, variant = 'default', meta } = Astro.props;
+const isArticle = variant === 'article';
 ---
 
 <section
-	class="hero-section"
+	class:list={['hero-section', { 'hero-article': isArticle }]}
 	style={{
 		backgroundImage: image
 			? `linear-gradient(180deg, rgba(0, 4, 63, 0.65) 0%, #212121 100%), url('${image}')`
@@ -20,7 +23,8 @@ const { image, title, description, height } = Astro.props;
 >
 	<div class="hero-inner">
 		<h1 class="hero-title">{title}</h1>
-		{description && <p class="hero-description">{description}</p>}
+		{isArticle && meta && <p class="hero-meta">{meta}</p>}
+		{!isArticle && description && <p class="hero-description">{description}</p>}
 	</div>
 </section>
 
@@ -56,6 +60,19 @@ const { image, title, description, height } = Astro.props;
 		letter-spacing: -0.5px;
 	}
 
+	.hero-article .hero-title {
+		color: #ffffff;
+	}
+
+	.hero-meta {
+		font-family: var(--font-raleway), sans-serif;
+		font-size: 18px;
+		font-weight: 500;
+		color: #a4acbc;
+		line-height: 1.8em;
+		margin: 0.75rem auto 0 auto;
+	}
+
 	.hero-description {
 		font-family: var(--font-lato), sans-serif;
 		font-size: 1.15rem;
@@ -83,6 +100,12 @@ const { image, title, description, height } = Astro.props;
 		}
 		.hero-title {
 			font-size: 28px;
+		}
+		.hero-article .hero-title {
+			font-size: 30px;
+		}
+		.hero-meta {
+			font-size: 15px;
 		}
 		.hero-description {
 			font-size: 1rem;

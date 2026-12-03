@@ -200,6 +200,28 @@ if (!article) {
 const coverUrl = article.cover ? strapi_image_url(article.cover) : undefined;
 const author = article.author;
 
+const metaParts: string[] = [];
+if (author?.name) {
+  metaParts.push(`por ${author.name}`);
+}
+const rawDate = article.publishedAt || article.createdAt;
+if (rawDate) {
+  const parsedDate = new Date(rawDate);
+  if (!Number.isNaN(parsedDate.getTime())) {
+    const formattedDate = new Intl.DateTimeFormat('es-AR', {
+      day: 'numeric',
+      month: 'long',
+      year: 'numeric',
+    }).format(parsedDate);
+    metaParts.push(formattedDate);
+  }
+}
+const primaryCategoryName = article.mainCategory?.name || article.categories?.[0]?.name;
+if (primaryCategoryName) {
+  metaParts.push(primaryCategoryName);
+}
+const articleMeta = metaParts.length > 0 ? metaParts.join(' | ') : undefined;
+
 export async function getStaticPaths() {
   let posts: any[] = [];
   try {
@@ -246,9 +268,9 @@ export async function getStaticPaths() {
 }
 ---
 
-<PostLayout title={article.title} description={article.description} coverUrl={coverUrl}>
+<PostLayout title={article.title} description={article.description} coverUrl={coverUrl} meta={articleMeta}>
   <div class="cine">
-    <article>
+    <article class="article-card">
       {article.blocks && article.blocks.length > 0 && (
         <div class="inner">
           {article.blocks.map((block: any) => (
@@ -263,13 +285,13 @@ export async function getStaticPaths() {
         </div>
       )}
       {article.categories && article.categories.length > 0 && (
-        <div class="inner">
+        <div class="inner categories-section">
           <Categories categories={article.categories} />
         </div>
       )}
     </article>
     {author && (
-      <article>
+      <article class="author-card">
         <Author name={author.name} avatar={author.avatar} synopsis={author.synopsis} />
       </article>
     )}
@@ -279,35 +301,66 @@ export async function getStaticPaths() {
 <style>
   .cine {
     display: flex;
-    justify-content: space-between;
     flex-direction: column;
     align-items: center;
-    padding-top: 60px;
-    padding-bottom: 60px;
-    background-color: #f7f9fa;
+    padding: 75px 35px 35px;
+    background-color: #ffffff;
   }
-  article {
+  .article-card {
     max-width: 1080px;
     width: 100%;
     box-sizing: border-box;
-    padding: 3rem;
-    margin-bottom: 40px;
+    padding: 100px;
     background: #ffffff;
-    border-radius: 8px;
-    box-shadow: 0px 4px 20px rgba(100, 146, 188, 0.1);
+    border-radius: 0;
+    box-shadow: 0px 2px 78px 0px rgba(100, 146, 188, 0.2);
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    align-items: stretch;
+  }
+  .article-card .inner {
+    width: 100%;
+    max-width: 100%;
+    margin-top: 0;
+  }
+  .article-card .categories-section {
+    border-top: 1px solid #ebf0fa;
+    margin-top: 30px;
+    padding-top: 25px;
+  }
+  .author-card {
+    max-width: 1080px;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 40px 100px;
+    margin-top: 30px;
+    background: #ffffff;
+    border-radius: 0;
+    box-shadow: 0px 2px 48px 0px rgba(100, 146, 188, 0.2);
+    display: flex;
+    flex-direction: column;
     align-items: center;
   }
-  article .inner {
-    width: 100%;
-    max-width: 75ch;
-    margin-top: 1.5rem;
+  @media (max-width: 980px) {
+    .cine {
+      padding: 35px 25px;
+    }
+    .article-card {
+      padding: 75px 50px;
+    }
+    .author-card {
+      padding: 40px 35px;
+    }
   }
   @media (max-width: 768px) {
-    article {
-      padding: 1.5rem;
+    .cine {
+      padding: 25px 15px;
+    }
+    .article-card {
+      padding: 50px 25px;
+    }
+    .author-card {
+      padding: 30px 25px;
     }
   }
 </style>

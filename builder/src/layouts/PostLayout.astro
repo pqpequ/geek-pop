@@ -4,17 +4,24 @@ import Header from "@components/Header.astro"
 import Hero from "@components/Hero.astro"
 import Footer from "@components/Footer.astro"
 
-const { title, description, coverUrl } = Astro.props;
+interface Props {
+	title: string;
+	description?: string;
+	coverUrl?: string;
+	meta?: string;
+}
+
+const { title, description, coverUrl, meta } = Astro.props;
 ---
 
 <html lang="es">
 	<head>
-		<BaseHead title={title} description={description} />
+		<BaseHead title={title} description={description || title} />
 		<style> body { min-height: 1000px; } </style>
 	</head>
 	<body>
 		<Header />
-		<Hero image={coverUrl} title={title} description={description} />
+		<Hero image={coverUrl} title={title} variant="article" meta={meta} />
 		<slot/>
 		<Footer/>
 	</body>

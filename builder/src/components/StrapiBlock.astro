@@ -1,6 +1,5 @@
 ---
 import { parse_markdown } from "@lib/strapi.ts"
-import { fetchById } from "@lib/block.ts"
 import StrapiImage from "@components/StrapiImage.astro"
 
 interface Props {
@@ -11,18 +10,189 @@ interface Props {
 	file?: object;
 }
 
-const { __component, id, body, title, file } = Astro.props
-const body_html = body ? parse_markdown(body) : undefined
+const { __component, body, title, file } = Astro.props;
+const body_html = body ? await parse_markdown(body) : undefined;
+const showQuoteCite = Boolean(title && title.trim() && title.trim() !== "Cultura Geek & Pop");
 ---
 <div class="strapi-block">
-{(() => {
-	if(__component == "shared.quote") return <dl><dt>{title}</dt><dd>{body}</dd></dl>
-	if(__component == "shared.rich-text") return <p set:html={body_html} />
-	if(__component == "shared.media") return <StrapiImage image={file} />
-})()}
+{__component === "shared.quote" && (
+	<blockquote class="article-quote">
+		{body_html && <Fragment set:html={body_html} />}
+		{showQuoteCite && <cite class="quote-cite">{title}</cite>}
+	</blockquote>
+)}
+{__component === "shared.rich-text" && body_html && (
+	<div class="rich-text" set:html={body_html} />
+)}
+{__component === "shared.media" && (
+	<div class="media-block">
+		<StrapiImage image={file} />
+	</div>
+)}
 </div>
 <style>
-	.strapi-block blockquote {
-		padding-left: 100px;
+	.strapi-block {
+		width: 100%;
+	}
+
+	.strapi-block .article-quote,
+	.strapi-block .rich-text :global(blockquote) {
+		border-left: 5px solid #DA1D54;
+		padding: 0 0 0 20px;
+		margin: 20px 0 30px 0;
+		font-family: var(--font-raleway), Helvetica, Arial, sans-serif;
+		font-size: 16px;
+		line-height: 1.8em;
+		color: #666666;
+		font-weight: 500;
+	}
+
+	.strapi-block .article-quote :global(p),
+	.strapi-block .rich-text :global(blockquote p) {
+		margin: 0;
+		padding: 0;
+		font-size: inherit;
+		line-height: inherit;
+		color: inherit;
+		font-weight: inherit;
+	}
+
+	.strapi-block .article-quote :global(p + p),
+	.strapi-block .rich-text :global(blockquote p + p) {
+		margin-top: 0.75em;
+	}
+
+	.strapi-block .article-quote :global(strong),
+	.strapi-block .article-quote :global(b) {
+		font-weight: 700;
+		color: #444444;
+	}
+
+	.strapi-block .article-quote :global(a) {
+		color: #DA1D54;
+		text-decoration: none;
+		transition: color 0.2s ease, opacity 0.2s ease;
+	}
+
+	.strapi-block .article-quote :global(a:hover) {
+		color: var(--accent-dark, #b81444);
+		text-decoration: underline;
+	}
+
+	.strapi-block .quote-cite {
+		display: block;
+		margin-top: 0.5em;
+		font-size: 14px;
+		font-style: italic;
+		font-weight: 600;
+		color: #888888;
+	}
+
+	.strapi-block .rich-text {
+		font-family: var(--font-raleway), Helvetica, Arial, sans-serif;
+		font-size: 16px;
+		line-height: 1.8em;
+		color: #666666;
+		font-weight: 500;
+	}
+
+	.strapi-block .rich-text :global(p) {
+		font-family: var(--font-raleway), Helvetica, Arial, sans-serif;
+		font-size: 16px;
+		line-height: 1.8em;
+		color: #666666;
+		font-weight: 500;
+		margin: 0 0 1em 0;
+		padding: 0;
+	}
+
+	.strapi-block .rich-text :global(h2) {
+		font-family: var(--font-raleway), sans-serif;
+		font-size: 26px;
+		font-weight: 600;
+		color: #333333;
+		line-height: 1.3;
+		margin: 1.25rem 0 0.75rem 0;
+	}
+
+	.strapi-block:first-child .rich-text > :global(h2:first-child),
+	.strapi-block:first-child .rich-text > :global(h3:first-child),
+	.strapi-block:first-child .rich-text > :global(h4:first-child) {
+		margin-top: 0;
+	}
+
+	.strapi-block .rich-text :global(h3) {
+		font-family: var(--font-raleway), sans-serif;
+		font-size: 22px;
+		font-weight: 600;
+		color: #333333;
+		line-height: 1.3;
+		margin: 1.25rem 0 0.6rem 0;
+	}
+
+	.strapi-block .rich-text :global(h4) {
+		font-family: var(--font-raleway), sans-serif;
+		font-size: 18px;
+		font-weight: 600;
+		color: #333333;
+		line-height: 1.35;
+		margin: 1rem 0 0.5rem 0;
+	}
+
+	.strapi-block .rich-text :global(strong),
+	.strapi-block .rich-text :global(b) {
+		font-weight: 700;
+		color: #444444;
+	}
+
+	.strapi-block .rich-text :global(a) {
+		color: #DA1D54;
+		text-decoration: none;
+		transition: color 0.2s ease, opacity 0.2s ease;
+	}
+
+	.strapi-block .rich-text :global(a:hover) {
+		color: var(--accent-dark, #b81444);
+		text-decoration: underline;
+	}
+
+	.strapi-block .rich-text :global(img),
+	.strapi-block .media-block :global(img) {
+		display: block;
+		width: 100%;
+		max-width: 100%;
+		height: auto;
+		margin: 1.5rem 0;
+		border-radius: 0;
+	}
+
+	.strapi-block .rich-text :global(p:has(> img)) {
+		margin: 1.5rem 0;
+	}
+
+	.strapi-block .rich-text :global(p:has(> img) > img) {
+		margin: 0;
+	}
+
+	.strapi-block .rich-text :global(ul),
+	.strapi-block .rich-text :global(ol) {
+		font-family: var(--font-raleway), Helvetica, Arial, sans-serif;
+		font-size: 16px;
+		line-height: 1.8em;
+		color: #666666;
+		font-weight: 500;
+		margin: 0 0 1.25em 1.5em;
+		padding: 0;
+	}
+
+	.strapi-block .rich-text :global(li) {
+		margin-bottom: 0.4em;
+	}
+
+	.strapi-block .rich-text :global(iframe) {
+		max-width: 100%;
+		border-radius: 4px;
+		margin: 1.5rem 0;
+		display: block;
 	}
 </style>

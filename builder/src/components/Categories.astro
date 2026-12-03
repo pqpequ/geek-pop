@@ -1,42 +1,61 @@
 ---
+interface Category {
+	name: string;
+	slug: string;
+}
 
-const { categories } = Astro.props
+interface Props {
+	categories?: Category[];
+}
 
+const { categories } = Astro.props;
 ---
-<h5>Etiquetas</h5>
-<nav>
-	{ categories && categories.map((category: any) => (
-		<li><a href={`/category/${category.slug}`}>{category.name}</a></li>
-	))}
-</nav>
+<div class="article-tags">
+	<h5 class="tags-heading">Etiquetas</h5>
+	<nav aria-label="Etiquetas del artículo">
+		<ul class="tag-list">
+			{categories && categories.map((category) => (
+				<li><a href={`/category/${category.slug}`}>{category.name}</a></li>
+			))}
+		</ul>
+	</nav>
+</div>
 <style>
-	h5 {
-		/* color: rgb(var(--gray)); */
+	.tags-heading {
+		font-family: var(--font-raleway), sans-serif;
+		font-weight: 700;
+		font-size: 17px;
 		color: #6C757D;
 		text-align: left;
-		font-size: 1rem;
-		font-weight: 900;
+		margin: 0 0 12px 0;
+		line-height: 1.4;
 	}
-	nav {
+	.tag-list {
 		display: flex;
-		flex-direction: row;
-		justify-content: flex-start;
-	}
-	nav li {
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		padding: 0;
+		margin: 0;
 		list-style: none;
-		padding: 0 0.5rem 0 0;
 	}
-	nav li a {
+	.tag-list li {
+		margin: 0;
+		padding: 0;
+	}
+	.tag-list a {
+		font-family: var(--font-raleway), sans-serif;
+		font-weight: 600;
+		font-size: 14px;
+		color: #6C757D;
 		background-color: #f1f1f1;
-		padding: 5px 10px;
+		padding: 5px 12px;
 		border-radius: 25px;
-		color: rgb(var(--gray));
-		transition: color 300ms ease 0ms;
 		text-decoration: none;
-		font-size: 0.9rem;
-		font-weight: 900;
+		display: inline-block;
+		line-height: 1.4;
+		transition: color 300ms ease, background-color 300ms ease;
 	}
-	nav li a:hover {
-		color: var(--accent);
+	.tag-list a:hover {
+		color: #DA1D54;
 	}
 </style>
