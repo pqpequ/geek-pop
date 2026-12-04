@@ -1,4 +1,5 @@
 import { STRAPI_DOMAIN } from '../consts';
+import { fetchAllStrapiPages } from './strapi';
 
 export interface StrapiCategory {
 	id: number;
@@ -53,15 +54,10 @@ export function sortArticlesByDateDesc<
 export async function fetchAllArticles(): Promise<StrapiArticle[]> {
 	const baseUrl = `${STRAPI_DOMAIN}/api/articles`;
 	const sortedUrl = `${baseUrl}?sort[0]=date:desc&sort[1]=publishedAt:desc`;
-	let res = await fetch(sortedUrl);
-	if (res.status === 400) {
-		res = await fetch(baseUrl);
-	}
-	if (!res.ok) {
-		throw new Error(`Failed to fetch articles from Strapi: ${res.status} ${res.statusText}`);
-	}
-	const json = await res.json();
-	return sortArticlesByDateDesc(json.data || []);
+	const articles = await fetchAllStrapiPages<StrapiArticle>(sortedUrl, {
+		fallbackUrl: baseUrl,
+	});
+	return sortArticlesByDateDesc(articles);
 }
 
 export const fetchAll = fetchAllArticles;
@@ -69,19 +65,15 @@ export const fetchAll = fetchAllArticles;
 export async function fetchAllPopulated(): Promise<StrapiArticle[]> {
 	const baseUrl = `${STRAPI_DOMAIN}/api/articles?populate[cover]=true&populate[author][populate][avatar]=true&populate[categories]=true&populate[mainCategory]=true`;
 	const sortedUrl = `${baseUrl}&sort[0]=date:desc&sort[1]=publishedAt:desc`;
-	let res = await fetch(sortedUrl);
-	if (res.status === 400) {
-		res = await fetch(baseUrl);
-	}
-	if (!res.ok) {
-		throw new Error(`Failed to fetch populated articles from Strapi: ${res.status} ${res.statusText}`);
-	}
-	const json = await res.json();
-	return sortArticlesByDateDesc(json.data || []);
+	const articles = await fetchAllStrapiPages<StrapiArticle>(sortedUrl, {
+		fallbackUrl: baseUrl,
+	});
+	return sortArticlesByDateDesc(articles);
 }
 
 export async function fetchOne(slug: string): Promise<StrapiArticle | undefined> {
-	const url = `${STRAPI_DOMAIN}/api/articles?filters[slug]=${slug}&populate[cover]=true&populate[author][populate][avatar]=true&populate[categories]=true&populate[mainCategory]=true&populate[blocks][populate]=*`;
+	const encodedSlug = encodeURIComponent(slug);
+	const url = `${STRAPI_DOMAIN}/api/articles?filters[slug][$eq]=${encodedSlug}&populate[cover]=true&populate[author][populate][avatar]=true&populate[categories]=true&populate[mainCategory]=true&populate[blocks][populate]=*`;
 	const res = await fetch(url);
 	if (!res.ok) {
 		throw new Error(`Failed to fetch article '${slug}' from Strapi: ${res.status} ${res.statusText}`);

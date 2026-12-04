@@ -10,14 +10,37 @@ import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 import { fetchAllPopulated } from '@lib/article';
 
 export const prerender = true;
-import { fetchAll as fetchAllCategories } from '@lib/categories';
+import { fetchAll as fetchAllCategories, filterEditorialCategories } from '@lib/categories';
 import { strapi_image_url } from '@lib/strapi';
 import { getArticleUrl } from '@lib/urls';
 
 // Strictly fetch real data from Strapi. No mock fallbacks allowed.
 // If Strapi is down, this will throw an error to prevent false positives.
 const articles = await fetchAllPopulated();
-const categories = await fetchAllCategories();
+const allCategories = await fetchAllCategories();
+
+// Compute article counts for main editorial categories shown in the sidebar
+const categoryCounts = new Map<string, number>();
+for (const article of articles) {
+	const slugs = new Set<string>();
+	if (article.mainCategory?.slug) slugs.add(article.mainCategory.slug);
+	for (const cat of article.categories || []) {
+		if (cat.slug) slugs.add(cat.slug);
+	}
+	for (const slug of slugs) {
+		categoryCounts.set(slug, (categoryCounts.get(slug) || 0) + 1);
+	}
+}
+
+const sidebarCategories = filterEditorialCategories(allCategories).map((cat) => ({
+	...cat,
+	count: categoryCounts.get(cat.slug) || 0,
+}));
+
+// Cap homepage feed cleanly to latest 12 articles (with link to /all-posts for full archive)
+const HOMEPAGE_FEED_LIMIT = 12;
+const homepagePosts = articles.slice(0, HOMEPAGE_FEED_LIMIT);
+const hasMorePosts = articles.length > HOMEPAGE_FEED_LIMIT;
 
 // Map articles to featured slides (top 3 articles with cover images or recent)
 const slides: SlideItem[] = articles.slice(0, 3).map((article) => {
@@ -53,12 +76,19 @@ const slides: SlideItem[] = articles.slice(0, 3).map((article) => {
 				<div class="content-row">
 					<!-- Main Column (3/4) -->
 					<div class="main-column">
-						<BlogGrid posts={articles} />
+						<BlogGrid posts={homepagePosts} />
+						{hasMorePosts && (
+							<div class="all-posts-cta">
+								<a href="/all-posts" class="btn-all-posts">
+									Ver todas las publicaciones <span aria-hidden="true">&raquo;</span>
+								</a>
+							</div>
+						)}
 					</div>
 
 					<!-- Sidebar Column (1/4) -->
 					<div class="sidebar-column">
-						<Sidebar categories={categories} />
+						<Sidebar categories={sidebarCategories} />
 					</div>
 				</div>
 			</section>
@@ -100,6 +130,30 @@ const slides: SlideItem[] = articles.slice(0, 3).map((article) => {
 	}
 	.main-column {
 		min-width: 0;
+	}
+	.all-posts-cta {
+		margin-top: 2.5rem;
+		text-align: center;
+	}
+	.btn-all-posts {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.5rem;
+		background-color: var(--accent);
+		color: #ffffff;
+		font-family: var(--font-raleway), sans-serif;
+		font-size: 0.95rem;
+		font-weight: 700;
+		text-decoration: none;
+		padding: 0.75rem 2rem;
+		border-radius: 25px;
+		transition: background-color 0.2s ease, transform 0.2s ease;
+		box-shadow: 0 4px 14px rgba(218, 29, 84, 0.25);
+	}
+	.btn-all-posts:hover {
+		background-color: var(--accent-dark);
+		color: #ffffff;
+		transform: translateY(-2px);
 	}
 	.sidebar-column {
 		min-width: 0;

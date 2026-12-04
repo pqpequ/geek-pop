@@ -1,6 +1,7 @@
 ---
 import { Icon } from 'astro-icon/components';
 import type { StrapiCategory } from '@lib/article';
+import { filterEditorialCategories } from '@lib/categories';
 
 interface CategoryWithCount extends StrapiCategory {
 	count?: number;
@@ -11,6 +12,8 @@ interface Props {
 }
 
 const { categories = [] } = Astro.props;
+const displayCategories =
+	categories.length > 25 ? filterEditorialCategories(categories) : categories;
 ---
 
 <aside class="sidebar-wrapper">
@@ -72,13 +75,13 @@ const { categories = [] } = Astro.props;
 	</section>
 
 	<!-- 3. Categorias Widget -->
-	{categories.length > 0 && (
+	{displayCategories.length > 0 && (
 		<section class="sidebar-widget categories-widget">
 			<h3 class="widget-title">Categorias</h3>
 			<div class="divider-line"></div>
 
 			<ul class="categories-list">
-				{categories.map((cat) => (
+				{displayCategories.map((cat) => (
 					<li class="category-item">
 						<a href={`/category/${cat.slug}`} class="cat-link">
 							<span class="cat-name">{cat.name}</span>

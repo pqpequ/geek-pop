@@ -9,7 +9,7 @@ export const prerender = true;
 export async function GET(context) {
 	let items = [];
 	try {
-		const strapiArticles = sortArticlesByDateDesc(await fetchAllPopulated());
+		const strapiArticles = sortArticlesByDateDesc(await fetchAllPopulated()).slice(0, 50);
 		items = strapiArticles.map((article) => ({
 			title: article.title,
 			description: article.description,

@@ -2,10 +2,11 @@
 import { Image } from 'astro:assets';
 import LogoImage from '@assets/cultura-gyp-wh.png';
 import { Icon } from 'astro-icon/components';
-import { fetchAll as fetchAllCategories } from '@lib/categories';
+import { fetchAll as fetchAllCategories, filterEditorialCategories } from '@lib/categories';
 
-// Strictly fetch categories from Strapi (no mock fallbacks)
-const categories = await fetchAllCategories();
+// Strictly fetch categories from Strapi (no mock fallbacks) and display editorial categories
+const allCategories = await fetchAllCategories();
+const categories = filterEditorialCategories(allCategories);
 const today = new Date();
 ---
 

@@ -30,8 +30,11 @@ export async function getStaticPaths() {
 	}
 
 	return Array.from(categoryMap.values()).map((category) => {
-		const categoryPosts = articles.filter((post) =>
-			post.categories?.some((cat) => cat.slug === category.slug || cat.id === category.id)
+		const categoryPosts = articles.filter(
+			(post) =>
+				post.mainCategory?.slug === category.slug ||
+				post.mainCategory?.id === category.id ||
+				post.categories?.some((cat) => cat.slug === category.slug || cat.id === category.id)
 		);
 		return {
 			params: { slug: category.slug },
