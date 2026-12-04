@@ -4,9 +4,9 @@ Executive status dashboard tracking the transition from WordPress (Divi) to Stra
 
 | Metric | Development Tasks | Content Backlog Items | Total |
 | :--- | :--- | :--- | :--- |
-| **TODO** | 6 | 7 | 13 |
+| **TODO** | 5 | 7 | 12 |
 | **IN-PROGRESS** | 0 | 0 | 0 |
-| **DONE** | 25 | 14 | 39 |
+| **DONE** | 26 | 14 | 40 |
 | **BLOCKED** | 0 | 0 | 0 |
 | **CANCELED** | 0 | 0 | 0 |
 
@@ -16,7 +16,7 @@ Executive status dashboard tracking the transition from WordPress (Divi) to Stra
 
 > **Note**: Bulk content migration trackers are maintained strictly independently from the engineering [Development Board](./development-board.md) so feature/infrastructure work and article-by-article content ingestion never mix.
 
-- **[Cine Content Migration Tracker (`cine/[slug]`)](./content-migration-cine.md)**: Complete batch-by-batch ledger for all **329** `cine/[slug]` WordPress articles (**30 `DONE` / 9.1%** — Batches 0–1 `VERIFIED`, Batch 2 `PENDING_BUILD_CHECK`; **299 `TODO`** staged across Batches 3–32). Re-rendered deterministically from [`cms/data/cine-inventory.json`](../cms/data/cine-inventory.json).
+- **[Cine Content Migration Tracker (`cine/[slug]`)](./content-migration-cine.md)**: Complete batch-by-batch ledger for all **329** `cine/[slug]` WordPress articles (**50 `DONE` / 15.2%** — Batches 0–3 `VERIFIED`, Batch 4 `PENDING_BUILD_CHECK`; **279 `TODO`** staged across Batches 5–32). Re-rendered deterministically from [`cms/data/cine-inventory.json`](../cms/data/cine-inventory.json).
 
 ---
 

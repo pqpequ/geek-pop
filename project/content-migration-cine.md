@@ -11,10 +11,10 @@
 | Metric | Value | Notes |
 | :--- | :--- | :--- |
 | **Total `cine/[slug]` Articles** | **329** | Out of 557 total published WP posts (0 nested `/cine/*/*` URLs) |
-| **Migrated (`DONE`)** | **30** (9.1%) | Batch 0 (Initial), Batch 1, Batch 2 (2 verified, 1 pending build check) |
-| **Unmigrated (`TODO`)** | **299** (90.9%) | Remaining across 30 batches (Batch 3 – Batch 32) |
-| **Total Planned Batches** | **32** (30 remaining) | `Batch 1` – `Batch 32` (plus `Batch 0 (Initial)`) |
-| **Unique WP Tags** | **1,891** unmigrated / **2,004** total | Distinct WordPress tags referenced across unmigrated / all `cine/[slug]` articles |
+| **Migrated (`DONE`)** | **50** (15.2%) | Batch 0 (Initial), Batch 1, Batch 2, Batch 3, Batch 4 (4 verified, 1 pending build check) |
+| **Unmigrated (`TODO`)** | **279** (84.8%) | Remaining across 28 batches (Batch 5 – Batch 32) |
+| **Total Planned Batches** | **32** (28 remaining) | `Batch 1` – `Batch 32` (plus `Batch 0 (Initial)`) |
+| **Unique WP Tags** | **1,796** unmigrated / **2,004** total | Distinct WordPress tags referenced across unmigrated / all `cine/[slug]` articles |
 | **Missing Featured Media** | **0** | Every unmigrated `cine/[slug]` article has a WordPress featured image |
 | **Out-of-Scope `Cine`-Tagged Posts** | **47** | Posts with WP category `Cine` under non-`/cine/` URLs (e.g. `/cultura-pop/`); excluded from this ledger |
 
@@ -22,8 +22,8 @@
 
 | Year | Total | Migrated (`DONE`) | Unmigrated (`TODO`) | Progress |
 | :--- | ---: | ---: | ---: | ---: |
-| 2026 | 43 | 30 | 13 | 69.8% |
-| 2025 | 58 | 0 | 58 | 0.0% |
+| 2026 | 43 | 43 | 0 | 100.0% |
+| 2025 | 58 | 7 | 51 | 12.1% |
 | 2024 | 60 | 0 | 60 | 0.0% |
 | 2023 | 43 | 0 | 43 | 0.0% |
 | 2022 | 18 | 0 | 18 | 0.0% |
@@ -31,7 +31,7 @@
 | 2020 | 38 | 0 | 38 | 0.0% |
 | 2019 | 31 | 0 | 31 | 0.0% |
 | 2018 | 3 | 0 | 3 | 0.0% |
-| **Total** | **329** | **30** | **299** | **9.1%** |
+| **Total** | **329** | **50** | **279** | **15.2%** |
 
 ### Category Breakdown
 
@@ -39,8 +39,8 @@
 
 | WP Category | WP ID | Slug | Total Articles | Migrated (`DONE`) | Unmigrated (`TODO`) |
 | :--- | ---: | :--- | ---: | ---: | ---: |
-| Cine | 48 | `cine` | 329 | 30 | 299 |
-| Reseñas | 50 | `resenas` | 320 | 30 | 290 |
+| Cine | 48 | `cine` | 329 | 50 | 279 |
+| Reseñas | 50 | `resenas` | 320 | 50 | 270 |
 | Análisis | 51 | `analisis` | 39 | 0 | 39 |
 | Entrevistas | 325 | `entrevistas` | 9 | 0 | 9 |
 | Animación | 52 | `animacion` | 4 | 0 | 4 |
@@ -53,9 +53,9 @@
 | :--- | ---: | :--- | :--- | :--- |
 | [Batch 0 (Initial)](#batch-0-initial) | 10 | 2026-08-14 → 2026-10-07 | `DONE` | `VERIFIED` |
 | [Batch 1](#batch-1) | 10 | 2026-05-30 → 2026-08-08 | `DONE` | `VERIFIED` |
-| [Batch 2](#batch-2) | 10 | 2026-04-16 → 2026-05-29 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 3](#batch-3) | 10 | 2026-02-05 → 2026-04-10 | `TODO` | `PENDING` |
-| [Batch 4](#batch-4) | 10 | 2025-10-13 → 2026-01-23 | `TODO` | `PENDING` |
+| [Batch 2](#batch-2) | 10 | 2026-04-16 → 2026-05-29 | `DONE` | `VERIFIED` |
+| [Batch 3](#batch-3) | 10 | 2026-02-05 → 2026-04-10 | `DONE` | `VERIFIED` |
+| [Batch 4](#batch-4) | 10 | 2025-10-13 → 2026-01-23 | `DONE` | `PENDING_BUILD_CHECK` |
 | [Batch 5](#batch-5) | 10 | 2025-09-12 → 2025-10-09 | `TODO` | `PENDING` |
 | [Batch 6](#batch-6) | 10 | 2025-07-04 → 2025-09-05 | `TODO` | `PENDING` |
 | [Batch 7](#batch-7) | 10 | 2025-05-02 → 2025-06-20 | `TODO` | `PENDING` |
@@ -127,7 +127,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 2
 
-- **Articles**: 10 | **Date Range**: 2026-04-16 → 2026-05-29 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2026-04-16 → 2026-05-29 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -144,37 +144,37 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 3
 
-- **Articles**: 10 | **Date Range**: 2026-02-05 → 2026-04-10 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2026-02-05 → 2026-04-10 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 31 | 15119 | 2026-04-10 | Torrente Presidente: El documental | `torrente-presidente-santiago-segura-espana` | Cine, Reseñas | comedia, Santiago Segura, Torrente, Torrente Presidente | `TODO` |
-| 32 | 15114 | 2026-04-09 | Beezel: La devoradora de almas – Nadie se salva | `beezel-la-devoradora-de-almas-terror-brujas` | Cine, Reseñas | Beezel, Beezel: La devoradora de almas, terror | `TODO` |
-| 33 | 15109 | 2026-04-03 | Jugada Maestra: asesinar parece fácil | `jugada-maestra-glen-powell-margaret-qualley` | Cine, Reseñas | Glen Powell, How to make a killing, Jugada Maestra, Margaret Qualley | `TODO` |
-| 34 | 15082 | 2026-03-26 | Te van a matar: los Salieris de Quentin | `te-van-a-matar-cine-accion-andy-muschietti` | Cine, Reseñas | Andy Muschietti, Barbara Muschietti, Heather Graham, Kirill Sokolov, Myha’La, Paterson Joseph, Patricia Arquette, Te van a matar, Tom Felton, Zazie Beetz | `TODO` |
-| 35 | 15072 | 2026-03-21 | Boda Sangrienta 2: Adorando a Belcebú | `boda-sangrienta-2-cine-sangre-demonios` | Cine, Reseñas | Boda Sangrienta 2, comedia, Elijah Wood, gore, Kathryn Newton, Matt Bettinelli-Olpin, Ready or not, Ready or not here I come, Samara Weaving, terror, Tyler Gillett | `TODO` |
-| 36 | 15069 | 2026-03-20 | Proyecto Fin del Mundo: Buscando un símbolo de paz | `proyecto-fin-del-mundo-cine-ryan-gosgling` | Cine, Reseñas | Andy Weir, Christopher Miller, ciencia ficción, Drew Goddard, Phil Lord, Project Hail Mary, Proyecto Fin del Mundo, Ryan Gosling | `TODO` |
-| 37 | 15062 | 2026-03-13 | El testimonio de Ann Lee: bailar, siempre bailar | `el-testimonio-de-ann-lee-amanda-seyfried` | Cine, Reseñas | Amanda Seyfried, El testimonio de Ann Lee, Mona Fastvold, The Testament of Ann Lee | `TODO` |
-| 38 | 15058 | 2026-03-09 | Operación Sombra: espionaje made in Oriente | `operacion-sombra-espionaje-made-in-china` | Cine, Reseñas | Jackie Chan, operación sombra, The Shadow’s Edge | `TODO` |
-| 39 | 15036 | 2026-03-06 | Hoppers: Operación Castor – El fin de la inocencia | `hoppers-operacion-castor-pixar-animacion` | Cine, Reseñas | animación, Hoppers, Hoppers: Operación Castor, pixar | `TODO` |
-| 40 | 15008 | 2026-02-05 | El día del fin del mundo: Migración – Rito de pasaje | `el-dia-del-fin-del-mundo-migracion-pelicula` | Cine, Reseñas | El día del fin del mundo, El día del fin del mundo: Migración, Gerard Butler, Morena Baccarin, Ric Roman Waugh | `TODO` |
+| 31 | 15119 | 2026-04-10 | Torrente Presidente: El documental | `torrente-presidente-santiago-segura-espana` | Cine, Reseñas | comedia, Santiago Segura, Torrente, Torrente Presidente | `DONE` |
+| 32 | 15114 | 2026-04-09 | Beezel: La devoradora de almas – Nadie se salva | `beezel-la-devoradora-de-almas-terror-brujas` | Cine, Reseñas | Beezel, Beezel: La devoradora de almas, terror | `DONE` |
+| 33 | 15109 | 2026-04-03 | Jugada Maestra: asesinar parece fácil | `jugada-maestra-glen-powell-margaret-qualley` | Cine, Reseñas | Glen Powell, How to make a killing, Jugada Maestra, Margaret Qualley | `DONE` |
+| 34 | 15082 | 2026-03-26 | Te van a matar: los Salieris de Quentin | `te-van-a-matar-cine-accion-andy-muschietti` | Cine, Reseñas | Andy Muschietti, Barbara Muschietti, Heather Graham, Kirill Sokolov, Myha’La, Paterson Joseph, Patricia Arquette, Te van a matar, Tom Felton, Zazie Beetz | `DONE` |
+| 35 | 15072 | 2026-03-21 | Boda Sangrienta 2: Adorando a Belcebú | `boda-sangrienta-2-cine-sangre-demonios` | Cine, Reseñas | Boda Sangrienta 2, comedia, Elijah Wood, gore, Kathryn Newton, Matt Bettinelli-Olpin, Ready or not, Ready or not here I come, Samara Weaving, terror, Tyler Gillett | `DONE` |
+| 36 | 15069 | 2026-03-20 | Proyecto Fin del Mundo: Buscando un símbolo de paz | `proyecto-fin-del-mundo-cine-ryan-gosgling` | Cine, Reseñas | Andy Weir, Christopher Miller, ciencia ficción, Drew Goddard, Phil Lord, Project Hail Mary, Proyecto Fin del Mundo, Ryan Gosling | `DONE` |
+| 37 | 15062 | 2026-03-13 | El testimonio de Ann Lee: bailar, siempre bailar | `el-testimonio-de-ann-lee-amanda-seyfried` | Cine, Reseñas | Amanda Seyfried, El testimonio de Ann Lee, Mona Fastvold, The Testament of Ann Lee | `DONE` |
+| 38 | 15058 | 2026-03-09 | Operación Sombra: espionaje made in Oriente | `operacion-sombra-espionaje-made-in-china` | Cine, Reseñas | Jackie Chan, operación sombra, The Shadow’s Edge | `DONE` |
+| 39 | 15036 | 2026-03-06 | Hoppers: Operación Castor – El fin de la inocencia | `hoppers-operacion-castor-pixar-animacion` | Cine, Reseñas | animación, Hoppers, Hoppers: Operación Castor, pixar | `DONE` |
+| 40 | 15008 | 2026-02-05 | El día del fin del mundo: Migración – Rito de pasaje | `el-dia-del-fin-del-mundo-migracion-pelicula` | Cine, Reseñas | El día del fin del mundo, El día del fin del mundo: Migración, Gerard Butler, Morena Baccarin, Ric Roman Waugh | `DONE` |
 
 ### Batch 4
 
-- **Articles**: 10 | **Date Range**: 2025-10-13 → 2026-01-23 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2025-10-13 → 2026-01-23 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 41 | 14992 | 2026-01-23 | Sin Piedad: Justicia digital en formato beta | `sin-piedad-mercy-ia-chris-pratt-ferguson` | Cine, Reseñas | Chris Pratt, Mercy, Rebecca Ferguson, Sin piedad, Timur Bekmambetov | `TODO` |
-| 42 | 14983 | 2026-01-15 | Exterminio: El templo de huesos – El diablo está en los detalles | `exterminio-el-templo-de-huesos-cine-zombies` | Cine, Reseñas | 28 years later, Alex Garland, Alfie Williams, danny boyle, Exterminio, Exterminio: El templo de huesos, Jack O’Connell, Nia DaCosta, Ralph Fiennes, zombies | `TODO` |
-| 43 | 14976 | 2026-01-15 | Marty Supremo: el sufrimiento de los malos | `marty-supremo-sufrimiento-de-los-malos-cine` | Cine, Reseñas | Fran Drescher, Gwyneth Paltrow, Josh Safdie, Marty Supreme, Marty Supremo, Odessa A’zion, Timothée Chalamet | `TODO` |
-| 44 | 14963 | 2025-12-18 | Avatar: Fuego y Cenizas – Montaña Rusa 3D | `avatar-fuego-y-cenizas-james-cameron-cine` | Cine, Reseñas | Avatar, Avatar 3, Avatar Fuego y Cenizas, James Cameron | `TODO` |
-| 45 | 14924 | 2025-11-15 | Dos Monjas: Exorcismos Prohibidos – It´s a Man´s World | `dos-monjas-exorcismos-prohibidos-dark-nuns` | Cine, Reseñas | corea, Dark Nuns, Dos Monjas, Exorcismos Prohibidos, horror, Jeon Yeo-been, Kwon Hyeok-jae, reseña, Song Hye-kyo, terror, terror religioso | `TODO` |
-| 46 | 14920 | 2025-11-13 | Nada es lo que parece 3: es exactamente lo que parece | `nada-es-lo-que-parece-3-resena-pelicula` | Cine, Reseñas | Ariana Greenblatt, Dave Franco, Dominic Sessa, Isla Fisher, Jesse Eisenberg, Justice Smith, Lizzy Caplan, Mark Ruffalo, Morgan Freeman, Nada es lo que parece 3, Now you see me, Now you see me now you dont, reseña, Rosamund Pike, woody harrelson | `TODO` |
-| 47 | 14905 | 2025-11-07 | Depredador: Tierras Salvajes – Plegaria para un niño dormido | `depredador-tierras-salvajes-ciencia-ficcion` | Cine, Reseñas | Dan Trachtenberg, Depredador, Depredador: Tierras Salvajes, Dimitrius Schuster-Koloamatangi, Elle Fanning, Predator, Predator: Badlands, reseña | `TODO` |
-| 48 | 14897 | 2025-10-23 | Good Boy: Yo soy tu amigo fiel | `good-boy-yo-soy-tu-amigo-fiel-sobrenatural` | Cine, Reseñas | Ben Leonberg, Good Boy, Indy, Perros, reseña, terror, terror sobrenatural | `TODO` |
-| 49 | 14886 | 2025-10-16 | Masacre en el delta: machete en las islas | `masacre-en-el-delta-machete-en-islas-terror` | Cine, Reseñas | Ariel Gangemi, cine de terror argentino, Facundo Nuble, Jimena Grandinetti, Juan Ignacio Pagliere, Lara Crespo, Masacre en el delta, reseña, terror, terror argentino, Walas Cidade | `TODO` |
-| 50 | 14877 | 2025-10-13 | La hermanastra fea: fábula sobre la hegemonía | `la-hermanastra-fea-fabula-sobre-la-hegemonia` | Cine, Reseñas | Ane Dahl Torp, Body Horror, Emilie Blichfeldt, Flo Fagerli, horror, La hermanastra fea, Lea Myren, terror, The ugly stepsister, Thea Sofie Loch Naess | `TODO` |
+| 41 | 14992 | 2026-01-23 | Sin Piedad: Justicia digital en formato beta | `sin-piedad-mercy-ia-chris-pratt-ferguson` | Cine, Reseñas | Chris Pratt, Mercy, Rebecca Ferguson, Sin piedad, Timur Bekmambetov | `DONE` |
+| 42 | 14983 | 2026-01-15 | Exterminio: El templo de huesos – El diablo está en los detalles | `exterminio-el-templo-de-huesos-cine-zombies` | Cine, Reseñas | 28 years later, Alex Garland, Alfie Williams, danny boyle, Exterminio, Exterminio: El templo de huesos, Jack O’Connell, Nia DaCosta, Ralph Fiennes, zombies | `DONE` |
+| 43 | 14976 | 2026-01-15 | Marty Supremo: el sufrimiento de los malos | `marty-supremo-sufrimiento-de-los-malos-cine` | Cine, Reseñas | Fran Drescher, Gwyneth Paltrow, Josh Safdie, Marty Supreme, Marty Supremo, Odessa A’zion, Timothée Chalamet | `DONE` |
+| 44 | 14963 | 2025-12-18 | Avatar: Fuego y Cenizas – Montaña Rusa 3D | `avatar-fuego-y-cenizas-james-cameron-cine` | Cine, Reseñas | Avatar, Avatar 3, Avatar Fuego y Cenizas, James Cameron | `DONE` |
+| 45 | 14924 | 2025-11-15 | Dos Monjas: Exorcismos Prohibidos – It´s a Man´s World | `dos-monjas-exorcismos-prohibidos-dark-nuns` | Cine, Reseñas | corea, Dark Nuns, Dos Monjas, Exorcismos Prohibidos, horror, Jeon Yeo-been, Kwon Hyeok-jae, reseña, Song Hye-kyo, terror, terror religioso | `DONE` |
+| 46 | 14920 | 2025-11-13 | Nada es lo que parece 3: es exactamente lo que parece | `nada-es-lo-que-parece-3-resena-pelicula` | Cine, Reseñas | Ariana Greenblatt, Dave Franco, Dominic Sessa, Isla Fisher, Jesse Eisenberg, Justice Smith, Lizzy Caplan, Mark Ruffalo, Morgan Freeman, Nada es lo que parece 3, Now you see me, Now you see me now you dont, reseña, Rosamund Pike, woody harrelson | `DONE` |
+| 47 | 14905 | 2025-11-07 | Depredador: Tierras Salvajes – Plegaria para un niño dormido | `depredador-tierras-salvajes-ciencia-ficcion` | Cine, Reseñas | Dan Trachtenberg, Depredador, Depredador: Tierras Salvajes, Dimitrius Schuster-Koloamatangi, Elle Fanning, Predator, Predator: Badlands, reseña | `DONE` |
+| 48 | 14897 | 2025-10-23 | Good Boy: Yo soy tu amigo fiel | `good-boy-yo-soy-tu-amigo-fiel-sobrenatural` | Cine, Reseñas | Ben Leonberg, Good Boy, Indy, Perros, reseña, terror, terror sobrenatural | `DONE` |
+| 49 | 14886 | 2025-10-16 | Masacre en el delta: machete en las islas | `masacre-en-el-delta-machete-en-islas-terror` | Cine, Reseñas | Ariel Gangemi, cine de terror argentino, Facundo Nuble, Jimena Grandinetti, Juan Ignacio Pagliere, Lara Crespo, Masacre en el delta, reseña, terror, terror argentino, Walas Cidade | `DONE` |
+| 50 | 14877 | 2025-10-13 | La hermanastra fea: fábula sobre la hegemonía | `la-hermanastra-fea-fabula-sobre-la-hegemonia` | Cine, Reseñas | Ane Dahl Torp, Body Horror, Emilie Blichfeldt, Flo Fagerli, horror, La hermanastra fea, Lea Myren, terror, The ugly stepsister, Thea Sofie Loch Naess | `DONE` |
 
 ### Batch 5
 

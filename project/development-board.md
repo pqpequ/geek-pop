@@ -5,8 +5,7 @@ Tasks covering Strapi schemas, Astro frontend components, styling, routing, and 
 ## In Progress
 _No tasks currently in progress._
 
-## Todo
-- [ ] **Strapi API Pagination in Astro Builder (`builder/src/lib/article.ts`)**: `fetchAllPopulated()` and `fetchAllArticles()` currently query `/api/articles` without Strapi pagination parameters (`pagination[page]` / `pagination[pageSize]`), causing Strapi v5 to cap responses at its default 25 articles. Implement a full pagination loop across all Strapi pages so Astro builds include all migrated articles (329+ `cine` articles and counting).
+## Todo (Functionality-Heavy Components Deferred)
 - [ ] **Interactive Search modal / dropdown**: Advanced search with filtering (Deferred - placeholder input in header)
 - [ ] **Social Share Bar**: Sticky social sharing buttons on articles (Deferred)
 - [ ] **Comments System**: Interactive comment submission & moderation engine (Deferred)
@@ -39,6 +38,7 @@ _No tasks currently in progress._
 - [x] **Author Archive Page (`/author/elian` / `/author/[author]`)**: Implemented dynamic author archive route at `builder/src/pages/author/[author].astro` with `Hero.astro` (`hero-author.jpg`), author profile card (`perfil.jpg`, bio, social channels bar), and 3-column article archive grid with `PostCard.astro`. Aligned `Author.astro` and `PostCard.astro` bylines to link to `/author/[slug]`. Verified clean production build generating `dist/author/elian/index.html` across 87 pages.
 - [x] **GCP Option 2 Hybrid Deployment Setup**: Configured Astro with `@astrojs/node` standalone server adapter, added `export const prerender = true` across all 87 static routes, created `/api/contacto` server endpoint with validation and Strapi forwarding, connected `/contacto` form to `/api/contacto`, added production multi-stage Dockerfiles for `builder/` and `cms/`, installed `pg` in `cms/`, created `contact-submission` Strapi schema, and authored `project/gcp-deployment-guide.md`. Verified clean hybrid build with 0 errors.
 - [x] **Terraform Infrastructure Provisioning Scripts (GCP Option 2)**: Complete modular HCL infrastructure in `infra/` authored and validated by `infra-specialist`. Includes remote state GCS bucket with versioning and encryption, Artifact Registry Docker repository, Cloud SQL PostgreSQL (`db-f1-micro`) with automated Secret Manager password creation, Cloud Storage media bucket with public read access, Secret Manager for all Strapi and Astro tokens (zero hardcoded secrets), Cloud Run v2 services for Strapi CMS and Astro Frontend (scale-to-zero), least-privilege IAM service accounts, and verified monthly cost profile of ~$10.50–$12.00 / month.
+- [x] **Strapi API Pagination in Astro Builder (`builder/src/lib/strapi.ts`, `article.ts`, `categories.ts`)**: Added reusable `fetchAllStrapiPages<T>()` in `builder/src/lib/strapi.ts` (`pageSize=100`, loops `1..pageCount`, deduplicates, 60s in-memory build cache, HTTP 400 fallback). Updated `builder/src/lib/article.ts` (`fetchAllArticles`, `fetchAllPopulated`, encoded `fetchOne`) and `builder/src/lib/categories.ts` (`fetchAll` + `filterEditorialCategories`). Added downstream scale safety: filtered editorial categories in `Sidebar.astro` and `Footer.astro`, capped homepage `BlogGrid` to latest 12 with `/all-posts` CTA, preserved full tag/category archive generation in `category/[slug].astro`, and capped `rss.xml.js` to latest 50.
 
 ## Blocked
 _No blocked tasks._

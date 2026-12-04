@@ -20,7 +20,12 @@ const INPUT_PATH = path.join(REPO_ROOT, "cms/data/cine-inventory.json");
 const OUTPUT_PATH = path.join(REPO_ROOT, "project/content-migration-cine.md");
 
 // Batches that have passed post-migration review and Astro build verification.
-const VERIFIED_BATCHES = new Set(["Batch 0 (Initial)", "Batch 1"]);
+const VERIFIED_BATCHES = new Set([
+  "Batch 0 (Initial)",
+  "Batch 1",
+  "Batch 2",
+  "Batch 3",
+]);
 
 function escapeMdCell(value) {
   if (value === null || value === undefined) return "";
