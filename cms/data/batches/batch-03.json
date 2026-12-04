@@ -1,0 +1,1244 @@
+{
+  "batch": "Batch 3",
+  "batchNumber": 3,
+  "generatedAt": "2026-12-04T17:16:08.025Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-03",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 15119,
+      "title": "Torrente Presidente: El documental",
+      "slug": "torrente-presidente-santiago-segura-espana",
+      "originalUrl": "https://elian.neftis.tv/cine/torrente-presidente-santiago-segura-espana/",
+      "publishedAt": "2026-04-10T15:00:00.000Z",
+      "createdAt": "2026-04-10T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "comedia",
+          "slug": "comedia"
+        },
+        {
+          "name": "Santiago Segura",
+          "slug": "santiago-segura"
+        },
+        {
+          "name": "Torrente",
+          "slug": "torrente"
+        },
+        {
+          "name": "Torrente Presidente",
+          "slug": "torrente-presidente"
+        }
+      ],
+      "description": "Hacía más de 1o años que Santiago Segura no volvía con el detective sucio, inmoral y derechoso de Torrente. Pero los tiempos parecían gritar a los cuatro vientos Torrente Presidente, así que regresó. Y quiere indignar a todos y a todas.",
+      "cover": {
+        "filename": "torrente-presidente-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-03/torrente-presidente-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/torrente-presidente-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/torrente-presidente-thumbnail.jpg",
+        "alt": "",
+        "bytes": 105558
+      },
+      "inlineImages": [
+        {
+          "filename": "torrente-presidente-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/torrente-presidente-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/torrente-presidente-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/torrente-presidente-04-1024x576.jpg",
+          "bytes": 96549
+        },
+        {
+          "filename": "torrente-presidente-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/torrente-presidente-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/torrente-presidente-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/torrente-presidente-03-1024x576.jpg",
+          "bytes": 111125
+        },
+        {
+          "filename": "torrente-presidente-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/torrente-presidente-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/torrente-presidente-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/torrente-presidente-01-1024x576.jpg",
+          "bytes": 106835
+        },
+        {
+          "filename": "torrente-presidente-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/torrente-presidente-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/torrente-presidente-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/torrente-presidente-02-1024x576.jpg",
+          "bytes": 68299
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Que tiempos nos ha tocado vivir…\n\nHacía más de 1o años que **Santiago Segura** no volvía con el detective sucio, inmoral y derechoso de **Torrente**. Pero los tiempos parecían gritar a los cuatro vientos ***Torrente Presidente***, así que regresó. Y quiere indignar a todos y a todas.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Olvidado por las instituciones, despreciado por sus antiguos aliados y sobreviviendo entre deudas y teorías conspirativas, Torrente descubre una oportunidad única para volver al centro de atención: la política nacional. Tras un enredo tan absurdo como peligroso, termina viéndose envuelto en una campaña electoral disparatada, rodeado de asesores aún más incompetentes que él, ‘influencers’ oportunistas y viejos conocidos que preferirían no haber vuelto a cruzarse en su camino. Convencido de que el país necesita “mano dura, sentido común y su particular visión del orden”, Torrente inicia una carrera hacia el poder que mezcla mítines caóticos, promesas imposibles y operaciones encubiertas totalmente fuera de control."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Torrente** es una exageración, la hipérbole de un pensamiento radicalizado producto de una necesidad de curar los espantos de una realidad que algunas veces se acercaba demasiado a ese constructo. Hoy, la realidad es peor. Y ***Torrente Presidente*** viene a medirse en esa elección contra la coyuntura.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/torrente-presidente-04-1024x576.jpg)\n\nOlvidado, rezagado, conviviendo con los parias de siempre, Torrente entiende que hay una posibilidad en la política para poner un micrófono potente delante de sus labios, y que su palabra (altanera, desubicada, mala leche e ignorante) tenga un impacto en cada uno de sus correlegionarios… y en los otros.\n\nSantiago Segura entiende la realidad, se burla de ella por izquierda y por derecha. Tanto, que las risas se sienten pesadas y algo tristes. El humor como sanación, pero también cachetada de actualidad. Hoy día normalizamos cosas extraordinarias (en su acepción de ordinariez), pero todo va tan rápido que no llegamos a procesarlas. Y ahí llega él.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/torrente-presidente-03-1024x576.jpg)\n\n***Torrente Presidente*** es la sexta parte de esta longeva franquicia, y la menos aggiornada a nivel del lenguaje audiovisual. No tiene sorpresas en la imagen, todo se toma de la manera más genérica posible, casi al borde de un documental. Pero la magia está en entender el pulso del humor a través de la palabra.\n\nLa complicación en la comedia es mantener la calidad y efectividad de los chistes en todo momento, tarea hercúlea de una complejidad suprema, pero que Santiago Segura lleva con altura, sobre todo en más de la mitad del relato. El tecer acto es el más flojo, cuándo el conflicto se vuelve medio una persecusión de película de acción.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/torrente-presidente-01-1024x576.jpg)\n\n¿Sos amante de la saga y buscás cameos? Sos absolutamente bienvenido al mimo que realiza Segura, devolviendo a muchos personajes (o actores que participaron) en una fiesta de sorpresas que se corona con la participación de famosos de toda calaña, que no se detienen en la tarea de engalanar el convite audiovisual.\n\nLa sorpresa de la participación de dos actores de renombre gigante en Estados Unidos, y totalmente cancelados hoy, es la frutilla del postre de mierda y mala leche con el que el director y actor busca golpearnos en la cara para que no nos quede otra que reír. Reír, aunque no haya un porqué.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/torrente-presidente-02-1024x576.jpg)\n\nLo más sorprendente es la transformación semiótica que completamos como espectadores: lo que en las anteriores partes de la franquicia nos parecía exagerado o mersa, hoy nos recuerda a algún familiar, conocido o figura pública que pulula en los medios. La vara no movió a Torrente, él se movió por la vara.\n\n***Torrente Presidente*** es un hecho documental de un momento donde la ficción quedó varios puntos debajo en la encuesta, y la locura, la ignorancia consciente, los malos tratos, la desinformación y la realidad coyuntural pican en punta. Un mundo loco loco. Un mundo para gente como Torrente."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Que tiempos nos ha tocado vivir…\n\nHacía más de 1o años que **Santiago Segura** no volvía con el detective sucio, inmoral y derechoso de **Torrente**. Pero los tiempos parecían gritar a los cuatro vientos ***Torrente Presidente***, así que regresó. Y quiere indignar a todos y a todas.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Olvidado por las instituciones, despreciado por sus antiguos aliados y sobreviviendo entre deudas y teorías conspirativas, Torrente descubre una oportunidad única para volver al centro de atención: la política nacional. Tras un enredo tan absurdo como peligroso, termina viéndose envuelto en una campaña electoral disparatada, rodeado de asesores aún más incompetentes que él, ‘influencers’ oportunistas y viejos conocidos que preferirían no haber vuelto a cruzarse en su camino. Convencido de que el país necesita “mano dura, sentido común y su particular visión del orden”, Torrente inicia una carrera hacia el poder que mezcla mítines caóticos, promesas imposibles y operaciones encubiertas totalmente fuera de control."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Torrente** es una exageración, la hipérbole de un pensamiento radicalizado producto de una necesidad de curar los espantos de una realidad que algunas veces se acercaba demasiado a ese constructo. Hoy, la realidad es peor. Y ***Torrente Presidente*** viene a medirse en esa elección contra la coyuntura.\n\n![]({{INLINE_IMAGE:torrente-presidente-04-1024x576.jpg}})\n\nOlvidado, rezagado, conviviendo con los parias de siempre, Torrente entiende que hay una posibilidad en la política para poner un micrófono potente delante de sus labios, y que su palabra (altanera, desubicada, mala leche e ignorante) tenga un impacto en cada uno de sus correlegionarios… y en los otros.\n\nSantiago Segura entiende la realidad, se burla de ella por izquierda y por derecha. Tanto, que las risas se sienten pesadas y algo tristes. El humor como sanación, pero también cachetada de actualidad. Hoy día normalizamos cosas extraordinarias (en su acepción de ordinariez), pero todo va tan rápido que no llegamos a procesarlas. Y ahí llega él.\n\n![]({{INLINE_IMAGE:torrente-presidente-03-1024x576.jpg}})\n\n***Torrente Presidente*** es la sexta parte de esta longeva franquicia, y la menos aggiornada a nivel del lenguaje audiovisual. No tiene sorpresas en la imagen, todo se toma de la manera más genérica posible, casi al borde de un documental. Pero la magia está en entender el pulso del humor a través de la palabra.\n\nLa complicación en la comedia es mantener la calidad y efectividad de los chistes en todo momento, tarea hercúlea de una complejidad suprema, pero que Santiago Segura lleva con altura, sobre todo en más de la mitad del relato. El tecer acto es el más flojo, cuándo el conflicto se vuelve medio una persecusión de película de acción.\n\n![]({{INLINE_IMAGE:torrente-presidente-01-1024x576.jpg}})\n\n¿Sos amante de la saga y buscás cameos? Sos absolutamente bienvenido al mimo que realiza Segura, devolviendo a muchos personajes (o actores que participaron) en una fiesta de sorpresas que se corona con la participación de famosos de toda calaña, que no se detienen en la tarea de engalanar el convite audiovisual.\n\nLa sorpresa de la participación de dos actores de renombre gigante en Estados Unidos, y totalmente cancelados hoy, es la frutilla del postre de mierda y mala leche con el que el director y actor busca golpearnos en la cara para que no nos quede otra que reír. Reír, aunque no haya un porqué.\n\n![]({{INLINE_IMAGE:torrente-presidente-02-1024x576.jpg}})\n\nLo más sorprendente es la transformación semiótica que completamos como espectadores: lo que en las anteriores partes de la franquicia nos parecía exagerado o mersa, hoy nos recuerda a algún familiar, conocido o figura pública que pulula en los medios. La vara no movió a Torrente, él se movió por la vara.\n\n***Torrente Presidente*** es un hecho documental de un momento donde la ficción quedó varios puntos debajo en la encuesta, y la locura, la ignorancia consciente, los malos tratos, la desinformación y la realidad coyuntural pican en punta. Un mundo loco loco. Un mundo para gente como Torrente."
+        }
+      ]
+    },
+    {
+      "wp_id": 15114,
+      "title": "Beezel: La devoradora de almas – Nadie se salva",
+      "slug": "beezel-la-devoradora-de-almas-terror-brujas",
+      "originalUrl": "https://elian.neftis.tv/cine/beezel-la-devoradora-de-almas-terror-brujas/",
+      "publishedAt": "2026-04-09T15:00:00.000Z",
+      "createdAt": "2026-04-09T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Beezel",
+          "slug": "beezel"
+        },
+        {
+          "name": "Beezel: La devoradora de almas",
+          "slug": "beezel-la-devoradora-de-almas"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        }
+      ],
+      "description": "Una mansión en los suburbios de Estados Unidos que es más escabrosa de lo que parece por fuera, 60 años y varias generaciones siendo víctimas de una bruja ancestral que habita entre sus paredes y pisos. Mucho loquito suelto y sustos en Beezel: La devoradora de almas.",
+      "cover": {
+        "filename": "beezeel-la-devoradora-de-almas-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-03/beezeel-la-devoradora-de-almas-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/beezeel-la-devoradora-de-almas-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/beezeel-la-devoradora-de-almas-thumbnail.jpg",
+        "alt": "",
+        "bytes": 90761
+      },
+      "inlineImages": [
+        {
+          "filename": "beezeel-la-devoradora-de-almas-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/beezeel-la-devoradora-de-almas-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/beezeel-la-devoradora-de-almas-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/beezeel-la-devoradora-de-almas-02-1024x576.jpg",
+          "bytes": 44522
+        },
+        {
+          "filename": "beezeel-la-devoradora-de-almas-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/beezeel-la-devoradora-de-almas-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/beezeel-la-devoradora-de-almas-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/beezeel-la-devoradora-de-almas-03-1024x576.jpg",
+          "bytes": 37583
+        },
+        {
+          "filename": "beezeel-la-devoradora-de-almas-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/beezeel-la-devoradora-de-almas-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/beezeel-la-devoradora-de-almas-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/beezeel-la-devoradora-de-almas-04-1024x576.jpg",
+          "bytes": 27253
+        },
+        {
+          "filename": "beezeel-la-devoradora-de-almas-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/beezeel-la-devoradora-de-almas-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/beezeel-la-devoradora-de-almas-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/beezeel-la-devoradora-de-almas-01-1024x576.jpg",
+          "bytes": 49570
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Casa: Se vende\n\nUna mansión en los suburbios de Estados Unidos que es más escabrosa de lo que parece por fuera, 60 años y varias generaciones siendo víctimas de una bruja ancestral que habita entre sus paredes y pisos. Mucho loquito suelto y sustos en ***Beezel: La devoradora de almas.***\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "A lo largo de 60 años, tres huéspedes de una casa maldita descubren a una bruja eterna que habita bajo sus cimientos y que se alimenta de almas vivas. Con cada nuevo ocupante, se revela la verdad que permanece oculta dentro de sus paredes."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Existe una debilidad personal en el hecho de disfrutar películas de terror independientes en salas de cine argentinas, y ***Beezel: La devoradora de almas*** no es la excepción. Podría ser tranquilamente una cinta elegida en el BARS, con todo lo malo y lo bueno que eso implica.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/beezeel-la-devoradora-de-almas-02-1024x576.jpg)\n\nLa película funciona como una suerte de antología dónde la protagonista es la casa. Una casa que esconde un secreto, uno que cuatro generaciones diferentes van a sufrir en carne propia (literalmente). La estructura es un poco extraña, ya que el paso de una época a la otra se da sin relación de continuidad. Cómo si se quitaran el cuento de encima.\n\nPara los nostálgicos, el elemento de la tecnología para tomar registro es uno de los factores más importantes. Cámara Super8, VHS, Cassette, MiniDV, cada una de las etapas históricas se construye alrededor de estos dispositivos. Eso le da a la cinta una mezcla de *found-footage* y registro histórico muy efectivo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/beezeel-la-devoradora-de-almas-03-1024x576.jpg)\n\nEl tiempo de cada una de las historias es bastante parejo entre sí, haciendo -sin embargo- que la última historia sea la más completa y potente, ya que no sólo habla sobre la maldición de la casa, sino en un estadío avanzado de una profecía, y de la discusión de una pareja a propósito de traer hijos al mundo.\n\nAsí en cada una de las historias, la aparición de la bruja es mínima, aprovechando la construcción de la extrañeza a través de los dispositivos de registro sonoro o audiovisual, terminando en un *jumpscare* que pone el punto y seguido para la siguiente historia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/beezeel-la-devoradora-de-almas-04-1024x576.jpg)\n\nLa caracterización de la bruja es correcta las pocas veces que se la ve, lo que no funciona tanto es el maquillaje de los humanos cuando son transformados. A excepción de la tercera historia, con la señora mayor, que se parece al estilo de **Sam Raimi** en *Evil Dead*.\n\nLa iluminación -algo simplista y con una búsqueda artística nula- completa el cuadro de la casa, que todo el tiempo parece ser «simplemente un hogar más de los suburbios», pero que dentro se construye como una mansión con espacios gigantes y conectores entre las paredes a todos los ambientes.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/beezeel-la-devoradora-de-almas-01-1024x576.jpg)\n\nLas actuaciones son el factor más fallido de la ecuación, el director **Aaron Fradkin** parece haber trabajado mucho en la construcción de la casa y la bruja como personajes principales, y olvidó a quienes ponen el cuerpo como víctimas. La falta de empatía y preocupación por sus destinos, le resta potencia al relato.\n\n**Beezel: La devoradora de almas** es una película independiente de terror más. De esas efectivas y pasatistas, que no parecen tener destino de clásico de culto, pero que sin embargo -para los fanáticos del género- se vuelve un entretenimiento simple y claro en sus reglas durante una hora y media. Hoy, no es poco."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Casa: Se vende\n\nUna mansión en los suburbios de Estados Unidos que es más escabrosa de lo que parece por fuera, 60 años y varias generaciones siendo víctimas de una bruja ancestral que habita entre sus paredes y pisos. Mucho loquito suelto y sustos en ***Beezel: La devoradora de almas.***\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "A lo largo de 60 años, tres huéspedes de una casa maldita descubren a una bruja eterna que habita bajo sus cimientos y que se alimenta de almas vivas. Con cada nuevo ocupante, se revela la verdad que permanece oculta dentro de sus paredes."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Existe una debilidad personal en el hecho de disfrutar películas de terror independientes en salas de cine argentinas, y ***Beezel: La devoradora de almas*** no es la excepción. Podría ser tranquilamente una cinta elegida en el BARS, con todo lo malo y lo bueno que eso implica.\n\n![]({{INLINE_IMAGE:beezeel-la-devoradora-de-almas-02-1024x576.jpg}})\n\nLa película funciona como una suerte de antología dónde la protagonista es la casa. Una casa que esconde un secreto, uno que cuatro generaciones diferentes van a sufrir en carne propia (literalmente). La estructura es un poco extraña, ya que el paso de una época a la otra se da sin relación de continuidad. Cómo si se quitaran el cuento de encima.\n\nPara los nostálgicos, el elemento de la tecnología para tomar registro es uno de los factores más importantes. Cámara Super8, VHS, Cassette, MiniDV, cada una de las etapas históricas se construye alrededor de estos dispositivos. Eso le da a la cinta una mezcla de *found-footage* y registro histórico muy efectivo.\n\n![]({{INLINE_IMAGE:beezeel-la-devoradora-de-almas-03-1024x576.jpg}})\n\nEl tiempo de cada una de las historias es bastante parejo entre sí, haciendo -sin embargo- que la última historia sea la más completa y potente, ya que no sólo habla sobre la maldición de la casa, sino en un estadío avanzado de una profecía, y de la discusión de una pareja a propósito de traer hijos al mundo.\n\nAsí en cada una de las historias, la aparición de la bruja es mínima, aprovechando la construcción de la extrañeza a través de los dispositivos de registro sonoro o audiovisual, terminando en un *jumpscare* que pone el punto y seguido para la siguiente historia.\n\n![]({{INLINE_IMAGE:beezeel-la-devoradora-de-almas-04-1024x576.jpg}})\n\nLa caracterización de la bruja es correcta las pocas veces que se la ve, lo que no funciona tanto es el maquillaje de los humanos cuando son transformados. A excepción de la tercera historia, con la señora mayor, que se parece al estilo de **Sam Raimi** en *Evil Dead*.\n\nLa iluminación -algo simplista y con una búsqueda artística nula- completa el cuadro de la casa, que todo el tiempo parece ser «simplemente un hogar más de los suburbios», pero que dentro se construye como una mansión con espacios gigantes y conectores entre las paredes a todos los ambientes.\n\n![]({{INLINE_IMAGE:beezeel-la-devoradora-de-almas-01-1024x576.jpg}})\n\nLas actuaciones son el factor más fallido de la ecuación, el director **Aaron Fradkin** parece haber trabajado mucho en la construcción de la casa y la bruja como personajes principales, y olvidó a quienes ponen el cuerpo como víctimas. La falta de empatía y preocupación por sus destinos, le resta potencia al relato.\n\n**Beezel: La devoradora de almas** es una película independiente de terror más. De esas efectivas y pasatistas, que no parecen tener destino de clásico de culto, pero que sin embargo -para los fanáticos del género- se vuelve un entretenimiento simple y claro en sus reglas durante una hora y media. Hoy, no es poco."
+        }
+      ]
+    },
+    {
+      "wp_id": 15109,
+      "title": "Jugada Maestra: asesinar parece fácil",
+      "slug": "jugada-maestra-glen-powell-margaret-qualley",
+      "originalUrl": "https://elian.neftis.tv/cine/jugada-maestra-glen-powell-margaret-qualley/",
+      "publishedAt": "2026-04-03T15:00:00.000Z",
+      "createdAt": "2026-04-03T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Glen Powell",
+          "slug": "glen-powell"
+        },
+        {
+          "name": "How to make a killing",
+          "slug": "how-to-make-a-killing"
+        },
+        {
+          "name": "Jugada Maestra",
+          "slug": "jugada-maestra"
+        },
+        {
+          "name": "Margaret Qualley",
+          "slug": "margaret-qualley"
+        }
+      ],
+      "description": "Glen Powell y Margaret Qualley, dos de las estrellas más requeridas en Hollywood hoy, unen fuerzas en un ¿thriller? ¿comedia negra? ¿drama contra los poderosos?. Una aventura sobre los beneficios de ser rico, y cómo la herencia pesa en Jugada Maestra.",
+      "cover": {
+        "filename": "jugada-maestra-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-03/jugada-maestra-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/jugada-maestra-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/jugada-maestra-thumbnail.jpg",
+        "alt": "",
+        "bytes": 97675
+      },
+      "inlineImages": [
+        {
+          "filename": "jugada-maestra-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/jugada-maestra-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/jugada-maestra-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/jugada-maestra-01-1024x576.jpg",
+          "bytes": 81424
+        },
+        {
+          "filename": "jugada-maestra-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/jugada-maestra-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/jugada-maestra-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/jugada-maestra-03-1024x576.jpg",
+          "bytes": 71703
+        },
+        {
+          "filename": "jugada-maestra-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/jugada-maestra-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/jugada-maestra-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/jugada-maestra-04-1024x576.jpg",
+          "bytes": 115006
+        },
+        {
+          "filename": "jugada-maestra-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/jugada-maestra-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/jugada-maestra-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/jugada-maestra-02-1024x576.jpg",
+          "bytes": 64781
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Dos de las figuras del momento se unen\n\n**Glen Powell** y **Margaret Qualley**, dos de las estrellas más requeridas en Hollywood hoy, unen fuerzas en un ¿thriller? ¿comedia negra? ¿drama contra los poderosos?. Una aventura sobre los beneficios de ser rico, y cómo la herencia pesa en ***Jugada Maestra***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Becket Redfellow, el heredero de una fortuna multimillonaria que no se detendrá ante nada para conseguir lo que se merece o lo que él cree que se merece."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Cómo «el chiquilín que miraba de afuera», **Becket Redfellow (Glen Powell)** tuvo una vida difícil. Una madre soltera, que falleció muy jóven de cáncer, le confiesa que en realidad ella es la oveja descarriada de un millonario absoluto, y que él está en la línea sucesoria en el séptimo lugar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/jugada-maestra-01-1024x576.jpg)\n\nSin más opciones, el personaje comienza a tejer un plan para ir eliminando uno a uno a su competencia, pero sin experiencia en esas artes oscuras y con la policía siguiéndole el paso. Si algo les suena es que vieron la última película de **Park Chan-wook,** *La única opción*.\n\nMientras que en ese caso, se construía un clima propio del relato, en ***Jugada Maestra*** nunca se termina de definir el tono. El protagonista no requiere sacrificios o tiempo para aprender el no tan noble oficio de asesinar, las cosas le van saliendo y no parece afectarse por ello.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/jugada-maestra-03-1024x576.jpg)\n\nPowell sigue queriendo comprarse a todo el mundo, y construye a un tipo querible. Pero ahí tampoco existe una contradicción que se desarrolle en su día a día. Todo es aséptico, normalizado, como otro día en la oficina. Incluso, en el medio consigue un buen trabajo y una pareja, pero ni siquiera eso tiene algún asidero.\n\nY allí radica el problema. Si todo sucede y ya, ¿cómo se construye el conflicto? ¿Dónde se aloja?. Al segundo asesinato, la policía comienza a investigar, pero sólo aparece en tres momentos del relato, cómo si el guionista hubiese dicho «uhhhh, me olvidé de los polis». Pero ese no es el único traspié.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/jugada-maestra-04-1024x576.jpg)\n\nCuando se estrenó *Anyone But You,* todo estaba puesto en la química entre **Glen Powell** y **Sydney Sweeney,** a nadie le importaba lo que sucedía, sólo verlos en pantalla tirándose onda y haciéndonos creer que sucedía algo en serio entre ellos. En ***Jugada Maestra***, quien entra al campo es **Margaret Qualley**.\n\nTras el éxito de *The Substance*, la actriz (que carga con un peso específico sexual muy potente) consiguió posicionarse en el lugar de *femme fatale*, y uno hubiese creído que repetiría el juego con Powell. Pues no. El tiempo en pantalla entre los dos es poco, no tienen onda, y todo se construye en un pasado en el colegio, que nunca vemos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/jugada-maestra-02-1024x576.jpg)\n\nPero por si fuera poco, ella funciona como un *Diabolus Ex Machina*, que aparece de vez en cuando en la historia para hacerla avanzar atacando al protagonista, obteniendo información que nadie entiende cómo la consiguió, y ofreciendo un final tirado de los pelos que busca ser «canchero y al fleje» pero que termina de coronar un mal desarrollo.\n\nJugada Maestra es una película fallida, en su tono, construcción narrativa y desaprovechamiento de sus figuras, pero sí funciona en mostrar la inimputabilidad con la que se manejan los ricos, y cómo su universo exagerado e innecesario se disfruta, a costa del resto. Quizás eso sea lo único bueno que deje esta película."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Dos de las figuras del momento se unen\n\n**Glen Powell** y **Margaret Qualley**, dos de las estrellas más requeridas en Hollywood hoy, unen fuerzas en un ¿thriller? ¿comedia negra? ¿drama contra los poderosos?. Una aventura sobre los beneficios de ser rico, y cómo la herencia pesa en ***Jugada Maestra***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Becket Redfellow, el heredero de una fortuna multimillonaria que no se detendrá ante nada para conseguir lo que se merece o lo que él cree que se merece."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Cómo «el chiquilín que miraba de afuera», **Becket Redfellow (Glen Powell)** tuvo una vida difícil. Una madre soltera, que falleció muy jóven de cáncer, le confiesa que en realidad ella es la oveja descarriada de un millonario absoluto, y que él está en la línea sucesoria en el séptimo lugar.\n\n![]({{INLINE_IMAGE:jugada-maestra-01-1024x576.jpg}})\n\nSin más opciones, el personaje comienza a tejer un plan para ir eliminando uno a uno a su competencia, pero sin experiencia en esas artes oscuras y con la policía siguiéndole el paso. Si algo les suena es que vieron la última película de **Park Chan-wook,** *La única opción*.\n\nMientras que en ese caso, se construía un clima propio del relato, en ***Jugada Maestra*** nunca se termina de definir el tono. El protagonista no requiere sacrificios o tiempo para aprender el no tan noble oficio de asesinar, las cosas le van saliendo y no parece afectarse por ello.\n\n![]({{INLINE_IMAGE:jugada-maestra-03-1024x576.jpg}})\n\nPowell sigue queriendo comprarse a todo el mundo, y construye a un tipo querible. Pero ahí tampoco existe una contradicción que se desarrolle en su día a día. Todo es aséptico, normalizado, como otro día en la oficina. Incluso, en el medio consigue un buen trabajo y una pareja, pero ni siquiera eso tiene algún asidero.\n\nY allí radica el problema. Si todo sucede y ya, ¿cómo se construye el conflicto? ¿Dónde se aloja?. Al segundo asesinato, la policía comienza a investigar, pero sólo aparece en tres momentos del relato, cómo si el guionista hubiese dicho «uhhhh, me olvidé de los polis». Pero ese no es el único traspié.\n\n![]({{INLINE_IMAGE:jugada-maestra-04-1024x576.jpg}})\n\nCuando se estrenó *Anyone But You,* todo estaba puesto en la química entre **Glen Powell** y **Sydney Sweeney,** a nadie le importaba lo que sucedía, sólo verlos en pantalla tirándose onda y haciéndonos creer que sucedía algo en serio entre ellos. En ***Jugada Maestra***, quien entra al campo es **Margaret Qualley**.\n\nTras el éxito de *The Substance*, la actriz (que carga con un peso específico sexual muy potente) consiguió posicionarse en el lugar de *femme fatale*, y uno hubiese creído que repetiría el juego con Powell. Pues no. El tiempo en pantalla entre los dos es poco, no tienen onda, y todo se construye en un pasado en el colegio, que nunca vemos.\n\n![]({{INLINE_IMAGE:jugada-maestra-02-1024x576.jpg}})\n\nPero por si fuera poco, ella funciona como un *Diabolus Ex Machina*, que aparece de vez en cuando en la historia para hacerla avanzar atacando al protagonista, obteniendo información que nadie entiende cómo la consiguió, y ofreciendo un final tirado de los pelos que busca ser «canchero y al fleje» pero que termina de coronar un mal desarrollo.\n\nJugada Maestra es una película fallida, en su tono, construcción narrativa y desaprovechamiento de sus figuras, pero sí funciona en mostrar la inimputabilidad con la que se manejan los ricos, y cómo su universo exagerado e innecesario se disfruta, a costa del resto. Quizás eso sea lo único bueno que deje esta película."
+        }
+      ]
+    },
+    {
+      "wp_id": 15082,
+      "title": "Te van a matar: los Salieris de Quentin",
+      "slug": "te-van-a-matar-cine-accion-andy-muschietti",
+      "originalUrl": "https://elian.neftis.tv/cine/te-van-a-matar-cine-accion-andy-muschietti/",
+      "publishedAt": "2026-03-26T15:00:00.000Z",
+      "createdAt": "2026-03-26T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Andy Muschietti",
+          "slug": "andy-muschietti"
+        },
+        {
+          "name": "Barbara Muschietti",
+          "slug": "barbara-muschietti"
+        },
+        {
+          "name": "Heather Graham",
+          "slug": "heather-graham"
+        },
+        {
+          "name": "Kirill Sokolov",
+          "slug": "kirill-sokolov"
+        },
+        {
+          "name": "Myha’La",
+          "slug": "myhala"
+        },
+        {
+          "name": "Paterson Joseph",
+          "slug": "paterson-joseph"
+        },
+        {
+          "name": "Patricia Arquette",
+          "slug": "patricia-arquette"
+        },
+        {
+          "name": "Te van a matar",
+          "slug": "te-van-a-matar"
+        },
+        {
+          "name": "Tom Felton",
+          "slug": "tom-felton"
+        },
+        {
+          "name": "Zazie Beetz",
+          "slug": "zazie-beetz"
+        }
+      ],
+      "description": "Un grupo de poderosos, ricos y parte de la elite corporativista, realiza sacrificios humanos para mantener su status y privilegios. No es Epstein, tampoco Boda Sangrienta 2, sino que es la nueva película producida por los argentinos Muschietti, Te van a matar.",
+      "cover": {
+        "filename": "te-van-a-matar-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-03/te-van-a-matar-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/te-van-a-matar-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/te-van-a-matar-thumbnail.jpg",
+        "alt": "",
+        "bytes": 126350
+      },
+      "inlineImages": [
+        {
+          "filename": "te-van-a-matar-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/te-van-a-matar-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/te-van-a-matar-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/te-van-a-matar-02-1024x576.jpg",
+          "bytes": 81124
+        },
+        {
+          "filename": "te-van-a-matar-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/te-van-a-matar-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/te-van-a-matar-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/te-van-a-matar-03-1024x576.jpg",
+          "bytes": 122837
+        },
+        {
+          "filename": "te-van-a-matar-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/te-van-a-matar-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/te-van-a-matar-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/te-van-a-matar-01-1024x576.jpg",
+          "bytes": 81387
+        },
+        {
+          "filename": "te-van-a-matar-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/te-van-a-matar-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/te-van-a-matar-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/te-van-a-matar-04-1024x576.jpg",
+          "bytes": 62893
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La inmortalidad apesta\n\nUn grupo de poderosos, ricos y parte de la elite corporativista, realiza sacrificios humanos para mantener su status y privilegios. No es **Epstein**, tampoco *Boda Sangrienta 2*, sino que es la nueva película producida por los argentinos **Muschietti**, ***Te van a matar***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Te van a matar desata una mezcla de horror, acción y comedia extrema y bañada en sangre, en la que una joven debe sobrevivir la noche en el Virgil, la retorcida y misteriosa guarida-trampa de muerte de un culto demoníaco, antes de convertirse en su próxima ofrenda en una épica batalla cinematográfica llena de muertes impactantes y un humor oscuro y perverso."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En un acorde epocal que parece resonar en una parte de la sociedad (la que produce películas en Hollywood), los ricos y poderosos -con todo un fondo satanista- se exponen a sus rituales de abuso con los pobres y desprotegidos. Lo vimos la semana pasada en *Boda Sangrienta 2*, lo vemos en la guerra de Irán que se desata por esconder los archivos de Epstein, y en la calle en general.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/te-van-a-matar-02-1024x576.jpg)\n\nQuizás estemos ante las consecuencias de lo sucedido con **Luigi Mangione**, o simplemente esté supurando un capitalismo desigual que lleva al 99% de la gente a la pobreza mientras los milmillonarios siguen juntando dinero que nunca podrán gastar. O simplemente, es una casualidad.\n\nLo cierto es que ***Te van a matar*** usa la desigualdad como eje de acción, un hotel con acaudalados que se dedican a orgías y ofrecer mujeres pobre y jóvenes como sacrificio a una entidad superior. Pero no es un drama documental de protesta, usa esa base moral sociopolítica para un espectáculo de sangre, golpes, y más sangre.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/te-van-a-matar-03-1024x576.jpg)\n\nLa directora rusa **Kirill Sokolov**, que tuvo dos películas con un fandom importante antes, arma una especie de homenaje excesivo (en lo evidente) a **Quentin Tarantino**, con mucho del cine oriental de los 70s, pero con una pose canchera que la coloca en un lugar un poco más mersa que el director de Knoxville. Visualmente deslumbrante, pero sin una identidad propia.\n\nA favor, el montaje es una maravilla de principio a fin. El ritmo del corte de los planos, y la elección de los diferentes tamaños en cada secuencia denotan un conocimiento técnico superior. Algo que se viene perdiendo en pos de «invisibilizar» esa herramienta discursiva. Uno no deja de maravillarse o reir en una carcajada fuerte ante algunos momentos de esta película.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/te-van-a-matar-01-1024x576.jpg)\n\nEl humor es una de las variables que mejor maneja ***Te van a matar***. **Zazie Beetz** sabe que es su oportunidad de brillar, y lo lleva con altura y carisma, pero lo que suma el trío compuesto por **Tom Felton, Heather Graham** y **Patricia Arquette** es de otro calibre.\n\nLa belleza y frescura de Graham (con una poderosa capacidad para el humor), el cinismo y capacidad de medir los tiempos de Felton, más la experiencia y potencia en el plano de Arquette, forman un equipo imbatible. Tanto que muchas veces uno hubiese deseado que la película sea sobre ellos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/te-van-a-matar-04-1024x576.jpg)\n\nLa película, producida por **Andy y Barbara Muschietti**, es un experimento formal basado en el montaje y el humor a partir de la imagen. Los chistes verbales casi no existen, o son reforzados o consecuencia de algún acto físico. La potencia de lo que se muestra, versus la flaqueza de lo que sólo se habla.\n\n«Entonces, sos una vengadora» es la frase que Arquette le dice a nuestra protagonista cuando se presentan como antagonistas. Y ahí radica el gérmen ontológico de ***Te van a matar***. Es un grito de venganza e impotencia, una manera de reirnos de un presente oscuro y desparejo donde parece que siempre ganan los malos. Hasta que aparece el pueblo."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La inmortalidad apesta\n\nUn grupo de poderosos, ricos y parte de la elite corporativista, realiza sacrificios humanos para mantener su status y privilegios. No es **Epstein**, tampoco *Boda Sangrienta 2*, sino que es la nueva película producida por los argentinos **Muschietti**, ***Te van a matar***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Te van a matar desata una mezcla de horror, acción y comedia extrema y bañada en sangre, en la que una joven debe sobrevivir la noche en el Virgil, la retorcida y misteriosa guarida-trampa de muerte de un culto demoníaco, antes de convertirse en su próxima ofrenda en una épica batalla cinematográfica llena de muertes impactantes y un humor oscuro y perverso."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En un acorde epocal que parece resonar en una parte de la sociedad (la que produce películas en Hollywood), los ricos y poderosos -con todo un fondo satanista- se exponen a sus rituales de abuso con los pobres y desprotegidos. Lo vimos la semana pasada en *Boda Sangrienta 2*, lo vemos en la guerra de Irán que se desata por esconder los archivos de Epstein, y en la calle en general.\n\n![]({{INLINE_IMAGE:te-van-a-matar-02-1024x576.jpg}})\n\nQuizás estemos ante las consecuencias de lo sucedido con **Luigi Mangione**, o simplemente esté supurando un capitalismo desigual que lleva al 99% de la gente a la pobreza mientras los milmillonarios siguen juntando dinero que nunca podrán gastar. O simplemente, es una casualidad.\n\nLo cierto es que ***Te van a matar*** usa la desigualdad como eje de acción, un hotel con acaudalados que se dedican a orgías y ofrecer mujeres pobre y jóvenes como sacrificio a una entidad superior. Pero no es un drama documental de protesta, usa esa base moral sociopolítica para un espectáculo de sangre, golpes, y más sangre.\n\n![]({{INLINE_IMAGE:te-van-a-matar-03-1024x576.jpg}})\n\nLa directora rusa **Kirill Sokolov**, que tuvo dos películas con un fandom importante antes, arma una especie de homenaje excesivo (en lo evidente) a **Quentin Tarantino**, con mucho del cine oriental de los 70s, pero con una pose canchera que la coloca en un lugar un poco más mersa que el director de Knoxville. Visualmente deslumbrante, pero sin una identidad propia.\n\nA favor, el montaje es una maravilla de principio a fin. El ritmo del corte de los planos, y la elección de los diferentes tamaños en cada secuencia denotan un conocimiento técnico superior. Algo que se viene perdiendo en pos de «invisibilizar» esa herramienta discursiva. Uno no deja de maravillarse o reir en una carcajada fuerte ante algunos momentos de esta película.\n\n![]({{INLINE_IMAGE:te-van-a-matar-01-1024x576.jpg}})\n\nEl humor es una de las variables que mejor maneja ***Te van a matar***. **Zazie Beetz** sabe que es su oportunidad de brillar, y lo lleva con altura y carisma, pero lo que suma el trío compuesto por **Tom Felton, Heather Graham** y **Patricia Arquette** es de otro calibre.\n\nLa belleza y frescura de Graham (con una poderosa capacidad para el humor), el cinismo y capacidad de medir los tiempos de Felton, más la experiencia y potencia en el plano de Arquette, forman un equipo imbatible. Tanto que muchas veces uno hubiese deseado que la película sea sobre ellos.\n\n![]({{INLINE_IMAGE:te-van-a-matar-04-1024x576.jpg}})\n\nLa película, producida por **Andy y Barbara Muschietti**, es un experimento formal basado en el montaje y el humor a partir de la imagen. Los chistes verbales casi no existen, o son reforzados o consecuencia de algún acto físico. La potencia de lo que se muestra, versus la flaqueza de lo que sólo se habla.\n\n«Entonces, sos una vengadora» es la frase que Arquette le dice a nuestra protagonista cuando se presentan como antagonistas. Y ahí radica el gérmen ontológico de ***Te van a matar***. Es un grito de venganza e impotencia, una manera de reirnos de un presente oscuro y desparejo donde parece que siempre ganan los malos. Hasta que aparece el pueblo."
+        }
+      ]
+    },
+    {
+      "wp_id": 15072,
+      "title": "Boda Sangrienta 2: Adorando a Belcebú",
+      "slug": "boda-sangrienta-2-cine-sangre-demonios",
+      "originalUrl": "https://elian.neftis.tv/cine/boda-sangrienta-2-cine-sangre-demonios/",
+      "publishedAt": "2026-03-21T15:00:00.000Z",
+      "createdAt": "2026-03-21T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Boda Sangrienta 2",
+          "slug": "boda-sangrienta-2"
+        },
+        {
+          "name": "comedia",
+          "slug": "comedia"
+        },
+        {
+          "name": "Elijah Wood",
+          "slug": "elijah-wood"
+        },
+        {
+          "name": "gore",
+          "slug": "gore"
+        },
+        {
+          "name": "Kathryn Newton",
+          "slug": "kathryn-newton"
+        },
+        {
+          "name": "Matt Bettinelli-Olpin",
+          "slug": "matt-bettinelli-olpin"
+        },
+        {
+          "name": "Ready or not",
+          "slug": "ready-or-not"
+        },
+        {
+          "name": "Ready or not here I come",
+          "slug": "ready-or-not-here-i-come"
+        },
+        {
+          "name": "Samara Weaving",
+          "slug": "samara-weaving"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "Tyler Gillett",
+          "slug": "tyler-gillett"
+        }
+      ],
+      "description": "La novia que sobrevivió debe enfrentarse no sólo a una familia rica adoradora del diablo, sino a un sistema internacional de gente poderosa que no puede permitir que siga viva. Sin la sorpresa de la primera parte, pero con niveles de violencia y hemoglobina mayores, se estrena Boda Sangrienta 2.",
+      "cover": {
+        "filename": "boda-sangrienta-2-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-03/boda-sangrienta-2-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/boda-sangrienta-2-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/boda-sangrienta-2-thumbnail.jpg",
+        "alt": "",
+        "bytes": 187710
+      },
+      "inlineImages": [
+        {
+          "filename": "boda-sangrienta-2-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/boda-sangrienta-2-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/boda-sangrienta-2-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/boda-sangrienta-2-04-1024x576.jpg",
+          "bytes": 104400
+        },
+        {
+          "filename": "boda-sangrienta-2-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/boda-sangrienta-2-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/boda-sangrienta-2-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/boda-sangrienta-2-03-1024x576.jpg",
+          "bytes": 70161
+        },
+        {
+          "filename": "boda-sangrienta-2-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/boda-sangrienta-2-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/boda-sangrienta-2-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/boda-sangrienta-2-01-1024x576.jpg",
+          "bytes": 79914
+        },
+        {
+          "filename": "boda-sangrienta-2-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/boda-sangrienta-2-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/boda-sangrienta-2-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/boda-sangrienta-2-02-1024x576.jpg",
+          "bytes": 108563
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El juego del poder\n\nLa novia que sobrevivió debe enfrentarse no sólo a una familia rica adoradora del diablo, sino a un sistema internacional de gente poderosa que no puede permitir que siga viva. Sin la sorpresa de la primera parte, pero con niveles de violencia y hemoglobina mayores, se estrena ***Boda Sangrienta 2***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Boda Sangrienta 2, comienza momentos después de que Grace (Samara Weaving) sobreviviera al ataque despiadado de la familia Le Domas, cuando descubre que ha alcanzado el siguiente nivel de este juego de pesadilla, y esta vez con su hermana Faith (Kathryn Newton) a su lado."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El factor sorpresa es determinante a la hora de una experiencia audiovisual. En el contrato de buena fé que uno firma con un trailer o un póster al momento de pagar una entrada llega a mejor puerto si existe algo que uno no esperaba ver. Y eso ofrecía la primera parte de *Boda Sangrienta*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/boda-sangrienta-2-04-1024x576.jpg)\n\nA lo que parecía un survival con cosas de slasher y gore, apelando a la comicidad y exageración del gusto por el asesinato, se le sumaba el factor del satanismo y lo místico como parte del combo. ¿El resultado? Una grata sorpresa que dejó un reguero de buenas impresiones y comentarios en redes sociales.\n\nEso llevó a sus directores, **Matt Bettinelli-Olpin** y **Tyler Gillett**, a pergeñar una continuación ni bien se estrenó su predecesora. ***Boda Sangrienta 2*** tiene todo lo bueno de su primera parte (ritmo, actuaciones, sangre, muertes, comedia) pero sin la sorpresa.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/boda-sangrienta-2-03-1024x576.jpg)\n\nAhora el universo se expande y descubrimos que no sólo la familia de Le Domas tenía hábitos oscuros y asesinos, sino que forma parte de un entramado internacional que se rige por un mandamiento legal a rajatabla (escudriñado por el siempre correcto **Elijah Wood**). La supervivencia de Grace (**Samara Weaving**) abre el juego de tronos por el control del mundo.\n\nY como en toda secuela, todo tiene que ser más grande y ruidoso. Así que conocemos a Faith (**Kathryn Newton**), hermana de la protagonista, a la que desconociamos por la potencia y arbitrariedad de los guionistas. El hecho que en un mundo de satanistas las protagonistas sean *Fé* y *Gracia*, es -por lo menos- pintoresca.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/boda-sangrienta-2-01-1024x576.jpg)\n\n***Boda Sangrienta 2*** no pierde el tiempo. A los cinco minutos las muertes por explosiones de combustión espontánea comienzan a regar los cuerpos, mientras -con una estructura narrativa similar a la saga de *John Wick*– comenzamos a descubrir porqué la situación de vida de Grace es un problema para las elites.\n\nEn un gesto exagerado, pero que se permite por el subgénero al que representa, también descubrimos a los minutos que un grupo de familias controlan el mundo y pueden detener la guerra con Irán a pedir de teléfono. una humorada adelantada a su tiempo y algo incómoda. Que sea el mismísimo **David Cronenberg** (sí, el director) el que interpreta eso, le quita solemnidad.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/boda-sangrienta-2-02-1024x576.jpg)\n\nQuitando la bajada de línea demasiado exagerada de millonarios que llevan mujeres a un lugar cerrado para aprovecharse de ellas de las maneras más escatológicamente desdeneables, **Boda Sangrienta 2** mantiene una frescura que pende del hilo del buen sabor de boca de su predecesora.\n\nWeaving sigue teniendo un ángel y equilibrio entre *Final Girl* y héroe de los ochentas, que le permite llevar adelante el protagonismo de manera sobrada. La incorporación de Newton potencia a su compañera, logrando un dúo que juega de memoria, y se siente real.\n\nCon escenas de acción y comedia muy logradas (como la pelea con el gas pimienta), dosis de hemoglobina extrema (ya llegando hacia el final), y reglas delimitadas -que deben cumplirse-, ***Boda Sangrienta 2*** se convierte en un lindo entretenimiento, con límites definidos que permiten potenciar lo lúdico. Quizás no sorprenda, pero sin dudas divierte."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El juego del poder\n\nLa novia que sobrevivió debe enfrentarse no sólo a una familia rica adoradora del diablo, sino a un sistema internacional de gente poderosa que no puede permitir que siga viva. Sin la sorpresa de la primera parte, pero con niveles de violencia y hemoglobina mayores, se estrena ***Boda Sangrienta 2***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Boda Sangrienta 2, comienza momentos después de que Grace (Samara Weaving) sobreviviera al ataque despiadado de la familia Le Domas, cuando descubre que ha alcanzado el siguiente nivel de este juego de pesadilla, y esta vez con su hermana Faith (Kathryn Newton) a su lado."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El factor sorpresa es determinante a la hora de una experiencia audiovisual. En el contrato de buena fé que uno firma con un trailer o un póster al momento de pagar una entrada llega a mejor puerto si existe algo que uno no esperaba ver. Y eso ofrecía la primera parte de *Boda Sangrienta*.\n\n![]({{INLINE_IMAGE:boda-sangrienta-2-04-1024x576.jpg}})\n\nA lo que parecía un survival con cosas de slasher y gore, apelando a la comicidad y exageración del gusto por el asesinato, se le sumaba el factor del satanismo y lo místico como parte del combo. ¿El resultado? Una grata sorpresa que dejó un reguero de buenas impresiones y comentarios en redes sociales.\n\nEso llevó a sus directores, **Matt Bettinelli-Olpin** y **Tyler Gillett**, a pergeñar una continuación ni bien se estrenó su predecesora. ***Boda Sangrienta 2*** tiene todo lo bueno de su primera parte (ritmo, actuaciones, sangre, muertes, comedia) pero sin la sorpresa.\n\n![]({{INLINE_IMAGE:boda-sangrienta-2-03-1024x576.jpg}})\n\nAhora el universo se expande y descubrimos que no sólo la familia de Le Domas tenía hábitos oscuros y asesinos, sino que forma parte de un entramado internacional que se rige por un mandamiento legal a rajatabla (escudriñado por el siempre correcto **Elijah Wood**). La supervivencia de Grace (**Samara Weaving**) abre el juego de tronos por el control del mundo.\n\nY como en toda secuela, todo tiene que ser más grande y ruidoso. Así que conocemos a Faith (**Kathryn Newton**), hermana de la protagonista, a la que desconociamos por la potencia y arbitrariedad de los guionistas. El hecho que en un mundo de satanistas las protagonistas sean *Fé* y *Gracia*, es -por lo menos- pintoresca.\n\n![]({{INLINE_IMAGE:boda-sangrienta-2-01-1024x576.jpg}})\n\n***Boda Sangrienta 2*** no pierde el tiempo. A los cinco minutos las muertes por explosiones de combustión espontánea comienzan a regar los cuerpos, mientras -con una estructura narrativa similar a la saga de *John Wick*– comenzamos a descubrir porqué la situación de vida de Grace es un problema para las elites.\n\nEn un gesto exagerado, pero que se permite por el subgénero al que representa, también descubrimos a los minutos que un grupo de familias controlan el mundo y pueden detener la guerra con Irán a pedir de teléfono. una humorada adelantada a su tiempo y algo incómoda. Que sea el mismísimo **David Cronenberg** (sí, el director) el que interpreta eso, le quita solemnidad.\n\n![]({{INLINE_IMAGE:boda-sangrienta-2-02-1024x576.jpg}})\n\nQuitando la bajada de línea demasiado exagerada de millonarios que llevan mujeres a un lugar cerrado para aprovecharse de ellas de las maneras más escatológicamente desdeneables, **Boda Sangrienta 2** mantiene una frescura que pende del hilo del buen sabor de boca de su predecesora.\n\nWeaving sigue teniendo un ángel y equilibrio entre *Final Girl* y héroe de los ochentas, que le permite llevar adelante el protagonismo de manera sobrada. La incorporación de Newton potencia a su compañera, logrando un dúo que juega de memoria, y se siente real.\n\nCon escenas de acción y comedia muy logradas (como la pelea con el gas pimienta), dosis de hemoglobina extrema (ya llegando hacia el final), y reglas delimitadas -que deben cumplirse-, ***Boda Sangrienta 2*** se convierte en un lindo entretenimiento, con límites definidos que permiten potenciar lo lúdico. Quizás no sorprenda, pero sin dudas divierte."
+        }
+      ]
+    },
+    {
+      "wp_id": 15069,
+      "title": "Proyecto Fin del Mundo: Buscando un símbolo de paz",
+      "slug": "proyecto-fin-del-mundo-cine-ryan-gosgling",
+      "originalUrl": "https://elian.neftis.tv/cine/proyecto-fin-del-mundo-cine-ryan-gosgling/",
+      "publishedAt": "2026-03-20T20:00:00.000Z",
+      "createdAt": "2026-03-20T20:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Andy Weir",
+          "slug": "andy-weir"
+        },
+        {
+          "name": "Christopher Miller",
+          "slug": "christopher-miller"
+        },
+        {
+          "name": "ciencia ficción",
+          "slug": "ciencia-ficcion-2"
+        },
+        {
+          "name": "Drew Goddard",
+          "slug": "drew-goddard"
+        },
+        {
+          "name": "Phil Lord",
+          "slug": "phil-lord"
+        },
+        {
+          "name": "Project Hail Mary",
+          "slug": "project-hail-mary"
+        },
+        {
+          "name": "Proyecto Fin del Mundo",
+          "slug": "proyecto-fin-del-mundo"
+        },
+        {
+          "name": "Ryan Gosling",
+          "slug": "ryan-gosling"
+        }
+      ],
+      "description": "Un astronauta que despierta sólo en el espacio, una amenaza que ataca a todo el universo, un compañero inesperado y la esperanza a pesar de las contradicciones. Y musicalizado con tango y Mercedes Sosa. Aunque no parezca, existe y se llama Proyecto Fin del Mundo.",
+      "cover": {
+        "filename": "proyecto-fin-del-mundo-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-03/proyecto-fin-del-mundo-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/proyecto-fin-del-mundo-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/proyecto-fin-del-mundo-thumbnail.jpg",
+        "alt": "",
+        "bytes": 114567
+      },
+      "inlineImages": [
+        {
+          "filename": "proyecto-fin-del-mundo-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/proyecto-fin-del-mundo-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/proyecto-fin-del-mundo-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/proyecto-fin-del-mundo-01-1024x576.jpg",
+          "bytes": 86070
+        },
+        {
+          "filename": "proyecto-fin-del-mundo-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/proyecto-fin-del-mundo-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/proyecto-fin-del-mundo-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/proyecto-fin-del-mundo-02-1024x576.jpg",
+          "bytes": 86670
+        },
+        {
+          "filename": "proyecto-fin-del-mundo-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/proyecto-fin-del-mundo-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/proyecto-fin-del-mundo-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/proyecto-fin-del-mundo-03-1024x576.jpg",
+          "bytes": 87793
+        },
+        {
+          "filename": "proyecto-fin-del-mundo-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/proyecto-fin-del-mundo-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/proyecto-fin-del-mundo-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/proyecto-fin-del-mundo-04-1024x576.jpg",
+          "bytes": 91788
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Ryan Gosgling, el hombre definitivo\n\nUn astronauta que despierta sólo en el espacio, una amenaza que ataca a todo el universo, un compañero inesperado y la esperanza a pesar de las contradicciones. Y musicalizado con tango y **Mercedes Sosa**. Aunque no parezca, existe y se llama ***Proyecto Fin del Mundo***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El profesor de ciencias Ryland Grace (Ryan Gosling) se despierta en una nave espacial a años luz de su hogar sin recordar quién es ni cómo ha llegado allí. A medida que recupera la memoria, comienza a descubrir su misión: resolver el enigma de la misteriosa sustancia que está provocando la extinción del sol. Debe recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar de la extinción todo lo que hay en la Tierra… pero una amistad inesperada hace que quizá no tenga que hacerlo solo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Nadie se salva solo, un axioma que no parece tal hoy teniendo en cuenta lo discutido que se encuentra. Pero el hombre se desarrolló en sociedad, y ante el peligro se cuidó espalda con espalda con sus pares. Así creció y evolucionó. Ahora, que una nueva amenaza resurge, el peor de nosotros debe compartir conocimientos con otro ser para salvar el universo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/proyecto-fin-del-mundo-01-1024x576.jpg)\n\n***Proyecto Fin del Mundo*** es un faro de esperanza en un mundo actual caótico y oscuro. Dirigida por **Phil Lord y Christopher Miller** (los mismos de *A Lego Movie*, las dos películas del Spiderverse de Spider-Man y *Cloudy with a Chance of Meatballs* -entre otras), se suman **Drew Goddard** y **Andy Weir** en los guiones (que ya participaron en *The Martian*) y protagoniza el incombustible **Ryan Gosgling**.\n\nLa película, basada en un libro del mismo autor que la citada *The Martian*, va construyendo la historia de a poco, con varias líneas narrativas creciendo a la vez, risomáticamente como una raíz encontrando su espacio. Lo que en un principio parece una survival movie en el espacio, termina en una especie de *buddy comedy*, en donde dos protagonistas impensados deben transitar sus diferencias por algo mayor.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/proyecto-fin-del-mundo-02-1024x576.jpg)\n\nPero acá no hay broncas o conflictos, los protagonistas buscan la solución definitiva a un problema universal, unos seres microscópicos que están comiendo soles por todo el espacio. Y allí, el profesor de secundaria **Ryland Grace** (Gosgling) debe descubrir porqué está solo en una nave a años luz de la Tierra, a la vez que nosotros lo descubrimos al mismo tiempo, empatizando -o no- con él.\n\nMiller y Lord entienden a los humanos. Lo hacen con una perspectiva fresca y algo naive, como un adulto con anteojos de niño creyendo que todo puede ser mejor. El otro no es un enemigo, es un futuro aliado. El humor se convierte en un salvataje en tiempos de duda, y la valentía florece incluso en los más cobardes. ***Proyecto Fin del Mundo*** podría sólo ser una película de ciencia ficción, pero es mucho más.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/proyecto-fin-del-mundo-03-1024x576.jpg)\n\nY cómo hay muy buenos chistes (sobre todo a nivel del lenguaje y las palabras), también hay tensión, miedos, fracasos, llantos y dolor. Un equilibrio casi culinario, una receta que emula la complejidad de la humanidad y nuestro deseo de sobrevivir, con elementos dispares y hasta bizarros, pero que maridan a la perfección para dejar un gran sabor de boca.\n\n**Principio de ¡SPOILERS!**\n\nCon cosas de *Interestellar* (el fin de la tierra, los tiempos en el espacio, y las explicaciones científicas) y *Arrival* (la construcción de comunicación con seres de otra galaxia que no entienden el mundo como lo conocemos nosotros), se vuelve tan simple y efectiva que termina permeando mucho más efectivamente. Grace parece sacar a relucir su pata de profesor de secundaria para darnos las herramientas de conocimiento sin abrumarnos.\n\nY la argentinidad al palo, porque la sorpresa sobreviene cuando suena un tango a la media hora de película, y uno dice «mira mira, por lo menos aparecemos así», y luego en el clímax comienza a sonar «Gracias a la vida» en la voz de **Mercedes Sosa** y todo es perplejidad. El cachetazo cultural nos hace sentir parte de algo más grande, y otro coronación de gloria en el archivo de la memoria.\n\n**Fin de ¡SPOILERS!**\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/proyecto-fin-del-mundo-04-1024x576.jpg)\n\n***Proyecto Fin del Mundo*** es larga, casi dos horas y media, pero la complejidad de lo que cuenta podría ser el caldo de cultivo de por lo menos tres películas relativamente buenas. El sincretismo de porqué la cultura, el cine y específicamente la ciencia ficción pueden convertirse en un enlace químico (combinación de átomos para formar compuestos químicos y darle estabilidad al producto resultante) que relatan nuestro pasado, presente y futuro. Una huella de carbono de esperanza en un mar de malas noticias y guerras.\n\nRisueña, inteligente, cómica, empática, gráficamente maravillosa, cálida, y con dos protagonistas completamente angelados y un reparto a la altura, ***Proyecto Fin del Mundo*** es una botella arrojada al universo para recordarnos porqué seguimos existiendo, lo hacemos por lo que amamos, por lo que tememos, por los que vienen, y porque a pesar de todos los miedos y las inseguridades siempre nos podemos convertir en héroes, incluso los más cobardes."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Ryan Gosgling, el hombre definitivo\n\nUn astronauta que despierta sólo en el espacio, una amenaza que ataca a todo el universo, un compañero inesperado y la esperanza a pesar de las contradicciones. Y musicalizado con tango y **Mercedes Sosa**. Aunque no parezca, existe y se llama ***Proyecto Fin del Mundo***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El profesor de ciencias Ryland Grace (Ryan Gosling) se despierta en una nave espacial a años luz de su hogar sin recordar quién es ni cómo ha llegado allí. A medida que recupera la memoria, comienza a descubrir su misión: resolver el enigma de la misteriosa sustancia que está provocando la extinción del sol. Debe recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar de la extinción todo lo que hay en la Tierra… pero una amistad inesperada hace que quizá no tenga que hacerlo solo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Nadie se salva solo, un axioma que no parece tal hoy teniendo en cuenta lo discutido que se encuentra. Pero el hombre se desarrolló en sociedad, y ante el peligro se cuidó espalda con espalda con sus pares. Así creció y evolucionó. Ahora, que una nueva amenaza resurge, el peor de nosotros debe compartir conocimientos con otro ser para salvar el universo.\n\n![]({{INLINE_IMAGE:proyecto-fin-del-mundo-01-1024x576.jpg}})\n\n***Proyecto Fin del Mundo*** es un faro de esperanza en un mundo actual caótico y oscuro. Dirigida por **Phil Lord y Christopher Miller** (los mismos de *A Lego Movie*, las dos películas del Spiderverse de Spider-Man y *Cloudy with a Chance of Meatballs* -entre otras), se suman **Drew Goddard** y **Andy Weir** en los guiones (que ya participaron en *The Martian*) y protagoniza el incombustible **Ryan Gosgling**.\n\nLa película, basada en un libro del mismo autor que la citada *The Martian*, va construyendo la historia de a poco, con varias líneas narrativas creciendo a la vez, risomáticamente como una raíz encontrando su espacio. Lo que en un principio parece una survival movie en el espacio, termina en una especie de *buddy comedy*, en donde dos protagonistas impensados deben transitar sus diferencias por algo mayor.\n\n![]({{INLINE_IMAGE:proyecto-fin-del-mundo-02-1024x576.jpg}})\n\nPero acá no hay broncas o conflictos, los protagonistas buscan la solución definitiva a un problema universal, unos seres microscópicos que están comiendo soles por todo el espacio. Y allí, el profesor de secundaria **Ryland Grace** (Gosgling) debe descubrir porqué está solo en una nave a años luz de la Tierra, a la vez que nosotros lo descubrimos al mismo tiempo, empatizando -o no- con él.\n\nMiller y Lord entienden a los humanos. Lo hacen con una perspectiva fresca y algo naive, como un adulto con anteojos de niño creyendo que todo puede ser mejor. El otro no es un enemigo, es un futuro aliado. El humor se convierte en un salvataje en tiempos de duda, y la valentía florece incluso en los más cobardes. ***Proyecto Fin del Mundo*** podría sólo ser una película de ciencia ficción, pero es mucho más.\n\n![]({{INLINE_IMAGE:proyecto-fin-del-mundo-03-1024x576.jpg}})\n\nY cómo hay muy buenos chistes (sobre todo a nivel del lenguaje y las palabras), también hay tensión, miedos, fracasos, llantos y dolor. Un equilibrio casi culinario, una receta que emula la complejidad de la humanidad y nuestro deseo de sobrevivir, con elementos dispares y hasta bizarros, pero que maridan a la perfección para dejar un gran sabor de boca.\n\n**Principio de ¡SPOILERS!**\n\nCon cosas de *Interestellar* (el fin de la tierra, los tiempos en el espacio, y las explicaciones científicas) y *Arrival* (la construcción de comunicación con seres de otra galaxia que no entienden el mundo como lo conocemos nosotros), se vuelve tan simple y efectiva que termina permeando mucho más efectivamente. Grace parece sacar a relucir su pata de profesor de secundaria para darnos las herramientas de conocimiento sin abrumarnos.\n\nY la argentinidad al palo, porque la sorpresa sobreviene cuando suena un tango a la media hora de película, y uno dice «mira mira, por lo menos aparecemos así», y luego en el clímax comienza a sonar «Gracias a la vida» en la voz de **Mercedes Sosa** y todo es perplejidad. El cachetazo cultural nos hace sentir parte de algo más grande, y otro coronación de gloria en el archivo de la memoria.\n\n**Fin de ¡SPOILERS!**\n\n![]({{INLINE_IMAGE:proyecto-fin-del-mundo-04-1024x576.jpg}})\n\n***Proyecto Fin del Mundo*** es larga, casi dos horas y media, pero la complejidad de lo que cuenta podría ser el caldo de cultivo de por lo menos tres películas relativamente buenas. El sincretismo de porqué la cultura, el cine y específicamente la ciencia ficción pueden convertirse en un enlace químico (combinación de átomos para formar compuestos químicos y darle estabilidad al producto resultante) que relatan nuestro pasado, presente y futuro. Una huella de carbono de esperanza en un mar de malas noticias y guerras.\n\nRisueña, inteligente, cómica, empática, gráficamente maravillosa, cálida, y con dos protagonistas completamente angelados y un reparto a la altura, ***Proyecto Fin del Mundo*** es una botella arrojada al universo para recordarnos porqué seguimos existiendo, lo hacemos por lo que amamos, por lo que tememos, por los que vienen, y porque a pesar de todos los miedos y las inseguridades siempre nos podemos convertir en héroes, incluso los más cobardes."
+        }
+      ]
+    },
+    {
+      "wp_id": 15062,
+      "title": "El testimonio de Ann Lee: bailar, siempre bailar",
+      "slug": "el-testimonio-de-ann-lee-amanda-seyfried",
+      "originalUrl": "https://elian.neftis.tv/cine/el-testimonio-de-ann-lee-amanda-seyfried/",
+      "publishedAt": "2026-03-13T15:00:00.000Z",
+      "createdAt": "2026-03-13T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Amanda Seyfried",
+          "slug": "amanda-seyfried"
+        },
+        {
+          "name": "El testimonio de Ann Lee",
+          "slug": "el-testimonio-de-ann-lee"
+        },
+        {
+          "name": "Mona Fastvold",
+          "slug": "mona-fastvold"
+        },
+        {
+          "name": "The Testament of Ann Lee",
+          "slug": "the-testament-of-ann-lee"
+        }
+      ],
+      "description": "Un culto que salió de Inglaterra, cruzó el charco -cuando viajar era una ruleta rusa- y consiguió enraizarse en un Estados Unidos consumido por su propia guerra interna. El testimonio de Ann Lee es una experiencia potente, incómoda y a la vez hipnótica, que coloca a Amanda Seyfried en el lugar de estrella todo terreno que merece.",
+      "cover": {
+        "filename": "el-testamento-de-ann-lee-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-03/el-testamento-de-ann-lee-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-testamento-de-ann-lee-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-testamento-de-ann-lee-thumbnail.jpg",
+        "alt": "",
+        "bytes": 108050
+      },
+      "inlineImages": [
+        {
+          "filename": "el-testamento-de-ann-lee-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-testamento-de-ann-lee-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-testamento-de-ann-lee-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/el-testamento-de-ann-lee-02-1024x576.jpg",
+          "bytes": 92896
+        },
+        {
+          "filename": "el-testamento-de-ann-lee-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-testamento-de-ann-lee-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-testamento-de-ann-lee-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/el-testamento-de-ann-lee-03-1024x576.jpg",
+          "bytes": 99917
+        },
+        {
+          "filename": "el-testamento-de-ann-lee-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-testamento-de-ann-lee-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-testamento-de-ann-lee-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/el-testamento-de-ann-lee-04-1024x576.jpg",
+          "bytes": 120140
+        },
+        {
+          "filename": "el-testamento-de-ann-lee-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-testamento-de-ann-lee-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-testamento-de-ann-lee-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/el-testamento-de-ann-lee-01-1024x576.jpg",
+          "bytes": 69805
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La historia atravesada por el culto\n\nUn culto que salió de Inglaterra, cruzó el charco -cuando viajar era una ruleta rusa- y consiguió enraizarse en un Estados Unidos consumido por su propia guerra interna. ***El testimonio de Ann Lee*** es una experiencia potente, incómoda y a la vez hipnótica, que coloca a **Amanda Seyfried** en el lugar de estrella todo terreno que merece.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Narra la historia de la protagonista desde su infancia marcada por la pobreza en la Manchester preindustrial, siguiendo por su emigración a Norteamérica y hasta su muerte en 1784, a los 48 años. La película retrata el proceso de creación de la secta shaker, cuyos integrantes rendían culto a través del canto y los movimientos extáticos: actos de devoción vibrantes, exuberantes y de intensa expresividad física. Predicadora de la igualdad de género y social, Ann Lee estaba empeñada en la construcción de una utopía, y el film revela el éxtasis y la agonía de ese proceso apoyado en más de una docena de himnos tradicionales shaker reinterpretados como pasajes escénicos de gran intensidad espiritual."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "La cultura vive de recordar. Es lo que nos hace humanos, lo que nos permite perdurar más allá del tiempo, nos hace eternos, nos permite pararnos de igual a igual con Dios. La directora **Mona Fastvold** (que produjo y escribió *The Brutalist*) decidió jugar sus cartas y dejar algo para la posteridad.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-testamento-de-ann-lee-02-1024x576.jpg)\n\n***El testimonio de Ann Lee*** no es una experiencia sencilla de atravesar, como su protagonista debemos superar estadios de confusión, sorna, aburrimiento y pura fé en un momento de la historia (finales del Siglo XVIII) que no contribuía a encontrar certezas.\n\nDistribuida en tres partes, con los momentos más intensos de la vida de la creadora del culto *shakers*, la experiencia se vuelve más enigmática aún al utilizar el subgénero musical para llevarnos de la mano en la oscuridad, en esta historia real basada en conjeturas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-testamento-de-ann-lee-03-1024x576.jpg)\n\n***El testimonio de Ann Lee*** es un musical, de un drama histórico sobre un culto dónde su creadora abogaba por el celibato como forma de fidelidad, y el baile como forma de conexión. Una historia de más de dos horas y media, que además desnuda una época de cambios profundos y guerras atroces.\n\nLo más sorprendente es la actualidad que exuda. Si quitamos la falta de tecnología de la ecuación, vamos a seguir observando las mismas preguntas, odios, miedos, preguntas y mentiras que atravesamos hoy día. Seguimos buscando algo más allá de esto, y como humanidad hace cuatro mil años que estamos igual.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-testamento-de-ann-lee-04-1024x576.jpg)\n\nAdemás del buen hacer en la puesta en escena y ritmo del montaje en los números musicales, uno de los aspectos más destacable es la fotografía. La mayoría de los planos terminan siendo una obra de arte, aprovechando los focos de luz de las velas, y lo ocre de las vestimentas como lienzo.\n\nPero sin lugar a dudas, lo mejor de ***El testimonio de Ann Lee*** es la actuación de Amanda Seyfried. Una actriz capaz de cantar y bailar con maestría, pero también de hacernos creer que es la elegida, con potencia de liderazgo y fragilidad puesta a prueba a flor de piel. Verla envejecer en pantalla es un regalo de entrega actoral.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-testamento-de-ann-lee-01-1024x576.jpg)\n\n***El testimonio de Ann Lee*** es una historia sobre la creación de un culto que aún hoy sigue vivo, pero también sobre la revolución industrial de Europa, la guerra de secesión en Estados Unidos, los viajes en barco al Nuevo Mundo, el reformismo en la iglesia católica, la decisión sobre el propio cuerpo de la mujer, la misoginia y la censura.\n\nPero también sobre la fé. Sobre creer que otro mundo es posible, que podemos habitar esos paraisos desiertos a través de nuestra verdad, o quizás simplemente gritando, bailando y regocijándonos en la unidad y el amor fraternal. Algo que, hoy día, parece ciencia ficción."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La historia atravesada por el culto\n\nUn culto que salió de Inglaterra, cruzó el charco -cuando viajar era una ruleta rusa- y consiguió enraizarse en un Estados Unidos consumido por su propia guerra interna. ***El testimonio de Ann Lee*** es una experiencia potente, incómoda y a la vez hipnótica, que coloca a **Amanda Seyfried** en el lugar de estrella todo terreno que merece.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Narra la historia de la protagonista desde su infancia marcada por la pobreza en la Manchester preindustrial, siguiendo por su emigración a Norteamérica y hasta su muerte en 1784, a los 48 años. La película retrata el proceso de creación de la secta shaker, cuyos integrantes rendían culto a través del canto y los movimientos extáticos: actos de devoción vibrantes, exuberantes y de intensa expresividad física. Predicadora de la igualdad de género y social, Ann Lee estaba empeñada en la construcción de una utopía, y el film revela el éxtasis y la agonía de ese proceso apoyado en más de una docena de himnos tradicionales shaker reinterpretados como pasajes escénicos de gran intensidad espiritual."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "La cultura vive de recordar. Es lo que nos hace humanos, lo que nos permite perdurar más allá del tiempo, nos hace eternos, nos permite pararnos de igual a igual con Dios. La directora **Mona Fastvold** (que produjo y escribió *The Brutalist*) decidió jugar sus cartas y dejar algo para la posteridad.\n\n![]({{INLINE_IMAGE:el-testamento-de-ann-lee-02-1024x576.jpg}})\n\n***El testimonio de Ann Lee*** no es una experiencia sencilla de atravesar, como su protagonista debemos superar estadios de confusión, sorna, aburrimiento y pura fé en un momento de la historia (finales del Siglo XVIII) que no contribuía a encontrar certezas.\n\nDistribuida en tres partes, con los momentos más intensos de la vida de la creadora del culto *shakers*, la experiencia se vuelve más enigmática aún al utilizar el subgénero musical para llevarnos de la mano en la oscuridad, en esta historia real basada en conjeturas.\n\n![]({{INLINE_IMAGE:el-testamento-de-ann-lee-03-1024x576.jpg}})\n\n***El testimonio de Ann Lee*** es un musical, de un drama histórico sobre un culto dónde su creadora abogaba por el celibato como forma de fidelidad, y el baile como forma de conexión. Una historia de más de dos horas y media, que además desnuda una época de cambios profundos y guerras atroces.\n\nLo más sorprendente es la actualidad que exuda. Si quitamos la falta de tecnología de la ecuación, vamos a seguir observando las mismas preguntas, odios, miedos, preguntas y mentiras que atravesamos hoy día. Seguimos buscando algo más allá de esto, y como humanidad hace cuatro mil años que estamos igual.\n\n![]({{INLINE_IMAGE:el-testamento-de-ann-lee-04-1024x576.jpg}})\n\nAdemás del buen hacer en la puesta en escena y ritmo del montaje en los números musicales, uno de los aspectos más destacable es la fotografía. La mayoría de los planos terminan siendo una obra de arte, aprovechando los focos de luz de las velas, y lo ocre de las vestimentas como lienzo.\n\nPero sin lugar a dudas, lo mejor de ***El testimonio de Ann Lee*** es la actuación de Amanda Seyfried. Una actriz capaz de cantar y bailar con maestría, pero también de hacernos creer que es la elegida, con potencia de liderazgo y fragilidad puesta a prueba a flor de piel. Verla envejecer en pantalla es un regalo de entrega actoral.\n\n![]({{INLINE_IMAGE:el-testamento-de-ann-lee-01-1024x576.jpg}})\n\n***El testimonio de Ann Lee*** es una historia sobre la creación de un culto que aún hoy sigue vivo, pero también sobre la revolución industrial de Europa, la guerra de secesión en Estados Unidos, los viajes en barco al Nuevo Mundo, el reformismo en la iglesia católica, la decisión sobre el propio cuerpo de la mujer, la misoginia y la censura.\n\nPero también sobre la fé. Sobre creer que otro mundo es posible, que podemos habitar esos paraisos desiertos a través de nuestra verdad, o quizás simplemente gritando, bailando y regocijándonos en la unidad y el amor fraternal. Algo que, hoy día, parece ciencia ficción."
+        }
+      ]
+    },
+    {
+      "wp_id": 15058,
+      "title": "Operación Sombra: espionaje made in Oriente",
+      "slug": "operacion-sombra-espionaje-made-in-china",
+      "originalUrl": "https://elian.neftis.tv/cine/operacion-sombra-espionaje-made-in-china/",
+      "publishedAt": "2026-03-09T20:00:00.000Z",
+      "createdAt": "2026-03-09T20:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Jackie Chan",
+          "slug": "jackie-chan"
+        },
+        {
+          "name": "operación sombra",
+          "slug": "operacion-sombra"
+        },
+        {
+          "name": "The Shadow’s Edge",
+          "slug": "the-shadows-edge"
+        }
+      ],
+      "description": "El recontra espionaje vuelve a la pantalla grande, y lo hace con piñas, patadas y uno de los íconos más grandes vivos: Jackie Chan. Tecnología, persecusiones, información filtrada y la sensación de estar viendo una versión oriental de Misión Imposible en Operación Sombra.",
+      "cover": {
+        "filename": "operacion-sombra-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-03/operacion-sombra-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/operacion-sombra-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/operacion-sombra-thumbnail.jpg",
+        "alt": "",
+        "bytes": 207236
+      },
+      "inlineImages": [
+        {
+          "filename": "operacion-sombra-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/operacion-sombra-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/operacion-sombra-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/operacion-sombra-01-1024x576.jpg",
+          "bytes": 54125
+        },
+        {
+          "filename": "operacion-sombra-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/operacion-sombra-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/operacion-sombra-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/operacion-sombra-03-1024x576.jpg",
+          "bytes": 78850
+        },
+        {
+          "filename": "operacion-sombra-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/operacion-sombra-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/operacion-sombra-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/operacion-sombra-04-1024x576.jpg",
+          "bytes": 82210
+        },
+        {
+          "filename": "operacion-sombra-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/operacion-sombra-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/operacion-sombra-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/operacion-sombra-02-1024x576.jpg",
+          "bytes": 74858
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Jackie Chan no se detiene\n\nEl recontra espionaje vuelve a la pantalla grande, y lo hace con piñas, patadas y uno de los íconos más grandes vivos: **Jackie Chan**. Tecnología, persecusiones, información filtrada y la sensación de estar viendo una versión oriental de *Misión Imposible* en ***Operación Sombra***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En Macao, una banda de ladrones profesionales ejecuta golpes quirúrgicos y desaparece como si el mundo entero fuese un punto ciego. Desbordada por un enemigo que entiende la ciudad como un tablero de ajedrez digital, la policía toma una decisión desesperada: sacar del retiro a su mejor experto en vigilancia. Ese hombre es Wong Tak-chong (Jackie Chan), una leyenda de la vieja escuela que vuelve a la calle para enfrentar a “La Sombra”, un criminal que lleva décadas escapando y que ahora prepara el golpe más grande de su vida. En una cacería donde cada cámara puede mentir y cada dato puede ser una trampa, la única salida es mirar distinto… y pelear de cerca."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Ya no hay ninguna sorpresa entre los amantes del séptimo arte: el cine oriental es mainstream, popular y hoy se está convirtiendo en un negocio redituable para zonas tan alejadas como Argentina. Así que se celebra cada estreno en pantalla grande de películas capaces aún de dejarnos con la boca abierta.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/operacion-sombra-01-1024x576.jpg)\n\n***Operación Sombra (The Shadow’s Edge)*** planta bandera desde su secuencia inicial. Una persecución por las calles de Macao con disfraces, máscaras, gente realizando malabares corporales y tecnología aplicada. Un espectáculo que no da respiro y setea el scope que ofrece.\n\nLos buenos fallan, y un problema de seguridad informática demuestra que es momento de volver a las bases de lo analógico y ahí llega **Wong Tak-chong (Jackie Chan)**. Lo destacable es la capacidad del actor no sólo de seguir siendo efectivo en sus escenas de pelea, sino también de emocionar y poner el foco en su experiencia como mentor y responsable antiguo del cuerpo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/operacion-sombra-03-1024x576.jpg)\n\nA partir de allí lo que podría ser «otra de espías» se convierte en un juego del gato y el ratón, donde ambos lados tienen pequeñas victorias y derrotas. La sombra del título es un villano que vivió en la oscuridad durante decenas de años, y un error de su banda lo deja expuesto. Una chance de cerrar heridas del pasado.\n\nLa cantidad de situaciones de tensión, de espionaje y contra-espionaje, de información falsa o de sorpresas sólo se equipara a la presencia de ambos protagonistas, que cada vez que aparecen en plano uno no puede dejar de posar su mirada sobre ellos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/operacion-sombra-04-1024x576.jpg)\n\n***Operación Sombra*** es una crítica al uso excesivo de la tecnología, pero también un aviso sobre el control de la misma. Si no es el pueblo quien la utiliza, ¿qué fuerzas oscuras pueden aprovecharse de ella para dar una imagen falsa y adquirir aún más poder? La sutileza sobre este punto es otro de los grandes aciertos.\n\nLas escenas de acción no dejan respirar, cada plano parece pensado al detalle, mientras que el ritmo se mueve en una cadencia absolutamente efectiva, cada corte respira acorde a la secuencia de la que forma parte. Mientras que las pausas y los silencios ganan volúmen en comparación.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/operacion-sombra-02-1024x576.jpg)\n\nY ahí es dónde más brilla Chan, con un personaje cansado y melancólico, con una venganza agónica en su mirada. Conocer su pasado es sumergirse en la tristeza, y la interpretación del actor nos vuelve parte de su mundo y nos pone de su lado. La luz desde el dolor, la fórmula de la esperanza.\n\nUna historia plagada de momentos tensos, de idas y vueltas, peleas coreografiadas a la perfección y persecusiones que duran lo que deben durar. ***Operación Sombra*** vuelve a demostrar porqué el cine chino (acá también co-produce Hong Kong) es hoy parte de la hegemonía. Para no perderse este espectáculo en pantalla grande."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Jackie Chan no se detiene\n\nEl recontra espionaje vuelve a la pantalla grande, y lo hace con piñas, patadas y uno de los íconos más grandes vivos: **Jackie Chan**. Tecnología, persecusiones, información filtrada y la sensación de estar viendo una versión oriental de *Misión Imposible* en ***Operación Sombra***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En Macao, una banda de ladrones profesionales ejecuta golpes quirúrgicos y desaparece como si el mundo entero fuese un punto ciego. Desbordada por un enemigo que entiende la ciudad como un tablero de ajedrez digital, la policía toma una decisión desesperada: sacar del retiro a su mejor experto en vigilancia. Ese hombre es Wong Tak-chong (Jackie Chan), una leyenda de la vieja escuela que vuelve a la calle para enfrentar a “La Sombra”, un criminal que lleva décadas escapando y que ahora prepara el golpe más grande de su vida. En una cacería donde cada cámara puede mentir y cada dato puede ser una trampa, la única salida es mirar distinto… y pelear de cerca."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Ya no hay ninguna sorpresa entre los amantes del séptimo arte: el cine oriental es mainstream, popular y hoy se está convirtiendo en un negocio redituable para zonas tan alejadas como Argentina. Así que se celebra cada estreno en pantalla grande de películas capaces aún de dejarnos con la boca abierta.\n\n![]({{INLINE_IMAGE:operacion-sombra-01-1024x576.jpg}})\n\n***Operación Sombra (The Shadow’s Edge)*** planta bandera desde su secuencia inicial. Una persecución por las calles de Macao con disfraces, máscaras, gente realizando malabares corporales y tecnología aplicada. Un espectáculo que no da respiro y setea el scope que ofrece.\n\nLos buenos fallan, y un problema de seguridad informática demuestra que es momento de volver a las bases de lo analógico y ahí llega **Wong Tak-chong (Jackie Chan)**. Lo destacable es la capacidad del actor no sólo de seguir siendo efectivo en sus escenas de pelea, sino también de emocionar y poner el foco en su experiencia como mentor y responsable antiguo del cuerpo.\n\n![]({{INLINE_IMAGE:operacion-sombra-03-1024x576.jpg}})\n\nA partir de allí lo que podría ser «otra de espías» se convierte en un juego del gato y el ratón, donde ambos lados tienen pequeñas victorias y derrotas. La sombra del título es un villano que vivió en la oscuridad durante decenas de años, y un error de su banda lo deja expuesto. Una chance de cerrar heridas del pasado.\n\nLa cantidad de situaciones de tensión, de espionaje y contra-espionaje, de información falsa o de sorpresas sólo se equipara a la presencia de ambos protagonistas, que cada vez que aparecen en plano uno no puede dejar de posar su mirada sobre ellos.\n\n![]({{INLINE_IMAGE:operacion-sombra-04-1024x576.jpg}})\n\n***Operación Sombra*** es una crítica al uso excesivo de la tecnología, pero también un aviso sobre el control de la misma. Si no es el pueblo quien la utiliza, ¿qué fuerzas oscuras pueden aprovecharse de ella para dar una imagen falsa y adquirir aún más poder? La sutileza sobre este punto es otro de los grandes aciertos.\n\nLas escenas de acción no dejan respirar, cada plano parece pensado al detalle, mientras que el ritmo se mueve en una cadencia absolutamente efectiva, cada corte respira acorde a la secuencia de la que forma parte. Mientras que las pausas y los silencios ganan volúmen en comparación.\n\n![]({{INLINE_IMAGE:operacion-sombra-02-1024x576.jpg}})\n\nY ahí es dónde más brilla Chan, con un personaje cansado y melancólico, con una venganza agónica en su mirada. Conocer su pasado es sumergirse en la tristeza, y la interpretación del actor nos vuelve parte de su mundo y nos pone de su lado. La luz desde el dolor, la fórmula de la esperanza.\n\nUna historia plagada de momentos tensos, de idas y vueltas, peleas coreografiadas a la perfección y persecusiones que duran lo que deben durar. ***Operación Sombra*** vuelve a demostrar porqué el cine chino (acá también co-produce Hong Kong) es hoy parte de la hegemonía. Para no perderse este espectáculo en pantalla grande."
+        }
+      ]
+    },
+    {
+      "wp_id": 15036,
+      "title": "Hoppers: Operación Castor – El fin de la inocencia",
+      "slug": "hoppers-operacion-castor-pixar-animacion",
+      "originalUrl": "https://elian.neftis.tv/cine/hoppers-operacion-castor-pixar-animacion/",
+      "publishedAt": "2026-03-06T15:00:00.000Z",
+      "createdAt": "2026-03-06T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "animación",
+          "slug": "animacion-2"
+        },
+        {
+          "name": "Hoppers",
+          "slug": "hoppers"
+        },
+        {
+          "name": "Hoppers: Operación Castor",
+          "slug": "hoppers-operacion-castor"
+        },
+        {
+          "name": "pixar",
+          "slug": "pixar"
+        }
+      ],
+      "description": "¿Una película original en tiempos de secuelas, reboots y franquicias multidisciplinarias? ¿Sabes lo loco que suena eso? ¿Y que además hable sobre el respeto a la biodiversidad, los políticos corruptos y poderosos, y la posibilidad de tomar el poder por la fuerza? Esto es Hoppers: Operación Castor, lo nuevo de Pixar.",
+      "cover": {
+        "filename": "Hoppers-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-03/Hoppers-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Hoppers-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Hoppers-thumbnail.jpg",
+        "alt": "",
+        "bytes": 130655
+      },
+      "inlineImages": [
+        {
+          "filename": "Hoppers-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Hoppers-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Hoppers-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/Hoppers-01-1024x576.jpg",
+          "bytes": 79480
+        },
+        {
+          "filename": "Hoppers-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Hoppers-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Hoppers-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/Hoppers-02-1024x576.jpg",
+          "bytes": 79523
+        },
+        {
+          "filename": "Hoppers-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Hoppers-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Hoppers-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/Hoppers-04-1024x576.jpg",
+          "bytes": 79111
+        },
+        {
+          "filename": "Hoppers-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Hoppers-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Hoppers-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/Hoppers-03-1024x576.jpg",
+          "bytes": 68260
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Pixar animándose a probar cosas nuevas\n\n¿Una película original en tiempos de secuelas, reboots y franquicias multidisciplinarias? ¿Sabes lo loco que suena eso? ¿Y que además hable sobre el respeto a la biodiversidad, los políticos corruptos y poderosos, y la posibilidad de tomar el poder por la fuerza? Esto es ***Hoppers: Operación Castor***, lo nuevo de **Pixar**.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La amante de los animales Mabel (voz en inglés de Piper Curda) aprovecha la oportunidad de utilizar una nueva tecnología para “trasladar” su conciencia a un castor robótico realista y comunicarse directamente con los animales. A medida que descubre misterios del mundo animal más allá de lo que jamás hubiera imaginado, Mabel se hace amiga del carismático castor Rey George (voz en inglés de Bobby Moynihan) y debe reunir a todo el reino animal para enfrentarse a una gran amenaza humana inminente: el persuasivo alcalde Jerry (voz en inglés de Jon Hamm)."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "«Es para nenes» es la frase de cabecera a la hora de hablar de películas animadas. Algo que con el tiempo, y diversos ejemplos que destruyeron la taquilla, se fue convirtiendo en una discusión abierta. ¿Es posible utilizar la animación para moldear valores en la niñez? Por supuesto que si. Casi que es su función primaria.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Hoppers-01-1024x576.jpg)\n\nEn la antigüedad ese espacio estaba tomado por los cuentos de los **Hermanos Grimm** o las fábulas orientales, luego de unos siglos eso se fue invisibilizando hasta llegar a hoy. La hegemonía y el acceso irrestricto a la información convirtió a esas «historias aleccionadoras ejemplares y populares» en un susurro de algo que existe debajo de todos los tik toks que ven los nenes indiscriminadamente.\n\n¿Los productos culturales deberían ser sólo entretenimiento? Pregunta válida y que desnuda ciertos intentos -vetustos y perdedores- de los últimos años por poner una agenda o una temática por encima de lo que se relata, despertando a las fieras de «las-buenas-costumbres-y-con-mis-hijos-no», ensuciando la conversación.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Hoppers-02-1024x576.jpg)\n\nQuien hubiese imaginado que lo ideal es simplemente crear una historia llena de imaginación, ideas jugadas, que no duda en meterse con temas escabrosos como la muerte o la corrupción, pero que lo haga sin perder su halo lúdico y sentimental, poniendo bajo el reflector los valores que construyen una sociedad más justa y consciente.\n\n***Hoppers: Operación Castor*** presenta a **Mabel**, una chica que perdió a su abuela y está por perder el estanque dónde disfrutaba de las enseñanzas de ella. Un espacio en medio de la urbanización desmedida de Jerry, un alcalde mentiroso, cobarde y por sobre todas las cosas corrupto. La solución, utilizar un experimento secreto dónde el cerebro humano se mete en un robot animal hiper-realista.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Hoppers-04-1024x576.jpg)\n\n¿Tiene algún asidero todo esto? ¿Es que nadie sabía que era posible esa tecnología? ¿Por qué se desarrolla en un lugar tan poco tecno-diversificado? Bueno, es una película para chicos, y no se detiene a explicar cosas por demás, sino -a través de una idea fresca y llena de posibilidades- a sentar las bases del juego narrativo que propone.\n\nMabel debe convencer a los animales que vuelvan al estanque, para así evitar una construcción urbana que termine por destruir el espacio. Pero no contaba con el accionar corrupto del político de turno, que instaló unos falsos árboles con sonidos sólo audibles por el reino animal que los aleja. La unión inter especie, como una suerte de sindicato, llevará al enfrentamiento definitivo entre animales y humanos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Hoppers-03-1024x576.jpg)\n\n***Hoppers: Operación Castor*** está llena de ideas divertidas, algunas veces oscuras, pero sobre todo con urgencia para hacer algo distinto. Abreva en el cine de terror de los 50s, en las películas de animales asesinos y en las intrigas palaciegas para crear una historia que se apalanca en el compañerismo, el destino de grandeza y en no olvidar las raíces. Bueno, y en el medio animalitos que hablan.\n\nCon ideas visuales metatextuales (cuando los animales se ven entre ellos, gráficamente son antropomórficos y *cartoon*, mientras que si los ven humanos no tienen expresiones), una dosis de terror pocas veces utilizada (como en el corto de *Toy Story*) y mucho chiste físico, **Pixar** lo volvió a lograr. Y cada año es más difícil, por lo que se celebra."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Pixar animándose a probar cosas nuevas\n\n¿Una película original en tiempos de secuelas, reboots y franquicias multidisciplinarias? ¿Sabes lo loco que suena eso? ¿Y que además hable sobre el respeto a la biodiversidad, los políticos corruptos y poderosos, y la posibilidad de tomar el poder por la fuerza? Esto es ***Hoppers: Operación Castor***, lo nuevo de **Pixar**.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La amante de los animales Mabel (voz en inglés de Piper Curda) aprovecha la oportunidad de utilizar una nueva tecnología para “trasladar” su conciencia a un castor robótico realista y comunicarse directamente con los animales. A medida que descubre misterios del mundo animal más allá de lo que jamás hubiera imaginado, Mabel se hace amiga del carismático castor Rey George (voz en inglés de Bobby Moynihan) y debe reunir a todo el reino animal para enfrentarse a una gran amenaza humana inminente: el persuasivo alcalde Jerry (voz en inglés de Jon Hamm)."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "«Es para nenes» es la frase de cabecera a la hora de hablar de películas animadas. Algo que con el tiempo, y diversos ejemplos que destruyeron la taquilla, se fue convirtiendo en una discusión abierta. ¿Es posible utilizar la animación para moldear valores en la niñez? Por supuesto que si. Casi que es su función primaria.\n\n![]({{INLINE_IMAGE:Hoppers-01-1024x576.jpg}})\n\nEn la antigüedad ese espacio estaba tomado por los cuentos de los **Hermanos Grimm** o las fábulas orientales, luego de unos siglos eso se fue invisibilizando hasta llegar a hoy. La hegemonía y el acceso irrestricto a la información convirtió a esas «historias aleccionadoras ejemplares y populares» en un susurro de algo que existe debajo de todos los tik toks que ven los nenes indiscriminadamente.\n\n¿Los productos culturales deberían ser sólo entretenimiento? Pregunta válida y que desnuda ciertos intentos -vetustos y perdedores- de los últimos años por poner una agenda o una temática por encima de lo que se relata, despertando a las fieras de «las-buenas-costumbres-y-con-mis-hijos-no», ensuciando la conversación.\n\n![]({{INLINE_IMAGE:Hoppers-02-1024x576.jpg}})\n\nQuien hubiese imaginado que lo ideal es simplemente crear una historia llena de imaginación, ideas jugadas, que no duda en meterse con temas escabrosos como la muerte o la corrupción, pero que lo haga sin perder su halo lúdico y sentimental, poniendo bajo el reflector los valores que construyen una sociedad más justa y consciente.\n\n***Hoppers: Operación Castor*** presenta a **Mabel**, una chica que perdió a su abuela y está por perder el estanque dónde disfrutaba de las enseñanzas de ella. Un espacio en medio de la urbanización desmedida de Jerry, un alcalde mentiroso, cobarde y por sobre todas las cosas corrupto. La solución, utilizar un experimento secreto dónde el cerebro humano se mete en un robot animal hiper-realista.\n\n![]({{INLINE_IMAGE:Hoppers-04-1024x576.jpg}})\n\n¿Tiene algún asidero todo esto? ¿Es que nadie sabía que era posible esa tecnología? ¿Por qué se desarrolla en un lugar tan poco tecno-diversificado? Bueno, es una película para chicos, y no se detiene a explicar cosas por demás, sino -a través de una idea fresca y llena de posibilidades- a sentar las bases del juego narrativo que propone.\n\nMabel debe convencer a los animales que vuelvan al estanque, para así evitar una construcción urbana que termine por destruir el espacio. Pero no contaba con el accionar corrupto del político de turno, que instaló unos falsos árboles con sonidos sólo audibles por el reino animal que los aleja. La unión inter especie, como una suerte de sindicato, llevará al enfrentamiento definitivo entre animales y humanos.\n\n![]({{INLINE_IMAGE:Hoppers-03-1024x576.jpg}})\n\n***Hoppers: Operación Castor*** está llena de ideas divertidas, algunas veces oscuras, pero sobre todo con urgencia para hacer algo distinto. Abreva en el cine de terror de los 50s, en las películas de animales asesinos y en las intrigas palaciegas para crear una historia que se apalanca en el compañerismo, el destino de grandeza y en no olvidar las raíces. Bueno, y en el medio animalitos que hablan.\n\nCon ideas visuales metatextuales (cuando los animales se ven entre ellos, gráficamente son antropomórficos y *cartoon*, mientras que si los ven humanos no tienen expresiones), una dosis de terror pocas veces utilizada (como en el corto de *Toy Story*) y mucho chiste físico, **Pixar** lo volvió a lograr. Y cada año es más difícil, por lo que se celebra."
+        }
+      ]
+    },
+    {
+      "wp_id": 15008,
+      "title": "El día del fin del mundo: Migración – Rito de pasaje",
+      "slug": "el-dia-del-fin-del-mundo-migracion-pelicula",
+      "originalUrl": "https://elian.neftis.tv/cine/el-dia-del-fin-del-mundo-migracion-pelicula/",
+      "publishedAt": "2026-02-05T21:00:00.000Z",
+      "createdAt": "2026-02-05T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "El día del fin del mundo",
+          "slug": "el-dia-del-fin-del-mundo"
+        },
+        {
+          "name": "El día del fin del mundo: Migración",
+          "slug": "el-dia-del-fin-del-mundo-migracion"
+        },
+        {
+          "name": "Gerard Butler",
+          "slug": "gerard-butler"
+        },
+        {
+          "name": "Morena Baccarin",
+          "slug": "morena-baccarin"
+        },
+        {
+          "name": "Ric Roman Waugh",
+          "slug": "ric-roman-waugh"
+        }
+      ],
+      "description": "Gerard Butler se convirtió en un héroe de acción carismático y familiar, y todo eso lo usa en El día del fin del mundo: Migración, la secuela de una pequeña película post-apocalíptica que ahora redobla su apuesta por escenarios gigantes y mucha mala suerte.",
+      "cover": {
+        "filename": "greenland2-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-03/greenland2-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/greenland2-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/greenland2-thumbnail.jpg",
+        "alt": "",
+        "bytes": 97058
+      },
+      "inlineImages": [
+        {
+          "filename": "greenland2-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/greenland2-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/greenland2-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/greenland2-01-1024x576.jpg",
+          "bytes": 59155
+        },
+        {
+          "filename": "greenland2-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/greenland2-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/greenland2-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/greenland2-02-1024x576.jpg",
+          "bytes": 58629
+        },
+        {
+          "filename": "greenland2-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/greenland2-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/greenland2-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/greenland2-03-1024x576.jpg",
+          "bytes": 66634
+        },
+        {
+          "filename": "greenland2-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/greenland2-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/greenland2-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-03/greenland2-04-1024x576.jpg",
+          "bytes": 57836
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## This is… THE END OF THE WORLD\n\n**Gerard Butler** se convirtió en un héroe de acción carismático y familiar, y todo eso lo usa en ***El día del fin del mundo: Migración***, la secuela de una pequeña película post-apocalíptica que ahora redobla su apuesta por escenarios gigantes y mucha mala suerte.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Tras el impacto de un cometa que devastó gran parte de la Tierra, sigue a la familia Garrity, obligada a abandonar la seguridad de su búnker en Groenlandia y recorrer un mundo devastado en busca de un nuevo hogar."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Vivimos tiempos oscuros. En general, en el mundo. Pero también en el cine, dónde los relatos post-apocalípticos se vuelven más y más comunes y… cercanos. ¡Pero lo primero es la familia! Y el trío conformado por John Garrity (**Gerard Butler**), Allison Garrity (**Morena Baccarin**) y Nathan Garrity (**Roman Griffin Davis**) vuelven en ***El día del fin del mundo: Migración***.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/greenland2-01-1024x576.jpg)\n\nEl director **Ric Roman Waugh** (que dirigió la primera parte, y varias otras películas de Butler) vuelve a meternos de lleno en este mundo dónde un gran meteorito no sólo impactó de lleno en el planeta Tierra, sino que sus restos siguen polulando y siendo un peligro para el futuro inmediato.\n\nLa familia Garrity había hecho lo imposible y lo impensado durante la extinción, pero lograron llegar a Groenlandia, que parecía ser el paraíso dónde la humanidad podía reconstruirse. Pero no. Estamos cinco años luego de los eventos de la primera (aunque la edad del hijo no cierra) y el planeta está deshaciéndose de a poco por las consecuencias del meteorito.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/greenland2-02-1024x576.jpg)\n\nCaídas intempestivas de pedazos de roca del espacio, lluvias electromagnéticas gigantes, tsunamis y terremotos son algunos de los peligros que este *Brave New World* tiene para ofrecer. Y allí aparece un nuevo paraíso perdido, una nueva posibilidad: Francia.\n\nEn el verosímil de esta película, el lugar del cráter originario puede ser el espacio biodiverso para encontrar posiblidades de supervivencia. Y la familia debe viajar obligadamente allí. En ese camino, lo del padre de familia puede tener similitudes a **Moisés** o al **César** de *Planet of the Apes*: el rito de pasaje al mundo prometido.\n\nMientras la primera parte ponía el acento en la supervivencia a niveles más familiares, personales y humanos, acá estamos ante una suerte de *World War Z* (2013) pero en lugar de zombies, con post-apocalipsis. Los Garrity viven yendo de punto en punto, y cada vez que llegan algo se rompe y deben huir.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/greenland2-03-1024x576.jpg)\n\nCómo mancha venenosa, cada ayuda o solución se termina empastando o arruinando por la llegada de esta familia amante del número 13. Pero el nuevo mundo tampoco ayuda: además de los cambios climáticos, la humanidad decidió entrar en guerra por el cráter, así que además tendrán que superar secuencias que parecen imitaciones de *1917* (2019).\n\nA nivel efectos visuales y *scope*, ***El día del fin del mundo: Migración*** se ve muchísimo más grande y espectacular, pero pierde seriamente en su sustancia, en el sustrato que le daba vida a su primera parte: lo humano como piedra fundacional de la supervivencia. Si no nos importan los humanos, ¿por qué nos importaría que sobrevivan?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/greenland2-04-1024x576.jpg)\n\nY eso es en parte por lo estructural, las situaciones son demasiadas y siempre ocurre lo mismo: la familia está en peligro, alguien los salva, van al lugar de esa persona y algo pasa que esa persona muere o desaparece. Eso hace que nunca lleguemos a conectar. Y mientras que **Butler** y **Baccarin** despliegan sus pilotos automáticos con oficio, lo de **Davis** es «no sé que hago acá, pero estuve en Jojos».\n\n***El día del fin del mundo: Migración*** es una experiencia para vivir en pantalla grande, con escenarios espectaculares e imágenes post-apocalípticas que inundan las retinas. Pero falla en lo más importante: el valor de lo humano. Quizás sea otra muestra del mundo actual en el que vivimos."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## This is… THE END OF THE WORLD\n\n**Gerard Butler** se convirtió en un héroe de acción carismático y familiar, y todo eso lo usa en ***El día del fin del mundo: Migración***, la secuela de una pequeña película post-apocalíptica que ahora redobla su apuesta por escenarios gigantes y mucha mala suerte.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Tras el impacto de un cometa que devastó gran parte de la Tierra, sigue a la familia Garrity, obligada a abandonar la seguridad de su búnker en Groenlandia y recorrer un mundo devastado en busca de un nuevo hogar."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Vivimos tiempos oscuros. En general, en el mundo. Pero también en el cine, dónde los relatos post-apocalípticos se vuelven más y más comunes y… cercanos. ¡Pero lo primero es la familia! Y el trío conformado por John Garrity (**Gerard Butler**), Allison Garrity (**Morena Baccarin**) y Nathan Garrity (**Roman Griffin Davis**) vuelven en ***El día del fin del mundo: Migración***.\n\n![]({{INLINE_IMAGE:greenland2-01-1024x576.jpg}})\n\nEl director **Ric Roman Waugh** (que dirigió la primera parte, y varias otras películas de Butler) vuelve a meternos de lleno en este mundo dónde un gran meteorito no sólo impactó de lleno en el planeta Tierra, sino que sus restos siguen polulando y siendo un peligro para el futuro inmediato.\n\nLa familia Garrity había hecho lo imposible y lo impensado durante la extinción, pero lograron llegar a Groenlandia, que parecía ser el paraíso dónde la humanidad podía reconstruirse. Pero no. Estamos cinco años luego de los eventos de la primera (aunque la edad del hijo no cierra) y el planeta está deshaciéndose de a poco por las consecuencias del meteorito.\n\n![]({{INLINE_IMAGE:greenland2-02-1024x576.jpg}})\n\nCaídas intempestivas de pedazos de roca del espacio, lluvias electromagnéticas gigantes, tsunamis y terremotos son algunos de los peligros que este *Brave New World* tiene para ofrecer. Y allí aparece un nuevo paraíso perdido, una nueva posibilidad: Francia.\n\nEn el verosímil de esta película, el lugar del cráter originario puede ser el espacio biodiverso para encontrar posiblidades de supervivencia. Y la familia debe viajar obligadamente allí. En ese camino, lo del padre de familia puede tener similitudes a **Moisés** o al **César** de *Planet of the Apes*: el rito de pasaje al mundo prometido.\n\nMientras la primera parte ponía el acento en la supervivencia a niveles más familiares, personales y humanos, acá estamos ante una suerte de *World War Z* (2013) pero en lugar de zombies, con post-apocalipsis. Los Garrity viven yendo de punto en punto, y cada vez que llegan algo se rompe y deben huir.\n\n![]({{INLINE_IMAGE:greenland2-03-1024x576.jpg}})\n\nCómo mancha venenosa, cada ayuda o solución se termina empastando o arruinando por la llegada de esta familia amante del número 13. Pero el nuevo mundo tampoco ayuda: además de los cambios climáticos, la humanidad decidió entrar en guerra por el cráter, así que además tendrán que superar secuencias que parecen imitaciones de *1917* (2019).\n\nA nivel efectos visuales y *scope*, ***El día del fin del mundo: Migración*** se ve muchísimo más grande y espectacular, pero pierde seriamente en su sustancia, en el sustrato que le daba vida a su primera parte: lo humano como piedra fundacional de la supervivencia. Si no nos importan los humanos, ¿por qué nos importaría que sobrevivan?\n\n![]({{INLINE_IMAGE:greenland2-04-1024x576.jpg}})\n\nY eso es en parte por lo estructural, las situaciones son demasiadas y siempre ocurre lo mismo: la familia está en peligro, alguien los salva, van al lugar de esa persona y algo pasa que esa persona muere o desaparece. Eso hace que nunca lleguemos a conectar. Y mientras que **Butler** y **Baccarin** despliegan sus pilotos automáticos con oficio, lo de **Davis** es «no sé que hago acá, pero estuve en Jojos».\n\n***El día del fin del mundo: Migración*** es una experiencia para vivir en pantalla grande, con escenarios espectaculares e imágenes post-apocalípticas que inundan las retinas. Pero falla en lo más importante: el valor de lo humano. Quizás sea otra muestra del mundo actual en el que vivimos."
+        }
+      ]
+    }
+  ]
+}

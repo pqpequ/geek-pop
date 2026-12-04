@@ -1,0 +1,1372 @@
+{
+  "batch": "Batch 4",
+  "batchNumber": 4,
+  "generatedAt": "2026-12-04T18:04:01.020Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-04",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 14992,
+      "title": "Sin Piedad: Justicia digital en formato beta",
+      "slug": "sin-piedad-mercy-ia-chris-pratt-ferguson",
+      "originalUrl": "https://elian.neftis.tv/cine/sin-piedad-mercy-ia-chris-pratt-ferguson/",
+      "publishedAt": "2026-01-23T15:00:00.000Z",
+      "createdAt": "2026-01-23T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Chris Pratt",
+          "slug": "chris-pratt"
+        },
+        {
+          "name": "Mercy",
+          "slug": "mercy"
+        },
+        {
+          "name": "Rebecca Ferguson",
+          "slug": "rebecca-ferguson"
+        },
+        {
+          "name": "Sin piedad",
+          "slug": "sin-piedad"
+        },
+        {
+          "name": "Timur Bekmambetov",
+          "slug": "timur-bekmambetov"
+        }
+      ],
+      "description": "¿Qué sucedería si te despertás y estás agarrado a una silla teniendo noventa minutos para convencer a una Inteligencia Artificial que no asesinaste a tu esposa? Timur Bekmambetov (Night Watch, Wanted) se une a Chris Pratt y Rebecca Ferguson en un policial futurista con espíritu de reality show de jueces y jurados.",
+      "cover": {
+        "filename": "sin-piedad-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-04/sin-piedad-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/sin-piedad-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/sin-piedad-thumbnail.jpg",
+        "alt": "",
+        "bytes": 120819
+      },
+      "inlineImages": [
+        {
+          "filename": "sin-piedad-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/sin-piedad-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/sin-piedad-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/sin-piedad-03-1024x576.jpg",
+          "bytes": 65165
+        },
+        {
+          "filename": "sin-piedad-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/sin-piedad-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/sin-piedad-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/sin-piedad-01-1024x576.jpg",
+          "bytes": 56042
+        },
+        {
+          "filename": "sin-piedad-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/sin-piedad-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/sin-piedad-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/sin-piedad-02-1024x576.jpg",
+          "bytes": 83849
+        },
+        {
+          "filename": "sin-piedad-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/sin-piedad-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/sin-piedad-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/sin-piedad-04-1024x576.jpg",
+          "bytes": 75324
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## ¿Sueñan los robots con la justicia?\n\n¿Qué sucedería si te despertás y estás agarrado a una silla teniendo noventa minutos para convencer a una Inteligencia Artificial que no asesinaste a tu esposa? **Timur Bekmambetov** (*Night Watch, Wanted*) se une a **Chris Pratt** y **Rebecca Ferguson** en un policial futurista con espíritu de reality show de jueces y jurados.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En un futuro próximo, un detective (Chris Pratt) es acusado de asesinar a su esposa. Tiene 90 minutos para demostrar su inocencia ante la Jueza de la I.A. avanzada (Rebecca Ferguson), a la que él mismo defendió en su día, antes de que esta decida su destino."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "***Sin Piedad*** (*Mercy* en el nombre original, o sea Piedad… todo lo contrario) parece una película panfletaria, aunque no queda claro para que lado del espectro, ya que termina contradiciéndose a sí misma llegando hacia el final. Sin embargo, es una experiencia divertida y diferente a la mayoría de las propuestas hoy.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/sin-piedad-03-1024x576.jpg)\n\nLa historia inicia en un lugar donde tanto el protagonista como nosotros, no entendemos que sucede. En un mundo futurista y bastante oscuro, similar al presente que habitamos, el gobierno de Estados Unidos tiene desbordada la situación por la segregación social, las drogas y la pobreza. Por esto, decidió automatizar los juicios con IA, para impartir justicia con mayor rápidez.\n\n**Chris Raven** (**Chris Pratt**) es un policía de peso, ya que fue el primero en llevar ante este sistema a un reo, logrando reunir las pruebas necesarias a través del acceso irrestricto a toda la tecnología posible. En este futuro no existe la privacidad, tampoco la humanidad y la empatía; una máquina va a tener acceso a todos tus datos y con eso va a tomar una decisión inapelable.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/sin-piedad-01-1024x576.jpg)\n\nLa Jueza **Maddox** (**Rebecca Ferguson**) es la IA encargada de llevar a cabo el juicio. Y allí reside lo más interesante de Sin Piedad: todo lo que sucede se ve en tiempo real, y a través de diversos artificios tecnológicos que habitamos hoy (videollamadas, accesos a celulares, cámaras de seguridad, etc).\n\nAsí, mientras el protagonista está atrapado sin poder moverse en una silla como acusado, la acción no se detiene permitiendo que la historia avance, con Pratt eligiendo las pruebas a su favor para mostrar su inocencia. La historia termina siendo una mezcla entre *El Fugitivo* y *Minority Report.*\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/sin-piedad-02-1024x576.jpg)\n\nCuando es necesario, la IA vuelve al pasado y va armando el rompecabezas que obviamente deja mal parado a nuestro héroe en un principio, para luego ir mostrando la extrañeza de cosas que no cierran. Hasta la mitad del metraje eso genera un buen clima de thriller policial, pero luego comienzan las arbitrariedades y ahí todo se cae como un castillo de cartas.\n\nDesde el guión la historia no se construye desde la causalidad, el final parece haber sido inamovible y todo entonces tenía que encajar sobre él, haciendo que aparezcan situaciones que rozan lo ridículo hacia el tercer acto. Personajes haciendo cosas (o no haciéndolas) que terminan siendo una especie de *NPC* (*Non Player Character*, Personaje no jugador en la jerga de los videojuegos) sin razón.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/sin-piedad-04-1024x576.jpg)\n\nPero quizás el peor error esté en el cambio político que proponen con la IA en el clímax del tercer acto. En un mundo dónde todo es exageradamente derechoso (los pobres son malos, las drogas son culpa de otro, los derechos no existen si hay que cuidar la libertad), parecía haber un rechazo a la idea de una computadora tomando decisiones. Pero al final eso cambia hacia un punto casi infantil.\n\nSi no nos detenemos en lo espiritual o político de ***Sin Piedad***, nos cruzamos con un entretenimiento cortito y efectivo, con algunas ideas visuales interesantes y decisiones narrativas frescas en su primera mitad. Chris Pratt continúa desangelado, pero Rebecca Ferguson brilla a pesar de interpretar a un bot, porque así son las estrellas."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## ¿Sueñan los robots con la justicia?\n\n¿Qué sucedería si te despertás y estás agarrado a una silla teniendo noventa minutos para convencer a una Inteligencia Artificial que no asesinaste a tu esposa? **Timur Bekmambetov** (*Night Watch, Wanted*) se une a **Chris Pratt** y **Rebecca Ferguson** en un policial futurista con espíritu de reality show de jueces y jurados.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En un futuro próximo, un detective (Chris Pratt) es acusado de asesinar a su esposa. Tiene 90 minutos para demostrar su inocencia ante la Jueza de la I.A. avanzada (Rebecca Ferguson), a la que él mismo defendió en su día, antes de que esta decida su destino."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "***Sin Piedad*** (*Mercy* en el nombre original, o sea Piedad… todo lo contrario) parece una película panfletaria, aunque no queda claro para que lado del espectro, ya que termina contradiciéndose a sí misma llegando hacia el final. Sin embargo, es una experiencia divertida y diferente a la mayoría de las propuestas hoy.\n\n![]({{INLINE_IMAGE:sin-piedad-03-1024x576.jpg}})\n\nLa historia inicia en un lugar donde tanto el protagonista como nosotros, no entendemos que sucede. En un mundo futurista y bastante oscuro, similar al presente que habitamos, el gobierno de Estados Unidos tiene desbordada la situación por la segregación social, las drogas y la pobreza. Por esto, decidió automatizar los juicios con IA, para impartir justicia con mayor rápidez.\n\n**Chris Raven** (**Chris Pratt**) es un policía de peso, ya que fue el primero en llevar ante este sistema a un reo, logrando reunir las pruebas necesarias a través del acceso irrestricto a toda la tecnología posible. En este futuro no existe la privacidad, tampoco la humanidad y la empatía; una máquina va a tener acceso a todos tus datos y con eso va a tomar una decisión inapelable.\n\n![]({{INLINE_IMAGE:sin-piedad-01-1024x576.jpg}})\n\nLa Jueza **Maddox** (**Rebecca Ferguson**) es la IA encargada de llevar a cabo el juicio. Y allí reside lo más interesante de Sin Piedad: todo lo que sucede se ve en tiempo real, y a través de diversos artificios tecnológicos que habitamos hoy (videollamadas, accesos a celulares, cámaras de seguridad, etc).\n\nAsí, mientras el protagonista está atrapado sin poder moverse en una silla como acusado, la acción no se detiene permitiendo que la historia avance, con Pratt eligiendo las pruebas a su favor para mostrar su inocencia. La historia termina siendo una mezcla entre *El Fugitivo* y *Minority Report.*\n\n![]({{INLINE_IMAGE:sin-piedad-02-1024x576.jpg}})\n\nCuando es necesario, la IA vuelve al pasado y va armando el rompecabezas que obviamente deja mal parado a nuestro héroe en un principio, para luego ir mostrando la extrañeza de cosas que no cierran. Hasta la mitad del metraje eso genera un buen clima de thriller policial, pero luego comienzan las arbitrariedades y ahí todo se cae como un castillo de cartas.\n\nDesde el guión la historia no se construye desde la causalidad, el final parece haber sido inamovible y todo entonces tenía que encajar sobre él, haciendo que aparezcan situaciones que rozan lo ridículo hacia el tercer acto. Personajes haciendo cosas (o no haciéndolas) que terminan siendo una especie de *NPC* (*Non Player Character*, Personaje no jugador en la jerga de los videojuegos) sin razón.\n\n![]({{INLINE_IMAGE:sin-piedad-04-1024x576.jpg}})\n\nPero quizás el peor error esté en el cambio político que proponen con la IA en el clímax del tercer acto. En un mundo dónde todo es exageradamente derechoso (los pobres son malos, las drogas son culpa de otro, los derechos no existen si hay que cuidar la libertad), parecía haber un rechazo a la idea de una computadora tomando decisiones. Pero al final eso cambia hacia un punto casi infantil.\n\nSi no nos detenemos en lo espiritual o político de ***Sin Piedad***, nos cruzamos con un entretenimiento cortito y efectivo, con algunas ideas visuales interesantes y decisiones narrativas frescas en su primera mitad. Chris Pratt continúa desangelado, pero Rebecca Ferguson brilla a pesar de interpretar a un bot, porque así son las estrellas."
+        }
+      ]
+    },
+    {
+      "wp_id": 14983,
+      "title": "Exterminio: El templo de huesos – El diablo está en los detalles",
+      "slug": "exterminio-el-templo-de-huesos-cine-zombies",
+      "originalUrl": "https://elian.neftis.tv/cine/exterminio-el-templo-de-huesos-cine-zombies/",
+      "publishedAt": "2026-01-15T19:00:00.000Z",
+      "createdAt": "2026-01-15T19:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "28 years later",
+          "slug": "28-years-later"
+        },
+        {
+          "name": "Alex Garland",
+          "slug": "alex-garland"
+        },
+        {
+          "name": "Alfie Williams",
+          "slug": "alfie-williams"
+        },
+        {
+          "name": "danny boyle",
+          "slug": "danny-boyle"
+        },
+        {
+          "name": "Exterminio",
+          "slug": "exterminio"
+        },
+        {
+          "name": "Exterminio: El templo de huesos",
+          "slug": "exterminio-el-templo-de-huesos"
+        },
+        {
+          "name": "Jack O’Connell",
+          "slug": "jack-oconnell"
+        },
+        {
+          "name": "Nia DaCosta",
+          "slug": "nia-dacosta"
+        },
+        {
+          "name": "Ralph Fiennes",
+          "slug": "ralph-fiennes"
+        },
+        {
+          "name": "zombies",
+          "slug": "zombies"
+        }
+      ],
+      "description": "La franquicia que revolucionó el cine de zombies en el 2001 estrena cuarta parte, y lo hace metiéndose de lleno en su propia mitología, cimentando una saga que se solidifica película a película. Los Jimmys, el Doctor Kelson y el Alfa Sansón en Exterminio: El templo de huesos.",
+      "cover": {
+        "filename": "exterminio-el-templo-de-huesos-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-04/exterminio-el-templo-de-huesos-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/exterminio-el-templo-de-huesos-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/exterminio-el-templo-de-huesos-thumbnail.jpg",
+        "alt": "",
+        "bytes": 123943
+      },
+      "inlineImages": [
+        {
+          "filename": "exterminio-el-templo-de-huesos-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/exterminio-el-templo-de-huesos-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/exterminio-el-templo-de-huesos-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/exterminio-el-templo-de-huesos-04-1024x576.jpg",
+          "bytes": 85419
+        },
+        {
+          "filename": "exterminio-el-templo-de-huesos-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/exterminio-el-templo-de-huesos-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/exterminio-el-templo-de-huesos-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/exterminio-el-templo-de-huesos-02-1024x576.jpg",
+          "bytes": 62398
+        },
+        {
+          "filename": "exterminio-el-templo-de-huesos-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/exterminio-el-templo-de-huesos-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/exterminio-el-templo-de-huesos-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/exterminio-el-templo-de-huesos-03-1024x576.jpg",
+          "bytes": 114429
+        },
+        {
+          "filename": "exterminio-el-templo-de-huesos-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/exterminio-el-templo-de-huesos-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/exterminio-el-templo-de-huesos-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/exterminio-el-templo-de-huesos-01-1024x576.jpg",
+          "bytes": 113064
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Continúa la saga de ¿zombies?\n\nLa franquicia que revolucionó el cine de zombies en el 2001 estrena cuarta parte, y lo hace metiéndose de lleno en su propia mitología, cimentando una saga que se solidifica película a película. Los **Jimmys**, el **Doctor Kelson** y el **Alfa Sansón** en ***Exterminio: El templo de huesos***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El Dr. Kelson (Ralph Fiennes) se ve envuelto en una nueva y sorprendente relación, cuyas consecuencias podrían cambiar el mundo tal y como lo conocen, y el encuentro de Spike (Alfie Williams) con Jimmy Crystal (Jack O’Connell) se convierte en una pesadilla de la que no puede escapar. En el mundo de El templo de huesos, los infectados ya no son la mayor amenaza para la supervivencia: la inhumanidad de los supervivientes puede ser más extraña y aterradora."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Si hay algo que exuda la saga de *28 Days Later* es amor. **Danny Boyle, Alex Garland** y **Cillian Murphy** nunca fueron a lo seguro, y se tomaron el tiempo para desarrollar la historia cuando tenían algo que contar. Y además, tanto la primera (grabada en minidv), como la tercera (grabada con varios iPhones) se convirtieron en el caldo de cultivo del desarrollo tecnológico del mundo audiovisual.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/exterminio-el-templo-de-huesos-04-1024x576.jpg)\n\nLuego de sus dos primeras partes, nadie podía adivinar que la saga de Exterminio iba a reverdecer para volver a ser un faro en el mundo zombie. Pero la irrupción de la historia 28 años después revitalizó la franquicia y volvió a ser tendencia, por la confirmación de continuaciones ya grabadas.\n\n***Exterminio: El templo de huesos*** no tiene a Danny Boyle en la dirección. Ese lugar ahora lo cumple **Nia DaCosta** (*The Marvels*) y eso modifica un factor realizativo caótico y sorpresivo, para centrarse en un relato más «clásico» pero que potencia las actuaciones y permite descansar en quienes viven en este mundo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/exterminio-el-templo-de-huesos-02-1024x576.jpg)\n\n¿El diferencial? Son dos: la escritura del siempre efectivo Alex Garland (guionista de la saga y director de renombre), que se siente cómodo y seguro en este mundo, y la actuación del gigante **Ralph Fiennes** que de ser una sorpresa en la anterior iteración, acá se vuelve el protagonista absoluto.\n\nGarland nos saca del lugar del terror survival, hacia una incomodidad terrenal. Esto que sucede es a los humanos, y el zombie asesino sacado muchas veces termina caricaturizando esa violencia. ¿Qué tan malos pueden ser los hombre en este mundo, dónde hay todo tipo de criaturas que vuelven de la muerte? Bueno, con la primera secuencia, el tono se vuelve muy claro.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/exterminio-el-templo-de-huesos-03-1024x576.jpg)\n\nMientras el Dr. Kelson (Fiennes) es el faro de esperanza y humanidad, en el otro extremo está **Jimmy Crystal** (**Jack O’Connell**) al que vimos muy poco en la película anterior. Un loco mesiánico con seguidores tan locos e idiotas como él, que aprovecha el caos para bajar su discurso satanista. Y todo toma lugar justo después del secuestro de **Spike** (**Alfie Williams**) en la tercera parte.\n\nLa violencia y el cinismo de nunca dejar de mostrar las heridas, contrasta con la misión del Doctor: cree encontrar en el Alfa Sansón una forma de entender el virus y su mutación. ¿Son acaso estos «zombies» un desperdicio de humanidad o hay esperanza en ellos? La capacidad de mostrar vileza en los Jimmys y empatía y nobleza con el Alfa es uno de los logros de esta iteración.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/exterminio-el-templo-de-huesos-01-1024x576.jpg)\n\nAdemás del asco, el gore y algún que otro susto (cada una de las apariciones de los zombies, aunque pocas, son aterradoras), ***Exterminio: El templo de huesos*** tiene un momento musical increíble. En un tercer acto desfachatado e incómodo, somos testigos de cómo la música, el baile y las drogas funcionan hasta en el fin del mundo.\n\nCada nueva pieza de información sobre este mundo nos adentra más y más, con personajes entrañables y oscuros, monstruos peligrosos y un universo que de tan tridimensional, nos lleva a pensar que es posible. Y siempre en el centro el trío mágico de **Danny Boyle, Alex Garland** y **Cillian Murphy** que parecen divertirse a lo grande, y no querer parar.\n\nSe agradece."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Continúa la saga de ¿zombies?\n\nLa franquicia que revolucionó el cine de zombies en el 2001 estrena cuarta parte, y lo hace metiéndose de lleno en su propia mitología, cimentando una saga que se solidifica película a película. Los **Jimmys**, el **Doctor Kelson** y el **Alfa Sansón** en ***Exterminio: El templo de huesos***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El Dr. Kelson (Ralph Fiennes) se ve envuelto en una nueva y sorprendente relación, cuyas consecuencias podrían cambiar el mundo tal y como lo conocen, y el encuentro de Spike (Alfie Williams) con Jimmy Crystal (Jack O’Connell) se convierte en una pesadilla de la que no puede escapar. En el mundo de El templo de huesos, los infectados ya no son la mayor amenaza para la supervivencia: la inhumanidad de los supervivientes puede ser más extraña y aterradora."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Si hay algo que exuda la saga de *28 Days Later* es amor. **Danny Boyle, Alex Garland** y **Cillian Murphy** nunca fueron a lo seguro, y se tomaron el tiempo para desarrollar la historia cuando tenían algo que contar. Y además, tanto la primera (grabada en minidv), como la tercera (grabada con varios iPhones) se convirtieron en el caldo de cultivo del desarrollo tecnológico del mundo audiovisual.\n\n![]({{INLINE_IMAGE:exterminio-el-templo-de-huesos-04-1024x576.jpg}})\n\nLuego de sus dos primeras partes, nadie podía adivinar que la saga de Exterminio iba a reverdecer para volver a ser un faro en el mundo zombie. Pero la irrupción de la historia 28 años después revitalizó la franquicia y volvió a ser tendencia, por la confirmación de continuaciones ya grabadas.\n\n***Exterminio: El templo de huesos*** no tiene a Danny Boyle en la dirección. Ese lugar ahora lo cumple **Nia DaCosta** (*The Marvels*) y eso modifica un factor realizativo caótico y sorpresivo, para centrarse en un relato más «clásico» pero que potencia las actuaciones y permite descansar en quienes viven en este mundo.\n\n![]({{INLINE_IMAGE:exterminio-el-templo-de-huesos-02-1024x576.jpg}})\n\n¿El diferencial? Son dos: la escritura del siempre efectivo Alex Garland (guionista de la saga y director de renombre), que se siente cómodo y seguro en este mundo, y la actuación del gigante **Ralph Fiennes** que de ser una sorpresa en la anterior iteración, acá se vuelve el protagonista absoluto.\n\nGarland nos saca del lugar del terror survival, hacia una incomodidad terrenal. Esto que sucede es a los humanos, y el zombie asesino sacado muchas veces termina caricaturizando esa violencia. ¿Qué tan malos pueden ser los hombre en este mundo, dónde hay todo tipo de criaturas que vuelven de la muerte? Bueno, con la primera secuencia, el tono se vuelve muy claro.\n\n![]({{INLINE_IMAGE:exterminio-el-templo-de-huesos-03-1024x576.jpg}})\n\nMientras el Dr. Kelson (Fiennes) es el faro de esperanza y humanidad, en el otro extremo está **Jimmy Crystal** (**Jack O’Connell**) al que vimos muy poco en la película anterior. Un loco mesiánico con seguidores tan locos e idiotas como él, que aprovecha el caos para bajar su discurso satanista. Y todo toma lugar justo después del secuestro de **Spike** (**Alfie Williams**) en la tercera parte.\n\nLa violencia y el cinismo de nunca dejar de mostrar las heridas, contrasta con la misión del Doctor: cree encontrar en el Alfa Sansón una forma de entender el virus y su mutación. ¿Son acaso estos «zombies» un desperdicio de humanidad o hay esperanza en ellos? La capacidad de mostrar vileza en los Jimmys y empatía y nobleza con el Alfa es uno de los logros de esta iteración.\n\n![]({{INLINE_IMAGE:exterminio-el-templo-de-huesos-01-1024x576.jpg}})\n\nAdemás del asco, el gore y algún que otro susto (cada una de las apariciones de los zombies, aunque pocas, son aterradoras), ***Exterminio: El templo de huesos*** tiene un momento musical increíble. En un tercer acto desfachatado e incómodo, somos testigos de cómo la música, el baile y las drogas funcionan hasta en el fin del mundo.\n\nCada nueva pieza de información sobre este mundo nos adentra más y más, con personajes entrañables y oscuros, monstruos peligrosos y un universo que de tan tridimensional, nos lleva a pensar que es posible. Y siempre en el centro el trío mágico de **Danny Boyle, Alex Garland** y **Cillian Murphy** que parecen divertirse a lo grande, y no querer parar.\n\nSe agradece."
+        }
+      ]
+    },
+    {
+      "wp_id": 14976,
+      "title": "Marty Supremo: el sufrimiento de los malos",
+      "slug": "marty-supremo-sufrimiento-de-los-malos-cine",
+      "originalUrl": "https://elian.neftis.tv/cine/marty-supremo-sufrimiento-de-los-malos-cine/",
+      "publishedAt": "2026-01-15T18:00:00.000Z",
+      "createdAt": "2026-01-15T18:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Fran Drescher",
+          "slug": "fran-drescher"
+        },
+        {
+          "name": "Gwyneth Paltrow",
+          "slug": "gwyneth-paltrow"
+        },
+        {
+          "name": "Josh Safdie",
+          "slug": "josh-safdie"
+        },
+        {
+          "name": "Marty Supreme",
+          "slug": "marty-supreme"
+        },
+        {
+          "name": "Marty Supremo",
+          "slug": "marty-supremo"
+        },
+        {
+          "name": "Odessa A’zion",
+          "slug": "odessa-azion"
+        },
+        {
+          "name": "Timothée Chalamet",
+          "slug": "timothee-chalamet"
+        }
+      ],
+      "description": "New York de los cincuentas, un jugador de ping pong (perdón, tenis de mesa) y las sombras y contrastes de buscar la gloria. Timothée Chalamet se disfraza de judío absoluto para otra muestra de la visión de Josh Safdie, el mismo que dirigió Uncut Gems.",
+      "cover": {
+        "filename": "marty-supremo-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-04/marty-supremo-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/marty-supremo-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/marty-supremo-thumbnail.jpg",
+        "alt": "",
+        "bytes": 95597
+      },
+      "inlineImages": [
+        {
+          "filename": "marty-supremo-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/marty-supremo-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/marty-supremo-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/marty-supremo-04-1024x576.jpg",
+          "bytes": 76087
+        },
+        {
+          "filename": "marty-supremo-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/marty-supremo-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/marty-supremo-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/marty-supremo-03-1024x576.jpg",
+          "bytes": 82161
+        },
+        {
+          "filename": "marty-supremo-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/marty-supremo-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/marty-supremo-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/marty-supremo-01-1024x576.jpg",
+          "bytes": 45094
+        },
+        {
+          "filename": "marty-supremo-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/marty-supremo-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/marty-supremo-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/marty-supremo-02-1024x576.jpg",
+          "bytes": 34173
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Josh Safdie y su estilo caótico\n\n*New York* de los cincuentas, un jugador de ping pong (perdón, tenis de mesa) y las sombras y contrastes de buscar la gloria. **Timothée Chalamet** se disfraza de judío absoluto para otra muestra de la visión de **Josh Safdie**, el mismo que dirigió **Uncut** *Gems*.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Ambientada en el vibrante mundo del tenis de mesa de los años 50, Marty Supreme sigue a Marty Mauser (Timothée Chalamet), un joven soñador decidido a ganarse el respeto en un deporte que nadie toma en serio. Inspirada en el espíritu del legendario jugador de ping-pong, la película narra el descenso de Marty hacia la obsesión, las apuestas y la redención, mientras arriesga todo para transformar su improbable pasión en grandeza."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Si algo NO caracteriza el cine de **Josh Safdie** es la paz, la calma y la tranquilidad, y ***Marty Supremo*** es otra muestra de ello. Una ciudad y un mundo que parece haberse detenido en el tiempo, el tiempo a su vez rompiéndose en pedazos por el caos y ¿el papel que finalmente coloca a **Timothée Chalamet** en el panteón de las estrellas con prestigio?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/marty-supremo-04-1024x576.jpg)\n\n**Marty Mauser** es un ser patético, mentiroso, cobarde… aunque algunas reseñas (y la información de las gacetillas oficiales parecen buscar ese mismo espíritu) lo pinten de «chantún», de obsesivo o en busca de la grandeza, estamos ante una suerte de personaje *alla* Darín en *Nueve Reinas,* pero con mucho menos huevos -como doma la argentinidad-.\n\nCada paso que da es en beneficio propio y automático, aunque siempre alega hacer las cosas por la trascendencia, la realidad es que vive en un caos cortoplacista que se parece mucho a la vida de cualquier diciembre en nuestro país. Y desde allí se construye el relato: una condenada cantidad de malas acciones que van complicándolo todo hasta el clímax. El protagonista es el responsable y dueño de su propio destino.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/marty-supremo-03-1024x576.jpg)\n\nLa mayoría de los personajes son malos y/o crueles por decisión propia. O taimados y ventajeros, haciendo que el devenir de su destino sea (en la mayoría de los casos) negativo. Los que hacen desde el corazón, el compañerismo o la confianza… incluso del dolor, son desaparecidos de la trama una vez que el protagonista los usó, o se les rompe el corazón y dan un paso al costado.\n\nEn esto la labor de Chalamet está muy bien lograda, al igual que el binomio de «amantes del protagonista» **Odessa A’zion** y **Gwyneth Paltrow** (por favor, lo angelada que vive esta mujer). Esta tríada de almas rotas se sienten renovados en su camino hacia la temporada de premios, con actuaciones de esas que buscan el galardón, el prestigio y la gloria.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/marty-supremo-01-1024x576.jpg)\n\nEl arte, el vestuario y el maquillaje son otro logro, nunca nos detenemos a preguntar si algo está fuera de lugar en la cronología de Estados Unidos, ***Marty Supremo*** es una cápsula detenida en el tiempo. Y el constante cambio de espacio, situación y crisis, permite un montaje acelerado que no da respiro, un espíritu similar a *Uncut Gems* que mantiene lo judaíco como base.\n\n¿Querés que sea más judío aún? **Fran Drescher** oficia de madre de Marty, y en cada línea de diálogo hay algún resquicio de ese factor identitario. Chocan las decisiones que se toman amparándose en eso, algo que se asume es parte de la búsqueda del director. El deporte, la búsqueda de trascendencia a cualquier costo y lo judaíco parecen ser las bases desde dónde se construye.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/marty-supremo-02-1024x576.jpg)\n\nEn lo personal no estoy en condiciones de soportar relatos dónde «los malos ganan», y esta parece ser la base de la historia. A pesar que en los primeros dos actos eso se respeta (con decisiones sobre animales, amigos y paternidad), hacia el final se busca «redimir» a un personaje que no lo merece. Y ahí parece haber algún punto de discusión.\n\n***Marty Supremo*** es el típico fenotipo de «película para la temporada de premios»: bien realizada, con actuaciones efectivas y basadas en una historia real, preferentemente en el pasado. Pero a la vez es un relato que privilegia el «sálvese quien pueda», el «si yo estoy bien, no me importa que el otro sufra» y el «yo me hice solo desde abajo» cuando es una mentira.\n\nY eso también es un signo negativo de esta época. Y considero que esos pensamientos son parte del problema de estos tiempos, por lo que nunca estuve cómodo viendo esta película. ¿Habrá logrado el director su cometido?"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Josh Safdie y su estilo caótico\n\n*New York* de los cincuentas, un jugador de ping pong (perdón, tenis de mesa) y las sombras y contrastes de buscar la gloria. **Timothée Chalamet** se disfraza de judío absoluto para otra muestra de la visión de **Josh Safdie**, el mismo que dirigió **Uncut** *Gems*.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Ambientada en el vibrante mundo del tenis de mesa de los años 50, Marty Supreme sigue a Marty Mauser (Timothée Chalamet), un joven soñador decidido a ganarse el respeto en un deporte que nadie toma en serio. Inspirada en el espíritu del legendario jugador de ping-pong, la película narra el descenso de Marty hacia la obsesión, las apuestas y la redención, mientras arriesga todo para transformar su improbable pasión en grandeza."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Si algo NO caracteriza el cine de **Josh Safdie** es la paz, la calma y la tranquilidad, y ***Marty Supremo*** es otra muestra de ello. Una ciudad y un mundo que parece haberse detenido en el tiempo, el tiempo a su vez rompiéndose en pedazos por el caos y ¿el papel que finalmente coloca a **Timothée Chalamet** en el panteón de las estrellas con prestigio?\n\n![]({{INLINE_IMAGE:marty-supremo-04-1024x576.jpg}})\n\n**Marty Mauser** es un ser patético, mentiroso, cobarde… aunque algunas reseñas (y la información de las gacetillas oficiales parecen buscar ese mismo espíritu) lo pinten de «chantún», de obsesivo o en busca de la grandeza, estamos ante una suerte de personaje *alla* Darín en *Nueve Reinas,* pero con mucho menos huevos -como doma la argentinidad-.\n\nCada paso que da es en beneficio propio y automático, aunque siempre alega hacer las cosas por la trascendencia, la realidad es que vive en un caos cortoplacista que se parece mucho a la vida de cualquier diciembre en nuestro país. Y desde allí se construye el relato: una condenada cantidad de malas acciones que van complicándolo todo hasta el clímax. El protagonista es el responsable y dueño de su propio destino.\n\n![]({{INLINE_IMAGE:marty-supremo-03-1024x576.jpg}})\n\nLa mayoría de los personajes son malos y/o crueles por decisión propia. O taimados y ventajeros, haciendo que el devenir de su destino sea (en la mayoría de los casos) negativo. Los que hacen desde el corazón, el compañerismo o la confianza… incluso del dolor, son desaparecidos de la trama una vez que el protagonista los usó, o se les rompe el corazón y dan un paso al costado.\n\nEn esto la labor de Chalamet está muy bien lograda, al igual que el binomio de «amantes del protagonista» **Odessa A’zion** y **Gwyneth Paltrow** (por favor, lo angelada que vive esta mujer). Esta tríada de almas rotas se sienten renovados en su camino hacia la temporada de premios, con actuaciones de esas que buscan el galardón, el prestigio y la gloria.\n\n![]({{INLINE_IMAGE:marty-supremo-01-1024x576.jpg}})\n\nEl arte, el vestuario y el maquillaje son otro logro, nunca nos detenemos a preguntar si algo está fuera de lugar en la cronología de Estados Unidos, ***Marty Supremo*** es una cápsula detenida en el tiempo. Y el constante cambio de espacio, situación y crisis, permite un montaje acelerado que no da respiro, un espíritu similar a *Uncut Gems* que mantiene lo judaíco como base.\n\n¿Querés que sea más judío aún? **Fran Drescher** oficia de madre de Marty, y en cada línea de diálogo hay algún resquicio de ese factor identitario. Chocan las decisiones que se toman amparándose en eso, algo que se asume es parte de la búsqueda del director. El deporte, la búsqueda de trascendencia a cualquier costo y lo judaíco parecen ser las bases desde dónde se construye.\n\n![]({{INLINE_IMAGE:marty-supremo-02-1024x576.jpg}})\n\nEn lo personal no estoy en condiciones de soportar relatos dónde «los malos ganan», y esta parece ser la base de la historia. A pesar que en los primeros dos actos eso se respeta (con decisiones sobre animales, amigos y paternidad), hacia el final se busca «redimir» a un personaje que no lo merece. Y ahí parece haber algún punto de discusión.\n\n***Marty Supremo*** es el típico fenotipo de «película para la temporada de premios»: bien realizada, con actuaciones efectivas y basadas en una historia real, preferentemente en el pasado. Pero a la vez es un relato que privilegia el «sálvese quien pueda», el «si yo estoy bien, no me importa que el otro sufra» y el «yo me hice solo desde abajo» cuando es una mentira.\n\nY eso también es un signo negativo de esta época. Y considero que esos pensamientos son parte del problema de estos tiempos, por lo que nunca estuve cómodo viendo esta película. ¿Habrá logrado el director su cometido?"
+        }
+      ]
+    },
+    {
+      "wp_id": 14963,
+      "title": "Avatar: Fuego y Cenizas – Montaña Rusa 3D",
+      "slug": "avatar-fuego-y-cenizas-james-cameron-cine",
+      "originalUrl": "https://elian.neftis.tv/cine/avatar-fuego-y-cenizas-james-cameron-cine/",
+      "publishedAt": "2025-12-18T21:00:00.000Z",
+      "createdAt": "2025-12-18T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Avatar",
+          "slug": "avatar"
+        },
+        {
+          "name": "Avatar 3",
+          "slug": "avatar-3"
+        },
+        {
+          "name": "Avatar Fuego y Cenizas",
+          "slug": "avatar-fuego-y-cenizas"
+        },
+        {
+          "name": "James Cameron",
+          "slug": "james-cameron"
+        }
+      ],
+      "description": "James Cameron vuelve al cine, y con él el cine de entretenimiento vuelve a ganar músculo en épocas oscuras de poca convocatoria. La saga que modificó para siempre a la taquilla llega a su tercera parte sin innovar demasiado en lo tecnológico (la segunda parte se llevó ese galardón) ni en lo narrativo (la sorpresa de la primera es compleja de superar). Avatar: Fuego y Cenizas quiere ganar su lugar.",
+      "cover": {
+        "filename": "avatar-fuego-y-cenizas-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-04/avatar-fuego-y-cenizas-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/avatar-fuego-y-cenizas-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/avatar-fuego-y-cenizas-thumbnail.jpg",
+        "alt": "",
+        "bytes": 152739
+      },
+      "inlineImages": [
+        {
+          "filename": "avatar-fuego-y-cenizas-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/avatar-fuego-y-cenizas-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/avatar-fuego-y-cenizas-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/avatar-fuego-y-cenizas-04-1024x576.jpg",
+          "bytes": 75570
+        },
+        {
+          "filename": "avatar-fuego-y-cenizas-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/avatar-fuego-y-cenizas-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/avatar-fuego-y-cenizas-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/avatar-fuego-y-cenizas-03-1024x576.jpg",
+          "bytes": 106353
+        },
+        {
+          "filename": "avatar-fuego-y-cenizas-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/avatar-fuego-y-cenizas-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/avatar-fuego-y-cenizas-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/avatar-fuego-y-cenizas-02-1024x576.jpg",
+          "bytes": 100015
+        },
+        {
+          "filename": "avatar-fuego-y-cenizas-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/avatar-fuego-y-cenizas-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/avatar-fuego-y-cenizas-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/avatar-fuego-y-cenizas-01-1024x576.jpg",
+          "bytes": 91530
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Los gigantes azules llegan a su tercer estamento\n\n**James Cameron** vuelve al cine, y con él el cine de entretenimiento vuelve a ganar músculo en épocas oscuras de poca convocatoria. La saga que modificó para siempre a la taquilla llega a su tercera parte sin innovar demasiado en lo tecnológico (la segunda parte se llevó ese galardón) ni en lo narrativo (la sorpresa de la primera es compleja de superar). ***Avatar: Fuego y Cenizas*** quiere ganar su lugar.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Tras una pérdida devastadora, la familia de Jake y Neytiri se enfrenta a una tribu Na’vi hostil, los Ash, liderados por el implacable Varang, mientras los conflictos en Pandora se intensifican y surgen nuevos dilemas morales."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En la eterna discusión entre si el cine es arte o entretenimiento, hay una figura que siempre parece jugar su propio juego y ganar: **James Cameron**. La persona capaz de hacer *Terminator 2* y *Aliens*, de revolucionar los vfxs con *The Abbys* o romper la taquilla con *Titanic*, es una de las eminencias del celuloide hoy.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/avatar-fuego-y-cenizas-04-1024x576.jpg)\n\nEn 2009, con *Avatar*, el cine encontró un nuevo mojón para calcular un éxito comercial en salas, y a la vez un standar en la realización de efectos visuales que permitía soñar que cualquier mundo era posible. La primera parte, mezcla de *Pocahontas* con los *pitufos* y *Matrix*, fue un éxito descomunal, mientras que la secuela demostró la capacidad técnica de seguir creciendo.\n\nPero a nivel narrativo *Avatar: The Way of Water* (2022) fue muy criticada. Sin demasiadas sorpresas, con una bajada de línea política demasiado obvia y con la confirmación de CUATRO secuelas, la segunda parte fue una suerte de pequeña mancha en el registro de victorias absolutas de Cameron. Entonces, esta tercera parte, busca «arreglar» a su antecesora.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/avatar-fuego-y-cenizas-03-1024x576.jpg)\n\n***Avatar: Fuego y Cenizas*** es una suerte de Avatar 2.5. Una tercera parte que se parece demasiado a su segunda. Un hiato en la construcción del camino del héroe del protagonista en pos de sumar a las nuevas generaciones. Es a los cómics el pasaje de la *Justice League* a los *Titans*, que nunca sale bien y *DC Comics* termina haciendo un evento para borrar todo y comenzar de cero.\n\nNada de lo que sucede sorprende o cambia el amperímetro de lo ya narrado. El héroe sigue atribulado, y nunca termina de definirse como quien es, su compañera de vida sigue enojada, sus hijos siempre son rebeldes, y la pequeña nacida de la magia de **Eywa** (la **Pachamama** de **Pandora**) sigue demostrando tener habilidades especiales tipo **Neo**.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/avatar-fuego-y-cenizas-02-1024x576.jpg)\n\nPero entonces ¿por qué casi tres horas y media? He ahí el misterio. ***Avatar: Fuego y Cenizas*** es una linda montaña rusa en formato 3D, se disfrutan los colores, las formas, las texturas, pero en un momento queremos bajarnos y aún falta. ¿Cómo se soluciona? Con un tercer acto, en formato batalla campal, que es un espectáculo de gran escala.\n\nHay algo claro: **James Cameron** ama el mar, odia a los humanos que lastiman a las especies marinas, y quiere dejarlo SÚPER claro. Pero la búsqueda la pone por encima del relato, y eso lo hace permeable a críticas. Este podría ser un cierre, pero hay DOS películas más. Siete horas que faltan en este mundo, del que ya conocemos casi todo. ¿Será el momento que lo viejo deje de funcionar? ¿**Jake Sully** tiene que dejar su lugar?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/avatar-fuego-y-cenizas-01-1024x576.jpg)\n\nHay conceptos interesantes (todo lo de **Eywa** funciona bien), hay personajes queribles (**Spider**, **Kiri**) o «villanos» tridimensionales (**Quaritch** la rompe), pero de repente ponen de antagonista a un personaje como **Varang**, que sólo es mala por serlo, que se hipersexualiza y que usa las drogas como control (en una secuencia que parece robada de cualquier edición de *Far Cry*). Dos caras de una moneda de una producción que ya se entendía como asentada.\n\n***Avatar: Fuego y Cenizas*** es visualmente impactante, como la segunda, pero en su versión mejorada de más frames por segundo (lo que hace que parezca aún más un videojuego -visualmente hablando-). Uno no puede dejar de mirar la pantalla y maravillarse. Pero es decepcionante que de todos los caminos posibles de un mundo gigantesco por descubrir, estemos repitiendo patrones de las anteriores iteraciones. Será cuestión de seguir confiando en **James Cameron**, que pocas veces ha decepcionado."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Los gigantes azules llegan a su tercer estamento\n\n**James Cameron** vuelve al cine, y con él el cine de entretenimiento vuelve a ganar músculo en épocas oscuras de poca convocatoria. La saga que modificó para siempre a la taquilla llega a su tercera parte sin innovar demasiado en lo tecnológico (la segunda parte se llevó ese galardón) ni en lo narrativo (la sorpresa de la primera es compleja de superar). ***Avatar: Fuego y Cenizas*** quiere ganar su lugar.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Tras una pérdida devastadora, la familia de Jake y Neytiri se enfrenta a una tribu Na’vi hostil, los Ash, liderados por el implacable Varang, mientras los conflictos en Pandora se intensifican y surgen nuevos dilemas morales."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En la eterna discusión entre si el cine es arte o entretenimiento, hay una figura que siempre parece jugar su propio juego y ganar: **James Cameron**. La persona capaz de hacer *Terminator 2* y *Aliens*, de revolucionar los vfxs con *The Abbys* o romper la taquilla con *Titanic*, es una de las eminencias del celuloide hoy.\n\n![]({{INLINE_IMAGE:avatar-fuego-y-cenizas-04-1024x576.jpg}})\n\nEn 2009, con *Avatar*, el cine encontró un nuevo mojón para calcular un éxito comercial en salas, y a la vez un standar en la realización de efectos visuales que permitía soñar que cualquier mundo era posible. La primera parte, mezcla de *Pocahontas* con los *pitufos* y *Matrix*, fue un éxito descomunal, mientras que la secuela demostró la capacidad técnica de seguir creciendo.\n\nPero a nivel narrativo *Avatar: The Way of Water* (2022) fue muy criticada. Sin demasiadas sorpresas, con una bajada de línea política demasiado obvia y con la confirmación de CUATRO secuelas, la segunda parte fue una suerte de pequeña mancha en el registro de victorias absolutas de Cameron. Entonces, esta tercera parte, busca «arreglar» a su antecesora.\n\n![]({{INLINE_IMAGE:avatar-fuego-y-cenizas-03-1024x576.jpg}})\n\n***Avatar: Fuego y Cenizas*** es una suerte de Avatar 2.5. Una tercera parte que se parece demasiado a su segunda. Un hiato en la construcción del camino del héroe del protagonista en pos de sumar a las nuevas generaciones. Es a los cómics el pasaje de la *Justice League* a los *Titans*, que nunca sale bien y *DC Comics* termina haciendo un evento para borrar todo y comenzar de cero.\n\nNada de lo que sucede sorprende o cambia el amperímetro de lo ya narrado. El héroe sigue atribulado, y nunca termina de definirse como quien es, su compañera de vida sigue enojada, sus hijos siempre son rebeldes, y la pequeña nacida de la magia de **Eywa** (la **Pachamama** de **Pandora**) sigue demostrando tener habilidades especiales tipo **Neo**.\n\n![]({{INLINE_IMAGE:avatar-fuego-y-cenizas-02-1024x576.jpg}})\n\nPero entonces ¿por qué casi tres horas y media? He ahí el misterio. ***Avatar: Fuego y Cenizas*** es una linda montaña rusa en formato 3D, se disfrutan los colores, las formas, las texturas, pero en un momento queremos bajarnos y aún falta. ¿Cómo se soluciona? Con un tercer acto, en formato batalla campal, que es un espectáculo de gran escala.\n\nHay algo claro: **James Cameron** ama el mar, odia a los humanos que lastiman a las especies marinas, y quiere dejarlo SÚPER claro. Pero la búsqueda la pone por encima del relato, y eso lo hace permeable a críticas. Este podría ser un cierre, pero hay DOS películas más. Siete horas que faltan en este mundo, del que ya conocemos casi todo. ¿Será el momento que lo viejo deje de funcionar? ¿**Jake Sully** tiene que dejar su lugar?\n\n![]({{INLINE_IMAGE:avatar-fuego-y-cenizas-01-1024x576.jpg}})\n\nHay conceptos interesantes (todo lo de **Eywa** funciona bien), hay personajes queribles (**Spider**, **Kiri**) o «villanos» tridimensionales (**Quaritch** la rompe), pero de repente ponen de antagonista a un personaje como **Varang**, que sólo es mala por serlo, que se hipersexualiza y que usa las drogas como control (en una secuencia que parece robada de cualquier edición de *Far Cry*). Dos caras de una moneda de una producción que ya se entendía como asentada.\n\n***Avatar: Fuego y Cenizas*** es visualmente impactante, como la segunda, pero en su versión mejorada de más frames por segundo (lo que hace que parezca aún más un videojuego -visualmente hablando-). Uno no puede dejar de mirar la pantalla y maravillarse. Pero es decepcionante que de todos los caminos posibles de un mundo gigantesco por descubrir, estemos repitiendo patrones de las anteriores iteraciones. Será cuestión de seguir confiando en **James Cameron**, que pocas veces ha decepcionado."
+        }
+      ]
+    },
+    {
+      "wp_id": 14924,
+      "title": "Dos Monjas: Exorcismos Prohibidos – It´s a Man´s World",
+      "slug": "dos-monjas-exorcismos-prohibidos-dark-nuns",
+      "originalUrl": "https://elian.neftis.tv/cine/dos-monjas-exorcismos-prohibidos-dark-nuns/",
+      "publishedAt": "2025-11-15T21:00:00.000Z",
+      "createdAt": "2025-11-15T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "corea",
+          "slug": "corea"
+        },
+        {
+          "name": "Dark Nuns",
+          "slug": "dark-nuns"
+        },
+        {
+          "name": "Dos Monjas",
+          "slug": "dos-monjas"
+        },
+        {
+          "name": "Exorcismos Prohibidos",
+          "slug": "exorcismos-prohibidos"
+        },
+        {
+          "name": "horror",
+          "slug": "horror"
+        },
+        {
+          "name": "Jeon Yeo-been",
+          "slug": "jeon-yeo-been"
+        },
+        {
+          "name": "Kwon Hyeok-jae",
+          "slug": "kwon-hyeok-jae"
+        },
+        {
+          "name": "reseña",
+          "slug": "resena"
+        },
+        {
+          "name": "Song Hye-kyo",
+          "slug": "song-hye-kyo"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "terror religioso",
+          "slug": "terror-religioso"
+        }
+      ],
+      "description": "El cine de Corea sigue sumando títulos interesantes, y en este caso llega Dos Monjas: Exorcismos Prohibidos, que es parte de una saga que comenzó con Priest, en 2015. Un exorcismo que no tiene quien lo dirija, dos mujeres capaces de lo impensable y el catolicismo luchando contra el chamanismo, en otra muestra del horror oriental.",
+      "cover": {
+        "filename": "dos-monjas-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-04/dos-monjas-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dos-monjas-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dos-monjas-thumbnail.jpg",
+        "alt": "",
+        "bytes": 87596
+      },
+      "inlineImages": [
+        {
+          "filename": "dos-monjas-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dos-monjas-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dos-monjas-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/dos-monjas-03-1024x576.jpg",
+          "bytes": 83921
+        },
+        {
+          "filename": "dos-monjas-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dos-monjas-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dos-monjas-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/dos-monjas-04-1024x576.jpg",
+          "bytes": 69423
+        },
+        {
+          "filename": "dos-monjas-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dos-monjas-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dos-monjas-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/dos-monjas-02-1024x576.jpg",
+          "bytes": 76093
+        },
+        {
+          "filename": "dos-monjas-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dos-monjas-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dos-monjas-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/dos-monjas-01-1024x576.jpg",
+          "bytes": 47200
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Poder femenino exorcisante\n\nEl cine de Corea sigue sumando títulos interesantes, y en este caso llega ***Dos Monjas: Exorcismos Prohibidos***, que es parte de una saga que comenzó con *Priest*, en 2015. Un exorcismo que no tiene quien lo dirija, dos mujeres capaces de lo impensable y el catolicismo luchando contra el chamanismo, en otra muestra del horror oriental.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Ante la posesión de un niño y sin tiempo para esperar al exorcista oficial, dos monjas —Junia y Michaela— deciden romper las reglas de la Iglesia y realizar un ritual prohibido. Enfrentadas a una fuerza oscura y a la propia institución que les niega ese poder, deberán arriesgarlo todo para salvar al niño… y a sí mismas."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Oriente viene avanzando a pasos agigantados en nuestras pantallas. Finalmente, habiendo roto cierto techo de cristal, estamos recibiendo muestras del tipo de cine que llega de esos lares. Ya sea en festivales, o en este caso, en salas de cine comerciales.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dos-monjas-03-1024x576.jpg)\n\n***Dos Monjas: Exorcismos Prohibidos*** está dirigido por **Kwon Hyeok-jae**, que ya había incursionado en este tipo de cine con *Priest* (2015) -incluso hay un cameo del personaje de **Deacon Choi (Gang Dong-won)** – . En este caso, pone a protagonizar a dos mujeres con mucha fuerza espiritual: **Song Hye-kyo (Sister Junia)** y **Jeon Yeo-been (Sister Michaela)**, dos personajes que desde la empatía necesitan hacer algo para salvar el alma de un niño.\n\nEn la iglesia católica las mujeres básicamente son un adorno, un espacio de «cuidado», de «comprensión», de «refugio»… todas las tareas importantes son llevadas a cabo por hombres, desde oficiar en una misa, encargarse de la absolución o hacer exorcismos. En ***Dos Monjas: Exorcismos Prohibidos*** conocemos a dos monjas que deciden dar un paso adelante y no esperar a que los hombres hagan algo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dos-monjas-04-1024x576.jpg)\n\nLa historia se cocina a fuego lento, apoyado en la construcción de personajes (algo que en Corea hacen muy bien) y sobre todo en la edificación del verosimil burocrático. Como siempre sucede con los relatos orientales, el paso a paso y los usos y costumbres están a la orden del día.\n\nEl choque cultural y religioso del cristianismo con otro tipo de rituales es otra de las patas de la historia. El chamanismo, el tarot, los ritos apócrifos, cada una de las maneras que nuestras heroínas encuentran para ayudar al niño que está llevando a cabo la posesión, son retratados de manera respetuosa y muy cinematográfica.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dos-monjas-02-1024x576.jpg)\n\nLa lucha entre géneros, la holgazanería de los altos mandos católicos y la falta de soluciones rápidas ante la desesperación, aprovechan el *momentum* para criticar a una estructura mastodóntica, machista y poco efectiva para resolver los problemas de la gente.\n\n***Dos Monjas: Exorcismos Prohibidos*** podría quedarse en la acción de salvar al poseído de sus demonios, pero además pone el foco en la mano que ayuda, en todos lo que tiene que atravesar por el sólo afan de ayudar. En algún punto se convierte en una experiencia frustrante y agotadora.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dos-monjas-01-1024x576.jpg)\n\nCuando el exorcismo arranca, la película cumple al pie de la letra el manual de las buenas prácticas. Cosas que vuelan por los aires, voces espectrales, niños endemoniados y crisis de fé, son parte del paquete itinerante, que finaliza con un clímax explosivo. Casi literalmente explosivo.\n\n***Dos Monjas: Exorcismos Prohibidos*** es parte de un subgénero que en nuestro país funciona siempre. Es de esperar que el público que llegue a esta propuesta, se comprometa con una historia que fusiona lo occidental con lo oriental, sin olvidar que quienes lo atraviesan son humanos sintientes, mientras intentan vencer (una vez más y van…) al diablo."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Poder femenino exorcisante\n\nEl cine de Corea sigue sumando títulos interesantes, y en este caso llega ***Dos Monjas: Exorcismos Prohibidos***, que es parte de una saga que comenzó con *Priest*, en 2015. Un exorcismo que no tiene quien lo dirija, dos mujeres capaces de lo impensable y el catolicismo luchando contra el chamanismo, en otra muestra del horror oriental.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Ante la posesión de un niño y sin tiempo para esperar al exorcista oficial, dos monjas —Junia y Michaela— deciden romper las reglas de la Iglesia y realizar un ritual prohibido. Enfrentadas a una fuerza oscura y a la propia institución que les niega ese poder, deberán arriesgarlo todo para salvar al niño… y a sí mismas."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Oriente viene avanzando a pasos agigantados en nuestras pantallas. Finalmente, habiendo roto cierto techo de cristal, estamos recibiendo muestras del tipo de cine que llega de esos lares. Ya sea en festivales, o en este caso, en salas de cine comerciales.\n\n![]({{INLINE_IMAGE:dos-monjas-03-1024x576.jpg}})\n\n***Dos Monjas: Exorcismos Prohibidos*** está dirigido por **Kwon Hyeok-jae**, que ya había incursionado en este tipo de cine con *Priest* (2015) -incluso hay un cameo del personaje de **Deacon Choi (Gang Dong-won)** – . En este caso, pone a protagonizar a dos mujeres con mucha fuerza espiritual: **Song Hye-kyo (Sister Junia)** y **Jeon Yeo-been (Sister Michaela)**, dos personajes que desde la empatía necesitan hacer algo para salvar el alma de un niño.\n\nEn la iglesia católica las mujeres básicamente son un adorno, un espacio de «cuidado», de «comprensión», de «refugio»… todas las tareas importantes son llevadas a cabo por hombres, desde oficiar en una misa, encargarse de la absolución o hacer exorcismos. En ***Dos Monjas: Exorcismos Prohibidos*** conocemos a dos monjas que deciden dar un paso adelante y no esperar a que los hombres hagan algo.\n\n![]({{INLINE_IMAGE:dos-monjas-04-1024x576.jpg}})\n\nLa historia se cocina a fuego lento, apoyado en la construcción de personajes (algo que en Corea hacen muy bien) y sobre todo en la edificación del verosimil burocrático. Como siempre sucede con los relatos orientales, el paso a paso y los usos y costumbres están a la orden del día.\n\nEl choque cultural y religioso del cristianismo con otro tipo de rituales es otra de las patas de la historia. El chamanismo, el tarot, los ritos apócrifos, cada una de las maneras que nuestras heroínas encuentran para ayudar al niño que está llevando a cabo la posesión, son retratados de manera respetuosa y muy cinematográfica.\n\n![]({{INLINE_IMAGE:dos-monjas-02-1024x576.jpg}})\n\nLa lucha entre géneros, la holgazanería de los altos mandos católicos y la falta de soluciones rápidas ante la desesperación, aprovechan el *momentum* para criticar a una estructura mastodóntica, machista y poco efectiva para resolver los problemas de la gente.\n\n***Dos Monjas: Exorcismos Prohibidos*** podría quedarse en la acción de salvar al poseído de sus demonios, pero además pone el foco en la mano que ayuda, en todos lo que tiene que atravesar por el sólo afan de ayudar. En algún punto se convierte en una experiencia frustrante y agotadora.\n\n![]({{INLINE_IMAGE:dos-monjas-01-1024x576.jpg}})\n\nCuando el exorcismo arranca, la película cumple al pie de la letra el manual de las buenas prácticas. Cosas que vuelan por los aires, voces espectrales, niños endemoniados y crisis de fé, son parte del paquete itinerante, que finaliza con un clímax explosivo. Casi literalmente explosivo.\n\n***Dos Monjas: Exorcismos Prohibidos*** es parte de un subgénero que en nuestro país funciona siempre. Es de esperar que el público que llegue a esta propuesta, se comprometa con una historia que fusiona lo occidental con lo oriental, sin olvidar que quienes lo atraviesan son humanos sintientes, mientras intentan vencer (una vez más y van…) al diablo."
+        }
+      ]
+    },
+    {
+      "wp_id": 14920,
+      "title": "Nada es lo que parece 3: es exactamente lo que parece",
+      "slug": "nada-es-lo-que-parece-3-resena-pelicula",
+      "originalUrl": "https://elian.neftis.tv/cine/nada-es-lo-que-parece-3-resena-pelicula/",
+      "publishedAt": "2025-11-13T18:56:36.000Z",
+      "createdAt": "2025-11-13T18:56:36.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Ariana Greenblatt",
+          "slug": "ariana-greenblatt"
+        },
+        {
+          "name": "Dave Franco",
+          "slug": "dave-franco"
+        },
+        {
+          "name": "Dominic Sessa",
+          "slug": "dominic-sessa"
+        },
+        {
+          "name": "Isla Fisher",
+          "slug": "isla-fisher"
+        },
+        {
+          "name": "Jesse Eisenberg",
+          "slug": "jesse-eisenberg"
+        },
+        {
+          "name": "Justice Smith",
+          "slug": "justice-smith"
+        },
+        {
+          "name": "Lizzy Caplan",
+          "slug": "lizzy-caplan"
+        },
+        {
+          "name": "Mark Ruffalo",
+          "slug": "mark-ruffalo"
+        },
+        {
+          "name": "Morgan Freeman",
+          "slug": "morgan-freeman"
+        },
+        {
+          "name": "Nada es lo que parece 3",
+          "slug": "nada-es-lo-que-parece-3"
+        },
+        {
+          "name": "Now you see me",
+          "slug": "now-you-see-me"
+        },
+        {
+          "name": "Now you see me now you dont",
+          "slug": "now-you-see-me-now-you-dont"
+        },
+        {
+          "name": "reseña",
+          "slug": "resena"
+        },
+        {
+          "name": "Rosamund Pike",
+          "slug": "rosamund-pike"
+        },
+        {
+          "name": "woody harrelson",
+          "slug": "woody-harrelson"
+        }
+      ],
+      "description": "El equipo de magos superheroícos (o algo así) se vuelven a unir nuevamente, pero esta vez abriendo paso al legado. Una suerte de reunión de egresados con ganas de juntarse, que se divierten a lo loco, y además cumplen las reglas del género. Nada es lo que parece 3 ofrece lo que promete.",
+      "cover": {
+        "filename": "nada-es-lo-que-parece-3-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-04/nada-es-lo-que-parece-3-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/nada-es-lo-que-parece-3-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/nada-es-lo-que-parece-3-thumbnail.jpg",
+        "alt": "",
+        "bytes": 103987
+      },
+      "inlineImages": [
+        {
+          "filename": "nada-es-lo-que-parece-3-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/nada-es-lo-que-parece-3-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/nada-es-lo-que-parece-3-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/nada-es-lo-que-parece-3-01-1024x576.jpg",
+          "bytes": 53647
+        },
+        {
+          "filename": "nada-es-lo-que-parece-3-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/nada-es-lo-que-parece-3-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/nada-es-lo-que-parece-3-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/nada-es-lo-que-parece-3-04-1024x576.jpg",
+          "bytes": 76709
+        },
+        {
+          "filename": "nada-es-lo-que-parece-3-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/nada-es-lo-que-parece-3-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/nada-es-lo-que-parece-3-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/nada-es-lo-que-parece-3-03-1024x576.jpg",
+          "bytes": 85890
+        },
+        {
+          "filename": "nada-es-lo-que-parece-3-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/nada-es-lo-que-parece-3-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/nada-es-lo-que-parece-3-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/nada-es-lo-que-parece-3-02-1024x576.jpg",
+          "bytes": 128002
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Ahora lo ves, y ahora no\n\nEl equipo de magos superheroícos (o algo así) se vuelven a unir nuevamente, pero esta vez abriendo paso al legado. Una suerte de reunión de egresados con ganas de juntarse, que se divierten a lo loco, y además cumplen las reglas del género. ***Nada es lo que parece 3*** ofrece lo que promete.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En esta tercera entrega de la franquicia, los Cuatro Jinetes regresan, pero no están solos. Una nueva generación de ilusionistas se une a ellos para llevar la magia a un nivel completamente nuevo. La historia gira en torno a un robo de diamantes que involucra a estos ilusionistas retirados y a los nuevos artistas, quienes deben trabajar juntos para detener a un grupo criminal peligroso."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine tiene un espíritu lúdico desde su concepción. Además de arte es espectáculo, y como tal su nacimiento fue en los circos, y en los espacios dónde la gente colocaba una moneda para maravillarse. Y ***Nada es lo que parece 3*** parece entender eso perfectamente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/nada-es-lo-que-parece-3-01-1024x576.jpg)\n\nLa historia de los magos, ilusionistas, *robin hoodes*, o simplemente vengadores que comenzó hace casi quince años se concentra en el espectáculo como forma de expresión artística. Ellos son entretenedores, los cuatro originales (**Jesse Eisenberg, Woody Harrelson, Isla Fisher, Dave Franco**) y **Lula** de la segunda (**Lizzy Caplan**) entendieron que el foco de luz es poderoso.\n\nTan poderoso que permite una tercera parte, en una saga que tiene entre sus nombres a gente como **Mark Ruffalo, Daniel Radcliffe, Morgan Freeman** o **Michael Caine**. Y llegamos a ella con un elenco establecido, figuras, que como sucedía en *Ocean´s Eleven*, se juntan por el simple hecho de divertirse a lo grande. Y lo contagian.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/nada-es-lo-que-parece-3-04-1024x576.jpg)\n\n***Nada es lo que parece 3 (Now you see me, now you don´t)*** es una historia de legado. En un mundo dónde el grupo protagonista (Los 4 jinetes del apocalipsis) desapareció del mainstream, un nuevo equipo toma las riendas haciéndose pasar por ellos. **Justice Smith, Dominic Sessa y Ariana Greenblatt** son la sangre jóven, los que devuelvan el fuego sagrado al equipo original.\n\nY como en las dos anteriores, el villano está a la altura. **Rosamund Pike** no abandona su matiz de mujer empoderada de alta alcurnia, más mala que la peste negra, pero con la capacidad camaleónica de ser erotizantemente inofensiva. Cada una de las escenas donde aparece, la cámara parece amarla una y otra vez.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/nada-es-lo-que-parece-3-03-1024x576.jpg)\n\nTodos vuelven, como si fuese un encuentro de egresados que se comunicaron por facebook. Y lo hacen con alegría, ninguno está en piloto automático evidente. Y ese sentimiento de reencuentro es el espíritu libre que nos hace creer un poco más en la magia.\n\nNo busquen demasiadas complicaciones, la historia es simple y efectiva. Si son habitues de las películas de *heists* (robos planificados) se siguen al pie de la letra cada uno de los pasos, y se adivina el giro del tercer acto antes de arrancar el segundo. Pero si la búsqueda es dejarse llevar y fascinar, el juego funciona mejor.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/nada-es-lo-que-parece-3-02-1024x576.jpg)\n\nEl guiño al mundo de la magia y la utilización de la tecnología para esos fines es ocurrente y refrescante, al igual que los chistes internos propios de la franquicia (¿y de quizás la vida real de sus actores?) que dan una idea de cohesión y suman al sentimiento de juego y diversión del equipo.\n\n***Nada es lo que parece 3*** es de esas experiencias *no-brainer*, ideal para entrar al cine y dejarse llevar a base de una historia que sigue al pie de la letra las reglas del subgénero, un elenco variado y potente que se divierte y lo hace sentir, y algunas vueltas de tuerca que nos piden estar activos y atentos a lo que pasa, que quizás… no la ves."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Ahora lo ves, y ahora no\n\nEl equipo de magos superheroícos (o algo así) se vuelven a unir nuevamente, pero esta vez abriendo paso al legado. Una suerte de reunión de egresados con ganas de juntarse, que se divierten a lo loco, y además cumplen las reglas del género. ***Nada es lo que parece 3*** ofrece lo que promete.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En esta tercera entrega de la franquicia, los Cuatro Jinetes regresan, pero no están solos. Una nueva generación de ilusionistas se une a ellos para llevar la magia a un nivel completamente nuevo. La historia gira en torno a un robo de diamantes que involucra a estos ilusionistas retirados y a los nuevos artistas, quienes deben trabajar juntos para detener a un grupo criminal peligroso."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine tiene un espíritu lúdico desde su concepción. Además de arte es espectáculo, y como tal su nacimiento fue en los circos, y en los espacios dónde la gente colocaba una moneda para maravillarse. Y ***Nada es lo que parece 3*** parece entender eso perfectamente.\n\n![]({{INLINE_IMAGE:nada-es-lo-que-parece-3-01-1024x576.jpg}})\n\nLa historia de los magos, ilusionistas, *robin hoodes*, o simplemente vengadores que comenzó hace casi quince años se concentra en el espectáculo como forma de expresión artística. Ellos son entretenedores, los cuatro originales (**Jesse Eisenberg, Woody Harrelson, Isla Fisher, Dave Franco**) y **Lula** de la segunda (**Lizzy Caplan**) entendieron que el foco de luz es poderoso.\n\nTan poderoso que permite una tercera parte, en una saga que tiene entre sus nombres a gente como **Mark Ruffalo, Daniel Radcliffe, Morgan Freeman** o **Michael Caine**. Y llegamos a ella con un elenco establecido, figuras, que como sucedía en *Ocean´s Eleven*, se juntan por el simple hecho de divertirse a lo grande. Y lo contagian.\n\n![]({{INLINE_IMAGE:nada-es-lo-que-parece-3-04-1024x576.jpg}})\n\n***Nada es lo que parece 3 (Now you see me, now you don´t)*** es una historia de legado. En un mundo dónde el grupo protagonista (Los 4 jinetes del apocalipsis) desapareció del mainstream, un nuevo equipo toma las riendas haciéndose pasar por ellos. **Justice Smith, Dominic Sessa y Ariana Greenblatt** son la sangre jóven, los que devuelvan el fuego sagrado al equipo original.\n\nY como en las dos anteriores, el villano está a la altura. **Rosamund Pike** no abandona su matiz de mujer empoderada de alta alcurnia, más mala que la peste negra, pero con la capacidad camaleónica de ser erotizantemente inofensiva. Cada una de las escenas donde aparece, la cámara parece amarla una y otra vez.\n\n![]({{INLINE_IMAGE:nada-es-lo-que-parece-3-03-1024x576.jpg}})\n\nTodos vuelven, como si fuese un encuentro de egresados que se comunicaron por facebook. Y lo hacen con alegría, ninguno está en piloto automático evidente. Y ese sentimiento de reencuentro es el espíritu libre que nos hace creer un poco más en la magia.\n\nNo busquen demasiadas complicaciones, la historia es simple y efectiva. Si son habitues de las películas de *heists* (robos planificados) se siguen al pie de la letra cada uno de los pasos, y se adivina el giro del tercer acto antes de arrancar el segundo. Pero si la búsqueda es dejarse llevar y fascinar, el juego funciona mejor.\n\n![]({{INLINE_IMAGE:nada-es-lo-que-parece-3-02-1024x576.jpg}})\n\nEl guiño al mundo de la magia y la utilización de la tecnología para esos fines es ocurrente y refrescante, al igual que los chistes internos propios de la franquicia (¿y de quizás la vida real de sus actores?) que dan una idea de cohesión y suman al sentimiento de juego y diversión del equipo.\n\n***Nada es lo que parece 3*** es de esas experiencias *no-brainer*, ideal para entrar al cine y dejarse llevar a base de una historia que sigue al pie de la letra las reglas del subgénero, un elenco variado y potente que se divierte y lo hace sentir, y algunas vueltas de tuerca que nos piden estar activos y atentos a lo que pasa, que quizás… no la ves."
+        }
+      ]
+    },
+    {
+      "wp_id": 14905,
+      "title": "Depredador: Tierras Salvajes – Plegaria para un niño dormido",
+      "slug": "depredador-tierras-salvajes-ciencia-ficcion",
+      "originalUrl": "https://elian.neftis.tv/cine/depredador-tierras-salvajes-ciencia-ficcion/",
+      "publishedAt": "2025-11-07T16:37:45.000Z",
+      "createdAt": "2025-11-07T16:37:45.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Dan Trachtenberg",
+          "slug": "dan-trachtenberg"
+        },
+        {
+          "name": "Depredador",
+          "slug": "depredador"
+        },
+        {
+          "name": "Depredador: Tierras Salvajes",
+          "slug": "depredador-tierras-salvajes"
+        },
+        {
+          "name": "Dimitrius Schuster-Koloamatangi",
+          "slug": "dimitrius-schuster-koloamatangi"
+        },
+        {
+          "name": "Elle Fanning",
+          "slug": "elle-fanning-2"
+        },
+        {
+          "name": "Predator",
+          "slug": "predator"
+        },
+        {
+          "name": "Predator: Badlands",
+          "slug": "predator-badlands"
+        },
+        {
+          "name": "reseña",
+          "slug": "resena"
+        }
+      ],
+      "description": "Todo producto cultural, luego de un tiempo, parece necesitar una actualización. Depredador: Tierras Salvajes plantea un nuevo punto de vista para estos asesinos extraterrestres que tienen honor y buscan la gloria eterna. ¿Pero sirve ese acercamiento?",
+      "cover": {
+        "filename": "depredador-tierras-salvajes-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-04/depredador-tierras-salvajes-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/depredador-tierras-salvajes-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/depredador-tierras-salvajes-thumbnail.jpg",
+        "alt": "",
+        "bytes": 100254
+      },
+      "inlineImages": [
+        {
+          "filename": "depredador-tierras-salvajes-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/depredador-tierras-salvajes-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/depredador-tierras-salvajes-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/depredador-tierras-salvajes-04-1024x576.jpg",
+          "bytes": 75736
+        },
+        {
+          "filename": "depredador-tierras-salvajes-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/depredador-tierras-salvajes-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/depredador-tierras-salvajes-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/depredador-tierras-salvajes-02-1024x576.jpg",
+          "bytes": 64059
+        },
+        {
+          "filename": "depredador-tierras-salvajes-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/depredador-tierras-salvajes-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/depredador-tierras-salvajes-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/depredador-tierras-salvajes-03-1024x576.jpg",
+          "bytes": 47392
+        },
+        {
+          "filename": "depredador-tierras-salvajes-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/depredador-tierras-salvajes-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/depredador-tierras-salvajes-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/depredador-tierras-salvajes-01-1024x576.jpg",
+          "bytes": 37449
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El director de Prey vuelve con los bichos\n\nTodo producto cultural, luego de un tiempo, parece necesitar una actualización. ***Depredador: Tierras Salvajes*** plantea un nuevo punto de vista para estos asesinos extraterrestres que tienen honor y buscan la gloria eterna. ¿Pero sirve ese acercamiento?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Ambientada en un futuro lejano, Depredador: Tierras Salvajes transcurre en un planeta remoto, donde un joven depredador (Dimitrius Schuster-Koloamatangi), desterrado por su clan, encuentra una aliada inesperada en Thia (Elle Fanning), con quien emprende un peligroso viaje en busca de un digno oponente."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay una necesidad de sobre explicar los mitos en la actualidad, una compulsión a llevar a los dioses narrativos a llenarse los pies de barro. Cómo si hubiese una batalla por ponernos al mismo nivel de nuestras creaciones, el hombre siendo el macho alfa siempre.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/depredador-tierras-salvajes-04-1024x576.jpg)\n\nCuando a finales de la década del ochenta apareció la primera película de Depredador, todos nos sorprendimos con este extraterrestre bélico que coleccionaba trofeos de caza, con diferentes accesorios para diferentes escenarios de batalla, además de un camuflaje y un casco para sentir las temperaturas.\n\nBueno, en ***Depredador: Tierras Salvajes*** eso se tira a la basura. Estamos frente a la explicación innecesaria y a la acción de «humanizar» a un bicho voraz asesino por naturaleza, en pos de hacernos empatizar con él. ¿Alguien se imagina una película de Alien dónde el xenomorfo se haga amigos y conozcamos a su familia?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/depredador-tierras-salvajes-02-1024x576.jpg)\n\nLa película parece un drama de un adolescente al que su familia le hace bullying, y decide encomendarse a sí mismo a una batalla de la que se sabe perdedor, para considerarse probo de aquellos que lo maltrataban. Es el más pequeño físicamente de su tribu, y no es tan idóneo en sus acciones bélicas.\n\nComo sucedía en *Predators* (2010), somos testigos de un planeta extraterrestre, que según la explicación APB del comienzo es un lugar dónde todo busca eliminarte. Allí llega nuestro protagonista, que luego de 35 minutos de película ya no se enfrenta a nada en el destino elegido. **Riddick** estaría bastante molesto si viera lo que le sucede al depredador en esta cinta.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/depredador-tierras-salvajes-03-1024x576.jpg)\n\nSorprende que el director sea **Dan Trachtenberg**, director de las dos anteriores películas de la franquicia: *Prey* y *Predator: Killer of Killers*. Todo lo bueno de las decisiones que tomaba: explicar poco y que todo surja de lo que sucede en el relato, utilización de buenos efectos especiales y crecimiento narrativo a base de causalidad y *timing*, acá brillan por su ausencia.\n\nNos piden empatizar con un depredador alfa, un personaje que por seis películas anteriores (sin contar las dos con *Alien*) sólo vivía para asesinar a su presa. ¿Qué nos puede importar el drama familliar, la muerte de un hermano? ¿Se hace amigo de «herramientas» que podrían superarlo en el futuro? ¿Eso hace un cazador nato?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/depredador-tierras-salvajes-01-1024x576.jpg)\n\nLo mejor de la película se encuentra bajo los brazos de **Elle Fanning** que interpreta a dos personajes diferentes, y lo hace con mucho talento; además de las constantes referencias al universo de *Alien* (que luego se convierten tan obvias y *fan service*, que se vuelven una parodia). **Dimitrius Schuster-Koloamatangi** no logra conmover, porque básicamente el núcleo del personaje siempre fue ser sólo un asesino de sangre fría.\n\n***Depredador: Tierras Salvajes*** es un digno producto de *Disney*, que si uno desconoce su andar podría ser un producto divertido, una suerte de *buddy comedy* entre un extraterrestre, un robot y un perrito asesino. Pero cargando ya casi una decena de películas en su haber, se siente como una búsqueda que no marida con el genoma originario de esta máquina de matar."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El director de Prey vuelve con los bichos\n\nTodo producto cultural, luego de un tiempo, parece necesitar una actualización. ***Depredador: Tierras Salvajes*** plantea un nuevo punto de vista para estos asesinos extraterrestres que tienen honor y buscan la gloria eterna. ¿Pero sirve ese acercamiento?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Ambientada en un futuro lejano, Depredador: Tierras Salvajes transcurre en un planeta remoto, donde un joven depredador (Dimitrius Schuster-Koloamatangi), desterrado por su clan, encuentra una aliada inesperada en Thia (Elle Fanning), con quien emprende un peligroso viaje en busca de un digno oponente."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay una necesidad de sobre explicar los mitos en la actualidad, una compulsión a llevar a los dioses narrativos a llenarse los pies de barro. Cómo si hubiese una batalla por ponernos al mismo nivel de nuestras creaciones, el hombre siendo el macho alfa siempre.\n\n![]({{INLINE_IMAGE:depredador-tierras-salvajes-04-1024x576.jpg}})\n\nCuando a finales de la década del ochenta apareció la primera película de Depredador, todos nos sorprendimos con este extraterrestre bélico que coleccionaba trofeos de caza, con diferentes accesorios para diferentes escenarios de batalla, además de un camuflaje y un casco para sentir las temperaturas.\n\nBueno, en ***Depredador: Tierras Salvajes*** eso se tira a la basura. Estamos frente a la explicación innecesaria y a la acción de «humanizar» a un bicho voraz asesino por naturaleza, en pos de hacernos empatizar con él. ¿Alguien se imagina una película de Alien dónde el xenomorfo se haga amigos y conozcamos a su familia?\n\n![]({{INLINE_IMAGE:depredador-tierras-salvajes-02-1024x576.jpg}})\n\nLa película parece un drama de un adolescente al que su familia le hace bullying, y decide encomendarse a sí mismo a una batalla de la que se sabe perdedor, para considerarse probo de aquellos que lo maltrataban. Es el más pequeño físicamente de su tribu, y no es tan idóneo en sus acciones bélicas.\n\nComo sucedía en *Predators* (2010), somos testigos de un planeta extraterrestre, que según la explicación APB del comienzo es un lugar dónde todo busca eliminarte. Allí llega nuestro protagonista, que luego de 35 minutos de película ya no se enfrenta a nada en el destino elegido. **Riddick** estaría bastante molesto si viera lo que le sucede al depredador en esta cinta.\n\n![]({{INLINE_IMAGE:depredador-tierras-salvajes-03-1024x576.jpg}})\n\nSorprende que el director sea **Dan Trachtenberg**, director de las dos anteriores películas de la franquicia: *Prey* y *Predator: Killer of Killers*. Todo lo bueno de las decisiones que tomaba: explicar poco y que todo surja de lo que sucede en el relato, utilización de buenos efectos especiales y crecimiento narrativo a base de causalidad y *timing*, acá brillan por su ausencia.\n\nNos piden empatizar con un depredador alfa, un personaje que por seis películas anteriores (sin contar las dos con *Alien*) sólo vivía para asesinar a su presa. ¿Qué nos puede importar el drama familliar, la muerte de un hermano? ¿Se hace amigo de «herramientas» que podrían superarlo en el futuro? ¿Eso hace un cazador nato?\n\n![]({{INLINE_IMAGE:depredador-tierras-salvajes-01-1024x576.jpg}})\n\nLo mejor de la película se encuentra bajo los brazos de **Elle Fanning** que interpreta a dos personajes diferentes, y lo hace con mucho talento; además de las constantes referencias al universo de *Alien* (que luego se convierten tan obvias y *fan service*, que se vuelven una parodia). **Dimitrius Schuster-Koloamatangi** no logra conmover, porque básicamente el núcleo del personaje siempre fue ser sólo un asesino de sangre fría.\n\n***Depredador: Tierras Salvajes*** es un digno producto de *Disney*, que si uno desconoce su andar podría ser un producto divertido, una suerte de *buddy comedy* entre un extraterrestre, un robot y un perrito asesino. Pero cargando ya casi una decena de películas en su haber, se siente como una búsqueda que no marida con el genoma originario de esta máquina de matar."
+        }
+      ]
+    },
+    {
+      "wp_id": 14897,
+      "title": "Good Boy: Yo soy tu amigo fiel",
+      "slug": "good-boy-yo-soy-tu-amigo-fiel-sobrenatural",
+      "originalUrl": "https://elian.neftis.tv/cine/good-boy-yo-soy-tu-amigo-fiel-sobrenatural/",
+      "publishedAt": "2025-10-23T15:00:00.000Z",
+      "createdAt": "2025-10-23T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Ben Leonberg",
+          "slug": "ben-leonberg"
+        },
+        {
+          "name": "Good Boy",
+          "slug": "good-boy"
+        },
+        {
+          "name": "Indy",
+          "slug": "indy"
+        },
+        {
+          "name": "Perros",
+          "slug": "perros"
+        },
+        {
+          "name": "reseña",
+          "slug": "resena"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "terror sobrenatural",
+          "slug": "terror-sobrenatural"
+        }
+      ],
+      "description": "¿Un thriller sobrenatural protagonizado completamente por un perrito? Mis dos grandes pasiones se juntan en Good Boy, donde Indy (que resulta ser el cánido del director) se luce componiendo a un amigo fiel ante un ataque de seres oscuros.",
+      "cover": {
+        "filename": "good-boy-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-04/good-boy-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/good-boy-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/good-boy-thumbnail.jpg",
+        "alt": "",
+        "bytes": 94578
+      },
+      "inlineImages": [
+        {
+          "filename": "good-boy-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/good-boy-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/good-boy-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/good-boy-02-1024x576.jpg",
+          "bytes": 65716
+        },
+        {
+          "filename": "good-boy-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/good-boy-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/good-boy-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/good-boy-04-1024x576.jpg",
+          "bytes": 37814
+        },
+        {
+          "filename": "good-boy-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/good-boy-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/good-boy-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/good-boy-03-1024x576.jpg",
+          "bytes": 31848
+        },
+        {
+          "filename": "good-boy-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/good-boy-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/good-boy-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/good-boy-01-1024x576.jpg",
+          "bytes": 104332
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Acompañamiento cánido\n\n¿Un thriller sobrenatural protagonizado completamente por un perrito? Mis dos grandes pasiones se juntan en ***Good Boy***, donde **Indy** (que resulta ser el cánido del director) se luce componiendo a un amigo fiel ante un ataque de seres oscuros.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La historia sigue a Todd, quien tras la muerte de un familiar se muda con su perro Indy a la antigua granja de su abuelo, un lugar con oscuros rumores de estar embrujado. Mientras Todd ignora las advertencias, Indy comienza a percibir presencias invisibles para los humanos. Sin poder comunicarse con palabras, el perro deberá enfrentarse a fuerzas malignas para proteger a su dueño, convirtiendo la lealtad en su arma más poderosa frente al horror."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "***Good Boy*** es una de las sorpresas del año. Tuvo un paso potente por diversos festivales de género, y se hizo viral muchos meses antes de ver algún fotograma. Los perros y los gatos son objeto de adoración, y **Ben Leonberg** -el director- lo comprendió a la perfección.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/good-boy-02-1024x576.jpg)\n\nSin embargo la campaña de marketing y comunicación que tan bien posicionó a la cinta, cometió un error primario: «vendió» a la película como «una de terror con un perrito». Se entiende la posibilidad de viralización a través de ese mecanismo comunicacional, pero a la vez construye una expectativa en el pacto con la visualización que le juega en contra.\n\n***Good Boy*** es un thriller sobrenatural que busca, a través de tropos arraigados al horror, discutir filosóficamente sobre la muerte, la propia decisión sobre los últimos momentos de vida, la situación de los dejados atrás, y el acompañamiento fiel incluso en los peores momentos. Como *Together*, usar el género para discutir temas ancestrales.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/good-boy-04-1024x576.jpg)\n\nEs cuando se viste de película de terror que peor funciona. Terror entendido como tres *jumpscares* (situaciones de sorpresa, que se refuerzan con un sonido potente) que se repiten en situaciones similares y que nada suman a la historia que se relata. Y eso puede deberse a cierta inmadurez realizativa.\n\nSin embargo, cuando se construye el misterio, las luces y sombras, las formas difusas, y el tiempo de espera ante un leve movimiento en el fondo de un plano es cuando la historia más se engalana. La utilización del punto de vista de un animal reviste de extrañamiento desde un inicio, apostar a eso y reforzarlo es el mayor acierto.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/good-boy-03-1024x576.jpg)\n\nY hablemos de **Indy**. El perro protagonista es el alfa y omega de este proyecto. No imagino un escenario dónde ***Good Boy*** funcionase sin su estrella de cuatro patas. La capacidad de generar realidad que aporta a cada plano nos mete de lleno en el verosímil y nos hace empatizar desde que vemos *flashbacks* de su crecimiento en el inicio.\n\nLas miradas, los tiempos, las sutilezas… **Indy** es la confirmación que la IA no tiene chances si apostamos por lo verdadero y vivo en el arte. Cada una de las situaciones que atraviesa nos hace experimentar exactamente el sentimiento que atraviesa siendo un cánido, tan potente que lo rellenamos de humanidad y completamos el circuito de construcción de constante temor que ostenta el relato.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/good-boy-01-1024x576.jpg)\n\n***Good Boy*** no es perfecta, incluso en el mensaje que busca transmitir termina siendo algo básica y convencional. Sin embargo, la utilización de un punto de vista atípico y tan bien administrado, y la construcción de un conflicto casi sin diálogos, la vuelven una pieza anómala y original.\n\nOriginalidad que tanta frescura aporta, tanto como cada uno de los planos donde Indy nos hace sentir la necesidad de ir a abrazar a nuestros perritos o gatitos, sabiendo que no son eternos, pero que seremos capaces de enfrentar a cualquier sombra que los venga a buscar."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Acompañamiento cánido\n\n¿Un thriller sobrenatural protagonizado completamente por un perrito? Mis dos grandes pasiones se juntan en ***Good Boy***, donde **Indy** (que resulta ser el cánido del director) se luce componiendo a un amigo fiel ante un ataque de seres oscuros.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La historia sigue a Todd, quien tras la muerte de un familiar se muda con su perro Indy a la antigua granja de su abuelo, un lugar con oscuros rumores de estar embrujado. Mientras Todd ignora las advertencias, Indy comienza a percibir presencias invisibles para los humanos. Sin poder comunicarse con palabras, el perro deberá enfrentarse a fuerzas malignas para proteger a su dueño, convirtiendo la lealtad en su arma más poderosa frente al horror."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "***Good Boy*** es una de las sorpresas del año. Tuvo un paso potente por diversos festivales de género, y se hizo viral muchos meses antes de ver algún fotograma. Los perros y los gatos son objeto de adoración, y **Ben Leonberg** -el director- lo comprendió a la perfección.\n\n![]({{INLINE_IMAGE:good-boy-02-1024x576.jpg}})\n\nSin embargo la campaña de marketing y comunicación que tan bien posicionó a la cinta, cometió un error primario: «vendió» a la película como «una de terror con un perrito». Se entiende la posibilidad de viralización a través de ese mecanismo comunicacional, pero a la vez construye una expectativa en el pacto con la visualización que le juega en contra.\n\n***Good Boy*** es un thriller sobrenatural que busca, a través de tropos arraigados al horror, discutir filosóficamente sobre la muerte, la propia decisión sobre los últimos momentos de vida, la situación de los dejados atrás, y el acompañamiento fiel incluso en los peores momentos. Como *Together*, usar el género para discutir temas ancestrales.\n\n![]({{INLINE_IMAGE:good-boy-04-1024x576.jpg}})\n\nEs cuando se viste de película de terror que peor funciona. Terror entendido como tres *jumpscares* (situaciones de sorpresa, que se refuerzan con un sonido potente) que se repiten en situaciones similares y que nada suman a la historia que se relata. Y eso puede deberse a cierta inmadurez realizativa.\n\nSin embargo, cuando se construye el misterio, las luces y sombras, las formas difusas, y el tiempo de espera ante un leve movimiento en el fondo de un plano es cuando la historia más se engalana. La utilización del punto de vista de un animal reviste de extrañamiento desde un inicio, apostar a eso y reforzarlo es el mayor acierto.\n\n![]({{INLINE_IMAGE:good-boy-03-1024x576.jpg}})\n\nY hablemos de **Indy**. El perro protagonista es el alfa y omega de este proyecto. No imagino un escenario dónde ***Good Boy*** funcionase sin su estrella de cuatro patas. La capacidad de generar realidad que aporta a cada plano nos mete de lleno en el verosímil y nos hace empatizar desde que vemos *flashbacks* de su crecimiento en el inicio.\n\nLas miradas, los tiempos, las sutilezas… **Indy** es la confirmación que la IA no tiene chances si apostamos por lo verdadero y vivo en el arte. Cada una de las situaciones que atraviesa nos hace experimentar exactamente el sentimiento que atraviesa siendo un cánido, tan potente que lo rellenamos de humanidad y completamos el circuito de construcción de constante temor que ostenta el relato.\n\n![]({{INLINE_IMAGE:good-boy-01-1024x576.jpg}})\n\n***Good Boy*** no es perfecta, incluso en el mensaje que busca transmitir termina siendo algo básica y convencional. Sin embargo, la utilización de un punto de vista atípico y tan bien administrado, y la construcción de un conflicto casi sin diálogos, la vuelven una pieza anómala y original.\n\nOriginalidad que tanta frescura aporta, tanto como cada uno de los planos donde Indy nos hace sentir la necesidad de ir a abrazar a nuestros perritos o gatitos, sabiendo que no son eternos, pero que seremos capaces de enfrentar a cualquier sombra que los venga a buscar."
+        }
+      ]
+    },
+    {
+      "wp_id": 14886,
+      "title": "Masacre en el delta: machete en las islas",
+      "slug": "masacre-en-el-delta-machete-en-islas-terror",
+      "originalUrl": "https://elian.neftis.tv/cine/masacre-en-el-delta-machete-en-islas-terror/",
+      "publishedAt": "2025-10-16T13:39:33.000Z",
+      "createdAt": "2025-10-16T13:39:33.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Ariel Gangemi",
+          "slug": "ariel-gangemi"
+        },
+        {
+          "name": "cine de terror argentino",
+          "slug": "cine-de-terror-argentino"
+        },
+        {
+          "name": "Facundo Nuble",
+          "slug": "facundo-nuble"
+        },
+        {
+          "name": "Jimena Grandinetti",
+          "slug": "jimena-grandinetti"
+        },
+        {
+          "name": "Juan Ignacio Pagliere",
+          "slug": "juan-ignacio-pagliere"
+        },
+        {
+          "name": "Lara Crespo",
+          "slug": "lara-crespo"
+        },
+        {
+          "name": "Masacre en el delta",
+          "slug": "masacre-en-el-delta"
+        },
+        {
+          "name": "reseña",
+          "slug": "resena"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "terror argentino",
+          "slug": "terror-argentino"
+        },
+        {
+          "name": "Walas Cidade",
+          "slug": "walas-cidade"
+        }
+      ],
+      "description": "Limpiar el alma nunca fue tan sangriento en otra muestra de que el cine argentino independiente pretende, contra viento y marea, seguir contando historias divertidas cargadas de hemoglobina. Chicas que gritan ensangrentadas, un asesino suelto y el espanto de los mosquitos de Tigre en Masacre en el Delta.",
+      "cover": {
+        "filename": "masacre-en-el-delta-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-04/masacre-en-el-delta-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/masacre-en-el-delta-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/masacre-en-el-delta-thumbnail.jpg",
+        "alt": "",
+        "bytes": 107938
+      },
+      "inlineImages": [
+        {
+          "filename": "masacre-en-el-delta-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/masacre-en-el-delta-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/masacre-en-el-delta-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/masacre-en-el-delta-04-1024x576.jpg",
+          "bytes": 94148
+        },
+        {
+          "filename": "masacre-en-el-delta-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/masacre-en-el-delta-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/masacre-en-el-delta-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/masacre-en-el-delta-01-1024x576.jpg",
+          "bytes": 55644
+        },
+        {
+          "filename": "masacre-en-el-delta-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/masacre-en-el-delta-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/masacre-en-el-delta-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/masacre-en-el-delta-03-1024x576.jpg",
+          "bytes": 90261
+        },
+        {
+          "filename": "masacre-en-el-delta-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/masacre-en-el-delta-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/masacre-en-el-delta-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/masacre-en-el-delta-02-1024x576.jpg",
+          "bytes": 68987
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Se estrena un nuevo slasher argento en las salas\n\nLimpiar el alma nunca fue tan sangriento en otra muestra de que el cine argentino independiente pretende, contra viento y marea, seguir contando historias divertidas cargadas de hemoglobina. Chicas que gritan ensangrentadas, un asesino suelto y el espanto de los mosquitos de Tigre en ***Masacre en el Delta***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Dos parejas viajan a una isla del Tigre para practicar un ritual de sanación new age. En su estadía allí, se desatará un frenesí de asesinatos sangrientos, pesadillas alucinógenas, y la guía espiritual del nefasto «gurú» local, interpretado por Walas Cidade, cantante del reconocido grupo de rock Massacre."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine argentino de terror está de parabienes. Hace algunos días celebrábamos el estreno en cines de *Nadie va a escuchar tu grito*, de **Mariano Cattaneo**, con un asesino enmascarado haciendo de las suyas en un barrio de Buenos Aires durante 1990. Y el apetito por la sangre continúa.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/masacre-en-el-delta-04-1024x576.jpg)\n\n***Masacre en el delta*** es la ópera prima de **Facundo Nuble** como director, aunque tiene una vasta carrera como Director de Fotografía en obras como *Los Olvidados*, *Soy Toxico*, *La Chica más rara del mundo*, y la ya mencionada *Nadie va a escuchar tu grito*. En esta oportunidad no abandona el vicio, y se encarga de la cámara y la fotografía también.\n\nEl marco la convierte en un experimento audiovisual, las islas del delta en Tigre son un espacio fuera del espacio. Se convierten en el paraíso de los narcotraficantes o en el lugar de descanso dónde ninguna tribulación puede ocurrir. Llegar sólo es posible con un barco, y una vez ahí no hay escapatoria. ¿Qué mejor inicio de película de terror que ese?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/masacre-en-el-delta-01-1024x576.jpg)\n\nNuble conoce el subgénero y sus reglas, y junto al guionista **Emilio Agazzi** desarrollan una historia clásica dónde el foco está puesto en definir bien a las víctimas, al asesino y al contexto. La búsqueda no está puesta en reinventar la rueda, sino en encontrar un marco adecuado para el festival de hemoglobina.\n\nLa figura de la heroína está puesta en **Jimena Grandinetti**, una cara conocida de la televisión por su paso como periodista, que acá logra construir una mujer de armas tomar, que no teme gritar fuerte y correr cuando la situación lo amerita. Su porte y carisma la hacen irresistible para la cámara, que cada vez que la toma la ilumina y hace imposible no quedarse con ella.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/masacre-en-el-delta-03-1024x576.jpg)\n\nEl gancho radica en la presencia del líder de la banda musical *Massacre*, **Walas Cidade**, que aprovecha su histrionismo y personalidad abrumadora, para construir una suerte de chamán chantún que termina siendo efectivo al dar toda la vuelta. ¿Busca ser buen actor o divertirse solamente? La segunda respuesta termina potenciando la primera, sosteniendo un registro exagerado pero que marida con lo que se cuenta.\n\nLa sangre, los lugares elegidos y por supuesta la fotografía son los puntos más potentes de ***Masacre en el delta***. Facundo Nuble sabe lo que quiere, entiende que el contexto ayuda y conecta esta obra con los clásicos del slasher como **Jason Voorhees** (bueno, salvo cuando va a la ciudad o al espacio). Los planos abiertos, con una luz amarillenta y un tratamiento de color especial, consiguen crear un universo por sí mismo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/masacre-en-el-delta-02-1024x576.jpg)\n\nLuego de su paso por diversos festivales, entre los que se encuentran el BARS -dónde se llevó la estatuilla del voto del público con un puntaje abrumador-, ahora busca encontrar un público distinto, el de las salas comerciales, ávido de historias de terror pero que no siempre encuentra algo con sabor argento.\n\n***Masacre en el delta*** no pretende más que ser un homenaje al cine que nos vio crecer, eligiendo ese VHS en el videoclub, donde una mujer era asesinada por algún enmascarado vengativo que parecía no tener final. Lo que suma es su argentinidad, la cruel realidad que nadie está a salvo. Ni siquiera cuando te vas a un retiro espiritual a las islas del Tigre."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Se estrena un nuevo slasher argento en las salas\n\nLimpiar el alma nunca fue tan sangriento en otra muestra de que el cine argentino independiente pretende, contra viento y marea, seguir contando historias divertidas cargadas de hemoglobina. Chicas que gritan ensangrentadas, un asesino suelto y el espanto de los mosquitos de Tigre en ***Masacre en el Delta***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Dos parejas viajan a una isla del Tigre para practicar un ritual de sanación new age. En su estadía allí, se desatará un frenesí de asesinatos sangrientos, pesadillas alucinógenas, y la guía espiritual del nefasto «gurú» local, interpretado por Walas Cidade, cantante del reconocido grupo de rock Massacre."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine argentino de terror está de parabienes. Hace algunos días celebrábamos el estreno en cines de *Nadie va a escuchar tu grito*, de **Mariano Cattaneo**, con un asesino enmascarado haciendo de las suyas en un barrio de Buenos Aires durante 1990. Y el apetito por la sangre continúa.\n\n![]({{INLINE_IMAGE:masacre-en-el-delta-04-1024x576.jpg}})\n\n***Masacre en el delta*** es la ópera prima de **Facundo Nuble** como director, aunque tiene una vasta carrera como Director de Fotografía en obras como *Los Olvidados*, *Soy Toxico*, *La Chica más rara del mundo*, y la ya mencionada *Nadie va a escuchar tu grito*. En esta oportunidad no abandona el vicio, y se encarga de la cámara y la fotografía también.\n\nEl marco la convierte en un experimento audiovisual, las islas del delta en Tigre son un espacio fuera del espacio. Se convierten en el paraíso de los narcotraficantes o en el lugar de descanso dónde ninguna tribulación puede ocurrir. Llegar sólo es posible con un barco, y una vez ahí no hay escapatoria. ¿Qué mejor inicio de película de terror que ese?\n\n![]({{INLINE_IMAGE:masacre-en-el-delta-01-1024x576.jpg}})\n\nNuble conoce el subgénero y sus reglas, y junto al guionista **Emilio Agazzi** desarrollan una historia clásica dónde el foco está puesto en definir bien a las víctimas, al asesino y al contexto. La búsqueda no está puesta en reinventar la rueda, sino en encontrar un marco adecuado para el festival de hemoglobina.\n\nLa figura de la heroína está puesta en **Jimena Grandinetti**, una cara conocida de la televisión por su paso como periodista, que acá logra construir una mujer de armas tomar, que no teme gritar fuerte y correr cuando la situación lo amerita. Su porte y carisma la hacen irresistible para la cámara, que cada vez que la toma la ilumina y hace imposible no quedarse con ella.\n\n![]({{INLINE_IMAGE:masacre-en-el-delta-03-1024x576.jpg}})\n\nEl gancho radica en la presencia del líder de la banda musical *Massacre*, **Walas Cidade**, que aprovecha su histrionismo y personalidad abrumadora, para construir una suerte de chamán chantún que termina siendo efectivo al dar toda la vuelta. ¿Busca ser buen actor o divertirse solamente? La segunda respuesta termina potenciando la primera, sosteniendo un registro exagerado pero que marida con lo que se cuenta.\n\nLa sangre, los lugares elegidos y por supuesta la fotografía son los puntos más potentes de ***Masacre en el delta***. Facundo Nuble sabe lo que quiere, entiende que el contexto ayuda y conecta esta obra con los clásicos del slasher como **Jason Voorhees** (bueno, salvo cuando va a la ciudad o al espacio). Los planos abiertos, con una luz amarillenta y un tratamiento de color especial, consiguen crear un universo por sí mismo.\n\n![]({{INLINE_IMAGE:masacre-en-el-delta-02-1024x576.jpg}})\n\nLuego de su paso por diversos festivales, entre los que se encuentran el BARS -dónde se llevó la estatuilla del voto del público con un puntaje abrumador-, ahora busca encontrar un público distinto, el de las salas comerciales, ávido de historias de terror pero que no siempre encuentra algo con sabor argento.\n\n***Masacre en el delta*** no pretende más que ser un homenaje al cine que nos vio crecer, eligiendo ese VHS en el videoclub, donde una mujer era asesinada por algún enmascarado vengativo que parecía no tener final. Lo que suma es su argentinidad, la cruel realidad que nadie está a salvo. Ni siquiera cuando te vas a un retiro espiritual a las islas del Tigre."
+        }
+      ]
+    },
+    {
+      "wp_id": 14877,
+      "title": "La hermanastra fea: fábula sobre la hegemonía",
+      "slug": "la-hermanastra-fea-fabula-sobre-la-hegemonia",
+      "originalUrl": "https://elian.neftis.tv/cine/la-hermanastra-fea-fabula-sobre-la-hegemonia/",
+      "publishedAt": "2025-10-13T21:00:00.000Z",
+      "createdAt": "2025-10-13T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Ane Dahl Torp",
+          "slug": "ane-dahl-torp"
+        },
+        {
+          "name": "Body Horror",
+          "slug": "body-horror"
+        },
+        {
+          "name": "Emilie Blichfeldt",
+          "slug": "emilie-blichfeldt"
+        },
+        {
+          "name": "Flo Fagerli",
+          "slug": "flo-fagerli"
+        },
+        {
+          "name": "horror",
+          "slug": "horror"
+        },
+        {
+          "name": "La hermanastra fea",
+          "slug": "la-hermanastra-fea"
+        },
+        {
+          "name": "Lea Myren",
+          "slug": "lea-myren"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "The ugly stepsister",
+          "slug": "the-ugly-stepsister"
+        },
+        {
+          "name": "Thea Sofie Loch Naess",
+          "slug": "thea-sofie-loch-naess"
+        }
+      ],
+      "description": "Las historias fantásticas de los Hermanos Grimm siguen siendo clásicos al día de hoy. ¿Pero qué sucede con esas ideas que responden a cánones antiguos y algo desgastados? La hermanastra fea moderniza la historia de Cenicienta, desde el punto de vista de una de las hermanastras. Body horror, algo de humor negro y poco romanticismo, en una reinvención con clima de época.",
+      "cover": {
+        "filename": "la-hermanastra-fea-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-04/la-hermanastra-fea-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-hermanastra-fea-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-hermanastra-fea-thumbnail.jpg",
+        "alt": "",
+        "bytes": 119534
+      },
+      "inlineImages": [
+        {
+          "filename": "la-hermanastra-fea-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-hermanastra-fea-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-hermanastra-fea-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/la-hermanastra-fea-01-1024x576.jpg",
+          "bytes": 60155
+        },
+        {
+          "filename": "la-hermanastra-fea-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-hermanastra-fea-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-hermanastra-fea-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/la-hermanastra-fea-03-1024x576.jpg",
+          "bytes": 79431
+        },
+        {
+          "filename": "la-hermanastra-fea-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-hermanastra-fea-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-hermanastra-fea-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/la-hermanastra-fea-02-1024x576.jpg",
+          "bytes": 51756
+        },
+        {
+          "filename": "la-hermanastra-fea-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-hermanastra-fea-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-hermanastra-fea-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-04/la-hermanastra-fea-04-1024x576.jpg",
+          "bytes": 46676
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## ¿Quién es la más bonita de todo el reino?\n\nLas historias fantásticas de los **Hermanos Grimm** siguen siendo clásicos al día de hoy. ¿Pero qué sucede con esas ideas que responden a cánones antiguos y algo desgastados? ***La hermanastra fea*** moderniza la historia de *Cenicienta*, desde el punto de vista de una de las hermanastras. *Body horror*, algo de humor negro y poco romanticismo, en una reinvención con clima de época.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En un reino donde la belleza es un negocio brutal, Elvira hará lo imposible por atraer la atención del príncipe y competir con su deslumbrante hermanastra. Entre cirugías grotescas, humor ácido y escenas cargadas de gore, la cinta transforma la inocencia del cuento de hadas en una pesadilla sobre el deseo, la fealdad y la obsesión por el cuerpo perfecto. Elvira no es un personaje para amar, sino para entender. Ella encarna los excesos de una sociedad que empuja a las mujeres al límite en nombre de la perfección."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En la historia original de *Cenicienta*, los malos son muy malos (interpretados por la Madrastra y ambas Hermanastras) y la heroína es una luchadora incansable, leal y bondadosa. ¿Pero cómo funciona eso en tiempos post-modernos de puros grises?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-hermanastra-fea-01-1024x576.jpg)\n\nEstá claro ya que para hablar de problemáticas femeninas es necesario la sensibilidad de una mujer para ponerse detrás de cámara, y **Emilie Blichfeldt** (venida desde las tierras de Noruega) cumple ese axioma con el agregado de una capacidad de poner de manifiesto normalizaciones a través de la sátira, de manera muy inteligente.\n\nEsta reversión no se mete de lleno en el terror, cómo sucedió con otras adaptaciones de los últimos años, sino en el *Body Horror* que tan en boga está luego del éxito de *The Substance*. Se usa el asco y la maniobrabilidad del cuerpo como síntomas de un problema que ya acumula siglos en su haber.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-hermanastra-fea-03-1024x576.jpg)\n\nAcá la madrastra es villanesca, sí. Pero además es idiota, y esa idiotez la llevó a casarse con el padre de **Agnes** (la Cenicienta en cuestión, **Thea Sofie Loch Næss**) creyendo que era millonario. Pero al morir, descubre que sólo heredó deudas. Esa frustración la lleva a organizar una transformación de su hija **Elvira** (**Lea Myren**) para que sea elegida por el príncipe.\n\nMientras que la madrastra usa el sexo como mecanismo de control, el **Principe Julian** (**Isac Calmroth**) hace lo propio como sinónimo de poder. No entra en la categoría de malvado por ello, simplemente aprovecha su condición de hombre y poderoso para intimar con quien quiera. El problema es que debe casarse con alguien, y ese alguien debe llenar varios casilleros de convencionalismos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-hermanastra-fea-02-1024x576.jpg)\n\nLas convenciones de la futura esposa no distan demasiado del furor por las *trad-wives* hoy: debe ser calladita, siempre sonriente, tener un cuerpo hegemónico, cocinar y saber bailar. Todas condiciones que Elvira no cumple, así que comienza el proceso de conversión.\n\nUna transformación dolorosa y asquerosa, que involucra operaciones estéticas en tiempos de *Doctor Frankenstein*, pocas medicinas para el malestar post-operatorio y soluciones milagrosas. Un misterioso proceso que ayuda a bajar el peso va a ser el punto de no retorno para un cuerpo deformado.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-hermanastra-fea-04-1024x576.jpg)\n\n***La hermanastra fea*** se desarrolla en la época victoriana, pero tranquilamente podría tratarse de una historia actual. La capacidad de la directora es la de convertir, a través de la sátira, un cuento clásico en una fábula aleccionadora sobre el futuro y la poca capacidad de la mujer en decidir sobre su propio cuerpo.\n\nSátira, dolor, *Body Horror*, sonrisas forzadas, animales destruyendo cuerpos desde adentro, doctores malhabidos, madres desvergonzadas que tienen sexo con hombres poderosos por favores, nepotismo con poderío abusando… ***La hermanastra fea*** es tan actual que demuestra lo poco que se ha modificado el mundo."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## ¿Quién es la más bonita de todo el reino?\n\nLas historias fantásticas de los **Hermanos Grimm** siguen siendo clásicos al día de hoy. ¿Pero qué sucede con esas ideas que responden a cánones antiguos y algo desgastados? ***La hermanastra fea*** moderniza la historia de *Cenicienta*, desde el punto de vista de una de las hermanastras. *Body horror*, algo de humor negro y poco romanticismo, en una reinvención con clima de época.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En un reino donde la belleza es un negocio brutal, Elvira hará lo imposible por atraer la atención del príncipe y competir con su deslumbrante hermanastra. Entre cirugías grotescas, humor ácido y escenas cargadas de gore, la cinta transforma la inocencia del cuento de hadas en una pesadilla sobre el deseo, la fealdad y la obsesión por el cuerpo perfecto. Elvira no es un personaje para amar, sino para entender. Ella encarna los excesos de una sociedad que empuja a las mujeres al límite en nombre de la perfección."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En la historia original de *Cenicienta*, los malos son muy malos (interpretados por la Madrastra y ambas Hermanastras) y la heroína es una luchadora incansable, leal y bondadosa. ¿Pero cómo funciona eso en tiempos post-modernos de puros grises?\n\n![]({{INLINE_IMAGE:la-hermanastra-fea-01-1024x576.jpg}})\n\nEstá claro ya que para hablar de problemáticas femeninas es necesario la sensibilidad de una mujer para ponerse detrás de cámara, y **Emilie Blichfeldt** (venida desde las tierras de Noruega) cumple ese axioma con el agregado de una capacidad de poner de manifiesto normalizaciones a través de la sátira, de manera muy inteligente.\n\nEsta reversión no se mete de lleno en el terror, cómo sucedió con otras adaptaciones de los últimos años, sino en el *Body Horror* que tan en boga está luego del éxito de *The Substance*. Se usa el asco y la maniobrabilidad del cuerpo como síntomas de un problema que ya acumula siglos en su haber.\n\n![]({{INLINE_IMAGE:la-hermanastra-fea-03-1024x576.jpg}})\n\nAcá la madrastra es villanesca, sí. Pero además es idiota, y esa idiotez la llevó a casarse con el padre de **Agnes** (la Cenicienta en cuestión, **Thea Sofie Loch Næss**) creyendo que era millonario. Pero al morir, descubre que sólo heredó deudas. Esa frustración la lleva a organizar una transformación de su hija **Elvira** (**Lea Myren**) para que sea elegida por el príncipe.\n\nMientras que la madrastra usa el sexo como mecanismo de control, el **Principe Julian** (**Isac Calmroth**) hace lo propio como sinónimo de poder. No entra en la categoría de malvado por ello, simplemente aprovecha su condición de hombre y poderoso para intimar con quien quiera. El problema es que debe casarse con alguien, y ese alguien debe llenar varios casilleros de convencionalismos.\n\n![]({{INLINE_IMAGE:la-hermanastra-fea-02-1024x576.jpg}})\n\nLas convenciones de la futura esposa no distan demasiado del furor por las *trad-wives* hoy: debe ser calladita, siempre sonriente, tener un cuerpo hegemónico, cocinar y saber bailar. Todas condiciones que Elvira no cumple, así que comienza el proceso de conversión.\n\nUna transformación dolorosa y asquerosa, que involucra operaciones estéticas en tiempos de *Doctor Frankenstein*, pocas medicinas para el malestar post-operatorio y soluciones milagrosas. Un misterioso proceso que ayuda a bajar el peso va a ser el punto de no retorno para un cuerpo deformado.\n\n![]({{INLINE_IMAGE:la-hermanastra-fea-04-1024x576.jpg}})\n\n***La hermanastra fea*** se desarrolla en la época victoriana, pero tranquilamente podría tratarse de una historia actual. La capacidad de la directora es la de convertir, a través de la sátira, un cuento clásico en una fábula aleccionadora sobre el futuro y la poca capacidad de la mujer en decidir sobre su propio cuerpo.\n\nSátira, dolor, *Body Horror*, sonrisas forzadas, animales destruyendo cuerpos desde adentro, doctores malhabidos, madres desvergonzadas que tienen sexo con hombres poderosos por favores, nepotismo con poderío abusando… ***La hermanastra fea*** es tan actual que demuestra lo poco que se ha modificado el mundo."
+        }
+      ]
+    }
+  ]
+}
