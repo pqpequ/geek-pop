@@ -297,6 +297,19 @@ function normalizeInlineMarkdown(md) {
   // Ensure space after opening punctuation isn't weird, e.g., `( *word*` -> `(*word*`
   out = out.replace(/([(\[¿¡]) (\*+)/g, '$1$2');
 
+  // Fix CommonMark/marked flanking failure when ASCII punctuation inside emphasis is immediately
+  // adjacent to non-ASCII Unicode punctuation outside emphasis (marked only treats ASCII punct as
+  // punctuation for flanking rules, leaving literal `*` in e.g. `**Name (Actor)**–` or `«**word?**»`).
+  // 1) Unicode dashes (– / —): insert clean space outside the emphasis delimiter
+  out = out.replace(/([!"#$%&'()+,\-./:;<=>?@[\\\]^_`{|}~])(\*{1,3})([–—])/g, '$1$2 $3');
+  out = out.replace(/([–—])(\*{1,3})([!"#$%&'()+,\-./:;<=>?@[\\\]^_`{|}~¿¡«“‘])/g, '$1 $2$3');
+  // 2) Unicode ellipsis (…) after ASCII-punctuated closing emphasis: use ASCII `...` so flanking succeeds
+  out = out.replace(/([!"#$%&'()+,\-./:;<=>?@[\\\]^_`{|}~])(\*{1,3})…/g, '$1$2...');
+  out = out.replace(/…(\*{1,3})([!"#$%&'()+,\-./:;<=>?@[\\\]^_`{|}~¿¡«“‘])/g, '...$1$2');
+  // 3) Unicode closing/opening quotes or inverted marks colliding with ASCII punct across `*`
+  out = out.replace(/([!"#$%&'()+,\-./:;<=>?@[\\\]^_`{|}~])(\*{1,3})([»”’])/g, '$1$3$2');
+  out = out.replace(/([«“‘¿¡])(\*{1,3})([!"#$%&'()+,\-./:;<=>?@[\\\]^_`{|}~¿¡])/g, '$2$1$3');
+
   return out.trim();
 }
 
