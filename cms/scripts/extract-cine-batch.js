@@ -150,6 +150,10 @@ function decodeHtmlEntities(str) {
   return decoded.replace(/\u00A0/g, ' ').replace(/\u200B/g, '');
 }
 
+function cleanTaxonomyName(name) {
+  return decodeHtmlEntities(name || '').replace(/\s+/g, ' ').trim();
+}
+
 // ---------- Lightweight HTML AST Parser ----------
 
 const VOID_TAGS = new Set([
@@ -282,9 +286,9 @@ function normalizeInlineMarkdown(md) {
 
   // Fix adjacent identical delimiters like **** or ** ** caused by consecutive WP tags
   // Collapse `** **` -> ` ` and `* *` -> ` ` (when two consecutive same-style spans are separated only by space)
-  // Be careful not to break `***` (bold+italic): match exact closing+space+opening with non-asterisk boundaries
-  out = out.replace(/(?<!\*)\*\*( +)\*\*(?!\*)/g, '$1');
-  out = out.replace(/(?<!\*)\*( +)\*(?!\*)/g, '$1');
+  // Be careful not to break `***` (bold+italic) or escaped `\*`
+  out = out.replace(/(?<!\\)(?<!\*)\*\*( +)\*\*(?!\*)/g, '$1');
+  out = out.replace(/(?<!\\)(?<!\*)\*( +)\*(?!\*)/g, '$1');
 
   // Collapse multiple horizontal spaces on the same line to a single space
   out = out.replace(/[ \t]{2,}/g, ' ');
@@ -293,7 +297,7 @@ function normalizeInlineMarkdown(md) {
   out = out.replace(/[ \t]+\n/g, '\n').replace(/\n[ \t]+/g, '\n');
 
   // Clean stray space immediately before punctuation ONLY if it wasn't intentional (e.g., `*word* ,` -> `*word*,`)
-  out = out.replace(/(\*+) ([.,;:!?\)])/g, '$1$2');
+  out = out.replace(/(?<!\\)(\*+) ([.,;:!?\)])/g, '$1$2');
   // Ensure space after opening punctuation isn't weird, e.g., `( *word*` -> `(*word*`
   out = out.replace(/([(\[¿¡]) (\*+)/g, '$1$2');
 
@@ -301,14 +305,14 @@ function normalizeInlineMarkdown(md) {
   // adjacent to non-ASCII Unicode punctuation outside emphasis (marked only treats ASCII punct as
   // punctuation for flanking rules, leaving literal `*` in e.g. `**Name (Actor)**–` or `«**word?**»`).
   // 1) Unicode dashes (– / —): insert clean space outside the emphasis delimiter
-  out = out.replace(/([!"#$%&'()+,\-./:;<=>?@[\\\]^_`{|}~])(\*{1,3})([–—])/g, '$1$2 $3');
-  out = out.replace(/([–—])(\*{1,3})([!"#$%&'()+,\-./:;<=>?@[\\\]^_`{|}~¿¡«“‘])/g, '$1 $2$3');
+  out = out.replace(/([!"#$%&'()+,\-./:;<=>?@[\]^_`{|}~])((?<!\\)\*{1,3})([–—])/g, '$1$2 $3');
+  out = out.replace(/([–—])((?<!\\)\*{1,3})([!"#$%&'()+,\-./:;<=>?@[\]^_`{|}~¿¡«“‘])/g, '$1 $2$3');
   // 2) Unicode ellipsis (…) after ASCII-punctuated closing emphasis: use ASCII `...` so flanking succeeds
-  out = out.replace(/([!"#$%&'()+,\-./:;<=>?@[\\\]^_`{|}~])(\*{1,3})…/g, '$1$2...');
-  out = out.replace(/…(\*{1,3})([!"#$%&'()+,\-./:;<=>?@[\\\]^_`{|}~¿¡«“‘])/g, '...$1$2');
+  out = out.replace(/([!"#$%&'()+,\-./:;<=>?@[\]^_`{|}~])((?<!\\)\*{1,3})…/g, '$1$2...');
+  out = out.replace(/…((?<!\\)\*{1,3})([!"#$%&'()+,\-./:;<=>?@[\]^_`{|}~¿¡«“‘])/g, '...$1$2');
   // 3) Unicode closing/opening quotes or inverted marks colliding with ASCII punct across `*`
-  out = out.replace(/([!"#$%&'()+,\-./:;<=>?@[\\\]^_`{|}~])(\*{1,3})([»”’])/g, '$1$3$2');
-  out = out.replace(/([«“‘¿¡])(\*{1,3})([!"#$%&'()+,\-./:;<=>?@[\\\]^_`{|}~¿¡])/g, '$2$1$3');
+  out = out.replace(/([!"#$%&'()+,\-./:;<=>?@[\]^_`{|}~])((?<!\\)\*{1,3})([»”’])/g, '$1$3$2');
+  out = out.replace(/([«“‘¿¡])((?<!\\)\*{1,3})([!"#$%&'()+,\-./:;<=>?@[\]^_`{|}~¿¡])/g, '$2$1$3');
 
   return out.trim();
 }
@@ -350,7 +354,8 @@ function convertHtmlToStrapiBlocks(html, articleSlug, allocateFilename) {
     let out = '';
     for (const node of nodes || []) {
       if (node.type === 'text') {
-        out += node.value;
+        // Escape literal `*` in HTML text (e.g. movie title `Thunderbolts*`) so it never collides with Markdown emphasis
+        out += node.value.replace(/\*/g, '\\*');
         continue;
       }
       if (node.type !== 'element') continue;
@@ -492,7 +497,7 @@ function convertHtmlToStrapiBlocks(html, articleSlug, allocateFilename) {
 
   function processBlockNode(node) {
     if (node.type === 'text') {
-      const txt = node.value.replace(/\s+/g, ' ').trim();
+      const txt = node.value.replace(/\*/g, '\\*').replace(/\s+/g, ' ').trim();
       if (txt) pushRichChunk(txt, txt);
       return;
     }
@@ -573,7 +578,7 @@ function convertHtmlToStrapiBlocks(html, articleSlug, allocateFilename) {
             const cText = normalizeInlineMarkdown(renderInlineNodes(child.children, 'gcs'));
             if (cText) paraParts.push(`— ${cText}`);
           } else if (child.type === 'text' && child.value.trim()) {
-            paraParts.push(child.value.replace(/\s+/g, ' ').trim());
+            paraParts.push(child.value.replace(/\*/g, '\\*').replace(/\s+/g, ' ').trim());
           }
         }
       } else {
@@ -877,25 +882,37 @@ function runQualityAudit(batchData, rawWpMetaById, inventoryById) {
       }
     }
 
-    // 5. Real CommonMark / marked rendering check for broken emphasis & formatting
+    // 5. Real CommonMark / marked rendering check for broken emphasis & formatting (both rich-text and quote!)
     for (let i = 0; i < article.blocks.length; i++) {
       const blk = article.blocks[i];
-      if (blk.__component !== 'shared.rich-text') continue;
+      if (blk.__component !== 'shared.rich-text' && blk.__component !== 'shared.quote') continue;
       const body = blk.body || '';
 
-      // Check for empty raw emphasis markers like **** or ** **
-      if (/\*{4,}|(?<!\*)\*\* +\*\*(?!\*)/.test(body)) {
+      // Mask intentional escaped `\*` (e.g., movie title `Thunderbolts\*`) with a sentinel for delimiter checks
+      const maskedBody = body.replace(/\\\*/g, '\uE000');
+      const escapedStarCount = (body.match(/\\\*/g) || []).length;
+
+      // Check for empty/collapsed raw emphasis markers like **** or ** **
+      if (/\*{4,}|(?<!\*)\*\* +\*\*(?!\*)/.test(maskedBody)) {
         errors.push(`Empty or collapsed emphasis delimiter in blocks[${i}]`);
       }
 
-      // Render through marked (the actual Markdown parser) and inspect visible text & emphasis tags
+      // 1) Parse masked body through marked: ANY literal `*` remaining is guaranteed broken unescaped emphasis
+      const maskedHtml = marked.parse(maskedBody);
+      const maskedVisible = maskedHtml.replace(/<[^>]+>/g, '');
+      const brokenStarMatches = [...maskedVisible.matchAll(/.{0,25}\*+.{0,25}/g)];
+      for (const m of brokenStarMatches) {
+        errors.push(`Broken emphasis (literal '*' after marked.parse) in blocks[${i}]: "${m[0].replace(/\uE000/g, '*').trim()}"`);
+      }
+
+      // 2) Also parse the real body through marked and verify visible `*` count matches intentional `\*` count
       const renderedHtml = marked.parse(body);
       const visibleText = renderedHtml.replace(/<[^>]+>/g, '');
-
-      // Any literal `*` remaining in visible text indicates broken/unmatched Markdown emphasis
-      const literalStarMatches = [...visibleText.matchAll(/.{0,25}\*+.{0,25}/g)];
-      for (const m of literalStarMatches) {
-        errors.push(`Broken emphasis (literal '*' after marked.parse) in blocks[${i}]: "${m[0].trim()}"`);
+      const visibleStarCount = (visibleText.match(/\*/g) || []).length;
+      if (brokenStarMatches.length === 0 && visibleStarCount !== escapedStarCount) {
+        errors.push(
+          `Emphasis mismatch around escaped '\\*' in blocks[${i}]: visible '*'=${visibleStarCount} vs escaped '\\*'=${escapedStarCount}`
+        );
       }
 
       // Check rendered <strong>/<em> elements for leading/trailing spaces or accidental leading comma/semicolon
@@ -910,14 +927,14 @@ function runQualityAudit(batchData, rawWpMetaById, inventoryById) {
       }
     }
 
-    // 6. Categories & Tags 100% match inventory
+    // 6. Categories & Tags 100% match inventory (comparing normalized names so NBSP fixes in tags pass cleanly)
     if (inv) {
-      const invCats = inv.categories.map((c) => `${c.slug}:${c.name}`).sort();
+      const invCats = inv.categories.map((c) => `${c.slug}:${cleanTaxonomyName(c.name)}`).sort();
       const artCats = article.categories.map((c) => `${c.slug}:${c.name}`).sort();
       if (JSON.stringify(invCats) !== JSON.stringify(artCats)) {
         errors.push(`Category mismatch: got ${JSON.stringify(artCats)} vs WP ${JSON.stringify(invCats)}`);
       }
-      const invTags = inv.tags.map((t) => `${t.slug}:${t.name}`).sort();
+      const invTags = inv.tags.map((t) => `${t.slug}:${cleanTaxonomyName(t.name)}`).sort();
       const artTags = article.tags.map((t) => `${t.slug}:${t.name}`).sort();
       if (JSON.stringify(invTags) !== JSON.stringify(artTags)) {
         errors.push(`Tag mismatch: got ${JSON.stringify(artTags)} vs WP ${JSON.stringify(invTags)}`);
@@ -1120,8 +1137,8 @@ async function main() {
         name: authorName,
         email: authorName === 'Elian Aguilar' ? 'elian_aguilar@yahoo.com' : '',
       },
-      categories: invItem.categories.map((c) => ({ name: c.name, slug: c.slug })),
-      tags: invItem.tags.map((t) => ({ name: t.name, slug: t.slug })),
+      categories: invItem.categories.map((c) => ({ name: cleanTaxonomyName(c.name), slug: c.slug })),
+      tags: invItem.tags.map((t) => ({ name: cleanTaxonomyName(t.name), slug: t.slug })),
       description,
       cover,
       inlineImages,
