@@ -31,17 +31,17 @@ const { title, description, programs, heroImage } = Astro.props;
 				background: #fafafa;
 			}
 			main.category-layout-main {
-				max-width: 1300px;
+				max-width: 100%;
 				width: 100%;
 				box-sizing: border-box;
 				margin: 0 auto;
-				padding: 4rem 1.5rem;
+				padding: 4rem var(--site-gutter);
 			}
 			.programs-grid {
 				display: grid;
 				grid-template-columns: repeat(3, minmax(0, 1fr));
 				gap: 2rem;
-				max-width: 1300px;
+				max-width: var(--site-max-width);
 				width: 100%;
 				box-sizing: border-box;
 				margin: 0 auto;

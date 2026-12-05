@@ -66,12 +66,14 @@ const { items = defaultItems } = Astro.props;
 	.quick-nav-section {
 		width: 100%;
 		background-color: #0f2d40; /* Dark slate blue from original site */
-		padding: 3.5rem 1.5rem;
+		padding: 3.5rem var(--site-gutter);
 		box-sizing: border-box;
 	}
 	.quick-nav-inner {
-		max-width: 1300px;
+		width: 100%;
+		max-width: var(--site-max-width);
 		margin: 0 auto;
+		box-sizing: border-box;
 	}
 	.quick-nav-grid {
 		display: grid;

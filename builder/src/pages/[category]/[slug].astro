@@ -303,11 +303,12 @@ export async function getStaticPaths() {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 75px 35px 35px;
+    padding: 75px var(--site-gutter) 35px;
+    box-sizing: border-box;
     background-color: #ffffff;
   }
   .article-card {
-    max-width: 1080px;
+    max-width: 1280px;
     width: 100%;
     box-sizing: border-box;
     padding: 100px;
@@ -329,7 +330,7 @@ export async function getStaticPaths() {
     padding-top: 25px;
   }
   .author-card {
-    max-width: 1080px;
+    max-width: 1280px;
     width: 100%;
     box-sizing: border-box;
     padding: 40px 100px;
@@ -343,7 +344,7 @@ export async function getStaticPaths() {
   }
   @media (max-width: 980px) {
     .cine {
-      padding: 35px 25px;
+      padding: 35px var(--site-gutter);
     }
     .article-card {
       padding: 75px 50px;
@@ -354,7 +355,7 @@ export async function getStaticPaths() {
   }
   @media (max-width: 768px) {
     .cine {
-      padding: 25px 15px;
+      padding: 25px var(--site-gutter);
     }
     .article-card {
       padding: 50px 25px;

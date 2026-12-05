@@ -44,7 +44,8 @@ import { Icon } from 'astro-icon/components';
 <style>
 	.site-header {
 		margin: 0;
-		padding: 0.75rem 2rem;
+		padding: 0.75rem var(--site-gutter);
+		box-sizing: border-box;
 		background: #ffffff;
 		box-shadow: 0px 4px 18px rgba(100, 146, 188, 0.16);
 		position: sticky;
@@ -52,8 +53,10 @@ import { Icon } from 'astro-icon/components';
 		z-index: 999;
 	}
 	.header-inner {
-		max-width: 1300px;
+		width: 100%;
+		max-width: var(--site-max-width);
 		margin: 0 auto;
+		box-sizing: border-box;
 		display: flex;
 		justify-content: space-between;
 		align-items: center;
@@ -113,7 +116,7 @@ import { Icon } from 'astro-icon/components';
 
 	@media (max-width: 1100px) {
 		.site-header {
-			padding: 0.6rem 1rem;
+			padding: 0.6rem var(--site-gutter);
 		}
 		.site-logo {
 			height: 38px;

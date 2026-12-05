@@ -39,14 +39,15 @@ const isArticle = variant === 'article';
 		flex-direction: column;
 		justify-content: flex-end;
 		align-items: center;
-		padding: 240px 10% 90px 10%;
+		padding: 240px var(--site-gutter) 90px var(--site-gutter);
 		text-align: center;
 	}
 
 	.hero-inner {
-		max-width: 1200px;
+		max-width: var(--site-max-width);
 		width: 100%;
 		margin: 0 auto;
+		box-sizing: border-box;
 	}
 
 	.hero-title {
@@ -85,7 +86,7 @@ const isArticle = variant === 'article';
 
 	@media (max-width: 980px) {
 		.hero-section {
-			padding: 180px 5% 70px 5%;
+			padding: 180px var(--site-gutter) 70px var(--site-gutter);
 			min-height: 380px !important;
 		}
 		.hero-title {
@@ -95,7 +96,7 @@ const isArticle = variant === 'article';
 
 	@media (max-width: 600px) {
 		.hero-section {
-			padding: 130px 1.25rem 50px 1.25rem;
+			padding: 130px var(--site-gutter) 50px var(--site-gutter);
 			min-height: 300px !important;
 		}
 		.hero-title {

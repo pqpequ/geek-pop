@@ -129,14 +129,21 @@ const ecosystemLinks = [
 			}
 
 			main.redes-main {
-				max-width: 1080px;
+				max-width: 100%;
 				width: 100%;
 				box-sizing: border-box;
 				margin: 0 auto;
-				padding: 3rem 1.5rem 5rem 1.5rem;
+				padding: 3rem var(--site-gutter) 5rem var(--site-gutter);
 				display: flex;
 				flex-direction: column;
+				align-items: center;
 				gap: 3rem;
+			}
+
+			main.redes-main > section {
+				width: 100%;
+				max-width: var(--site-max-width);
+				box-sizing: border-box;
 			}
 
 			/* Centered Profile Card */
@@ -427,7 +434,7 @@ const ecosystemLinks = [
 
 			@media (max-width: 600px) {
 				main.redes-main {
-					padding: 2rem 1rem 3.5rem 1rem;
+					padding: 2rem var(--site-gutter) 3.5rem var(--site-gutter);
 					gap: 2.25rem;
 				}
 				.social-card {

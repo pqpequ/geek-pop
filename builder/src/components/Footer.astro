@@ -94,12 +94,15 @@ const today = new Date();
 	.site-footer {
 		background-color: #111111;
 		color: #ffffff;
-		padding: 4.5rem 2rem 2.5rem 2rem;
+		padding: 4.5rem var(--site-gutter) 2.5rem var(--site-gutter);
+		box-sizing: border-box;
 		border-top: 4px solid var(--accent);
 	}
 	.footer-inner {
-		max-width: 1300px;
+		width: 100%;
+		max-width: var(--site-max-width);
 		margin: 0 auto;
+		box-sizing: border-box;
 	}
 	.footer-columns {
 		display: grid;

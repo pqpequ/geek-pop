@@ -156,6 +156,8 @@ const { slides = [] } = Astro.props;
 		display: flex;
 		align-items: center;
 		justify-content: center;
+		padding-inline: var(--site-gutter);
+		box-sizing: border-box;
 	}
 	.slide-item.active {
 		opacity: 1;
@@ -176,13 +178,14 @@ const { slides = [] } = Astro.props;
 	.slide-container {
 		position: relative;
 		z-index: 3;
-		max-width: 1300px;
+		max-width: var(--site-max-width);
 		width: 100%;
-		padding: 0 3rem;
+		margin: 0 auto;
+		padding: 0;
 		box-sizing: border-box;
 	}
 	.slide-content {
-		max-width: 650px;
+		max-width: 720px;
 		color: #ffffff;
 	}
 	.slide-title {
@@ -297,7 +300,7 @@ const { slides = [] } = Astro.props;
 			height: 460px;
 		}
 		.slide-container {
-			padding: 0 1.5rem;
+			padding: 0;
 		}
 		.slide-title {
 			font-size: 1.5rem;
