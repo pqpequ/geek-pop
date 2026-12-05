@@ -1,0 +1,1328 @@
+{
+  "batch": "Batch 15",
+  "batchNumber": 15,
+  "generatedAt": "2026-12-05T14:12:05.121Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-15",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 13362,
+      "title": "Cazadores en tierra inhóspita: Don Lee, un futuro distópico y la evolución humana",
+      "slug": "cazadores-en-tierra-inhospita-don-lee-un-futuro-distopico-y-la-evolucion-humana",
+      "originalUrl": "https://elian.neftis.tv/cine/cazadores-en-tierra-inhospita-don-lee-un-futuro-distopico-y-la-evolucion-humana/",
+      "publishedAt": "2024-01-27T22:45:00.000Z",
+      "createdAt": "2024-01-27T22:45:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "An Ji-hye",
+          "slug": "an-ji-hye"
+        },
+        {
+          "name": "Badland Hunters",
+          "slug": "badland-hunters"
+        },
+        {
+          "name": "Cazadores en tierra inhóspita",
+          "slug": "cazadores-en-tierra-inhospita"
+        },
+        {
+          "name": "Don Lee",
+          "slug": "don-lee"
+        },
+        {
+          "name": "Heo Myeong-haeng",
+          "slug": "heo-myeong-haeng"
+        },
+        {
+          "name": "Kim Soong-nyung",
+          "slug": "kim-soong-nyung"
+        },
+        {
+          "name": "Lee Byung-hun",
+          "slug": "lee-byung-hun"
+        },
+        {
+          "name": "Lee Hee-jun",
+          "slug": "lee-hee-jun"
+        },
+        {
+          "name": "Lee Jun-young",
+          "slug": "lee-jun-young"
+        },
+        {
+          "name": "netflix",
+          "slug": "netflix"
+        },
+        {
+          "name": "Roh Jeong-eui",
+          "slug": "roh-jeong-eui"
+        }
+      ],
+      "description": "La nueva producción de Netflix devuelve al protagonista de Estación zombie: Tren a Busan a un mundo violento y oscuro. Cazadores en tierra inhóspita es una suerte de secuela de Sobrevivientes: Después del terremoto donde nos adentramos en una Seúl devastada por un sismo en el que sólo quedó un edificio en pie con un científico haciendo pruebas en adolescentes para salvar la humanidad. Don Lee vuelve a hacer de las suyas repartiendo golpes y carisma a granel.",
+      "cover": {
+        "filename": "cazadores-en-tierra-inhospita-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-15/cazadores-en-tierra-inhospita-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cazadores-en-tierra-inhospita-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cazadores-en-tierra-inhospita-thumb.jpg",
+        "alt": "",
+        "bytes": 112893
+      },
+      "inlineImages": [
+        {
+          "filename": "cazadores-en-tierra-inhospita-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cazadores-en-tierra-inhospita-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cazadores-en-tierra-inhospita-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/cazadores-en-tierra-inhospita-04-1024x576.jpg",
+          "bytes": 65518
+        },
+        {
+          "filename": "cazadores-en-tierra-inhospita-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cazadores-en-tierra-inhospita-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cazadores-en-tierra-inhospita-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/cazadores-en-tierra-inhospita-03-1024x576.jpg",
+          "bytes": 124835
+        },
+        {
+          "filename": "cazadores-en-tierra-inhospita-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cazadores-en-tierra-inhospita-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cazadores-en-tierra-inhospita-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/cazadores-en-tierra-inhospita-02-1024x576.jpg",
+          "bytes": 50348
+        },
+        {
+          "filename": "cazadores-en-tierra-inhospita-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cazadores-en-tierra-inhospita-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cazadores-en-tierra-inhospita-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/cazadores-en-tierra-inhospita-01-1024x576.jpg",
+          "bytes": 100545
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una nueva franquicia coreana, desde Netflix\n\nLa nueva producción de Netflix devuelve al protagonista de Estación zombie: Tren a Busan a un mundo violento y oscuro. ***Cazadores en tierra inhóspita*** es una suerte de secuela de *Sobrevivientes: Después del terremoto* donde nos adentramos en una Seúl devastada por un sismo en el que sólo quedó un edificio en pie con un científico haciendo pruebas en adolescentes para salvar la humanidad. **Don Lee** vuelve a hacer de las suyas repartiendo golpes y carisma a granel.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Seúl quedó destruida tras un sismo de gran escala. Los sobrevivientes habitan en el distrito de Bus, con problemas por la escasez de agua potable y comida, el ataque de bandas criminales y la amenaza de animales gigantes, como cocodrilos. Nam San (Don Lee), es un cazador que atrapa a estas bestias y con ellas alimenta al pueblo a cambio de trueque de mercancías. Han Su-na (Roh Jeong-eui), una adolescente a quien protege hace años, queda atrapada en un complejo de apartamentos que se prometía como refugio. Esto llevará a ponerlo en acción."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### El futuro llegó, y es horrible\n\nLas narrativas sobre el fin del mundo son diversas y las encontramos en todas las culturas. Parece haber sido similar en Corea, donde en los últimos años el género de zombies y de desastres naturales parecen haber florecido fuertemente. *Estación zombie* (Busanhaeng, 2016) y *Sobrevivientes: Después del terremoto* (Concrete Utopia, 2023) son dos ejemplos que tienen mucho que ver con el nuevo estreno de Netflix.\n\n***Cazadores en tierra inhóspita (Badland Hunters)*** retoma los conceptos de **Kim Soong-nyung**, en su webtoon. Esto quiere decir que lo que había sido mostrado en *Concrete Utopia* continúa aquí, estamos hablando de un universo compartido que nació en digital y ahora tiene dos largometrajes. Un mundo post-apocalíptico en que la humanidad ante el temor, se comporta de la peor manera.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/cazadores-en-tierra-inhospita-04-1024x576.jpg)\n\nDon Lee, el actor de Estación Zombie (y que también estuvo en *Eternals* -2021- de Marvel y en la saga de *The Roundup*) es el protagonista de esta historia distópica en la que volvemos a ver al edificio de apartamentos que conocimos más en profundidad en Sobrevivientes: Después del terremoto. Un espacio en el que parece que nunca pasan cosas buenas.\n\n### Acción y ciencia ficción desde Oriente\n\nEl largometraje es dirigido por **Heo Myeong-haeng**, conocido por su trabajo como coreógrafo de artes marciales ésta es su primera vez en la dirección. Trabajó en cosas como *Outlaws* (2017) -donde conectó con Don Lee- y *The Good, the bad, the weird* (Joheunnom nabbeunnom isanghannom, 2008) -donde compartió con **Lee Byung-hun**, el actor de Concrete Utopia- haciendo que todo sea un hermoso círculo completo.\n\nAquí el inicio (al igual que en su anterior eslabón cinematográfico) es duro y al hueso. Nos muestran este futuro distópico, la situación en la que se encuentran es la que es y se vive así. En ese momento y lugar encontramos a Nam San (Don Lee) que caza a un cocodrilo gigante junto a su ayudante **Choi Ji-wan** (**Lee Jun-young**). En el pueblo, hacen fila para conseguir un pedazo del anfibio cuando un grupo de hombres llegan buscando problemas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/cazadores-en-tierra-inhospita-03-1024x576.jpg)\n\nNam los pone en su lugar y todo vuelve a la “normalidad”. Pero ese era un equipo de avanzada, ya que el plan es más oscuro y perverso.\n\nHan Su-na tiene una relación paternal con Nam San, y cuando le ofrecen ir con su abuela a vivir al único edificio de apartamentos no le queda más que aceptar. Pero a medida que están llegando al lugar todo comienza a enrarecerse, ¿es acaso una mentira y en ese edificio están ocurriendo otras cosas?\n\n### Sólo queda sobrevivir\n\nLa escasez de agua potable y de comida convirtieron al mundo en una suerte de Mad Max oriental. Aunque se descartó la idea de alimentarse con humanos, ese miedo primitivo sigue allí. En este nuevo mundo el científico **Yang Gi-su** (**Lee Hee-jun**) parece estar desarrollando una vacuna que llevará a la humanidad a su “salvación”, pero el hermetismo y la mentira alrededor de sus métodos no auguran cosas buenas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/cazadores-en-tierra-inhospita-02-1024x576.jpg)\n\nMientras Su-na comienza a sentir la presión a que tome el agua potable que le ofrece Gi-sum, la desaparición de su abuela la pone nerviosa; en ese momento tanto Nam Sam como Choi Ji-wan descubren la mentira y se unen a una ex-militar del edificio de apartamentos llamada **Lee Eun-ho** (**An Ji-hye**) para salvar a la joven.\n\nDesde allí todo podría ser un recital de Don Lee a fuerza de puños y noqueos a un golpe, pero como todas narrativas orientales todo se pone más… extraño.\n\n### El científico loco\n\nEn las películas sobre el fin del mundo lo más interesante no es lo que sucede alrededor, sino cómo reaccionan los sobrevivientes. Al inicio de Cazadores en tierra inhóspita descubrimos que el doctor Yang Gi-su estaba realizando experimentos en su propia hija, experimentos que se detuvieron al caerle un edificio encima cuando arrancó el sismo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/cazadores-en-tierra-inhospita-01-1024x576.jpg)\n\nLa verdad de sus investigaciones va emergiendo a medida que pasan los minutos de metraje, llevando a esta película de un subgénero de supervivencia a la más pura ciencia ficción, con hermosas referencias a clásicos como *V, Invasión Extraterrestre* (V, 1983-1985). Así, la nueva película de Netflix se reconvierte a mitad de su relato permitiéndonos sorprendernos cuando creíamos que todo estaba dado.\n\nSin embargo, forzar ese cambio genérico va en detrimento de la manera de contar, haciendo que todo quede confuso y a medio desarrollar. Los lugares comunes se adornan con escenas de acción deslucidas (conociendo al director y a los actores), que terminan quitándole valor a una propuesta que igualmente puede dar algunos minutos de entretenimiento divertido y no-brainer.\n\nCazadores en tierra inhóspita es una propuesta diferente de Netflix, que debe comenzar a levantar la vara en la calidad de sus producciones teniendo en cuenta la subida de precios y su estrategia de no permitir compartir cuentas. Apostar por una franquicia coreana es un buen punto de inicio para seguir sorprendiéndonos, aunque no sea del todo satisfactoria la experiencia. Lo mismo para su protagonista Don Lee, un actor que sabe no sólo como luchar sino cómo hacer que los reflectores nunca quiten la luz de su figura, es un mar de carisma. Para los recién iniciados en el audiovisual coreano, puede ser mucho más gratificante."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una nueva franquicia coreana, desde Netflix\n\nLa nueva producción de Netflix devuelve al protagonista de Estación zombie: Tren a Busan a un mundo violento y oscuro. ***Cazadores en tierra inhóspita*** es una suerte de secuela de *Sobrevivientes: Después del terremoto* donde nos adentramos en una Seúl devastada por un sismo en el que sólo quedó un edificio en pie con un científico haciendo pruebas en adolescentes para salvar la humanidad. **Don Lee** vuelve a hacer de las suyas repartiendo golpes y carisma a granel.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Seúl quedó destruida tras un sismo de gran escala. Los sobrevivientes habitan en el distrito de Bus, con problemas por la escasez de agua potable y comida, el ataque de bandas criminales y la amenaza de animales gigantes, como cocodrilos. Nam San (Don Lee), es un cazador que atrapa a estas bestias y con ellas alimenta al pueblo a cambio de trueque de mercancías. Han Su-na (Roh Jeong-eui), una adolescente a quien protege hace años, queda atrapada en un complejo de apartamentos que se prometía como refugio. Esto llevará a ponerlo en acción."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### El futuro llegó, y es horrible\n\nLas narrativas sobre el fin del mundo son diversas y las encontramos en todas las culturas. Parece haber sido similar en Corea, donde en los últimos años el género de zombies y de desastres naturales parecen haber florecido fuertemente. *Estación zombie* (Busanhaeng, 2016) y *Sobrevivientes: Después del terremoto* (Concrete Utopia, 2023) son dos ejemplos que tienen mucho que ver con el nuevo estreno de Netflix.\n\n***Cazadores en tierra inhóspita (Badland Hunters)*** retoma los conceptos de **Kim Soong-nyung**, en su webtoon. Esto quiere decir que lo que había sido mostrado en *Concrete Utopia* continúa aquí, estamos hablando de un universo compartido que nació en digital y ahora tiene dos largometrajes. Un mundo post-apocalíptico en que la humanidad ante el temor, se comporta de la peor manera.\n\n![]({{INLINE_IMAGE:cazadores-en-tierra-inhospita-04-1024x576.jpg}})\n\nDon Lee, el actor de Estación Zombie (y que también estuvo en *Eternals* -2021- de Marvel y en la saga de *The Roundup*) es el protagonista de esta historia distópica en la que volvemos a ver al edificio de apartamentos que conocimos más en profundidad en Sobrevivientes: Después del terremoto. Un espacio en el que parece que nunca pasan cosas buenas.\n\n### Acción y ciencia ficción desde Oriente\n\nEl largometraje es dirigido por **Heo Myeong-haeng**, conocido por su trabajo como coreógrafo de artes marciales ésta es su primera vez en la dirección. Trabajó en cosas como *Outlaws* (2017) -donde conectó con Don Lee- y *The Good, the bad, the weird* (Joheunnom nabbeunnom isanghannom, 2008) -donde compartió con **Lee Byung-hun**, el actor de Concrete Utopia- haciendo que todo sea un hermoso círculo completo.\n\nAquí el inicio (al igual que en su anterior eslabón cinematográfico) es duro y al hueso. Nos muestran este futuro distópico, la situación en la que se encuentran es la que es y se vive así. En ese momento y lugar encontramos a Nam San (Don Lee) que caza a un cocodrilo gigante junto a su ayudante **Choi Ji-wan** (**Lee Jun-young**). En el pueblo, hacen fila para conseguir un pedazo del anfibio cuando un grupo de hombres llegan buscando problemas.\n\n![]({{INLINE_IMAGE:cazadores-en-tierra-inhospita-03-1024x576.jpg}})\n\nNam los pone en su lugar y todo vuelve a la “normalidad”. Pero ese era un equipo de avanzada, ya que el plan es más oscuro y perverso.\n\nHan Su-na tiene una relación paternal con Nam San, y cuando le ofrecen ir con su abuela a vivir al único edificio de apartamentos no le queda más que aceptar. Pero a medida que están llegando al lugar todo comienza a enrarecerse, ¿es acaso una mentira y en ese edificio están ocurriendo otras cosas?\n\n### Sólo queda sobrevivir\n\nLa escasez de agua potable y de comida convirtieron al mundo en una suerte de Mad Max oriental. Aunque se descartó la idea de alimentarse con humanos, ese miedo primitivo sigue allí. En este nuevo mundo el científico **Yang Gi-su** (**Lee Hee-jun**) parece estar desarrollando una vacuna que llevará a la humanidad a su “salvación”, pero el hermetismo y la mentira alrededor de sus métodos no auguran cosas buenas.\n\n![]({{INLINE_IMAGE:cazadores-en-tierra-inhospita-02-1024x576.jpg}})\n\nMientras Su-na comienza a sentir la presión a que tome el agua potable que le ofrece Gi-sum, la desaparición de su abuela la pone nerviosa; en ese momento tanto Nam Sam como Choi Ji-wan descubren la mentira y se unen a una ex-militar del edificio de apartamentos llamada **Lee Eun-ho** (**An Ji-hye**) para salvar a la joven.\n\nDesde allí todo podría ser un recital de Don Lee a fuerza de puños y noqueos a un golpe, pero como todas narrativas orientales todo se pone más… extraño.\n\n### El científico loco\n\nEn las películas sobre el fin del mundo lo más interesante no es lo que sucede alrededor, sino cómo reaccionan los sobrevivientes. Al inicio de Cazadores en tierra inhóspita descubrimos que el doctor Yang Gi-su estaba realizando experimentos en su propia hija, experimentos que se detuvieron al caerle un edificio encima cuando arrancó el sismo.\n\n![]({{INLINE_IMAGE:cazadores-en-tierra-inhospita-01-1024x576.jpg}})\n\nLa verdad de sus investigaciones va emergiendo a medida que pasan los minutos de metraje, llevando a esta película de un subgénero de supervivencia a la más pura ciencia ficción, con hermosas referencias a clásicos como *V, Invasión Extraterrestre* (V, 1983-1985). Así, la nueva película de Netflix se reconvierte a mitad de su relato permitiéndonos sorprendernos cuando creíamos que todo estaba dado.\n\nSin embargo, forzar ese cambio genérico va en detrimento de la manera de contar, haciendo que todo quede confuso y a medio desarrollar. Los lugares comunes se adornan con escenas de acción deslucidas (conociendo al director y a los actores), que terminan quitándole valor a una propuesta que igualmente puede dar algunos minutos de entretenimiento divertido y no-brainer.\n\nCazadores en tierra inhóspita es una propuesta diferente de Netflix, que debe comenzar a levantar la vara en la calidad de sus producciones teniendo en cuenta la subida de precios y su estrategia de no permitir compartir cuentas. Apostar por una franquicia coreana es un buen punto de inicio para seguir sorprendiéndonos, aunque no sea del todo satisfactoria la experiencia. Lo mismo para su protagonista Don Lee, un actor que sabe no sólo como luchar sino cómo hacer que los reflectores nunca quiten la luz de su figura, es un mar de carisma. Para los recién iniciados en el audiovisual coreano, puede ser mucho más gratificante."
+        }
+      ]
+    },
+    {
+      "wp_id": 13357,
+      "title": "Anatomía de una caída: la única verdad es la realidad",
+      "slug": "anatomia-de-una-caida-la-unica-verdad-es-la-realidad",
+      "originalUrl": "https://elian.neftis.tv/cine/anatomia-de-una-caida-la-unica-verdad-es-la-realidad/",
+      "publishedAt": "2024-01-25T22:13:00.000Z",
+      "createdAt": "2024-01-25T22:13:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Anatomía de una caída",
+          "slug": "anatomia-de-una-caida"
+        },
+        {
+          "name": "Anatomie d'une chute",
+          "slug": "anatomie-dune-chute"
+        },
+        {
+          "name": "Justine Triet",
+          "slug": "justine-triet"
+        },
+        {
+          "name": "Milo Machado Graner",
+          "slug": "milo-machado-graner"
+        },
+        {
+          "name": "Samuel Theis",
+          "slug": "samuel-theis"
+        },
+        {
+          "name": "Sandra Hüller",
+          "slug": "sandra-huller"
+        }
+      ],
+      "description": "Llega a los cines una de las películas más nominadas en la temporada de premios. Anatomía de una caída usa el subgénero de los juicios para hablar sobre el momento actual en tiempos de post-verdad, con actuaciones de calidad y una visión artística clara. Una muestra que cuando todos los engranajes se alinean, se pueden lograr obras artísticas de gran nivel.",
+      "cover": {
+        "filename": "anatomia-de-una-caida-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-15/anatomia-de-una-caida-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/anatomia-de-una-caida-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/anatomia-de-una-caida-thumb.jpg",
+        "alt": "",
+        "bytes": 113586
+      },
+      "inlineImages": [
+        {
+          "filename": "anatomia-de-una-caida-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/anatomia-de-una-caida-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/anatomia-de-una-caida-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/anatomia-de-una-caida-02-1024x576.jpg",
+          "bytes": 89842
+        },
+        {
+          "filename": "anatomia-de-una-caida-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/anatomia-de-una-caida-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/anatomia-de-una-caida-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/anatomia-de-una-caida-03-1024x576.jpg",
+          "bytes": 82104
+        },
+        {
+          "filename": "anatomia-de-una-caida-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/anatomia-de-una-caida-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/anatomia-de-una-caida-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/anatomia-de-una-caida-04-1024x576.jpg",
+          "bytes": 87913
+        },
+        {
+          "filename": "anatomia-de-una-caida-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/anatomia-de-una-caida-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/anatomia-de-una-caida-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/anatomia-de-una-caida-01-1024x576.jpg",
+          "bytes": 63609
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Se estrena una de las favoritas en la sesión de premios\n\nLlega a los cines una de las películas más nominadas en la temporada de premios. ***Anatomía de una caída*** usa el subgénero de los juicios para hablar sobre el momento actual en tiempos de post-verdad, con actuaciones de calidad y una visión artística clara. Una muestra que cuando todos los engranajes se alinean, se pueden lograr obras artísticas de gran nivel.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Sandra (Sandra Hüller) es una escritora alemana que vive con su esposo francés, Samuel (Samuel Theis) y su hijo Daniel (Milo Machado Graner) de 11 años, quienes durante el último tiempo han tenido una vida aislada en un pueblo remoto en los Alpes franceses. Su vida calma y tranquila se desmorona cuando encuentran a Samuel muerto sobre la nieve en las afueras de su chalet. La policía comenzará a investigar la muerte de Samuel de la que Sandra podría ser la principal sospechosa."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Sólo existe el gris\n\n***Anatomía de una caída (Anatomie d’une chute)*** es una típica película de juicios. Su estructura marca con potencia cada uno de los lugares comunes de este subgénero, siguiendo el paso a paso natural símil prefabricado. ¿Entonces cómo se convirtió en una de las favoritas en las nominaciones de la temporada de premios audiovisuales?\n\nA los numerosos premios y nominaciones que lleva acumulados: *Palma de Oro* en la 76º edición del *Festival de Cannes, Critics Choice Awards* como la Mejor Película de habla no inglesa y dos *Golden Globes* (Mejor Película Internacional y Mejor Guión); ahora se suman cinco nominaciones en los premios *Oscar*: Mejor Película; Mejor Actriz (**Sandra Huller**), Mejor Dirección (**Justine Triet**), Mejor Guión Original y Mejor Edición.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/anatomia-de-una-caida-02-1024x576.jpg)\n\nLo que desnuda la película dirigida por Triet -tercera mujer en ganar la Palma de Oro en la historia del Festival de Cannes- es esa tendencia actual en relativizar la verdad: sólo es cierto lo que los medios y la gente quiere creer, a pesar de no tener información ni datos. Subrepticiamente, este largometraje francés (hablado en su mayoría en inglés) termina siendo una fotografía de la post-verdad en medios y redes sociales hoy.\n\n### No hay buenos ni malos\n\nLo que sucede es claro: alguien fallece en circunstancias bastante grises. Ante la duda la única persona sobreviviente es potencialmente la que llevó a cabo el asesinato aunque todo haga pensar que fue un suicidio. Nunca la focalización pone a Sandra en una situación que nos haga inferir que puede haber incurrido en algo oscuro, sin embargo la constante “realidad” nos coloca en la incómoda situación de pensar “¿y qué hubiera pasado sí…?”.\n\nDesde allí se ramifican los constantes vaivenes entre quienes defienden y quienes acusan. En el medio una familia destrozada y triste, y un menor de edad con un problema físico que ve desnudada la dinámica intrafamiliar adulta ante las cámaras, y debe soportar el maltrato intrínseco de un sistema que lo “separa” de su madre hasta que no se resuelva el caso.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/anatomia-de-una-caida-03-1024x576.jpg)\n\nY entre Sandra Hüller y su hijo en la ficción **Milo Machado Graner** es que se vislumbra una de las razones del éxito de este largometraje: el trabajo actoral de ambos es gigantesco. Hüller nunca cae en un lugar común o en un estereotipo, ella entiende cuál es su realidad, lo que atravesaba junto a su pareja, y siempre se sostiene ante lo que considera su verdad. Salvo una o dos situaciones muy acentuadas nunca se victimiza o sale a gritar “¡soy inocente!”, atraviesa todo con la tranquilidad de quien se considera tal, lo que a veces parece demasiado sospechoso. Lo de Graner es de otro nivel, la sutileza y verdad con la que interpreta a este menor con problemas de visión es maravilloso, potenciado fuertemente por el sentido estético y de puesta de la directora.\n\n### Lo que importa es la visión\n\nSi lo que se cuenta es conocido, y la película nunca se aleja de los convencionalismos del subgénero al que representa… ¿Qué hace a Anatomía de una caída tan especial? La respuesta es: la visión de Justine Triet.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/anatomia-de-una-caida-04-1024x576.jpg)\n\nCon el arraigo y la resistencia dentro de los parámetros de reglas prefabricadas del modelo “película de juicios”, la directora decide a esa base dotarla de una vida audiovisual con detalles y buen hacer cinematográfico que son un deleite visual. Por un lado el tema del tiempo y cómo respira cada imagen: cada una de las escenas y sus planos duran lo que tienen que durar, ni más ni menos.\n\nPor otro lado, la cuestión de la fotografía y el tipo de planos, con un buen uso de la paleta de colores y el recorrido de un edificio judicial que crece a tamaños gigantescos por las diferentes maneras de utilizar la cámara del equipo de fotografía.\n\nFinalmente, los toques distintivos y únicos: la directora quiso hacer algo diferente y no quedarse en una “película más de juicios”. ¿El caso paradigmático? La primera vez que Daniel se para en el estrado para responder las preguntas de la fiscalía, la cámara en lugar de ir hacia los abogados o la madre, se va moviendo de un lado a otro de la cabeza del niño no vidente. El no puede ver, sólo puede entender a través de las reacciones que escucha, y la cámara refuerza eso. Momentos como estos hay muchos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/anatomia-de-una-caida-01-1024x576.jpg)\n\nAnatomía de una caída es la muestra de que un guión sólido permite una buena película, que las grandes actuaciones revitalizan y dotan de carnadura a esa historia, pero sobre todo que una visión potente en la dirección la termina de convertir en una obra artística que consigue galardones y prestigio a nivel internacional. Los 40 premios y casi 90 nominaciones desde su presentación justifican esto.\n\nAhora solo queda, una vez finalizado su visionado, posicionarse ante el final. ¿A quién creerle cuando todo es ruido?"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Se estrena una de las favoritas en la sesión de premios\n\nLlega a los cines una de las películas más nominadas en la temporada de premios. ***Anatomía de una caída*** usa el subgénero de los juicios para hablar sobre el momento actual en tiempos de post-verdad, con actuaciones de calidad y una visión artística clara. Una muestra que cuando todos los engranajes se alinean, se pueden lograr obras artísticas de gran nivel.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Sandra (Sandra Hüller) es una escritora alemana que vive con su esposo francés, Samuel (Samuel Theis) y su hijo Daniel (Milo Machado Graner) de 11 años, quienes durante el último tiempo han tenido una vida aislada en un pueblo remoto en los Alpes franceses. Su vida calma y tranquila se desmorona cuando encuentran a Samuel muerto sobre la nieve en las afueras de su chalet. La policía comenzará a investigar la muerte de Samuel de la que Sandra podría ser la principal sospechosa."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Sólo existe el gris\n\n***Anatomía de una caída (Anatomie d’une chute)*** es una típica película de juicios. Su estructura marca con potencia cada uno de los lugares comunes de este subgénero, siguiendo el paso a paso natural símil prefabricado. ¿Entonces cómo se convirtió en una de las favoritas en las nominaciones de la temporada de premios audiovisuales?\n\nA los numerosos premios y nominaciones que lleva acumulados: *Palma de Oro* en la 76º edición del *Festival de Cannes, Critics Choice Awards* como la Mejor Película de habla no inglesa y dos *Golden Globes* (Mejor Película Internacional y Mejor Guión); ahora se suman cinco nominaciones en los premios *Oscar*: Mejor Película; Mejor Actriz (**Sandra Huller**), Mejor Dirección (**Justine Triet**), Mejor Guión Original y Mejor Edición.\n\n![]({{INLINE_IMAGE:anatomia-de-una-caida-02-1024x576.jpg}})\n\nLo que desnuda la película dirigida por Triet -tercera mujer en ganar la Palma de Oro en la historia del Festival de Cannes- es esa tendencia actual en relativizar la verdad: sólo es cierto lo que los medios y la gente quiere creer, a pesar de no tener información ni datos. Subrepticiamente, este largometraje francés (hablado en su mayoría en inglés) termina siendo una fotografía de la post-verdad en medios y redes sociales hoy.\n\n### No hay buenos ni malos\n\nLo que sucede es claro: alguien fallece en circunstancias bastante grises. Ante la duda la única persona sobreviviente es potencialmente la que llevó a cabo el asesinato aunque todo haga pensar que fue un suicidio. Nunca la focalización pone a Sandra en una situación que nos haga inferir que puede haber incurrido en algo oscuro, sin embargo la constante “realidad” nos coloca en la incómoda situación de pensar “¿y qué hubiera pasado sí…?”.\n\nDesde allí se ramifican los constantes vaivenes entre quienes defienden y quienes acusan. En el medio una familia destrozada y triste, y un menor de edad con un problema físico que ve desnudada la dinámica intrafamiliar adulta ante las cámaras, y debe soportar el maltrato intrínseco de un sistema que lo “separa” de su madre hasta que no se resuelva el caso.\n\n![]({{INLINE_IMAGE:anatomia-de-una-caida-03-1024x576.jpg}})\n\nY entre Sandra Hüller y su hijo en la ficción **Milo Machado Graner** es que se vislumbra una de las razones del éxito de este largometraje: el trabajo actoral de ambos es gigantesco. Hüller nunca cae en un lugar común o en un estereotipo, ella entiende cuál es su realidad, lo que atravesaba junto a su pareja, y siempre se sostiene ante lo que considera su verdad. Salvo una o dos situaciones muy acentuadas nunca se victimiza o sale a gritar “¡soy inocente!”, atraviesa todo con la tranquilidad de quien se considera tal, lo que a veces parece demasiado sospechoso. Lo de Graner es de otro nivel, la sutileza y verdad con la que interpreta a este menor con problemas de visión es maravilloso, potenciado fuertemente por el sentido estético y de puesta de la directora.\n\n### Lo que importa es la visión\n\nSi lo que se cuenta es conocido, y la película nunca se aleja de los convencionalismos del subgénero al que representa… ¿Qué hace a Anatomía de una caída tan especial? La respuesta es: la visión de Justine Triet.\n\n![]({{INLINE_IMAGE:anatomia-de-una-caida-04-1024x576.jpg}})\n\nCon el arraigo y la resistencia dentro de los parámetros de reglas prefabricadas del modelo “película de juicios”, la directora decide a esa base dotarla de una vida audiovisual con detalles y buen hacer cinematográfico que son un deleite visual. Por un lado el tema del tiempo y cómo respira cada imagen: cada una de las escenas y sus planos duran lo que tienen que durar, ni más ni menos.\n\nPor otro lado, la cuestión de la fotografía y el tipo de planos, con un buen uso de la paleta de colores y el recorrido de un edificio judicial que crece a tamaños gigantescos por las diferentes maneras de utilizar la cámara del equipo de fotografía.\n\nFinalmente, los toques distintivos y únicos: la directora quiso hacer algo diferente y no quedarse en una “película más de juicios”. ¿El caso paradigmático? La primera vez que Daniel se para en el estrado para responder las preguntas de la fiscalía, la cámara en lugar de ir hacia los abogados o la madre, se va moviendo de un lado a otro de la cabeza del niño no vidente. El no puede ver, sólo puede entender a través de las reacciones que escucha, y la cámara refuerza eso. Momentos como estos hay muchos.\n\n![]({{INLINE_IMAGE:anatomia-de-una-caida-01-1024x576.jpg}})\n\nAnatomía de una caída es la muestra de que un guión sólido permite una buena película, que las grandes actuaciones revitalizan y dotan de carnadura a esa historia, pero sobre todo que una visión potente en la dirección la termina de convertir en una obra artística que consigue galardones y prestigio a nivel internacional. Los 40 premios y casi 90 nominaciones desde su presentación justifican esto.\n\nAhora solo queda, una vez finalizado su visionado, posicionarse ante el final. ¿A quién creerle cuando todo es ruido?"
+        }
+      ]
+    },
+    {
+      "wp_id": 13360,
+      "title": "Aguas Siniestras: Cuando los lugares comunes no asustan",
+      "slug": "aguas-siniestras-cuando-los-lugares-comunes-no-asustan",
+      "originalUrl": "https://elian.neftis.tv/cine/aguas-siniestras-cuando-los-lugares-comunes-no-asustan/",
+      "publishedAt": "2024-01-18T22:21:00.000Z",
+      "createdAt": "2024-01-18T22:21:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Aguas Siniestras",
+          "slug": "aguas-siniestras"
+        },
+        {
+          "name": "Blumhouse",
+          "slug": "blumhouse"
+        },
+        {
+          "name": "Bryce McGuire",
+          "slug": "bryce-mcguire"
+        },
+        {
+          "name": "james wan",
+          "slug": "james-wan"
+        },
+        {
+          "name": "Jason Blum",
+          "slug": "jason-blum"
+        },
+        {
+          "name": "Kerry Condon",
+          "slug": "kerry-condon"
+        },
+        {
+          "name": "Ray Waller",
+          "slug": "ray-waller"
+        },
+        {
+          "name": "Swim Night",
+          "slug": "swim-night"
+        },
+        {
+          "name": "Wyatt Russell",
+          "slug": "wyatt-russell"
+        }
+      ],
+      "description": "Los productores estrellas del terror actual, James Wan y Jason Blum, unen fuerzas para traer una película genérica que no termina de calar en el horror. Aguas Siniestras, es una idea que llama la atención pero no puede mantenerse en el tiempo. Una piscina asesina con explicaciones mágicas que al no tomarse con humor tampoco se hace divertida. Un experimento fallido, con buen hacer audiovisual y correctas actuaciones.",
+      "cover": {
+        "filename": "aguas-siniestras-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-15/aguas-siniestras-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/aguas-siniestras-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/aguas-siniestras-thumb.jpg",
+        "alt": "",
+        "bytes": 94196
+      },
+      "inlineImages": [
+        {
+          "filename": "aguas-siniestras-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/aguas-siniestras-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/aguas-siniestras-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/aguas-siniestras-01-1024x576.jpg",
+          "bytes": 63637
+        },
+        {
+          "filename": "aguas-siniestras-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/aguas-siniestras-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/aguas-siniestras-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/aguas-siniestras-02-1024x576.jpg",
+          "bytes": 29127
+        },
+        {
+          "filename": "aguas-siniestras-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/aguas-siniestras-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/aguas-siniestras-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/aguas-siniestras-03-1024x576.jpg",
+          "bytes": 39597
+        },
+        {
+          "filename": "aguas-siniestras-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/aguas-siniestras-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/aguas-siniestras-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/aguas-siniestras-04-1024x576.jpg",
+          "bytes": 26351
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## De cortometraje a largometraje, sin entrenar en la pileta\n\nLos productores estrellas del terror actual, **James Wan** y **Jason Blum**, unen fuerzas para traer una película genérica que no termina de calar en el horror. ***Aguas Siniestras***, es una idea que llama la atención pero no puede mantenerse en el tiempo. Una piscina asesina con explicaciones mágicas que al no tomarse con humor tampoco se hace divertida. Un experimento fallido, con buen hacer audiovisual y correctas actuaciones.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Ray es un deportista profesional que se retira a causa de una enfermedad. Compra una casa con la esperanza de usar la piscina para rehabilitar y que sus hijos disfruten en ella. Pero como dicta el protocolo, en esa masa acuosa habita una entidad que irá mostrando sus cartas: puede ser salvadora o asesina por partes iguales."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Las grandes ideas no siempre son largometrajes\n\n***Aguas Siniestras (Swim Night)*** nació en 2014 como cortometraje. Su director, **Bryce McGuire**, comenzó su carrera realizando historias en porciones pequeñas que lo llevaron en 2018 a realizar su primer largometraje: *Unfollowed*. Para su segunda prueba en el metraje extenso decidió volver a sacarle la lona a la idea que había nacido como corto tantos años atrás y reflotarla como largo.\n\nAyudado por dos eminencias del género de terror, Jason Blum (el responsable de *Blumhouse*) y James Wan (el padre moderno del horror, responsable de *El Juego del Miedo, Insidious* y *El Conjuro*) McGuire decidió estirar la idea hacia unos casi cien minutos que parecen demasiado.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/aguas-siniestras-01-1024x576.jpg)\n\nNo se critica el conocimiento audiovisual del “casi” novel director, Aguas Siniestras es correcta en su estética y puesta en escena. Los planos se sienten pensados, la fotografía (salvo algunos momentos de máxima sub-exposición) es correcta y el mundo que habita la piscina tiene su propia presencia. El problema es puramente estructural y narrativo: uno puede llegar a grandes y disruptivas ideas, pero algunas se manejan como un chiste (situación y remate), siendo grandes cortometrajes, mientras que otras pueden desarrollarse dentro de la lógica de tres actos y más de noventa minutos. No parece ser este el caso.\n\n### Terror o fantasía oscura\n\nEl siguiente problema con Aguas Siniestras es su indecisión genérica, aunque se vende como una película de terror, el trailer tiene esa estructura y lleva sobre sus hombros a dos pesos pesados de la industria, la película podría tranquilamente inmiscuirse en el subgénero de fantasía más oscura. Abreva en ciertos tropos más cercanos al *J-Horror* (la moda de las adaptaciones del terror japonés de principios de siglo), pero luego de algunos momentos terroríficos se dedica a explicaciones mágicas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/aguas-siniestras-02-1024x576.jpg)\n\nSe agradece la escasa utilización de *jump scares* (recursos de sorpresa con ruido fuerte para asustar) y se palpa que la búsqueda va más en línea con ver las repercusiones de una familia dolida, no obstante la película nunca toma una decisión clara hacia algún punto. Al ser genérica y prefabricada, se siente atada a lugares comunes que la hacen volver siempre a la intrascendencia.\n\nLo dicho, Aguas Siniestras realza elementos que parecen más de fantasía oscura: la explicación de “las entidades” que viven en la zona de la piscina no tiene tantos elementos terroríficos sino mágicos. Y (evitando spoilers) al sumergirse en el mundo que habita debajo, tenemos elementos que la podrían conectar con *Laberinto* (Labyrinth, 1986), o incluso el pantano fantasmagórico por el que atravesaron los miembros de la comunidad del anillo en *El Señor de los Anillos*.\n\nY también está el elemento “*Cocoon*”, **Ray Waller** (**Wyatt Russell**) sufre de esclerosis múltiple y habiendo sido un eminente jugador de baseball sufre al sentir como su cuerpo comienza a fallar. La piscina, ese lugar que para toda su familia es oscuro y los repele, para él comienza a ser un espacio de curación. A pesar que se podría haber usado esa tensión para potenciar el drama familiar (y teniendo en cuenta que Russell tiene una veta oscura), pero se disipa y nunca se convierte en el foco narrativo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/aguas-siniestras-03-1024x576.jpg)\n\n### Las posibilidades genéricas\n\nSi hubiese que encolumnar a este largometraje dentro de alguna categoría del terror, podría ser el subgénero de objetos malditos asesinos. *The Refrigerator* (1991) sobre una heladera asesina; *Rubber* (2010), sobre un neumático asesino; *Killer Sofa* (2019), sobre un sillón asesino; *Slaxx* (2020) sobre un pantalón de jean asesino o *Death Bed* (1977), sobre una cama asesina -y la que más se asemeja a esta idea- son algunas muestras de este subgénero.\n\nAhora bien todas, por su propia especificidad, se convierten en paródicas. Utilizan el humor y el conocimiento de los lugares comunes del terror para contar su historia, aunque algunas buscan ir por situaciones más “serias”, eso termina cayendo por el peso específico de lo delirante del disparador. Aguas Siniestras nunca se toma en chiste, y en esa seriedad es que agota al no tener sorpresas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/aguas-siniestras-04-1024x576.jpg)\n\nTanto Rusell como su familia (entre las que aparece **Kerry Condon** de *Better Call Saul*) distinguen a la cinta con buenas actuaciones, que escapan de los convencionalismos del grito para ir a algo más “real”. Pero nuevamente, tener de villano a una piscina que se alimenta de un manantial antiguo y parece tener vida propia no permite tomarse la cosa demasiado en serio.\n\nAguas Siniestras se siente larga y fallida. Aunque surge de una idea innovadora y disruptiva, no tiene forma de perpetuarse narrativamente en un formato de -por lo menos- una hora y media. Y al no tomar el camino de lo paródico tampoco se hace divertida. Un experimento con buena realización audiovisual que nunca llega a funcionar."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## De cortometraje a largometraje, sin entrenar en la pileta\n\nLos productores estrellas del terror actual, **James Wan** y **Jason Blum**, unen fuerzas para traer una película genérica que no termina de calar en el horror. ***Aguas Siniestras***, es una idea que llama la atención pero no puede mantenerse en el tiempo. Una piscina asesina con explicaciones mágicas que al no tomarse con humor tampoco se hace divertida. Un experimento fallido, con buen hacer audiovisual y correctas actuaciones.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Ray es un deportista profesional que se retira a causa de una enfermedad. Compra una casa con la esperanza de usar la piscina para rehabilitar y que sus hijos disfruten en ella. Pero como dicta el protocolo, en esa masa acuosa habita una entidad que irá mostrando sus cartas: puede ser salvadora o asesina por partes iguales."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Las grandes ideas no siempre son largometrajes\n\n***Aguas Siniestras (Swim Night)*** nació en 2014 como cortometraje. Su director, **Bryce McGuire**, comenzó su carrera realizando historias en porciones pequeñas que lo llevaron en 2018 a realizar su primer largometraje: *Unfollowed*. Para su segunda prueba en el metraje extenso decidió volver a sacarle la lona a la idea que había nacido como corto tantos años atrás y reflotarla como largo.\n\nAyudado por dos eminencias del género de terror, Jason Blum (el responsable de *Blumhouse*) y James Wan (el padre moderno del horror, responsable de *El Juego del Miedo, Insidious* y *El Conjuro*) McGuire decidió estirar la idea hacia unos casi cien minutos que parecen demasiado.\n\n![]({{INLINE_IMAGE:aguas-siniestras-01-1024x576.jpg}})\n\nNo se critica el conocimiento audiovisual del “casi” novel director, Aguas Siniestras es correcta en su estética y puesta en escena. Los planos se sienten pensados, la fotografía (salvo algunos momentos de máxima sub-exposición) es correcta y el mundo que habita la piscina tiene su propia presencia. El problema es puramente estructural y narrativo: uno puede llegar a grandes y disruptivas ideas, pero algunas se manejan como un chiste (situación y remate), siendo grandes cortometrajes, mientras que otras pueden desarrollarse dentro de la lógica de tres actos y más de noventa minutos. No parece ser este el caso.\n\n### Terror o fantasía oscura\n\nEl siguiente problema con Aguas Siniestras es su indecisión genérica, aunque se vende como una película de terror, el trailer tiene esa estructura y lleva sobre sus hombros a dos pesos pesados de la industria, la película podría tranquilamente inmiscuirse en el subgénero de fantasía más oscura. Abreva en ciertos tropos más cercanos al *J-Horror* (la moda de las adaptaciones del terror japonés de principios de siglo), pero luego de algunos momentos terroríficos se dedica a explicaciones mágicas.\n\n![]({{INLINE_IMAGE:aguas-siniestras-02-1024x576.jpg}})\n\nSe agradece la escasa utilización de *jump scares* (recursos de sorpresa con ruido fuerte para asustar) y se palpa que la búsqueda va más en línea con ver las repercusiones de una familia dolida, no obstante la película nunca toma una decisión clara hacia algún punto. Al ser genérica y prefabricada, se siente atada a lugares comunes que la hacen volver siempre a la intrascendencia.\n\nLo dicho, Aguas Siniestras realza elementos que parecen más de fantasía oscura: la explicación de “las entidades” que viven en la zona de la piscina no tiene tantos elementos terroríficos sino mágicos. Y (evitando spoilers) al sumergirse en el mundo que habita debajo, tenemos elementos que la podrían conectar con *Laberinto* (Labyrinth, 1986), o incluso el pantano fantasmagórico por el que atravesaron los miembros de la comunidad del anillo en *El Señor de los Anillos*.\n\nY también está el elemento “*Cocoon*”, **Ray Waller** (**Wyatt Russell**) sufre de esclerosis múltiple y habiendo sido un eminente jugador de baseball sufre al sentir como su cuerpo comienza a fallar. La piscina, ese lugar que para toda su familia es oscuro y los repele, para él comienza a ser un espacio de curación. A pesar que se podría haber usado esa tensión para potenciar el drama familiar (y teniendo en cuenta que Russell tiene una veta oscura), pero se disipa y nunca se convierte en el foco narrativo.\n\n![]({{INLINE_IMAGE:aguas-siniestras-03-1024x576.jpg}})\n\n### Las posibilidades genéricas\n\nSi hubiese que encolumnar a este largometraje dentro de alguna categoría del terror, podría ser el subgénero de objetos malditos asesinos. *The Refrigerator* (1991) sobre una heladera asesina; *Rubber* (2010), sobre un neumático asesino; *Killer Sofa* (2019), sobre un sillón asesino; *Slaxx* (2020) sobre un pantalón de jean asesino o *Death Bed* (1977), sobre una cama asesina -y la que más se asemeja a esta idea- son algunas muestras de este subgénero.\n\nAhora bien todas, por su propia especificidad, se convierten en paródicas. Utilizan el humor y el conocimiento de los lugares comunes del terror para contar su historia, aunque algunas buscan ir por situaciones más “serias”, eso termina cayendo por el peso específico de lo delirante del disparador. Aguas Siniestras nunca se toma en chiste, y en esa seriedad es que agota al no tener sorpresas.\n\n![]({{INLINE_IMAGE:aguas-siniestras-04-1024x576.jpg}})\n\nTanto Rusell como su familia (entre las que aparece **Kerry Condon** de *Better Call Saul*) distinguen a la cinta con buenas actuaciones, que escapan de los convencionalismos del grito para ir a algo más “real”. Pero nuevamente, tener de villano a una piscina que se alimenta de un manantial antiguo y parece tener vida propia no permite tomarse la cosa demasiado en serio.\n\nAguas Siniestras se siente larga y fallida. Aunque surge de una idea innovadora y disruptiva, no tiene forma de perpetuarse narrativamente en un formato de -por lo menos- una hora y media. Y al no tomar el camino de lo paródico tampoco se hace divertida. Un experimento con buena realización audiovisual que nunca llega a funcionar."
+        }
+      ]
+    },
+    {
+      "wp_id": 13324,
+      "title": "Sobrevivientes: Después del terremoto – Vivir intentando, a cualquier costo",
+      "slug": "sobrevivientes-despues-del-terremoto-vivir-intentando-a-cualquier-costo",
+      "originalUrl": "https://elian.neftis.tv/cine/sobrevivientes-despues-del-terremoto-vivir-intentando-a-cualquier-costo/",
+      "publishedAt": "2024-01-18T19:23:00.000Z",
+      "createdAt": "2024-01-18T19:23:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Concrete Utopia",
+          "slug": "concrete-utopia"
+        },
+        {
+          "name": "Hwang Gung Apartments",
+          "slug": "hwang-gung-apartments"
+        },
+        {
+          "name": "Kim Do-young",
+          "slug": "kim-do-young"
+        },
+        {
+          "name": "Lee Byung-hun",
+          "slug": "lee-byung-hun"
+        },
+        {
+          "name": "Park Ji-hu",
+          "slug": "park-ji-hu"
+        },
+        {
+          "name": "Park Seo-joon",
+          "slug": "park-seo-joon"
+        },
+        {
+          "name": "Sobrevivientes: Después del terremoto",
+          "slug": "sobrevivientes-despues-del-terremoto"
+        }
+      ],
+      "description": "Se estrena en cines la película surcoreana que refleja lo mejor y lo peor de la humanidad ante una catástrofe. Sobrevivientes: Después del terremoto es una fábula realista e incómoda sobre cómo nos aguantamos los humanos, entre nuestros iguales, ante situaciones de crisis. El sálvese quien pueda como representación del capitalismo, y la empatía como símbolo de resistencia.",
+      "cover": {
+        "filename": "sobrevivientes-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-15/sobrevivientes-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/sobrevivientes-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/sobrevivientes-thumb.jpg",
+        "alt": "",
+        "bytes": 99978
+      },
+      "inlineImages": [
+        {
+          "filename": "sobrevivientes-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/sobrevivientes-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/sobrevivientes-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/sobrevivientes-02-1024x576.jpg",
+          "bytes": 64580
+        },
+        {
+          "filename": "sobrevivientes-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/sobrevivientes-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/sobrevivientes-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/sobrevivientes-01-1024x576.jpg",
+          "bytes": 54447
+        },
+        {
+          "filename": "sobrevivientes-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/sobrevivientes-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/sobrevivientes-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/sobrevivientes-03-1024x576.jpg",
+          "bytes": 97124
+        },
+        {
+          "filename": "sobrevivientes-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/sobrevivientes-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/sobrevivientes-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/sobrevivientes-04-1024x576.jpg",
+          "bytes": 76014
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una saga sobre los límites de la humanidad\n\nSe estrena en cines la película surcoreana que refleja lo mejor y lo peor de la humanidad ante una catástrofe. ***Sobrevivientes: Después del terremoto*** es una fábula realista e incómoda sobre cómo nos aguantamos los humanos, entre nuestros iguales, ante situaciones de crisis. El sálvese quien pueda como representación del capitalismo, y la empatía como símbolo de resistencia.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El mundo ha sido reducido a escombros por un terremoto masivo. Mientras nadie sabe con certeza qué tan lejos se extienden las ruinas ni cuál es la causa del sismo, en el corazón de Seúl (Corea del Sur) solo queda en pie un edificio de departamentos y se llama Hwang Gung Apartments. Luego de la catástrofe, los forasteros comienzan a llegar en un intento de escapar del frío extremo. Pronto, los residentes del edificio no pueden hacer frente al aumento de personas."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### De Corea del Sur, con amor\n\n***Sobrevivientes: Después del terremoto (Concrete Utopia)*** es una muestra más del buen hacer coreano en la cinematografía actual. Quizás al director Tae-hwa Eom no lo conozcan, pero varias de las figuras frente a cámara ya han logrado trascender en el mundo occidental. **Lee Byung-hun** (*El Juego del Calamar, Terminator Génesis, G.I Joe*), **Park Seo-joon** (*The Marvels, Parasite*), **Park Ji-hu** (*All of Us Are Dead* de Netflix) y **Kim Do-young** (*Train to Busan*) hoy son caras más o menos reconocidas, en una muestra de lo que se está modificando el mercado.\n\nPorque el cine que llega desde la región coreana no sólo destaca por sus efectos especiales de avanzada, su fineza realizativa o sus actuaciones que se impregnan en la memoria; el cine de Corea del sur ha logrado utilizar situaciones extraordinarias para desnudar las problemáticas humanas, mostrando que nunca nada es blanco o negro.\n\nY eso queda aún más en evidencia en esta película.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/sobrevivientes-02-1024x576.jpg)\n\n### El terremoto no es el problema\n\nEl desastre natural sísmico que justifica la existencia de este largometraje es cuasi anecdótico. Si van a la sala en aras de encontrar una secuencia pochoclera con el concreto hundiéndose y los edificios cayendo como moscas, van a sentirse un poco decepcionados. La primera secuencia pone en autos al respecto de la emergencia habitacional de Corea, y cómo se hicieron edificios que se sortearon (ya que ser dueños es muy complicado) para poder comenzar una vida adulta. Cualquier parecido con Latinoamérica es pura coincidencia.\n\nLuego vemos los primeros movimientos tectónicos y cortamos una cama de una habitación prolija. Un personaje algo lastimado sale al balcón y descubrimos que es el único edificio en pie a muchísimos kilómetros a la redonda. Listo, allí finalizó el elemento de cine catástrofe. Lo que continúa es el drama de existir siendo sobreviviente.\n\n“Nosotros somos los muertos andantes” diría **Rick Grimes** en *The Walking Dead*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/sobrevivientes-01-1024x576.jpg)\n\n### El señor de las moscas\n\nSobrevivientes: Después del terremoto es un estudio psicológico. Aprovecha una excusa argumental de espectáculo para poner a los personajes en una situación extraordinaria y recrear la lógica que nos define como humanidad. Sin lugar a dudas este lugar que habitan es una Utopía de Cemento (así su traducción literal del título en inglés), un espacio en donde sobrevivir del frío y los peligros de lo que sucede “afuera”.\n\nEl juego del adentro y del afuera se vuelve interesante en la medida en que los habitantes de *Hwang Gung Apartments* deciden echar a los que no son dueños, para comenzar una nueva sociedad. Ellos están dentro de un lugar acogedor y “seguro”, pero a la vez son prisioneros. Los de “afuera” en cambio son libres, pero eso requiere sacrificios y estar dispuesto a todo por sobrevivir. No hay lugar feliz, simplemente la existencia.\n\nPodría mirarse en continuado con *La sociedad de la Nieve*, la película de **J. A. Bayona** distribuida por Netflix, que cuenta sobre la Tragedia de los Andes. En ambas cintas, una situación extraordinaria es la manera de sacar a relucir lo mejor y lo peor que tenemos como seres humanos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/sobrevivientes-03-1024x576.jpg)\n\nEn este caso todos los miedos propios del capitalismo y el productivismo: la seguridad, la lucha de clases, la falta de un Estado regulador y las leyes nuevas que surgen de eso y sobre todo: el miedo a quedar afuera, a no estar dentro del sistema. En este caso, estar afuera es morir.\n\n### Cómo es gris afuera, lo es dentro\n\nLa película se va complejizando ya que el planteo es simple: nadie va a rescatarnos jamás, los recursos son finitos, tenemos que hacer lo necesario para vivir. Esa simpleza devela las capas más bajas del capital humano, permitiendo ver que ya no es posible pensar en blancos y negro, todo es gris. Como lo es de gris el edificio y su cemento, es el árbol de decisiones de cada personaje.\n\nSe van tejiendo alianzas, se ocultan verdades incómodas y aparecen los sentimientos más bajos: desde la empatía y la entrega, hasta el asesinato y locura de poder. Por esto Sobrevivientes: Después del terremoto va mejorando a medida que avanza, porque uno no sabe a dónde va a ir a parar, hasta cuán abajo va a descender la humanidad.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/sobrevivientes-04-1024x576.jpg)\n\nY ese espiral está adornado de grandes planos, secuencias y actuaciones, que -a pesar de ser chocantes por la diferencia cultural- igual se sienten verdaderas y plausibles. Quizás un poco más de imágenes sobre el terremoto hubiesen seteado un escenario más espectacular. No obstante, cada vez que el equipo sale al nuevo mundo, se siente gigantesco y aterrador.\n\nHacia el final intuimos que, al igual que todos nosotros, si no somos más humanos y empáticos todo puede terminar muy mal. Y demuestra, claramente, cómo ser malvado es más simple y efectivo que ser bondadoso. Es un espejo realista e incómodo de muchas de las contradicciones sociales que vivimos en toda Latinoamérica. Y todo eso producto de una película surcoreana sobre un terremoto… no es poca cosa."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una saga sobre los límites de la humanidad\n\nSe estrena en cines la película surcoreana que refleja lo mejor y lo peor de la humanidad ante una catástrofe. ***Sobrevivientes: Después del terremoto*** es una fábula realista e incómoda sobre cómo nos aguantamos los humanos, entre nuestros iguales, ante situaciones de crisis. El sálvese quien pueda como representación del capitalismo, y la empatía como símbolo de resistencia.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El mundo ha sido reducido a escombros por un terremoto masivo. Mientras nadie sabe con certeza qué tan lejos se extienden las ruinas ni cuál es la causa del sismo, en el corazón de Seúl (Corea del Sur) solo queda en pie un edificio de departamentos y se llama Hwang Gung Apartments. Luego de la catástrofe, los forasteros comienzan a llegar en un intento de escapar del frío extremo. Pronto, los residentes del edificio no pueden hacer frente al aumento de personas."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### De Corea del Sur, con amor\n\n***Sobrevivientes: Después del terremoto (Concrete Utopia)*** es una muestra más del buen hacer coreano en la cinematografía actual. Quizás al director Tae-hwa Eom no lo conozcan, pero varias de las figuras frente a cámara ya han logrado trascender en el mundo occidental. **Lee Byung-hun** (*El Juego del Calamar, Terminator Génesis, G.I Joe*), **Park Seo-joon** (*The Marvels, Parasite*), **Park Ji-hu** (*All of Us Are Dead* de Netflix) y **Kim Do-young** (*Train to Busan*) hoy son caras más o menos reconocidas, en una muestra de lo que se está modificando el mercado.\n\nPorque el cine que llega desde la región coreana no sólo destaca por sus efectos especiales de avanzada, su fineza realizativa o sus actuaciones que se impregnan en la memoria; el cine de Corea del sur ha logrado utilizar situaciones extraordinarias para desnudar las problemáticas humanas, mostrando que nunca nada es blanco o negro.\n\nY eso queda aún más en evidencia en esta película.\n\n![]({{INLINE_IMAGE:sobrevivientes-02-1024x576.jpg}})\n\n### El terremoto no es el problema\n\nEl desastre natural sísmico que justifica la existencia de este largometraje es cuasi anecdótico. Si van a la sala en aras de encontrar una secuencia pochoclera con el concreto hundiéndose y los edificios cayendo como moscas, van a sentirse un poco decepcionados. La primera secuencia pone en autos al respecto de la emergencia habitacional de Corea, y cómo se hicieron edificios que se sortearon (ya que ser dueños es muy complicado) para poder comenzar una vida adulta. Cualquier parecido con Latinoamérica es pura coincidencia.\n\nLuego vemos los primeros movimientos tectónicos y cortamos una cama de una habitación prolija. Un personaje algo lastimado sale al balcón y descubrimos que es el único edificio en pie a muchísimos kilómetros a la redonda. Listo, allí finalizó el elemento de cine catástrofe. Lo que continúa es el drama de existir siendo sobreviviente.\n\n“Nosotros somos los muertos andantes” diría **Rick Grimes** en *The Walking Dead*.\n\n![]({{INLINE_IMAGE:sobrevivientes-01-1024x576.jpg}})\n\n### El señor de las moscas\n\nSobrevivientes: Después del terremoto es un estudio psicológico. Aprovecha una excusa argumental de espectáculo para poner a los personajes en una situación extraordinaria y recrear la lógica que nos define como humanidad. Sin lugar a dudas este lugar que habitan es una Utopía de Cemento (así su traducción literal del título en inglés), un espacio en donde sobrevivir del frío y los peligros de lo que sucede “afuera”.\n\nEl juego del adentro y del afuera se vuelve interesante en la medida en que los habitantes de *Hwang Gung Apartments* deciden echar a los que no son dueños, para comenzar una nueva sociedad. Ellos están dentro de un lugar acogedor y “seguro”, pero a la vez son prisioneros. Los de “afuera” en cambio son libres, pero eso requiere sacrificios y estar dispuesto a todo por sobrevivir. No hay lugar feliz, simplemente la existencia.\n\nPodría mirarse en continuado con *La sociedad de la Nieve*, la película de **J. A. Bayona** distribuida por Netflix, que cuenta sobre la Tragedia de los Andes. En ambas cintas, una situación extraordinaria es la manera de sacar a relucir lo mejor y lo peor que tenemos como seres humanos.\n\n![]({{INLINE_IMAGE:sobrevivientes-03-1024x576.jpg}})\n\nEn este caso todos los miedos propios del capitalismo y el productivismo: la seguridad, la lucha de clases, la falta de un Estado regulador y las leyes nuevas que surgen de eso y sobre todo: el miedo a quedar afuera, a no estar dentro del sistema. En este caso, estar afuera es morir.\n\n### Cómo es gris afuera, lo es dentro\n\nLa película se va complejizando ya que el planteo es simple: nadie va a rescatarnos jamás, los recursos son finitos, tenemos que hacer lo necesario para vivir. Esa simpleza devela las capas más bajas del capital humano, permitiendo ver que ya no es posible pensar en blancos y negro, todo es gris. Como lo es de gris el edificio y su cemento, es el árbol de decisiones de cada personaje.\n\nSe van tejiendo alianzas, se ocultan verdades incómodas y aparecen los sentimientos más bajos: desde la empatía y la entrega, hasta el asesinato y locura de poder. Por esto Sobrevivientes: Después del terremoto va mejorando a medida que avanza, porque uno no sabe a dónde va a ir a parar, hasta cuán abajo va a descender la humanidad.\n\n![]({{INLINE_IMAGE:sobrevivientes-04-1024x576.jpg}})\n\nY ese espiral está adornado de grandes planos, secuencias y actuaciones, que -a pesar de ser chocantes por la diferencia cultural- igual se sienten verdaderas y plausibles. Quizás un poco más de imágenes sobre el terremoto hubiesen seteado un escenario más espectacular. No obstante, cada vez que el equipo sale al nuevo mundo, se siente gigantesco y aterrador.\n\nHacia el final intuimos que, al igual que todos nosotros, si no somos más humanos y empáticos todo puede terminar muy mal. Y demuestra, claramente, cómo ser malvado es más simple y efectivo que ser bondadoso. Es un espejo realista e incómodo de muchas de las contradicciones sociales que vivimos en toda Latinoamérica. Y todo eso producto de una película surcoreana sobre un terremoto… no es poca cosa."
+        }
+      ]
+    },
+    {
+      "wp_id": 13322,
+      "title": "El niño y la garza: el regreso de Hayao Miyazaki en una obra muy personal",
+      "slug": "el-nino-y-la-garza-el-regreso-de-hayao-miyazaki-en-una-obra-muy-personal",
+      "originalUrl": "https://elian.neftis.tv/cine/el-nino-y-la-garza-el-regreso-de-hayao-miyazaki-en-una-obra-muy-personal/",
+      "publishedAt": "2024-01-12T19:00:00.000Z",
+      "createdAt": "2024-01-12T19:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "El niño y la garza",
+          "slug": "el-nino-y-la-garza"
+        },
+        {
+          "name": "Estudio Ghibli",
+          "slug": "estudio-ghibli"
+        },
+        {
+          "name": "Hayao Miyazaki",
+          "slug": "hayao-miyazaki"
+        },
+        {
+          "name": "Isao Takahata",
+          "slug": "isao-takahata"
+        },
+        {
+          "name": "Mahito",
+          "slug": "mahito"
+        },
+        {
+          "name": "Toshio Suzuki",
+          "slug": "toshio-suzuki"
+        }
+      ],
+      "description": "Luego de haber anunciado su retiro, Miyazaki se tomó seis años para esta película animada con mucho condimento de su propia historia. El niño y la garza de Hayao Miyazaki es otra muestra de la calidad del director y de Estudio Ghibli. Sin embargo, la autorreferencia (que a veces se vuelve autoparodia) y la apatía en las relaciones entre los personajes le quitan potencia a la imagen completa.",
+      "cover": {
+        "filename": "el-nino-y-la-garza-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-15/el-nino-y-la-garza-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-nino-y-la-garza-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-nino-y-la-garza-thumb.jpg",
+        "alt": "",
+        "bytes": 158011
+      },
+      "inlineImages": [
+        {
+          "filename": "el-nino-y-la-garza-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-nino-y-la-garza-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-nino-y-la-garza-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/el-nino-y-la-garza-01-1024x576.jpg",
+          "bytes": 67634
+        },
+        {
+          "filename": "el-nino-y-la-garza-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-nino-y-la-garza-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-nino-y-la-garza-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/el-nino-y-la-garza-04-1024x576.jpg",
+          "bytes": 64280
+        },
+        {
+          "filename": "el-nino-y-la-garza-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-nino-y-la-garza-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-nino-y-la-garza-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/el-nino-y-la-garza-03-1024x576.jpg",
+          "bytes": 122189
+        },
+        {
+          "filename": "el-nino-y-la-garza-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-nino-y-la-garza-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-nino-y-la-garza-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/el-nino-y-la-garza-02-1024x576.jpg",
+          "bytes": 146718
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Uno de los grandes animadores del mundo regresa\n\nLuego de haber anunciado su retiro, Miyazaki se tomó seis años para esta película animada con mucho condimento de su propia historia. ***El niño y la garza*** de **Hayao Miyazaki** es otra muestra de la calidad del director y de *Estudio Ghibli*. Sin embargo, la autorreferencia (que a veces se vuelve autoparodia) y la apatía en las relaciones entre los personajes le quitan potencia a la imagen completa.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Estamos en la Guerra del Pacífico, 1943. Mahito, un joven de 12 años, lucha por asentarse en una finca alejada de la ciudad tras la muerte de su madre en un incendio. Su padre rehizo su vida con la hermana menor de su difunta esposa, que espera un hijo. Cuando una garza parlante le cuenta a Mahito de que su madre sigue viva, éste entra en una torre abandonada que lo lleva a otro mundo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### El maestro Miyazaki\n\nHayao Miyazaki, el maestro japonés de la animación, ha forjado un legado cinematográfico inigualable a lo largo de su vida. Con 83 años, el cofundador de Estudio Ghibli, se despachó con obras maestras como *Mi Vecino Totoro* (Tonari no Totoro, 1988) y *El Viaje de Chihiro* (Sen to Chihiro no Kamikakushi, 2001). Miyazaki no solo ha marcado tendencia en la industria de la animación manteniendo el uso tradicional, sino que ha trascendido fronteras, conquistando corazones en todo el mundo con sus relatos autóctonos y a la vez globales, sumado a personajes inolvidables. Su capacidad para mezclar la fantasía con la profundidad emocional de la existencia humana enamora a grandes y chicos.\n\nTodo fue alegría cuando, luego de haber anunciado su retiro, decidió regresar para realizar una película “que pueda mostrarle a su nieto”, con el arreglo que sería totalmente personal. Una suerte de testamento en vida de su propia existencia. La historia está basada en *Kimi-tachi wa Dō Ikiru ka* (¿Cómo vives?), novela de **Yoshino Genzaburō** publicada en 1937. Allí un adolescente llamado **Honda Jun’ichi** (y de apodo **Kopero**), de 15 años, busca abrirse paso en el mundo y ganarse un lugar en pleno proceso de maduración.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-nino-y-la-garza-01-1024x576.jpg)\n\nPero eso fue sólo la inspiración, ya que Miyazaki quiso agregar elementos de su propia existencia a veces de manera sutil y otras más evidentes. Nacido en 1941, en pleno desarrollo de la Segunda Guerra Mundial, Hayao tuvo sus primeros recuerdos marcados a fuego por el conflicto bélico. Las explosiones y los fogonazos fueron sus primeras compañías y lo marcaron para siempre, algo que se evidencia en la situación de Mahito en la nueva película.\n\n### El largo proceso y la pérdida\n\nLo que no sabía el director era que la película iba a convertirse en algo incluso más personal de lo que creía. Según **Toshio Suzuki**, el ejecutivo de Ghibli y productor, Miyazaki armó la estructura de “El niño y la garza” donde él es **Mahito**, Suzuki la garza e **Isao Takahata**, el director y cofundador del estudio, al tío abuelo del protagonista. Miyazaki tomó esa decisión, porque siempre creyó que Takahata descubrió su talento y lo ayudó a crecer, mientras que Suzuki es la garza porque ambos tienen una relación “en la que no se dan por vencidos, ni se tiran ni se empujan”.\n\nEl niño y la garza comenzó su producción en 2016 y fue estrenada siete años después. En medio de ese largo proceso Miyazaki tuvo que enfrentar un triste momento que marcaría, de ahí en más, el rumbo del proyecto: el 5 de abril de 2018 fallecía Takahata, cofundador de Ghibli y amigo de toda la vida. Esto atrasó aún más el proyecto y alteró levemente la historia, Hayao le quitó foco al personaje del tío abuelo y centró toda la atención en la relación entre Mahito y la garza.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-nino-y-la-garza-04-1024x576.jpg)\n\nToshio Suzuki recuerda que en los storyboards, mientras se diagramaba el proyecto, nunca aparecía la figura del tío abuelo hasta que entendió cuánto le dolía a Miyazaki el traerlo a la vida a través del lápiz. Este proceso le llevó casi un año luego del fallecimiento de su mentor para poder comenzar a dibujarlo.\n\n### Viaje a lo desconocido\n\nEl niño y la garza tiene una estructura reconocible en la filmografía de Hayao: un personaje menor de edad atraviesa el famoso viaje que propone **Joseph Campbell**, el camino del héroe, para sanar o entender alguna situación en su vida actual terrenal. La diferencia radica en que la explicación en lugar de ser mágica podría entenderse a través de la ciencia ficción.\n\nMahito no puede reformular su existencia, la pérdida de su madre entre el fuego lo llevó a estancarse. Se autoflagela para no interactuar con otros chicos en el colegio, y se sorprende al enterarse que su padre rehizo su vida con… su cuñada. Pero la llegada a una finca con una casa gigante y siete mujeres mayores de edad (¿alguien dijo *Blancanieves*?) lo llevan a una aventura que involucra seres mágicos y viajes en el tiempo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-nino-y-la-garza-03-1024x576.jpg)\n\nLas aves (la garza, los pelícanos, las cotorras) son las figuras de esta narrativa, convirtiéndose en agentes del caos de un sistema en donde no existen buenos o malos. Mientras que la figura del “arquitecto” que vive en la torre escondido del resto (¿alguien dijo *El mago de Oz*?) comienza un plan para encontrar a su sucesor. Y aunque aún no comprende lo que sucede, Mahito decide adentrarse en la aventura cuando su tía y madrastra Natsuko se pierde en el bosque.\n\n### Algo nuevo pero reconocible\n\nAl ser la obra más personal del director, también es la más auto homenajeada de su carrera. Muchos elementos se sienten como ya vistos, aunque no dejan de ser hipnóticos. Al cruzar la puerta de la torre, nuestro protagonista viaja al más allá con reminiscencias al río Estigia o al mito de la figura de la esposa de **Lot** u **Orfeo y Eurídice** (cuando Kiriko le dice al protagonista que no mire para atrás). También hay referencias al pasaje de las almas al cuerpo de nuevos nacimientos (con momentos muy Soul) y puertas a diferentes escenarios y tiempos, que ya vimos en otros contenidos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-nino-y-la-garza-02-1024x576.jpg)\n\nSin embargo, la relación entre los personajes es lo más flojo de El niño y la garza. Empatizamos con Mahito y todo lo que le sucede, pero él siempre se maneja de manera muy apática a todo lo que le rodea. No parece sentir en su corazón todo lo que atraviesa, sino que es más pragmático: tiene un plan y lo lleva a cabo. Incluso al conocer a Himi parece no darle la relevancia que ese hecho tiene.\n\nA nivel visual, mantener el dibujo a mano le permite una elasticidad a la imagen que tiene algo de espectral y que suma al tono, aunque algunas acciones se sienten “lentas” por momentos. La película volvió a ser un éxito y ganó el Globo de Oro a la mejor película animada (transformándose así en la primera película de animación tradicional y extranjera en recibir el premio).\n\n¿Habrá sido el canto de cisne de Hayao Miyazaki? Habiendo salido del retiro autoimpuesto para dar a luz esta obra tan personal y única, nos queda pedir con muchas fuerzas otra obra de este director único."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Uno de los grandes animadores del mundo regresa\n\nLuego de haber anunciado su retiro, Miyazaki se tomó seis años para esta película animada con mucho condimento de su propia historia. ***El niño y la garza*** de **Hayao Miyazaki** es otra muestra de la calidad del director y de *Estudio Ghibli*. Sin embargo, la autorreferencia (que a veces se vuelve autoparodia) y la apatía en las relaciones entre los personajes le quitan potencia a la imagen completa.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Estamos en la Guerra del Pacífico, 1943. Mahito, un joven de 12 años, lucha por asentarse en una finca alejada de la ciudad tras la muerte de su madre en un incendio. Su padre rehizo su vida con la hermana menor de su difunta esposa, que espera un hijo. Cuando una garza parlante le cuenta a Mahito de que su madre sigue viva, éste entra en una torre abandonada que lo lleva a otro mundo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### El maestro Miyazaki\n\nHayao Miyazaki, el maestro japonés de la animación, ha forjado un legado cinematográfico inigualable a lo largo de su vida. Con 83 años, el cofundador de Estudio Ghibli, se despachó con obras maestras como *Mi Vecino Totoro* (Tonari no Totoro, 1988) y *El Viaje de Chihiro* (Sen to Chihiro no Kamikakushi, 2001). Miyazaki no solo ha marcado tendencia en la industria de la animación manteniendo el uso tradicional, sino que ha trascendido fronteras, conquistando corazones en todo el mundo con sus relatos autóctonos y a la vez globales, sumado a personajes inolvidables. Su capacidad para mezclar la fantasía con la profundidad emocional de la existencia humana enamora a grandes y chicos.\n\nTodo fue alegría cuando, luego de haber anunciado su retiro, decidió regresar para realizar una película “que pueda mostrarle a su nieto”, con el arreglo que sería totalmente personal. Una suerte de testamento en vida de su propia existencia. La historia está basada en *Kimi-tachi wa Dō Ikiru ka* (¿Cómo vives?), novela de **Yoshino Genzaburō** publicada en 1937. Allí un adolescente llamado **Honda Jun’ichi** (y de apodo **Kopero**), de 15 años, busca abrirse paso en el mundo y ganarse un lugar en pleno proceso de maduración.\n\n![]({{INLINE_IMAGE:el-nino-y-la-garza-01-1024x576.jpg}})\n\nPero eso fue sólo la inspiración, ya que Miyazaki quiso agregar elementos de su propia existencia a veces de manera sutil y otras más evidentes. Nacido en 1941, en pleno desarrollo de la Segunda Guerra Mundial, Hayao tuvo sus primeros recuerdos marcados a fuego por el conflicto bélico. Las explosiones y los fogonazos fueron sus primeras compañías y lo marcaron para siempre, algo que se evidencia en la situación de Mahito en la nueva película.\n\n### El largo proceso y la pérdida\n\nLo que no sabía el director era que la película iba a convertirse en algo incluso más personal de lo que creía. Según **Toshio Suzuki**, el ejecutivo de Ghibli y productor, Miyazaki armó la estructura de “El niño y la garza” donde él es **Mahito**, Suzuki la garza e **Isao Takahata**, el director y cofundador del estudio, al tío abuelo del protagonista. Miyazaki tomó esa decisión, porque siempre creyó que Takahata descubrió su talento y lo ayudó a crecer, mientras que Suzuki es la garza porque ambos tienen una relación “en la que no se dan por vencidos, ni se tiran ni se empujan”.\n\nEl niño y la garza comenzó su producción en 2016 y fue estrenada siete años después. En medio de ese largo proceso Miyazaki tuvo que enfrentar un triste momento que marcaría, de ahí en más, el rumbo del proyecto: el 5 de abril de 2018 fallecía Takahata, cofundador de Ghibli y amigo de toda la vida. Esto atrasó aún más el proyecto y alteró levemente la historia, Hayao le quitó foco al personaje del tío abuelo y centró toda la atención en la relación entre Mahito y la garza.\n\n![]({{INLINE_IMAGE:el-nino-y-la-garza-04-1024x576.jpg}})\n\nToshio Suzuki recuerda que en los storyboards, mientras se diagramaba el proyecto, nunca aparecía la figura del tío abuelo hasta que entendió cuánto le dolía a Miyazaki el traerlo a la vida a través del lápiz. Este proceso le llevó casi un año luego del fallecimiento de su mentor para poder comenzar a dibujarlo.\n\n### Viaje a lo desconocido\n\nEl niño y la garza tiene una estructura reconocible en la filmografía de Hayao: un personaje menor de edad atraviesa el famoso viaje que propone **Joseph Campbell**, el camino del héroe, para sanar o entender alguna situación en su vida actual terrenal. La diferencia radica en que la explicación en lugar de ser mágica podría entenderse a través de la ciencia ficción.\n\nMahito no puede reformular su existencia, la pérdida de su madre entre el fuego lo llevó a estancarse. Se autoflagela para no interactuar con otros chicos en el colegio, y se sorprende al enterarse que su padre rehizo su vida con… su cuñada. Pero la llegada a una finca con una casa gigante y siete mujeres mayores de edad (¿alguien dijo *Blancanieves*?) lo llevan a una aventura que involucra seres mágicos y viajes en el tiempo.\n\n![]({{INLINE_IMAGE:el-nino-y-la-garza-03-1024x576.jpg}})\n\nLas aves (la garza, los pelícanos, las cotorras) son las figuras de esta narrativa, convirtiéndose en agentes del caos de un sistema en donde no existen buenos o malos. Mientras que la figura del “arquitecto” que vive en la torre escondido del resto (¿alguien dijo *El mago de Oz*?) comienza un plan para encontrar a su sucesor. Y aunque aún no comprende lo que sucede, Mahito decide adentrarse en la aventura cuando su tía y madrastra Natsuko se pierde en el bosque.\n\n### Algo nuevo pero reconocible\n\nAl ser la obra más personal del director, también es la más auto homenajeada de su carrera. Muchos elementos se sienten como ya vistos, aunque no dejan de ser hipnóticos. Al cruzar la puerta de la torre, nuestro protagonista viaja al más allá con reminiscencias al río Estigia o al mito de la figura de la esposa de **Lot** u **Orfeo y Eurídice** (cuando Kiriko le dice al protagonista que no mire para atrás). También hay referencias al pasaje de las almas al cuerpo de nuevos nacimientos (con momentos muy Soul) y puertas a diferentes escenarios y tiempos, que ya vimos en otros contenidos.\n\n![]({{INLINE_IMAGE:el-nino-y-la-garza-02-1024x576.jpg}})\n\nSin embargo, la relación entre los personajes es lo más flojo de El niño y la garza. Empatizamos con Mahito y todo lo que le sucede, pero él siempre se maneja de manera muy apática a todo lo que le rodea. No parece sentir en su corazón todo lo que atraviesa, sino que es más pragmático: tiene un plan y lo lleva a cabo. Incluso al conocer a Himi parece no darle la relevancia que ese hecho tiene.\n\nA nivel visual, mantener el dibujo a mano le permite una elasticidad a la imagen que tiene algo de espectral y que suma al tono, aunque algunas acciones se sienten “lentas” por momentos. La película volvió a ser un éxito y ganó el Globo de Oro a la mejor película animada (transformándose así en la primera película de animación tradicional y extranjera en recibir el premio).\n\n¿Habrá sido el canto de cisne de Hayao Miyazaki? Habiendo salido del retiro autoimpuesto para dar a luz esta obra tan personal y única, nos queda pedir con muchas fuerzas otra obra de este director único."
+        }
+      ]
+    },
+    {
+      "wp_id": 13318,
+      "title": "Beekeeper: Sentencia de muerte – Jason Statham solo contra todos",
+      "slug": "beekeeper-sentencia-de-muerte-jason-statham-solo-contra-todos",
+      "originalUrl": "https://elian.neftis.tv/cine/beekeeper-sentencia-de-muerte-jason-statham-solo-contra-todos/",
+      "publishedAt": "2024-01-11T18:37:00.000Z",
+      "createdAt": "2024-01-11T18:37:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Adam Clay",
+          "slug": "adam-clay"
+        },
+        {
+          "name": "Beekeeper",
+          "slug": "beekeeper"
+        },
+        {
+          "name": "Beekeeper: Sentencia de muerte",
+          "slug": "beekeeper-sentencia-de-muerte"
+        },
+        {
+          "name": "David Ayer",
+          "slug": "david-ayer"
+        },
+        {
+          "name": "Emmy Raver-Lampman",
+          "slug": "emmy-raver-lampman"
+        },
+        {
+          "name": "Jason Statham",
+          "slug": "jason-statham"
+        },
+        {
+          "name": "Verona Parker",
+          "slug": "verona-parker"
+        }
+      ],
+      "description": "Se estrena en cines la nueva película de acción dirigida por David Ayer. Beekeeper: Sentencia de muerte es una divertida película de acción que comienza a fuego lento construyendo un mundo oculto de una organización de súper espías, pero que luego va forzando las situaciones hasta el límite de lo inverosímil, con el siempre presente Jason Statham.",
+      "cover": {
+        "filename": "beekeeper-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-15/beekeeper-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/beekeeper-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/beekeeper-thumb.jpg",
+        "alt": "",
+        "bytes": 138693
+      },
+      "inlineImages": [
+        {
+          "filename": "beekeeper-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/beekeeper-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/beekeeper-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/beekeeper-01-1024x576.jpg",
+          "bytes": 59108
+        },
+        {
+          "filename": "beekeeper-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/beekeeper-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/beekeeper-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/beekeeper-02-1024x576.jpg",
+          "bytes": 69982
+        },
+        {
+          "filename": "beekeeper-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/beekeeper-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/beekeeper-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/beekeeper-04-1024x576.jpg",
+          "bytes": 74683
+        },
+        {
+          "filename": "beekeeper-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/beekeeper-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/beekeeper-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/beekeeper-03-1024x576.jpg",
+          "bytes": 75995
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El regreso del gran héroe de acción moderno\n\nSe estrena en cines la nueva película de acción dirigida por **David Ayer**. ***Beekeeper: Sentencia de muerte*** es una divertida película de acción que comienza a fuego lento construyendo un mundo oculto de una organización de súper espías, pero que luego va forzando las situaciones hasta el límite de lo inverosímil, con el siempre presente **Jason Statham**.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Los “Beekeepers” son un programa especial fuera de toda cadena de mando. Un “Beekeeper” trabaja sin piedad durante las circunstancias más extremas de emergencia nacional. Adam Clay (Jason Statham), un Beekeeper retirado, es arrastrado a reactivarse de manera rebelde ante un hecho de violencia personal, su venganza destapa una conspiración en los niveles más altos del gobierno."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### David Ayer, de profesión acción\n\nDavid Ayer es hoy un reconocido director, productor y guionista atado al género de acción. Su nombre sigue siendo tendencia por todo lo sucedido con *Escuadrón Suicida* (Suicide Squad, 2016), pero también nos ha regalado películas como *El Sabotaje* (Sabotage, 2014) con nombres como **Arnold Schwarzenegger, Sam Worthington, Joe Manganiello** o **Josh “Sawyer” Holloway** o su apuesta para *Netflix* llamada *Bright* (2017) con **Will Smith**. Sus historias recorren grandes héroes que se quedan enfrascados en una conspiración.\n\nLuego de irse a lugares más oscuros con *The Tax Collector* (2020), Ayer recupera un poco el tono de acción menos sombría con Beekeeper: Sentencia de muerte (The Beekeeper) con un héroe de acción moderno como es Jason Statham y una estructura muy similar al éxito de **Keanu Reeves**, *John Wick*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/beekeeper-01-1024x576.jpg)\n\n### Un grupo entre las sombras\n\nLa película comienza como sucede habitualmente: nuestro protagonista (**Adam Clay**) vive alquilando una habitación en un caserón habitado por una mujer solitaria llamada **Eloise Parker** (**Phylicia Rashad**). Disfruta manteniendo a sus abejas y haciendo miel, parece estar entrenado pero prefiere mantenerse al márgen. Pero todo eso cambia cuando Eloise cae en una estafa digital y todo su dinero es robado, haciendo que su vecino reaccione.\n\nEn un principio Adam es marcado como responsable, pero luego la oficial del FBI e hija de la damnificada **Verona Parker** (**Emmy Raver-Lampman**) lo exonera. Con culpa y bronca, Clay descubre el lugar desde donde se llevó a cabo la estafa y descubre que todo es más grande de lo que creía.\n\nBeekeeper: Sentencia de muerte es una típica película de acción y venganza. El diferencial está en la “nueva” figura del héroe de acción en solitario que forma parte de un “grupo especial” que vive bajo nuestras narices. Como si fuesen los asesinos en John Wick, aquí descubrimos que el protagonista fue un Cuidador de Abejas, un tipo de agente especial fuera de todo radar que se encargó de diversas misiones en el oscurantismo total.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/beekeeper-02-1024x576.jpg)\n\nAsí, mientras la trama avanza, descubrimos no solo la conspiración sino también el universo de estos Beekeepers.\n\n### El desafío de ir segundo\n\nDavid Ayer sabe dirigir, las escenas de acción están bien desarrolladas y se sienten precisas. Jason Statham ya está super establecido como un héroe por derecho propio y su carisma sigue intacto. Sin embargo, el mayor problema de Beekeeper: Sentencia de muerte es la necesidad de condensar todo lo que John Wick logró en cuatro películas en un solo largometraje.\n\nMientras que en los primeros dos actos se va drenando la información sobre el pasado del protagonista y su organización escondida, en el tercer acto todo vuela por los aires y somos testigos de un inverosímil espectáculo de luchas, armas y sinsentido. Porque en el cine las reglas se construyen, podemos creer que un hombre puede volar o podemos entender que Keanu Reeves logre encargarse él solo de veinte asesinos dentro de una casa, pero eso se fue tejiendo a fuego lento y a fuerza de ir plantando las bases de esas reglas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/beekeeper-04-1024x576.jpg)\n\nAquí todo parece acelerado, y lo que arrancó como un héroe solitario se termina convirtiendo en una suerte de Rápidos y Furiosos (en sus últimas iteraciones) donde el protagonista se encarga de todo solo, que nadie le dispara ni actúa ante su presencia. Y llegando al tercer acto nos enteramos que las fuerzas en su contra son MUCHAS.\n\n### Antagonista de peso se busca\n\nY también la falta de un contrapeso. Beekeeper: Sentencia de muerte mientras muestra a Jason repartiendo golpes, hilvana en el fondo una trama de conspiración que involucra compañías fantasmas, algoritmos, CIA y altas esferas del gobierno. En algún punto, y de la manera en que se cierra el tercer acto, parecen ser dos escenarios no plausibles de convivir.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/beekeeper-03-1024x576.jpg)\n\nO dejamos a nuestro protagonista vengándose a golpe y arma, o tejemos una conspiración compleja y adulta. Pero al trabajar el guión de manera tan liviana todo se siente plástico y arbitrario. Si una de las personas más poderosas del mundo está buscando a una persona a sabiendas que está en riesgo su vida, ¿podría Jason Statham / Dwayne Johnson / Tom Cruise / Arnold Schwarzenegger o cualquier otro acercarse un poco? Difícil, salvo que se construya.\n\nBeekeeper: Sentencia de muerte igual es divertida. Es una película de acción que pone el foco en el carisma de su protagonista, pero falla en apresurar la construcción de un verosímil que se ve interesante y que podría crear una nueva franquicia. Con el historial a cuestas, no sería raro que David Ayer se haya encontrado con dificultades a nivel decisiones de producción; entre el primer y segundo acto y el tercer acto, parece haber una contradicción que la muestra como dos películas diferentes dirigidas por personalidades antagónicas. El tiempo lo dirá."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El regreso del gran héroe de acción moderno\n\nSe estrena en cines la nueva película de acción dirigida por **David Ayer**. ***Beekeeper: Sentencia de muerte*** es una divertida película de acción que comienza a fuego lento construyendo un mundo oculto de una organización de súper espías, pero que luego va forzando las situaciones hasta el límite de lo inverosímil, con el siempre presente **Jason Statham**.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Los “Beekeepers” son un programa especial fuera de toda cadena de mando. Un “Beekeeper” trabaja sin piedad durante las circunstancias más extremas de emergencia nacional. Adam Clay (Jason Statham), un Beekeeper retirado, es arrastrado a reactivarse de manera rebelde ante un hecho de violencia personal, su venganza destapa una conspiración en los niveles más altos del gobierno."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### David Ayer, de profesión acción\n\nDavid Ayer es hoy un reconocido director, productor y guionista atado al género de acción. Su nombre sigue siendo tendencia por todo lo sucedido con *Escuadrón Suicida* (Suicide Squad, 2016), pero también nos ha regalado películas como *El Sabotaje* (Sabotage, 2014) con nombres como **Arnold Schwarzenegger, Sam Worthington, Joe Manganiello** o **Josh “Sawyer” Holloway** o su apuesta para *Netflix* llamada *Bright* (2017) con **Will Smith**. Sus historias recorren grandes héroes que se quedan enfrascados en una conspiración.\n\nLuego de irse a lugares más oscuros con *The Tax Collector* (2020), Ayer recupera un poco el tono de acción menos sombría con Beekeeper: Sentencia de muerte (The Beekeeper) con un héroe de acción moderno como es Jason Statham y una estructura muy similar al éxito de **Keanu Reeves**, *John Wick*.\n\n![]({{INLINE_IMAGE:beekeeper-01-1024x576.jpg}})\n\n### Un grupo entre las sombras\n\nLa película comienza como sucede habitualmente: nuestro protagonista (**Adam Clay**) vive alquilando una habitación en un caserón habitado por una mujer solitaria llamada **Eloise Parker** (**Phylicia Rashad**). Disfruta manteniendo a sus abejas y haciendo miel, parece estar entrenado pero prefiere mantenerse al márgen. Pero todo eso cambia cuando Eloise cae en una estafa digital y todo su dinero es robado, haciendo que su vecino reaccione.\n\nEn un principio Adam es marcado como responsable, pero luego la oficial del FBI e hija de la damnificada **Verona Parker** (**Emmy Raver-Lampman**) lo exonera. Con culpa y bronca, Clay descubre el lugar desde donde se llevó a cabo la estafa y descubre que todo es más grande de lo que creía.\n\nBeekeeper: Sentencia de muerte es una típica película de acción y venganza. El diferencial está en la “nueva” figura del héroe de acción en solitario que forma parte de un “grupo especial” que vive bajo nuestras narices. Como si fuesen los asesinos en John Wick, aquí descubrimos que el protagonista fue un Cuidador de Abejas, un tipo de agente especial fuera de todo radar que se encargó de diversas misiones en el oscurantismo total.\n\n![]({{INLINE_IMAGE:beekeeper-02-1024x576.jpg}})\n\nAsí, mientras la trama avanza, descubrimos no solo la conspiración sino también el universo de estos Beekeepers.\n\n### El desafío de ir segundo\n\nDavid Ayer sabe dirigir, las escenas de acción están bien desarrolladas y se sienten precisas. Jason Statham ya está super establecido como un héroe por derecho propio y su carisma sigue intacto. Sin embargo, el mayor problema de Beekeeper: Sentencia de muerte es la necesidad de condensar todo lo que John Wick logró en cuatro películas en un solo largometraje.\n\nMientras que en los primeros dos actos se va drenando la información sobre el pasado del protagonista y su organización escondida, en el tercer acto todo vuela por los aires y somos testigos de un inverosímil espectáculo de luchas, armas y sinsentido. Porque en el cine las reglas se construyen, podemos creer que un hombre puede volar o podemos entender que Keanu Reeves logre encargarse él solo de veinte asesinos dentro de una casa, pero eso se fue tejiendo a fuego lento y a fuerza de ir plantando las bases de esas reglas.\n\n![]({{INLINE_IMAGE:beekeeper-04-1024x576.jpg}})\n\nAquí todo parece acelerado, y lo que arrancó como un héroe solitario se termina convirtiendo en una suerte de Rápidos y Furiosos (en sus últimas iteraciones) donde el protagonista se encarga de todo solo, que nadie le dispara ni actúa ante su presencia. Y llegando al tercer acto nos enteramos que las fuerzas en su contra son MUCHAS.\n\n### Antagonista de peso se busca\n\nY también la falta de un contrapeso. Beekeeper: Sentencia de muerte mientras muestra a Jason repartiendo golpes, hilvana en el fondo una trama de conspiración que involucra compañías fantasmas, algoritmos, CIA y altas esferas del gobierno. En algún punto, y de la manera en que se cierra el tercer acto, parecen ser dos escenarios no plausibles de convivir.\n\n![]({{INLINE_IMAGE:beekeeper-03-1024x576.jpg}})\n\nO dejamos a nuestro protagonista vengándose a golpe y arma, o tejemos una conspiración compleja y adulta. Pero al trabajar el guión de manera tan liviana todo se siente plástico y arbitrario. Si una de las personas más poderosas del mundo está buscando a una persona a sabiendas que está en riesgo su vida, ¿podría Jason Statham / Dwayne Johnson / Tom Cruise / Arnold Schwarzenegger o cualquier otro acercarse un poco? Difícil, salvo que se construya.\n\nBeekeeper: Sentencia de muerte igual es divertida. Es una película de acción que pone el foco en el carisma de su protagonista, pero falla en apresurar la construcción de un verosímil que se ve interesante y que podría crear una nueva franquicia. Con el historial a cuestas, no sería raro que David Ayer se haya encontrado con dificultades a nivel decisiones de producción; entre el primer y segundo acto y el tercer acto, parece haber una contradicción que la muestra como dos películas diferentes dirigidas por personalidades antagónicas. El tiempo lo dirá."
+        }
+      ]
+    },
+    {
+      "wp_id": 13316,
+      "title": "Alicia en el País de las Pesadillas: la difícil tarea de hacer a Lewis Carroll aún más oscuro",
+      "slug": "alicia-en-el-pais-de-las-pesadillas-la-dificil-tarea-de-hacer-a-lewis-carroll-aun-mas-oscuro",
+      "originalUrl": "https://elian.neftis.tv/cine/alicia-en-el-pais-de-las-pesadillas-la-dificil-tarea-de-hacer-a-lewis-carroll-aun-mas-oscuro/",
+      "publishedAt": "2024-01-11T18:27:00.000Z",
+      "createdAt": "2024-01-11T18:27:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Alice in Terrorland",
+          "slug": "alice-in-terrorland"
+        },
+        {
+          "name": "Alicia Achiman",
+          "slug": "alicia-achiman"
+        },
+        {
+          "name": "Alicia en el País de las Pesadillas",
+          "slug": "alicia-en-el-pais-de-las-pesadillas"
+        },
+        {
+          "name": "Beth Crimisy",
+          "slug": "beth-crimisy"
+        },
+        {
+          "name": "Lewis Carroll",
+          "slug": "lewis-carroll"
+        },
+        {
+          "name": "Lizzy Willis",
+          "slug": "lizzy-willis"
+        },
+        {
+          "name": "Richard John Taylor",
+          "slug": "richard-john-taylor"
+        },
+        {
+          "name": "Rula Lenska",
+          "slug": "rula-lenska"
+        }
+      ],
+      "description": "Se estrena en cines una adaptación de Las aventuras de Alicia en el país de las maravilla más oscura y retorcida que la historia original. Alicia en el País de las Pesadillas aprovecha la obra original de Lewis Carroll para contar la historia de una joven que se debate entre la realidad y la fantasía mientras se encuentra con adaptaciones de los personajes del cuento.",
+      "cover": {
+        "filename": "alicia-en-el-pais-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-15/alicia-en-el-pais-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/alicia-en-el-pais-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/alicia-en-el-pais-thumb.jpg",
+        "alt": "",
+        "bytes": 158639
+      },
+      "inlineImages": [
+        {
+          "filename": "alicia-en-el-pais-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/alicia-en-el-pais-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/alicia-en-el-pais-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/alicia-en-el-pais-04-1024x576.jpg",
+          "bytes": 90887
+        },
+        {
+          "filename": "alicia-en-el-pais-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/alicia-en-el-pais-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/alicia-en-el-pais-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/alicia-en-el-pais-02-1024x576.jpg",
+          "bytes": 67570
+        },
+        {
+          "filename": "alicia-en-el-pais-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/alicia-en-el-pais-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/alicia-en-el-pais-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/alicia-en-el-pais-01-1024x576.jpg",
+          "bytes": 61575
+        },
+        {
+          "filename": "alicia-en-el-pais-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/alicia-en-el-pais-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/alicia-en-el-pais-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/alicia-en-el-pais-03-1024x576.jpg",
+          "bytes": 92514
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Horror en épocas de seguir al conejo blanco\n\nSe estrena en cines una adaptación de Las aventuras de Alicia en el país de las maravilla más oscura y retorcida que la historia original. ***Alicia en el País de las Pesadillas*** aprovecha la obra original de **Lewis Carroll** para contar la historia de una joven que se debate entre la realidad y la fantasía mientras se encuentra con adaptaciones de los personajes del cuento.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después de la trágica muerte de sus padres, Alicia Achiman se va a vivir con su tía Beth Crimisy a Wonderland (País de las maravillas), la palaciega mansión familiar. Allí será testigo de eventos cada vez más perversos y comenzará a ver figuras extrañas que la conducirán hacia un lugar oscuro habitado por pesadillas y criaturas terroríficas."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Otro cuento oscuro\n\nEl cine de terror permite no sólo el factor liberador de sentir terror, sino que anida en su pecho una cuestión lúdica que le da libertad para usar personajes o narrativas de otros géneros y parodiarlos. Se han realizado películas dentro del horror con todos los personajes posibles, legales o fuera del copyright. Y lo mismo ocurre con historias clásicas.\n\nAlicia en el país de las maravillas, la obra maestra de Lewis Carroll, ha cautivado a generaciones con su narrativa surrealista y personajes inolvidables. Publicada por primera vez en 1865, la historia sigue a Alicia, una joven curiosa que cae por una madriguera de conejo y se sumerge en un mundo fantástico lleno de criaturas peculiares y eventos absurdos. La trama, aparentemente infantil, esconde capas de significado y críticas sociales, ofreciendo a lectores de todas las edades una experiencia literaria única y diferente según el momento de su consumo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/alicia-en-el-pais-04-1024x576.jpg)\n\nAunque es de corte infantil, el libro de Carroll arrastra consigo un ADN absolutamente aterrador que consigue esconder bajo el prisma de lo absurdo, que logra capitalizar la atención dejando el resto para el subtexto. Claro que, expandiendo esa morbosidad implícita, hay un diamante en bruto para contar historias oscuras.\n\n### Alicia Achiman no es Babydoll\n\n***Alicia en el País de las Pesadillas (Alice in Terrorland)*** es la nueva apuesta de **Richard John Taylor**, un director inglés muy prolífico que tiene en su haber la titánica tarea de estrenar casi una película por año. La franquicia de The Krays, con *The Krays: Dead Man Walking* (2018) y *The Krays: Gangsters Behind Bars* (2021), *Vengeance* (2020) o *The Huntress of Auschwitz* (2022) son muestras de su capacidad creadora.\n\nTodas sus historias dan vuelta alrededor de personajes oscuros, de gangsters a neo-nazis, lo que explica la elección del material original de Carroll para llevarlo a una esfera bastante más aterradora.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/alicia-en-el-pais-02-1024x576.jpg)\n\n**Alicia Achiman** (**Lizzy Willis**) queda fuera del sistema luego de perder a sus padres. Todo parece indicar que terminará en algún lugar de paso hasta alcanzar la mayoría de edad, y se plantan indicios que hay posibilidad de algunos problemas psiquiátricos. De esta espiral de tristeza la salva **Beth Crimisy** (**Rula Lenska**) una tía que habita una casona lindera con un bosque a la que llama País de las Maravillas. Beth explica que el nombre de la casa deriva de la supuesta estancia de Lewis Carroll allí en el siglo XIX, lo que lo inspiró a escribir la obra homónima “Las aventuras de Alicia en el país de las maravillas”.\n\nMayúscula es la sorpresa de la señora mayor cuando se entera que Alicia (que lleva el nombre por el personaje del libro) no lo ha leído nunca. Así que comienza a leerlo mientras la joven pierde el límite entre la realidad y el mundo de fantasía. ¿Es una alucinación producto de una bebida prohibida o es un mensaje que esconde una razón bastante más oscura?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/alicia-en-el-pais-01-1024x576.jpg)\n\n### Escapando a través del agujero de un árbol\n\nAlicia en el País de las Pesadillas es algo confusa por motivos conscientes e inconscientes. La narrativa está construída para marearnos y que perdamos la noción si estamos en “la realidad” o en “la fantasía”, mientras que los enormes problemas de fotografía nos hacen sentir una molestia visual ante la falta de claridad en las imágenes y las texturas.\n\nLa información se va constituyendo como una suerte de rompecabezas que nos va ofreciendo pedazos de rumores o confirmaciones que nos llevan a la obvia respuesta. Todos sabemos quién gana o quién pierde, pero lo interesante es el camino. Las adaptaciones de los personajes son lo más loable de esta adaptación: **el conejo blanco, Tallulah y Tara, el Sombrerero Loco o la Reina Roja** en sus versiones de fantasía son lo más cercano a un cosplay terrorífico que alguna vez podríamos tener.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/alicia-en-el-pais-03-1024x576.jpg)\n\nEl problema es que todo se siente bastante teatral y obvio. Si algún personaje aparece, es para acercar más a la protagonista a la respuesta que es por demás obvia. Y lo hace siguiendo de manual el camino entre la realidad y la fantasía de manera algo fordista y desapasionado, se vuelve más interesante cuando no sabemos en qué instancia de su situación estamos, cuando nos zambullimos con la protagonista en ese país de maravillas absurdo y creepy.\n\nAlicia en el País de las Pesadillas es una película independiente, que aprovecha los recursos: la casa y el bosque, los personajes y sus trajes, o la historia original de Lewis Carroll, para hilar su propia narrativa. Por momentos se vuelve demasiado enunciativa y deja de lado el absurdo, quitándole el valor lúdico que podría haber alcanzado de jugarse más."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Horror en épocas de seguir al conejo blanco\n\nSe estrena en cines una adaptación de Las aventuras de Alicia en el país de las maravilla más oscura y retorcida que la historia original. ***Alicia en el País de las Pesadillas*** aprovecha la obra original de **Lewis Carroll** para contar la historia de una joven que se debate entre la realidad y la fantasía mientras se encuentra con adaptaciones de los personajes del cuento.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después de la trágica muerte de sus padres, Alicia Achiman se va a vivir con su tía Beth Crimisy a Wonderland (País de las maravillas), la palaciega mansión familiar. Allí será testigo de eventos cada vez más perversos y comenzará a ver figuras extrañas que la conducirán hacia un lugar oscuro habitado por pesadillas y criaturas terroríficas."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Otro cuento oscuro\n\nEl cine de terror permite no sólo el factor liberador de sentir terror, sino que anida en su pecho una cuestión lúdica que le da libertad para usar personajes o narrativas de otros géneros y parodiarlos. Se han realizado películas dentro del horror con todos los personajes posibles, legales o fuera del copyright. Y lo mismo ocurre con historias clásicas.\n\nAlicia en el país de las maravillas, la obra maestra de Lewis Carroll, ha cautivado a generaciones con su narrativa surrealista y personajes inolvidables. Publicada por primera vez en 1865, la historia sigue a Alicia, una joven curiosa que cae por una madriguera de conejo y se sumerge en un mundo fantástico lleno de criaturas peculiares y eventos absurdos. La trama, aparentemente infantil, esconde capas de significado y críticas sociales, ofreciendo a lectores de todas las edades una experiencia literaria única y diferente según el momento de su consumo.\n\n![]({{INLINE_IMAGE:alicia-en-el-pais-04-1024x576.jpg}})\n\nAunque es de corte infantil, el libro de Carroll arrastra consigo un ADN absolutamente aterrador que consigue esconder bajo el prisma de lo absurdo, que logra capitalizar la atención dejando el resto para el subtexto. Claro que, expandiendo esa morbosidad implícita, hay un diamante en bruto para contar historias oscuras.\n\n### Alicia Achiman no es Babydoll\n\n***Alicia en el País de las Pesadillas (Alice in Terrorland)*** es la nueva apuesta de **Richard John Taylor**, un director inglés muy prolífico que tiene en su haber la titánica tarea de estrenar casi una película por año. La franquicia de The Krays, con *The Krays: Dead Man Walking* (2018) y *The Krays: Gangsters Behind Bars* (2021), *Vengeance* (2020) o *The Huntress of Auschwitz* (2022) son muestras de su capacidad creadora.\n\nTodas sus historias dan vuelta alrededor de personajes oscuros, de gangsters a neo-nazis, lo que explica la elección del material original de Carroll para llevarlo a una esfera bastante más aterradora.\n\n![]({{INLINE_IMAGE:alicia-en-el-pais-02-1024x576.jpg}})\n\n**Alicia Achiman** (**Lizzy Willis**) queda fuera del sistema luego de perder a sus padres. Todo parece indicar que terminará en algún lugar de paso hasta alcanzar la mayoría de edad, y se plantan indicios que hay posibilidad de algunos problemas psiquiátricos. De esta espiral de tristeza la salva **Beth Crimisy** (**Rula Lenska**) una tía que habita una casona lindera con un bosque a la que llama País de las Maravillas. Beth explica que el nombre de la casa deriva de la supuesta estancia de Lewis Carroll allí en el siglo XIX, lo que lo inspiró a escribir la obra homónima “Las aventuras de Alicia en el país de las maravillas”.\n\nMayúscula es la sorpresa de la señora mayor cuando se entera que Alicia (que lleva el nombre por el personaje del libro) no lo ha leído nunca. Así que comienza a leerlo mientras la joven pierde el límite entre la realidad y el mundo de fantasía. ¿Es una alucinación producto de una bebida prohibida o es un mensaje que esconde una razón bastante más oscura?\n\n![]({{INLINE_IMAGE:alicia-en-el-pais-01-1024x576.jpg}})\n\n### Escapando a través del agujero de un árbol\n\nAlicia en el País de las Pesadillas es algo confusa por motivos conscientes e inconscientes. La narrativa está construída para marearnos y que perdamos la noción si estamos en “la realidad” o en “la fantasía”, mientras que los enormes problemas de fotografía nos hacen sentir una molestia visual ante la falta de claridad en las imágenes y las texturas.\n\nLa información se va constituyendo como una suerte de rompecabezas que nos va ofreciendo pedazos de rumores o confirmaciones que nos llevan a la obvia respuesta. Todos sabemos quién gana o quién pierde, pero lo interesante es el camino. Las adaptaciones de los personajes son lo más loable de esta adaptación: **el conejo blanco, Tallulah y Tara, el Sombrerero Loco o la Reina Roja** en sus versiones de fantasía son lo más cercano a un cosplay terrorífico que alguna vez podríamos tener.\n\n![]({{INLINE_IMAGE:alicia-en-el-pais-03-1024x576.jpg}})\n\nEl problema es que todo se siente bastante teatral y obvio. Si algún personaje aparece, es para acercar más a la protagonista a la respuesta que es por demás obvia. Y lo hace siguiendo de manual el camino entre la realidad y la fantasía de manera algo fordista y desapasionado, se vuelve más interesante cuando no sabemos en qué instancia de su situación estamos, cuando nos zambullimos con la protagonista en ese país de maravillas absurdo y creepy.\n\nAlicia en el País de las Pesadillas es una película independiente, que aprovecha los recursos: la casa y el bosque, los personajes y sus trajes, o la historia original de Lewis Carroll, para hilar su propia narrativa. Por momentos se vuelve demasiado enunciativa y deja de lado el absurdo, quitándole el valor lúdico que podría haber alcanzado de jugarse más."
+        }
+      ]
+    },
+    {
+      "wp_id": 13288,
+      "title": "¡Patos!: una bonita fábula animada sobre el amor familiar",
+      "slug": "patos-una-bonita-fabula-animada-sobre-el-amor-familiar",
+      "originalUrl": "https://elian.neftis.tv/cine/patos-una-bonita-fabula-animada-sobre-el-amor-familiar/",
+      "publishedAt": "2024-01-06T02:01:00.000Z",
+      "createdAt": "2024-01-06T02:01:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Awkwafina",
+          "slug": "awkwafina"
+        },
+        {
+          "name": "Benjamin Renner",
+          "slug": "benjamin-renner"
+        },
+        {
+          "name": "Danny DeVito",
+          "slug": "danny-devito"
+        },
+        {
+          "name": "Elizabeth Banks",
+          "slug": "elizabeth-banks"
+        },
+        {
+          "name": "Illumination",
+          "slug": "illumination"
+        },
+        {
+          "name": "Keegan-Michael Key",
+          "slug": "keegan-michael-key"
+        },
+        {
+          "name": "Kumail Nanjiani",
+          "slug": "kumail-nanjiani"
+        },
+        {
+          "name": "Migration",
+          "slug": "migration"
+        },
+        {
+          "name": "Mike White",
+          "slug": "mike-white"
+        },
+        {
+          "name": "Patos",
+          "slug": "patos-2"
+        },
+        {
+          "name": "¡Patos!",
+          "slug": "patos"
+        }
+      ],
+      "description": "El nuevo largometraje animado de Illumination nos lleva en un viaje de descubrimiento lleno de aventuras y color. ¡Patos! es la nueva apuesta de Illumination (Super Mario Bros., Minions, Sing) fuera de las franquicias, con un guionista de renombre como es Mike White y un gran trabajo en las voces de los personajes. Estamos frente a un viaje de descubrimiento familiar, con personajes queribles y una historia divertida y visualmente atractiva.",
+      "cover": {
+        "filename": "patos-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-15/patos-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/patos-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/patos-thumbnail.jpg",
+        "alt": "",
+        "bytes": 115828
+      },
+      "inlineImages": [
+        {
+          "filename": "patos-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/patos-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/patos-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/patos-02-1024x576.jpg",
+          "bytes": 98099
+        },
+        {
+          "filename": "patos-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/patos-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/patos-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/patos-01-1024x576.jpg",
+          "bytes": 90919
+        },
+        {
+          "filename": "patos-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/patos-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/patos-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/patos-03-1024x576.jpg",
+          "bytes": 68110
+        },
+        {
+          "filename": "patos-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/patos-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/patos-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/patos-04-1024x576.jpg",
+          "bytes": 97445
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Illumination vuelve a enamorar a los más pequeños\n\nEl nuevo largometraje animado de Illumination nos lleva en un viaje de descubrimiento lleno de aventuras y color. ***¡Patos!*** es la nueva apuesta de *Illumination* (*Super Mario Bros., Minions, Sing*) fuera de las franquicias, con un guionista de renombre como es **Mike White** y un gran trabajo en las voces de los personajes. Estamos frente a un viaje de descubrimiento familiar, con personajes queribles y una historia divertida y visualmente atractiva.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La familia Mallard está un poco estancada. Mientras que Mack, el miedoso patriarca, se conforma con mantener a su familia a salvo nadando alrededor de su estanque situado en Nueva Inglaterra para siempre, la madre, Pam, está ansiosa por cambiar las cosas y enseñarles a sus hijos —el adolescente Dax y la patita Gwen— el mundo entero. Después de que una familia de patos migratorios desciende en su estanque y cuenta emocionantes historias de lugares lejanos, Pam convence a Mack para embarcarse en un viaje familiar, pasando por Nueva York, hacia la tropical Jamaica."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### El caso de éxito de Illumination\n\nHasta hace algunos años, el sendero de la animación en cines estaba trazado por Disney y Pixar, tras su fusión otras compañías comenzaron a ganar terreno, como fue el caso de Dreamworks y la compañía que hoy nos atañe: Illumination.\n\nIllumination, empresa fundada por **Chris Meledandri** en 2007, logró entrar con paso firme a 2023 con *The Super Mario Bros. Movie*, la primera de ese año en recaudar más de mil millones de dólares en la taquilla a nivel mundial; en su cantera hay producciones como *Mi Villano Favorito* (Despicable Me, 2010),la franquicia animada más exitosa de la historia del cine, *Minions* (2015), películas basadas en los cuentos del **Dr. Seuss** cómo *El Lórax: En Busca de la Trúfula Perdida* (The Lorax, 2012) y *El Grinch* (The Grinch, 2018), *La Vida Secreta de tus Mascotas* (The Secret Life of Pets, 2016) y *Sing: ¡Ven y canta!* (Sing, 2016).\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/patos-02-1024x576.jpg)\n\nAhora el estudio se embarca en una nueva aventura con ¡Patos! (Migration!), una película divertida, emotiva y visualmente brillante que explora temas universales como la familia, la curiosidad y las recompensas de salir de tu zona de confort. “En Illumination tenemos la suerte de estar al frente de varias franquicias, pero también creemos que tenemos la misión de traer nuevas historias y nuevos personajes al mundo”, palabras de Meledandri que van un poco en contra del mercado actual.\n\n### La mejor manera de contar una historia\n\nEn la esencia de ¡Patos! hay una narrativa que explota los elementos cómicos, inteligentes, irritantes y afectuosos de la dinámica familiar universal, moldeada por un guión escrito por Mike White, el creador de la serie de HBO *The White Lotus* y guionista de *Escuela de Rock* (School of Rock, 2003). White creó la historia de ¡Patos! junto con el director francés **Benjamin Renner**, responsable de la película de 2014 nominada al Óscar *Ernest & Celestine*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/patos-01-1024x576.jpg)\n\n¡Patos! es la primera película que Renner realiza para un gran estudio estadounidense, y llevarla a la pantalla grande expandió su propia aventura profesional, mientras se adaptaba a las diferencias de trabajar en animación 3D en lugar de los estilos 2D a los que había estado acostumbrado. “Tuve que aprender a delegar y a confiar en las capacidades del equipo de animadores. Cuando trabajas con animación 3D el proceso va de un diseño rígido a la animación y luego al renderizado final, donde el estudio hace su magia. Ha sido asombroso ver la transformación y la atención al detalle. Estoy muy agradecido con el equipo por su excelente trabajo en todos los departamentos. Sigo descubriendo cosas nuevas en la película cada vez que la veo”, comentó su director.\n\nEl equipo detrás, formado de profesionales que ya vienen trabajando en el estudio hace tiempo, le dieron la llave para la calidad creativa de Renner y White, que lograron mezclar los sentimientos más humanos y empáticos de la relación con nuestra familia, con los colores y vivencias del mundo animal sin desequilibrar ninguno de los dos aspectos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/patos-03-1024x576.jpg)\n\n### El camino de autodescubrimiento\n\nComo sucedió en *Toy Story* (1995), el mundo de la animación -cuando está bien trabajado- nos permite conectar con sentimientos humanos aunque no sean personas quienes interpretan la acción. Y si bien todos sabíamos que **Buzz** y **Woody** no eran humanos, ni muñecos, sino una animación 3D, nunca dejamos de sentirlos como “reales”. Esto ocurre porque llegaron a calar hondo en los sentimientos más puramente únicos de la humanidad y a partir de allí nos interpelaron.\n\nEl caso de ¡Patos! es similar, aunque sea una historia sobre aves todo se siente muy cercano. La dinámica familiar, las relaciones, los miedos, las discusiones, los sueños… se tejen lazos humanos en este mundo de bandadas de patos y otras aves que muchas veces nos hacen olvidar que estamos viendo a animales parlanchines en la pantalla.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/patos-04-1024x576.jpg)\n\nEsto también responde a un buen trabajo vocal con las actuaciones de **Kumail Nanjiani** (como **Mack**), **Elizabeth Banks** (como **Pam**), **Caspar Jennings** (como **Dax**) y **Tresi Gazal** (como **Gwen**) como el núcleo familiar principal. Entre ellos hay verdad y corazón, y el guión ayuda al no permitirse caer en lugares comunes: nadie es todo el tiempo tirano, sumiso, gracioso o valiente. Esto se agranda con la suma de figuras como **Danny DeVito** (como el **Tío Dan**), **Awkwafina** (como **Pichón**) y **Keegan-Michael Key** (como **Delroy**).\n\nA la postre todo se reduce a un camino de autodescubrimiento familiar, en conjunto, donde cada miembro de esta familia (y los nuevos que conocen en el camino) aprende del resto, saliendo de la zona de confort, enfrentando sus miedos o simplemente entendiendo lo que necesita la persona de al lado. En el medio: aventuras, situaciones cómicas y un villano en el tercer acto que es lo más fallido del relato. Quizás lo más criticable es la falta de innovación estilística y narrativa, pero no deja de ser un hermoso cuento. ¡Patos! es una excelente manera de disfrutar del cine con los más pequeños, permitiéndonos maravillarnos con los colores y el disfrute visual, y a la vez quedarnos con un bienvenido calor en el pecho al terminar."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Illumination vuelve a enamorar a los más pequeños\n\nEl nuevo largometraje animado de Illumination nos lleva en un viaje de descubrimiento lleno de aventuras y color. ***¡Patos!*** es la nueva apuesta de *Illumination* (*Super Mario Bros., Minions, Sing*) fuera de las franquicias, con un guionista de renombre como es **Mike White** y un gran trabajo en las voces de los personajes. Estamos frente a un viaje de descubrimiento familiar, con personajes queribles y una historia divertida y visualmente atractiva.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La familia Mallard está un poco estancada. Mientras que Mack, el miedoso patriarca, se conforma con mantener a su familia a salvo nadando alrededor de su estanque situado en Nueva Inglaterra para siempre, la madre, Pam, está ansiosa por cambiar las cosas y enseñarles a sus hijos —el adolescente Dax y la patita Gwen— el mundo entero. Después de que una familia de patos migratorios desciende en su estanque y cuenta emocionantes historias de lugares lejanos, Pam convence a Mack para embarcarse en un viaje familiar, pasando por Nueva York, hacia la tropical Jamaica."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### El caso de éxito de Illumination\n\nHasta hace algunos años, el sendero de la animación en cines estaba trazado por Disney y Pixar, tras su fusión otras compañías comenzaron a ganar terreno, como fue el caso de Dreamworks y la compañía que hoy nos atañe: Illumination.\n\nIllumination, empresa fundada por **Chris Meledandri** en 2007, logró entrar con paso firme a 2023 con *The Super Mario Bros. Movie*, la primera de ese año en recaudar más de mil millones de dólares en la taquilla a nivel mundial; en su cantera hay producciones como *Mi Villano Favorito* (Despicable Me, 2010),la franquicia animada más exitosa de la historia del cine, *Minions* (2015), películas basadas en los cuentos del **Dr. Seuss** cómo *El Lórax: En Busca de la Trúfula Perdida* (The Lorax, 2012) y *El Grinch* (The Grinch, 2018), *La Vida Secreta de tus Mascotas* (The Secret Life of Pets, 2016) y *Sing: ¡Ven y canta!* (Sing, 2016).\n\n![]({{INLINE_IMAGE:patos-02-1024x576.jpg}})\n\nAhora el estudio se embarca en una nueva aventura con ¡Patos! (Migration!), una película divertida, emotiva y visualmente brillante que explora temas universales como la familia, la curiosidad y las recompensas de salir de tu zona de confort. “En Illumination tenemos la suerte de estar al frente de varias franquicias, pero también creemos que tenemos la misión de traer nuevas historias y nuevos personajes al mundo”, palabras de Meledandri que van un poco en contra del mercado actual.\n\n### La mejor manera de contar una historia\n\nEn la esencia de ¡Patos! hay una narrativa que explota los elementos cómicos, inteligentes, irritantes y afectuosos de la dinámica familiar universal, moldeada por un guión escrito por Mike White, el creador de la serie de HBO *The White Lotus* y guionista de *Escuela de Rock* (School of Rock, 2003). White creó la historia de ¡Patos! junto con el director francés **Benjamin Renner**, responsable de la película de 2014 nominada al Óscar *Ernest & Celestine*.\n\n![]({{INLINE_IMAGE:patos-01-1024x576.jpg}})\n\n¡Patos! es la primera película que Renner realiza para un gran estudio estadounidense, y llevarla a la pantalla grande expandió su propia aventura profesional, mientras se adaptaba a las diferencias de trabajar en animación 3D en lugar de los estilos 2D a los que había estado acostumbrado. “Tuve que aprender a delegar y a confiar en las capacidades del equipo de animadores. Cuando trabajas con animación 3D el proceso va de un diseño rígido a la animación y luego al renderizado final, donde el estudio hace su magia. Ha sido asombroso ver la transformación y la atención al detalle. Estoy muy agradecido con el equipo por su excelente trabajo en todos los departamentos. Sigo descubriendo cosas nuevas en la película cada vez que la veo”, comentó su director.\n\nEl equipo detrás, formado de profesionales que ya vienen trabajando en el estudio hace tiempo, le dieron la llave para la calidad creativa de Renner y White, que lograron mezclar los sentimientos más humanos y empáticos de la relación con nuestra familia, con los colores y vivencias del mundo animal sin desequilibrar ninguno de los dos aspectos.\n\n![]({{INLINE_IMAGE:patos-03-1024x576.jpg}})\n\n### El camino de autodescubrimiento\n\nComo sucedió en *Toy Story* (1995), el mundo de la animación -cuando está bien trabajado- nos permite conectar con sentimientos humanos aunque no sean personas quienes interpretan la acción. Y si bien todos sabíamos que **Buzz** y **Woody** no eran humanos, ni muñecos, sino una animación 3D, nunca dejamos de sentirlos como “reales”. Esto ocurre porque llegaron a calar hondo en los sentimientos más puramente únicos de la humanidad y a partir de allí nos interpelaron.\n\nEl caso de ¡Patos! es similar, aunque sea una historia sobre aves todo se siente muy cercano. La dinámica familiar, las relaciones, los miedos, las discusiones, los sueños… se tejen lazos humanos en este mundo de bandadas de patos y otras aves que muchas veces nos hacen olvidar que estamos viendo a animales parlanchines en la pantalla.\n\n![]({{INLINE_IMAGE:patos-04-1024x576.jpg}})\n\nEsto también responde a un buen trabajo vocal con las actuaciones de **Kumail Nanjiani** (como **Mack**), **Elizabeth Banks** (como **Pam**), **Caspar Jennings** (como **Dax**) y **Tresi Gazal** (como **Gwen**) como el núcleo familiar principal. Entre ellos hay verdad y corazón, y el guión ayuda al no permitirse caer en lugares comunes: nadie es todo el tiempo tirano, sumiso, gracioso o valiente. Esto se agranda con la suma de figuras como **Danny DeVito** (como el **Tío Dan**), **Awkwafina** (como **Pichón**) y **Keegan-Michael Key** (como **Delroy**).\n\nA la postre todo se reduce a un camino de autodescubrimiento familiar, en conjunto, donde cada miembro de esta familia (y los nuevos que conocen en el camino) aprende del resto, saliendo de la zona de confort, enfrentando sus miedos o simplemente entendiendo lo que necesita la persona de al lado. En el medio: aventuras, situaciones cómicas y un villano en el tercer acto que es lo más fallido del relato. Quizás lo más criticable es la falta de innovación estilística y narrativa, pero no deja de ser un hermoso cuento. ¡Patos! es una excelente manera de disfrutar del cine con los más pequeños, permitiéndonos maravillarnos con los colores y el disfrute visual, y a la vez quedarnos con un bienvenido calor en el pecho al terminar."
+        }
+      ]
+    },
+    {
+      "wp_id": 13285,
+      "title": "Wish: El Poder de los Deseos – una celebración descolorida",
+      "slug": "wish-el-poder-de-los-deseos-una-celebracion-descolorida",
+      "originalUrl": "https://elian.neftis.tv/cine/wish-el-poder-de-los-deseos-una-celebracion-descolorida/",
+      "publishedAt": "2024-01-06T01:48:00.000Z",
+      "createdAt": "2024-01-06T01:48:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Ariana DeBose",
+          "slug": "ariana-debose"
+        },
+        {
+          "name": "Asha",
+          "slug": "asha"
+        },
+        {
+          "name": "Chris Buck",
+          "slug": "chris-buck"
+        },
+        {
+          "name": "Chris Pine",
+          "slug": "chris-pine"
+        },
+        {
+          "name": "disney",
+          "slug": "disney"
+        },
+        {
+          "name": "Jennifer Lee",
+          "slug": "jennifer-lee"
+        },
+        {
+          "name": "Magnífico",
+          "slug": "magnifico"
+        },
+        {
+          "name": "Rosas",
+          "slug": "rosas"
+        },
+        {
+          "name": "Wish: El Poder de los Deseos",
+          "slug": "wish-el-poder-de-los-deseos"
+        }
+      ],
+      "description": "Una joven idealista enfrenta a un monárquico y populista rey hechicero con la ayuda de una estrella capaz de conceder deseos. Wish: El Poder de los Deseos reaviva la eterna rivalidad entre el poder de facto y la juventud rebelde con estrellas de colores en sus filas. Cargada de simbolismos de Disney y algunas imágenes confusas y algo torpes, naufraga en una imposición de festejo por los 100 años de esta compañía generadora de sueños y un guión arbitrario y poco maleable.",
+      "cover": {
+        "filename": "wish-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-15/wish-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/wish-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/wish-thumbnail.jpg",
+        "alt": "",
+        "bytes": 120549
+      },
+      "inlineImages": [
+        {
+          "filename": "wish-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/wish-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/wish-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/wish-01-1024x576.jpg",
+          "bytes": 99194
+        },
+        {
+          "filename": "wish-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/wish-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/wish-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/wish-02-1024x576.jpg",
+          "bytes": 68865
+        },
+        {
+          "filename": "wish-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/wish-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/wish-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/wish-04-1024x576.jpg",
+          "bytes": 68037
+        },
+        {
+          "filename": "wish-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/wish-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/wish-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/wish-03-1024x576.jpg",
+          "bytes": 57330
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El homenaje a los 100 años de Disney llega con un bajo nivel\n\nUna joven idealista enfrenta a un monárquico y populista rey hechicero con la ayuda de una estrella capaz de conceder deseos. ***Wish: El Poder de los Deseos*** reaviva la eterna rivalidad entre el poder de facto y la juventud rebelde con estrellas de colores en sus filas. Cargada de simbolismos de **Disney** y algunas imágenes confusas y algo torpes, naufraga en una imposición de festejo por los 100 años de esta compañía generadora de sueños y un guión arbitrario y poco maleable.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En el feliz reino de Rosas todo es felicidad, la gente vive bien, su rey llamado Magnífico (Chris Pine) hace años convirtió el lugar en un centro de crecimiento y alegría, y todos los meses somos testigos de una ceremonia en donde el monarca concede un deseo a una persona. Asha (Ariana DeBose) quiere ser la ayudante del rey y así lograr que su abuelo consiga su sueño, pero descubre una verdad incómoda detrás de la figura de autoridad a la vez que una Estrella baja del cielo para cumplir sus deseos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Un festejo centenario\n\nEl estreno de ***Wish: El Poder de los Deseos*** es la celebración de los 100 años de **Disney**. Todo comenzó en 2018, cuando la co-guionista y productora ejecutiva **Jennifer Lee** fue nombrada directora creativa de *Walt Disney Animation Studios* e inició conversaciones con el co-guionista y co-director **Chris Buck** (director de las dos *Frozen*) sobre debía ser la cinta que honrase el centenario del estudio. Ya que las películas animadas llevan su tiempo, comenzaron la investigación y surgió Wish.\n\nAsí que la idea fue basarse en el concepto de los deseos, como norte hacia donde mirar. Luego decidieron poner en la mezcla personajes icónicos de la casa matriz, a veces de manera obvia y otras muy solapadas. También incluyeron cuestiones de la vida real de **Walt Disney** y su historia personal. Y para sazonar el resultado final: una estética que mezcla la animación 3D con texturas acuareladas en 2D que unen el pasado con el futuro.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/wish-01-1024x576.jpg)\n\n### Asha en el mundo de Rosas\n\nEstamos ante una estructura clásica: una protagonista que sufre y es ayudada por una fuerza mágica superior, un villano demasiado malo que hacia el final enloquece de poder, un grupo de personajes secundarios que aportan el alivio cómico y las explicaciones de la trama, y temas musicales.\n\n**Asha** no es la típica princesa de Disney, ella quiere llegar a lo más alto del escalafón del reino para cumplir el sueño de su abuelo. Porque en este mundo, cada habitante debe entregarle su sueño al rey, sin que nadie sepa cuál es (como cuando soplamos las velas en la torta de cumpleaños) y éste se queda con él hasta que decida cumplirlo. ¿Cómo se corona la estafa piramidal perfecta? Una vez que la persona entrega el sueño se olvida de cuál era. La razón por la que el pueblo sigue viviendo felizmente se explica por el constante crecimiento del reino (al principio vemos como el turismo se conecta con la idea de Rosas) y con el control medido de **Magnífico**.\n\nPero cuando la verdad sale a la luz, y el vendaje en los ojos se retira ya no hay vuelta atrás. Así que cuando Asha descubre que el rey acumula todos los deseos en su castillo sin posibilidad de cumplirlos todos, ella comienza a hacer(se) preguntas incómodas. Por supuesto que esto lleva al rechazo y odio por parte del monarca, y a una persecución a su familia que el pueblo permite, al estar ciego ante el populismo monárquico de Magnífico. Pero la llegada de una Estrella (una increíble pieza de Marketing y Oportunidad de Merchandising) capaz de cumplir deseos inclina la balanza del lado de nuestra heroína.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/wish-02-1024x576.jpg)\n\n### Un mundo mágico\n\nWish: El Poder de los Deseos tiene todos los elementos mágicos de la casa del ratón: canciones de carácter musical (que buscan tocar fibras similares a las de Frozen), animales queribles con capacidad de hablar, un castillo único y maravilloso y enfrentamientos con luces de colores azules y verdes.\n\nLas referencias al mundo de Disney son incontables: desde la banda que acompaña a la protagonista (que son siete, como los enanitos), los deseos de una varita mágica de un hada madrina, **Peter Pan**, los animales charlatanes de *Zootopia*, un villano que maneja energía verde… todo es una suerte de metaverso indefinido que naufraga entre ser diegético o simplemente referenciado. Porque mientras algunos elementos se dejan entrever de manera inteligente y moderada, de repente aparece un personaje vestido como Peter Pan al que llaman por ese nombre. Allí nos encontramos con una encrucijada en no saber si esto responde a una suerte de multiverso o a una apatía despreocupada.\n\nNo obstante, cuando el grifo mágico se abre es cuando más espectacular se vuelve el escenario, lamentablemente eso no siempre acompaña desde lo efectivo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/wish-04-1024x576.jpg)\n\n### La resistencia juvenil musicalizada\n\nLo que propone la película es volver con la agenda de “fight the power”, o el “stick to the man” de *Escuela de Rock* (más el musical que la película de **Jack Black**). La idea de un centro de poder indestructible que sólo es falible a través de representantes de la nueva generación que lo sacarán de su sillón a canto pelado. Las canciones y su música, con conexiones estructurales a Frozen pero con menos destino de clásicos, tienen un arraigo más profundo al teatro musical que al formato canción. Y aparecen en momentos para definir un nodo de la estructura narrativa, no se sienten como consecuencia de lo que se cuenta.\n\nPero en esa rebeldía también hay un confort, una suerte de “si ellos pueden, yo también” que siempre pregonó Disney y que podría haber sido más efectivo si no sufriese tantos problemas estructurales.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/wish-03-1024x576.jpg)\n\nEl protagonista parece ser el villano, uno que recién se pasa al bando oscuro a mitad de película pero en todos los trailers ya lo ponen en ese lugar quitando la sorpresa; la función de la Estrella no es del todo clara, puede hacer hablar a los animales y a las plantas, pero luego se convierte en objeto de deseo del villano como fuente de energía y nada más; algunos personajes secundarios toman decisiones arbitrarias y fuera de su verosímil para generar una sorpresa, pero termina sintiéndose extraño.\n\nY a pesar de los intentos, siguen poniendo a las mujeres fuertes como “esposa objeto”. Lo de la reina es un caso paradigmático: es uno de los personajes que más cambios produce, es la que posibilita que todo se resuelva y sin embargo siempre está a la sombra. Lo mismo sucede con el abuelo de Asha, que nos hace sentir que en la ancianidad solo nos resta esperar que alguien más joven nos rescate.\n\nWish: El Poder de los Deseos podría haber sido una película más redonda si no hubiesen forzado tanto el “Aniversario de los 100 años de Disney” hasta límites que lastiman a la historia y su razón de ser. A pesar de su coyuntura tiene destino de ser olvidable en el futuro."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El homenaje a los 100 años de Disney llega con un bajo nivel\n\nUna joven idealista enfrenta a un monárquico y populista rey hechicero con la ayuda de una estrella capaz de conceder deseos. ***Wish: El Poder de los Deseos*** reaviva la eterna rivalidad entre el poder de facto y la juventud rebelde con estrellas de colores en sus filas. Cargada de simbolismos de **Disney** y algunas imágenes confusas y algo torpes, naufraga en una imposición de festejo por los 100 años de esta compañía generadora de sueños y un guión arbitrario y poco maleable.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En el feliz reino de Rosas todo es felicidad, la gente vive bien, su rey llamado Magnífico (Chris Pine) hace años convirtió el lugar en un centro de crecimiento y alegría, y todos los meses somos testigos de una ceremonia en donde el monarca concede un deseo a una persona. Asha (Ariana DeBose) quiere ser la ayudante del rey y así lograr que su abuelo consiga su sueño, pero descubre una verdad incómoda detrás de la figura de autoridad a la vez que una Estrella baja del cielo para cumplir sus deseos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Un festejo centenario\n\nEl estreno de ***Wish: El Poder de los Deseos*** es la celebración de los 100 años de **Disney**. Todo comenzó en 2018, cuando la co-guionista y productora ejecutiva **Jennifer Lee** fue nombrada directora creativa de *Walt Disney Animation Studios* e inició conversaciones con el co-guionista y co-director **Chris Buck** (director de las dos *Frozen*) sobre debía ser la cinta que honrase el centenario del estudio. Ya que las películas animadas llevan su tiempo, comenzaron la investigación y surgió Wish.\n\nAsí que la idea fue basarse en el concepto de los deseos, como norte hacia donde mirar. Luego decidieron poner en la mezcla personajes icónicos de la casa matriz, a veces de manera obvia y otras muy solapadas. También incluyeron cuestiones de la vida real de **Walt Disney** y su historia personal. Y para sazonar el resultado final: una estética que mezcla la animación 3D con texturas acuareladas en 2D que unen el pasado con el futuro.\n\n![]({{INLINE_IMAGE:wish-01-1024x576.jpg}})\n\n### Asha en el mundo de Rosas\n\nEstamos ante una estructura clásica: una protagonista que sufre y es ayudada por una fuerza mágica superior, un villano demasiado malo que hacia el final enloquece de poder, un grupo de personajes secundarios que aportan el alivio cómico y las explicaciones de la trama, y temas musicales.\n\n**Asha** no es la típica princesa de Disney, ella quiere llegar a lo más alto del escalafón del reino para cumplir el sueño de su abuelo. Porque en este mundo, cada habitante debe entregarle su sueño al rey, sin que nadie sepa cuál es (como cuando soplamos las velas en la torta de cumpleaños) y éste se queda con él hasta que decida cumplirlo. ¿Cómo se corona la estafa piramidal perfecta? Una vez que la persona entrega el sueño se olvida de cuál era. La razón por la que el pueblo sigue viviendo felizmente se explica por el constante crecimiento del reino (al principio vemos como el turismo se conecta con la idea de Rosas) y con el control medido de **Magnífico**.\n\nPero cuando la verdad sale a la luz, y el vendaje en los ojos se retira ya no hay vuelta atrás. Así que cuando Asha descubre que el rey acumula todos los deseos en su castillo sin posibilidad de cumplirlos todos, ella comienza a hacer(se) preguntas incómodas. Por supuesto que esto lleva al rechazo y odio por parte del monarca, y a una persecución a su familia que el pueblo permite, al estar ciego ante el populismo monárquico de Magnífico. Pero la llegada de una Estrella (una increíble pieza de Marketing y Oportunidad de Merchandising) capaz de cumplir deseos inclina la balanza del lado de nuestra heroína.\n\n![]({{INLINE_IMAGE:wish-02-1024x576.jpg}})\n\n### Un mundo mágico\n\nWish: El Poder de los Deseos tiene todos los elementos mágicos de la casa del ratón: canciones de carácter musical (que buscan tocar fibras similares a las de Frozen), animales queribles con capacidad de hablar, un castillo único y maravilloso y enfrentamientos con luces de colores azules y verdes.\n\nLas referencias al mundo de Disney son incontables: desde la banda que acompaña a la protagonista (que son siete, como los enanitos), los deseos de una varita mágica de un hada madrina, **Peter Pan**, los animales charlatanes de *Zootopia*, un villano que maneja energía verde… todo es una suerte de metaverso indefinido que naufraga entre ser diegético o simplemente referenciado. Porque mientras algunos elementos se dejan entrever de manera inteligente y moderada, de repente aparece un personaje vestido como Peter Pan al que llaman por ese nombre. Allí nos encontramos con una encrucijada en no saber si esto responde a una suerte de multiverso o a una apatía despreocupada.\n\nNo obstante, cuando el grifo mágico se abre es cuando más espectacular se vuelve el escenario, lamentablemente eso no siempre acompaña desde lo efectivo.\n\n![]({{INLINE_IMAGE:wish-04-1024x576.jpg}})\n\n### La resistencia juvenil musicalizada\n\nLo que propone la película es volver con la agenda de “fight the power”, o el “stick to the man” de *Escuela de Rock* (más el musical que la película de **Jack Black**). La idea de un centro de poder indestructible que sólo es falible a través de representantes de la nueva generación que lo sacarán de su sillón a canto pelado. Las canciones y su música, con conexiones estructurales a Frozen pero con menos destino de clásicos, tienen un arraigo más profundo al teatro musical que al formato canción. Y aparecen en momentos para definir un nodo de la estructura narrativa, no se sienten como consecuencia de lo que se cuenta.\n\nPero en esa rebeldía también hay un confort, una suerte de “si ellos pueden, yo también” que siempre pregonó Disney y que podría haber sido más efectivo si no sufriese tantos problemas estructurales.\n\n![]({{INLINE_IMAGE:wish-03-1024x576.jpg}})\n\nEl protagonista parece ser el villano, uno que recién se pasa al bando oscuro a mitad de película pero en todos los trailers ya lo ponen en ese lugar quitando la sorpresa; la función de la Estrella no es del todo clara, puede hacer hablar a los animales y a las plantas, pero luego se convierte en objeto de deseo del villano como fuente de energía y nada más; algunos personajes secundarios toman decisiones arbitrarias y fuera de su verosímil para generar una sorpresa, pero termina sintiéndose extraño.\n\nY a pesar de los intentos, siguen poniendo a las mujeres fuertes como “esposa objeto”. Lo de la reina es un caso paradigmático: es uno de los personajes que más cambios produce, es la que posibilita que todo se resuelva y sin embargo siempre está a la sombra. Lo mismo sucede con el abuelo de Asha, que nos hace sentir que en la ancianidad solo nos resta esperar que alguien más joven nos rescate.\n\nWish: El Poder de los Deseos podría haber sido una película más redonda si no hubiesen forzado tanto el “Aniversario de los 100 años de Disney” hasta límites que lastiman a la historia y su razón de ser. A pesar de su coyuntura tiene destino de ser olvidable en el futuro."
+        }
+      ]
+    },
+    {
+      "wp_id": 13283,
+      "title": "Dogman:  Joker alternativo, amante del mundo cánido",
+      "slug": "dogman-joker-alternativo-amante-del-mundo-canido",
+      "originalUrl": "https://elian.neftis.tv/cine/dogman-joker-alternativo-amante-del-mundo-canido/",
+      "publishedAt": "2024-01-06T01:28:00.000Z",
+      "createdAt": "2024-01-06T01:28:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Caleb Landry Jones",
+          "slug": "caleb-landry-jones"
+        },
+        {
+          "name": "Dogman",
+          "slug": "dogman"
+        },
+        {
+          "name": "Luc Besson",
+          "slug": "luc-besson"
+        }
+      ],
+      "description": "Dogman de Luc Besson descansa en el muy buen hacer interpretativo de Caleb Landry Jones y las reglas del mundo que crea el director. La nueva película del responsable de El Quinto Elemento nos lleva a la mente de una persona capaz de hablar con los perros con una mirada personal, particular y única. ¿Héroe noir o antihéroe moderno?",
+      "cover": {
+        "filename": "dogman-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-15/dogman-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dogman-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dogman-thumbnail.jpg",
+        "alt": "",
+        "bytes": 101712
+      },
+      "inlineImages": [
+        {
+          "filename": "dogman-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dogman-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dogman-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/dogman-02-1024x576.jpg",
+          "bytes": 48648
+        },
+        {
+          "filename": "dogman-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dogman-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dogman-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/dogman-04-1024x576.jpg",
+          "bytes": 72744
+        },
+        {
+          "filename": "dogman-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dogman-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dogman-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/dogman-03-1024x576.jpg",
+          "bytes": 63967
+        },
+        {
+          "filename": "dogman-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dogman-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dogman-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-15/dogman-01-1024x576.jpg",
+          "bytes": 87908
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Luc Besson y una versión personal de un vigilante nocturno\n\n***Dogman*** de **Luc Besson** descansa en el muy buen hacer interpretativo de **Caleb Landry Jones** y las reglas del mundo que crea el director. La nueva película del responsable de *El Quinto Elemento* nos lleva a la mente de una persona capaz de hablar con los perros con una mirada personal, particular y única. ¿Héroe *noir* o antihéroe moderno?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Douglas (Caleb Landry Jones) es un hombre lastimado, física y mentalmente. Desde pequeño, su abusivo padre lo dejó viviendo en una jaula rodeado de perros. Años más tarde, habiendo perdido la posibilidad de caminar, descubre una habilidad: es capaz de hablar y entenderse con sus compañeros de cuatro patas. Con esto en mente decide comenzar a utilizar a los perros para sus propias misiones."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Director europeo se ofrece\n\nLuc Besson es un animal raro en el ecosistema cinematográfico occidental. Se hizo conocido en 1990 con *Nikita*, una película de acción con una protagonista femenina (algo poco común en esa época) y de allí en adelante nunca se detuvo. Dirige, escribe y produce para sus propias películas o para terceros. *El perfecto asesino* (León, 1994), *El quinto elemento* (Le Cinquième Élément, 1997), *Lucy* (2014) o *Valerian y la ciudad de los mil planetas* (Valérian et la Cité des mille planètes, 2017) son ejemplos de lo diverso y personal que es este artista.\n\nHay ciertos elementos presentes en todas sus películas: mucha acción, con poco enganche a lo “realista”, conexión con el género de las historietas, visos de cine noir, una protagonista o coprotagonista femenina poderosa, exageración y colores. Y esto no es algo que lo conecte con el cine de Estados Unidos, pero sin embargo sigue logrando colar sus productos allí. Estamos ante una figura que al ser contemporánea no logramos dimensionar su impacto, pero sin lugar a dudas será material de estudio en el futuro.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dogman-02-1024x576.jpg)\n\n### Douglas, el niño que se rompió\n\n**Doug**, el protagonista de Dogman, es un antihéroe hecho y derecho. Su compás moral es polémico, no teme tomar decisiones que afecten a otras personas y no siente culpa o empatía hacia un mundo que hace mucho tiempo ya lo rechazó. Es un paria, un outsider, un olvidado del sistema.\n\nEn muchos (demasiados) aspectos, Douglas es como el **Joker**. No tuvo la contención del Estado en sus inicios, sufrió el abuso físico y mental de su padre y su hermano mayor, y a pesar de todo eso quiere ayudar creando un corral para perros, ¿el resultado? lo echan de un día para el otro para realizar negocios inmobiliarios. Como sucede con la película de **Todd Phillips** que protagoniza **Joaquín Phoenix**, uno no puede no sentir que algo de razón tiene para hacer lo que hace.\n\n¿Cómo responder cuando la vida te da sólo limones? Entrenas a los perros que compartieron contigo toda la vida para que sean tu clan, tu grupo armado, y que de paso te hagan una limonada. Douglas luego de ser golpeado insistentemente por su padre y su hermano, y de vivir en una jaula sin alimento junto a un grupo de perros entrenados para peleas ilegales pierde la capacidad de caminar tras una bala disparada por su propio progenitor. Lo que sería un final se configura en un comienzo, ya que una vez que se libera de su familia su vida puede comenzar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dogman-04-1024x576.jpg)\n\n### Lo extraño del mundo de Dogman\n\nA Doug sólo lo salvó el arte: leer revistas escondidas durante su prisión en la jaula, pasarse horas leyendo libros en la biblioteca, consumir toda la bibliografía de Shakespeare… y conocer a una profesora de teatro que le enseña que puede actuar, ya que si “aprendes a actuar Shakespeare, podes actuar cualquier cosa”.\n\nEl personaje encuentra una motivación, una forma de canalizar el odio de tantos años a través del arte. Pero lo que podría ser una historia de redención muestra sus hilachas, cuando descubrimos que no todo es color de rosas. Cuando inicia la película, Douglas es detenido y conecta con una psicóloga a la que le cuenta su vida, y ese es el hilo conductor que guiará el relato. Sin embargo, hay idas y vueltas que buscan sumar información.\n\nNuestro protagonista nunca perdonó a su familia, nunca olvidó su dolor, sólo lo travistió. Doug trabaja en un bar de mala muerte, como travesti cantando canciones europeas clásicas, pero esa es su parte legal. Durante las noches usa a su manada de perros para robarle a los ricos y así vivir en un lugar abandonado que preparó para que toda su familia de cuatro patas pueda vivir y refugiarse. Pero todo va a comenzar a tomar un curso de colisión cuando se mete con una banda poderosa del barrio.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dogman-03-1024x576.jpg)\n\n### Lo realista vs Lo diferente\n\nLuc Besson parece haberse sacado las ganas de hacer su propia película de origen superheroico, una suerte de **Mr. Glass** de **M. Night Shyamalan**, mezclado con el Joker pero que en lugar de ir a lo poderoso se queda en la escala de lo más pulp. Entendido como el género de héroes sin poderes pero capas, como *El Zorro*, *El Fantasma* o *Dick Tracy.* Porque lo cierto es que parece claro que Douglas habla con sus perros y ellos lo entienden, pero tampoco se termina de definir. Todo vive en el ámbito de lo plausible, una suerte de perro de Schrodinger de las probabilidades de estar viendo superpoderes.\n\nTodo el universo de Dogman como personaje es bello y bizarro (en su faceta francesa, la de bizzare, extraño), siempre presentado vestido de mujer, con una troupe de perros que hacen todo lo que dice, con sus piernas ortopédicas… todo es una gran performance.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dogman-01-1024x576.jpg)\n\nPero eso se choca con el mundo real, el de la investigación que se inicia, el de los maleantes que lo buscan… esos dos mundos tan diferentes nunca logran amalgamarse en Dogman y eso es algo que no permite que la mezcla llegue a ser del todo satisfactoria. La simbología religiosa está clara, las reglas también, pero hay algo en esa conexión entre universos que nunca se llega a dar.\n\nSin embargo Luc Besson vuelve a mostrarnos su mirada del mundo, un mundo diferente y único, que aunque es sucio y rotoso no deja de llamar la atención. Lo que un artista sabe hacer, ya sea el director o su criatura cinematográfica."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Luc Besson y una versión personal de un vigilante nocturno\n\n***Dogman*** de **Luc Besson** descansa en el muy buen hacer interpretativo de **Caleb Landry Jones** y las reglas del mundo que crea el director. La nueva película del responsable de *El Quinto Elemento* nos lleva a la mente de una persona capaz de hablar con los perros con una mirada personal, particular y única. ¿Héroe *noir* o antihéroe moderno?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Douglas (Caleb Landry Jones) es un hombre lastimado, física y mentalmente. Desde pequeño, su abusivo padre lo dejó viviendo en una jaula rodeado de perros. Años más tarde, habiendo perdido la posibilidad de caminar, descubre una habilidad: es capaz de hablar y entenderse con sus compañeros de cuatro patas. Con esto en mente decide comenzar a utilizar a los perros para sus propias misiones."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Director europeo se ofrece\n\nLuc Besson es un animal raro en el ecosistema cinematográfico occidental. Se hizo conocido en 1990 con *Nikita*, una película de acción con una protagonista femenina (algo poco común en esa época) y de allí en adelante nunca se detuvo. Dirige, escribe y produce para sus propias películas o para terceros. *El perfecto asesino* (León, 1994), *El quinto elemento* (Le Cinquième Élément, 1997), *Lucy* (2014) o *Valerian y la ciudad de los mil planetas* (Valérian et la Cité des mille planètes, 2017) son ejemplos de lo diverso y personal que es este artista.\n\nHay ciertos elementos presentes en todas sus películas: mucha acción, con poco enganche a lo “realista”, conexión con el género de las historietas, visos de cine noir, una protagonista o coprotagonista femenina poderosa, exageración y colores. Y esto no es algo que lo conecte con el cine de Estados Unidos, pero sin embargo sigue logrando colar sus productos allí. Estamos ante una figura que al ser contemporánea no logramos dimensionar su impacto, pero sin lugar a dudas será material de estudio en el futuro.\n\n![]({{INLINE_IMAGE:dogman-02-1024x576.jpg}})\n\n### Douglas, el niño que se rompió\n\n**Doug**, el protagonista de Dogman, es un antihéroe hecho y derecho. Su compás moral es polémico, no teme tomar decisiones que afecten a otras personas y no siente culpa o empatía hacia un mundo que hace mucho tiempo ya lo rechazó. Es un paria, un outsider, un olvidado del sistema.\n\nEn muchos (demasiados) aspectos, Douglas es como el **Joker**. No tuvo la contención del Estado en sus inicios, sufrió el abuso físico y mental de su padre y su hermano mayor, y a pesar de todo eso quiere ayudar creando un corral para perros, ¿el resultado? lo echan de un día para el otro para realizar negocios inmobiliarios. Como sucede con la película de **Todd Phillips** que protagoniza **Joaquín Phoenix**, uno no puede no sentir que algo de razón tiene para hacer lo que hace.\n\n¿Cómo responder cuando la vida te da sólo limones? Entrenas a los perros que compartieron contigo toda la vida para que sean tu clan, tu grupo armado, y que de paso te hagan una limonada. Douglas luego de ser golpeado insistentemente por su padre y su hermano, y de vivir en una jaula sin alimento junto a un grupo de perros entrenados para peleas ilegales pierde la capacidad de caminar tras una bala disparada por su propio progenitor. Lo que sería un final se configura en un comienzo, ya que una vez que se libera de su familia su vida puede comenzar.\n\n![]({{INLINE_IMAGE:dogman-04-1024x576.jpg}})\n\n### Lo extraño del mundo de Dogman\n\nA Doug sólo lo salvó el arte: leer revistas escondidas durante su prisión en la jaula, pasarse horas leyendo libros en la biblioteca, consumir toda la bibliografía de Shakespeare… y conocer a una profesora de teatro que le enseña que puede actuar, ya que si “aprendes a actuar Shakespeare, podes actuar cualquier cosa”.\n\nEl personaje encuentra una motivación, una forma de canalizar el odio de tantos años a través del arte. Pero lo que podría ser una historia de redención muestra sus hilachas, cuando descubrimos que no todo es color de rosas. Cuando inicia la película, Douglas es detenido y conecta con una psicóloga a la que le cuenta su vida, y ese es el hilo conductor que guiará el relato. Sin embargo, hay idas y vueltas que buscan sumar información.\n\nNuestro protagonista nunca perdonó a su familia, nunca olvidó su dolor, sólo lo travistió. Doug trabaja en un bar de mala muerte, como travesti cantando canciones europeas clásicas, pero esa es su parte legal. Durante las noches usa a su manada de perros para robarle a los ricos y así vivir en un lugar abandonado que preparó para que toda su familia de cuatro patas pueda vivir y refugiarse. Pero todo va a comenzar a tomar un curso de colisión cuando se mete con una banda poderosa del barrio.\n\n![]({{INLINE_IMAGE:dogman-03-1024x576.jpg}})\n\n### Lo realista vs Lo diferente\n\nLuc Besson parece haberse sacado las ganas de hacer su propia película de origen superheroico, una suerte de **Mr. Glass** de **M. Night Shyamalan**, mezclado con el Joker pero que en lugar de ir a lo poderoso se queda en la escala de lo más pulp. Entendido como el género de héroes sin poderes pero capas, como *El Zorro*, *El Fantasma* o *Dick Tracy.* Porque lo cierto es que parece claro que Douglas habla con sus perros y ellos lo entienden, pero tampoco se termina de definir. Todo vive en el ámbito de lo plausible, una suerte de perro de Schrodinger de las probabilidades de estar viendo superpoderes.\n\nTodo el universo de Dogman como personaje es bello y bizarro (en su faceta francesa, la de bizzare, extraño), siempre presentado vestido de mujer, con una troupe de perros que hacen todo lo que dice, con sus piernas ortopédicas… todo es una gran performance.\n\n![]({{INLINE_IMAGE:dogman-01-1024x576.jpg}})\n\nPero eso se choca con el mundo real, el de la investigación que se inicia, el de los maleantes que lo buscan… esos dos mundos tan diferentes nunca logran amalgamarse en Dogman y eso es algo que no permite que la mezcla llegue a ser del todo satisfactoria. La simbología religiosa está clara, las reglas también, pero hay algo en esa conexión entre universos que nunca se llega a dar.\n\nSin embargo Luc Besson vuelve a mostrarnos su mirada del mundo, un mundo diferente y único, que aunque es sucio y rotoso no deja de llamar la atención. Lo que un artista sabe hacer, ya sea el director o su criatura cinematográfica."
+        }
+      ]
+    }
+  ]
+}

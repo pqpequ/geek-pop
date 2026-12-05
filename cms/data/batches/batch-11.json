@@ -1,0 +1,1316 @@
+{
+  "batch": "Batch 11",
+  "batchNumber": 11,
+  "generatedAt": "2026-12-05T14:10:21.805Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-11",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 14057,
+      "title": "La habitación de al lado: saber decir adiós es crecer",
+      "slug": "la-habitacion-de-al-lado-saber-decir-adios-es-crecer",
+      "originalUrl": "https://elian.neftis.tv/cine/la-habitacion-de-al-lado-saber-decir-adios-es-crecer/",
+      "publishedAt": "2024-10-31T16:22:48.000Z",
+      "createdAt": "2024-10-31T16:22:48.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "John Turturro",
+          "slug": "john-turturro"
+        },
+        {
+          "name": "Julianne Moore",
+          "slug": "julianne-moore"
+        },
+        {
+          "name": "La habitación de al lado",
+          "slug": "la-habitacion-de-al-lado"
+        },
+        {
+          "name": "Pedro Almodóvar",
+          "slug": "pedro-almodovar"
+        },
+        {
+          "name": "Tilda Swinton",
+          "slug": "tilda-swinton"
+        }
+      ],
+      "description": "El director español Pedro Almodóvar es uno de los grandes autores de nuestra generación. Y siempre se mantuvo en los límites de su idioma maternal. Pero luego de la experiencia del cortometraje Extraña forma de vida, decidió encarar un largometraje completamente en inglés. La habitación de al lado es un tono nuevo en una experiencia conocida.",
+      "cover": {
+        "filename": "la-habitacion-de-al-lado-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-11/la-habitacion-de-al-lado-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-habitacion-de-al-lado-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-habitacion-de-al-lado-thumb.jpg",
+        "alt": "",
+        "bytes": 91461
+      },
+      "inlineImages": [
+        {
+          "filename": "la-habitacion-de-al-lado-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-habitacion-de-al-lado-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-habitacion-de-al-lado-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/la-habitacion-de-al-lado-04-1024x576.jpg",
+          "bytes": 87501
+        },
+        {
+          "filename": "la-habitacion-de-al-lado-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-habitacion-de-al-lado-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-habitacion-de-al-lado-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/la-habitacion-de-al-lado-01-1024x576.jpg",
+          "bytes": 70751
+        },
+        {
+          "filename": "la-habitacion-de-al-lado-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-habitacion-de-al-lado-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-habitacion-de-al-lado-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/la-habitacion-de-al-lado-03-1024x576.jpg",
+          "bytes": 91740
+        },
+        {
+          "filename": "la-habitacion-de-al-lado-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-habitacion-de-al-lado-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-habitacion-de-al-lado-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/la-habitacion-de-al-lado-02-1024x576.jpg",
+          "bytes": 85095
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Almodóvar conquista el cine en inglés\n\nEl director español **Pedro Almodóvar** es uno de los grandes autores de nuestra generación. Y siempre se mantuvo en los límites de su idioma maternal. Pero luego de la experiencia del cortometraje *Extraña forma de vida*, decidió encarar un largometraje completamente en inglés. ***La habitación de al lado*** es un tono nuevo en una experiencia conocida.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Ingrid y Martha fueron muy amigas en su juventud. Ambas trabajaban en la misma revista, pero Ingrid acabó convertida en novelista de autoficción y Martha en reportera de guerra. Las circunstancias de la vida las separaron y, después de muchos años sin tener contacto, vuelven a encontrarse en una situación extrema, pero extrañamente dulce."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay pocos autores hoy que tengan la constancia de Almodóvar. Una carrera con un estilo propio y una visión clara y coherente, un artesano de las preguntas más potentes sobre el existir. Y en esta ocasión cruza el charco para pensar sobre la eutanasia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-habitacion-de-al-lado-04-1024x576.jpg)\n\n***La habitación de al lado*** no es una experiencia liviana. Es un decálogo sobre la posibilidad de decidir sobre nuestra propia vida y, sobre todo, nuestra propia muerte. Marta (**Tilda Swinton**) vive en un océano de culpa por no haber sabido manejar bien su vida, y busca ser la capitana de su propia manera de marcharse de la misma.\n\nIngrid (**Julianne Moore**) es la personificación de la empatía, una mujer presente y consciente que tiene un grave problema: no sabe cómo manejarse con el concepto de la muerte. Ambas serán compañeras en un viaje de descubrimiento sobre lo que les falta.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-habitacion-de-al-lado-01-1024x576.jpg)\n\nCómo siempre ocurre en el cine del español, al comienzo la historia se dedica a contar pequeñas anécdotas sobre el personaje de Martha en flashbacks que son como cortometrajes dentro del engranaje del relato. El ritmo, el nivel de producción y la potencia de lo contado no conspiran contra el gran esquema de la película.\n\nPero terminando el primer acto todo se centra en la relación entra ambas amigas, y la decisión de una de ellas de terminar con su propia existencia al no resultar el tratamiento contra el cáncer que estaba llevando a cabo. La metástasis como movilizador.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-habitacion-de-al-lado-03-1024x576.jpg)\n\nLa relación entre ambas es de un respeto, sinceridad y complicidad pocas veces visto. Apalancada en el nivel interpretativo -donde la sonrisa de Julianne Moore puede arreglar el mundo-, los diálogos enrevesados del director encuentran una musicalidad verosímil.\n\nCómo si fuese una gran obra de teatro, los largos parlamentos repletos de palabras difíciles que espantarían a un disléxico, se convierten en una canción de despedida que dura cien minutos. Y en el medio, el cine clásico rompiendo la cuarta pared.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-habitacion-de-al-lado-02-1024x576.jpg)\n\nPara acompañar terapéuticamente a Ingrid en lo que atraviesa, aparece Damian (**John Turturro**). Ex amante de ambas, participa de manera esporádica pero sus apariciones son necesarias para respirar un poco del conflicto principal y su tono.\n\nSu actitud de *bon vivant*, su deseo sexual constante y su negatividad sobre el destino del mundo se contradicen con su compañerismo, escucha activa y resolución de conflictos. Una tridimensionalidad que asusta para un personaje secundario.\n\nLa habitación de al lado es una carta de amor a la vida, a las decisiones que tomamos, pero sobre todo a la amistad. No estamos solos. No tenemos que atravesar el dolor diario en soledad. Somos parte de algo más grande. Y el cine y la cultura lo saben. Por eso los quieren exterminar.\n\nPor suerte existen agentes del caos como Pedro Almodóvar."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Almodóvar conquista el cine en inglés\n\nEl director español **Pedro Almodóvar** es uno de los grandes autores de nuestra generación. Y siempre se mantuvo en los límites de su idioma maternal. Pero luego de la experiencia del cortometraje *Extraña forma de vida*, decidió encarar un largometraje completamente en inglés. ***La habitación de al lado*** es un tono nuevo en una experiencia conocida.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Ingrid y Martha fueron muy amigas en su juventud. Ambas trabajaban en la misma revista, pero Ingrid acabó convertida en novelista de autoficción y Martha en reportera de guerra. Las circunstancias de la vida las separaron y, después de muchos años sin tener contacto, vuelven a encontrarse en una situación extrema, pero extrañamente dulce."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay pocos autores hoy que tengan la constancia de Almodóvar. Una carrera con un estilo propio y una visión clara y coherente, un artesano de las preguntas más potentes sobre el existir. Y en esta ocasión cruza el charco para pensar sobre la eutanasia.\n\n![]({{INLINE_IMAGE:la-habitacion-de-al-lado-04-1024x576.jpg}})\n\n***La habitación de al lado*** no es una experiencia liviana. Es un decálogo sobre la posibilidad de decidir sobre nuestra propia vida y, sobre todo, nuestra propia muerte. Marta (**Tilda Swinton**) vive en un océano de culpa por no haber sabido manejar bien su vida, y busca ser la capitana de su propia manera de marcharse de la misma.\n\nIngrid (**Julianne Moore**) es la personificación de la empatía, una mujer presente y consciente que tiene un grave problema: no sabe cómo manejarse con el concepto de la muerte. Ambas serán compañeras en un viaje de descubrimiento sobre lo que les falta.\n\n![]({{INLINE_IMAGE:la-habitacion-de-al-lado-01-1024x576.jpg}})\n\nCómo siempre ocurre en el cine del español, al comienzo la historia se dedica a contar pequeñas anécdotas sobre el personaje de Martha en flashbacks que son como cortometrajes dentro del engranaje del relato. El ritmo, el nivel de producción y la potencia de lo contado no conspiran contra el gran esquema de la película.\n\nPero terminando el primer acto todo se centra en la relación entra ambas amigas, y la decisión de una de ellas de terminar con su propia existencia al no resultar el tratamiento contra el cáncer que estaba llevando a cabo. La metástasis como movilizador.\n\n![]({{INLINE_IMAGE:la-habitacion-de-al-lado-03-1024x576.jpg}})\n\nLa relación entre ambas es de un respeto, sinceridad y complicidad pocas veces visto. Apalancada en el nivel interpretativo -donde la sonrisa de Julianne Moore puede arreglar el mundo-, los diálogos enrevesados del director encuentran una musicalidad verosímil.\n\nCómo si fuese una gran obra de teatro, los largos parlamentos repletos de palabras difíciles que espantarían a un disléxico, se convierten en una canción de despedida que dura cien minutos. Y en el medio, el cine clásico rompiendo la cuarta pared.\n\n![]({{INLINE_IMAGE:la-habitacion-de-al-lado-02-1024x576.jpg}})\n\nPara acompañar terapéuticamente a Ingrid en lo que atraviesa, aparece Damian (**John Turturro**). Ex amante de ambas, participa de manera esporádica pero sus apariciones son necesarias para respirar un poco del conflicto principal y su tono.\n\nSu actitud de *bon vivant*, su deseo sexual constante y su negatividad sobre el destino del mundo se contradicen con su compañerismo, escucha activa y resolución de conflictos. Una tridimensionalidad que asusta para un personaje secundario.\n\nLa habitación de al lado es una carta de amor a la vida, a las decisiones que tomamos, pero sobre todo a la amistad. No estamos solos. No tenemos que atravesar el dolor diario en soledad. Somos parte de algo más grande. Y el cine y la cultura lo saben. Por eso los quieren exterminar.\n\nPor suerte existen agentes del caos como Pedro Almodóvar."
+        }
+      ]
+    },
+    {
+      "wp_id": 14053,
+      "title": "Terrifier 3: Payaso Siniestro – Ya ves, es solo hemoglobina… y me gusta",
+      "slug": "terrifier-3-payaso-siniestro-ya-ves-es-solo-hemoglobina-y-me-gusta",
+      "originalUrl": "https://elian.neftis.tv/cine/terrifier-3-payaso-siniestro-ya-ves-es-solo-hemoglobina-y-me-gusta/",
+      "publishedAt": "2024-10-31T15:34:52.000Z",
+      "createdAt": "2024-10-31T15:34:52.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Art the Clown",
+          "slug": "art-the-clown"
+        },
+        {
+          "name": "cine de terror",
+          "slug": "cine-de-terror"
+        },
+        {
+          "name": "Damien Leone",
+          "slug": "damien-leone"
+        },
+        {
+          "name": "gore",
+          "slug": "gore"
+        },
+        {
+          "name": "slasher",
+          "slug": "slasher"
+        },
+        {
+          "name": "Terrifier",
+          "slug": "terrifier"
+        },
+        {
+          "name": "Terrifier 3",
+          "slug": "terrifier-3"
+        },
+        {
+          "name": "Terrifier 3: Payaso Siniestro",
+          "slug": "terrifier-3-payaso-siniestro"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        }
+      ],
+      "description": "Vuelve Art the Clown, el nuevo influencer slasher del cine de terror. Y lo hace en una tercera parte de una saga de cuatro películas, con un éxito internacional en sus espaldas y una historia que va marcando el tono de una búsqueda similar a los monstruos de los ochentas. No hay mejor fecha que estrenar Terrifier 3: Payaso Siniestro en Halloween.",
+      "cover": {
+        "filename": "terrifier3-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-11/terrifier3-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/terrifier3-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/terrifier3-thumb.jpg",
+        "alt": "",
+        "bytes": 124638
+      },
+      "inlineImages": [
+        {
+          "filename": "terrifier3-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/terrifier3-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/terrifier3-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/terrifier3-01-1024x576.jpg",
+          "bytes": 64923
+        },
+        {
+          "filename": "terrifier3-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/terrifier3-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/terrifier3-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/terrifier3-04-1024x576.jpg",
+          "bytes": 46269
+        },
+        {
+          "filename": "terrifier3-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/terrifier3-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/terrifier3-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/terrifier3-02-1024x576.jpg",
+          "bytes": 25440
+        },
+        {
+          "filename": "terrifier3-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/terrifier3-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/terrifier3-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/terrifier3-03-1024x576.jpg",
+          "bytes": 79858
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El nuevo ícono gore\n\nVuelve **Art the Clown**, el nuevo influencer slasher del cine de terror. Y lo hace en una tercera parte de una saga de cuatro películas, con un éxito internacional en sus espaldas y una historia que va marcando el tono de una búsqueda similar a los monstruos de los ochentas. No hay mejor fecha que estrenar ***Terrifier 3: Payaso Siniestro*** en *Halloween*.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Los amantes del cine de terror se sumergirán en una experiencia aterradora mientras Art The Clown despliega su maldad, llevando la tensión y el horror a nuevos niveles de caos sobre los desprevenidos residentes del condado de Miles durante una tranquila Nochebuena."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Parecía que nunca iba a llegar el momento de disfrutar de nuevos monstruos en pantalla grande. Luego de un crecimiento exponencial a finales de los setentas con *Halloween*, y una decaída en los noventas (que culminó con ese epílogo que fue *Scream*), el slasher con figuras fuertes se deslució.\n\nPero llegó Terrifier.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/terrifier3-01-1024x576.jpg)\n\nNacido en *All hallow’s eve*, una película episódica de 2013 dirigida por **Damien Leone**, el personaje fue tan bien recibido que tuvo su película en solitario. Un espectáculo de tripas y gore, que automáticamente catapultó al personaje a la categoría de rockstar de la hemoglobina.\n\nY cuando su segunda parte golpeó en la cara a la sociedad, todo fue ganancia. Con un presupuesto mucho mayor, Damien Leone decidió impulsar su carrera como *auter*, poniendo su nombre grande en el póster y dotando a **Art the Clown** de una historia de origen potente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/terrifier3-04-1024x576.jpg)\n\nLo que era simplemente una persona vestida de payaso aterrorizando mujeres, terminó siendo un ente demoníaco más cercano a **Freddy Krueger** que a un asesino serial. Y ***Terrifier 3: Payaso Siniestro*** aprovecha para expandir eso.\n\nQuizás sea su punto más fuerte y eslabón más débil a la vez. Esta tercera parte se siente larga y estirada, pero toma carrera cuando el asesino del averno se divierte asesinando de las maneras más soeces e irrespetuosas para la condición humana que se puedan encontrar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/terrifier3-02-1024x576.jpg)\n\n¿Vale la pena detenerse en los personajes y su vida? ¿O es mejor sólo deleitarse con la inventiva de Art en su *modus operandi*? Hay algo de contradicción en esto, ya que ambas cosas son necesarias y se robustecen si se manejan de manera ordenada y equilibrada.\n\nTerrifier 3: Payaso Siniestro expande el universo, pero para hacerlo desordena el relato. Va hacia el pasado, retoma cosas de su antecesora, para luego volver al presente y nunca más ir hacia atrás. La información que ofrece sirve, pero la puesta a punto no es tan efectiva. Utiliza personajes dándole chapa para luego desaparecer.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/terrifier3-03-1024x576.jpg)\n\nPero cuándo uno comienza a lamentar la posible llegada de algo similar a un aburrimiento, comienza la matanza. Y no hay quien se salve. Terrifier reparte a *trote y moche*, rompiendo el acuerdo tácito sobre ciertas víctimas en el cine de terror. Una falta de respeto intoxicante y oxigenante al mismo tiempo.\n\nHacia el final del tercer acto las conocordancias con el mencionado Krueger se exacerban, dejando todo listo para una cuarta parte. Hay Art the Clown para rato, y no podemos más que alegrarnos al respecto. Eso sí, que la franquicia no le gane al horror."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El nuevo ícono gore\n\nVuelve **Art the Clown**, el nuevo influencer slasher del cine de terror. Y lo hace en una tercera parte de una saga de cuatro películas, con un éxito internacional en sus espaldas y una historia que va marcando el tono de una búsqueda similar a los monstruos de los ochentas. No hay mejor fecha que estrenar ***Terrifier 3: Payaso Siniestro*** en *Halloween*.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Los amantes del cine de terror se sumergirán en una experiencia aterradora mientras Art The Clown despliega su maldad, llevando la tensión y el horror a nuevos niveles de caos sobre los desprevenidos residentes del condado de Miles durante una tranquila Nochebuena."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Parecía que nunca iba a llegar el momento de disfrutar de nuevos monstruos en pantalla grande. Luego de un crecimiento exponencial a finales de los setentas con *Halloween*, y una decaída en los noventas (que culminó con ese epílogo que fue *Scream*), el slasher con figuras fuertes se deslució.\n\nPero llegó Terrifier.\n\n![]({{INLINE_IMAGE:terrifier3-01-1024x576.jpg}})\n\nNacido en *All hallow’s eve*, una película episódica de 2013 dirigida por **Damien Leone**, el personaje fue tan bien recibido que tuvo su película en solitario. Un espectáculo de tripas y gore, que automáticamente catapultó al personaje a la categoría de rockstar de la hemoglobina.\n\nY cuando su segunda parte golpeó en la cara a la sociedad, todo fue ganancia. Con un presupuesto mucho mayor, Damien Leone decidió impulsar su carrera como *auter*, poniendo su nombre grande en el póster y dotando a **Art the Clown** de una historia de origen potente.\n\n![]({{INLINE_IMAGE:terrifier3-04-1024x576.jpg}})\n\nLo que era simplemente una persona vestida de payaso aterrorizando mujeres, terminó siendo un ente demoníaco más cercano a **Freddy Krueger** que a un asesino serial. Y ***Terrifier 3: Payaso Siniestro*** aprovecha para expandir eso.\n\nQuizás sea su punto más fuerte y eslabón más débil a la vez. Esta tercera parte se siente larga y estirada, pero toma carrera cuando el asesino del averno se divierte asesinando de las maneras más soeces e irrespetuosas para la condición humana que se puedan encontrar.\n\n![]({{INLINE_IMAGE:terrifier3-02-1024x576.jpg}})\n\n¿Vale la pena detenerse en los personajes y su vida? ¿O es mejor sólo deleitarse con la inventiva de Art en su *modus operandi*? Hay algo de contradicción en esto, ya que ambas cosas son necesarias y se robustecen si se manejan de manera ordenada y equilibrada.\n\nTerrifier 3: Payaso Siniestro expande el universo, pero para hacerlo desordena el relato. Va hacia el pasado, retoma cosas de su antecesora, para luego volver al presente y nunca más ir hacia atrás. La información que ofrece sirve, pero la puesta a punto no es tan efectiva. Utiliza personajes dándole chapa para luego desaparecer.\n\n![]({{INLINE_IMAGE:terrifier3-03-1024x576.jpg}})\n\nPero cuándo uno comienza a lamentar la posible llegada de algo similar a un aburrimiento, comienza la matanza. Y no hay quien se salve. Terrifier reparte a *trote y moche*, rompiendo el acuerdo tácito sobre ciertas víctimas en el cine de terror. Una falta de respeto intoxicante y oxigenante al mismo tiempo.\n\nHacia el final del tercer acto las conocordancias con el mencionado Krueger se exacerban, dejando todo listo para una cuarta parte. Hay Art the Clown para rato, y no podemos más que alegrarnos al respecto. Eso sí, que la franquicia no le gane al horror."
+        }
+      ]
+    },
+    {
+      "wp_id": 14032,
+      "title": "Venom: El último baile – Disfrutando en un pelotero",
+      "slug": "venom-el-ultimo-baile-disfrutando-en-un-pelotero",
+      "originalUrl": "https://elian.neftis.tv/cine/venom-el-ultimo-baile-disfrutando-en-un-pelotero/",
+      "publishedAt": "2024-10-24T22:00:00.000Z",
+      "createdAt": "2024-10-24T22:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "eddie brock",
+          "slug": "eddie-brock"
+        },
+        {
+          "name": "Knull",
+          "slug": "knull"
+        },
+        {
+          "name": "spiderman",
+          "slug": "spiderman"
+        },
+        {
+          "name": "tom hardy",
+          "slug": "tom-hardy"
+        },
+        {
+          "name": "venom",
+          "slug": "venom"
+        },
+        {
+          "name": "venom el ultimo baile",
+          "slug": "venom-el-ultimo-baile-2"
+        },
+        {
+          "name": "Venom: El último baile",
+          "slug": "venom-el-ultimo-baile"
+        }
+      ],
+      "description": "En 2018, cuando se estrenó Venom, nadie imaginaba que un personaje secundario del mundo de Spider-Man se convertiría en una trilogía seis años después. Con sus tropiezos, mil intentos y algún que otro invento, la historia de Eddie Brock está llegando a su fin en Venom: El último baile.",
+      "cover": {
+        "filename": "venom-elultimobaile-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-11/venom-elultimobaile-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/venom-elultimobaile-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/venom-elultimobaile-thumb.jpg",
+        "alt": "",
+        "bytes": 122338
+      },
+      "inlineImages": [
+        {
+          "filename": "venom-elultimobaile-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/venom-elultimobaile-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/venom-elultimobaile-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/venom-elultimobaile-03-1024x576.jpg",
+          "bytes": 71079
+        },
+        {
+          "filename": "venom-elultimobaile-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/venom-elultimobaile-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/venom-elultimobaile-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/venom-elultimobaile-02-1024x576.jpg",
+          "bytes": 63629
+        },
+        {
+          "filename": "venom-elultimobaile-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/venom-elultimobaile-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/venom-elultimobaile-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/venom-elultimobaile-01-1024x576.jpg",
+          "bytes": 71401
+        },
+        {
+          "filename": "venom-elultimobaile-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/venom-elultimobaile-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/venom-elultimobaile-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/venom-elultimobaile-04-1024x576.jpg",
+          "bytes": 54944
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Se cierra la trilogía del Protector Letal\n\nEn 2018, cuando se estrenó *Venom*, nadie imaginaba que un personaje secundario del mundo de **Spider-Man** se convertiría en una trilogía seis años después. Con sus tropiezos, mil intentos y algún que otro invento, la historia de **Eddie Brock** está llegando a su fin en ***Venom: El último baile***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Eddie y Venom están huyendo. Perseguidos por sus dos mundos y con la red cerrándose, el dúo se ve obligado a tomar una decisión devastadora que levantará el telón del último baile de Venom y Eddie."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El avatar oscuro del arácnido es uno de los favoritos de toda una generación que se desarrolló luego de la época oscura de los cómics, en los noventa. Allí se desarrollaron nuevas maneras de llevar a cabo el heroísmo, con personajes grises y violentos que no dudaban en asesinar para lograr su objetivo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/venom-elultimobaile-03-1024x576.jpg)\n\nAsí fue tomando relevancia en las diferentes adaptaciones de Spider-Man, llegando a ser mundialmente conocido (y memeado) en la tercera parte de las adaptaciones de **Sam Raimi**, interpretado por **Christopher Grace**.\n\nCuando Sony vio que la llegada de un nuevo arácnido al mundo del *MCU (Marvel Cinematic Universe)* revolucionó la taquilla, decidió hacer un acuerdo para poder usar personajes de esa franquicia por separado de lo que hacían en *Disney*. Y así nació esta versión con **Tom Hardy**.\n\nA pesar de no levantar grandes expectativas, la primera película en solitario del simbionte funcionó en taquilla, llevando a una segunda parte donde trajeron también a **Carnage**, interpretado por **Woody Harrelson**.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/venom-elultimobaile-02-1024x576.jpg)\n\nVenom: El último baile es el final de una etapa. Retoma cosas de su antecesora introduciendo a **Knull** (interpretado por Andy Serkis), un villano reciente de los cómics y que se hizo conocido por la saga «El rey de negro». Una entidad antiquísima responsable de la creación de los simbiontes.\n\nEsa es la excusa argumental para que Venom y «su creador» se enfrenten indirectamente, a través de una suerte de perros alienígenas gigantes, incapaces de ser destruídos y mortales en su accionar. Un imposible a la medida de la franquicia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/venom-elultimobaile-01-1024x576.jpg)\n\nEs que la saga de Venom, y todas las de Sony, tuvieron siempre el problema de «vender» su contenido desde el lugar de «consumo para adultos», cuando claramente (y como ya entendió Disney) el público objetivo son niños.\n\nEn este caso, la estructura responde a ese verosímil: el guión es arbitrario y simple. Las decisiones del protagonista están forzadas para que algo pase que haga avanzar la historia, mientras que las «herramientas» aparecen de la nada de manera random y cero justificada.\n\nPero es divertida. Muy divertida. Siempre está pasando algo, aunque no tenga sentido. Es la sensación de estar en un pelotero y que sucedan sorpresivos acontecimientos mientras no podemos parar de reírnos siendo niños.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/venom-elultimobaile-04-1024x576.jpg)\n\nEntrando en ese código la estructura es clara: se expande la saga al espacio, olvidándose de lo multiversal y dejando claro que lo que sucede en este universo es diferente. Aparecen nuevos simbiontes que hacen poco y nada, y dejan abierta la puerta para un posible regreso del villano. La cosa sana.\n\nTom Hardy logra una mejora en su relación con el simbionte, seguramente tranquilo ante la falta de **Michelle Williams** (que opaca todo lo que la rodea). Los personajes secundarios son olvidables, pero se siente desacertada la utilización del actor **Chiwetel Ejiofor**, que ya apareció en varias del MCU como **Mordo**.\n\nVenom: El último baile es una experiencia pasatista y efectiva. No se le puede pedir profundidad o escala dramática, se apalanca en lo lúdico y las luces de colores, en la lógica de *buddy-comedy* de Hardy con el alien, y en secuencias que se disfrutan en una sala de cine con pochoclos."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Se cierra la trilogía del Protector Letal\n\nEn 2018, cuando se estrenó *Venom*, nadie imaginaba que un personaje secundario del mundo de **Spider-Man** se convertiría en una trilogía seis años después. Con sus tropiezos, mil intentos y algún que otro invento, la historia de **Eddie Brock** está llegando a su fin en ***Venom: El último baile***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Eddie y Venom están huyendo. Perseguidos por sus dos mundos y con la red cerrándose, el dúo se ve obligado a tomar una decisión devastadora que levantará el telón del último baile de Venom y Eddie."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El avatar oscuro del arácnido es uno de los favoritos de toda una generación que se desarrolló luego de la época oscura de los cómics, en los noventa. Allí se desarrollaron nuevas maneras de llevar a cabo el heroísmo, con personajes grises y violentos que no dudaban en asesinar para lograr su objetivo.\n\n![]({{INLINE_IMAGE:venom-elultimobaile-03-1024x576.jpg}})\n\nAsí fue tomando relevancia en las diferentes adaptaciones de Spider-Man, llegando a ser mundialmente conocido (y memeado) en la tercera parte de las adaptaciones de **Sam Raimi**, interpretado por **Christopher Grace**.\n\nCuando Sony vio que la llegada de un nuevo arácnido al mundo del *MCU (Marvel Cinematic Universe)* revolucionó la taquilla, decidió hacer un acuerdo para poder usar personajes de esa franquicia por separado de lo que hacían en *Disney*. Y así nació esta versión con **Tom Hardy**.\n\nA pesar de no levantar grandes expectativas, la primera película en solitario del simbionte funcionó en taquilla, llevando a una segunda parte donde trajeron también a **Carnage**, interpretado por **Woody Harrelson**.\n\n![]({{INLINE_IMAGE:venom-elultimobaile-02-1024x576.jpg}})\n\nVenom: El último baile es el final de una etapa. Retoma cosas de su antecesora introduciendo a **Knull** (interpretado por Andy Serkis), un villano reciente de los cómics y que se hizo conocido por la saga «El rey de negro». Una entidad antiquísima responsable de la creación de los simbiontes.\n\nEsa es la excusa argumental para que Venom y «su creador» se enfrenten indirectamente, a través de una suerte de perros alienígenas gigantes, incapaces de ser destruídos y mortales en su accionar. Un imposible a la medida de la franquicia.\n\n![]({{INLINE_IMAGE:venom-elultimobaile-01-1024x576.jpg}})\n\nEs que la saga de Venom, y todas las de Sony, tuvieron siempre el problema de «vender» su contenido desde el lugar de «consumo para adultos», cuando claramente (y como ya entendió Disney) el público objetivo son niños.\n\nEn este caso, la estructura responde a ese verosímil: el guión es arbitrario y simple. Las decisiones del protagonista están forzadas para que algo pase que haga avanzar la historia, mientras que las «herramientas» aparecen de la nada de manera random y cero justificada.\n\nPero es divertida. Muy divertida. Siempre está pasando algo, aunque no tenga sentido. Es la sensación de estar en un pelotero y que sucedan sorpresivos acontecimientos mientras no podemos parar de reírnos siendo niños.\n\n![]({{INLINE_IMAGE:venom-elultimobaile-04-1024x576.jpg}})\n\nEntrando en ese código la estructura es clara: se expande la saga al espacio, olvidándose de lo multiversal y dejando claro que lo que sucede en este universo es diferente. Aparecen nuevos simbiontes que hacen poco y nada, y dejan abierta la puerta para un posible regreso del villano. La cosa sana.\n\nTom Hardy logra una mejora en su relación con el simbionte, seguramente tranquilo ante la falta de **Michelle Williams** (que opaca todo lo que la rodea). Los personajes secundarios son olvidables, pero se siente desacertada la utilización del actor **Chiwetel Ejiofor**, que ya apareció en varias del MCU como **Mordo**.\n\nVenom: El último baile es una experiencia pasatista y efectiva. No se le puede pedir profundidad o escala dramática, se apalanca en lo lúdico y las luces de colores, en la lógica de *buddy-comedy* de Hardy con el alien, y en secuencias que se disfrutan en una sala de cine con pochoclos."
+        }
+      ]
+    },
+    {
+      "wp_id": 14014,
+      "title": "My Hero Academia: Ahora Es Tu Turno – El peso de la herencia",
+      "slug": "my-hero-academia-ahora-es-tu-turno-el-peso-de-la-herencia",
+      "originalUrl": "https://elian.neftis.tv/cine/my-hero-academia-ahora-es-tu-turno-el-peso-de-la-herencia/",
+      "publishedAt": "2024-10-11T15:00:00.000Z",
+      "createdAt": "2024-10-11T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "All Might",
+          "slug": "all-might"
+        },
+        {
+          "name": "Bakugo",
+          "slug": "bakugo"
+        },
+        {
+          "name": "Boku No Hero Academia",
+          "slug": "boku-no-hero-academia"
+        },
+        {
+          "name": "Deku",
+          "slug": "deku"
+        },
+        {
+          "name": "My Hero Academia",
+          "slug": "my-hero-academia"
+        },
+        {
+          "name": "My Hero Academia: Ahora Es Tu Turno",
+          "slug": "my-hero-academia-ahora-es-tu-turno"
+        },
+        {
+          "name": "Todoroki",
+          "slug": "todoroki"
+        }
+      ],
+      "description": "Cada vez más, los animes logran tener estreno en salas comerciales con historias que aprovechan el éxito de su serie troncal. Ahora le toca el turno a Boku No Hero Academia, que llega con su cuarta película para cine. Con una estructura similar a otras, se apalanca en sus personajes y motivaciones con un gran despliegue visual.",
+      "cover": {
+        "filename": "MHA-ahora-es-tu-turno-thumb.png",
+        "localPath": "cms/data/uploads/batch-11/MHA-ahora-es-tu-turno-thumb.png",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/MHA-ahora-es-tu-turno-thumb.png",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/MHA-ahora-es-tu-turno-thumb.png",
+        "alt": "",
+        "bytes": 248573
+      },
+      "inlineImages": [
+        {
+          "filename": "MHA-ahora-es-tu-turno-01-1024x576.png",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/MHA-ahora-es-tu-turno-01-1024x576.png",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/MHA-ahora-es-tu-turno-01-1024x576.png",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/MHA-ahora-es-tu-turno-01-1024x576.png",
+          "bytes": 802858
+        },
+        {
+          "filename": "MHA-ahora-es-tu-turno-04-1024x576.png",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/MHA-ahora-es-tu-turno-04-1024x576.png",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/MHA-ahora-es-tu-turno-04-1024x576.png",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/MHA-ahora-es-tu-turno-04-1024x576.png",
+          "bytes": 670499
+        },
+        {
+          "filename": "MHA-ahora-es-tu-turno-02-1024x576.png",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/MHA-ahora-es-tu-turno-02-1024x576.png",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/MHA-ahora-es-tu-turno-02-1024x576.png",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/MHA-ahora-es-tu-turno-02-1024x576.png",
+          "bytes": 693439
+        },
+        {
+          "filename": "MHA-ahora-es-tu-turno-03-1024x576.png",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/MHA-ahora-es-tu-turno-03-1024x576.png",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/MHA-ahora-es-tu-turno-03-1024x576.png",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/MHA-ahora-es-tu-turno-03-1024x576.png",
+          "bytes": 766645
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Los estudiantes toman el control\n\nCada vez más, los animes logran tener estreno en salas comerciales con historias que aprovechan el éxito de su serie troncal. Ahora le toca el turno a ***Boku No Hero Academia***, que llega con su cuarta película para cine. Con una estructura similar a otras, se apalanca en sus personajes y motivaciones con un gran despliegue visual.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Puede que All Might ya no sea el héroe número uno de una sociedad donde la mayoría de la población tiene un Don con superpoderes, pero Deku y sus compañeros de clase del Curso de Héroes en la Escuela Secundaria UA están decididos a seguir adelante con su voluntad e ideales como héroes. Japón está devastado por una batalla campal que se vio en la serie cuando un hombre misterioso aparece de repente. Se presenta como el que reemplazará a All Might, convirtiéndose en el nuevo Símbolo. Proclama «¡Ahora es mi turno!», ¡pero resulta ser Dark Might! ¿Podrán Deku, Bakugo, Todoroki y el resto de la Clase 1-A de la UA proteger el mundo poniendo fin a Dark Might, el nuevo Símbolo y sus deseos? Deben enfrentarse a Dark Might y la oscura organización criminal bajo su control, la Familia Gollini."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Como sucedió a principios del nuevo milenio, la cultura japonesa del manga y el anime está en boca de todos. Y eso permite disfrutar en pantalla grande la celebración a sus personajes e historias. En este caso, de la clase 1A y el que será su mayor héroe: **Deku**.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/MHA-ahora-es-tu-turno-01-1024x576.png)\n\n***My Hero Academia: Ahora Es Tu Turno*** es un OVA (una historia especial, que antes se estrenaba directo a video y que no es adaptado del manga) que se desarrolla entre la temporada cinco y la seis.\n\nPero lo que cuenta se remonta al último entrentamiento entre el héroe más grande de todos (**All Might**) y su némesis absoluta, el **All for One**. Allí el mal pone contra las cuerdas y retira al bastión más importante de la lucha contra los villanos, obligando a buscar nuevos paladines.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/MHA-ahora-es-tu-turno-04-1024x576.png)\n\nDeku, nuestro héroe, es el heredero de All Might y ya logró destrabar todos los poderes que su habilidad podía explotar. Pero en este mundo donde el 90% de la gente tiene dones (*Quirk* en su nombre original), él no está solo: todos sus compañeros del curso 1A han desarrollado mejoras.\n\nLa historia es simple: llega un villano fanático de All Might que quiere controlar el mundo usando la figura del retirado superhéroe. En el medio, una historia de amor con una mujer sumisa que no puede controlar su lado oscuro, y un enamorado que no teme matar o morir por ella.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/MHA-ahora-es-tu-turno-02-1024x576.png)\n\n***My Hero Academia: Ahora Es Tu Turno*** requiere conocer un poco de la historia del manga o el anime, ya que el mundo que habita está afectado por lo que sucede en la serie. No obstante, es un espectáculo de poderes y colores que no da respiro y se puede disfrutar.\n\nLa base está en sus personajes, cada uno de ellos se siguen sintiendo frescos y vivos, más aún en pantalla grande. Se los ve ya tomando el control de la situación y dejando a los mayores para tareas menores.\n\nPor supuesto, el villano es anecdótico. Es una excusa argumental para permitir disfrutar a los más nóveles de su nueva posición de poder. Una herencia, donde todo gran poder conlleva una gran responsabilidad.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/MHA-ahora-es-tu-turno-03-1024x576.png)\n\nCon la séptima temporada terminando este fin de semana, My Hero Academia es un tren que no se detiene, y que capta millones de fanáticos en todo el mundo. Ver a sus personajes explotando al máximo en pantalla gigante es un gusto superior.\n\nCon un nivel de animación altísimo, una estructura similar a *Saint Seiya* (donde cada personaje tiene su momento) y el espíritu intacto de la serie ***My Hero Academia: Ahora Es Tu Turno*** es una experiencia para no perderse."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Los estudiantes toman el control\n\nCada vez más, los animes logran tener estreno en salas comerciales con historias que aprovechan el éxito de su serie troncal. Ahora le toca el turno a ***Boku No Hero Academia***, que llega con su cuarta película para cine. Con una estructura similar a otras, se apalanca en sus personajes y motivaciones con un gran despliegue visual.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Puede que All Might ya no sea el héroe número uno de una sociedad donde la mayoría de la población tiene un Don con superpoderes, pero Deku y sus compañeros de clase del Curso de Héroes en la Escuela Secundaria UA están decididos a seguir adelante con su voluntad e ideales como héroes. Japón está devastado por una batalla campal que se vio en la serie cuando un hombre misterioso aparece de repente. Se presenta como el que reemplazará a All Might, convirtiéndose en el nuevo Símbolo. Proclama «¡Ahora es mi turno!», ¡pero resulta ser Dark Might! ¿Podrán Deku, Bakugo, Todoroki y el resto de la Clase 1-A de la UA proteger el mundo poniendo fin a Dark Might, el nuevo Símbolo y sus deseos? Deben enfrentarse a Dark Might y la oscura organización criminal bajo su control, la Familia Gollini."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Como sucedió a principios del nuevo milenio, la cultura japonesa del manga y el anime está en boca de todos. Y eso permite disfrutar en pantalla grande la celebración a sus personajes e historias. En este caso, de la clase 1A y el que será su mayor héroe: **Deku**.\n\n![]({{INLINE_IMAGE:MHA-ahora-es-tu-turno-01-1024x576.png}})\n\n***My Hero Academia: Ahora Es Tu Turno*** es un OVA (una historia especial, que antes se estrenaba directo a video y que no es adaptado del manga) que se desarrolla entre la temporada cinco y la seis.\n\nPero lo que cuenta se remonta al último entrentamiento entre el héroe más grande de todos (**All Might**) y su némesis absoluta, el **All for One**. Allí el mal pone contra las cuerdas y retira al bastión más importante de la lucha contra los villanos, obligando a buscar nuevos paladines.\n\n![]({{INLINE_IMAGE:MHA-ahora-es-tu-turno-04-1024x576.png}})\n\nDeku, nuestro héroe, es el heredero de All Might y ya logró destrabar todos los poderes que su habilidad podía explotar. Pero en este mundo donde el 90% de la gente tiene dones (*Quirk* en su nombre original), él no está solo: todos sus compañeros del curso 1A han desarrollado mejoras.\n\nLa historia es simple: llega un villano fanático de All Might que quiere controlar el mundo usando la figura del retirado superhéroe. En el medio, una historia de amor con una mujer sumisa que no puede controlar su lado oscuro, y un enamorado que no teme matar o morir por ella.\n\n![]({{INLINE_IMAGE:MHA-ahora-es-tu-turno-02-1024x576.png}})\n\n***My Hero Academia: Ahora Es Tu Turno*** requiere conocer un poco de la historia del manga o el anime, ya que el mundo que habita está afectado por lo que sucede en la serie. No obstante, es un espectáculo de poderes y colores que no da respiro y se puede disfrutar.\n\nLa base está en sus personajes, cada uno de ellos se siguen sintiendo frescos y vivos, más aún en pantalla grande. Se los ve ya tomando el control de la situación y dejando a los mayores para tareas menores.\n\nPor supuesto, el villano es anecdótico. Es una excusa argumental para permitir disfrutar a los más nóveles de su nueva posición de poder. Una herencia, donde todo gran poder conlleva una gran responsabilidad.\n\n![]({{INLINE_IMAGE:MHA-ahora-es-tu-turno-03-1024x576.png}})\n\nCon la séptima temporada terminando este fin de semana, My Hero Academia es un tren que no se detiene, y que capta millones de fanáticos en todo el mundo. Ver a sus personajes explotando al máximo en pantalla gigante es un gusto superior.\n\nCon un nivel de animación altísimo, una estructura similar a *Saint Seiya* (donde cada personaje tiene su momento) y el espíritu intacto de la serie ***My Hero Academia: Ahora Es Tu Turno*** es una experiencia para no perderse."
+        }
+      ]
+    },
+    {
+      "wp_id": 14006,
+      "title": "Guasón 2: Folie à Deux – La anti secuela",
+      "slug": "guason-2-folie-a-deux-la-anti-secuela",
+      "originalUrl": "https://elian.neftis.tv/cine/guason-2-folie-a-deux-la-anti-secuela/",
+      "publishedAt": "2024-10-04T18:47:39.000Z",
+      "createdAt": "2024-10-04T18:47:39.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Arthur Fleck",
+          "slug": "arthur-fleck"
+        },
+        {
+          "name": "batman",
+          "slug": "batman"
+        },
+        {
+          "name": "Guasón 2: Folie à Deux",
+          "slug": "guason-2-folie-a-deux"
+        },
+        {
+          "name": "Harley Quinzel",
+          "slug": "harley-quinzel"
+        },
+        {
+          "name": "Joaquin Phoenix",
+          "slug": "joaquin-phoenix"
+        },
+        {
+          "name": "joker",
+          "slug": "joker"
+        },
+        {
+          "name": "Lady Gaga",
+          "slug": "lady-gaga"
+        },
+        {
+          "name": "Todd Phillips",
+          "slug": "todd-phillips"
+        }
+      ],
+      "description": "«Vivimos en una sociedad» dictaba el meme que lo cambió todo en 2019. Joaquin Phoenix se revelaba al mundo con una versión del villano más conocido del mundo con una tónica más cercana a Taxi Driver que al Batman de Gotham City. El éxito apareció, y con él una secuela: Guasón 2: Folie à Deux. ¿Qué podemos esperar?",
+      "cover": {
+        "filename": "joker2-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-11/joker2-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/joker2-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/joker2-thumbnail.jpg",
+        "alt": "",
+        "bytes": 89335
+      },
+      "inlineImages": [
+        {
+          "filename": "joker2-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/joker2-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/joker2-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/joker2-01-1024x576.jpg",
+          "bytes": 114471
+        },
+        {
+          "filename": "joker2-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/joker2-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/joker2-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/joker2-04-1024x576.jpg",
+          "bytes": 29582
+        },
+        {
+          "filename": "joker2-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/joker2-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/joker2-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/joker2-03-1024x576.jpg",
+          "bytes": 74462
+        },
+        {
+          "filename": "joker2-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/joker2-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/joker2-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/joker2-02-1024x576.jpg",
+          "bytes": 39874
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Todd Phillips ¿lo hizo de nuevo?\n\n«Vivimos en una sociedad» dictaba el meme que lo cambió todo en 2019. **Joaquin Phoenix** se revelaba al mundo con una versión del villano más conocido del mundo con una tónica más cercana a *Taxi Driver* que al **Batman** de *Gotham City*. El éxito apareció, y con él una secuela: ***Guasón 2: Folie à Deux***. ¿Qué podemos esperar?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Guasón 2: Folie À Deux encuentra a Arthur Fleck institucionalizado en Arkham esperando juicio por sus crímenes como Guasón. Mientras lucha con su doble identidad, Arthur no sólo tropieza con el verdadero amor, sino que también encuentra la música que siempre ha estado dentro de él."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay mil millones de razones (y dólares) para la existencia de esta secuela. La primera parte fue un éxito que nadie vio venir; mientras se extinguía el *Snyderverse* con el Joker de **Jared Leto** y aparecía **Robert Pattinson** como un nuevo **Batman** (con su correspondiente contraparte interpretada por **Barry Kehogan**), apareció Joaquin Phoenix bailando en una escalera. Y todo cambió.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/joker2-01-1024x576.jpg)\n\n**Todd Phillips** venía del mundo de la comedia, había convertido a una película sobre tres tristes protagonistas en una franquicia millonaria con *The Hangover.* Cuando su nombre apareció, nadie entendía por donde iría el tono.\n\nY fue a contramarcha. Se dedicó a contar un drama sobre una persona con trastornos psicológicos que es abandonado por el Estado, y enloquece al punto de asesinar a varias personas. Por esto, la sociedad lo recompensa con fama y reconocimiento.\n\nLa secuela, entonces, era mandatoria. ¿Cuál era el siguiente paso natural? Un musical. Porque Todd sabe qué quiere contar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/joker2-04-1024x576.jpg)\n\n***Guasón 2: Folie à Deux*** no sigue los lineamientos clásicos NI del cine de superhéroes (más batallas, más cameos, más vfxs) NI del cine en general (más grande, más presupuesto, más *bacon&cheddar*). Se mantiene en el escozor sufriente de una persona con problemas psiquiátricos.\n\nEs una secuela directa. Lo vemos cargando las consecuencias de su último encuentro con **Murray Franklin** (**Robert de Niro**) y la vida como un reo en una cárcel (un proto Arkham) bastante oscura. Con drogas que le apagan el cerebro, transita como un zombie por una vida que ya no quiere atravesar.\n\nMientras la primera parte apuntaba a *Taxi Driver*, ésta parece arrancar más parecido a *One Flew Over the Cuckoo’s Nest* (Atrapado sin salida, 1975) donde el protagonista era el otrora Joker, **Jack Nicholson**.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/joker2-03-1024x576.jpg)\n\n¿Y qué tiene que ver el musical?\n\n¿Vieron cuando estamos por la calle y nos colocamos los auriculares con música a un alto volúmen y dejamos de percibir lo que sucede alrededor? Puede estar habiendo un incendio, un robo, una corrida… nosotros seguimos en nuestro propio mundo colorido a través del ritmo y las melodías.\n\nEse es el escape de **Arthur Fleck**. Más que números musicales *alla La La Land* vamos a ver a un personaje torturado queriendo escapar de su realidad a través del sonido. Y lo acompaña el agregado de esta secuela, la mismísima **Lady Gaga**.\n\nElla interpreta una version de **Harley Quinzel** que busca disminuir a Arthur Fleck para que florezca el Joker.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/joker2-02-1024x576.jpg)\n\nEntonces ¿es una historia de amor?. Algo así.\n\nEs otra muestra de la patética forma de existir de Arthur. Un personaje que se encontró con la fama de manera sorpresiva y poco justificada, un discapacitado emocional que se esconde detrás del maquillaje para no enfrentarse a su propio reflejo.\n\nY hacia el final eso se hace más evidente. Ahora, ¿es comiquera? No. Tiene algunos «cameos», pero no buscan sorprender desde ese lugar. Y su guión es algo arbitrario, amparándose en primeras veces (un primer juicio televisado, una primera aparición de un personaje mediático, un primer caso de este tipo).\n\nNo es la típica secuela. Es una suerte de experiencia triste y patética que profundiza sobre el personaje de Fleck y como la sociedad (y nosotros) lo convirtió en algo que nunca fue. Una jugada peligrosa de su director, que ya se retiró del mundo comiquero en el cine de la manera más extraña: siendo el primer anarquista del subgénero."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Todd Phillips ¿lo hizo de nuevo?\n\n«Vivimos en una sociedad» dictaba el meme que lo cambió todo en 2019. **Joaquin Phoenix** se revelaba al mundo con una versión del villano más conocido del mundo con una tónica más cercana a *Taxi Driver* que al **Batman** de *Gotham City*. El éxito apareció, y con él una secuela: ***Guasón 2: Folie à Deux***. ¿Qué podemos esperar?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Guasón 2: Folie À Deux encuentra a Arthur Fleck institucionalizado en Arkham esperando juicio por sus crímenes como Guasón. Mientras lucha con su doble identidad, Arthur no sólo tropieza con el verdadero amor, sino que también encuentra la música que siempre ha estado dentro de él."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay mil millones de razones (y dólares) para la existencia de esta secuela. La primera parte fue un éxito que nadie vio venir; mientras se extinguía el *Snyderverse* con el Joker de **Jared Leto** y aparecía **Robert Pattinson** como un nuevo **Batman** (con su correspondiente contraparte interpretada por **Barry Kehogan**), apareció Joaquin Phoenix bailando en una escalera. Y todo cambió.\n\n![]({{INLINE_IMAGE:joker2-01-1024x576.jpg}})\n\n**Todd Phillips** venía del mundo de la comedia, había convertido a una película sobre tres tristes protagonistas en una franquicia millonaria con *The Hangover.* Cuando su nombre apareció, nadie entendía por donde iría el tono.\n\nY fue a contramarcha. Se dedicó a contar un drama sobre una persona con trastornos psicológicos que es abandonado por el Estado, y enloquece al punto de asesinar a varias personas. Por esto, la sociedad lo recompensa con fama y reconocimiento.\n\nLa secuela, entonces, era mandatoria. ¿Cuál era el siguiente paso natural? Un musical. Porque Todd sabe qué quiere contar.\n\n![]({{INLINE_IMAGE:joker2-04-1024x576.jpg}})\n\n***Guasón 2: Folie à Deux*** no sigue los lineamientos clásicos NI del cine de superhéroes (más batallas, más cameos, más vfxs) NI del cine en general (más grande, más presupuesto, más *bacon&cheddar*). Se mantiene en el escozor sufriente de una persona con problemas psiquiátricos.\n\nEs una secuela directa. Lo vemos cargando las consecuencias de su último encuentro con **Murray Franklin** (**Robert de Niro**) y la vida como un reo en una cárcel (un proto Arkham) bastante oscura. Con drogas que le apagan el cerebro, transita como un zombie por una vida que ya no quiere atravesar.\n\nMientras la primera parte apuntaba a *Taxi Driver*, ésta parece arrancar más parecido a *One Flew Over the Cuckoo’s Nest* (Atrapado sin salida, 1975) donde el protagonista era el otrora Joker, **Jack Nicholson**.\n\n![]({{INLINE_IMAGE:joker2-03-1024x576.jpg}})\n\n¿Y qué tiene que ver el musical?\n\n¿Vieron cuando estamos por la calle y nos colocamos los auriculares con música a un alto volúmen y dejamos de percibir lo que sucede alrededor? Puede estar habiendo un incendio, un robo, una corrida… nosotros seguimos en nuestro propio mundo colorido a través del ritmo y las melodías.\n\nEse es el escape de **Arthur Fleck**. Más que números musicales *alla La La Land* vamos a ver a un personaje torturado queriendo escapar de su realidad a través del sonido. Y lo acompaña el agregado de esta secuela, la mismísima **Lady Gaga**.\n\nElla interpreta una version de **Harley Quinzel** que busca disminuir a Arthur Fleck para que florezca el Joker.\n\n![]({{INLINE_IMAGE:joker2-02-1024x576.jpg}})\n\nEntonces ¿es una historia de amor?. Algo así.\n\nEs otra muestra de la patética forma de existir de Arthur. Un personaje que se encontró con la fama de manera sorpresiva y poco justificada, un discapacitado emocional que se esconde detrás del maquillaje para no enfrentarse a su propio reflejo.\n\nY hacia el final eso se hace más evidente. Ahora, ¿es comiquera? No. Tiene algunos «cameos», pero no buscan sorprender desde ese lugar. Y su guión es algo arbitrario, amparándose en primeras veces (un primer juicio televisado, una primera aparición de un personaje mediático, un primer caso de este tipo).\n\nNo es la típica secuela. Es una suerte de experiencia triste y patética que profundiza sobre el personaje de Fleck y como la sociedad (y nosotros) lo convirtió en algo que nunca fue. Una jugada peligrosa de su director, que ya se retiró del mundo comiquero en el cine de la manera más extraña: siendo el primer anarquista del subgénero."
+        }
+      ]
+    },
+    {
+      "wp_id": 13993,
+      "title": "Beetlejuice, Beetlejuice: el retorno lúdico",
+      "slug": "beetlejuice-beetlejuice-el-retorno-ludico",
+      "originalUrl": "https://elian.neftis.tv/cine/beetlejuice-beetlejuice-el-retorno-ludico/",
+      "publishedAt": "2024-09-08T16:00:00.000Z",
+      "createdAt": "2024-09-08T16:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Beetlejuice",
+          "slug": "beetlejuice"
+        },
+        {
+          "name": "Beetlejuice Beetlejuice",
+          "slug": "beetlejuice-beetlejuice"
+        },
+        {
+          "name": "Catherine O'Hara",
+          "slug": "catherine-ohara"
+        },
+        {
+          "name": "Jenna Ortega",
+          "slug": "jenna-ortega"
+        },
+        {
+          "name": "Justin Theroux",
+          "slug": "justin-theroux"
+        },
+        {
+          "name": "michael keaton",
+          "slug": "michael-keaton"
+        },
+        {
+          "name": "Monica Bellucci",
+          "slug": "monica-bellucci"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "tim burton",
+          "slug": "tim-burton"
+        },
+        {
+          "name": "Willem Dafoe",
+          "slug": "willem-dafoe"
+        },
+        {
+          "name": "Winona Ryder",
+          "slug": "winona-ryder"
+        }
+      ],
+      "description": "En una época plagada de secuelas, recuelas, remakes y franquicias, Tim Burton vuelve con su clásico de 1988 para demostrarnos que siempre se puede seguir jugando a pesar de la edad. Un clásico renovado, que no defrauda: Beetlejuice, Beetlejuice.",
+      "cover": {
+        "filename": "beetlejuice-beetlejuice-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-11/beetlejuice-beetlejuice-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/beetlejuice-beetlejuice-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/beetlejuice-beetlejuice-thumb.jpg",
+        "alt": "",
+        "bytes": 100958
+      },
+      "inlineImages": [
+        {
+          "filename": "beetlejuice-beetlejuice-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/beetlejuice-beetlejuice-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/beetlejuice-beetlejuice-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/beetlejuice-beetlejuice-02-1024x576.jpg",
+          "bytes": 73624
+        },
+        {
+          "filename": "beetlejuice-beetlejuice-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/beetlejuice-beetlejuice-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/beetlejuice-beetlejuice-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/beetlejuice-beetlejuice-03-1024x576.jpg",
+          "bytes": 69950
+        },
+        {
+          "filename": "beetlejuice-beetlejuice-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/beetlejuice-beetlejuice-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/beetlejuice-beetlejuice-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/beetlejuice-beetlejuice-04-1024x576.jpg",
+          "bytes": 69739
+        },
+        {
+          "filename": "beetlejuice-beetlejuice-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/beetlejuice-beetlejuice-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/beetlejuice-beetlejuice-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/beetlejuice-beetlejuice-01-1024x576.jpg",
+          "bytes": 93093
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La vuelta de Tim Burton\n\nEn una época plagada de secuelas, recuelas, remakes y franquicias, **Tim Burton** vuelve con su clásico de 1988 para demostrarnos que siempre se puede seguir jugando a pesar de la edad. Un clásico renovado, que no defrauda: ***Beetlejuice, Beetlejuice***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después de una tragedia familiar inesperada, tres generaciones de la familia Deetz regresan a su hogar en Winter River. Aún atormentada por Beetlejuice, la vida de Lydia da un vuelco cuando su rebelde hija adolescente, Astrid, descubre el misterioso modelo de la ciudad en el ático y el portal al Más Allá se abre accidentalmente. Con problemas en ambos reinos, es solo cuestión de tiempo hasta que alguien diga el nombre de Beetlejuice tres veces y el travieso demonio regrese para desatar su propio tipo de caos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay un mal endémico del cine de entretenimiento occidental hoy: la falta de originalidad. Bajo ese prisma, el regreso más de 30 años después de **Beetlejuice** a la pantalla grande podría ser motivo de indignación. Pero su director Tim Burton demuestra que no le importa.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/beetlejuice-beetlejuice-02-1024x576.jpg)\n\nExiste un miedo primitivo cuando un director de renombre vuelve a historias que realizó cuando más joven. Las ideas cambian (sino miren lo que sucede hoy con la creadora de *Harry Potter*) y nos cuesta separar a la obra del artista.\n\nPero ni bien inicia Beetlejuice, Beetlejuice nuestra mente comprende que sólo debemos dejarnos llevar por el juego. ¿La recompensa? Una sonrisa constante en el rostro, con mucho de nostalgia y algo de sorpresa.\n\nLa secuela del clásico de 1988 apuesta fuerte, y además de sumar a muchos del elenco original, suma nuevas figuras para las nuevas generaciones (y no tanto).\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/beetlejuice-beetlejuice-03-1024x576.jpg)\n\nLo más sorprendente es que siempre está ocurriendo algo. El guión (por demás arbitrario) no permite dejarnos pensar, abre varias líneas de acción con un protagonismo multifocal que cierra hacia el final.\n\n¿Significa que funciona? No tanto. Pero es lo suficientemente imaginativo y fresco para que no nos detengamos a buscarle el error.\n\nA eso se le suma una serie de conceptos filosóficos del otro mundo aplicados a la historia con una efectividad sorprendente (te estoy mirando a vos, *Soul Train*).\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/beetlejuice-beetlejuice-04-1024x576.jpg)\n\nY el artificio de no sobre-analizar también surge del trabajo interpretativo. Lo de **Michael Keaton** sigue siendo de excelencia como el bio-exorcista; cuando aparece, todo brilla.\n\nLo de **Winona Ryder** (que imita en un momento sus caras en los Oscar) y **Catherine O’Hara** es descomunal. Verlas es como encontrarse con alguien a quien no le pasó el tiempo, y sin embargo evolucionó.\n\nLa suma de **Monica Bellucci** (la mujer definitiva), **Willem Dafoe** y **Jenna Ortega** amplifican el mundo original a nuevos espacios. Logran sumar gracia, miedo y ternura.\n\nA nivel realizativo se juega con diversas técnicas que maridan bien con el espíritu original, y que sorprenden en relación a la chatura actual. El tufillo a efecto práctico nos devuelve con una cachetada de nostalgia a esos finales de los ochenta.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/beetlejuice-beetlejuice-01-1024x576.jpg)\n\nAl final todo se reduce al amor y la familia. Porque además de chistes sexistas, almas succionadas, moco verde y otros fetiches, Beetlejuice siempre se apalancó en esos dos pilares.\n\nLa nueva generación, los pecados de los padres y la resolución del amor despechado es la línea madre que guía y permite llegar a un final con algo de lógica. En el medio varios chistes corporativos que funcionan muy bien y no son tan obvios como para mirar a la cámara.\n\nTim Burton decide desmpolvar sus petates y seguir jugando con ellos. Dejó de lado la pretensión de «seriedad» o convenciones de la actualidad para dar rienda suelta a su imaginación.\n\nY nosotros, inmersos en ese juego no podemos más que estar agradecidos. Y nos quedamos con muchas ganas de darle un gran abrazo a Bob."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La vuelta de Tim Burton\n\nEn una época plagada de secuelas, recuelas, remakes y franquicias, **Tim Burton** vuelve con su clásico de 1988 para demostrarnos que siempre se puede seguir jugando a pesar de la edad. Un clásico renovado, que no defrauda: ***Beetlejuice, Beetlejuice***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después de una tragedia familiar inesperada, tres generaciones de la familia Deetz regresan a su hogar en Winter River. Aún atormentada por Beetlejuice, la vida de Lydia da un vuelco cuando su rebelde hija adolescente, Astrid, descubre el misterioso modelo de la ciudad en el ático y el portal al Más Allá se abre accidentalmente. Con problemas en ambos reinos, es solo cuestión de tiempo hasta que alguien diga el nombre de Beetlejuice tres veces y el travieso demonio regrese para desatar su propio tipo de caos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay un mal endémico del cine de entretenimiento occidental hoy: la falta de originalidad. Bajo ese prisma, el regreso más de 30 años después de **Beetlejuice** a la pantalla grande podría ser motivo de indignación. Pero su director Tim Burton demuestra que no le importa.\n\n![]({{INLINE_IMAGE:beetlejuice-beetlejuice-02-1024x576.jpg}})\n\nExiste un miedo primitivo cuando un director de renombre vuelve a historias que realizó cuando más joven. Las ideas cambian (sino miren lo que sucede hoy con la creadora de *Harry Potter*) y nos cuesta separar a la obra del artista.\n\nPero ni bien inicia Beetlejuice, Beetlejuice nuestra mente comprende que sólo debemos dejarnos llevar por el juego. ¿La recompensa? Una sonrisa constante en el rostro, con mucho de nostalgia y algo de sorpresa.\n\nLa secuela del clásico de 1988 apuesta fuerte, y además de sumar a muchos del elenco original, suma nuevas figuras para las nuevas generaciones (y no tanto).\n\n![]({{INLINE_IMAGE:beetlejuice-beetlejuice-03-1024x576.jpg}})\n\nLo más sorprendente es que siempre está ocurriendo algo. El guión (por demás arbitrario) no permite dejarnos pensar, abre varias líneas de acción con un protagonismo multifocal que cierra hacia el final.\n\n¿Significa que funciona? No tanto. Pero es lo suficientemente imaginativo y fresco para que no nos detengamos a buscarle el error.\n\nA eso se le suma una serie de conceptos filosóficos del otro mundo aplicados a la historia con una efectividad sorprendente (te estoy mirando a vos, *Soul Train*).\n\n![]({{INLINE_IMAGE:beetlejuice-beetlejuice-04-1024x576.jpg}})\n\nY el artificio de no sobre-analizar también surge del trabajo interpretativo. Lo de **Michael Keaton** sigue siendo de excelencia como el bio-exorcista; cuando aparece, todo brilla.\n\nLo de **Winona Ryder** (que imita en un momento sus caras en los Oscar) y **Catherine O’Hara** es descomunal. Verlas es como encontrarse con alguien a quien no le pasó el tiempo, y sin embargo evolucionó.\n\nLa suma de **Monica Bellucci** (la mujer definitiva), **Willem Dafoe** y **Jenna Ortega** amplifican el mundo original a nuevos espacios. Logran sumar gracia, miedo y ternura.\n\nA nivel realizativo se juega con diversas técnicas que maridan bien con el espíritu original, y que sorprenden en relación a la chatura actual. El tufillo a efecto práctico nos devuelve con una cachetada de nostalgia a esos finales de los ochenta.\n\n![]({{INLINE_IMAGE:beetlejuice-beetlejuice-01-1024x576.jpg}})\n\nAl final todo se reduce al amor y la familia. Porque además de chistes sexistas, almas succionadas, moco verde y otros fetiches, Beetlejuice siempre se apalancó en esos dos pilares.\n\nLa nueva generación, los pecados de los padres y la resolución del amor despechado es la línea madre que guía y permite llegar a un final con algo de lógica. En el medio varios chistes corporativos que funcionan muy bien y no son tan obvios como para mirar a la cámara.\n\nTim Burton decide desmpolvar sus petates y seguir jugando con ellos. Dejó de lado la pretensión de «seriedad» o convenciones de la actualidad para dar rienda suelta a su imaginación.\n\nY nosotros, inmersos en ese juego no podemos más que estar agradecidos. Y nos quedamos con muchas ganas de darle un gran abrazo a Bob."
+        }
+      ]
+    },
+    {
+      "wp_id": 13989,
+      "title": "Kill:  Bienvenidos al tren",
+      "slug": "kill-bienvenidos-al-tren",
+      "originalUrl": "https://elian.neftis.tv/cine/kill-bienvenidos-al-tren/",
+      "publishedAt": "2024-09-06T16:00:00.000Z",
+      "createdAt": "2024-09-06T16:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Kill",
+          "slug": "kill"
+        },
+        {
+          "name": "Lakshya",
+          "slug": "lakshya"
+        },
+        {
+          "name": "Nikhi Bhat",
+          "slug": "nikhi-bhat"
+        },
+        {
+          "name": "Raghav Juyal",
+          "slug": "raghav-juyal"
+        },
+        {
+          "name": "Tanya Maniktala",
+          "slug": "tanya-maniktala"
+        }
+      ],
+      "description": "Luego de su paso por el festival de Toronto, donde llamó la atención de manera positiva, se estrena otra gema directo de oriente. Un espacio reducido, asesinos sin códigos, dos héroes imposibles y una historia de amor trágica. Kill tiene todo para ser un éxito.",
+      "cover": {
+        "filename": "kill-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-11/kill-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/kill-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/kill-thumb.jpg",
+        "alt": "",
+        "bytes": 102599
+      },
+      "inlineImages": [
+        {
+          "filename": "kill-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/kill-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/kill-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/kill-04-1024x576.jpg",
+          "bytes": 88857
+        },
+        {
+          "filename": "kill-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/kill-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/kill-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/kill-03-1024x576.jpg",
+          "bytes": 47891
+        },
+        {
+          "filename": "kill-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/kill-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/kill-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/kill-01-1024x576.jpg",
+          "bytes": 103527
+        },
+        {
+          "filename": "kill-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/kill-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/kill-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/kill-02-1024x576.jpg",
+          "bytes": 54349
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Violencia, directo de India\n\nLuego de su paso por el festival de Toronto, donde llamó la atención de manera positiva, se estrena otra gema directo de oriente. Un espacio reducido, asesinos sin códigos, dos héroes imposibles y una historia de amor trágica. ***Kill*** tiene todo para ser un éxito.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cuando el comando de las fuerzas especiales Amrit (Lakshya) descubre que su verdadero amor, Tulika (Tanya Maniktala), está comprometida en contra de su voluntad, aborda un tren con destino a Nueva Delhi en una audaz misión para detener el matrimonio arreglado. Pero una banda de ladrones fuertemente armados, liderados por el despiadado Fani (Raghav Juyal) comienza a aterrorizar a los pasajeros inocentes del tren. Amrit los enfrenta en una matanza temeraria para salvar a quienes lo rodean, convirtiendo lo que debería haber sido un viaje típico en una venganza sangrienta."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Las narrativas occidentales de *Hollywood* están un poco gastadas, y por eso el cine oriental (de *Japón*, *Corea* o *India*) está ganando tantos adeptos en estas tierras. Y se estrena en cines comerciales, algo fuera de lo común, una película de acción con altas dosis de violencia y hemoglobina.\n\nY todo en unos vagones de un tren en movimiento.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/kill-04-1024x576.jpg)\n\nEstamos ante una gran cinta de acción, con momentos de mucha tensión y secuencias en espacios reducidos que hacen que **Daredevil** y la escalera sea un prototipo de prueba.\n\nLos villanos son muy malvados y los héroes magnánimos. En el medio, una historia de amor telenovelesca, como sólo India puede ofrecer.\n\nSolo faltan escenas musicales, pero se puede paliar con los minuciosos enfrentamientos que parecen rítmicamente bailables.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/kill-03-1024x576.jpg)\n\nAcostumbrados al cine actual de acción, creemos que el héroe puede atravesar peleas contra decenas sin recibir ningún tipo de daño. En Kill, el actor **Laksh Lalwani** (más conocido como **Lakshya**) va a sufrir y deteriorarse a cada paso. Un humano ordinario en circunstancias extraordinarias.\n\nCon una escalada narrativa similar a los videojuegos, nuestros héroes deberán atravesar vagones con diferentes desafíos. Y como en la guerra, cada batalla dejará un reguero de muertes y sacrificios.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/kill-01-1024x576.jpg)\n\nEl villano Fani (**Raghav Juyal**) es una muestra de esos seres que amamos odiar. Las escenas en las que deja salir su lado más cínico y tóxico, suma octógonos negros de indignación en altos niveles.\n\nKill no es una película pasatista. El nivel de bronca y violencia que genera ante lo que sucede es abrumadora. Se recomienda tomar algún diclofenac para bajar el nivel de contractura que queda en el cuello ante cada situación.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/kill-02-1024x576.jpg)\n\nLas escenas de acción son una delicia visual, todo parece sucio y desprolijo pero esconde una musicalidad y limpieza en la lectura visual que sorprende. Por otro lado, nos hace importar lo que suceda con los personajes; algo olvidado por este cine de este lado del mapamundi.\n\nKill es distinto a lo que se ve en salas hoy, es una experiencia agotadora y desgastante.\n\nComo una montaña rusa, nos da ganas de seguir subiéndonos a ella para pasarla mal (muy bien), mientras celebramos cada vez que el héroe consigue su objetivo. La historia del mundo."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Violencia, directo de India\n\nLuego de su paso por el festival de Toronto, donde llamó la atención de manera positiva, se estrena otra gema directo de oriente. Un espacio reducido, asesinos sin códigos, dos héroes imposibles y una historia de amor trágica. ***Kill*** tiene todo para ser un éxito.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cuando el comando de las fuerzas especiales Amrit (Lakshya) descubre que su verdadero amor, Tulika (Tanya Maniktala), está comprometida en contra de su voluntad, aborda un tren con destino a Nueva Delhi en una audaz misión para detener el matrimonio arreglado. Pero una banda de ladrones fuertemente armados, liderados por el despiadado Fani (Raghav Juyal) comienza a aterrorizar a los pasajeros inocentes del tren. Amrit los enfrenta en una matanza temeraria para salvar a quienes lo rodean, convirtiendo lo que debería haber sido un viaje típico en una venganza sangrienta."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Las narrativas occidentales de *Hollywood* están un poco gastadas, y por eso el cine oriental (de *Japón*, *Corea* o *India*) está ganando tantos adeptos en estas tierras. Y se estrena en cines comerciales, algo fuera de lo común, una película de acción con altas dosis de violencia y hemoglobina.\n\nY todo en unos vagones de un tren en movimiento.\n\n![]({{INLINE_IMAGE:kill-04-1024x576.jpg}})\n\nEstamos ante una gran cinta de acción, con momentos de mucha tensión y secuencias en espacios reducidos que hacen que **Daredevil** y la escalera sea un prototipo de prueba.\n\nLos villanos son muy malvados y los héroes magnánimos. En el medio, una historia de amor telenovelesca, como sólo India puede ofrecer.\n\nSolo faltan escenas musicales, pero se puede paliar con los minuciosos enfrentamientos que parecen rítmicamente bailables.\n\n![]({{INLINE_IMAGE:kill-03-1024x576.jpg}})\n\nAcostumbrados al cine actual de acción, creemos que el héroe puede atravesar peleas contra decenas sin recibir ningún tipo de daño. En Kill, el actor **Laksh Lalwani** (más conocido como **Lakshya**) va a sufrir y deteriorarse a cada paso. Un humano ordinario en circunstancias extraordinarias.\n\nCon una escalada narrativa similar a los videojuegos, nuestros héroes deberán atravesar vagones con diferentes desafíos. Y como en la guerra, cada batalla dejará un reguero de muertes y sacrificios.\n\n![]({{INLINE_IMAGE:kill-01-1024x576.jpg}})\n\nEl villano Fani (**Raghav Juyal**) es una muestra de esos seres que amamos odiar. Las escenas en las que deja salir su lado más cínico y tóxico, suma octógonos negros de indignación en altos niveles.\n\nKill no es una película pasatista. El nivel de bronca y violencia que genera ante lo que sucede es abrumadora. Se recomienda tomar algún diclofenac para bajar el nivel de contractura que queda en el cuello ante cada situación.\n\n![]({{INLINE_IMAGE:kill-02-1024x576.jpg}})\n\nLas escenas de acción son una delicia visual, todo parece sucio y desprolijo pero esconde una musicalidad y limpieza en la lectura visual que sorprende. Por otro lado, nos hace importar lo que suceda con los personajes; algo olvidado por este cine de este lado del mapamundi.\n\nKill es distinto a lo que se ve en salas hoy, es una experiencia agotadora y desgastante.\n\nComo una montaña rusa, nos da ganas de seguir subiéndonos a ella para pasarla mal (muy bien), mientras celebramos cada vez que el héroe consigue su objetivo. La historia del mundo."
+        }
+      ]
+    },
+    {
+      "wp_id": 13969,
+      "title": "Longlegs: Coleccionista De Almas – El diablo juega a las muñecas",
+      "slug": "longlegs-coleccionista-de-almas-el-diablo-juega-a-las-munecas",
+      "originalUrl": "https://elian.neftis.tv/cine/longlegs-coleccionista-de-almas-el-diablo-juega-a-las-munecas/",
+      "publishedAt": "2024-08-29T21:00:00.000Z",
+      "createdAt": "2024-08-29T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Longlegs",
+          "slug": "longlegs"
+        },
+        {
+          "name": "Longlegs: Coleccionista De Almas",
+          "slug": "longlegs-coleccionista-de-almas"
+        },
+        {
+          "name": "Maika Monroe",
+          "slug": "maika-monroe"
+        },
+        {
+          "name": "Nicolas Cage",
+          "slug": "nicolas-cage"
+        },
+        {
+          "name": "Osgood Perkins",
+          "slug": "osgood-perkins"
+        },
+        {
+          "name": "Oz Perkins",
+          "slug": "oz-perkins"
+        }
+      ],
+      "description": "Llega a los cines la película de ¿terror? que muchos esperaban. Un asesino serial que ataca a sus víctimas sin estar presente, una investigadora con poderes psíquicos y mucho trabajo visual. Nicolas Cage vuelve a enloquecer en Longlegs: Coleccionista De Almas.",
+      "cover": {
+        "filename": "longlegs-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-11/longlegs-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/longlegs-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/longlegs-thumb.jpg",
+        "alt": "",
+        "bytes": 123667
+      },
+      "inlineImages": [
+        {
+          "filename": "longlegs-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/longlegs-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/longlegs-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/longlegs-01-1024x576.jpg",
+          "bytes": 62111
+        },
+        {
+          "filename": "longlegs-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/longlegs-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/longlegs-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/longlegs-03-1024x576.jpg",
+          "bytes": 88082
+        },
+        {
+          "filename": "longlegs-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/longlegs-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/longlegs-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/longlegs-04-1024x576.jpg",
+          "bytes": 84663
+        },
+        {
+          "filename": "longlegs-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/longlegs-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/longlegs-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/longlegs-02-1024x576.jpg",
+          "bytes": 57382
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La psíquica y el loco\n\nLlega a los cines la película de ¿terror? que muchos esperaban. Un asesino serial que ataca a sus víctimas sin estar presente, una investigadora con poderes psíquicos y mucho trabajo visual. **Nicolas Cage** vuelve a enloquecer en ***Longlegs: Coleccionista De Almas***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Lee Harker, una novata agente del FBI, ha sido asignada a un enigmático caso sin resolver de un oscuro asesino en serie. A medida que la investigación avanza, las pistas se vuelven confusas y las evidencias se ocultan en las sombras, esto hasta que Harker se dé cuenta de que un vínculo personal le une con el asesino y que debe actuar rápidamente para evitar otro siniestro asesinato."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "La expectativa es un mal acompañamiento para los consumos culturales. Como todo arte, el cine es subjetivo y afecta diferente a cada espectador dependiendo su estado anímico o momento histórico. En ese sentido, el *hype* es mala palabra.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/longlegs-01-1024x576.jpg)\n\n***Longlegs: Coleccionista De Almas*** cosechó buenos comentarios incluso antes que alguien viese algo finalizado. Una tendencia común hoy día: intentar encontrar la gema antes que el resto del mundo.\n\nLa visión de su director **Osgood «Oz» Perkins** (un actor que evolucionó y realizó cosas como *Gretel & Hansel* -2020-) era motivo para comenzar a ilusionarse, además de la promesa de otra buena interpretación exagerada y border de **Nicolas Cage**.\n\nPero las expectativas terminaron siendo motivo de decepción.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/longlegs-03-1024x576.jpg)\n\nDesde el aspecto gráfico hay poco que criticar: el ambiente opresivo y la fotografía algo grisacea y apagada permite crear un estado de ánimo particular. Logra armar su propio universo.\n\nDesbalancea muchas veces los planos, o juega con el concepto de Longlegs (piernas largas) para no llegar a mostrar nunca al personaje de Cage en toda su dimensión. El tiempo interno de cada situación también acompaña cierta búsqueda coherente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/longlegs-04-1024x576.jpg)\n\nEl problema es todo lo demás.\n\n**Maika Monroe** (como la agente **Lee Harker**) es una persona con capacidades psíquicas y algo sociópata. La imposibilidad de empatía que genera, sumado a la pereza argumental de resolver las situaciones con sus poderes hace que nunca lleguemos a conectar con ella.\n\nPor otra parte, todo es arbitrario: el momento histórico (entendemos que son los noventas por un insistente cuadro de **Bill Clinton**), la aparición del villano interpretado por Nic Cage, la resolución del conflicto, la explicación del antagonista, y otro gran etcétera.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/longlegs-02-1024x576.jpg)\n\nIncluso busca «sorprender» con algunas vueltas de tuerca que de tan tiradas de los pelos termina parodiando negativamente el género que busca homenajear.\n\nLa falta de sutilezas a la hora de la violencia post-mortem nos hace imaginar cuánto mejor hubiese estado bajo la mirada de, por ejemplo, **David Fincher**.\n\nHacia el final nos encontramos con un sentimiento de tedio, aburrimiento y frustración. Porque hay algo ahí, hay en Longlegs: Coleccionista De Almas un gérmen de algo positivo y novedoso. Pero por impericia, o quizás cierta autocomplacencia de superado, no llega a buen puerto.\n\nAhora, si no van buscando «la secuela espiritual de *El silencio de los inocentes*» (por favor que falta de respeto) o «la mejor película de terror del año», puede que encuentren en Longlegs: Coleccionista De Almas una buena película de suspenso con algo de terror."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La psíquica y el loco\n\nLlega a los cines la película de ¿terror? que muchos esperaban. Un asesino serial que ataca a sus víctimas sin estar presente, una investigadora con poderes psíquicos y mucho trabajo visual. **Nicolas Cage** vuelve a enloquecer en ***Longlegs: Coleccionista De Almas***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Lee Harker, una novata agente del FBI, ha sido asignada a un enigmático caso sin resolver de un oscuro asesino en serie. A medida que la investigación avanza, las pistas se vuelven confusas y las evidencias se ocultan en las sombras, esto hasta que Harker se dé cuenta de que un vínculo personal le une con el asesino y que debe actuar rápidamente para evitar otro siniestro asesinato."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "La expectativa es un mal acompañamiento para los consumos culturales. Como todo arte, el cine es subjetivo y afecta diferente a cada espectador dependiendo su estado anímico o momento histórico. En ese sentido, el *hype* es mala palabra.\n\n![]({{INLINE_IMAGE:longlegs-01-1024x576.jpg}})\n\n***Longlegs: Coleccionista De Almas*** cosechó buenos comentarios incluso antes que alguien viese algo finalizado. Una tendencia común hoy día: intentar encontrar la gema antes que el resto del mundo.\n\nLa visión de su director **Osgood «Oz» Perkins** (un actor que evolucionó y realizó cosas como *Gretel & Hansel* -2020-) era motivo para comenzar a ilusionarse, además de la promesa de otra buena interpretación exagerada y border de **Nicolas Cage**.\n\nPero las expectativas terminaron siendo motivo de decepción.\n\n![]({{INLINE_IMAGE:longlegs-03-1024x576.jpg}})\n\nDesde el aspecto gráfico hay poco que criticar: el ambiente opresivo y la fotografía algo grisacea y apagada permite crear un estado de ánimo particular. Logra armar su propio universo.\n\nDesbalancea muchas veces los planos, o juega con el concepto de Longlegs (piernas largas) para no llegar a mostrar nunca al personaje de Cage en toda su dimensión. El tiempo interno de cada situación también acompaña cierta búsqueda coherente.\n\n![]({{INLINE_IMAGE:longlegs-04-1024x576.jpg}})\n\nEl problema es todo lo demás.\n\n**Maika Monroe** (como la agente **Lee Harker**) es una persona con capacidades psíquicas y algo sociópata. La imposibilidad de empatía que genera, sumado a la pereza argumental de resolver las situaciones con sus poderes hace que nunca lleguemos a conectar con ella.\n\nPor otra parte, todo es arbitrario: el momento histórico (entendemos que son los noventas por un insistente cuadro de **Bill Clinton**), la aparición del villano interpretado por Nic Cage, la resolución del conflicto, la explicación del antagonista, y otro gran etcétera.\n\n![]({{INLINE_IMAGE:longlegs-02-1024x576.jpg}})\n\nIncluso busca «sorprender» con algunas vueltas de tuerca que de tan tiradas de los pelos termina parodiando negativamente el género que busca homenajear.\n\nLa falta de sutilezas a la hora de la violencia post-mortem nos hace imaginar cuánto mejor hubiese estado bajo la mirada de, por ejemplo, **David Fincher**.\n\nHacia el final nos encontramos con un sentimiento de tedio, aburrimiento y frustración. Porque hay algo ahí, hay en Longlegs: Coleccionista De Almas un gérmen de algo positivo y novedoso. Pero por impericia, o quizás cierta autocomplacencia de superado, no llega a buen puerto.\n\nAhora, si no van buscando «la secuela espiritual de *El silencio de los inocentes*» (por favor que falta de respeto) o «la mejor película de terror del año», puede que encuentren en Longlegs: Coleccionista De Almas una buena película de suspenso con algo de terror."
+        }
+      ]
+    },
+    {
+      "wp_id": 13964,
+      "title": "Parpadea dos veces: todo está guardado en la memoria",
+      "slug": "parpadea-dos-veces-todo-esta-guardado-en-la-memoria",
+      "originalUrl": "https://elian.neftis.tv/cine/parpadea-dos-veces-todo-esta-guardado-en-la-memoria/",
+      "publishedAt": "2024-08-27T15:00:00.000Z",
+      "createdAt": "2024-08-27T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Adria Arjona",
+          "slug": "adria-arjona"
+        },
+        {
+          "name": "Channing Tatum",
+          "slug": "channing-tatum"
+        },
+        {
+          "name": "Christian Slater",
+          "slug": "christian-slater"
+        },
+        {
+          "name": "Geena Davis",
+          "slug": "geena-davis"
+        },
+        {
+          "name": "Naomi Ackie",
+          "slug": "naomi-ackie"
+        },
+        {
+          "name": "Parpadea dos veces",
+          "slug": "parpadea-dos-veces"
+        },
+        {
+          "name": "suspenso",
+          "slug": "suspenso"
+        },
+        {
+          "name": "thriller",
+          "slug": "thriller"
+        },
+        {
+          "name": "Zoë Kravitz",
+          "slug": "zoe-kravitz"
+        }
+      ],
+      "description": "La nepo-baby definitiva, Zoë Kravitz, estrena su ópera prima demostrando una capacidad y lucidez únicas. Parpadea dos veces -donde oficia de directora, guionista y productora- es un thriller extraño e incómodo, donde brillan las actuaciones y nos inocula la pregunta: ¿hasta dónde puede llegar la inimputabilidad del poder?",
+      "cover": {
+        "filename": "parpadea-dos-veces-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-11/parpadea-dos-veces-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/parpadea-dos-veces-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/parpadea-dos-veces-thumb.jpg",
+        "alt": "",
+        "bytes": 248661
+      },
+      "inlineImages": [
+        {
+          "filename": "parpadea-dos-veces-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/parpadea-dos-veces-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/parpadea-dos-veces-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/parpadea-dos-veces-01-1024x576.jpg",
+          "bytes": 90597
+        },
+        {
+          "filename": "parpadea-dos-veces-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/parpadea-dos-veces-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/parpadea-dos-veces-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/parpadea-dos-veces-04-1024x576.jpg",
+          "bytes": 77470
+        },
+        {
+          "filename": "parpadea-dos-veces-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/parpadea-dos-veces-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/parpadea-dos-veces-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/parpadea-dos-veces-03-1024x576.jpg",
+          "bytes": 120750
+        },
+        {
+          "filename": "parpadea-dos-veces-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/parpadea-dos-veces-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/parpadea-dos-veces-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/parpadea-dos-veces-02-1024x576.jpg",
+          "bytes": 51569
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La fiesta interminable\n\nLa nepo-baby definitiva, **Zoë Kravitz**, estrena su ópera prima demostrando una capacidad y lucidez únicas. ***Parpadea dos veces*** -donde oficia de directora, guionista y productora- es un thriller extraño e incómodo, donde brillan las actuaciones y nos inocula la pregunta: ¿hasta dónde puede llegar la inimputabilidad del poder?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cuando el multimillonario tecnológico Slater King (Tatum) se encuentra con la camarera Frida (Ackie) en su gala de recaudación de fondos, nace la atracción. Él la invita a unirse con él y sus amigos en unas vacaciones de ensueño en su isla privada. Es el paraíso. Las noches salvajes se mezclan con los días bañados por el sol y todos la pasan genial. Nadie quiere que este viaje termine, pero cuando empiezan a suceder cosas extrañas, Frida comienza a cuestionar su realidad. Algo anda mal con este lugar. Tendrá que descubrir la verdad si quiere salir viva de esta fiesta."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El nepotismo, y sobre todo el cultural, es un tema en la agenda actual. La meritocracia en eterna discusión y el resquemor sobre quienes tienen la posibilidad de ascender en escalera mecánica, se convirtieron en temas calientes de las redes sociales.\n\nMientras que en Argentina eso se traduce hoy en el streaming y sus constantes discusiones, en las salas de cine apareció **Zoë Kravitz** para acallar traseros.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/parpadea-dos-veces-01-1024x576.jpg)\n\n***Parpadea dos veces*** es su primera película como directora, pero también participa como guionista y productora; y eso se traduce en una personalidad única y tangible.\n\nDesde el guión, con una historia lineal y simple que va demostrando lo que se ocultaba a través del engaño. El «ah, al final era sólo esto» termina floreciendo en pequeñas sorpresas que habían sido sembradas de manera sutil.\n\nPero el sútil aroma de la flor roja nos envuelve y nos perdemos de esos indicios. Puede ser también el gran manejo de tiempos y focalizaciones.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/parpadea-dos-veces-04-1024x576.jpg)\n\nLa historia es un thriller de suspenso que parece tener cierta relación con el ocultismo, para mostrar algo más crudo y visceral.\n\nEl uso del arte, de los colores y por sobre todas las cosas de ciertos elementos narrativos muestra la capacidad de la directora de crear un universo propio.\n\nEl color rojo como significante de lo vil, la serpiente en constante lucha con el conejo y el disfrute como espacio de silencio son algunos de esos ingredientes.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/parpadea-dos-veces-03-1024x576.jpg)\n\nParpadea dos veces es una película incómoda. Por lo que se va descubriendo, y por cómo se pervierte el placer y el sentimiento de fiesta constante en una suerte de pesadilla de sumisión.\n\nY no sólo responde a un gran trabajo de guión, sino a las actuaciones. **Channing Tatum** demuestra una vez más sus capacidades, junto a la gran labor de figuras como **Naomi Ackie**, **Adria Arjona**, **Geena Davis** y **Christian Slater**, entre otros.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/parpadea-dos-veces-02-1024x576.jpg)\n\nPrecisa, incómoda, con un gran despliegue actoral y realizativo, Parpadea dos veces es un soplo de aire fresco en una cartelera algo cansina y repetitiva.\n\nZoë Kravitz comienza su carrera detrás de cámaras con el pie derecho. Habrá que seguirle la pista."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La fiesta interminable\n\nLa nepo-baby definitiva, **Zoë Kravitz**, estrena su ópera prima demostrando una capacidad y lucidez únicas. ***Parpadea dos veces*** -donde oficia de directora, guionista y productora- es un thriller extraño e incómodo, donde brillan las actuaciones y nos inocula la pregunta: ¿hasta dónde puede llegar la inimputabilidad del poder?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cuando el multimillonario tecnológico Slater King (Tatum) se encuentra con la camarera Frida (Ackie) en su gala de recaudación de fondos, nace la atracción. Él la invita a unirse con él y sus amigos en unas vacaciones de ensueño en su isla privada. Es el paraíso. Las noches salvajes se mezclan con los días bañados por el sol y todos la pasan genial. Nadie quiere que este viaje termine, pero cuando empiezan a suceder cosas extrañas, Frida comienza a cuestionar su realidad. Algo anda mal con este lugar. Tendrá que descubrir la verdad si quiere salir viva de esta fiesta."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El nepotismo, y sobre todo el cultural, es un tema en la agenda actual. La meritocracia en eterna discusión y el resquemor sobre quienes tienen la posibilidad de ascender en escalera mecánica, se convirtieron en temas calientes de las redes sociales.\n\nMientras que en Argentina eso se traduce hoy en el streaming y sus constantes discusiones, en las salas de cine apareció **Zoë Kravitz** para acallar traseros.\n\n![]({{INLINE_IMAGE:parpadea-dos-veces-01-1024x576.jpg}})\n\n***Parpadea dos veces*** es su primera película como directora, pero también participa como guionista y productora; y eso se traduce en una personalidad única y tangible.\n\nDesde el guión, con una historia lineal y simple que va demostrando lo que se ocultaba a través del engaño. El «ah, al final era sólo esto» termina floreciendo en pequeñas sorpresas que habían sido sembradas de manera sutil.\n\nPero el sútil aroma de la flor roja nos envuelve y nos perdemos de esos indicios. Puede ser también el gran manejo de tiempos y focalizaciones.\n\n![]({{INLINE_IMAGE:parpadea-dos-veces-04-1024x576.jpg}})\n\nLa historia es un thriller de suspenso que parece tener cierta relación con el ocultismo, para mostrar algo más crudo y visceral.\n\nEl uso del arte, de los colores y por sobre todas las cosas de ciertos elementos narrativos muestra la capacidad de la directora de crear un universo propio.\n\nEl color rojo como significante de lo vil, la serpiente en constante lucha con el conejo y el disfrute como espacio de silencio son algunos de esos ingredientes.\n\n![]({{INLINE_IMAGE:parpadea-dos-veces-03-1024x576.jpg}})\n\nParpadea dos veces es una película incómoda. Por lo que se va descubriendo, y por cómo se pervierte el placer y el sentimiento de fiesta constante en una suerte de pesadilla de sumisión.\n\nY no sólo responde a un gran trabajo de guión, sino a las actuaciones. **Channing Tatum** demuestra una vez más sus capacidades, junto a la gran labor de figuras como **Naomi Ackie**, **Adria Arjona**, **Geena Davis** y **Christian Slater**, entre otros.\n\n![]({{INLINE_IMAGE:parpadea-dos-veces-02-1024x576.jpg}})\n\nPrecisa, incómoda, con un gran despliegue actoral y realizativo, Parpadea dos veces es un soplo de aire fresco en una cartelera algo cansina y repetitiva.\n\nZoë Kravitz comienza su carrera detrás de cámaras con el pie derecho. Habrá que seguirle la pista."
+        }
+      ]
+    },
+    {
+      "wp_id": 13951,
+      "title": "La maldición de Cenicienta: Carrie con zapatitos de cristal",
+      "slug": "la-maldicion-de-cenicienta-carrie-con-zapatitos-de-cristal",
+      "originalUrl": "https://elian.neftis.tv/cine/la-maldicion-de-cenicienta-carrie-con-zapatitos-de-cristal/",
+      "publishedAt": "2024-08-23T15:00:00.000Z",
+      "createdAt": "2024-08-23T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Cenicienta",
+          "slug": "cenicienta"
+        },
+        {
+          "name": "Cinderella",
+          "slug": "cinderella"
+        },
+        {
+          "name": "Cinderella´s curse",
+          "slug": "cinderellas-curse"
+        },
+        {
+          "name": "Kelly Rian Sanson",
+          "slug": "kelly-rian-sanson"
+        },
+        {
+          "name": "La maldición de Cenicienta",
+          "slug": "la-maldicion-de-cenicienta"
+        },
+        {
+          "name": "Louisa Warren",
+          "slug": "louisa-warren"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        }
+      ],
+      "description": "En una tendencia que parece repetirse y crecer, los viejos cuentos y los personajes de fábulas llegan al punto máximo de la parodia horrorosa: se convierten en protagonistas de una historia de terror. Esto le sucede a la niña del zapato de cristal en La maldición de Cenicienta, una adaptación que suma a Carrie y al Necronomicón a su ADN.",
+      "cover": {
+        "filename": "cinderellas-curse-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-11/cinderellas-curse-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cinderellas-curse-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cinderellas-curse-thumb.jpg",
+        "alt": "",
+        "bytes": 208293
+      },
+      "inlineImages": [
+        {
+          "filename": "cinderellas-curse-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cinderellas-curse-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cinderellas-curse-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/cinderellas-curse-01-1024x576.jpg",
+          "bytes": 47876
+        },
+        {
+          "filename": "cinderellas-curse-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cinderellas-curse-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cinderellas-curse-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/cinderellas-curse-04-1024x576.jpg",
+          "bytes": 24453
+        },
+        {
+          "filename": "cinderellas-curse-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cinderellas-curse-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cinderellas-curse-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/cinderellas-curse-03-1024x576.jpg",
+          "bytes": 24069
+        },
+        {
+          "filename": "cinderellas-curse-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cinderellas-curse-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cinderellas-curse-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-11/cinderellas-curse-02-1024x576.jpg",
+          "bytes": 27821
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una fábula con mucha hemoglobina\n\nEn una tendencia que parece repetirse y crecer, los viejos cuentos y los personajes de fábulas llegan al punto máximo de la parodia horrorosa: se convierten en protagonistas de una historia de terror. Esto le sucede a la niña del zapato de cristal en ***La maldición de Cenicienta***, una adaptación que suma a *Carrie* y al **Necronomicón** a su ADN.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cenicienta es una joven sencilla y hermosa que sueña con encontrar el amor y la felicidad. Desafortunadamente, su malvada madrastra y sus hermanastras la maltratan y abusan de ella a diario, sin que tenga forma de escapar de su crueldad. Sin embargo, cuando descubre un antiguo libro encuadernado en carne que puede invocar a un hada madrina, su suerte cambia. El hada madrina le concede un deseo a Cenicienta, y ella elige vengarse."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En las pantallas de cine estamos acostumbrándonos a ver como esos personajes que amábamos de pequeños comienzan a convertirse en máquinas asesinas con sed de sangre. Una suerte de hipervínculo con la sociedad en la que vivimos. Ahora nos toca verlo en la decente niña *bullyneada* por su madrasta y sus hijas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/cinderellas-curse-01-1024x576.jpg)\n\nEn esta historia **Cenicienta** (**Kelly Rian Sanson**) vive con su madrastra (**Danielle Scott**) y sus dos hermanastras (**Lauren Budd** y **Natasha Tosini**). Su vida es un calvario, pero puede sobrevivir gracias a la compañía de **Anja** (**Helen Fullerton**) y **Moritz** (**Frederick Dallaway**), una señora y su hijo que ayudan en la casa.\n\nSu padre desapareció, y ella es víctima de todo tipo de vejaciones. Las mismas van creciendo hasta el punto de no retorno.\n\nLa aparición de un Príncipe algo creído (**Sam Barrett**) será el faro de luz que necesita, luego de ser invitada al baile.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/cinderellas-curse-04-1024x576.jpg)\n\nPero en ***La maldición de Cenicienta*** nada es lo que parece, y todo forma parte de una suerte de venganza que solo busca herir a nuestra protagonista.\n\nLa historia termina siendo una suerte de relato a lo Carrie, con una gran secuencia final en donde nos regocijamos como espectadores luego de ver sufrir a la protagonista.\n\n**Louisa Warren**, la directora, es una vieja conocida del mundo de las películas de terror de bajo presupuesto. Entre sus pergaminos hay mucha cantidad, pero no siempre calidad. En este caso, algunas búsquedas son interesantes, pero lo que se sale de su control es lo que afecta negativamente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/cinderellas-curse-03-1024x576.jpg)\n\nLa mala leche de las situaciones a las que Cenicienta debe enfrentarse y la sumisión que debe adoptar son por lejos lo mejor de la película, teniendo en cuenta lo pasteurizado que se cuenta todo hoy.\n\nOtro punto fuerte es el vestuario y el arte, con grandes vestidos y castillos.\n\nLa utilización de un libro maldito MUY PARECIDO al *Necronomicón* de **Lovecraft** para llamar a un hada madrina algo espectral es otro buen recurso. Y el humor que en lugar de tres ratas, la compañía sean tres demonios, también.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/cinderellas-curse-02-1024x576.jpg)\n\nPero no todo es color de rosas. A pesar de tener un buen trabajo en maquillaje y prótesis, la película tiene un enorme problema para mostrar las muertes y la sangre. Parece haber faltado el equipo de efectos prácticos, y la cámara escapa cuando se desarrolla alguna muerte.\n\nPara peor, intentan solucionar ese faltante con efectos en post-producción de sangre, que al no estar bien trabajados se notan falsos.\n\nPor otra parte, desde la fotografía se dejó todo como si se hubiese grabado en *LOG* (una manera de setear la cámara que toma mucha más información de altas y bajas luces, pero le quita color y contraste a la imagen para que se trabaje luego en edición) y se dejó así. Todo se ve gris y lavado, quitándole fuerza al arte.\n\nLa maldición de Cenicienta es un producto para los raza pura del terror, un motivo para disfrutar en pantalla grande de una historia de venganza, asesinatos, demonios y mucha (mucha) sangre."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una fábula con mucha hemoglobina\n\nEn una tendencia que parece repetirse y crecer, los viejos cuentos y los personajes de fábulas llegan al punto máximo de la parodia horrorosa: se convierten en protagonistas de una historia de terror. Esto le sucede a la niña del zapato de cristal en ***La maldición de Cenicienta***, una adaptación que suma a *Carrie* y al **Necronomicón** a su ADN.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cenicienta es una joven sencilla y hermosa que sueña con encontrar el amor y la felicidad. Desafortunadamente, su malvada madrastra y sus hermanastras la maltratan y abusan de ella a diario, sin que tenga forma de escapar de su crueldad. Sin embargo, cuando descubre un antiguo libro encuadernado en carne que puede invocar a un hada madrina, su suerte cambia. El hada madrina le concede un deseo a Cenicienta, y ella elige vengarse."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En las pantallas de cine estamos acostumbrándonos a ver como esos personajes que amábamos de pequeños comienzan a convertirse en máquinas asesinas con sed de sangre. Una suerte de hipervínculo con la sociedad en la que vivimos. Ahora nos toca verlo en la decente niña *bullyneada* por su madrasta y sus hijas.\n\n![]({{INLINE_IMAGE:cinderellas-curse-01-1024x576.jpg}})\n\nEn esta historia **Cenicienta** (**Kelly Rian Sanson**) vive con su madrastra (**Danielle Scott**) y sus dos hermanastras (**Lauren Budd** y **Natasha Tosini**). Su vida es un calvario, pero puede sobrevivir gracias a la compañía de **Anja** (**Helen Fullerton**) y **Moritz** (**Frederick Dallaway**), una señora y su hijo que ayudan en la casa.\n\nSu padre desapareció, y ella es víctima de todo tipo de vejaciones. Las mismas van creciendo hasta el punto de no retorno.\n\nLa aparición de un Príncipe algo creído (**Sam Barrett**) será el faro de luz que necesita, luego de ser invitada al baile.\n\n![]({{INLINE_IMAGE:cinderellas-curse-04-1024x576.jpg}})\n\nPero en ***La maldición de Cenicienta*** nada es lo que parece, y todo forma parte de una suerte de venganza que solo busca herir a nuestra protagonista.\n\nLa historia termina siendo una suerte de relato a lo Carrie, con una gran secuencia final en donde nos regocijamos como espectadores luego de ver sufrir a la protagonista.\n\n**Louisa Warren**, la directora, es una vieja conocida del mundo de las películas de terror de bajo presupuesto. Entre sus pergaminos hay mucha cantidad, pero no siempre calidad. En este caso, algunas búsquedas son interesantes, pero lo que se sale de su control es lo que afecta negativamente.\n\n![]({{INLINE_IMAGE:cinderellas-curse-03-1024x576.jpg}})\n\nLa mala leche de las situaciones a las que Cenicienta debe enfrentarse y la sumisión que debe adoptar son por lejos lo mejor de la película, teniendo en cuenta lo pasteurizado que se cuenta todo hoy.\n\nOtro punto fuerte es el vestuario y el arte, con grandes vestidos y castillos.\n\nLa utilización de un libro maldito MUY PARECIDO al *Necronomicón* de **Lovecraft** para llamar a un hada madrina algo espectral es otro buen recurso. Y el humor que en lugar de tres ratas, la compañía sean tres demonios, también.\n\n![]({{INLINE_IMAGE:cinderellas-curse-02-1024x576.jpg}})\n\nPero no todo es color de rosas. A pesar de tener un buen trabajo en maquillaje y prótesis, la película tiene un enorme problema para mostrar las muertes y la sangre. Parece haber faltado el equipo de efectos prácticos, y la cámara escapa cuando se desarrolla alguna muerte.\n\nPara peor, intentan solucionar ese faltante con efectos en post-producción de sangre, que al no estar bien trabajados se notan falsos.\n\nPor otra parte, desde la fotografía se dejó todo como si se hubiese grabado en *LOG* (una manera de setear la cámara que toma mucha más información de altas y bajas luces, pero le quita color y contraste a la imagen para que se trabaje luego en edición) y se dejó así. Todo se ve gris y lavado, quitándole fuerza al arte.\n\nLa maldición de Cenicienta es un producto para los raza pura del terror, un motivo para disfrutar en pantalla grande de una historia de venganza, asesinatos, demonios y mucha (mucha) sangre."
+        }
+      ]
+    }
+  ]
+}

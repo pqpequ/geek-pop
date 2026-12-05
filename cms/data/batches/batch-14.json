@@ -1,0 +1,1376 @@
+{
+  "batch": "Batch 14",
+  "batchNumber": 14,
+  "generatedAt": "2026-12-05T14:11:37.723Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-14",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 13503,
+      "title": "Godzilla y Kong: El nuevo imperio – Monstruos al poder",
+      "slug": "godzilla-y-kong-el-nuevo-imperio-monstruos-al-poder",
+      "originalUrl": "https://elian.neftis.tv/cine/godzilla-y-kong-el-nuevo-imperio-monstruos-al-poder/",
+      "publishedAt": "2024-03-29T15:12:00.000Z",
+      "createdAt": "2024-03-29T15:12:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Adam Wingard",
+          "slug": "adam-wingard"
+        },
+        {
+          "name": "Brian Tyree Henry",
+          "slug": "brian-tyree-henry"
+        },
+        {
+          "name": "Dan Stevens",
+          "slug": "dan-stevens"
+        },
+        {
+          "name": "godzilla",
+          "slug": "godzilla"
+        },
+        {
+          "name": "godzilla vs kong",
+          "slug": "godzilla-vs-kong"
+        },
+        {
+          "name": "Godzilla y Kong: El nuevo imperio",
+          "slug": "godzilla-y-kong-el-nuevo-imperio"
+        },
+        {
+          "name": "Kaylee Hottle",
+          "slug": "kaylee-hottle"
+        },
+        {
+          "name": "kong",
+          "slug": "kong"
+        },
+        {
+          "name": "Legendary Pictures",
+          "slug": "legendary-pictures"
+        },
+        {
+          "name": "Monarch: Legacy of Monsters",
+          "slug": "monarch-legacy-of-monsters"
+        },
+        {
+          "name": "monsterverse",
+          "slug": "monsterverse"
+        },
+        {
+          "name": "Rebecca Hall",
+          "slug": "rebecca-hall"
+        },
+        {
+          "name": "Tierra Hueca",
+          "slug": "tierra-hueca"
+        }
+      ],
+      "description": "Adam Wingard se ha convertido en un director experto en kaijus estadounidenses. Desde Godzilla (2014), el monsterverse de Legendary Pictures ha crecido a pasos agigantados con películas, series animadas, series live-action, videojuegos y cómics. Se viene un nuevo escalón, llega Godzilla y Kong: El nuevo imperio.",
+      "cover": {
+        "filename": "godzilla-kong-nuevo-imperio-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-14/godzilla-kong-nuevo-imperio-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/godzilla-kong-nuevo-imperio-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/godzilla-kong-nuevo-imperio-thumb.jpg",
+        "alt": "",
+        "bytes": 84112
+      },
+      "inlineImages": [
+        {
+          "filename": "godzilla-kong-nuevo-imperio-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/godzilla-kong-nuevo-imperio-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/godzilla-kong-nuevo-imperio-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/godzilla-kong-nuevo-imperio-03-1024x576.jpg",
+          "bytes": 81967
+        },
+        {
+          "filename": "godzilla-kong-nuevo-imperio-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/godzilla-kong-nuevo-imperio-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/godzilla-kong-nuevo-imperio-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/godzilla-kong-nuevo-imperio-04-1024x576.jpg",
+          "bytes": 66633
+        },
+        {
+          "filename": "godzilla-kong-nuevo-imperio-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/godzilla-kong-nuevo-imperio-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/godzilla-kong-nuevo-imperio-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/godzilla-kong-nuevo-imperio-01-1024x576.jpg",
+          "bytes": 50848
+        },
+        {
+          "filename": "godzilla-kong-nuevo-imperio-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/godzilla-kong-nuevo-imperio-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/godzilla-kong-nuevo-imperio-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/godzilla-kong-nuevo-imperio-02-1024x576.jpg",
+          "bytes": 58532
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Continúa el monsterverse a paso firme y pesado\n\n**Adam Wingard** se ha convertido en un director experto en kaijus estadounidenses. Desde *Godzilla* (2014), el monsterverse de *Legendary Pictures* ha crecido a pasos agigantados con películas, series animadas, series live-action, videojuegos y cómics. Se viene un nuevo escalón, llega ***Godzilla y Kong: El nuevo imperio***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "¡La batalla épica continúa! El cinematográfico Monsterverse de Legendary Pictures continúa el explosivo enfrentamiento de “Godzilla vs. Kong” con una aventura completamente nueva que enfrenta al todopoderoso Kong y al temible Godzilla contra una colosal amenaza no descubierta escondida dentro de nuestro mundo, desafiando su propia existencia y la nuestra. “Godzilla y Kong: El nuevo imperio” profundiza en las historias de los Titanes y sus orígenes, así como en los misterios de la Isla Calavera y más allá."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Varios fueron los intentos de llevar a los monstruos gigantes a la pantalla idem en Estados Unidos. Luego del éxito de *Pacific Rim*, de **Guillermo del Toro**, *Legendary Pictures* entendió que podía revivir a Godzilla y todos los kaijus orientales, configurando una franquicia exitosa y sorpresiva.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/godzilla-kong-nuevo-imperio-03-1024x576.jpg)\n\nGodzilla y Kong: El nuevo imperio es una nueva parte en esta saga. Conecta todo lo que vimos en las anteriores y trae algunas sorpresas que evitaré spoilear.\n\nSe contradice un poco con lo sucedido en la serie *Monarch: Legacy of Monsters* de *AppleTV+*, pero logra llevar el sentimiento de acción y espectacularidad a otro nivel.\n\nAhora, los protagonistas son los monstruos y los «humanos» son meros espectadores.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/godzilla-kong-nuevo-imperio-04-1024x576.jpg)\n\n**Rebecca Hall, Brian Tyree Henry** y **Kaylee Hottle** regresan luego de *Godzilla vs. Kong*. Se suma al reparto el multifacético **Dan Stevens**, que quiere imponer un personaje duro y empático, quedando algo desdibujado.\n\nSe establece el status quo de la parte anterior: Godzilla se queda en la Tierra cuidando al mundo de los Titanes, mientras que Kong vive en la *Tierra Hueca*. El concepto, acuñado de la ciencia ficción especulativa más terrenal, terminó siendo un buen hilo desde donde tirar para encontrarse sorpresas.\n\nMientras Kong no desafíe en la Tierra a Godzilla todo va a estar bien. Pero un nuevo villano surge, con ganas de conquista en ambos reinos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/godzilla-kong-nuevo-imperio-01-1024x576.jpg)\n\nLa película se desarrolla en su mayoría en la Tierra Hueca, logrando sumar monstruos a una galería ya de por sí bastante potente. Además, conecta con todo lo aprendido sobre la *Isla Calavera*, ya sea en la primera aparición de Kong, como en la serie animada de *Netflix*.\n\nEl nuevo villano, una suerte de espejo oscuro del simio gigante, no necesita decir una palabra para presentarse y mostrarse tal cual es. Lo más primitivo al poder, la oscuridad más perfecta. Tanto que, sus motivaciones son casi humanas.\n\nLa adición del mini Kong (alineada con la fiebre de **Baby Yoda**) apuesta a sumar kaijus regulares que permitan darle una sobrevida a la franquicia y no agotarla por cansancio. Algo que le sucede al MCU con los villanos descartables.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/godzilla-kong-nuevo-imperio-02-1024x576.jpg)\n\nEl tercer acto es todo lo que se necesita en una pantalla gigante. Cada una de las líneas convergen logrando una secuencia que va creciendo hasta un punto de emoción juvenil que genera cosquillas en el estómago. Claro, para llegar a ese punto debimos abandonar muchas barreras del verosímil.\n\nPero que bien se siente volver a esa sensación lúdica e infantil.\n\nLo dicho: esta nueva adición es un espectáculo total. Divertida, desfachatada, con buenos efectos visuales y fan service por doquier. Godzilla y Kong: El nuevo imperio logra sumar una perla más al collar del *monsterverse* con algo de sentido y mucho de autoconsciencia. Ideal para ver en cines con amigos y pochoclo."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Continúa el monsterverse a paso firme y pesado\n\n**Adam Wingard** se ha convertido en un director experto en kaijus estadounidenses. Desde *Godzilla* (2014), el monsterverse de *Legendary Pictures* ha crecido a pasos agigantados con películas, series animadas, series live-action, videojuegos y cómics. Se viene un nuevo escalón, llega ***Godzilla y Kong: El nuevo imperio***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "¡La batalla épica continúa! El cinematográfico Monsterverse de Legendary Pictures continúa el explosivo enfrentamiento de “Godzilla vs. Kong” con una aventura completamente nueva que enfrenta al todopoderoso Kong y al temible Godzilla contra una colosal amenaza no descubierta escondida dentro de nuestro mundo, desafiando su propia existencia y la nuestra. “Godzilla y Kong: El nuevo imperio” profundiza en las historias de los Titanes y sus orígenes, así como en los misterios de la Isla Calavera y más allá."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Varios fueron los intentos de llevar a los monstruos gigantes a la pantalla idem en Estados Unidos. Luego del éxito de *Pacific Rim*, de **Guillermo del Toro**, *Legendary Pictures* entendió que podía revivir a Godzilla y todos los kaijus orientales, configurando una franquicia exitosa y sorpresiva.\n\n![]({{INLINE_IMAGE:godzilla-kong-nuevo-imperio-03-1024x576.jpg}})\n\nGodzilla y Kong: El nuevo imperio es una nueva parte en esta saga. Conecta todo lo que vimos en las anteriores y trae algunas sorpresas que evitaré spoilear.\n\nSe contradice un poco con lo sucedido en la serie *Monarch: Legacy of Monsters* de *AppleTV+*, pero logra llevar el sentimiento de acción y espectacularidad a otro nivel.\n\nAhora, los protagonistas son los monstruos y los «humanos» son meros espectadores.\n\n![]({{INLINE_IMAGE:godzilla-kong-nuevo-imperio-04-1024x576.jpg}})\n\n**Rebecca Hall, Brian Tyree Henry** y **Kaylee Hottle** regresan luego de *Godzilla vs. Kong*. Se suma al reparto el multifacético **Dan Stevens**, que quiere imponer un personaje duro y empático, quedando algo desdibujado.\n\nSe establece el status quo de la parte anterior: Godzilla se queda en la Tierra cuidando al mundo de los Titanes, mientras que Kong vive en la *Tierra Hueca*. El concepto, acuñado de la ciencia ficción especulativa más terrenal, terminó siendo un buen hilo desde donde tirar para encontrarse sorpresas.\n\nMientras Kong no desafíe en la Tierra a Godzilla todo va a estar bien. Pero un nuevo villano surge, con ganas de conquista en ambos reinos.\n\n![]({{INLINE_IMAGE:godzilla-kong-nuevo-imperio-01-1024x576.jpg}})\n\nLa película se desarrolla en su mayoría en la Tierra Hueca, logrando sumar monstruos a una galería ya de por sí bastante potente. Además, conecta con todo lo aprendido sobre la *Isla Calavera*, ya sea en la primera aparición de Kong, como en la serie animada de *Netflix*.\n\nEl nuevo villano, una suerte de espejo oscuro del simio gigante, no necesita decir una palabra para presentarse y mostrarse tal cual es. Lo más primitivo al poder, la oscuridad más perfecta. Tanto que, sus motivaciones son casi humanas.\n\nLa adición del mini Kong (alineada con la fiebre de **Baby Yoda**) apuesta a sumar kaijus regulares que permitan darle una sobrevida a la franquicia y no agotarla por cansancio. Algo que le sucede al MCU con los villanos descartables.\n\n![]({{INLINE_IMAGE:godzilla-kong-nuevo-imperio-02-1024x576.jpg}})\n\nEl tercer acto es todo lo que se necesita en una pantalla gigante. Cada una de las líneas convergen logrando una secuencia que va creciendo hasta un punto de emoción juvenil que genera cosquillas en el estómago. Claro, para llegar a ese punto debimos abandonar muchas barreras del verosímil.\n\nPero que bien se siente volver a esa sensación lúdica e infantil.\n\nLo dicho: esta nueva adición es un espectáculo total. Divertida, desfachatada, con buenos efectos visuales y fan service por doquier. Godzilla y Kong: El nuevo imperio logra sumar una perla más al collar del *monsterverse* con algo de sentido y mucho de autoconsciencia. Ideal para ver en cines con amigos y pochoclo."
+        }
+      ]
+    },
+    {
+      "wp_id": 13497,
+      "title": "Ghostbusters: Apocalipsis Fantasma – Nostalgia Espectral Recargada",
+      "slug": "ghostbusters-apocalipsis-fantasma-nostalgia-espectral-recargada",
+      "originalUrl": "https://elian.neftis.tv/cine/ghostbusters-apocalipsis-fantasma-nostalgia-espectral-recargada/",
+      "publishedAt": "2024-03-22T14:31:00.000Z",
+      "createdAt": "2024-03-22T14:31:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Annie Potts",
+          "slug": "annie-potts"
+        },
+        {
+          "name": "Bill Murray",
+          "slug": "bill-murray"
+        },
+        {
+          "name": "Cazafantasmas",
+          "slug": "cazafantasmas"
+        },
+        {
+          "name": "Dan Aykroyd",
+          "slug": "dan-aykroyd"
+        },
+        {
+          "name": "Egon Spengler",
+          "slug": "egon-spengler"
+        },
+        {
+          "name": "Ernie Hudson",
+          "slug": "ernie-hudson"
+        },
+        {
+          "name": "Finn Wolfhard",
+          "slug": "finn-wolfhard"
+        },
+        {
+          "name": "Ghostbusters",
+          "slug": "ghostbusters"
+        },
+        {
+          "name": "Ghostbusters: Apocalipsis Fantasma",
+          "slug": "ghostbusters-apocalipsis-fantasma"
+        },
+        {
+          "name": "Gil Kenan",
+          "slug": "gil-kenan"
+        },
+        {
+          "name": "Jason Reitman",
+          "slug": "jason-reitman"
+        },
+        {
+          "name": "Kumail Nanjiani",
+          "slug": "kumail-nanjiani"
+        },
+        {
+          "name": "Mckenna Grace",
+          "slug": "mckenna-grace"
+        },
+        {
+          "name": "Paul Rudd",
+          "slug": "paul-rudd"
+        }
+      ],
+      "description": "Son tiempos de nostalgia, de mirar el pasado con una sonrisa algo cansina. Parece no existir un lugar de comodidad hoy. Por eso se vuelve a traer a las fórmulas de antaño, en una suerte de re-cuela (como nos enseñó las últimas Scream) donde el presente, el pasado y el futuro se fusionan. En este caso, para combatir espectros. Esto es Ghostbusters: Apocalipsis Fantasma.",
+      "cover": {
+        "filename": "cazafantasmas-apocalipsis-fantasma-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-14/cazafantasmas-apocalipsis-fantasma-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cazafantasmas-apocalipsis-fantasma-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cazafantasmas-apocalipsis-fantasma-thumb.jpg",
+        "alt": "",
+        "bytes": 123968
+      },
+      "inlineImages": [
+        {
+          "filename": "cazafantasmas-apocalipsis-fantasma04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cazafantasmas-apocalipsis-fantasma04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cazafantasmas-apocalipsis-fantasma04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/cazafantasmas-apocalipsis-fantasma04-1024x576.jpg",
+          "bytes": 102625
+        },
+        {
+          "filename": "cazafantasmas-apocalipsis-fantasma02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cazafantasmas-apocalipsis-fantasma02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cazafantasmas-apocalipsis-fantasma02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/cazafantasmas-apocalipsis-fantasma02-1024x576.jpg",
+          "bytes": 107877
+        },
+        {
+          "filename": "cazafantasmas-apocalipsis-fantasma03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cazafantasmas-apocalipsis-fantasma03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cazafantasmas-apocalipsis-fantasma03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/cazafantasmas-apocalipsis-fantasma03-1024x576.jpg",
+          "bytes": 113216
+        },
+        {
+          "filename": "cazafantasmas-apocalipsis-fantasma01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cazafantasmas-apocalipsis-fantasma01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cazafantasmas-apocalipsis-fantasma01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/cazafantasmas-apocalipsis-fantasma01-1024x576.jpg",
+          "bytes": 128147
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vuelven los Cazafantasmas… TODOS\n\nSon tiempos de nostalgia, de mirar el pasado con una sonrisa algo cansina. Parece no existir un lugar de comodidad hoy. Por eso se vuelve a traer a las fórmulas de antaño, en una suerte de re-cuela (como nos enseñó las últimas *Scream*) donde el presente, el pasado y el futuro se fusionan. En este caso, para combatir espectros. Esto es ***Ghostbusters: Apocalipsis Fantasma***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La familia Spengler regresa al lugar donde empezó todo -el icónico cuartel de bomberos de Nueva York- para formar equipo con los Ghostbusters originales, que han desarrollado un laboratorio de investigación ultrasecreto para llevar la caza de fantasmas al siguiente nivel. Pero cuando el descubrimiento de un antiguo artefacto desata una fuerza maligna, los Ghostbusters nuevos y originales deben unir sus fuerzas para proteger su hogar y salvar al mundo de una segunda Edad de Hielo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "*Ghostbusters: el legado* fue la manera de olvidar la remake con mujeres, una forma de apostar a seguro y volver a ese clásico de los ochenta. Y lo hizo retomando el espíritu y personajes principales.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/cazafantasmas-apocalipsis-fantasma04-1024x576.jpg)\n\nLuego del relativo éxito del reflote, hubo que acomodar los elementos para ir aún más allá. En la película de 2021, dirigida por **Jason Reitman** -hijo del director original-, teníamos una construcción narrativa basada en la hija y nietos de **Egon Spengler**.\n\nAl final, aparecían los otros tres compañeros para despedir a su genio espectral en una suerte de homenaje que poco tenía que ver con la diégesis dramática.\n\nPero funcionó.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/cazafantasmas-apocalipsis-fantasma02-1024x576.jpg)\n\nLa gente adoptó a la nueva familia y NECESITABA saber más de los miembros originales. Así arranca Ghostbusters: Apocalipsis Fantasma, mostrando una nueva formación de los Cazafantasmas con la pata Spengler viviendo en Nueva York, en el famoso edificio bomberístico.\n\nNo sabemos cuando, cómo o porqué, pero los cuatro miembros (madre, hija, hijo y novio-marido) ya tienen los trajes, el famoso vehículo, el conocimiento total del proceso y experiencia trabajando en eso de cazar espectros. Una suerte de salto del verosímil que se permite desde el sentimiento nostálgico.\n\nPero no sólo eso… los originales tienen una gran participación en esta parte dirigida por **Gil Kenan**.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/cazafantasmas-apocalipsis-fantasma03-1024x576.jpg)\n\n**Winston Zeddem (Ernie Hudson)** y **Janine Melnitz (Annie Potts)** están encargados de la fuerza Ghostbuster, que es mucho más grande de lo que recordamos. El dinero viene de Winston, y algunas decisiones polémicas también.\n\n**Peter Venkman (Bill Murray)** es un consultor externo experto, que proporciona ayuda cada vez que se requiere y **Ray Stantz (Dan Aykroyd)** sigue teniendo su tienda de artículos esotéricos. No sólo adoptó a **Podcast** (que conocimos en la película anterior), sino que además es el que pone en movimiento la trama con la aparición del objeto que lo destruirá todo.\n\nLos originales se fusionan con los nuevos en una suerte de Avengers de la nostalgia. Una cantidad de personajes gigantesca que conspira un poco con la historia, algunos parecen estar sobrando. Si a eso le sumamos que hay cameos de muchos personajes de la primera y segunda original… tenemos una fiesta del recuerdo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/cazafantasmas-apocalipsis-fantasma01-1024x576.jpg)\n\nGhostbusters: Apocalipsis Fantasma tiene buenos efectos visuales y buenos climas terroríficos en algunas partes. Situaciones que recuerdan a la primera película, un milagro del cine para pequeños. Los momentos graciosos funcionan (sobre todo por el buen hacer de **Paul Rudd** y **Kumail Nanjiani**) y cada personaje tiene su momento.\n\nPero son taaaaantos los que se paran frente a la cámara que muchas veces se terminan cayendo en arbitrariedades que demuestran que se hizo una cuenta matemática sobre cuanto tiempo debía durar todo, desprendiéndolo de lo que requería la historia. ¿Por qué se insitió con **Finn Wolfhard** cuando su hermana -interpretada por **Mckenna Grace**– tiene un montón por contar?\n\nEstá claro que el plan es continuar, se huelen los spin-offs y las búsquedas comerciales. Sin embargo, la historia funciona, y la película logra transportarnos a un lugar donde todo era mejor. ¿Capaz era mejor hacer algo más transicional y romper todo en una tercera parte?\n\nLo importante es que quienes conozcan la historia (y los que no también) van a poder pasar un buen momento en la sala del cine. Conectando con esa personita que se sentó hace más de 30 años atrás."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vuelven los Cazafantasmas… TODOS\n\nSon tiempos de nostalgia, de mirar el pasado con una sonrisa algo cansina. Parece no existir un lugar de comodidad hoy. Por eso se vuelve a traer a las fórmulas de antaño, en una suerte de re-cuela (como nos enseñó las últimas *Scream*) donde el presente, el pasado y el futuro se fusionan. En este caso, para combatir espectros. Esto es ***Ghostbusters: Apocalipsis Fantasma***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La familia Spengler regresa al lugar donde empezó todo -el icónico cuartel de bomberos de Nueva York- para formar equipo con los Ghostbusters originales, que han desarrollado un laboratorio de investigación ultrasecreto para llevar la caza de fantasmas al siguiente nivel. Pero cuando el descubrimiento de un antiguo artefacto desata una fuerza maligna, los Ghostbusters nuevos y originales deben unir sus fuerzas para proteger su hogar y salvar al mundo de una segunda Edad de Hielo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "*Ghostbusters: el legado* fue la manera de olvidar la remake con mujeres, una forma de apostar a seguro y volver a ese clásico de los ochenta. Y lo hizo retomando el espíritu y personajes principales.\n\n![]({{INLINE_IMAGE:cazafantasmas-apocalipsis-fantasma04-1024x576.jpg}})\n\nLuego del relativo éxito del reflote, hubo que acomodar los elementos para ir aún más allá. En la película de 2021, dirigida por **Jason Reitman** -hijo del director original-, teníamos una construcción narrativa basada en la hija y nietos de **Egon Spengler**.\n\nAl final, aparecían los otros tres compañeros para despedir a su genio espectral en una suerte de homenaje que poco tenía que ver con la diégesis dramática.\n\nPero funcionó.\n\n![]({{INLINE_IMAGE:cazafantasmas-apocalipsis-fantasma02-1024x576.jpg}})\n\nLa gente adoptó a la nueva familia y NECESITABA saber más de los miembros originales. Así arranca Ghostbusters: Apocalipsis Fantasma, mostrando una nueva formación de los Cazafantasmas con la pata Spengler viviendo en Nueva York, en el famoso edificio bomberístico.\n\nNo sabemos cuando, cómo o porqué, pero los cuatro miembros (madre, hija, hijo y novio-marido) ya tienen los trajes, el famoso vehículo, el conocimiento total del proceso y experiencia trabajando en eso de cazar espectros. Una suerte de salto del verosímil que se permite desde el sentimiento nostálgico.\n\nPero no sólo eso… los originales tienen una gran participación en esta parte dirigida por **Gil Kenan**.\n\n![]({{INLINE_IMAGE:cazafantasmas-apocalipsis-fantasma03-1024x576.jpg}})\n\n**Winston Zeddem (Ernie Hudson)** y **Janine Melnitz (Annie Potts)** están encargados de la fuerza Ghostbuster, que es mucho más grande de lo que recordamos. El dinero viene de Winston, y algunas decisiones polémicas también.\n\n**Peter Venkman (Bill Murray)** es un consultor externo experto, que proporciona ayuda cada vez que se requiere y **Ray Stantz (Dan Aykroyd)** sigue teniendo su tienda de artículos esotéricos. No sólo adoptó a **Podcast** (que conocimos en la película anterior), sino que además es el que pone en movimiento la trama con la aparición del objeto que lo destruirá todo.\n\nLos originales se fusionan con los nuevos en una suerte de Avengers de la nostalgia. Una cantidad de personajes gigantesca que conspira un poco con la historia, algunos parecen estar sobrando. Si a eso le sumamos que hay cameos de muchos personajes de la primera y segunda original… tenemos una fiesta del recuerdo.\n\n![]({{INLINE_IMAGE:cazafantasmas-apocalipsis-fantasma01-1024x576.jpg}})\n\nGhostbusters: Apocalipsis Fantasma tiene buenos efectos visuales y buenos climas terroríficos en algunas partes. Situaciones que recuerdan a la primera película, un milagro del cine para pequeños. Los momentos graciosos funcionan (sobre todo por el buen hacer de **Paul Rudd** y **Kumail Nanjiani**) y cada personaje tiene su momento.\n\nPero son taaaaantos los que se paran frente a la cámara que muchas veces se terminan cayendo en arbitrariedades que demuestran que se hizo una cuenta matemática sobre cuanto tiempo debía durar todo, desprendiéndolo de lo que requería la historia. ¿Por qué se insitió con **Finn Wolfhard** cuando su hermana -interpretada por **Mckenna Grace**– tiene un montón por contar?\n\nEstá claro que el plan es continuar, se huelen los spin-offs y las búsquedas comerciales. Sin embargo, la historia funciona, y la película logra transportarnos a un lugar donde todo era mejor. ¿Capaz era mejor hacer algo más transicional y romper todo en una tercera parte?\n\nLo importante es que quienes conozcan la historia (y los que no también) van a poder pasar un buen momento en la sala del cine. Conectando con esa personita que se sentó hace más de 30 años atrás."
+        }
+      ]
+    },
+    {
+      "wp_id": 13444,
+      "title": "Atrapados en lo profundo: los tiburones atacan un avión",
+      "slug": "atrapados-en-lo-profundo-los-tiburones-atacan-un-avion",
+      "originalUrl": "https://elian.neftis.tv/cine/atrapados-en-lo-profundo-los-tiburones-atacan-un-avion/",
+      "publishedAt": "2024-03-15T03:44:00.000Z",
+      "createdAt": "2024-03-15T03:44:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Atrapados en lo profundo",
+          "slug": "atrapados-en-lo-profundo"
+        },
+        {
+          "name": "Aviones",
+          "slug": "aviones"
+        },
+        {
+          "name": "Claudio Fäh",
+          "slug": "claudio-fah"
+        },
+        {
+          "name": "Desastres",
+          "slug": "desastres"
+        },
+        {
+          "name": "Jeremias Amoore",
+          "slug": "jeremias-amoore"
+        },
+        {
+          "name": "No Way Up",
+          "slug": "no-way-up"
+        },
+        {
+          "name": "Phyllis Logan",
+          "slug": "phyllis-logan"
+        },
+        {
+          "name": "Sophie McIntosh",
+          "slug": "sophie-mcintosh"
+        },
+        {
+          "name": "Tiburones",
+          "slug": "tiburones"
+        }
+      ],
+      "description": "Hace años que los escualos se convirtieron en un género en sí mismo. Desde Tiburon, de Steven Spielberg, a las locuras de la productora Asylum -con Sharknado como cabeza de compañía- siempre han sabido ser divertidos y mortíferos. Pero con Atrapados en lo profundo todo toma otro nivel.",
+      "cover": {
+        "filename": "atrapados-en-lo-profundo-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-14/atrapados-en-lo-profundo-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/atrapados-en-lo-profundo-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/atrapados-en-lo-profundo-thumb.jpg",
+        "alt": "",
+        "bytes": 124120
+      },
+      "inlineImages": [
+        {
+          "filename": "atrapados-en-lo-profundo-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/atrapados-en-lo-profundo-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/atrapados-en-lo-profundo-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/atrapados-en-lo-profundo-01-1024x576.jpg",
+          "bytes": 82137
+        },
+        {
+          "filename": "atrapados-en-lo-profundo-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/atrapados-en-lo-profundo-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/atrapados-en-lo-profundo-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/atrapados-en-lo-profundo-02-1024x576.jpg",
+          "bytes": 91041
+        },
+        {
+          "filename": "atrapados-en-lo-profundo-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/atrapados-en-lo-profundo-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/atrapados-en-lo-profundo-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/atrapados-en-lo-profundo-03-1024x576.jpg",
+          "bytes": 62011
+        },
+        {
+          "filename": "atrapados-en-lo-profundo-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/atrapados-en-lo-profundo-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/atrapados-en-lo-profundo-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/atrapados-en-lo-profundo-04-1024x576.jpg",
+          "bytes": 66864
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un subgénero que no parece tener techo\n\nHace años que los escualos se convirtieron en un género en sí mismo. Desde *Tiburon*, de **Steven Spielberg**, a las locuras de la productora *Asylum* -con *Sharknado* como cabeza de compañía- siempre han sabido ser divertidos y mortíferos. Pero con ***Atrapados en lo profundo*** todo toma otro nivel.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un grupo de vacacionistas se ve unido por el destino cuando el avión en el que viajan se desploma en el mar a causa de la explosión de una turbina. La tragedia se torna aún más aterradora cuando, el avión queda suspendido en un peligroso risco submarino. Con el oxígeno disminuyendo rápidamente, los sobrevivientes se ven atrapados en una carrera contrarreloj por la vida, enfrentándose a peligros mortales mientras luchan por mantenerse a flote dentro de una reducida burbuja de aire. La amenaza más aterradora aún está por llegar: hambrientos tiburones rodean el avión, convirtiendo la lucha por sobrevivir en una pesadilla en lo profundo del mar. Cada decisión que tomen determinará quién vive y quién muere."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine de *exploitation* siempre ha sabido acomodarse a las épocas. Basado en situaciones hilarantes y bizarras, este tipo de modelo de producción toma géneros que funcionan y los lleva al paroxismo. Artes marciales, gente de color con música funk, extraterrestres cachondos, aviones / terremotos / barcos / otros desastres, dinosaurios, tiburones… Si apunta a un nicho y vende tickets, es ahí.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/atrapados-en-lo-profundo-01-1024x576.jpg)\n\nHace años que los tiburones funcionan. Pero siempre en recintos más pequeños, primero en películas directo a video (lo que ahora sería directo a streaming) y luego en situaciones de bajo presupuesto. Pocas películas lograban entrar en las productoras grandes.\n\nPor eso, un estreno como el de Atrapados en lo profundo, que sale en más de 120 salas se festeja como un gol para los amantes de los escualos. Pero algo parece crujir debajo de eso.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/atrapados-en-lo-profundo-02-1024x576.jpg)\n\nLa película dirigida por **Claudio Fäh** es una mezcla extraña. Se divide claramente en dos partes: primero es una típica película de desastres en avión, y luego una extraña película de tiburones.\n\nLo que tienen en común ambas partes es su capacidad para no tomarse en serio y no creerle nada a quienes actúan delante de cámara. Los personajes son acartonados y faltos de gracia. Esto en una estructura de supervivencia es casi un insulto.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/atrapados-en-lo-profundo-03-1024x576.jpg)\n\nLo que se agradece es la desfachatez. Vender este producto a una compañía grande debe haber sido difícil, tanto o más que una historia sobre una pileta asesina. Pero ahora esos proyectos tienen luz verde, ¿producto del agotamiento del modelo de franquicias?\n\nEl otro punto a favor son los efectos visuales. Son pocos, pero de calidad.\n\nSí, eso pierde ante el sentimiento bizarro de producciones como *El tiburón de cinco cabezas* o *Los tiburones de arena*, incluso de la ya nombrada saga de *Sharknado* (que tenía efectos superiores a sus primos de bajo presupuesto). Pero ofrecer calidad justifica su existencia en salas comerciales.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/atrapados-en-lo-profundo-04-1024x576.jpg)\n\nLamentablemente, comete un error clave y algo imperdonable: no es divertida. Estructuralmente se pierde en situaciones que no suman, pasteurizando lo que necesitamos… personajes sobreviviendo en algo que parece imposible. Algún que otro sacrificio, y mucho asesinato mala leche.\n\nLos actores, ninguno de alta alcurnia, viven la situación como quien espera la fila para la VTV. Eso le quita épica a algo que por ser ridículo puede ser humanamente reconfortante: la humanidad ante lo imposible, logrando triunfar.\n\nEsto puede ser un primer paso, una búsqueda por profesionalizar géneros exploitation divertidos para los grandes consumidores, una contraofensiva a lo que sucede con el cine en la actualidad. Como siga, depende de sus resultados.\n\nMientras tanto, siempre tendremos esas películas de bajo presupuesto con tiburones mal realizados para volver a disfrutar."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un subgénero que no parece tener techo\n\nHace años que los escualos se convirtieron en un género en sí mismo. Desde *Tiburon*, de **Steven Spielberg**, a las locuras de la productora *Asylum* -con *Sharknado* como cabeza de compañía- siempre han sabido ser divertidos y mortíferos. Pero con ***Atrapados en lo profundo*** todo toma otro nivel.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un grupo de vacacionistas se ve unido por el destino cuando el avión en el que viajan se desploma en el mar a causa de la explosión de una turbina. La tragedia se torna aún más aterradora cuando, el avión queda suspendido en un peligroso risco submarino. Con el oxígeno disminuyendo rápidamente, los sobrevivientes se ven atrapados en una carrera contrarreloj por la vida, enfrentándose a peligros mortales mientras luchan por mantenerse a flote dentro de una reducida burbuja de aire. La amenaza más aterradora aún está por llegar: hambrientos tiburones rodean el avión, convirtiendo la lucha por sobrevivir en una pesadilla en lo profundo del mar. Cada decisión que tomen determinará quién vive y quién muere."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine de *exploitation* siempre ha sabido acomodarse a las épocas. Basado en situaciones hilarantes y bizarras, este tipo de modelo de producción toma géneros que funcionan y los lleva al paroxismo. Artes marciales, gente de color con música funk, extraterrestres cachondos, aviones / terremotos / barcos / otros desastres, dinosaurios, tiburones… Si apunta a un nicho y vende tickets, es ahí.\n\n![]({{INLINE_IMAGE:atrapados-en-lo-profundo-01-1024x576.jpg}})\n\nHace años que los tiburones funcionan. Pero siempre en recintos más pequeños, primero en películas directo a video (lo que ahora sería directo a streaming) y luego en situaciones de bajo presupuesto. Pocas películas lograban entrar en las productoras grandes.\n\nPor eso, un estreno como el de Atrapados en lo profundo, que sale en más de 120 salas se festeja como un gol para los amantes de los escualos. Pero algo parece crujir debajo de eso.\n\n![]({{INLINE_IMAGE:atrapados-en-lo-profundo-02-1024x576.jpg}})\n\nLa película dirigida por **Claudio Fäh** es una mezcla extraña. Se divide claramente en dos partes: primero es una típica película de desastres en avión, y luego una extraña película de tiburones.\n\nLo que tienen en común ambas partes es su capacidad para no tomarse en serio y no creerle nada a quienes actúan delante de cámara. Los personajes son acartonados y faltos de gracia. Esto en una estructura de supervivencia es casi un insulto.\n\n![]({{INLINE_IMAGE:atrapados-en-lo-profundo-03-1024x576.jpg}})\n\nLo que se agradece es la desfachatez. Vender este producto a una compañía grande debe haber sido difícil, tanto o más que una historia sobre una pileta asesina. Pero ahora esos proyectos tienen luz verde, ¿producto del agotamiento del modelo de franquicias?\n\nEl otro punto a favor son los efectos visuales. Son pocos, pero de calidad.\n\nSí, eso pierde ante el sentimiento bizarro de producciones como *El tiburón de cinco cabezas* o *Los tiburones de arena*, incluso de la ya nombrada saga de *Sharknado* (que tenía efectos superiores a sus primos de bajo presupuesto). Pero ofrecer calidad justifica su existencia en salas comerciales.\n\n![]({{INLINE_IMAGE:atrapados-en-lo-profundo-04-1024x576.jpg}})\n\nLamentablemente, comete un error clave y algo imperdonable: no es divertida. Estructuralmente se pierde en situaciones que no suman, pasteurizando lo que necesitamos… personajes sobreviviendo en algo que parece imposible. Algún que otro sacrificio, y mucho asesinato mala leche.\n\nLos actores, ninguno de alta alcurnia, viven la situación como quien espera la fila para la VTV. Eso le quita épica a algo que por ser ridículo puede ser humanamente reconfortante: la humanidad ante lo imposible, logrando triunfar.\n\nEsto puede ser un primer paso, una búsqueda por profesionalizar géneros exploitation divertidos para los grandes consumidores, una contraofensiva a lo que sucede con el cine en la actualidad. Como siga, depende de sus resultados.\n\nMientras tanto, siempre tendremos esas películas de bajo presupuesto con tiburones mal realizados para volver a disfrutar."
+        }
+      ]
+    },
+    {
+      "wp_id": 13447,
+      "title": "Imaginario – Juguete diabólico: los niños y los borrachos nunca mienten",
+      "slug": "imaginario-juguete-diabolico-los-ninos-y-los-borrachos-nunca-mienten",
+      "originalUrl": "https://elian.neftis.tv/cine/imaginario-juguete-diabolico-los-ninos-y-los-borrachos-nunca-mienten/",
+      "publishedAt": "2024-03-08T14:35:00.000Z",
+      "createdAt": "2024-03-08T14:35:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Chauncey",
+          "slug": "chauncey"
+        },
+        {
+          "name": "DeWanda Wise",
+          "slug": "dewanda-wise"
+        },
+        {
+          "name": "Imaginario",
+          "slug": "imaginario"
+        },
+        {
+          "name": "Imaginario: Juguete diabólico",
+          "slug": "imaginario-juguete-diabolico-2"
+        },
+        {
+          "name": "Jeff Wadlow",
+          "slug": "jeff-wadlow"
+        },
+        {
+          "name": "Pyper Braun",
+          "slug": "pyper-braun"
+        }
+      ],
+      "description": "La productora Blumhouse continua con su raid evangelizador de llevar el terror a diferentes espacios. Con una historia original, la casa matriz del horror busca apelar a lo más profundo: la imaginación en la niñez como creación o producto de las zonas más oscuras de lo paranormal. Esto es Imaginario: Juguete diabólico.",
+      "cover": {
+        "filename": "imaginario-juguete-diabolico-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-14/imaginario-juguete-diabolico-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/imaginario-juguete-diabolico-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/imaginario-juguete-diabolico-thumb.jpg",
+        "alt": "",
+        "bytes": 86752
+      },
+      "inlineImages": [
+        {
+          "filename": "imaginario-juguete-diabolico-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/imaginario-juguete-diabolico-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/imaginario-juguete-diabolico-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/imaginario-juguete-diabolico-01-1024x576.jpg",
+          "bytes": 73519
+        },
+        {
+          "filename": "imaginario-juguete-diabolico-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/imaginario-juguete-diabolico-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/imaginario-juguete-diabolico-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/imaginario-juguete-diabolico-02-1024x576.jpg",
+          "bytes": 92747
+        },
+        {
+          "filename": "imaginario-juguete-diabolico-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/imaginario-juguete-diabolico-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/imaginario-juguete-diabolico-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/imaginario-juguete-diabolico-03-1024x576.jpg",
+          "bytes": 43945
+        },
+        {
+          "filename": "imaginario-juguete-diabolico-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/imaginario-juguete-diabolico-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/imaginario-juguete-diabolico-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/imaginario-juguete-diabolico-04-1024x576.jpg",
+          "bytes": 41729
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La verdad escondida en la imaginación\n\nLa productora *Blumhouse* continua con su raid evangelizador de llevar el terror a diferentes espacios. Con una historia original, la casa matriz del horror busca apelar a lo más profundo: la imaginación en la niñez como creación o producto de las zonas más oscuras de lo paranormal. Esto es ***Imaginario: Juguete diabólico***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La historia se centra en Jessica (DeWanda Wise), quien, junto a su familia, se muda de nuevo a su casa de la infancia. Su hijastra menor Alice (Pyper Braun) desarrolla una extraña fijación por un oso de peluche llamado Chauncey que encuentra en el sótano. Alice emprende con el muñeco juegos que empiezan siendo inocentes y se vuelven cada vez más siniestros. A medida que el comportamiento de Alice se vuelve más y más preocupante, Jessica interviene solo para darse cuenta de que Chauncey es mucho más que el oso de peluche que creía que era."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Imaginario; Juguete diabólico es una historia de la redención. De volver a enfrentar los propios demonios. En otros géneros, podría simbolizarse en largas y pesadas conversaciones con profesionales de la salud mental, caminatas pensativas, o charlas con personas queridas.\n\nPero el terror es otra cosa. Y esta película deja de lado cualquier estructura simbólica de lado para contestar la pregunta más incómoda de todas ¿y si los amigos imaginarios realmente existen?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/imaginario-juguete-diabolico-01-1024x576.jpg)\n\nLa imaginación en las infancias es febril. Pueden inventar historias sin lógica ni sentido, pero plenas en imágenes o sentimientos; pueden dejar a un costado el verosímil y entrar de lleno en costas con nuevas reglas con una facilidad apabullante.\n\nO pueden simplemente crear amigos imaginarios con personalidades complejas, historias de vida y relaciones que nunca nadie llega a poder ver.\n\nEn Imaginario; Juguete diabólico todo comienza con una situación pesadillesca, una que **Jessica** (**DeWanda Wise**) parece llevar consigo hace mucho tiempo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/imaginario-juguete-diabolico-02-1024x576.jpg)\n\nElla tiene una historia familiar problemática, y enfrenta esos fantasmas con dibujos en cuentos infantiles que desafían la cobardía de los niños. Además, convive con una pareja que es músico y tiene dos hijas.\n\n¿La madre de ellas? Una mujer tóxica que tiene prohibido verlas.\n\nAsí que Jessica decide volver a su hogar primigenio con esta nueva familia ensamblada. Va a re-descubrir los lugares que frecuentaba, las paredes que pintaba y los vecinos extraños.\n\nPero algo más regresa.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/imaginario-juguete-diabolico-03-1024x576.jpg)\n\n**Chauncey** es un oso de peluche que de alguna forma llama a **Alice** (**Pyper Braun**), la hijastra menor. Es una suerte de entidad capaz de manipular las cosas a su alrededor, y Alice -teniendo que atravesar la situación de separación materna- se aferra a él como una herramienta.\n\nPero cuando aparece una lista escrita por la niña con una suerte de «receta» con diferentes retos (algunos muy sangrientos), se comienza a destrabar en Jessica recuerdos de cuando vivía en ese lugar.\n\nDe alguna manera, Imaginario: Juguete diabólico es una suerte de versión negativa de *Laberinto*, ese clásico de 1986. Aquí también descubrimos que existe un mundo por fuera del mundo, donde una madrastra y una hermana mayor deben ir, en aras de salvar a la pequeña. **Jeff Wadlow**, su director parece haber tomado nota.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/imaginario-juguete-diabolico-04-1024x576.jpg)\n\nLa construcción de Chauncey se va haciendo de a poco, y es bastante correcta. Lo extraño es que el tercer acto es absolutamente diferente a todo el resto. Tiene un trabajo de arte increíble, pero escapa a lo sutil que iban trabajando antes.\n\nImaginario: Juguete diabólico en ese punto se parece más a las películas de antaño. Con un poco más de situaciones terroríficas podría haber sido mós sorprendente aún.\n\nLa película atraviesa cada uno de los tropos genéricos: la psicóloga, la vecina loca, el noviecito bobo, la nena a la que no le creen, el descubrimiento lógico… y esto la hace algo adivinable a medida que avanza. No obstante, el tercer acto dobla un poco las expectativas.\n\nUna de esas historias que podríamos haber encontrado en un local de VHS un sábado a la noche de un otoño en la década del noventa."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La verdad escondida en la imaginación\n\nLa productora *Blumhouse* continua con su raid evangelizador de llevar el terror a diferentes espacios. Con una historia original, la casa matriz del horror busca apelar a lo más profundo: la imaginación en la niñez como creación o producto de las zonas más oscuras de lo paranormal. Esto es ***Imaginario: Juguete diabólico***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La historia se centra en Jessica (DeWanda Wise), quien, junto a su familia, se muda de nuevo a su casa de la infancia. Su hijastra menor Alice (Pyper Braun) desarrolla una extraña fijación por un oso de peluche llamado Chauncey que encuentra en el sótano. Alice emprende con el muñeco juegos que empiezan siendo inocentes y se vuelven cada vez más siniestros. A medida que el comportamiento de Alice se vuelve más y más preocupante, Jessica interviene solo para darse cuenta de que Chauncey es mucho más que el oso de peluche que creía que era."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Imaginario; Juguete diabólico es una historia de la redención. De volver a enfrentar los propios demonios. En otros géneros, podría simbolizarse en largas y pesadas conversaciones con profesionales de la salud mental, caminatas pensativas, o charlas con personas queridas.\n\nPero el terror es otra cosa. Y esta película deja de lado cualquier estructura simbólica de lado para contestar la pregunta más incómoda de todas ¿y si los amigos imaginarios realmente existen?\n\n![]({{INLINE_IMAGE:imaginario-juguete-diabolico-01-1024x576.jpg}})\n\nLa imaginación en las infancias es febril. Pueden inventar historias sin lógica ni sentido, pero plenas en imágenes o sentimientos; pueden dejar a un costado el verosímil y entrar de lleno en costas con nuevas reglas con una facilidad apabullante.\n\nO pueden simplemente crear amigos imaginarios con personalidades complejas, historias de vida y relaciones que nunca nadie llega a poder ver.\n\nEn Imaginario; Juguete diabólico todo comienza con una situación pesadillesca, una que **Jessica** (**DeWanda Wise**) parece llevar consigo hace mucho tiempo.\n\n![]({{INLINE_IMAGE:imaginario-juguete-diabolico-02-1024x576.jpg}})\n\nElla tiene una historia familiar problemática, y enfrenta esos fantasmas con dibujos en cuentos infantiles que desafían la cobardía de los niños. Además, convive con una pareja que es músico y tiene dos hijas.\n\n¿La madre de ellas? Una mujer tóxica que tiene prohibido verlas.\n\nAsí que Jessica decide volver a su hogar primigenio con esta nueva familia ensamblada. Va a re-descubrir los lugares que frecuentaba, las paredes que pintaba y los vecinos extraños.\n\nPero algo más regresa.\n\n![]({{INLINE_IMAGE:imaginario-juguete-diabolico-03-1024x576.jpg}})\n\n**Chauncey** es un oso de peluche que de alguna forma llama a **Alice** (**Pyper Braun**), la hijastra menor. Es una suerte de entidad capaz de manipular las cosas a su alrededor, y Alice -teniendo que atravesar la situación de separación materna- se aferra a él como una herramienta.\n\nPero cuando aparece una lista escrita por la niña con una suerte de «receta» con diferentes retos (algunos muy sangrientos), se comienza a destrabar en Jessica recuerdos de cuando vivía en ese lugar.\n\nDe alguna manera, Imaginario: Juguete diabólico es una suerte de versión negativa de *Laberinto*, ese clásico de 1986. Aquí también descubrimos que existe un mundo por fuera del mundo, donde una madrastra y una hermana mayor deben ir, en aras de salvar a la pequeña. **Jeff Wadlow**, su director parece haber tomado nota.\n\n![]({{INLINE_IMAGE:imaginario-juguete-diabolico-04-1024x576.jpg}})\n\nLa construcción de Chauncey se va haciendo de a poco, y es bastante correcta. Lo extraño es que el tercer acto es absolutamente diferente a todo el resto. Tiene un trabajo de arte increíble, pero escapa a lo sutil que iban trabajando antes.\n\nImaginario: Juguete diabólico en ese punto se parece más a las películas de antaño. Con un poco más de situaciones terroríficas podría haber sido mós sorprendente aún.\n\nLa película atraviesa cada uno de los tropos genéricos: la psicóloga, la vecina loca, el noviecito bobo, la nena a la que no le creen, el descubrimiento lógico… y esto la hace algo adivinable a medida que avanza. No obstante, el tercer acto dobla un poco las expectativas.\n\nUna de esas historias que podríamos haber encontrado en un local de VHS un sábado a la noche de un otoño en la década del noventa."
+        }
+      ]
+    },
+    {
+      "wp_id": 13452,
+      "title": "Kung Fu Panda 4: todavía funciona",
+      "slug": "kung-fu-panda-4-todavia-funciona",
+      "originalUrl": "https://elian.neftis.tv/cine/kung-fu-panda-4-todavia-funciona/",
+      "publishedAt": "2024-03-07T15:02:00.000Z",
+      "createdAt": "2024-03-07T15:02:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Awkwafina",
+          "slug": "awkwafina"
+        },
+        {
+          "name": "Bryan Cranston",
+          "slug": "bryan-cranston"
+        },
+        {
+          "name": "Jack Black",
+          "slug": "jack-black"
+        },
+        {
+          "name": "James Hong",
+          "slug": "james-hong"
+        },
+        {
+          "name": "Kung Fu Panda",
+          "slug": "kung-fu-panda"
+        },
+        {
+          "name": "Kung Fu Panda 4",
+          "slug": "kung-fu-panda-4"
+        },
+        {
+          "name": "Po",
+          "slug": "po"
+        }
+      ],
+      "description": "Mucha agua ha pasado debajo del puente en Po (Jack Black), un oso panda que supo encontrar su destino, re-encontrarse con su familia, enfrentar a propios y extraños, para convertirse en un guerrero legendario. Y cuando parecía que no había más historias… Kung Fu Panda 4 nos golpea en la cara con colores, buenos chistes y mucho ángel.",
+      "cover": {
+        "filename": "kung-fu-panda4-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-14/kung-fu-panda4-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/kung-fu-panda4-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/kung-fu-panda4-thumb.jpg",
+        "alt": "",
+        "bytes": 325204
+      },
+      "inlineImages": [
+        {
+          "filename": "kung-fu-panda4-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/kung-fu-panda4-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/kung-fu-panda4-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/kung-fu-panda4-01-1024x576.jpg",
+          "bytes": 56491
+        },
+        {
+          "filename": "kung-fu-panda4-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/kung-fu-panda4-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/kung-fu-panda4-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/kung-fu-panda4-03-1024x576.jpg",
+          "bytes": 87222
+        },
+        {
+          "filename": "kung-fu-panda4-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/kung-fu-panda4-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/kung-fu-panda4-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/kung-fu-panda4-02-1024x576.jpg",
+          "bytes": 52192
+        },
+        {
+          "filename": "kung-fu-panda4-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/kung-fu-panda4-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/kung-fu-panda4-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/kung-fu-panda4-04-1024x576.jpg",
+          "bytes": 67965
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Regresa el Panda más atlético de todos\n\nMucha agua ha pasado debajo del puente en **Po** (**Jack Black**), un oso panda que supo encontrar su destino, re-encontrarse con su familia, enfrentar a propios y extraños, para convertirse en un guerrero legendario. Y cuando parecía que no había más historias… ***Kung Fu Panda 4*** nos golpea en la cara con colores, buenos chistes y mucho ángel.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después de varias aventuras Po, el Guerrero Dragón, es llamado por el destino para… tomarse un descanso. Específicamente, se le pide que se convierta en el líder espiritual del Valle de la Paz. Y necesita, entonces, entrenar rápidamente a un nuevo Guerrero Dragón antes de poder asumir su nuevo y elevado cargo. Pero una malvada y poderosa hechicera, La Camaleona, una pequeña reptil -que puede transformarse en cualquier criatura, grande o chica- ha puesto sus avariciosos y brillantes ojos en el Bastón de la Sabiduría de Po, que le daría el poder de volver a convocar a todos los maestros villanos que Po ha derrotado en el reino de los espíritus."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Pocas franquicias aguantan el peso de cuatro películas de calidad. *John Wick* lo logró hace muy poco, y afortunadamente lo mismo sucede con Kung Fu Panda.\n\nVolver al barrio se siente natural, fresco y querible. Pareciera que cada personaje nos estaba esperando con los brazos abiertos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/kung-fu-panda4-01-1024x576.jpg)\n\nLa estructura es algo forzada pero lógica: Po debe cambiar. No puede seguir siendo el héroe, debe comenzar su camino a ser mentor. Ya explotó físicamente todo lo necesario, es momento de trabajar la mente… y la calma.\n\nAlgo imposible para este personaje.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/kung-fu-panda4-03-1024x576.jpg)\n\nLa posibilidad narrativa de tener un nuevo villano capaz de canalizar a cualquier otro villano puede parecer algo perezosa. Pero logra despegarse apelando a otro recurso ¿y si traemos a todos los villanos de antaño?\n\nAsí, la cuarta parte se siente más como un gran epílogo que otro escalón a algo que continúe. Claro que las reglas las dicta el mercado, pero la historia podría terminar acá por todo lo alto.\n\nLa Camaleona es un personaje gráficamente potente, y una gran adición a la cantera de malosos de esta franquicia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/kung-fu-panda4-02-1024x576.jpg)\n\nClaro que para enfrentar esto, Po no va a estar solo. Ante la falta de los cinco grandes del buen karate (que para mi es lo más achacable a la película) aparece un nuevo personaje: una zorra ladrona llamada Zhen en la voz de… adivinen. ¡**Awkwafina**!\n\nLa mujer que más animales ha doblado en estos años construye un buen personaje, que lamentablemente siempre se parece a Awkwafina hablando.\n\nPero quienes se llevan el premio a los mejores jugadores de este partido son el **Sr. Ping** (el padre adoptivo de Po, con la voz de **James Hong**) y **Li** (el padre biológico de Po, con la voz de **Bryan Cranston**). Ambos padres del protagonista se embarcan en una aventura propia que une caminos al final, sumando comedia y buenos momentos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/kung-fu-panda4-04-1024x576.jpg)\n\nGráficamente la saga se pone cada vez mejor. Los colores, las texturas y la limpieza en las escenas de acción, son una delicia para ver en pantalla gigante. Si a eso le sumamos un humor fino, con mucho chiste construido con tiempo y buen timing, estamos ante una buena chance de compartir con los más pequeños algo de calidad.\n\nKung Fu Panda es ideal para todo tipo de público, es inteligente, tiene corazón y además no deja de lado lo estético. El mensaje final siempre es hermoso, lo que vuelve a demostrar porque son necesarios estos relatos para las infancias.\n\nSe puede ser poderoso, bondadoso, familiero, honesto y panzón."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Regresa el Panda más atlético de todos\n\nMucha agua ha pasado debajo del puente en **Po** (**Jack Black**), un oso panda que supo encontrar su destino, re-encontrarse con su familia, enfrentar a propios y extraños, para convertirse en un guerrero legendario. Y cuando parecía que no había más historias… ***Kung Fu Panda 4*** nos golpea en la cara con colores, buenos chistes y mucho ángel.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después de varias aventuras Po, el Guerrero Dragón, es llamado por el destino para… tomarse un descanso. Específicamente, se le pide que se convierta en el líder espiritual del Valle de la Paz. Y necesita, entonces, entrenar rápidamente a un nuevo Guerrero Dragón antes de poder asumir su nuevo y elevado cargo. Pero una malvada y poderosa hechicera, La Camaleona, una pequeña reptil -que puede transformarse en cualquier criatura, grande o chica- ha puesto sus avariciosos y brillantes ojos en el Bastón de la Sabiduría de Po, que le daría el poder de volver a convocar a todos los maestros villanos que Po ha derrotado en el reino de los espíritus."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Pocas franquicias aguantan el peso de cuatro películas de calidad. *John Wick* lo logró hace muy poco, y afortunadamente lo mismo sucede con Kung Fu Panda.\n\nVolver al barrio se siente natural, fresco y querible. Pareciera que cada personaje nos estaba esperando con los brazos abiertos.\n\n![]({{INLINE_IMAGE:kung-fu-panda4-01-1024x576.jpg}})\n\nLa estructura es algo forzada pero lógica: Po debe cambiar. No puede seguir siendo el héroe, debe comenzar su camino a ser mentor. Ya explotó físicamente todo lo necesario, es momento de trabajar la mente… y la calma.\n\nAlgo imposible para este personaje.\n\n![]({{INLINE_IMAGE:kung-fu-panda4-03-1024x576.jpg}})\n\nLa posibilidad narrativa de tener un nuevo villano capaz de canalizar a cualquier otro villano puede parecer algo perezosa. Pero logra despegarse apelando a otro recurso ¿y si traemos a todos los villanos de antaño?\n\nAsí, la cuarta parte se siente más como un gran epílogo que otro escalón a algo que continúe. Claro que las reglas las dicta el mercado, pero la historia podría terminar acá por todo lo alto.\n\nLa Camaleona es un personaje gráficamente potente, y una gran adición a la cantera de malosos de esta franquicia.\n\n![]({{INLINE_IMAGE:kung-fu-panda4-02-1024x576.jpg}})\n\nClaro que para enfrentar esto, Po no va a estar solo. Ante la falta de los cinco grandes del buen karate (que para mi es lo más achacable a la película) aparece un nuevo personaje: una zorra ladrona llamada Zhen en la voz de… adivinen. ¡**Awkwafina**!\n\nLa mujer que más animales ha doblado en estos años construye un buen personaje, que lamentablemente siempre se parece a Awkwafina hablando.\n\nPero quienes se llevan el premio a los mejores jugadores de este partido son el **Sr. Ping** (el padre adoptivo de Po, con la voz de **James Hong**) y **Li** (el padre biológico de Po, con la voz de **Bryan Cranston**). Ambos padres del protagonista se embarcan en una aventura propia que une caminos al final, sumando comedia y buenos momentos.\n\n![]({{INLINE_IMAGE:kung-fu-panda4-04-1024x576.jpg}})\n\nGráficamente la saga se pone cada vez mejor. Los colores, las texturas y la limpieza en las escenas de acción, son una delicia para ver en pantalla gigante. Si a eso le sumamos un humor fino, con mucho chiste construido con tiempo y buen timing, estamos ante una buena chance de compartir con los más pequeños algo de calidad.\n\nKung Fu Panda es ideal para todo tipo de público, es inteligente, tiene corazón y además no deja de lado lo estético. El mensaje final siempre es hermoso, lo que vuelve a demostrar porque son necesarios estos relatos para las infancias.\n\nSe puede ser poderoso, bondadoso, familiero, honesto y panzón."
+        }
+      ]
+    },
+    {
+      "wp_id": 13441,
+      "title": "Duna – Parte 2: Guerra de guerrillas en modo espacial",
+      "slug": "duna-parte-2-guerra-de-guerrillas-en-modo-espacial",
+      "originalUrl": "https://elian.neftis.tv/cine/duna-parte-2-guerra-de-guerrillas-en-modo-espacial/",
+      "publishedAt": "2024-03-01T02:21:00.000Z",
+      "createdAt": "2024-03-01T02:21:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Austin Butler",
+          "slug": "austin-butler"
+        },
+        {
+          "name": "Bene Gesserit",
+          "slug": "bene-gesserit"
+        },
+        {
+          "name": "Christopher Walken",
+          "slug": "christopher-walken"
+        },
+        {
+          "name": "dave bautista",
+          "slug": "dave-bautista"
+        },
+        {
+          "name": "Denis Villeneuve",
+          "slug": "denis-villeneuve"
+        },
+        {
+          "name": "Duna",
+          "slug": "duna"
+        },
+        {
+          "name": "Duna: Parte 2",
+          "slug": "duna-parte-2"
+        },
+        {
+          "name": "Dune",
+          "slug": "dune"
+        },
+        {
+          "name": "Florence Pugh",
+          "slug": "florence-pugh"
+        },
+        {
+          "name": "Hans Zimmer",
+          "slug": "hans-zimmer"
+        },
+        {
+          "name": "Josh Brolin",
+          "slug": "josh-brolin"
+        },
+        {
+          "name": "Léa Seydoux",
+          "slug": "lea-seydoux"
+        },
+        {
+          "name": "Óscar Javier Bardem",
+          "slug": "oscar-javier-bardem"
+        },
+        {
+          "name": "Rebecca Ferguson",
+          "slug": "rebecca-ferguson"
+        },
+        {
+          "name": "Stellan Skarsgård",
+          "slug": "stellan-skarsgard"
+        },
+        {
+          "name": "Timothée Chalamet",
+          "slug": "timothee-chalamet"
+        },
+        {
+          "name": "Zendaya",
+          "slug": "zendaya"
+        }
+      ],
+      "description": "El director responsable de Arrival y Enemy, vuelve a las arenosas fuentes de Arrakis para continuar la batalla por el control del poder, la venganza de la casa de Atreides y las maquinaciones de las Bene Gesserit. Duna: Parte 2 es una experiencia fuera de este mundo.",
+      "cover": {
+        "filename": "dune2-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-14/dune2-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dune2-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dune2-thumbnail.jpg",
+        "alt": "",
+        "bytes": 69162
+      },
+      "inlineImages": [
+        {
+          "filename": "dune2-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dune2-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dune2-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/dune2-01-1024x576.jpg",
+          "bytes": 70424
+        },
+        {
+          "filename": "dune2-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dune2-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dune2-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/dune2-03-1024x576.jpg",
+          "bytes": 67591
+        },
+        {
+          "filename": "dune2-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dune2-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dune2-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/dune2-02-1024x576.jpg",
+          "bytes": 76449
+        },
+        {
+          "filename": "dune2-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dune2-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dune2-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/dune2-04-1024x576.jpg",
+          "bytes": 107394
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Denis Villeneuve vuelve sobre los Fremen\n\nEl director responsable de *Arrival* y *Enemy*, vuelve a las arenosas fuentes de *Arrakis* para continuar la batalla por el control del poder, la venganza de la casa de *Atreides* y las maquinaciones de las *Bene Gesserit*. ***Duna: Parte 2*** es una experiencia fuera de este mundo.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El viaje mítico de Paul Atreides continúa mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. El comienzo de un viaje espiritual y marcial para convertirse en mesías, mientras intenta evitar el horrible pero inevitable futuro que ha presenciado: una Guerra Santa en su nombre, que se extiende por todo el universo conocido"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Denis Villeneuve** es un autor. Lo dejó claro hace tiempo, y ha sido constante. Su cine no es de consumo rápido o franquiciado. Como director, lo amás o te es demasiado ominoso.\n\n***Dune***, la novela de **Frank Herbert**, tiene un sentimiento similar. Es una obra seminal de la ciencia ficción especulativa, es gigante y compleja. Casi que es un suicidio autoral hacerse cargo de ella. Pero como antaño lo hizo **David Lynch**, el director canadiense tomó las riendas para convertir el clásico en algo popular en este milenio.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dune2-01-1024x576.jpg)\n\nDuna: Parte 2 es todo lo que contó la primera parte, pero mucho más.\n\nLa música de **Hans Zimmer** es aún más épica y tiene mayor presencia; los efectos visuales y la fotografía nos llevan a un mundo diferente al nuestro con escenas inolvidables; el variado elenco nos sorprende o reconfirma nuestros gustos actorales; y de fondo queda la obra.\n\nPorque Villeneuve ha logrado lo impensando: poder adaptar algo de un dispositivo a otro, sin perder lo que lo hacía único, pero sin perjudicar al relato audiovisual. Algo similar a lo realizado por **Peter Jackson** en la trilogía de *El Señor de los Anillos*.\n\nLa obra original es gigante. Y tiene conceptos que aún (y con dos películas a cuestas) Denis ni nombró. Pero sin embargo ahí está Duna.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dune2-03-1024x576.jpg)\n\nRealizativamente Duna: Parte 2 es un espectáculo visual mayúsculo. Pocas veces visto. Vivir esa experiencia en el IMAX es una manera de volverse a enamorar del séptimo arte.\n\nCada tiempo, cada compás del montaje, cada tamaño de plano parece ser perfecto. El esculpir del tiempo del que hablaba **Andréi Tarkovski** en su máxima expresión. Nada parece librado al azar.\n\nSi la primera parte tardaba en arrancar era para darle entidad a esta parte. Vuelvo a la trilogía de **Tolkien**: si no conocíamos bien a la comunidad del anillo, nada tenía sentido en las dos continuaciones. El camino del protagonista (un muy correcto **Timothée Chalamet**) es más claro y con sus claroscuros definidos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dune2-02-1024x576.jpg)\n\nLa secuencia de la que todos se quejaban de su falta, la cabalgata en gusano de arena, logra sorprender y quitar el aliento en partes iguales. Un grado de épica que convierte esta saga en un clásico total.\n\nY hacía tiempo que no aparecían nuevos clásicos.\n\nTodos aprendimos a amar al *Universo Cinematográfico de Marvel* o a la saga de *Rápidos y Furiosos*. Pero esto es otra cosa.\n\nLas maquinaciones de las mujeres que mueven este universo, personificadas en las ponzoñosas Bene Gesserit, y la estructura de batallas en tierra Fremen de Guerras de Guerrillas le insumen a Duna un argumento adulto y no pre-masticado.\n\nNo es una película pasatista, no es una película *no-brainer*. Podrá gustarte o no, pero a la salida de la sala te invade un agotamiento físico, por algún lado te interpela.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dune2-04-1024x576.jpg)\n\n**Zendaya, Josh Brolin, Austin Butler, Florence Pugh, Léa Seydoux, Stellan Skarsgård** y **Dave Bautista** tienen sus momentos para brillar. Pero lo realizado por **Rebecca Ferguson, Christopher Walken** y **Óscar Javier Bardem** es de otro nivel.\n\nDuna: Parte 2 es una gota de esperanza en un desierto de franquicias sin alma y algo desvencijadas, que agotaron una fórmula que acentúa lo desnudo que está el rey. Es una apuesta -con mucho que perder- a un modelo adulto y profundo.\n\nNo deja de lado el valor del espectáculo, pero bebiéndolo con moderación. Sin lugar a dudas, la llegada de un nuevo Mesías, de esos que hacen falta desde que apareció el falso profeta de las novelas *Young Adults*. Denis Villeneuve volvió a hacernos creer que otro mundo es posible."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Denis Villeneuve vuelve sobre los Fremen\n\nEl director responsable de *Arrival* y *Enemy*, vuelve a las arenosas fuentes de *Arrakis* para continuar la batalla por el control del poder, la venganza de la casa de *Atreides* y las maquinaciones de las *Bene Gesserit*. ***Duna: Parte 2*** es una experiencia fuera de este mundo.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El viaje mítico de Paul Atreides continúa mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. El comienzo de un viaje espiritual y marcial para convertirse en mesías, mientras intenta evitar el horrible pero inevitable futuro que ha presenciado: una Guerra Santa en su nombre, que se extiende por todo el universo conocido"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Denis Villeneuve** es un autor. Lo dejó claro hace tiempo, y ha sido constante. Su cine no es de consumo rápido o franquiciado. Como director, lo amás o te es demasiado ominoso.\n\n***Dune***, la novela de **Frank Herbert**, tiene un sentimiento similar. Es una obra seminal de la ciencia ficción especulativa, es gigante y compleja. Casi que es un suicidio autoral hacerse cargo de ella. Pero como antaño lo hizo **David Lynch**, el director canadiense tomó las riendas para convertir el clásico en algo popular en este milenio.\n\n![]({{INLINE_IMAGE:dune2-01-1024x576.jpg}})\n\nDuna: Parte 2 es todo lo que contó la primera parte, pero mucho más.\n\nLa música de **Hans Zimmer** es aún más épica y tiene mayor presencia; los efectos visuales y la fotografía nos llevan a un mundo diferente al nuestro con escenas inolvidables; el variado elenco nos sorprende o reconfirma nuestros gustos actorales; y de fondo queda la obra.\n\nPorque Villeneuve ha logrado lo impensando: poder adaptar algo de un dispositivo a otro, sin perder lo que lo hacía único, pero sin perjudicar al relato audiovisual. Algo similar a lo realizado por **Peter Jackson** en la trilogía de *El Señor de los Anillos*.\n\nLa obra original es gigante. Y tiene conceptos que aún (y con dos películas a cuestas) Denis ni nombró. Pero sin embargo ahí está Duna.\n\n![]({{INLINE_IMAGE:dune2-03-1024x576.jpg}})\n\nRealizativamente Duna: Parte 2 es un espectáculo visual mayúsculo. Pocas veces visto. Vivir esa experiencia en el IMAX es una manera de volverse a enamorar del séptimo arte.\n\nCada tiempo, cada compás del montaje, cada tamaño de plano parece ser perfecto. El esculpir del tiempo del que hablaba **Andréi Tarkovski** en su máxima expresión. Nada parece librado al azar.\n\nSi la primera parte tardaba en arrancar era para darle entidad a esta parte. Vuelvo a la trilogía de **Tolkien**: si no conocíamos bien a la comunidad del anillo, nada tenía sentido en las dos continuaciones. El camino del protagonista (un muy correcto **Timothée Chalamet**) es más claro y con sus claroscuros definidos.\n\n![]({{INLINE_IMAGE:dune2-02-1024x576.jpg}})\n\nLa secuencia de la que todos se quejaban de su falta, la cabalgata en gusano de arena, logra sorprender y quitar el aliento en partes iguales. Un grado de épica que convierte esta saga en un clásico total.\n\nY hacía tiempo que no aparecían nuevos clásicos.\n\nTodos aprendimos a amar al *Universo Cinematográfico de Marvel* o a la saga de *Rápidos y Furiosos*. Pero esto es otra cosa.\n\nLas maquinaciones de las mujeres que mueven este universo, personificadas en las ponzoñosas Bene Gesserit, y la estructura de batallas en tierra Fremen de Guerras de Guerrillas le insumen a Duna un argumento adulto y no pre-masticado.\n\nNo es una película pasatista, no es una película *no-brainer*. Podrá gustarte o no, pero a la salida de la sala te invade un agotamiento físico, por algún lado te interpela.\n\n![]({{INLINE_IMAGE:dune2-04-1024x576.jpg}})\n\n**Zendaya, Josh Brolin, Austin Butler, Florence Pugh, Léa Seydoux, Stellan Skarsgård** y **Dave Bautista** tienen sus momentos para brillar. Pero lo realizado por **Rebecca Ferguson, Christopher Walken** y **Óscar Javier Bardem** es de otro nivel.\n\nDuna: Parte 2 es una gota de esperanza en un desierto de franquicias sin alma y algo desvencijadas, que agotaron una fórmula que acentúa lo desnudo que está el rey. Es una apuesta -con mucho que perder- a un modelo adulto y profundo.\n\nNo deja de lado el valor del espectáculo, pero bebiéndolo con moderación. Sin lugar a dudas, la llegada de un nuevo Mesías, de esos que hacen falta desde que apareció el falso profeta de las novelas *Young Adults*. Denis Villeneuve volvió a hacernos creer que otro mundo es posible."
+        }
+      ]
+    },
+    {
+      "wp_id": 13438,
+      "title": "Ferrari: la ordinaria vida de alguien extraordinario",
+      "slug": "ferrari-la-ordinaria-vida-de-alguien-extraordinario",
+      "originalUrl": "https://elian.neftis.tv/cine/ferrari-la-ordinaria-vida-de-alguien-extraordinario/",
+      "publishedAt": "2024-02-09T23:45:00.000Z",
+      "createdAt": "2024-02-09T23:45:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Adam Driver",
+          "slug": "adam-driver"
+        },
+        {
+          "name": "Ferrari",
+          "slug": "ferrari"
+        },
+        {
+          "name": "Michael Mann",
+          "slug": "michael-mann"
+        },
+        {
+          "name": "Penélope Cruz",
+          "slug": "penelope-cruz"
+        },
+        {
+          "name": "Shailene Woodley",
+          "slug": "shailene-woodley"
+        }
+      ],
+      "description": "Michael Mann vuelve a las pistas. Un director que se acomodó siempre a las nuevas tecnologías y que se siente cómodo en diferentes géneros. Acá con una triada actoral potente conformada por Adam Driver, Penélope Cruz y Shailene Woodley, relata la historia de la carrera por el control de la Fórmula 1 en la década del cincuenta. Este es un relato sobre una parte de la vida de Ferrari.",
+      "cover": {
+        "filename": "ferrari-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-14/ferrari-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/ferrari-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ferrari-thumb.jpg",
+        "alt": "",
+        "bytes": 79552
+      },
+      "inlineImages": [
+        {
+          "filename": "ferrari-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/ferrari-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ferrari-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/ferrari-01-1024x576.jpg",
+          "bytes": 149357
+        },
+        {
+          "filename": "ferrari-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/ferrari-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ferrari-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/ferrari-03-1024x576.jpg",
+          "bytes": 92858
+        },
+        {
+          "filename": "ferrari-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/ferrari-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ferrari-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/ferrari-02-1024x576.jpg",
+          "bytes": 70671
+        },
+        {
+          "filename": "ferrari-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/ferrari-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ferrari-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/ferrari-04-1024x576.jpg",
+          "bytes": 75437
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La velocidad de la recta final\n\n**Michael Mann** vuelve a las pistas. Un director que se acomodó siempre a las nuevas tecnologías y que se siente cómodo en diferentes géneros. Acá con una triada actoral potente conformada por **Adam Driver**, **Penélope Cruz** y **Shailene Woodley**, relata la historia de la carrera por el control de la Fórmula 1 en la década del cincuenta. Este es un relato sobre una parte de la vida de ***Ferrari***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Durante el verano de 1957, detrás del espectáculo de la Fórmula 1, el expiloto Enzo Ferrari (Adam Driver) está en crisis y la quiebra amenaza su fábrica automotriz que diez años atrás construyó junto con su esposa Laura (Penélope Cruz). El volátil matrimonio de Enzo también ha sido afectado por la pérdida de su hijo Dino y el reconocimiento de un hijo nacido fuera del matrimonio, Piero, concebido con Lina Lardi (Shailene Woodley). Enzo deberá enfrentar algunos puntos de inflexión como la presión financiera para aumentar la productividad, lo que significa ir en contra de su antiguo deseo de producir solo autos de carrera. Mientras tanto, la pasión de sus pilotos por ganar la traicionera carrera de 1.000 millas a través de Italia, la Mille Miglia los empujará al límite."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay algo en las historias reales que atraen, la capacidad de ver algo que fue extraordinario para una generación pero que en realidad descansa en lo que podría ser nuestro día a día ordinario. Y Ferrari no es la excepción.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/ferrari-01-1024x576.jpg)\n\nNo es necesario ser amante de las carreras para entrar en la historia. Luego de una secuencia que re-crea el registro que se realizaba antaño de las pistas y sus vehículos (de una factoría bastante pobre) todo es drama familiar y burocrático.\n\nLa pimienta italiana es el ingrediente que eleva las discusiones y las intrigas a una nota un poco mayor. La exageración de Cruz -junto a su inglés precario- le da verosímil a una actitud altanera e irrespetuosa, siempre en el límite de los gritos y un poco más.\n\nAlgunas discusiones entre Enzo y Laura parecen sacadas de *Esperando la Carroza*, aunque acá van un poco más allá y disparan un arma.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/ferrari-03-1024x576.jpg)\n\nFerrari toma un momento de quiebre en la vida de su creador. La competencia con otras marcas para llegar al mejor tiempo en realizar una vuelta y un cambio de paradigma en el espectáculo de la Fórmula 1 ponen a Enzo en una encerrona incómoda.\n\nAdam Driver encarna esa confusión y sensación de ser un pez fuera del agua. Un pez que era el rey del estanque.\n\nY cómo toda prueba, las consecuencias de forzar la física de equipos en velocidad va a traer muchos malos tragos para Ferrari y todo su círculo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/ferrari-02-1024x576.jpg)\n\nLina Lardi (Shailene Woodley) viene a mostrar la parte oculta del patriarca. Una amante oficial, que crió un hijo a las sombras de la esposa de Enzo pero que casi todo el resto de la población del pueblo conoce.\n\nLina es alguien que espera. Y siempre lo hizo. Es bondadosa, joven, bella y leal.\n\nPero sigue a las sombras.\n\nLa competencia corporativa y los problemas financieros van a poner a prueba la relación hacia límites desconocidos. Lo de Woodley ya no es sorpresa, logra ser efectiva y certera con lo que busca comunicar y siempre anteponiendo una angelada personalidad, con algo de fuego escondido.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/ferrari-04-1024x576.jpg)\n\nLos problemas financieros comienzan a llevar hacia la mitad del relato a Ferrari hacia una zona más cercana a *Succession* que a una biopic histórica. ¿Qué puede pasar entre un hombre preocupado por una industria que lo fagocita, una esposa que lo detesta y una amante que quiere que su hijo lleve su apellido?\n\nCada uno de esos elementos convergen en una prueba final: la *Mille Miglia*, una batalla en cuatro ruedas de mil millas en donde todo se pone de manifiesto. La templanza de sus pilotos (de los que conocemos poco para su potencialidad), la tecnología de Ferrari y la apuesta de Enzo.\n\nUn drama familiar con tintes de conspiración corporativa que se equilibra por el buen hacer interpretativo de sus figuras."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La velocidad de la recta final\n\n**Michael Mann** vuelve a las pistas. Un director que se acomodó siempre a las nuevas tecnologías y que se siente cómodo en diferentes géneros. Acá con una triada actoral potente conformada por **Adam Driver**, **Penélope Cruz** y **Shailene Woodley**, relata la historia de la carrera por el control de la Fórmula 1 en la década del cincuenta. Este es un relato sobre una parte de la vida de ***Ferrari***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Durante el verano de 1957, detrás del espectáculo de la Fórmula 1, el expiloto Enzo Ferrari (Adam Driver) está en crisis y la quiebra amenaza su fábrica automotriz que diez años atrás construyó junto con su esposa Laura (Penélope Cruz). El volátil matrimonio de Enzo también ha sido afectado por la pérdida de su hijo Dino y el reconocimiento de un hijo nacido fuera del matrimonio, Piero, concebido con Lina Lardi (Shailene Woodley). Enzo deberá enfrentar algunos puntos de inflexión como la presión financiera para aumentar la productividad, lo que significa ir en contra de su antiguo deseo de producir solo autos de carrera. Mientras tanto, la pasión de sus pilotos por ganar la traicionera carrera de 1.000 millas a través de Italia, la Mille Miglia los empujará al límite."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay algo en las historias reales que atraen, la capacidad de ver algo que fue extraordinario para una generación pero que en realidad descansa en lo que podría ser nuestro día a día ordinario. Y Ferrari no es la excepción.\n\n![]({{INLINE_IMAGE:ferrari-01-1024x576.jpg}})\n\nNo es necesario ser amante de las carreras para entrar en la historia. Luego de una secuencia que re-crea el registro que se realizaba antaño de las pistas y sus vehículos (de una factoría bastante pobre) todo es drama familiar y burocrático.\n\nLa pimienta italiana es el ingrediente que eleva las discusiones y las intrigas a una nota un poco mayor. La exageración de Cruz -junto a su inglés precario- le da verosímil a una actitud altanera e irrespetuosa, siempre en el límite de los gritos y un poco más.\n\nAlgunas discusiones entre Enzo y Laura parecen sacadas de *Esperando la Carroza*, aunque acá van un poco más allá y disparan un arma.\n\n![]({{INLINE_IMAGE:ferrari-03-1024x576.jpg}})\n\nFerrari toma un momento de quiebre en la vida de su creador. La competencia con otras marcas para llegar al mejor tiempo en realizar una vuelta y un cambio de paradigma en el espectáculo de la Fórmula 1 ponen a Enzo en una encerrona incómoda.\n\nAdam Driver encarna esa confusión y sensación de ser un pez fuera del agua. Un pez que era el rey del estanque.\n\nY cómo toda prueba, las consecuencias de forzar la física de equipos en velocidad va a traer muchos malos tragos para Ferrari y todo su círculo.\n\n![]({{INLINE_IMAGE:ferrari-02-1024x576.jpg}})\n\nLina Lardi (Shailene Woodley) viene a mostrar la parte oculta del patriarca. Una amante oficial, que crió un hijo a las sombras de la esposa de Enzo pero que casi todo el resto de la población del pueblo conoce.\n\nLina es alguien que espera. Y siempre lo hizo. Es bondadosa, joven, bella y leal.\n\nPero sigue a las sombras.\n\nLa competencia corporativa y los problemas financieros van a poner a prueba la relación hacia límites desconocidos. Lo de Woodley ya no es sorpresa, logra ser efectiva y certera con lo que busca comunicar y siempre anteponiendo una angelada personalidad, con algo de fuego escondido.\n\n![]({{INLINE_IMAGE:ferrari-04-1024x576.jpg}})\n\nLos problemas financieros comienzan a llevar hacia la mitad del relato a Ferrari hacia una zona más cercana a *Succession* que a una biopic histórica. ¿Qué puede pasar entre un hombre preocupado por una industria que lo fagocita, una esposa que lo detesta y una amante que quiere que su hijo lleve su apellido?\n\nCada uno de esos elementos convergen en una prueba final: la *Mille Miglia*, una batalla en cuatro ruedas de mil millas en donde todo se pone de manifiesto. La templanza de sus pilotos (de los que conocemos poco para su potencialidad), la tecnología de Ferrari y la apuesta de Enzo.\n\nUn drama familiar con tintes de conspiración corporativa que se equilibra por el buen hacer interpretativo de sus figuras."
+        }
+      ]
+    },
+    {
+      "wp_id": 13369,
+      "title": "Jack en la Caja Maldita: El Ascenso – La necesidad de nuevos monstruos",
+      "slug": "jack-en-la-caja-maldita-el-ascenso-la-necesidad-de-nuevos-monstruos",
+      "originalUrl": "https://elian.neftis.tv/cine/jack-en-la-caja-maldita-el-ascenso-la-necesidad-de-nuevos-monstruos/",
+      "publishedAt": "2024-02-01T23:17:00.000Z",
+      "createdAt": "2024-02-01T23:17:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Isabella Colby Browne",
+          "slug": "isabella-colby-browne"
+        },
+        {
+          "name": "Jack en la Caja Maldita: El Ascenso",
+          "slug": "jack-en-la-caja-maldita-el-ascenso"
+        },
+        {
+          "name": "Lawrence Fowler",
+          "slug": "lawrence-fowler"
+        },
+        {
+          "name": "The Jack in the Box",
+          "slug": "the-jack-in-the-box"
+        }
+      ],
+      "description": "El director Lawrence Fowler vuelve al ruedo con la tercera parte de esta saga. Jack en la Caja Maldita: El Ascenso es la tercera iteración de este nuevo monstruo que no logra despegar y llegar a un lugar icónico, como sí ocurrió con el payaso de Terrifier.",
+      "cover": {
+        "filename": "jack-en-la-caja-maldita-3-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-14/jack-en-la-caja-maldita-3-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/jack-en-la-caja-maldita-3-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/jack-en-la-caja-maldita-3-thumb.jpg",
+        "alt": "",
+        "bytes": 243324
+      },
+      "inlineImages": [
+        {
+          "filename": "jack-en-la-caja-maldita-3-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/jack-en-la-caja-maldita-3-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/jack-en-la-caja-maldita-3-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/jack-en-la-caja-maldita-3-02-1024x576.jpg",
+          "bytes": 31116
+        },
+        {
+          "filename": "jack-en-la-caja-maldita-3-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/jack-en-la-caja-maldita-3-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/jack-en-la-caja-maldita-3-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/jack-en-la-caja-maldita-3-03-1024x576.jpg",
+          "bytes": 21459
+        },
+        {
+          "filename": "jack-en-la-caja-maldita-3-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/jack-en-la-caja-maldita-3-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/jack-en-la-caja-maldita-3-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/jack-en-la-caja-maldita-3-01-1024x576.jpg",
+          "bytes": 83797
+        },
+        {
+          "filename": "jack-en-la-caja-maldita-3-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/jack-en-la-caja-maldita-3-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/jack-en-la-caja-maldita-3-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/jack-en-la-caja-maldita-3-04-1024x576.jpg",
+          "bytes": 28330
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La tercera no es la vencida\n\nEl director **Lawrence Fowler** vuelve al ruedo con la tercera parte de esta saga. ***Jack en la Caja Maldita: El Ascenso*** es la tercera iteración de este nuevo monstruo que no logra despegar y llegar a un lugar icónico, como sí ocurrió con el payaso de *Terrifier*.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cuando una adolescente estadounidense es enviada a un internado para chicas en el Reino Unido, sus nuevas compañeras no tardan mucho en darse cuenta de que la han enviado allí para encontrar una misteriosa caja sorpresa escondida en los terrenos de la escuela. Después de encontrar la caja y abrirla, seis valientes estudiantes pronto se unen a una lucha por la supervivencia contra un demonio suelto entre ellas."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### ¿Qué es un Jack-en-la-caja?\n\nHay una leyenda de Gran Bretaña con cajas antiguas, que al sonarlas puede saltar un payaso. Esa suerte de cajas de música gigantes, ya de por sí extrañas y antiguas, pueden albergar a un demonio atrapado.\n\nEse demonio, como si fuese un djinn (la versión no edulcorada del genio en la lámpara) puede concederte un deseo pero requiere un sacrificio. En este caso, seis. El Jack en la Caja debe asesinar a seis personas para concederle el deseo a la persona que lo liberó. Esta saga se dio a conocer en 2019 cuando el director Lawrence Fowler le agarró el gustito a las historias de objetos poseídos, como había ocurrido en su ópera prima *Curse of the Witch’s Doll* (2018). Al año siguiente estrenó *Jack in the Box: El Origen* (The Jack in the Box, 2019).\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/jack-en-la-caja-maldita-3-02-1024x576.jpg)\n\nEn esa película un curador norteamericano se encarga de investigar un objeto en un museo de Inglaterra: una caja de sorpresas descubierta bajo tierra en Inglaterra y donada al cabo de los años. El protagonista queda fascinado con el elemento que alberga un muñeco, hasta que comienza a sospechar que el espeluznante payaso de la caja tiene vida propia y planes malévolos. A eso le siguió *Jack in the Box 2: El Despertar* (The Jack in the Box: Awakening, 2022), donde la protagonista es una mujer enferma que decide hacer un sacrificio para curarse. La lógica es siempre la misma y permite que todo sea explicado brevemente al inicio y luego a disfrutar.\n\n### Un juego de supervivencia\n\nJack en la Caja Maldita: El Ascenso es la tercera iteración, el demonio en cuestión Jack vuelve a hacer de las suyas pero no es tan icónico como otros monstruos, incluso en las tres películas lo interpretan diferentes actores. El juego se da entre las potenciales víctimas y sus relaciones.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/jack-en-la-caja-maldita-3-03-1024x576.jpg)\n\nEn esta oportunidad la protagonista es **Raven** (**Isabella Colby Browne**), una chica que tiene un trasfondo complicado ya que su padre está siendo lastimado por mafiosos por deber dinero o algo así… la realidad es que la película intenta arrancar con eso y todo es tan burdo y extraño que termina siendo decorativo. Para que no maten a su progenitor, es enviada a buscar una caja escondida en un internado en una campiña inglesa en el medio de la nada y cuando hay una tormenta de neblina inminente. Esto tampoco va a sumar nada a la trama.\n\nAllí Raven conoce a un variopinto grupo de mujeres adolescentes y al novio de una de ellas. Este será el zoológico en donde el Jack de la caja va a tomar como coto de caza, con la salvedad que no sabemos quien fue la persona que abrió la caja y pidió el deseo. Raven tenía una misión, y era devolver la caja sin abrirla, así que es la única inocente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/jack-en-la-caja-maldita-3-01-1024x576.jpg)\n\n### Nadie se salva\n\nAhora, si esperan situaciones de paranoia como en *La Cosa* (The Thing, 1982) de Carpenter les puedo asegurar que no va a ocurrir. Sin embargo, vamos a encontrar algo similar a un slasher de hace décadas, donde un personaje ya con toda la información consigo decide separarse e ir hacia el lugar más oscuro.\n\nLas muertes carecen de espectacularidad, pero nos permite ir haciendo un juego de apuestas a ver quién será la siguiente. Eso sí, no esperen sorpresas o vueltas de tuerca; una vez develada la incógnita la película termina y la caja queda a disposición para seguir facturando.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/jack-en-la-caja-maldita-3-04-1024x576.jpg)\n\nPorque Jack en la Caja Maldita: El Ascenso y su franquicia tienen todo para ser una suerte de *Hellraiser* que no necesita armar un cúmulo de reglas y relaciones entre personajes para las diferentes secuelas. Existe una caja, se abre ante el pedido de un deseo, asesinan a seis personas. Y esta lógica no-brainer nos aseguraría diversión sana y descontracturada. Pero para eso es menester apostar por mejores secuencias, asesinatos más imaginativos y algún tipo de conexión con los personajes para que la empatía nos una un poco a ellos.\n\nLuego de varias películas Lawrence Fowler no baja los brazos, ahora queda que suba la vara. Estamos ante la necesidad de nuevos monstruos, entes oscuros que no sólo nos diviertan con sus asesinatos sino también con una construcción simbólica de lo que significan para retratar los tiempos que estamos viviendo. Pasó en los 50s, pasó en los 80s, aún estamos a tiempo. **Art the Clown** en *Terrifier* lo demostró."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La tercera no es la vencida\n\nEl director **Lawrence Fowler** vuelve al ruedo con la tercera parte de esta saga. ***Jack en la Caja Maldita: El Ascenso*** es la tercera iteración de este nuevo monstruo que no logra despegar y llegar a un lugar icónico, como sí ocurrió con el payaso de *Terrifier*.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cuando una adolescente estadounidense es enviada a un internado para chicas en el Reino Unido, sus nuevas compañeras no tardan mucho en darse cuenta de que la han enviado allí para encontrar una misteriosa caja sorpresa escondida en los terrenos de la escuela. Después de encontrar la caja y abrirla, seis valientes estudiantes pronto se unen a una lucha por la supervivencia contra un demonio suelto entre ellas."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### ¿Qué es un Jack-en-la-caja?\n\nHay una leyenda de Gran Bretaña con cajas antiguas, que al sonarlas puede saltar un payaso. Esa suerte de cajas de música gigantes, ya de por sí extrañas y antiguas, pueden albergar a un demonio atrapado.\n\nEse demonio, como si fuese un djinn (la versión no edulcorada del genio en la lámpara) puede concederte un deseo pero requiere un sacrificio. En este caso, seis. El Jack en la Caja debe asesinar a seis personas para concederle el deseo a la persona que lo liberó. Esta saga se dio a conocer en 2019 cuando el director Lawrence Fowler le agarró el gustito a las historias de objetos poseídos, como había ocurrido en su ópera prima *Curse of the Witch’s Doll* (2018). Al año siguiente estrenó *Jack in the Box: El Origen* (The Jack in the Box, 2019).\n\n![]({{INLINE_IMAGE:jack-en-la-caja-maldita-3-02-1024x576.jpg}})\n\nEn esa película un curador norteamericano se encarga de investigar un objeto en un museo de Inglaterra: una caja de sorpresas descubierta bajo tierra en Inglaterra y donada al cabo de los años. El protagonista queda fascinado con el elemento que alberga un muñeco, hasta que comienza a sospechar que el espeluznante payaso de la caja tiene vida propia y planes malévolos. A eso le siguió *Jack in the Box 2: El Despertar* (The Jack in the Box: Awakening, 2022), donde la protagonista es una mujer enferma que decide hacer un sacrificio para curarse. La lógica es siempre la misma y permite que todo sea explicado brevemente al inicio y luego a disfrutar.\n\n### Un juego de supervivencia\n\nJack en la Caja Maldita: El Ascenso es la tercera iteración, el demonio en cuestión Jack vuelve a hacer de las suyas pero no es tan icónico como otros monstruos, incluso en las tres películas lo interpretan diferentes actores. El juego se da entre las potenciales víctimas y sus relaciones.\n\n![]({{INLINE_IMAGE:jack-en-la-caja-maldita-3-03-1024x576.jpg}})\n\nEn esta oportunidad la protagonista es **Raven** (**Isabella Colby Browne**), una chica que tiene un trasfondo complicado ya que su padre está siendo lastimado por mafiosos por deber dinero o algo así… la realidad es que la película intenta arrancar con eso y todo es tan burdo y extraño que termina siendo decorativo. Para que no maten a su progenitor, es enviada a buscar una caja escondida en un internado en una campiña inglesa en el medio de la nada y cuando hay una tormenta de neblina inminente. Esto tampoco va a sumar nada a la trama.\n\nAllí Raven conoce a un variopinto grupo de mujeres adolescentes y al novio de una de ellas. Este será el zoológico en donde el Jack de la caja va a tomar como coto de caza, con la salvedad que no sabemos quien fue la persona que abrió la caja y pidió el deseo. Raven tenía una misión, y era devolver la caja sin abrirla, así que es la única inocente.\n\n![]({{INLINE_IMAGE:jack-en-la-caja-maldita-3-01-1024x576.jpg}})\n\n### Nadie se salva\n\nAhora, si esperan situaciones de paranoia como en *La Cosa* (The Thing, 1982) de Carpenter les puedo asegurar que no va a ocurrir. Sin embargo, vamos a encontrar algo similar a un slasher de hace décadas, donde un personaje ya con toda la información consigo decide separarse e ir hacia el lugar más oscuro.\n\nLas muertes carecen de espectacularidad, pero nos permite ir haciendo un juego de apuestas a ver quién será la siguiente. Eso sí, no esperen sorpresas o vueltas de tuerca; una vez develada la incógnita la película termina y la caja queda a disposición para seguir facturando.\n\n![]({{INLINE_IMAGE:jack-en-la-caja-maldita-3-04-1024x576.jpg}})\n\nPorque Jack en la Caja Maldita: El Ascenso y su franquicia tienen todo para ser una suerte de *Hellraiser* que no necesita armar un cúmulo de reglas y relaciones entre personajes para las diferentes secuelas. Existe una caja, se abre ante el pedido de un deseo, asesinan a seis personas. Y esta lógica no-brainer nos aseguraría diversión sana y descontracturada. Pero para eso es menester apostar por mejores secuencias, asesinatos más imaginativos y algún tipo de conexión con los personajes para que la empatía nos una un poco a ellos.\n\nLuego de varias películas Lawrence Fowler no baja los brazos, ahora queda que suba la vara. Estamos ante la necesidad de nuevos monstruos, entes oscuros que no sólo nos diviertan con sus asesinatos sino también con una construcción simbólica de lo que significan para retratar los tiempos que estamos viviendo. Pasó en los 50s, pasó en los 80s, aún estamos a tiempo. **Art the Clown** en *Terrifier* lo demostró."
+        }
+      ]
+    },
+    {
+      "wp_id": 13367,
+      "title": "Argylle, Agente Secreto: cuanto más grande es el espía, mayor es la mentira",
+      "slug": "argylle-agente-secreto-cuanto-mas-grande-es-el-espia-mayor-es-la-mentira",
+      "originalUrl": "https://elian.neftis.tv/cine/argylle-agente-secreto-cuanto-mas-grande-es-el-espia-mayor-es-la-mentira/",
+      "publishedAt": "2024-02-01T23:08:00.000Z",
+      "createdAt": "2024-02-01T23:08:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Agente Secreto",
+          "slug": "agente-secreto"
+        },
+        {
+          "name": "Argylle",
+          "slug": "argylle"
+        },
+        {
+          "name": "Bryce Dallas Howard",
+          "slug": "bryce-dallas-howard"
+        },
+        {
+          "name": "henry cavill",
+          "slug": "henry-cavill"
+        },
+        {
+          "name": "Jason Fuchs",
+          "slug": "jason-fuchs"
+        },
+        {
+          "name": "john cena",
+          "slug": "john-cena"
+        },
+        {
+          "name": "Matthew Vaughn",
+          "slug": "matthew-vaughn"
+        },
+        {
+          "name": "Sam Rockwell",
+          "slug": "sam-rockwell"
+        }
+      ],
+      "description": "Matthew Vaughn regresa a la dirección luego de la saga de Kingsman, para un derroche de acción y vueltas de tuerca. Argylle, Agente Secreto es una diversión autoconsciente muy inteligente. No busca más que ser efectiva y ofrecer un espectáculo lleno de acción y trucos audiovisuales, con unos buenos giros argumentales. La pareja protagonista (y su gato) se llevan todos los aplausos.",
+      "cover": {
+        "filename": "argylle-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-14/argylle-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/argylle-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/argylle-thumb.jpg",
+        "alt": "",
+        "bytes": 110296
+      },
+      "inlineImages": [
+        {
+          "filename": "argylle-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/argylle-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/argylle-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/argylle-02-1024x576.jpg",
+          "bytes": 40439
+        },
+        {
+          "filename": "argylle-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/argylle-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/argylle-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/argylle-03-1024x576.jpg",
+          "bytes": 90746
+        },
+        {
+          "filename": "argylle-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/argylle-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/argylle-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/argylle-01-1024x576.jpg",
+          "bytes": 90963
+        },
+        {
+          "filename": "argylle-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/argylle-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/argylle-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/argylle-04-1024x576.jpg",
+          "bytes": 80939
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Matthew Vaughn se divierte\n\n**Matthew Vaughn** regresa a la dirección luego de la saga de *Kingsman*, para un derroche de acción y vueltas de tuerca. ***Argylle, Agente Secreto*** es una diversión autoconsciente muy inteligente. No busca más que ser efectiva y ofrecer un espectáculo lleno de acción y trucos audiovisuales, con unos buenos giros argumentales. La pareja protagonista (y su gato) se llevan todos los aplausos.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Elly Conway (Bryce Dallas Howard), una escritora introvertida dedicada a las tramas de espionaje, se ve arrastrada al mundo del espionaje cuando las historias de sus libros se acercan demasiado a las actividades de un siniestro sindicato clandestino. Aidan (Sam Rockwell), un espía real, aparece para salvarla de ser secuestrada o asesinada, Elly junto a su querido gato Alfie se sumergen en un mundo encubierto donde nada ni nadie es lo que parece."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### L’enfant terrible\n\nMatthew Vaughn es una suerte de entelequia rara de Hollywood. No es muy prolífico y sin embargo siempre aparece presente con sus películas; mantiene un status de “director jóven” y ya pasó los cincuenta años, y aunque parece que hace mucho arrancó en la industria lo cierto es que hace 17 años estrenó su primer blockbuster.\n\n*Stardust* (2007), basado en un texto de **Neil Gaiman**, fue la segunda muestra como director de este artista luego de la película de acción *No todo es lo que parece* (Layer Cake, 2004). En Stardust conocería a **Henry Cavill**, cerrando un bonito círculo virtuoso. Luego continuó con *Kick-Ass* (2010) -también basado en un cómic-, *X-Men: Primera generación* (X: First Class, 2011) -basado en una historieta- y la saga de *Kingsman: El servicio secreto* (The Secret Service, 2014) que… ¡sorpresa! también se basa en un cómic.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/argylle-02-1024x576.jpg)\n\nLa capacidad del director de tener elementos de su coetáneo **Edgar Wright** y una impronta “punk” (con todos los límites que impone el sistema occidental de Hollywood, claro está), lo convierten en una persona sumamente visual y rítmica en su forma de ver el cine. Su impronta de “no me importa nada”, que lo llevó a realizar una de las secuencias más sangrientas del cine occidental moderno, lo coloca en un lugar de sano y pasteurizado anarquismo muy necesario en tiempos de franquicias sin alma.\n\n### Espionaje con un pequeño giro\n\nEn Argylle, Agente Secreto, Vaughn repite varios de los tropos que llevó adelante en la saga de Kingsman pero se sienten más efectivos. Parece haber afinado y refinado la búsqueda apoyado en un guión inteligente, autoconsciente y con varias sorpresas. Claramente, si sos amante del género de los espías es posible que nada te agarre de manera desprevenida, sin embargo las cuatro grandes vueltas de tuerca de la historia están bien posicionadas y ordenan con ritmo el relato.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/argylle-03-1024x576.jpg)\n\nPero nada sería posible sin los cuerpos. Bryce Dallas Howard como Elly y Sam Rockwell como Aidan proporcionan todo el combustible para que el disparatado guión y la precisa realización lleguen a buen puerto. Son carismáticos, ofrecen escenas de acción al nivel de grandes estrellas del género, y entienden que nada debe tomarse en serio. Alfie, el gato, es otro de los grandes protagonistas. Un dato importante: Alfie es interpretado por Chip, felino adoptado por **Claudia Schiffer** (esposa del director).\n\nElly es miedosa, neurótica pero aventurera. Su mirada contiene un fuego fatuo que pide a gritos salir a luchar. La dinámica con Aidan, que interpreta a un espía “real”, alejado del lujo con el que cuenta sus historias Elly, conforman los momentos más graciosos del primer acto. ¿Y qué papel juega el musculoso Henry Cavill?\n\nBueno, él es Argylle, el protagonista de las novelas que escribe Elly. Una suerte de **James Bond** carismático y gigantesco que es secundado por su compañero **Wyatt** (**John Cena**). El ida y vuelta entre estos dos actores también es un hallazgo, con perfiles muy similares logran una suerte de “incomodidad” en sus intentos de ser carismáticos, algo que los vuelve sumamente queribles.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/argylle-01-1024x576.jpg)\n\n### Rompiendo la cuarta pared\n\nEl relato durante la primera mitad va a ir yendo y viniendo entre lo que ve Elly y lo que es la realidad. Un acierto total a nivel realizativo los cortes entre que ella cierra los ojos y cambia entre Rockwell y Cavill, no sólo es gracioso sino que es visualmente ostentoso y además define las características que diferencian a una “idealización” de lo que debe ser un espía y lo que sería un hombre “real” en esas circunstancias.\n\nElly comienza a ser perseguida ya que sus novelas funcionan como una suerte de predicción, y desde allí arranca la historia. Sin embargo las sorpresas no se van a hacer esperar. El conocimiento del género por parte del guionista **Jason Fuchs** (que también escribió *Wonder Woman*) hace que caigamos todo el tiempo en los lugares comunes para luego darles un giro. Se mofa de situaciones donde aparecen elementos convenientemente puestos para ayudar en la trama, para que eso luego tenga una explicación en el relato. Esa autoconciencia nos permite relajarnos y dejarnos llevar por la historia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/argylle-04-1024x576.jpg)\n\nUna historia que no deja de ser algo que ya vimos, donde los límites entre lo bueno y lo malo son bastante difusos. Pero la calidad interpretativa, la inteligencia del guión (con que poco nos conformamos ya…) y un ritmo que nunca se detiene, configuran un entretenimiento potente y efectivo que deja una sonrisa en el rostro cuando bajan los créditos. Esa autoconciencia funciona incluso en la escena post-créditos.\n\nArgylle, Agente Secreto es una divertida película de espías, bien realizada, con buenas actuaciones y varias búsquedas disruptivas en la puesta y el guión. No se detiene nunca, y nos hace partícipes como espectadores guiñándonos un ojo de vez en cuando, como hace el espía Argylle con todo su carisma, mientras salva el mundo."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Matthew Vaughn se divierte\n\n**Matthew Vaughn** regresa a la dirección luego de la saga de *Kingsman*, para un derroche de acción y vueltas de tuerca. ***Argylle, Agente Secreto*** es una diversión autoconsciente muy inteligente. No busca más que ser efectiva y ofrecer un espectáculo lleno de acción y trucos audiovisuales, con unos buenos giros argumentales. La pareja protagonista (y su gato) se llevan todos los aplausos.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Elly Conway (Bryce Dallas Howard), una escritora introvertida dedicada a las tramas de espionaje, se ve arrastrada al mundo del espionaje cuando las historias de sus libros se acercan demasiado a las actividades de un siniestro sindicato clandestino. Aidan (Sam Rockwell), un espía real, aparece para salvarla de ser secuestrada o asesinada, Elly junto a su querido gato Alfie se sumergen en un mundo encubierto donde nada ni nadie es lo que parece."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### L’enfant terrible\n\nMatthew Vaughn es una suerte de entelequia rara de Hollywood. No es muy prolífico y sin embargo siempre aparece presente con sus películas; mantiene un status de “director jóven” y ya pasó los cincuenta años, y aunque parece que hace mucho arrancó en la industria lo cierto es que hace 17 años estrenó su primer blockbuster.\n\n*Stardust* (2007), basado en un texto de **Neil Gaiman**, fue la segunda muestra como director de este artista luego de la película de acción *No todo es lo que parece* (Layer Cake, 2004). En Stardust conocería a **Henry Cavill**, cerrando un bonito círculo virtuoso. Luego continuó con *Kick-Ass* (2010) -también basado en un cómic-, *X-Men: Primera generación* (X: First Class, 2011) -basado en una historieta- y la saga de *Kingsman: El servicio secreto* (The Secret Service, 2014) que… ¡sorpresa! también se basa en un cómic.\n\n![]({{INLINE_IMAGE:argylle-02-1024x576.jpg}})\n\nLa capacidad del director de tener elementos de su coetáneo **Edgar Wright** y una impronta “punk” (con todos los límites que impone el sistema occidental de Hollywood, claro está), lo convierten en una persona sumamente visual y rítmica en su forma de ver el cine. Su impronta de “no me importa nada”, que lo llevó a realizar una de las secuencias más sangrientas del cine occidental moderno, lo coloca en un lugar de sano y pasteurizado anarquismo muy necesario en tiempos de franquicias sin alma.\n\n### Espionaje con un pequeño giro\n\nEn Argylle, Agente Secreto, Vaughn repite varios de los tropos que llevó adelante en la saga de Kingsman pero se sienten más efectivos. Parece haber afinado y refinado la búsqueda apoyado en un guión inteligente, autoconsciente y con varias sorpresas. Claramente, si sos amante del género de los espías es posible que nada te agarre de manera desprevenida, sin embargo las cuatro grandes vueltas de tuerca de la historia están bien posicionadas y ordenan con ritmo el relato.\n\n![]({{INLINE_IMAGE:argylle-03-1024x576.jpg}})\n\nPero nada sería posible sin los cuerpos. Bryce Dallas Howard como Elly y Sam Rockwell como Aidan proporcionan todo el combustible para que el disparatado guión y la precisa realización lleguen a buen puerto. Son carismáticos, ofrecen escenas de acción al nivel de grandes estrellas del género, y entienden que nada debe tomarse en serio. Alfie, el gato, es otro de los grandes protagonistas. Un dato importante: Alfie es interpretado por Chip, felino adoptado por **Claudia Schiffer** (esposa del director).\n\nElly es miedosa, neurótica pero aventurera. Su mirada contiene un fuego fatuo que pide a gritos salir a luchar. La dinámica con Aidan, que interpreta a un espía “real”, alejado del lujo con el que cuenta sus historias Elly, conforman los momentos más graciosos del primer acto. ¿Y qué papel juega el musculoso Henry Cavill?\n\nBueno, él es Argylle, el protagonista de las novelas que escribe Elly. Una suerte de **James Bond** carismático y gigantesco que es secundado por su compañero **Wyatt** (**John Cena**). El ida y vuelta entre estos dos actores también es un hallazgo, con perfiles muy similares logran una suerte de “incomodidad” en sus intentos de ser carismáticos, algo que los vuelve sumamente queribles.\n\n![]({{INLINE_IMAGE:argylle-01-1024x576.jpg}})\n\n### Rompiendo la cuarta pared\n\nEl relato durante la primera mitad va a ir yendo y viniendo entre lo que ve Elly y lo que es la realidad. Un acierto total a nivel realizativo los cortes entre que ella cierra los ojos y cambia entre Rockwell y Cavill, no sólo es gracioso sino que es visualmente ostentoso y además define las características que diferencian a una “idealización” de lo que debe ser un espía y lo que sería un hombre “real” en esas circunstancias.\n\nElly comienza a ser perseguida ya que sus novelas funcionan como una suerte de predicción, y desde allí arranca la historia. Sin embargo las sorpresas no se van a hacer esperar. El conocimiento del género por parte del guionista **Jason Fuchs** (que también escribió *Wonder Woman*) hace que caigamos todo el tiempo en los lugares comunes para luego darles un giro. Se mofa de situaciones donde aparecen elementos convenientemente puestos para ayudar en la trama, para que eso luego tenga una explicación en el relato. Esa autoconciencia nos permite relajarnos y dejarnos llevar por la historia.\n\n![]({{INLINE_IMAGE:argylle-04-1024x576.jpg}})\n\nUna historia que no deja de ser algo que ya vimos, donde los límites entre lo bueno y lo malo son bastante difusos. Pero la calidad interpretativa, la inteligencia del guión (con que poco nos conformamos ya…) y un ritmo que nunca se detiene, configuran un entretenimiento potente y efectivo que deja una sonrisa en el rostro cuando bajan los créditos. Esa autoconciencia funciona incluso en la escena post-créditos.\n\nArgylle, Agente Secreto es una divertida película de espías, bien realizada, con buenas actuaciones y varias búsquedas disruptivas en la puesta y el guión. No se detiene nunca, y nos hace partícipes como espectadores guiñándonos un ojo de vez en cuando, como hace el espía Argylle con todo su carisma, mientras salva el mundo."
+        }
+      ]
+    },
+    {
+      "wp_id": 13365,
+      "title": "El hombre de los sueños: Nicolas Cage y el surrealismo en tiempos de cancelación",
+      "slug": "el-hombre-de-los-suenos-nicolas-cage-y-el-surrealismo-en-tiempos-de-cancelacion",
+      "originalUrl": "https://elian.neftis.tv/cine/el-hombre-de-los-suenos-nicolas-cage-y-el-surrealismo-en-tiempos-de-cancelacion/",
+      "publishedAt": "2024-02-01T22:59:00.000Z",
+      "createdAt": "2024-02-01T22:59:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "a24",
+          "slug": "a24"
+        },
+        {
+          "name": "Ari Aster",
+          "slug": "ari-aster"
+        },
+        {
+          "name": "El hombre de los sueños",
+          "slug": "el-hombre-de-los-suenos"
+        },
+        {
+          "name": "Kristoffer Borgli",
+          "slug": "kristoffer-borgli"
+        },
+        {
+          "name": "Nicolas Cage",
+          "slug": "nicolas-cage"
+        },
+        {
+          "name": "Paul Matthews",
+          "slug": "paul-matthews"
+        }
+      ],
+      "description": "A24 vuelve, con la producción de Ari Aster, y reposiciona a Cage en la temporada de premios. El hombre de los sueños logra controlar la atención durante más de una hora frente a la pantalla, a fuerza de una gran interpretación de Nicolas Cage y varias buenas ideas visuales y narrativas. Luego, se va desinflando hasta perderse en una estructura que parece desordenada y desarticulada del relato original.",
+      "cover": {
+        "filename": "el-hombre-de-los-suenos-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-14/el-hombre-de-los-suenos-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-hombre-de-los-suenos-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-hombre-de-los-suenos-thumb.jpg",
+        "alt": "",
+        "bytes": 108946
+      },
+      "inlineImages": [
+        {
+          "filename": "el-hombre-de-los-suenos-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-hombre-de-los-suenos-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-hombre-de-los-suenos-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/el-hombre-de-los-suenos-01-1024x576.jpg",
+          "bytes": 80180
+        },
+        {
+          "filename": "el-hombre-de-los-suenos-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-hombre-de-los-suenos-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-hombre-de-los-suenos-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/el-hombre-de-los-suenos-02-1024x576.jpg",
+          "bytes": 222706
+        },
+        {
+          "filename": "el-hombre-de-los-suenos-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-hombre-de-los-suenos-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-hombre-de-los-suenos-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/el-hombre-de-los-suenos-03-1024x576.jpg",
+          "bytes": 46263
+        },
+        {
+          "filename": "el-hombre-de-los-suenos-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-hombre-de-los-suenos-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-hombre-de-los-suenos-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-14/el-hombre-de-los-suenos-04-1024x576.jpg",
+          "bytes": 55573
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El (nuevo) regreso de Nicolas Cage\n\n*A24* vuelve, con la producción de **Ari Aster**, y reposiciona a Cage en la temporada de premios. ***El hombre de los sueños*** logra controlar la atención durante más de una hora frente a la pantalla, a fuerza de una gran interpretación de **Nicolas Cage** y varias buenas ideas visuales y narrativas. Luego, se va desinflando hasta perderse en una estructura que parece desordenada y desarticulada del relato original.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Paul Matthews (Nicolas Cage) es un desventurado padre de familia, que ve cómo su vida da un vuelco cuando millones de extraños empiezan a verlo en sueños. Sin las herramientas para manejar este nuevo status, Paul se ve obligado a navegar por su nueva fama. Pero cuando algo cambia y se vuelve más sombrío, el patético profesor deberá aprender a manejar a los odiadores seriales."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Surrealismo como forma de narrar la realidad\n\nCuando el poeta y crítico francés **André Breton** publicó el Manifiesto del surrealismo en 1924 seguramente no imaginaba que el movimiento seguiría en boca del público cien años después. Influenciado por el dadaísmo, la salida de la primera Gran Guerra y una búsqueda de experimentación literaria y pictórica (que luego derramó en otras artes), el surrealismo captó a una gran masa de curiosos -en ambos lados del mostrador- al impulsar lo onírico y lo absurdo mediante la expresión automática del pensamiento inconsciente.\n\nEl movimiento tiene como base teórica la interpretación de los sueños de Freud, y tuvo entre sus referentes a **Max Ernst, Arp, Man Ray, Klee, Girgio de Chirico, Miró, Pablo Picasso, Dalí, Breton, Rousseau, Chagall** y **Magritte**, entre otros. Fue una gran puerta a explorar el arte como forma de llevar a la realidad los pensamientos más impensados, un gran compañero de la fantasía, lo absurdo y el horror.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-hombre-de-los-suenos-01-1024x576.jpg)\n\nY eso es algo que A24, y sobre todo Ari Aster, han sabido capitalizar. Luego de dirigir *Beau tiene miedo* (Beau Is Afraid, 2023) la nueva estrella audiovisual oficia como productor en una historia que tiene mucho de su última película.\n\n### La máquina de hacer pesadillas\n\nPara este cóctel pesadillesco se convocó al director noruego **Kristoffer Borgli**, que logró compilar el espíritu del productor con elementos de **Charlie Kaufman, Spike Jonze** y **Michel Gondry**. Todo eso, basado en una historia “real” ocurrida hace algunos años.\n\nEn 2006, cuando ser viral era algo más complejo, se conoció la historia de *This Man* (Este Hombre), una imagen de una cara que dibujó una paciente de un famoso psiquiatra alegando que aparecía varias veces en sus sueños aunque nunca lo conoció en la realidad. El psiquiatra decidió compartir el retrato a algunos colegas con pacientes que tenían sueños recurrentes y a los pocos meses, cuatro pacientes afirmaron reconocer el retrato. Posteriormente, miles de personas han reportado que también lo han visto en la misma situación, pero sin conocerlo físicamente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-hombre-de-los-suenos-02-1024x576.jpg)\n\nAlgo que puede ser un chiste, o el germen de algo viral se bifurca hacia algo más siniestro en El hombre de los sueños.\n\n### El incansable Cage\n\nLa referencia a Charlie Kaufman y Spike Jonze, no es gratuita. Hace más de veinte años, en *El ladrón de orquídeas* (Adaptation, 2002), escrita por Kaufman y dirigida por Jonze, su actor protagonista fue nominado por la película en los Oscar y los Globos de Oro. No ganó en ninguna de las dos entregas, pero logró reposicionarse en el ámbito actoral.\n\nEstamos hablando del camaleónico y extraño Nicolas Cage. Sobrino de **Francis Ford Coppola**, decidió ponerse un nombre artístico para evitar favoritismo componiendo una carrera ecléctica y absurdamente revitalizante. Por cada vez que parece caer, vuelve en forma de Fénix para demostrar lo que ama actuar. Su última nominación en los Globos de Oro fue en 2003, este año volvió a estar nominado por esta película, y aunque perdió ante **Paul Giamatti** se sintió como una revancha. Su lugar está entre los grandes.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-hombre-de-los-suenos-03-1024x576.jpg)\n\nSu **Paul Matthews** es una suerte de sumiso patético que logró transitar la vida a fuerza de mantener su trabajo como profesor estable, y no mucho más. Se casó, tuvo dos hijas, y nada más extraordinario sucedió con él. Con algunas trazas de **Larry David**, el personaje no duda en atravesar diferentes estadíos ante la fama de manera sincera y libre, explotando al máximo el patetismo y conformismo con el que atravesó todo su existir.\n\n### Una buena idea\n\nEl disparador que de un día para el otro gente de todo el mundo comienza a soñar con la misma persona sin conocerla, es interesante. Las ramificaciones en tiempos de redes sociales permiten ofrecer una capa de viralidad que pone en evidencia el rol de los medios y la publicidad.\n\nEl problema se da a partir del tercer acto, cuando todo se vuelve confuso y sin arraigo con la tónica inicial. Paul se vuelve un ícono pop de la noche a la mañana, lo invitan a lugares que antes le eran elusivos, genios del marketing le ofrecen campañas, sus estudiantes le prestan atención… pero todo cambia cuando en los sueños comienza a comportarse de manera menos agraciada.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-hombre-de-los-suenos-04-1024x576.jpg)\n\nLa cultura de la cancelación (y las consecuencias que se generan por el preconcepto que las personas se crean de un ser al que desconocen) se va desarrollando a medida que pasa el meridiano de la segunda mitad, pero esa tensión pero se va desvaneciendo y termina encontrando al personaje en una situación nueva y desconocida, con personajes (interpretados por caras conocidas) que parecen venir a realizar un “cameo del tercer acto” y una capa de verosímil que nunca se había explotado (la posibilidad de controlar los sueños a través de la tecnología).\n\nTodo muy confuso y que le quita fuerza a una idea que narrativa y visualmente comienza muy poderosa, permitiendo asentar a un personaje patético en una nueva realidad, y que luego se va desinflando. No obstante, lo de Nicolas Cage es otra muestra (y van…) que no hay proyecto que no pueda llevar adelante con hidalguía. Uno de los grandes actores de nuestra generación."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El (nuevo) regreso de Nicolas Cage\n\n*A24* vuelve, con la producción de **Ari Aster**, y reposiciona a Cage en la temporada de premios. ***El hombre de los sueños*** logra controlar la atención durante más de una hora frente a la pantalla, a fuerza de una gran interpretación de **Nicolas Cage** y varias buenas ideas visuales y narrativas. Luego, se va desinflando hasta perderse en una estructura que parece desordenada y desarticulada del relato original.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Paul Matthews (Nicolas Cage) es un desventurado padre de familia, que ve cómo su vida da un vuelco cuando millones de extraños empiezan a verlo en sueños. Sin las herramientas para manejar este nuevo status, Paul se ve obligado a navegar por su nueva fama. Pero cuando algo cambia y se vuelve más sombrío, el patético profesor deberá aprender a manejar a los odiadores seriales."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Surrealismo como forma de narrar la realidad\n\nCuando el poeta y crítico francés **André Breton** publicó el Manifiesto del surrealismo en 1924 seguramente no imaginaba que el movimiento seguiría en boca del público cien años después. Influenciado por el dadaísmo, la salida de la primera Gran Guerra y una búsqueda de experimentación literaria y pictórica (que luego derramó en otras artes), el surrealismo captó a una gran masa de curiosos -en ambos lados del mostrador- al impulsar lo onírico y lo absurdo mediante la expresión automática del pensamiento inconsciente.\n\nEl movimiento tiene como base teórica la interpretación de los sueños de Freud, y tuvo entre sus referentes a **Max Ernst, Arp, Man Ray, Klee, Girgio de Chirico, Miró, Pablo Picasso, Dalí, Breton, Rousseau, Chagall** y **Magritte**, entre otros. Fue una gran puerta a explorar el arte como forma de llevar a la realidad los pensamientos más impensados, un gran compañero de la fantasía, lo absurdo y el horror.\n\n![]({{INLINE_IMAGE:el-hombre-de-los-suenos-01-1024x576.jpg}})\n\nY eso es algo que A24, y sobre todo Ari Aster, han sabido capitalizar. Luego de dirigir *Beau tiene miedo* (Beau Is Afraid, 2023) la nueva estrella audiovisual oficia como productor en una historia que tiene mucho de su última película.\n\n### La máquina de hacer pesadillas\n\nPara este cóctel pesadillesco se convocó al director noruego **Kristoffer Borgli**, que logró compilar el espíritu del productor con elementos de **Charlie Kaufman, Spike Jonze** y **Michel Gondry**. Todo eso, basado en una historia “real” ocurrida hace algunos años.\n\nEn 2006, cuando ser viral era algo más complejo, se conoció la historia de *This Man* (Este Hombre), una imagen de una cara que dibujó una paciente de un famoso psiquiatra alegando que aparecía varias veces en sus sueños aunque nunca lo conoció en la realidad. El psiquiatra decidió compartir el retrato a algunos colegas con pacientes que tenían sueños recurrentes y a los pocos meses, cuatro pacientes afirmaron reconocer el retrato. Posteriormente, miles de personas han reportado que también lo han visto en la misma situación, pero sin conocerlo físicamente.\n\n![]({{INLINE_IMAGE:el-hombre-de-los-suenos-02-1024x576.jpg}})\n\nAlgo que puede ser un chiste, o el germen de algo viral se bifurca hacia algo más siniestro en El hombre de los sueños.\n\n### El incansable Cage\n\nLa referencia a Charlie Kaufman y Spike Jonze, no es gratuita. Hace más de veinte años, en *El ladrón de orquídeas* (Adaptation, 2002), escrita por Kaufman y dirigida por Jonze, su actor protagonista fue nominado por la película en los Oscar y los Globos de Oro. No ganó en ninguna de las dos entregas, pero logró reposicionarse en el ámbito actoral.\n\nEstamos hablando del camaleónico y extraño Nicolas Cage. Sobrino de **Francis Ford Coppola**, decidió ponerse un nombre artístico para evitar favoritismo componiendo una carrera ecléctica y absurdamente revitalizante. Por cada vez que parece caer, vuelve en forma de Fénix para demostrar lo que ama actuar. Su última nominación en los Globos de Oro fue en 2003, este año volvió a estar nominado por esta película, y aunque perdió ante **Paul Giamatti** se sintió como una revancha. Su lugar está entre los grandes.\n\n![]({{INLINE_IMAGE:el-hombre-de-los-suenos-03-1024x576.jpg}})\n\nSu **Paul Matthews** es una suerte de sumiso patético que logró transitar la vida a fuerza de mantener su trabajo como profesor estable, y no mucho más. Se casó, tuvo dos hijas, y nada más extraordinario sucedió con él. Con algunas trazas de **Larry David**, el personaje no duda en atravesar diferentes estadíos ante la fama de manera sincera y libre, explotando al máximo el patetismo y conformismo con el que atravesó todo su existir.\n\n### Una buena idea\n\nEl disparador que de un día para el otro gente de todo el mundo comienza a soñar con la misma persona sin conocerla, es interesante. Las ramificaciones en tiempos de redes sociales permiten ofrecer una capa de viralidad que pone en evidencia el rol de los medios y la publicidad.\n\nEl problema se da a partir del tercer acto, cuando todo se vuelve confuso y sin arraigo con la tónica inicial. Paul se vuelve un ícono pop de la noche a la mañana, lo invitan a lugares que antes le eran elusivos, genios del marketing le ofrecen campañas, sus estudiantes le prestan atención… pero todo cambia cuando en los sueños comienza a comportarse de manera menos agraciada.\n\n![]({{INLINE_IMAGE:el-hombre-de-los-suenos-04-1024x576.jpg}})\n\nLa cultura de la cancelación (y las consecuencias que se generan por el preconcepto que las personas se crean de un ser al que desconocen) se va desarrollando a medida que pasa el meridiano de la segunda mitad, pero esa tensión pero se va desvaneciendo y termina encontrando al personaje en una situación nueva y desconocida, con personajes (interpretados por caras conocidas) que parecen venir a realizar un “cameo del tercer acto” y una capa de verosímil que nunca se había explotado (la posibilidad de controlar los sueños a través de la tecnología).\n\nTodo muy confuso y que le quita fuerza a una idea que narrativa y visualmente comienza muy poderosa, permitiendo asentar a un personaje patético en una nueva realidad, y que luego se va desinflando. No obstante, lo de Nicolas Cage es otra muestra (y van…) que no hay proyecto que no pueda llevar adelante con hidalguía. Uno de los grandes actores de nuestra generación."
+        }
+      ]
+    }
+  ]
+}

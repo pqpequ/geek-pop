@@ -1,0 +1,1316 @@
+{
+  "batch": "Batch 12",
+  "batchNumber": 12,
+  "generatedAt": "2026-12-05T14:10:48.305Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-12",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 13936,
+      "title": "Alien: Romulus – Nostalgia al terror",
+      "slug": "alien-romulus-nostalgia-al-terror",
+      "originalUrl": "https://elian.neftis.tv/cine/alien-romulus-nostalgia-al-terror/",
+      "publishedAt": "2024-08-17T13:00:00.000Z",
+      "createdAt": "2024-08-17T13:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Alien",
+          "slug": "alien"
+        },
+        {
+          "name": "Alien: Romulus",
+          "slug": "alien-romulus"
+        },
+        {
+          "name": "Cailee Spaeny",
+          "slug": "cailee-spaeny"
+        },
+        {
+          "name": "David Jonsson",
+          "slug": "david-jonsson"
+        },
+        {
+          "name": "Fede Alvarez",
+          "slug": "fede-alvarez"
+        },
+        {
+          "name": "Xenomorfos",
+          "slug": "xenomorfos"
+        }
+      ],
+      "description": "La saga de Alien es una de las más taquilleras y queridas por los fanáticos. Con iteraciones en diferentes momentos de la historia, los xenomorfos atravesaron géneros y resignificaciones. Pero llegó el director Fede Alvarez (Don´t breath, Evil Dead) para volver a la veta terrorífica en Alien: Romulus.",
+      "cover": {
+        "filename": "alien-romulus-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-12/alien-romulus-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/alien-romulus-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/alien-romulus-thumb.jpg",
+        "alt": "",
+        "bytes": 82587
+      },
+      "inlineImages": [
+        {
+          "filename": "alien-romulus-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/alien-romulus-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/alien-romulus-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/alien-romulus-04-1024x576.jpg",
+          "bytes": 49276
+        },
+        {
+          "filename": "alien-romulus-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/alien-romulus-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/alien-romulus-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/alien-romulus-02-1024x576.jpg",
+          "bytes": 39074
+        },
+        {
+          "filename": "alien-romulus-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/alien-romulus-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/alien-romulus-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/alien-romulus-03-1024x576.jpg",
+          "bytes": 33649
+        },
+        {
+          "filename": "alien-romulus-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/alien-romulus-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/alien-romulus-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/alien-romulus-01-1024x576.jpg",
+          "bytes": 37110
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Después de las pruebas de Prometheus y Covenant, regresan los xenomorfos más conocidos del universo\n\nLa saga de **Alien** es una de las más taquilleras y queridas por los fanáticos. Con iteraciones en diferentes momentos de la historia, los *xenomorfos* atravesaron géneros y resignificaciones. Pero llegó el director **Fede Alvarez** (*Don´t breath*, *Evil Dead*) para volver a la veta terrorífica en ***Alien: Romulus***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Alien: Romulus vuelve a las raíces de la exitosa franquicia Alien. Mientras exploran en las profundidades de una estación espacial abandonada, un grupo de jóvenes colonizadores del espacio se encuentra cara a cara con la forma de vida más aterradora del universo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En el espacio, nadie te escuchará gritar. Así se vendía en 1979 lo que fue un hito para la ciencia ficción de terror. Una película que llevó al status de estrellas a su director (**Ridley Scott**) y a su protagonista (**Sigourney Weaver**). Alien modificó el género para siempre.\n\nLuego hubo una secuela más que exitosa, dirigida por **James Cameron**. Y luego una caterva de grandes directores con visiones que se alejaban del terror para ir más hacia la acción, el suspenso o el *body horror*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/alien-romulus-04-1024x576.jpg)\n\nMientras que el director original regresaba para contar las precuelas (*Prometheus* y *Covenant*), hubo algo que devolvió las tornas hacia el terror: el éxito del juego *Alien: Isolation*, una experiencia en primera persona desarrollada después de los eventos de la primera película.\n\nAhí es cuando llega el director uruguayo **Fede Alvarez** a tomar el timón, para una secuela de la primera parte que comparte su espíritu y muchas otras cosas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/alien-romulus-02-1024x576.jpg)\n\nLa protagonista absoluta es **Rain** (**Cailee Spaeny**), una muchacha que vive en un planeta sobre explotado y peligroso para la salud, a merced de la compañía **Weyland-Yutani**.\n\nJunto a su hermano -y androide- **Andy** (**David Jonsson**) se meten ilegalmente en una nave abandonada con experimentos, a punto de colisionar con un cinturón de meteoritos.\n\nY allí comienza la cacería. Una suerte de re-versión de la primera parte, con finas hierbas de la segunda. Esto tiene sentido ya que a nivel cronológico, se encuentra entre ambas.\n\nY allí radica el único elemento a discutirle a esta versión: la constante filia de conectar y homenajear a toda la franquicia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/alien-romulus-03-1024x576.jpg)\n\nVamos a ser testigos de momentos que parodian secuencias y situaciones de toda la saga, personajes que retoman y muchos planos cameos de elementos o miscelaneas.\n\nLamentablemente, y como ocurre con productos como las *Star Wars* de *Disney*, eso hace trabar levemente la narrativa, ya que no siempre funcionan adaptados a la diegética. Sin embargo, a fuerza de buenos climas, actuaciones y efectos visuales (que se sienten muy prácticos), la trama avanza.\n\nLa actuación de Cailee Spaeny es de un gran nivel, en un año que la ha visto trabajar en proyectos de envergadura como *Priscilla* o *Civil War*. La humanidad de su personaje, y la potencia a la hora de tomar decisiones y llevarlas a cargo, la colocan como una buena heroína de acción.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/alien-romulus-01-1024x576.jpg)\n\nMientras el primer y segundo acto adhieren a la primera y segunda parte de la franquicia, el tercer acto tiene muchos puntos de conexión con la tercera y cuarta. El cambio de subgénero permite una extrañeza que amalgama a toda la saga, incluso a las precuelas de Scott.\n\nAlien: Romulus (nombre heredado de la nave donde sucede la acción, que está dividida en dos partes -Rómulo y Remo-) es un ejercicio de nostalgia terrorífica, una búsqueda de efectos visuales que se sienten reales y viscerales, una conexión de casi 50 años de historias y un reverdecer de una franquicia que aún sigue viva.\n\nTendremos xenomorfos para rato."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Después de las pruebas de Prometheus y Covenant, regresan los xenomorfos más conocidos del universo\n\nLa saga de **Alien** es una de las más taquilleras y queridas por los fanáticos. Con iteraciones en diferentes momentos de la historia, los *xenomorfos* atravesaron géneros y resignificaciones. Pero llegó el director **Fede Alvarez** (*Don´t breath*, *Evil Dead*) para volver a la veta terrorífica en ***Alien: Romulus***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Alien: Romulus vuelve a las raíces de la exitosa franquicia Alien. Mientras exploran en las profundidades de una estación espacial abandonada, un grupo de jóvenes colonizadores del espacio se encuentra cara a cara con la forma de vida más aterradora del universo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En el espacio, nadie te escuchará gritar. Así se vendía en 1979 lo que fue un hito para la ciencia ficción de terror. Una película que llevó al status de estrellas a su director (**Ridley Scott**) y a su protagonista (**Sigourney Weaver**). Alien modificó el género para siempre.\n\nLuego hubo una secuela más que exitosa, dirigida por **James Cameron**. Y luego una caterva de grandes directores con visiones que se alejaban del terror para ir más hacia la acción, el suspenso o el *body horror*.\n\n![]({{INLINE_IMAGE:alien-romulus-04-1024x576.jpg}})\n\nMientras que el director original regresaba para contar las precuelas (*Prometheus* y *Covenant*), hubo algo que devolvió las tornas hacia el terror: el éxito del juego *Alien: Isolation*, una experiencia en primera persona desarrollada después de los eventos de la primera película.\n\nAhí es cuando llega el director uruguayo **Fede Alvarez** a tomar el timón, para una secuela de la primera parte que comparte su espíritu y muchas otras cosas.\n\n![]({{INLINE_IMAGE:alien-romulus-02-1024x576.jpg}})\n\nLa protagonista absoluta es **Rain** (**Cailee Spaeny**), una muchacha que vive en un planeta sobre explotado y peligroso para la salud, a merced de la compañía **Weyland-Yutani**.\n\nJunto a su hermano -y androide- **Andy** (**David Jonsson**) se meten ilegalmente en una nave abandonada con experimentos, a punto de colisionar con un cinturón de meteoritos.\n\nY allí comienza la cacería. Una suerte de re-versión de la primera parte, con finas hierbas de la segunda. Esto tiene sentido ya que a nivel cronológico, se encuentra entre ambas.\n\nY allí radica el único elemento a discutirle a esta versión: la constante filia de conectar y homenajear a toda la franquicia.\n\n![]({{INLINE_IMAGE:alien-romulus-03-1024x576.jpg}})\n\nVamos a ser testigos de momentos que parodian secuencias y situaciones de toda la saga, personajes que retoman y muchos planos cameos de elementos o miscelaneas.\n\nLamentablemente, y como ocurre con productos como las *Star Wars* de *Disney*, eso hace trabar levemente la narrativa, ya que no siempre funcionan adaptados a la diegética. Sin embargo, a fuerza de buenos climas, actuaciones y efectos visuales (que se sienten muy prácticos), la trama avanza.\n\nLa actuación de Cailee Spaeny es de un gran nivel, en un año que la ha visto trabajar en proyectos de envergadura como *Priscilla* o *Civil War*. La humanidad de su personaje, y la potencia a la hora de tomar decisiones y llevarlas a cargo, la colocan como una buena heroína de acción.\n\n![]({{INLINE_IMAGE:alien-romulus-01-1024x576.jpg}})\n\nMientras el primer y segundo acto adhieren a la primera y segunda parte de la franquicia, el tercer acto tiene muchos puntos de conexión con la tercera y cuarta. El cambio de subgénero permite una extrañeza que amalgama a toda la saga, incluso a las precuelas de Scott.\n\nAlien: Romulus (nombre heredado de la nave donde sucede la acción, que está dividida en dos partes -Rómulo y Remo-) es un ejercicio de nostalgia terrorífica, una búsqueda de efectos visuales que se sienten reales y viscerales, una conexión de casi 50 años de historias y un reverdecer de una franquicia que aún sigue viva.\n\nTendremos xenomorfos para rato."
+        }
+      ]
+    },
+    {
+      "wp_id": 13920,
+      "title": "La Trampa: el pop salvará a la humanidad",
+      "slug": "la-trampa-el-pop-salvara-a-la-humanidad",
+      "originalUrl": "https://elian.neftis.tv/cine/la-trampa-el-pop-salvara-a-la-humanidad/",
+      "publishedAt": "2024-08-10T18:00:00.000Z",
+      "createdAt": "2024-08-10T18:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Ariel Donoghue",
+          "slug": "ariel-donoghue"
+        },
+        {
+          "name": "Hayley Mills",
+          "slug": "hayley-mills"
+        },
+        {
+          "name": "Josh Harnett",
+          "slug": "josh-harnett"
+        },
+        {
+          "name": "La Trampa",
+          "slug": "la-trampa"
+        },
+        {
+          "name": "M. Night Shyamalan",
+          "slug": "m-night-shyamalan"
+        },
+        {
+          "name": "Saleka Night Shyamalan",
+          "slug": "saleka-night-shyamalan"
+        }
+      ],
+      "description": "Se estrenó en cines esta semana un thriller de suspenso absoluto, con finas hierbas de Hitchcock y la firma de un director reconocido y polémico: M. Night Shyamalan. El indio, que tiene fans y detractores en partes iguales, pone en el foco nuevamente a Josh Harnett como un asesino encerrado en un recital con su hija. Esto es La Trampa.",
+      "cover": {
+        "filename": "la-trampa-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-12/la-trampa-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-trampa-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-trampa-thumb.jpg",
+        "alt": "",
+        "bytes": 126506
+      },
+      "inlineImages": [
+        {
+          "filename": "la-trampa-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-trampa-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-trampa-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/la-trampa-01-1024x576.jpg",
+          "bytes": 67435
+        },
+        {
+          "filename": "la-trampa-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-trampa-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-trampa-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/la-trampa-03-1024x576.jpg",
+          "bytes": 62715
+        },
+        {
+          "filename": "la-trampa-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-trampa-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-trampa-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/la-trampa-02-1024x576.jpg",
+          "bytes": 82013
+        },
+        {
+          "filename": "la-trampa-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-trampa-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-trampa-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/la-trampa-04-1024x576.jpg",
+          "bytes": 55580
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vuelve M. Night, el papá de Sexto Sentido\n\nSe estrenó en cines esta semana un thriller de suspenso absoluto, con finas hierbas de Hitchcock y la firma de un director reconocido y polémico: **M. Night Shyamalan**. El indio, que tiene fans y detractores en partes iguales, pone en el foco nuevamente a **Josh Harnett** cómo un asesino encerrado en un recital con su hija. Esto es ***La Trampa***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un padre y su hija adolescente asisten a un concierto de música pop, donde se dan cuenta de que están\nen el centro de un oscuro y siniestro suceso."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "M. Night Shyamalan nunca pasa desapercibido. Cada vez que estrena nueva película la pregunta recurrente es ¿volvió?. Mejor hablemos de un director que nunca se fue, y lo demuestra en un thriller con un juego del gato y el ratón milimétricamente organizado.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-trampa-01-1024x576.jpg)\n\nJosh Harnett es Cooper, un padre amoroso con un trastorno obsesivo compulsivo complejo. Lleva a su hija Riley (**Ariel Donoghue**) al recital de su ídola pop Lady Raven (**Saleka Night Shyamalan**). Mientras nos enteramos que sus amigas ya no lo son tanto -y por eso él tuvo que ir al rescate-, comenzamos a notar que dentro del estadio todo es raro.\n\nPolicías, FBI, perros… parece haber una cacería humana y la víctima es **El carnicero**, un asesino serial despiadado que se equivocó y dejó un recibo de ese recital. Podría ser cualquiera, hasta un amoroso padre.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-trampa-03-1024x576.jpg)\n\nLo que sigue a continuación es un relato de supervivencia, de juego del gato y el ratón desde el punto de vista del asesino metódico más psicópata del mundo. Mientras todas las puertas se cierran, Cooper siempre encuentra una ventana.\n\nAunque podría tomarse como algo arbitraria la forma en que se resuelven las cosas, es en el ritmo y en la capacidad interpretativa de Harnett donde esas preguntas nunca llegan a formularse en la cabeza del espectador.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-trampa-02-1024x576.jpg)\n\nTras este plan está la Dr. Josephine Grant (**Hayley Mills**), una criminóloga experta que parece conocer al dedillo al Carnicero. El recital (escrito y cantado por Saleka -hija del director-) es el escenario perfecto para el desarrollo de la trama.\n\nLos espacios, la sensación de continuidad, la diversidad de perspectivas… todo se va enlazando en el primer y segundo acto. En el tercero, el punto cambia y se develan algunas verdades. Allí, la figura de Lady Raven toma más vuelo, incluyendo la posmodernidad a la resolución del relato.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-trampa-04-1024x576.jpg)\n\nGrabada íntegramente en fílmico (algo que comparte con figuras como **Christopher Nolan**), La Trampa es una experiencia asfixiante. La focalización siempre en el asesino y su *modus operandi* nos demuestra que existen monstruos habitando nuestro mundo.\n\nM. Night Shyamalan maneja la tensión y coloca inteligentemente la cámara. El enorme trabajo interpretativo de Josh Harnett, y la frescura de Ariel Donoghue y Saleka Night Shyamalan, hacen de La Trampa algo muy cinematográfico.\n\nComo siempre nos ofrece el director que vive volviendo."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vuelve M. Night, el papá de Sexto Sentido\n\nSe estrenó en cines esta semana un thriller de suspenso absoluto, con finas hierbas de Hitchcock y la firma de un director reconocido y polémico: **M. Night Shyamalan**. El indio, que tiene fans y detractores en partes iguales, pone en el foco nuevamente a **Josh Harnett** cómo un asesino encerrado en un recital con su hija. Esto es ***La Trampa***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un padre y su hija adolescente asisten a un concierto de música pop, donde se dan cuenta de que están\nen el centro de un oscuro y siniestro suceso."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "M. Night Shyamalan nunca pasa desapercibido. Cada vez que estrena nueva película la pregunta recurrente es ¿volvió?. Mejor hablemos de un director que nunca se fue, y lo demuestra en un thriller con un juego del gato y el ratón milimétricamente organizado.\n\n![]({{INLINE_IMAGE:la-trampa-01-1024x576.jpg}})\n\nJosh Harnett es Cooper, un padre amoroso con un trastorno obsesivo compulsivo complejo. Lleva a su hija Riley (**Ariel Donoghue**) al recital de su ídola pop Lady Raven (**Saleka Night Shyamalan**). Mientras nos enteramos que sus amigas ya no lo son tanto -y por eso él tuvo que ir al rescate-, comenzamos a notar que dentro del estadio todo es raro.\n\nPolicías, FBI, perros… parece haber una cacería humana y la víctima es **El carnicero**, un asesino serial despiadado que se equivocó y dejó un recibo de ese recital. Podría ser cualquiera, hasta un amoroso padre.\n\n![]({{INLINE_IMAGE:la-trampa-03-1024x576.jpg}})\n\nLo que sigue a continuación es un relato de supervivencia, de juego del gato y el ratón desde el punto de vista del asesino metódico más psicópata del mundo. Mientras todas las puertas se cierran, Cooper siempre encuentra una ventana.\n\nAunque podría tomarse como algo arbitraria la forma en que se resuelven las cosas, es en el ritmo y en la capacidad interpretativa de Harnett donde esas preguntas nunca llegan a formularse en la cabeza del espectador.\n\n![]({{INLINE_IMAGE:la-trampa-02-1024x576.jpg}})\n\nTras este plan está la Dr. Josephine Grant (**Hayley Mills**), una criminóloga experta que parece conocer al dedillo al Carnicero. El recital (escrito y cantado por Saleka -hija del director-) es el escenario perfecto para el desarrollo de la trama.\n\nLos espacios, la sensación de continuidad, la diversidad de perspectivas… todo se va enlazando en el primer y segundo acto. En el tercero, el punto cambia y se develan algunas verdades. Allí, la figura de Lady Raven toma más vuelo, incluyendo la posmodernidad a la resolución del relato.\n\n![]({{INLINE_IMAGE:la-trampa-04-1024x576.jpg}})\n\nGrabada íntegramente en fílmico (algo que comparte con figuras como **Christopher Nolan**), La Trampa es una experiencia asfixiante. La focalización siempre en el asesino y su *modus operandi* nos demuestra que existen monstruos habitando nuestro mundo.\n\nM. Night Shyamalan maneja la tensión y coloca inteligentemente la cámara. El enorme trabajo interpretativo de Josh Harnett, y la frescura de Ariel Donoghue y Saleka Night Shyamalan, hacen de La Trampa algo muy cinematográfico.\n\nComo siempre nos ofrece el director que vive volviendo."
+        }
+      ]
+    },
+    {
+      "wp_id": 13891,
+      "title": "Maxxxine: asesinatos kitsch en tiempos de neón",
+      "slug": "maxxxine-asesinatos-kitsch-en-tiempos-de-neon",
+      "originalUrl": "https://elian.neftis.tv/cine/maxxxine-asesinatos-kitsch-en-tiempos-de-neon/",
+      "publishedAt": "2024-08-02T23:00:00.000Z",
+      "createdAt": "2024-08-02T23:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Maxxxine",
+          "slug": "maxxxine"
+        },
+        {
+          "name": "Mia Goth",
+          "slug": "mia-goth"
+        },
+        {
+          "name": "Pearl",
+          "slug": "pearl"
+        },
+        {
+          "name": "Ti West",
+          "slug": "ti-west"
+        },
+        {
+          "name": "vhs",
+          "slug": "vhs"
+        },
+        {
+          "name": "X",
+          "slug": "x"
+        }
+      ],
+      "description": "El cine, el sexo, el porno, los ochenta, las luces de neón, esos locos peinados nuevos, el satanic panic y la búsqueda de la redención son los elementos que cierran la trilogía pergeñada por el binomio de Ti West y Mia Goth en Maxxxine. Una carta de amor al VHS en particular, y al cine en general.",
+      "cover": {
+        "filename": "maxxxine-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-12/maxxxine-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/maxxxine-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/maxxxine-thumb.jpg",
+        "alt": "",
+        "bytes": 91140
+      },
+      "inlineImages": [
+        {
+          "filename": "maxxxine-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/maxxxine-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/maxxxine-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/maxxxine-02-1024x576.jpg",
+          "bytes": 102405
+        },
+        {
+          "filename": "maxxxine-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/maxxxine-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/maxxxine-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/maxxxine-03-1024x576.jpg",
+          "bytes": 56270
+        },
+        {
+          "filename": "maxxxine-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/maxxxine-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/maxxxine-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/maxxxine-04-1024x576.jpg",
+          "bytes": 98946
+        },
+        {
+          "filename": "maxxxine-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/maxxxine-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/maxxxine-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/maxxxine-01-1024x576.jpg",
+          "bytes": 46822
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El ¿cierre? de la trilogía de Ti West\n\nEl cine, el sexo, el porno, los ochenta, las luces de neón, esos locos peinados nuevos, el *satanic panic* y la búsqueda de la redención son los elementos que cierran la trilogía pergeñada por el binomio de **Ti West** y **Mia Goth** en ***Maxxxine***. Una carta de amor al VHS en particular, y al cine en general.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En el Hollywood de los años 80, Maxine Minx, estrella de cine para adultos y aspirante a actriz, finalmente consigue su gran oportunidad. Pero mientras un misterioso asesino acecha a las estrellas de Hollywood, un rastro de sangre amenaza con revelar su siniestro pasado."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En 2022, cuando se comenzaba a salir de la pandemia en términos cinematográficos, se esparció el rumor que el director **Ti West** se había aliado con la actriz **Mia Goth** para llevar a cabo una trilogía de la que ya habían grabado sus primeras dos partes en simultáneo.\n\nEse año salieron a la luz *Pearl* y *X*, preparando el terreno para Maxxxine, el fin de ese proyecto. ¿Valió la pena la espera?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/maxxxine-02-1024x576.jpg)\n\nMaxxxine es más una secuela de X, que X de Pearl. La historia bebe del origen de Maxine y lo potencia, permitiendo empatizar más con su accionar. Sin embargo, se pueden consumir sin relación de continuidad.\n\nComo una suerte de ensayo cinematográfico cada una de las tres películas se desarrolla en una década diferente para explotar desde allí no solamente el vestuario y el arte sino los diferentes formatos con los que se hace cine.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/maxxxine-03-1024x576.jpg)\n\nMientras que Pearl apelaba a la cámara de 35mm y la sala de cine como único lugar para consumir sueños a 24 fotogramas por segundo, X llevaba el concepto de la «portabilidad» con el 8 / 16 mm; la posibilidad de lo casero, exacerbado en Maxxxine con el VHS.\n\nMaxine sigue queriendo ser una estrella. Luego de triunfar en el porno, entiende que es su momento de llegar a las grandes ligas de Hollywood, haciendo una secuela de una película de terror de culto, dirigida por una temible mujer.\n\nPero su pasado, y todo lo que sucedió en la granja en la anterior película, no la dejará en paz. Cuando un asesino serial y un detective privado colapsan, todo se complejiza.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/maxxxine-04-1024x576.jpg)\n\nTi West se siente mucho más seguro con la década de los ochentas. Se lo nota a gusto, como un pez en el agua psicodélica de las luces contrastadas y los maquillajes ridículos.\n\nPor su parte, Mia Goth profesionaliza a su Maxine evitando los excesos y la parodia, construyendo un personaje mucho más complejo y oscuro. Es temible, pero todo lo canaliza a través de su genuino deseo de convertirse en una estrella luego de tanto trabajo.\n\nHollywood se convierte en otro personaje, con sus luces y sombras. La droga, la noche, los excesos, los locales de VHS, los autos coloridos, los asesinos seriales, los conservadores, la cosa sana…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/maxxxine-01-1024x576.jpg)\n\nLa inteligencia de Maxxxine radica en que uno cree que la historia va a ir por un lado, pero se bifurca para otro. Es la consecuencia de la historia de origen de su protagonista; es el pasado bajo la alfombra regresando para ajustar cuentas.\n\nMientras tanto, el ruido de una sociedad en declive y la ambición por penetrar en una industria compleja como la del audiovisual son la excusa sápida a través de la cuál West canaliza sus pasiones.\n\nMaxxxine logra realzar todo lo visto en las dos partes anteriores, con una dirección más precisa, una protagonista más plantada, un grupo de secundarios de excelencia (loas para Kevin Beacon y Giancarlo Espósito) y un regusto mucho más refinado llegando al final de un metraje que excede por poco los 90 minutos.\n\nUna buena manera de acabar esta trilogía."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El ¿cierre? de la trilogía de Ti West\n\nEl cine, el sexo, el porno, los ochenta, las luces de neón, esos locos peinados nuevos, el *satanic panic* y la búsqueda de la redención son los elementos que cierran la trilogía pergeñada por el binomio de **Ti West** y **Mia Goth** en ***Maxxxine***. Una carta de amor al VHS en particular, y al cine en general.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En el Hollywood de los años 80, Maxine Minx, estrella de cine para adultos y aspirante a actriz, finalmente consigue su gran oportunidad. Pero mientras un misterioso asesino acecha a las estrellas de Hollywood, un rastro de sangre amenaza con revelar su siniestro pasado."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En 2022, cuando se comenzaba a salir de la pandemia en términos cinematográficos, se esparció el rumor que el director **Ti West** se había aliado con la actriz **Mia Goth** para llevar a cabo una trilogía de la que ya habían grabado sus primeras dos partes en simultáneo.\n\nEse año salieron a la luz *Pearl* y *X*, preparando el terreno para Maxxxine, el fin de ese proyecto. ¿Valió la pena la espera?\n\n![]({{INLINE_IMAGE:maxxxine-02-1024x576.jpg}})\n\nMaxxxine es más una secuela de X, que X de Pearl. La historia bebe del origen de Maxine y lo potencia, permitiendo empatizar más con su accionar. Sin embargo, se pueden consumir sin relación de continuidad.\n\nComo una suerte de ensayo cinematográfico cada una de las tres películas se desarrolla en una década diferente para explotar desde allí no solamente el vestuario y el arte sino los diferentes formatos con los que se hace cine.\n\n![]({{INLINE_IMAGE:maxxxine-03-1024x576.jpg}})\n\nMientras que Pearl apelaba a la cámara de 35mm y la sala de cine como único lugar para consumir sueños a 24 fotogramas por segundo, X llevaba el concepto de la «portabilidad» con el 8 / 16 mm; la posibilidad de lo casero, exacerbado en Maxxxine con el VHS.\n\nMaxine sigue queriendo ser una estrella. Luego de triunfar en el porno, entiende que es su momento de llegar a las grandes ligas de Hollywood, haciendo una secuela de una película de terror de culto, dirigida por una temible mujer.\n\nPero su pasado, y todo lo que sucedió en la granja en la anterior película, no la dejará en paz. Cuando un asesino serial y un detective privado colapsan, todo se complejiza.\n\n![]({{INLINE_IMAGE:maxxxine-04-1024x576.jpg}})\n\nTi West se siente mucho más seguro con la década de los ochentas. Se lo nota a gusto, como un pez en el agua psicodélica de las luces contrastadas y los maquillajes ridículos.\n\nPor su parte, Mia Goth profesionaliza a su Maxine evitando los excesos y la parodia, construyendo un personaje mucho más complejo y oscuro. Es temible, pero todo lo canaliza a través de su genuino deseo de convertirse en una estrella luego de tanto trabajo.\n\nHollywood se convierte en otro personaje, con sus luces y sombras. La droga, la noche, los excesos, los locales de VHS, los autos coloridos, los asesinos seriales, los conservadores, la cosa sana…\n\n![]({{INLINE_IMAGE:maxxxine-01-1024x576.jpg}})\n\nLa inteligencia de Maxxxine radica en que uno cree que la historia va a ir por un lado, pero se bifurca para otro. Es la consecuencia de la historia de origen de su protagonista; es el pasado bajo la alfombra regresando para ajustar cuentas.\n\nMientras tanto, el ruido de una sociedad en declive y la ambición por penetrar en una industria compleja como la del audiovisual son la excusa sápida a través de la cuál West canaliza sus pasiones.\n\nMaxxxine logra realzar todo lo visto en las dos partes anteriores, con una dirección más precisa, una protagonista más plantada, un grupo de secundarios de excelencia (loas para Kevin Beacon y Giancarlo Espósito) y un regusto mucho más refinado llegando al final de un metraje que excede por poco los 90 minutos.\n\nUna buena manera de acabar esta trilogía."
+        }
+      ]
+    },
+    {
+      "wp_id": 13872,
+      "title": "Deadpool & Wolverine: (no es) el último baile",
+      "slug": "deadpool-wolverine-no-es-el-ultimo-baile",
+      "originalUrl": "https://elian.neftis.tv/cine/deadpool-wolverine-no-es-el-ultimo-baile/",
+      "publishedAt": "2024-07-26T20:07:51.000Z",
+      "createdAt": "2024-07-26T20:07:51.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Cassandra Nova",
+          "slug": "cassandra-nova"
+        },
+        {
+          "name": "Deadpool",
+          "slug": "deadpool"
+        },
+        {
+          "name": "Deadpool & Wolverine",
+          "slug": "deadpool-wolverine"
+        },
+        {
+          "name": "disney",
+          "slug": "disney"
+        },
+        {
+          "name": "Emma Corrin",
+          "slug": "emma-corrin"
+        },
+        {
+          "name": "Fox",
+          "slug": "fox"
+        },
+        {
+          "name": "Hugh Jackman",
+          "slug": "hugh-jackman"
+        },
+        {
+          "name": "James Howlett",
+          "slug": "james-howlett"
+        },
+        {
+          "name": "Logan",
+          "slug": "logan"
+        },
+        {
+          "name": "Loki",
+          "slug": "loki"
+        },
+        {
+          "name": "Ryan Reynolds",
+          "slug": "ryan-reynolds"
+        },
+        {
+          "name": "Wade Wilson",
+          "slug": "wade-wilson"
+        },
+        {
+          "name": "Wolverine",
+          "slug": "wolverine"
+        }
+      ],
+      "description": "El show debe continuar, y no importa que James Howlett haya fallecido en Logan (2017). Ahora que en el MCU existe el multiverso -y Disney compró Fox- es momento de darle rentabilidad a esa decisión. ¿Y qué mejor que traer a Ryan Reynolds que ama a su personaje? ¿Y si sumamos a Hugh Jackman? Esto es Deadpool & Wolverine.",
+      "cover": {
+        "filename": "deadpool-wolverine-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-12/deadpool-wolverine-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/deadpool-wolverine-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/deadpool-wolverine-thumb.jpg",
+        "alt": "",
+        "bytes": 102672
+      },
+      "inlineImages": [
+        {
+          "filename": "deadpool-wolverine-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/deadpool-wolverine-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/deadpool-wolverine-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/deadpool-wolverine-02-1024x576.jpg",
+          "bytes": 91230
+        },
+        {
+          "filename": "deadpool-wolverine-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/deadpool-wolverine-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/deadpool-wolverine-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/deadpool-wolverine-01-1024x576.jpg",
+          "bytes": 74886
+        },
+        {
+          "filename": "deadpool-wolverine-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/deadpool-wolverine-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/deadpool-wolverine-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/deadpool-wolverine-03-1024x576.jpg",
+          "bytes": 93681
+        },
+        {
+          "filename": "deadpool-wolverine-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/deadpool-wolverine-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/deadpool-wolverine-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/deadpool-wolverine-04-1024x576.jpg",
+          "bytes": 112210
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El sueño húmedo de varios, es una realidad\n\nEl show debe continuar, y no importa que **James Howlett** haya fallecido en *Logan* (2017). Ahora que en el MCU existe el multiverso -y *Disney* compró *Fox*– es momento de darle rentabilidad a esa decisión. ¿Y qué mejor que traer a **Ryan Reynolds** que ama a su personaje? ¿Y si sumamos a **Hugh Jackman**? Esto es ***Deadpool & Wolverine***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Lobezno se recupera de sus heridas cuando se cruza con el bocazas, Deadpool, que ha viajado en el tiempo para curarlo con la esperanza de hacerse amigos y formar un equipo para acabar con un enemigo común."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Primero: esta reseña no tiene spoilers.\n\nAunque es difícil escindirse de ellos, por la propia lógica del relato.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/deadpool-wolverine-02-1024x576.jpg)\n\n***Deadpool & Wolverine*** es una juntada con ex-estudiantes graduados, una excusa para expulsar el temor a ser olvidados en un cúmulo de referencias donde siempre se pone el foco en lo lúdico.\n\n**Ryan Reynolds** no actúa de **Wade Wilson**, el ES **Deadpool**. Ama al personaje -que se parece peligrosamente a su identidad civil- y cargó con lo bueno y lo malo para llevarlo a la pantalla grande. Pone la cara, pero también su firma en la producción y guion.\n\n**Hugh Jackman** encarnó el personaje de **Wolverine** más que cualquier actor a (por ejemplo) **James Bond**. Pero nada se siente más cercano a la perfecta síntesis del canadiense malhumorado que esta iteración.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/deadpool-wolverine-01-1024x576.jpg)\n\nLa excusa argumental es una situación multiversal que pone en peligro al universo de Deadpool. Al no existir más un Wolverine, el mercenario bocazas debe primero buscar a Logan por otros universos. A cualquier Logan.\n\nEl **James Howlett** que aparece es huraño, malhumorado, violento y depresivo. El perfecto yang para el rojizo ying de **Wade Wilson**. La dinámica de ellos dos, anclada en las *buddie movies* (subgénero donde dos personajes extremadamente diferentes deben trabajar juntos), es lo que le da la carnadura al relato.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/deadpool-wolverine-03-1024x576.jpg)\n\nTodo se convierte en un camino de A hacia B, donde lo que importa es lo anecdótico. Las motivaciones no son poderosas, las razones se sienten antojadizas, porque lo realmente central es lo que Deadpool & Wolverine buscan GENERAR.\n\nEstamos frente a un melancólico pedido de atención, a personajes que piden a gritos «no me olvides» a contramarcha de la maquinaria productivista y capitalista.\n\nNo extraña que en el trailer aparezca la *TVA* (Autoridad de Variación Temporal) de **Loki**, que usa como herramienta una «podadora» que te hace desaparecer en el Olvido. Este lugar será importante en la historia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/deadpool-wolverine-04-1024x576.jpg)\n\nHay villanos, si. Pero son otra excusa.\n\nEl mayor reto viene de la mano de **Cassandra Nova Xavier**, hermana del director de la School for Gifted Youngsters (conocido como Charles Xavier). La interpretación de **Emma Corrin** suma lo suficiente para que sus escenas nos hagan quitar la vista de Reynolds y Jackman.\n\nDentro del vasto mundo del MCU, las decisiones hacen sentido para hilvanar diferentes universos. Los cameos son infinitos y demuestran la camaradería y buenas vibras del proyecto. Y en el medio de todo eso el corazón de sus protagonistas, de lo que atravesaron sus personajes y también de la pasión por este proyecto.\n\nNo va a ser la película que cambie para siempre el MCU, no lo necesita. Deadpool & Wolverine es un mimo a Fox y su historia con los superhéroes, es un homenaje a quienes implantaron la semilla del subgénero, es una chance de reirse y criticar al sistema, pero con la densidad justa para no herirlo.\n\nDefinitivamente, una gran película sobre héroes."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El sueño húmedo de varios, es una realidad\n\nEl show debe continuar, y no importa que **James Howlett** haya fallecido en *Logan* (2017). Ahora que en el MCU existe el multiverso -y *Disney* compró *Fox*– es momento de darle rentabilidad a esa decisión. ¿Y qué mejor que traer a **Ryan Reynolds** que ama a su personaje? ¿Y si sumamos a **Hugh Jackman**? Esto es ***Deadpool & Wolverine***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Lobezno se recupera de sus heridas cuando se cruza con el bocazas, Deadpool, que ha viajado en el tiempo para curarlo con la esperanza de hacerse amigos y formar un equipo para acabar con un enemigo común."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Primero: esta reseña no tiene spoilers.\n\nAunque es difícil escindirse de ellos, por la propia lógica del relato.\n\n![]({{INLINE_IMAGE:deadpool-wolverine-02-1024x576.jpg}})\n\n***Deadpool & Wolverine*** es una juntada con ex-estudiantes graduados, una excusa para expulsar el temor a ser olvidados en un cúmulo de referencias donde siempre se pone el foco en lo lúdico.\n\n**Ryan Reynolds** no actúa de **Wade Wilson**, el ES **Deadpool**. Ama al personaje -que se parece peligrosamente a su identidad civil- y cargó con lo bueno y lo malo para llevarlo a la pantalla grande. Pone la cara, pero también su firma en la producción y guion.\n\n**Hugh Jackman** encarnó el personaje de **Wolverine** más que cualquier actor a (por ejemplo) **James Bond**. Pero nada se siente más cercano a la perfecta síntesis del canadiense malhumorado que esta iteración.\n\n![]({{INLINE_IMAGE:deadpool-wolverine-01-1024x576.jpg}})\n\nLa excusa argumental es una situación multiversal que pone en peligro al universo de Deadpool. Al no existir más un Wolverine, el mercenario bocazas debe primero buscar a Logan por otros universos. A cualquier Logan.\n\nEl **James Howlett** que aparece es huraño, malhumorado, violento y depresivo. El perfecto yang para el rojizo ying de **Wade Wilson**. La dinámica de ellos dos, anclada en las *buddie movies* (subgénero donde dos personajes extremadamente diferentes deben trabajar juntos), es lo que le da la carnadura al relato.\n\n![]({{INLINE_IMAGE:deadpool-wolverine-03-1024x576.jpg}})\n\nTodo se convierte en un camino de A hacia B, donde lo que importa es lo anecdótico. Las motivaciones no son poderosas, las razones se sienten antojadizas, porque lo realmente central es lo que Deadpool & Wolverine buscan GENERAR.\n\nEstamos frente a un melancólico pedido de atención, a personajes que piden a gritos «no me olvides» a contramarcha de la maquinaria productivista y capitalista.\n\nNo extraña que en el trailer aparezca la *TVA* (Autoridad de Variación Temporal) de **Loki**, que usa como herramienta una «podadora» que te hace desaparecer en el Olvido. Este lugar será importante en la historia.\n\n![]({{INLINE_IMAGE:deadpool-wolverine-04-1024x576.jpg}})\n\nHay villanos, si. Pero son otra excusa.\n\nEl mayor reto viene de la mano de **Cassandra Nova Xavier**, hermana del director de la School for Gifted Youngsters (conocido como Charles Xavier). La interpretación de **Emma Corrin** suma lo suficiente para que sus escenas nos hagan quitar la vista de Reynolds y Jackman.\n\nDentro del vasto mundo del MCU, las decisiones hacen sentido para hilvanar diferentes universos. Los cameos son infinitos y demuestran la camaradería y buenas vibras del proyecto. Y en el medio de todo eso el corazón de sus protagonistas, de lo que atravesaron sus personajes y también de la pasión por este proyecto.\n\nNo va a ser la película que cambie para siempre el MCU, no lo necesita. Deadpool & Wolverine es un mimo a Fox y su historia con los superhéroes, es un homenaje a quienes implantaron la semilla del subgénero, es una chance de reirse y criticar al sistema, pero con la densidad justa para no herirlo.\n\nDefinitivamente, una gran película sobre héroes."
+        }
+      ]
+    },
+    {
+      "wp_id": 13864,
+      "title": "De noche con el diablo: el horror del filtro de tik tok",
+      "slug": "de-noche-con-el-diablo-el-horror-del-filtro-de-tik-tok",
+      "originalUrl": "https://elian.neftis.tv/cine/de-noche-con-el-diablo-el-horror-del-filtro-de-tik-tok/",
+      "publishedAt": "2024-07-20T14:38:00.000Z",
+      "createdAt": "2024-07-20T14:38:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Cameron Cairnes",
+          "slug": "cameron-cairnes"
+        },
+        {
+          "name": "Colin Cairnes",
+          "slug": "colin-cairnes"
+        },
+        {
+          "name": "David Dastmalchian",
+          "slug": "david-dastmalchian"
+        },
+        {
+          "name": "De noche con el diablo",
+          "slug": "de-noche-con-el-diablo"
+        },
+        {
+          "name": "Late Night With The Devil",
+          "slug": "late-night-with-the-devil"
+        }
+      ],
+      "description": "Un programa de antaño, un hombre atribulado y un demonio juguetón. Luego de mucha espera llega a los cines De noche con el diablo, uno de los estrenos más esperados (y pospuestos) de terror de este año. Una fábula sobre el éxito y la pérdida, con el espectáculo como vidriera.",
+      "cover": {
+        "filename": "de-noche-con-el-diablo-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-12/de-noche-con-el-diablo-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/de-noche-con-el-diablo-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/de-noche-con-el-diablo-thumb.jpg",
+        "alt": "",
+        "bytes": 101488
+      },
+      "inlineImages": [
+        {
+          "filename": "de-noche-con-el-diablo-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/de-noche-con-el-diablo-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/de-noche-con-el-diablo-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/de-noche-con-el-diablo-01-1024x576.jpg",
+          "bytes": 59147
+        },
+        {
+          "filename": "de-noche-con-el-diablo-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/de-noche-con-el-diablo-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/de-noche-con-el-diablo-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/de-noche-con-el-diablo-03-1024x576.jpg",
+          "bytes": 42653
+        },
+        {
+          "filename": "de-noche-con-el-diablo-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/de-noche-con-el-diablo-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/de-noche-con-el-diablo-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/de-noche-con-el-diablo-02-1024x576.jpg",
+          "bytes": 64242
+        },
+        {
+          "filename": "de-noche-con-el-diablo-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/de-noche-con-el-diablo-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/de-noche-con-el-diablo-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/de-noche-con-el-diablo-04-1024x576.jpg",
+          "bytes": 105257
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Exorcismo por un punto de rating\n\nUn programa de antaño, un hombre atribulado y un demonio juguetón. Luego de mucha espera llega a los cines ***De noche con el diablo***, uno de los estrenos más esperados (y pospuestos) de terror de este año. Una fábula sobre el éxito y la pérdida, con el espectáculo como vidriera.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Durante la noche de Halloween de 1977, en el set de televisión del programa «Night Owls», ocurrieron eventos aterradores. Jack Delroy está decidido a impulsar el rating de su programa televisivo. Para lograrlo, invita al set a Lily, una joven que cree estar poseída. Durante la transmisión del programa, inexplicables imprevistos comienzan a perturbar a Jack y a los invitados. A medida que avanza la noche y Lily se hace presente, fuerzas diabólicas se apoderan del programa, desencadenando una escalofriante espiral de terror y confrontación con lo desconocido."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En tiempos de viralización, hay contenido que llega más rápido al gran público. Quizás por un trailer devenido en reel que sorprende, o porque el boca a boca así lo dicta. *Late Night With The Devil* es un ejemplo de ello. ¿Pero funciona?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/de-noche-con-el-diablo-01-1024x576.jpg)\n\nHay una frase reconocida que aplica: perro que ladra, no muerde. Como todo dicho, muchas veces eso no ocurre y terminamos siendo devorados por algún animal ruidoso; pero en este caso en particular, el *hype* puede ser pájaro de mal agüero.\n\nVale decir: ***De noche con el diablo*** es algo distinto a lo que vemos en pantalla regularmente. Una suerte de *found footage* (subgénero sobre material «real» encontrado) con el detrás y frente de escena de un *Late Night Show*, programas de variedades y entrevistas nocturnos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/de-noche-con-el-diablo-03-1024x576.jpg)\n\nPero los hilos se le ven demasiado rápido. Mientras que *Actividad Paranormal* (Paranormal Activity, 2007) y *El Proyecto Blair Witch* (The Blair Witch Project, 1999) sostenían «la mentira» hasta el final, De noche con el diablo cede a las presiones de lo posmoderno.\n\nColocando sendos filtros setentistas a la imagen (dándole visos de plasticidad y falsedad a lo que se ve) y rompiendo sus propias reglas narrativas por ansiedad y dudas, la película no nos permite entrar de lleno en el código.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/de-noche-con-el-diablo-02-1024x576.jpg)\n\nQuienes siguen el género en Argentina no podrán dejar de encontrar paralelismos con *Historia de lo Oculto* (2020), que con muchísimo menos presupuesto logra empatizar más con lo que se cuenta, sin apelar a tanta acentuación.\n\nPorque, repito, De noche con el diablo no es un mal producto. Simplemente adolece de no confiar en sí misma, de querer sobre-explicar y colocar tildes donde no es necesario. Una consecuencia de consumos en tiempo de tik tok.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/de-noche-con-el-diablo-04-1024x576.jpg)\n\nSus directores, **Cameron** y **Colin Cairnes**, toman decisiones aceleradas y no terminan de alquimizar el tono necesario; mientras que **David Dastmalchian**, el protagonista, oficia de equilibrista imprimiendo humanidad y oficio.\n\nCuando el tercer acto llega, se amplifican las debilidades con una caterva de arbitrariedades y malos efectos visuales que tiran abajo lo que se construía positivamente desde el inicio. Un momento que clava puñales en el corazón de quienes confiamos en la posibilidad de un nuevo clásico de culto.\n\nPero como dicen en el entretenimiento: el show debe continuar. Ya llegarán esos nuevos clásicos."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Exorcismo por un punto de rating\n\nUn programa de antaño, un hombre atribulado y un demonio juguetón. Luego de mucha espera llega a los cines ***De noche con el diablo***, uno de los estrenos más esperados (y pospuestos) de terror de este año. Una fábula sobre el éxito y la pérdida, con el espectáculo como vidriera.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Durante la noche de Halloween de 1977, en el set de televisión del programa «Night Owls», ocurrieron eventos aterradores. Jack Delroy está decidido a impulsar el rating de su programa televisivo. Para lograrlo, invita al set a Lily, una joven que cree estar poseída. Durante la transmisión del programa, inexplicables imprevistos comienzan a perturbar a Jack y a los invitados. A medida que avanza la noche y Lily se hace presente, fuerzas diabólicas se apoderan del programa, desencadenando una escalofriante espiral de terror y confrontación con lo desconocido."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En tiempos de viralización, hay contenido que llega más rápido al gran público. Quizás por un trailer devenido en reel que sorprende, o porque el boca a boca así lo dicta. *Late Night With The Devil* es un ejemplo de ello. ¿Pero funciona?\n\n![]({{INLINE_IMAGE:de-noche-con-el-diablo-01-1024x576.jpg}})\n\nHay una frase reconocida que aplica: perro que ladra, no muerde. Como todo dicho, muchas veces eso no ocurre y terminamos siendo devorados por algún animal ruidoso; pero en este caso en particular, el *hype* puede ser pájaro de mal agüero.\n\nVale decir: ***De noche con el diablo*** es algo distinto a lo que vemos en pantalla regularmente. Una suerte de *found footage* (subgénero sobre material «real» encontrado) con el detrás y frente de escena de un *Late Night Show*, programas de variedades y entrevistas nocturnos.\n\n![]({{INLINE_IMAGE:de-noche-con-el-diablo-03-1024x576.jpg}})\n\nPero los hilos se le ven demasiado rápido. Mientras que *Actividad Paranormal* (Paranormal Activity, 2007) y *El Proyecto Blair Witch* (The Blair Witch Project, 1999) sostenían «la mentira» hasta el final, De noche con el diablo cede a las presiones de lo posmoderno.\n\nColocando sendos filtros setentistas a la imagen (dándole visos de plasticidad y falsedad a lo que se ve) y rompiendo sus propias reglas narrativas por ansiedad y dudas, la película no nos permite entrar de lleno en el código.\n\n![]({{INLINE_IMAGE:de-noche-con-el-diablo-02-1024x576.jpg}})\n\nQuienes siguen el género en Argentina no podrán dejar de encontrar paralelismos con *Historia de lo Oculto* (2020), que con muchísimo menos presupuesto logra empatizar más con lo que se cuenta, sin apelar a tanta acentuación.\n\nPorque, repito, De noche con el diablo no es un mal producto. Simplemente adolece de no confiar en sí misma, de querer sobre-explicar y colocar tildes donde no es necesario. Una consecuencia de consumos en tiempo de tik tok.\n\n![]({{INLINE_IMAGE:de-noche-con-el-diablo-04-1024x576.jpg}})\n\nSus directores, **Cameron** y **Colin Cairnes**, toman decisiones aceleradas y no terminan de alquimizar el tono necesario; mientras que **David Dastmalchian**, el protagonista, oficia de equilibrista imprimiendo humanidad y oficio.\n\nCuando el tercer acto llega, se amplifican las debilidades con una caterva de arbitrariedades y malos efectos visuales que tiran abajo lo que se construía positivamente desde el inicio. Un momento que clava puñales en el corazón de quienes confiamos en la posibilidad de un nuevo clásico de culto.\n\nPero como dicen en el entretenimiento: el show debe continuar. Ya llegarán esos nuevos clásicos."
+        }
+      ]
+    },
+    {
+      "wp_id": 13833,
+      "title": "Tornados: el regreso del cine catástrofe",
+      "slug": "tornados-el-regreso-del-cine-catastrofe",
+      "originalUrl": "https://elian.neftis.tv/cine/tornados-el-regreso-del-cine-catastrofe/",
+      "publishedAt": "2024-07-12T16:00:00.000Z",
+      "createdAt": "2024-07-12T16:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "catástrofe",
+          "slug": "catastrofe"
+        },
+        {
+          "name": "cine catástrofe",
+          "slug": "cine-catastrofe"
+        },
+        {
+          "name": "Daisy Edgar-Jones",
+          "slug": "daisy-edgar-jones"
+        },
+        {
+          "name": "Glen Powell",
+          "slug": "glen-powell"
+        },
+        {
+          "name": "steven spielberg",
+          "slug": "steven-spielberg"
+        },
+        {
+          "name": "Tornado",
+          "slug": "tornado"
+        },
+        {
+          "name": "Tornados",
+          "slug": "tornados"
+        },
+        {
+          "name": "Twister",
+          "slug": "twister"
+        },
+        {
+          "name": "Twisters",
+          "slug": "twisters"
+        }
+      ],
+      "description": "El productor ejecutivo Steven Spielberg revive el cine catástrofe de alto presupuesto con una secuela de un clásico de los noventas que se apalanca en grandes efectos visuales y el magnetismo de uno de sus protagonistas, el hoy-muy-requerido Glen Powell. Esto es Tornados.",
+      "cover": {
+        "filename": "tornados-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-12/tornados-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/tornados-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/tornados-thumb.jpg",
+        "alt": "",
+        "bytes": 89962
+      },
+      "inlineImages": [
+        {
+          "filename": "tornados-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/tornados-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/tornados-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/tornados-04-1024x576.jpg",
+          "bytes": 80011
+        },
+        {
+          "filename": "tornados-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/tornados-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/tornados-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/tornados-03-1024x576.jpg",
+          "bytes": 51147
+        },
+        {
+          "filename": "tornados-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/tornados-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/tornados-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/tornados-02-1024x576.jpg",
+          "bytes": 58618
+        },
+        {
+          "filename": "tornados-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/tornados-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/tornados-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/tornados-01-1024x576.jpg",
+          "bytes": 179330
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vuela vuela, no hace falta equipaje\n\nEl productor ejecutivo **Steven Spielberg** revive el cine catástrofe de alto presupuesto con una secuela de un clásico de los noventas que se apalanca en grandes efectos visuales y el magnetismo de uno de sus protagonistas, el hoy-muy-requerido **Glen Powell**. Esto es ***Tornados***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Daisy Edgar-Jones interpreta a Kate Cooper, una ex cazadora de tormentas perseguida por un devastador encuentro con un tornado durante sus años universitarios. Ahora estudia los patrones de tormentas en las pantallas de forma segura en la ciudad de Nueva York. Su amigo Javi la atrae de regreso a las llanuras abiertas para probar un nuevo e innovador sistema de seguimiento. Allí se cruza con Tyler Owens (Glen Powell), imprudente superestrella de las redes que disfruta publicando sus aventuras persiguiendo tormentas."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En tiempos post-pandémicos el cine de entretenimiento de Estados Unidos está intentando encontrar su camino. Los malos resultados en taquilla de los últimos grandes tanques puso un alerta, pero allí aparecieron los productores de la saga de *Jurassic World* para intentar cambiar el panorama.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/tornados-04-1024x576.jpg)\n\nLa película puede llamarse como la original de hace muchas décadas, convive en el mismo universo, pero es algo fresco y original. Como la anterior, busca utilizar la ciencia y la explicación científica para finalizar en un pandemonium de vientos huracanados.\n\nEn este caso, la protagonista sufre en carne propia el ataque de un tornado al intentar estudiarlo. Ese hecho la encuentra cinco años después detrás de un escritorio y depresiva. La llegada de uno de los sobrevivientes la vuelve a acercar a la aventura.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/tornados-03-1024x576.jpg)\n\nLuego de un primer acto efectivo y poderoso, aparece el otro protagonista: el hombre del momento en Hollywood. Powell recupera la pose de canchero de *Anyone but you*, y tarda en convertirse en un personaje interesante.\n\nMientras tanto, todo reside en las espaldas de Edgar-Jones que interpreta a una heroína compleja, poderosa y sensible. Cuando comenzamos a escarbar en los orígenes de Powell, todo comienza a mejorar\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/tornados-02-1024x576.jpg)\n\nEn una suerte de ingeniería de laboratorio, Tornados tiene pocas secuencias de cine catástrofe, pero en los lugares necesarios y con un gran despliegue visual. Como sucedía en la primera *Jurassic Park*, uno creía haber visto a los dinosaurios más tiempo del que realmente aparecían.\n\nAquí, se imita el mismo esquema. La potencia de las secuencias de tornados permiten darle entidad y protagonismo, pero de fondo todo se reduce al camino de Kate por perdonarse y recuperar su vida.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/tornados-01-1024x576.jpg)\n\nEl otro acierto de Tornados es colar la cuestión social. Las consecuencias sobre los pueblos arrasados, y las estrategias poco morales de ciertos empresarios aparecen inteligentemente en el relato. Tanto, que convierten al personaje y su accionar.\n\nTornados es una sana excusa para meterse en una sala a maravillarse con un espectáculo visual. Una forma de aterrarse y sentir tensión, pero sin poner en peligro el cuerpo. Una de las razones por las que existe el género de catástrofe."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vuela vuela, no hace falta equipaje\n\nEl productor ejecutivo **Steven Spielberg** revive el cine catástrofe de alto presupuesto con una secuela de un clásico de los noventas que se apalanca en grandes efectos visuales y el magnetismo de uno de sus protagonistas, el hoy-muy-requerido **Glen Powell**. Esto es ***Tornados***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Daisy Edgar-Jones interpreta a Kate Cooper, una ex cazadora de tormentas perseguida por un devastador encuentro con un tornado durante sus años universitarios. Ahora estudia los patrones de tormentas en las pantallas de forma segura en la ciudad de Nueva York. Su amigo Javi la atrae de regreso a las llanuras abiertas para probar un nuevo e innovador sistema de seguimiento. Allí se cruza con Tyler Owens (Glen Powell), imprudente superestrella de las redes que disfruta publicando sus aventuras persiguiendo tormentas."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En tiempos post-pandémicos el cine de entretenimiento de Estados Unidos está intentando encontrar su camino. Los malos resultados en taquilla de los últimos grandes tanques puso un alerta, pero allí aparecieron los productores de la saga de *Jurassic World* para intentar cambiar el panorama.\n\n![]({{INLINE_IMAGE:tornados-04-1024x576.jpg}})\n\nLa película puede llamarse como la original de hace muchas décadas, convive en el mismo universo, pero es algo fresco y original. Como la anterior, busca utilizar la ciencia y la explicación científica para finalizar en un pandemonium de vientos huracanados.\n\nEn este caso, la protagonista sufre en carne propia el ataque de un tornado al intentar estudiarlo. Ese hecho la encuentra cinco años después detrás de un escritorio y depresiva. La llegada de uno de los sobrevivientes la vuelve a acercar a la aventura.\n\n![]({{INLINE_IMAGE:tornados-03-1024x576.jpg}})\n\nLuego de un primer acto efectivo y poderoso, aparece el otro protagonista: el hombre del momento en Hollywood. Powell recupera la pose de canchero de *Anyone but you*, y tarda en convertirse en un personaje interesante.\n\nMientras tanto, todo reside en las espaldas de Edgar-Jones que interpreta a una heroína compleja, poderosa y sensible. Cuando comenzamos a escarbar en los orígenes de Powell, todo comienza a mejorar\n\n![]({{INLINE_IMAGE:tornados-02-1024x576.jpg}})\n\nEn una suerte de ingeniería de laboratorio, Tornados tiene pocas secuencias de cine catástrofe, pero en los lugares necesarios y con un gran despliegue visual. Como sucedía en la primera *Jurassic Park*, uno creía haber visto a los dinosaurios más tiempo del que realmente aparecían.\n\nAquí, se imita el mismo esquema. La potencia de las secuencias de tornados permiten darle entidad y protagonismo, pero de fondo todo se reduce al camino de Kate por perdonarse y recuperar su vida.\n\n![]({{INLINE_IMAGE:tornados-01-1024x576.jpg}})\n\nEl otro acierto de Tornados es colar la cuestión social. Las consecuencias sobre los pueblos arrasados, y las estrategias poco morales de ciertos empresarios aparecen inteligentemente en el relato. Tanto, que convierten al personaje y su accionar.\n\nTornados es una sana excusa para meterse en una sala a maravillarse con un espectáculo visual. Una forma de aterrarse y sentir tensión, pero sin poner en peligro el cuerpo. Una de las razones por las que existe el género de catástrofe."
+        }
+      ]
+    },
+    {
+      "wp_id": 13805,
+      "title": "Exorcismo: demonios rompiendo la cuarta pared",
+      "slug": "exorcismo-demonios-rompiendo-la-cuarta-pared",
+      "originalUrl": "https://elian.neftis.tv/cine/exorcismo-demonios-rompiendo-la-cuarta-pared/",
+      "publishedAt": "2024-06-28T16:00:04.000Z",
+      "createdAt": "2024-06-28T16:00:04.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "demonios",
+          "slug": "demonios"
+        },
+        {
+          "name": "exorcismo",
+          "slug": "exorcismo"
+        },
+        {
+          "name": "Joshua John Miller",
+          "slug": "joshua-john-miller"
+        },
+        {
+          "name": "Kevin Williamson",
+          "slug": "kevin-williamson"
+        },
+        {
+          "name": "Russell Crowe",
+          "slug": "russell-crowe"
+        },
+        {
+          "name": "Ryan Simpkins",
+          "slug": "ryan-simpkins"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "terror religioso",
+          "slug": "terror-religioso"
+        }
+      ],
+      "description": "Exorcismo es un experimento extraño; cómo Scream, busca mostrarse autoconsciente para desde allí pavonear con sus conocimientos del género e intentar generar terror. Pero a pesar de todo, algo falla. Un actor en decadencia, una película maldita y un demonio haciendo de las suyas.",
+      "cover": {
+        "filename": "el-exorcismo-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-12/el-exorcismo-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-exorcismo-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-exorcismo-thumbnail.jpg",
+        "alt": "",
+        "bytes": 80183
+      },
+      "inlineImages": [
+        {
+          "filename": "el-exorcismo-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-exorcismo-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-exorcismo-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/el-exorcismo-01-1024x576.jpg",
+          "bytes": 51915
+        },
+        {
+          "filename": "el-exorcismo-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-exorcismo-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-exorcismo-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/el-exorcismo-02-1024x576.jpg",
+          "bytes": 66222
+        },
+        {
+          "filename": "el-exorcismo-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-exorcismo-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-exorcismo-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/el-exorcismo-04-1024x576.jpg",
+          "bytes": 46505
+        },
+        {
+          "filename": "el-exorcismo-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-exorcismo-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-exorcismo-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/el-exorcismo-03-1024x576.jpg",
+          "bytes": 40676
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Russell Crowe vuelve a ponerse el traje de cura\n\n***Exorcismo*** es un experimento extraño; cómo *Scream*, busca mostrarse autoconsciente para desde allí pavonear con sus conocimientos del género e intentar generar terror. Pero a pesar de todo, algo falla. Un actor en decadencia, una película maldita y un demonio haciendo de las suyas.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un actor con problemas empieza a desmoronarse durante el rodaje de una película de terror. Su distanciada hija se pregunta si está recayendo en sus adicciones del pasado o si hay algo más siniestro en juego."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Joshua John Miller** es un director novel pero una búsqueda clara como guionista. Con *Final Girls* (2015) logró mezclar el espíritu de Scream, aprovechar un (nuevo) reverdecer del slasher y sazonarlo con un estilo rítimico de esta nueva era.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-exorcismo-01-1024x576.jpg)\n\nEn ***Exorcismo***, el director vuelve a repetir la fórmula. Pero algo falla.\n\nNo importa que **Kevin Williamson** (escritor de Scream) esté en la producción. La película arranca bien y luego se va desinflando hasta perder su esencia.\n\nPero todo parece ser un problema de estructura.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-exorcismo-02-1024x576.jpg)\n\nRussell Crowe se pone la película al hombro, pero su sutileza queda arrinconada ante una indecisión narrativa absoluta: ¿quién es el protagonista de la historia?.\n\nCrowe es un antiguo héroe de acción que cayó en las drogas y el alcohol. La pérdida de su esposa fue definitiva para que esta estrella en ascenso se esfume.\n\nSu hija (interpretada por **Ryan Simpkins**), con una personalidad conflictiva y violenta, tuvo que crecer en soledad. Sin madre y con un padre de clínica en clínica de rehabilitación.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-exorcismo-04-1024x576.jpg)\n\nLa llegada de una oferta para protagonizar una película millonaria de exorcismo, pone de cabeza su mundo y el de su hija, que oficia de asistente.\n\nPero cuando parecía que todo daba vueltas alrededor del actor, luego la focalización pasa a la hija. Pero tampoco gira todo en torno a su accionar.\n\nEsas idas y vueltas conspiran contra la trama, que se vuelve confusa y no permite empatizar con lo que sucede.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-exorcismo-03-1024x576.jpg)\n\nLa utilización constante de *jumpscares* también le quitan mérito terrorífico, ya que luego de los primeros tres ya los vemos venir y pierden efectividad.\n\nFinalmente, cuando las luces de la sala se encienden, nos queda la sensación de que la potencialidad era grande. Que fuimos testigos de una buena idea que no se desarrolló como esperábamos.\n\nY ni siquiera pudimos volver a ver a Russell Crowe en una motito como cura."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Russell Crowe vuelve a ponerse el traje de cura\n\n***Exorcismo*** es un experimento extraño; cómo *Scream*, busca mostrarse autoconsciente para desde allí pavonear con sus conocimientos del género e intentar generar terror. Pero a pesar de todo, algo falla. Un actor en decadencia, una película maldita y un demonio haciendo de las suyas.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un actor con problemas empieza a desmoronarse durante el rodaje de una película de terror. Su distanciada hija se pregunta si está recayendo en sus adicciones del pasado o si hay algo más siniestro en juego."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Joshua John Miller** es un director novel pero una búsqueda clara como guionista. Con *Final Girls* (2015) logró mezclar el espíritu de Scream, aprovechar un (nuevo) reverdecer del slasher y sazonarlo con un estilo rítimico de esta nueva era.\n\n![]({{INLINE_IMAGE:el-exorcismo-01-1024x576.jpg}})\n\nEn ***Exorcismo***, el director vuelve a repetir la fórmula. Pero algo falla.\n\nNo importa que **Kevin Williamson** (escritor de Scream) esté en la producción. La película arranca bien y luego se va desinflando hasta perder su esencia.\n\nPero todo parece ser un problema de estructura.\n\n![]({{INLINE_IMAGE:el-exorcismo-02-1024x576.jpg}})\n\nRussell Crowe se pone la película al hombro, pero su sutileza queda arrinconada ante una indecisión narrativa absoluta: ¿quién es el protagonista de la historia?.\n\nCrowe es un antiguo héroe de acción que cayó en las drogas y el alcohol. La pérdida de su esposa fue definitiva para que esta estrella en ascenso se esfume.\n\nSu hija (interpretada por **Ryan Simpkins**), con una personalidad conflictiva y violenta, tuvo que crecer en soledad. Sin madre y con un padre de clínica en clínica de rehabilitación.\n\n![]({{INLINE_IMAGE:el-exorcismo-04-1024x576.jpg}})\n\nLa llegada de una oferta para protagonizar una película millonaria de exorcismo, pone de cabeza su mundo y el de su hija, que oficia de asistente.\n\nPero cuando parecía que todo daba vueltas alrededor del actor, luego la focalización pasa a la hija. Pero tampoco gira todo en torno a su accionar.\n\nEsas idas y vueltas conspiran contra la trama, que se vuelve confusa y no permite empatizar con lo que sucede.\n\n![]({{INLINE_IMAGE:el-exorcismo-03-1024x576.jpg}})\n\nLa utilización constante de *jumpscares* también le quitan mérito terrorífico, ya que luego de los primeros tres ya los vemos venir y pierden efectividad.\n\nFinalmente, cuando las luces de la sala se encienden, nos queda la sensación de que la potencialidad era grande. Que fuimos testigos de una buena idea que no se desarrolló como esperábamos.\n\nY ni siquiera pudimos volver a ver a Russell Crowe en una motito como cura."
+        }
+      ]
+    },
+    {
+      "wp_id": 13791,
+      "title": "Cómplices del engaño: el amor en tiempos de posturas",
+      "slug": "complices-del-engano-el-amor-en-tiempos-de-posturas",
+      "originalUrl": "https://elian.neftis.tv/cine/complices-del-engano-el-amor-en-tiempos-de-posturas/",
+      "publishedAt": "2024-06-27T22:36:31.000Z",
+      "createdAt": "2024-06-27T22:36:31.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Adria Arjona",
+          "slug": "adria-arjona"
+        },
+        {
+          "name": "Cómplices del engaño",
+          "slug": "complices-del-engano"
+        },
+        {
+          "name": "Glen Powell",
+          "slug": "glen-powell"
+        },
+        {
+          "name": "Hit-Man",
+          "slug": "hit-man"
+        },
+        {
+          "name": "Richard Linklater",
+          "slug": "richard-linklater"
+        }
+      ],
+      "description": "Richard Linklater es hábil como director, elige sus proyectos en un estandarte de diversidad donde pocos artistas se le animan. En Cómplices del engaño suma a un hegemónico en alza (Glen Powell) para una comedia negra con una estructura precisa de guión, de esas que ya no sobran. Un pseudo-policía encubierto, una mentira que crece y una femme-fatale.",
+      "cover": {
+        "filename": "complices-del-engano-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-12/complices-del-engano-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/complices-del-engano-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/complices-del-engano-thumb.jpg",
+        "alt": "",
+        "bytes": 98893
+      },
+      "inlineImages": [
+        {
+          "filename": "complices-del-engano-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/complices-del-engano-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/complices-del-engano-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/complices-del-engano-03-1024x576.jpg",
+          "bytes": 51136
+        },
+        {
+          "filename": "complices-del-engano-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/complices-del-engano-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/complices-del-engano-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/complices-del-engano-04-1024x576.jpg",
+          "bytes": 90076
+        },
+        {
+          "filename": "complices-del-engano-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/complices-del-engano-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/complices-del-engano-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/complices-del-engano-01-1024x576.jpg",
+          "bytes": 67185
+        },
+        {
+          "filename": "complices-del-engano-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/complices-del-engano-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/complices-del-engano-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/complices-del-engano-02-1024x576.jpg",
+          "bytes": 99504
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un nuevo sex-symbol que se reafirma\n\n**Richard Linklater** es hábil como director, elige sus proyectos en un estandarte de diversidad donde pocos artistas se le animan. En **Cómplices del engaño** suma a un hegemónico en alza (**Glen Powell**) para una comedia negra con una estructura precisa de guión, de esas que ya no sobran. Un pseudo-policía encubierto, una mentira que crece y una *femme-fatale*.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Gary Johnson (Glen Powell) es el agente encubierto más buscado de Nueva Orleans. Para sus clientes, es el sicario ideal, cero errores, siempre un profesional. Esto cambiará cuando rompa el protocolo para ayudar a una atractiva y desesperada mujer que intenta huir de su novio maltratador. Para esta misión Gary se convertirá en uno de sus falsos personajes y tendrá que decidir entre seguir con la misión o enamorarse sabiendo el peligro que los dos correrían."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "La mejor manera de encarar Cómplices del engaño es ir sin saber a lo que uno se enfrenta. Mientras que en el poster el foco está puesto en la belleza de **Glen Powell** (que hace poco rompió internet con sus idas y vueltas con **Sydney Sweeney**) y **Adria Arjona** (hija de Ricardo, que hace poco rompió internet al confirmar su noviazgo con **Jason Momoa**), el fuerte está detrás.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/complices-del-engano-03-1024x576.jpg)\n\nPorque como todo buen engaño, el nombre del director se invisibiliza de la gráfica. Y allí reside su sorpresa.\n\n**Richard Linklater** puede hacer la trilogía de *Antes del Amanecer* (Before Sunrise, 1995), un experimento como *Boyhood* (2014), un mega-éxito absoluto como *Escuela de Rock* (School of Rock, 2003) o una locura animada como *Una mirada a la oscuridad* (A Scanner Darkly, 2006).\n\nEs imposible saber con qué te va a sorprender el director. Y lo mismo sucede con el actor protagonista.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/complices-del-engano-04-1024x576.jpg)\n\nCómplices del engaño es una comedia negra con asesinatos y tensión. Algo con vibras de los hermanos **Coen**, pero con un espíritu más pasatista y auto-consciente.\n\nCon algo de *Peter Capusotto y sus videos* y *Dexter*, el protagonista, -un profesor que a medio tiempo ejerce de «actor» para atrapar a personas que buscan asesinar y que para eso llaman a un sicario- se maquilla e interpreta a diferentes personajes, un asesino a pedido.\n\nPero es bonachón y todo cambia cuando rompe el protocolo para ayudar a una mujer a salvarse de ir presa.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/complices-del-engano-01-1024x576.jpg)\n\nLa mujer en cuestión es Adria Arjona, que como en el género *noir* juega un papel ambivalente e intoxicante. Parece ser una mujer en peligro, pero puede convertirse en una asesina despiadada por temor. La fórmula exacta de una *femme fatale*.\n\nMientras su registro es un poco monocorde (con un buen timing para el humor), lo de Powell interpretando más de quince personajes es de una sutileza, comedia y sorpresa mayúsculas. Cada uno de sus «asesinos» casi que piden una película en sí misma.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/complices-del-engano-02-1024x576.jpg)\n\nCon una buena partida de personajes secundarios, su fuerte radica sin embargo en el guión. Mientras la puesta ayuda a la comedia y muestra lo que quiere mostrar, el espiral de descenso a la incomodidad está muy equilibrado y va tensionando hasta su irreversible final.\n\nCuando crees que va a ir para un lado, va hacia otro y desde allí construye y crece. Algo no demasiado común hoy en día.\n\nCómplices del engaño es un oasis de humor negro en un continente de resoluciones pasatistas y obvias. Una historia con desarrollo de tensión, con un final no apto para los politicamente-correctos pero que sin embargo tiene todo el sentido.\n\nEsperemos que Richard Linklater (que oficia de guionista, al igual que el protagonista Powell) nos siga sorprendiendo por muchos años más."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un nuevo sex-symbol que se reafirma\n\n**Richard Linklater** es hábil como director, elige sus proyectos en un estandarte de diversidad donde pocos artistas se le animan. En **Cómplices del engaño** suma a un hegemónico en alza (**Glen Powell**) para una comedia negra con una estructura precisa de guión, de esas que ya no sobran. Un pseudo-policía encubierto, una mentira que crece y una *femme-fatale*.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Gary Johnson (Glen Powell) es el agente encubierto más buscado de Nueva Orleans. Para sus clientes, es el sicario ideal, cero errores, siempre un profesional. Esto cambiará cuando rompa el protocolo para ayudar a una atractiva y desesperada mujer que intenta huir de su novio maltratador. Para esta misión Gary se convertirá en uno de sus falsos personajes y tendrá que decidir entre seguir con la misión o enamorarse sabiendo el peligro que los dos correrían."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "La mejor manera de encarar Cómplices del engaño es ir sin saber a lo que uno se enfrenta. Mientras que en el poster el foco está puesto en la belleza de **Glen Powell** (que hace poco rompió internet con sus idas y vueltas con **Sydney Sweeney**) y **Adria Arjona** (hija de Ricardo, que hace poco rompió internet al confirmar su noviazgo con **Jason Momoa**), el fuerte está detrás.\n\n![]({{INLINE_IMAGE:complices-del-engano-03-1024x576.jpg}})\n\nPorque como todo buen engaño, el nombre del director se invisibiliza de la gráfica. Y allí reside su sorpresa.\n\n**Richard Linklater** puede hacer la trilogía de *Antes del Amanecer* (Before Sunrise, 1995), un experimento como *Boyhood* (2014), un mega-éxito absoluto como *Escuela de Rock* (School of Rock, 2003) o una locura animada como *Una mirada a la oscuridad* (A Scanner Darkly, 2006).\n\nEs imposible saber con qué te va a sorprender el director. Y lo mismo sucede con el actor protagonista.\n\n![]({{INLINE_IMAGE:complices-del-engano-04-1024x576.jpg}})\n\nCómplices del engaño es una comedia negra con asesinatos y tensión. Algo con vibras de los hermanos **Coen**, pero con un espíritu más pasatista y auto-consciente.\n\nCon algo de *Peter Capusotto y sus videos* y *Dexter*, el protagonista, -un profesor que a medio tiempo ejerce de «actor» para atrapar a personas que buscan asesinar y que para eso llaman a un sicario- se maquilla e interpreta a diferentes personajes, un asesino a pedido.\n\nPero es bonachón y todo cambia cuando rompe el protocolo para ayudar a una mujer a salvarse de ir presa.\n\n![]({{INLINE_IMAGE:complices-del-engano-01-1024x576.jpg}})\n\nLa mujer en cuestión es Adria Arjona, que como en el género *noir* juega un papel ambivalente e intoxicante. Parece ser una mujer en peligro, pero puede convertirse en una asesina despiadada por temor. La fórmula exacta de una *femme fatale*.\n\nMientras su registro es un poco monocorde (con un buen timing para el humor), lo de Powell interpretando más de quince personajes es de una sutileza, comedia y sorpresa mayúsculas. Cada uno de sus «asesinos» casi que piden una película en sí misma.\n\n![]({{INLINE_IMAGE:complices-del-engano-02-1024x576.jpg}})\n\nCon una buena partida de personajes secundarios, su fuerte radica sin embargo en el guión. Mientras la puesta ayuda a la comedia y muestra lo que quiere mostrar, el espiral de descenso a la incomodidad está muy equilibrado y va tensionando hasta su irreversible final.\n\nCuando crees que va a ir para un lado, va hacia otro y desde allí construye y crece. Algo no demasiado común hoy en día.\n\nCómplices del engaño es un oasis de humor negro en un continente de resoluciones pasatistas y obvias. Una historia con desarrollo de tensión, con un final no apto para los politicamente-correctos pero que sin embargo tiene todo el sentido.\n\nEsperemos que Richard Linklater (que oficia de guionista, al igual que el protagonista Powell) nos siga sorprendiendo por muchos años más."
+        }
+      ]
+    },
+    {
+      "wp_id": 13785,
+      "title": "Winnie  Pooh: Miel y Sangre 2 – regreso a las (buenas) fuentes",
+      "slug": "winnie-pooh-miel-y-sangre-2-regreso-a-las-buenas-fuentes",
+      "originalUrl": "https://elian.neftis.tv/cine/winnie-pooh-miel-y-sangre-2-regreso-a-las-buenas-fuentes/",
+      "publishedAt": "2024-06-14T20:00:00.000Z",
+      "createdAt": "2024-06-14T20:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Bosque de los Cien Acres",
+          "slug": "bosque-de-los-cien-acres"
+        },
+        {
+          "name": "Búho",
+          "slug": "buho"
+        },
+        {
+          "name": "Christopher Robin",
+          "slug": "christopher-robin"
+        },
+        {
+          "name": "Piglet",
+          "slug": "piglet"
+        },
+        {
+          "name": "sangre",
+          "slug": "sangre"
+        },
+        {
+          "name": "slasher",
+          "slug": "slasher"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "Tigger",
+          "slug": "tigger"
+        },
+        {
+          "name": "Winnie Pooh",
+          "slug": "winnie-pooh"
+        },
+        {
+          "name": "Winnie Pooh: Miel y Sangre",
+          "slug": "winnie-pooh-miel-y-sangre"
+        },
+        {
+          "name": "Winnie Pooh: Miel y Sangre 2",
+          "slug": "winnie-pooh-miel-y-sangre-2"
+        }
+      ],
+      "description": "El experimento de usar un personaje libre de derechos regresa con más sangre que su primera parte. Luego de un inicio que tuvo mucha repercusión en redes, pero que no fue correspondido en su materialidad audiovisual, la nueva oportunidad refresca con finos toques de hemoglobina y buenas muertes. Winnie Pooh: Miel y Sangre 2 viene a romper infancias.",
+      "cover": {
+        "filename": "winnie-pooh2-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-12/winnie-pooh2-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/winnie-pooh2-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/winnie-pooh2-thumb.jpg",
+        "alt": "",
+        "bytes": 123186
+      },
+      "inlineImages": [
+        {
+          "filename": "winnie-pooh2-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/winnie-pooh2-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/winnie-pooh2-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/winnie-pooh2-03-1024x576.jpg",
+          "bytes": 44123
+        },
+        {
+          "filename": "winnie-pooh2-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/winnie-pooh2-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/winnie-pooh2-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/winnie-pooh2-01-1024x576.jpg",
+          "bytes": 41106
+        },
+        {
+          "filename": "winnie-pooh2-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/winnie-pooh2-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/winnie-pooh2-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/winnie-pooh2-04-1024x576.jpg",
+          "bytes": 44030
+        },
+        {
+          "filename": "winnie-pooh2-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/winnie-pooh2-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/winnie-pooh2-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/winnie-pooh2-02-1024x576.jpg",
+          "bytes": 46917
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## No le toquen la jalea\n\nEl experimento de usar un personaje libre de derechos regresa con más sangre que su primera parte. Luego de un inicio que tuvo mucha repercusión en redes, pero que no fue correspondido en su materialidad audiovisual, la nueva oportunidad refresca con finos toques de hemoglobina y buenas muertes. ***Winnie Pooh: Miel y Sangre 2*** viene a romper infancias.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En lo más profundo del Bosque de los Cien Acres, crece una furia destructiva. Winnie The Pooh, Piglet, Búho y Tigger ven peligrar su hogar y sus vidas después de que Christopher Robin revela su existencia. Decididos a no seguir viviendo en las sombras, el grupo lucha en el pueblo de Ashdown, donde habita Christopher Robin. A su paso, Winnie y sus amigos salvajes, dejan un sangriento rastro de muerte y caos. Demostrarán a todo el mundo que son más peligrosos, más fuertes y más inteligentes de lo que nadie podría imaginar. Conseguirán vengarse de Christopher Robin, de una vez por todas."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El inicio de la película vuelve a conectar con una narrativa en formato dibujo para apelar a la infancia, pero esta vez se corona con una secuencia de muertes imaginativa y repleta de escenas asquerosas. En un movimiento político que parece decir «ahora sí vamos en serio», Winnie y sus compañeros asesinos se muestran más sanguinarios que nunca.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/winnie-pooh2-03-1024x576.jpg)\n\nLa película toma los elementos primigenios de las secuelas en los éxitos de terror: más grande, más sangriento y más lejos.\n\nComo sucede en clásicos como *Night of the Demons 2*, los asesinos se escapan de la zona del Bosque de los Cien Acres para disfrutar de orgías de miembros desmembrados en el pueblo de Ashdown. La zona de cacería se expande.\n\nEn una estructura clásica de slasher, nos deleitamos con un asesinato detrás de otro con mucho aprendizaje del éxito de *Terrifier 2*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/winnie-pooh2-01-1024x576.jpg)\n\n**Christopher Robin** no solo carga con el síndrome post-traumático de haber enfrentado a los monstruos, sino que -como en *Scream*-, luego que se estrene una película con su historia todos creen que es el asesino.\n\nEn el medio se encuentra en tratamiento con hipnosis para entender que fue lo que sucedió con su hermano perdido muchos años atrás.\n\nCuando las muertes comienzan a acercarse al pueblo, la gente comienza a creer que Chris algo de verdad llevaba: los monstruos existen y no tienen piedad.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/winnie-pooh2-04-1024x576.jpg)\n\nLo dicho, las muertes son imaginativas y están muchísimo mejor resueltas que las de su predecesora. Como sucedió con *Anabelle 2*, esta segunda parte expande y al mejorar le ofrece a la franquicia la posibilidad de más secuelas (algo que se explicita al final).\n\nClaro que aún se notan ciertas desprolijidades de fotografía o narrativa, pero son menores y se olvidan ante el recital de hemoglobina e imaginación asesina.\n\nLa expansión de la mitología y la conexión entre los protagonistas suman elementos que recuerdan a *Halloween, Friday the 13th* o *Nightmare on Elm Street*, permitiendo empatizar y conectar más con Robin.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/winnie-pooh2-02-1024x576.jpg)\n\nLa secuencia final en el boliche amateur se siente como un clímax digno, con la aparición de **Tigger**, que se suma a **Winnie The Pooh, Piglet** y **Búho** en el panteón de dibujitos que ahora dan miedo.\n\nWinnie Pooh: Miel y Sangre 2 es una continuación muy superior a su predecesora, entiende las reglas del slasher y lo homenajea con imaginación, y a pesar de tener ciertas arbitrariedades y desprolijidades no deja de ser un buen material para fin de semana con amigos, cerveza y una gran pantalla manchada de sangre."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## No le toquen la jalea\n\nEl experimento de usar un personaje libre de derechos regresa con más sangre que su primera parte. Luego de un inicio que tuvo mucha repercusión en redes, pero que no fue correspondido en su materialidad audiovisual, la nueva oportunidad refresca con finos toques de hemoglobina y buenas muertes. ***Winnie Pooh: Miel y Sangre 2*** viene a romper infancias.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En lo más profundo del Bosque de los Cien Acres, crece una furia destructiva. Winnie The Pooh, Piglet, Búho y Tigger ven peligrar su hogar y sus vidas después de que Christopher Robin revela su existencia. Decididos a no seguir viviendo en las sombras, el grupo lucha en el pueblo de Ashdown, donde habita Christopher Robin. A su paso, Winnie y sus amigos salvajes, dejan un sangriento rastro de muerte y caos. Demostrarán a todo el mundo que son más peligrosos, más fuertes y más inteligentes de lo que nadie podría imaginar. Conseguirán vengarse de Christopher Robin, de una vez por todas."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El inicio de la película vuelve a conectar con una narrativa en formato dibujo para apelar a la infancia, pero esta vez se corona con una secuencia de muertes imaginativa y repleta de escenas asquerosas. En un movimiento político que parece decir «ahora sí vamos en serio», Winnie y sus compañeros asesinos se muestran más sanguinarios que nunca.\n\n![]({{INLINE_IMAGE:winnie-pooh2-03-1024x576.jpg}})\n\nLa película toma los elementos primigenios de las secuelas en los éxitos de terror: más grande, más sangriento y más lejos.\n\nComo sucede en clásicos como *Night of the Demons 2*, los asesinos se escapan de la zona del Bosque de los Cien Acres para disfrutar de orgías de miembros desmembrados en el pueblo de Ashdown. La zona de cacería se expande.\n\nEn una estructura clásica de slasher, nos deleitamos con un asesinato detrás de otro con mucho aprendizaje del éxito de *Terrifier 2*.\n\n![]({{INLINE_IMAGE:winnie-pooh2-01-1024x576.jpg}})\n\n**Christopher Robin** no solo carga con el síndrome post-traumático de haber enfrentado a los monstruos, sino que -como en *Scream*-, luego que se estrene una película con su historia todos creen que es el asesino.\n\nEn el medio se encuentra en tratamiento con hipnosis para entender que fue lo que sucedió con su hermano perdido muchos años atrás.\n\nCuando las muertes comienzan a acercarse al pueblo, la gente comienza a creer que Chris algo de verdad llevaba: los monstruos existen y no tienen piedad.\n\n![]({{INLINE_IMAGE:winnie-pooh2-04-1024x576.jpg}})\n\nLo dicho, las muertes son imaginativas y están muchísimo mejor resueltas que las de su predecesora. Como sucedió con *Anabelle 2*, esta segunda parte expande y al mejorar le ofrece a la franquicia la posibilidad de más secuelas (algo que se explicita al final).\n\nClaro que aún se notan ciertas desprolijidades de fotografía o narrativa, pero son menores y se olvidan ante el recital de hemoglobina e imaginación asesina.\n\nLa expansión de la mitología y la conexión entre los protagonistas suman elementos que recuerdan a *Halloween, Friday the 13th* o *Nightmare on Elm Street*, permitiendo empatizar y conectar más con Robin.\n\n![]({{INLINE_IMAGE:winnie-pooh2-02-1024x576.jpg}})\n\nLa secuencia final en el boliche amateur se siente como un clímax digno, con la aparición de **Tigger**, que se suma a **Winnie The Pooh, Piglet** y **Búho** en el panteón de dibujitos que ahora dan miedo.\n\nWinnie Pooh: Miel y Sangre 2 es una continuación muy superior a su predecesora, entiende las reglas del slasher y lo homenajea con imaginación, y a pesar de tener ciertas arbitrariedades y desprolijidades no deja de ser un buen material para fin de semana con amigos, cerveza y una gran pantalla manchada de sangre."
+        }
+      ]
+    },
+    {
+      "wp_id": 13782,
+      "title": "Intensa-Mente 2: el difícil camino de la pre-adolescencia",
+      "slug": "intensa-mente-2-el-dificil-camino-de-la-pre-adolescencia",
+      "originalUrl": "https://elian.neftis.tv/cine/intensa-mente-2-el-dificil-camino-de-la-pre-adolescencia/",
+      "publishedAt": "2024-06-14T15:00:00.000Z",
+      "createdAt": "2024-06-14T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "inside out",
+          "slug": "inside-out"
+        },
+        {
+          "name": "intensa-mente",
+          "slug": "intensa-mente"
+        },
+        {
+          "name": "intensa-mente 2",
+          "slug": "intensa-mente-2"
+        },
+        {
+          "name": "intensamente",
+          "slug": "intensamente"
+        },
+        {
+          "name": "pixar",
+          "slug": "pixar"
+        }
+      ],
+      "description": "Intensa-Mente (Inside Out) logró algo que parece natural pero es complejo: luego de que Pixar haya puesto a hablar a muñecos, autos y animales llegó el momento que hablen las emociones, y así conocimos a Alegría, Tristeza, Furia, Temor y Desagrado. Ahora, nuevos personajes aparecen para moldear la personalidad de Riley, en Intensa-Mente 2.",
+      "cover": {
+        "filename": "intensamente02-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-12/intensamente02-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/intensamente02-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/intensamente02-thumb.jpg",
+        "alt": "",
+        "bytes": 127617
+      },
+      "inlineImages": [
+        {
+          "filename": "intensamente02-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/intensamente02-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/intensamente02-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/intensamente02-01-1024x576.jpg",
+          "bytes": 82014
+        },
+        {
+          "filename": "intensamente02-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/intensamente02-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/intensamente02-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/intensamente02-02-1024x576.jpg",
+          "bytes": 105481
+        },
+        {
+          "filename": "intensamente02-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/intensamente02-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/intensamente02-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/intensamente02-03-1024x576.jpg",
+          "bytes": 112608
+        },
+        {
+          "filename": "intensamente02-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/intensamente02-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/intensamente02-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-12/intensamente02-04-1024x576.jpg",
+          "bytes": 111153
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vuelve Riley, con algunos años más y nuevas emociones\n\n*Intensa-Mente* (Inside Out) logró algo que parece natural pero es complejo: luego de que *Pixar* haya puesto a hablar a muñecos, autos y animales llegó el momento que hablen las emociones, y así conocimos a **Alegría, Tristeza, Furia, Temor y Desagrado**. Ahora, nuevos personajes aparecen para moldear la personalidad de **Riley**, en ***Intensa-Mente 2***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Riley estrena entrar en la pubertad justo cuando el cuartel general está sufriendo una repentina demolición para hacer sitio a algo totalmente inesperado: ¡nuevas emociones! Alegría, Tristeza, Furia, Temor y Desagrado, que llevan mucho tiempo realizando una operación exitosa, no están seguros de cómo sentirse cuando aparecen Ansiedad, Envidia, Ennui y Vergüenza."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Pixar consiguió nuevamente pasar con hidalguía el tránsito de dar a luz una secuela de una película exitosa, atrás quedó el regusto amargo de *Cars 2;* si existe una buena idea para una continuación la materialización estará a la altura.\n\nRiley, aquella niña guiada por la Alegría (personificada como una suerte de Campanita sobre saturada de colores y energía) que conocimos hace algunos años, llega a la pubertad… y nada será lo mismo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/intensamente02-01-1024x576.jpg)\n\nIntensa-Mente 2, como su predecesora, está repleta de buenas ideas. Ideas que por su complejidad se sienten incluso mejor trabajadas al verlas traducidas a personajes o acciones. ¿Qué tan difícil puede ser traducir cincuenta años de psicoanálisis en una película para chicos?\n\nPixar lo hace ver sencillo.\n\nSin embargo, estamos frente a la película menos «para chicos» de la compañía. La profundidad de los sentimientos de los personajes y los conceptos vertidos, la convierten en material para adolescentes que tengan cierta nostalgia por su pasado reciente.\n\nO padres pidiendo ayuda a gritos para atravesarlo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/intensamente02-02-1024x576.jpg)\n\nLa pubertad de Riley cambia el ecosistema de su cabeza, y presenta a nuevos personajes. Ansiedad es la voz cantante, seguida en importancia por Vergüenza. Envidia y Ennui.\n\nLa aparición de Ansiedad se siente algo exagerada, pero ayuda a poner el foco en estos tiempos sobre-productivos en donde debemos estar a la altura de todo, teniendo todos los escenarios posibles contemplados. Envidia funciona como una suerte de lugarteniente, y al igual que Ennui se dispersan bastante.\n\nVergüenza, quizás el sentimiento más poderoso de esa edad, brilla. Y lo hace en un juego de relación con Tristeza, donde ambos salen beneficiados y se potencian.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/intensamente02-03-1024x576.jpg)\n\nLo que se pone en cuestión es la relevancia del momento histórico para la protagonista, y cómo afectará toda su vida en el futuro. Nuevamente, eso responde más a un modelo estadounidense donde la escuela se vende como una «preparación para la vida» que lleva a que te defina completamente.\n\nPero quizás lo más interesante son todos los conceptos que se desprenden a partir de que el botón rojo de pubertad se enciende.\n\nLa familia como espacio de contención, la amistad frente al que dirán, la necesidad de formar parte, la construcción de la personalidad, la negación de los gustos aniñados, los secretos oscuros y una noción holística de la complejidad del ser humano.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/intensamente02-04-1024x576.jpg)\n\nTodo esto enmarcado en un show visual de excelencia: los colores, las texturas, las ideas visuales… todo está llevado a un extremo de perfección algo apabullante. La mezcla en ciertos momentos con otras estéticas parece redoblar la apuesta en objetivos a lograr.\n\nY también hay lugar para chistes más coyunturales, como la granja de trolls de Ansiedad para crear escenarios posibles en la cabeza de Riley.\n\nLa frutilla del postre la entrega el gran trabajo interpretativo para llevar conceptos de alto nivel cómo la personalidad, la conciencia, los sentimientos reprimidos, el recuerdo nostálgico, entre otros, a imágenes lúdicas pero a la vez efectivas.\n\nIntensa-Mente 2 es una película para adolescentes y padres, una montaña rusa de imágenes y conceptos con muchos momentos de humor, pero por sobre todas las cosas de humanidad. Salir del cine y pensar «¿cómo podemos llevar a una pre-adolescente a una situación de tanto stress?» se siente como una buena manera de consumir un producto audiovisual ATP."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vuelve Riley, con algunos años más y nuevas emociones\n\n*Intensa-Mente* (Inside Out) logró algo que parece natural pero es complejo: luego de que *Pixar* haya puesto a hablar a muñecos, autos y animales llegó el momento que hablen las emociones, y así conocimos a **Alegría, Tristeza, Furia, Temor y Desagrado**. Ahora, nuevos personajes aparecen para moldear la personalidad de **Riley**, en ***Intensa-Mente 2***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Riley estrena entrar en la pubertad justo cuando el cuartel general está sufriendo una repentina demolición para hacer sitio a algo totalmente inesperado: ¡nuevas emociones! Alegría, Tristeza, Furia, Temor y Desagrado, que llevan mucho tiempo realizando una operación exitosa, no están seguros de cómo sentirse cuando aparecen Ansiedad, Envidia, Ennui y Vergüenza."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Pixar consiguió nuevamente pasar con hidalguía el tránsito de dar a luz una secuela de una película exitosa, atrás quedó el regusto amargo de *Cars 2;* si existe una buena idea para una continuación la materialización estará a la altura.\n\nRiley, aquella niña guiada por la Alegría (personificada como una suerte de Campanita sobre saturada de colores y energía) que conocimos hace algunos años, llega a la pubertad… y nada será lo mismo.\n\n![]({{INLINE_IMAGE:intensamente02-01-1024x576.jpg}})\n\nIntensa-Mente 2, como su predecesora, está repleta de buenas ideas. Ideas que por su complejidad se sienten incluso mejor trabajadas al verlas traducidas a personajes o acciones. ¿Qué tan difícil puede ser traducir cincuenta años de psicoanálisis en una película para chicos?\n\nPixar lo hace ver sencillo.\n\nSin embargo, estamos frente a la película menos «para chicos» de la compañía. La profundidad de los sentimientos de los personajes y los conceptos vertidos, la convierten en material para adolescentes que tengan cierta nostalgia por su pasado reciente.\n\nO padres pidiendo ayuda a gritos para atravesarlo.\n\n![]({{INLINE_IMAGE:intensamente02-02-1024x576.jpg}})\n\nLa pubertad de Riley cambia el ecosistema de su cabeza, y presenta a nuevos personajes. Ansiedad es la voz cantante, seguida en importancia por Vergüenza. Envidia y Ennui.\n\nLa aparición de Ansiedad se siente algo exagerada, pero ayuda a poner el foco en estos tiempos sobre-productivos en donde debemos estar a la altura de todo, teniendo todos los escenarios posibles contemplados. Envidia funciona como una suerte de lugarteniente, y al igual que Ennui se dispersan bastante.\n\nVergüenza, quizás el sentimiento más poderoso de esa edad, brilla. Y lo hace en un juego de relación con Tristeza, donde ambos salen beneficiados y se potencian.\n\n![]({{INLINE_IMAGE:intensamente02-03-1024x576.jpg}})\n\nLo que se pone en cuestión es la relevancia del momento histórico para la protagonista, y cómo afectará toda su vida en el futuro. Nuevamente, eso responde más a un modelo estadounidense donde la escuela se vende como una «preparación para la vida» que lleva a que te defina completamente.\n\nPero quizás lo más interesante son todos los conceptos que se desprenden a partir de que el botón rojo de pubertad se enciende.\n\nLa familia como espacio de contención, la amistad frente al que dirán, la necesidad de formar parte, la construcción de la personalidad, la negación de los gustos aniñados, los secretos oscuros y una noción holística de la complejidad del ser humano.\n\n![]({{INLINE_IMAGE:intensamente02-04-1024x576.jpg}})\n\nTodo esto enmarcado en un show visual de excelencia: los colores, las texturas, las ideas visuales… todo está llevado a un extremo de perfección algo apabullante. La mezcla en ciertos momentos con otras estéticas parece redoblar la apuesta en objetivos a lograr.\n\nY también hay lugar para chistes más coyunturales, como la granja de trolls de Ansiedad para crear escenarios posibles en la cabeza de Riley.\n\nLa frutilla del postre la entrega el gran trabajo interpretativo para llevar conceptos de alto nivel cómo la personalidad, la conciencia, los sentimientos reprimidos, el recuerdo nostálgico, entre otros, a imágenes lúdicas pero a la vez efectivas.\n\nIntensa-Mente 2 es una película para adolescentes y padres, una montaña rusa de imágenes y conceptos con muchos momentos de humor, pero por sobre todas las cosas de humanidad. Salir del cine y pensar «¿cómo podemos llevar a una pre-adolescente a una situación de tanto stress?» se siente como una buena manera de consumir un producto audiovisual ATP."
+        }
+      ]
+    }
+  ]
+}

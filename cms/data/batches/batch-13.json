@@ -1,0 +1,1328 @@
+{
+  "batch": "Batch 13",
+  "batchNumber": 13,
+  "generatedAt": "2026-12-05T14:11:10.764Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-13",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 13742,
+      "title": "Bad Boys – Hasta la muerte : ¿El último baile?",
+      "slug": "bad-boys-hasta-la-muerte-el-ultimo-baile",
+      "originalUrl": "https://elian.neftis.tv/cine/bad-boys-hasta-la-muerte-el-ultimo-baile/",
+      "publishedAt": "2024-06-06T23:30:00.000Z",
+      "createdAt": "2024-06-06T23:30:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "accion",
+          "slug": "accion"
+        },
+        {
+          "name": "Bad Boys",
+          "slug": "bad-boys"
+        },
+        {
+          "name": "Bad Boys: Hasta la muerte",
+          "slug": "bad-boys-hasta-la-muerte"
+        },
+        {
+          "name": "Martin Lawrence",
+          "slug": "martin-lawrence"
+        },
+        {
+          "name": "Will Smith",
+          "slug": "will-smith"
+        }
+      ],
+      "description": "Una saga de acción que subsiste desde hace cuatro décadas y que logra capitalizar al máximo el concepto de entretenimiento no-brainer con algo de humor. Will Smith regresa luego de su caótica participación en los Oscars, acompañado por su inseparable Martin Lawrence en Bad Boys: Hasta la muerte.",
+      "cover": {
+        "filename": "bad-boys-hasta-la-muerte-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-13/bad-boys-hasta-la-muerte-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/bad-boys-hasta-la-muerte-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/bad-boys-hasta-la-muerte-thumb.jpg",
+        "alt": "",
+        "bytes": 100763
+      },
+      "inlineImages": [
+        {
+          "filename": "bad-boys-hasta-la-muerte-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/bad-boys-hasta-la-muerte-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/bad-boys-hasta-la-muerte-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/bad-boys-hasta-la-muerte-01-1024x576.jpg",
+          "bytes": 96565
+        },
+        {
+          "filename": "bad-boys-hasta-la-muerte-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/bad-boys-hasta-la-muerte-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/bad-boys-hasta-la-muerte-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/bad-boys-hasta-la-muerte-02-1024x576.jpg",
+          "bytes": 116602
+        },
+        {
+          "filename": "bad-boys-hasta-la-muerte-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/bad-boys-hasta-la-muerte-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/bad-boys-hasta-la-muerte-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/bad-boys-hasta-la-muerte-03-1024x576.jpg",
+          "bytes": 92493
+        },
+        {
+          "filename": "bad-boys-hasta-la-muerte-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/bad-boys-hasta-la-muerte-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/bad-boys-hasta-la-muerte-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/bad-boys-hasta-la-muerte-04-1024x576.jpg",
+          "bytes": 85045
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Smith y Lawrence vuelven a la cancha\n\nUna saga de acción que subsiste desde hace cuatro décadas y que logra capitalizar al máximo el concepto de entretenimiento *no-brainer* con algo de humor. **Will Smith** regresa luego de su caótica participación en los *Oscars*, acompañado por su inseparable **Martin Lawrence** en ***Bad Boys: Hasta la muerte***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Los detectives Mike Lowrey y Marcus Burnett investigan la corrupción dentro de la policía de Miami cuando su difunto capitán Conrad Howard es acusado póstumamente de estar involucrado con la mafia rumana, pero un montaje los convierte en fugitivos, lo que los obliga a trabajar fuera de la ley para resolver el caso."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "¿Cuánto puede durar el concepto de dos policías diferentes y rebeldes? *Arma Mortal*, *Una pareja explosiva* o *Un detective suelto en Hollywood* tuvieron su pico y luego desaparecieron. Bad Boys lo sigue intentando.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/bad-boys-hasta-la-muerte-01-1024x576.jpg)\n\nEn esta oportunidad, la idea es inflamar la idea de «la familia», un concepto que viene heredado de la saga de *Rápidos y Furiosos*, y que la nueva iteración de esta pareja de policías parece copiar.\n\nPorque el humor fue desapareciendo, movilizado por un foco en la acción y el drama de como fueron creciendo algunos personajes, y la labor de Martin Lawrence se siente muy solitaria.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/bad-boys-hasta-la-muerte-02-1024x576.jpg)\n\nSu *partenaire*, Will Smith, parece haber perdido su toque. Se lo ve rígido, hasta enojado. Es cierto que el personaje atraviesa una crisis de ataques de pánico en el relato, pero lo que se siente por fuera de ella es bastante más potente.\n\nLa historia coloca a la pareja protagonista en el lugar de fugitivos, y a ellos se suma el hijo **Armando Aretas** (interpretado por **Jacob Scipio**) que conocimos en la saga como un asesino vengativo y que aquí es de lo mejorcito de la historia, con vibras a **Vegeta**, el personaje de *Dragon Ball*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/bad-boys-hasta-la-muerte-03-1024x576.jpg)\n\nLos momentos de humor no funcionan, pero algunas secuencias de acción son espectaculares (sobre todo en IMAX), y parecen beber de lo obtenido por **Keanu Reeves** en *John Wick 4*.\n\nPor otra parte, la trama parecía esconder visos de inteligencia / contrainteligencia, pero la realidad es que todo se adivina desde el principio y no existen muchas sorpresas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/bad-boys-hasta-la-muerte-04-1024x576.jpg)\n\n***Bad Boys: Hasta la muerte*** se siente como una despedida, una suerte de punto final a una saga que duró demasiado en relación al mercado similar. Lo hace apostando a grandes escenas de acción (toda la secuencia final es muy potente) y a la interacción entre los protagonistas.\n\nHubiese estado mejor encontrar algo propio, una voz distintiva. El sabor genérico la coloca en la intersección más conocida: maravillarse en una pantalla gigante unos minutos, para luego olvidarla y encontrarla en televisión años después diciendo «ahhh, algo me acuerdo».\n\nPero seguro la volves a ver."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Smith y Lawrence vuelven a la cancha\n\nUna saga de acción que subsiste desde hace cuatro décadas y que logra capitalizar al máximo el concepto de entretenimiento *no-brainer* con algo de humor. **Will Smith** regresa luego de su caótica participación en los *Oscars*, acompañado por su inseparable **Martin Lawrence** en ***Bad Boys: Hasta la muerte***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Los detectives Mike Lowrey y Marcus Burnett investigan la corrupción dentro de la policía de Miami cuando su difunto capitán Conrad Howard es acusado póstumamente de estar involucrado con la mafia rumana, pero un montaje los convierte en fugitivos, lo que los obliga a trabajar fuera de la ley para resolver el caso."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "¿Cuánto puede durar el concepto de dos policías diferentes y rebeldes? *Arma Mortal*, *Una pareja explosiva* o *Un detective suelto en Hollywood* tuvieron su pico y luego desaparecieron. Bad Boys lo sigue intentando.\n\n![]({{INLINE_IMAGE:bad-boys-hasta-la-muerte-01-1024x576.jpg}})\n\nEn esta oportunidad, la idea es inflamar la idea de «la familia», un concepto que viene heredado de la saga de *Rápidos y Furiosos*, y que la nueva iteración de esta pareja de policías parece copiar.\n\nPorque el humor fue desapareciendo, movilizado por un foco en la acción y el drama de como fueron creciendo algunos personajes, y la labor de Martin Lawrence se siente muy solitaria.\n\n![]({{INLINE_IMAGE:bad-boys-hasta-la-muerte-02-1024x576.jpg}})\n\nSu *partenaire*, Will Smith, parece haber perdido su toque. Se lo ve rígido, hasta enojado. Es cierto que el personaje atraviesa una crisis de ataques de pánico en el relato, pero lo que se siente por fuera de ella es bastante más potente.\n\nLa historia coloca a la pareja protagonista en el lugar de fugitivos, y a ellos se suma el hijo **Armando Aretas** (interpretado por **Jacob Scipio**) que conocimos en la saga como un asesino vengativo y que aquí es de lo mejorcito de la historia, con vibras a **Vegeta**, el personaje de *Dragon Ball*.\n\n![]({{INLINE_IMAGE:bad-boys-hasta-la-muerte-03-1024x576.jpg}})\n\nLos momentos de humor no funcionan, pero algunas secuencias de acción son espectaculares (sobre todo en IMAX), y parecen beber de lo obtenido por **Keanu Reeves** en *John Wick 4*.\n\nPor otra parte, la trama parecía esconder visos de inteligencia / contrainteligencia, pero la realidad es que todo se adivina desde el principio y no existen muchas sorpresas.\n\n![]({{INLINE_IMAGE:bad-boys-hasta-la-muerte-04-1024x576.jpg}})\n\n***Bad Boys: Hasta la muerte*** se siente como una despedida, una suerte de punto final a una saga que duró demasiado en relación al mercado similar. Lo hace apostando a grandes escenas de acción (toda la secuencia final es muy potente) y a la interacción entre los protagonistas.\n\nHubiese estado mejor encontrar algo propio, una voz distintiva. El sabor genérico la coloca en la intersección más conocida: maravillarse en una pantalla gigante unos minutos, para luego olvidarla y encontrarla en televisión años después diciendo «ahhh, algo me acuerdo».\n\nPero seguro la volves a ver."
+        }
+      ]
+    },
+    {
+      "wp_id": 13728,
+      "title": "Inmaculada: Bendita tu eres",
+      "slug": "inmaculada-bendita-tu-eres",
+      "originalUrl": "https://elian.neftis.tv/cine/inmaculada-bendita-tu-eres/",
+      "publishedAt": "2024-05-30T23:00:00.000Z",
+      "createdAt": "2024-05-30T23:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Álvaro Morte",
+          "slug": "alvaro-morte"
+        },
+        {
+          "name": "immaculate",
+          "slug": "immaculate"
+        },
+        {
+          "name": "inmaculada",
+          "slug": "inmaculada"
+        },
+        {
+          "name": "religion",
+          "slug": "religion"
+        },
+        {
+          "name": "Sydney Sweeney",
+          "slug": "sydney-sweeney"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "terror religioso",
+          "slug": "terror-religioso"
+        }
+      ],
+      "description": "Una joven que está por iniciar el camino de Dios como monja, viaja a Italia para dar el gran paso. Entre suspicacias, situaciones extrañas y mucho simbolismo religioso, queda embarazada por obra y gracia del Señor. Ese será solo el principio, en Inmaculada.",
+      "cover": {
+        "filename": "inmaculada-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-13/inmaculada-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/inmaculada-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/inmaculada-thumbnail.jpg",
+        "alt": "",
+        "bytes": 78117
+      },
+      "inlineImages": [
+        {
+          "filename": "inmaculada-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/inmaculada-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/inmaculada-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/inmaculada-04-1024x576.jpg",
+          "bytes": 103388
+        },
+        {
+          "filename": "inmaculada-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/inmaculada-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/inmaculada-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/inmaculada-03-1024x576.jpg",
+          "bytes": 68278
+        },
+        {
+          "filename": "inmaculada-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/inmaculada-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/inmaculada-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/inmaculada-02-1024x576.jpg",
+          "bytes": 59057
+        },
+        {
+          "filename": "inmaculada-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/inmaculada-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/inmaculada-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/inmaculada-01-1024x576.jpg",
+          "bytes": 89787
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Body horror avalado por la iglesia\n\nUna joven que está por iniciar el camino de Dios como monja, viaja a Italia para dar el gran paso. Entre suspicacias, situaciones extrañas y mucho simbolismo religioso, queda embarazada por obra y gracia del Señor. Ese será solo el principio, en ***Inmaculada***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cecilia (Sydney Sweeney), una monja fervientemente devota, se aventura hacia un remoto convento en la campiña italiana en busca de la consagración espiritual. Sin embargo, lo que inicialmente prometía ser un encuentro espiritual se transforma en una oscura y aterradora pesadilla. A medida que explora los pasillos y los rincones ocultos del convento, Cecilia descubre secretos siniestros y horrores indescriptibles que desafían toda lógica y razón."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El terror religioso funciona extrañamente bien en Latinoamérica, y especialmente Argentina. Películas que fueron muy mal en taquilla con esta temática en Estados Unidos, acá funcionaban extraordinariamente bien. Inmaculada viene a paliar esa necesidad.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/inmaculada-04-1024x576.jpg)\n\nEstamos frente a un proyecto personal para **Sydney Sweeney**, la actriz que hoy es tendencia por sus dotes físicos y desnudos en pantalla, pero que busca algo más.\n\nEn Inmaculada no sólo le pone el cuerpo a Cecilia, la protagonista, sino que también es productora.\n\nLa historia tiene muchos puntos de contacto con *La primera profecía* (The First Omen, 2024), que se estrenó un poco tiempo antes. En ambas tenemos iniciadas viajando a otra región para finalizar su proyecto de devoción a Dios, y a ambas le comienzan a suceder cosas extrañas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/inmaculada-03-1024x576.jpg)\n\nInmaculada tiene cierta libertad que su contraparte no tiene, ya que no forma parte de ninguna franquicia. La posibilidad de jugar sin ataduras, la lleva a comenzar como una película de terror / suspenso religioso, para finalizar en un body horror con imágenes que parecen salidas del extremismo francés.\n\nSu protagonista atraviesa situaciones diversas que la llevan siempre a estar al límite, permitiendo dudar si lo que sucede es real o no.\n\nMientras tanto, el relato deconstruye los pilares de la religión para mostrar las grietas desde donde se filtrará la oscuridad.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/inmaculada-02-1024x576.jpg)\n\nUno de los obispos fuma como marrano, el cura Sal Tedeschi (interpretado por **Álvaro Morte**, el Profesor de *La casa de papel*) dejó una carrera en biología para dedicarse al apostolado, sus compañeras monjas la prefieren muerta… todo para ir formando un damero de oscuridad que irá comiendo la luz hasta terminar todo negro.\n\n«Nosotras sufrimos, en nombre de su amor. Es un regalo. El sufrimiento es amor». Le dice una monja a la protagonista, mientras Jesús la observa clavado desde una cruz. Una manera muy gráfica de adivinar cómo va a terminar todo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/inmaculada-01-1024x576.jpg)\n\nAl quedar embarazada por el ¿Espíritu Santo? toda la abadía festeja y sobreprotege a Cecilia, que comienza a entender que algo no está bien. La conexión con su propia oscuridad, y la que ahora habita en ella la llevan a pergeñar un plan para escapar de ahí.\n\nLa película se transforma en un juego del gato y el ratón, que finaliza en una secuencia larguísima y dolorosa, en donde Sydney Sweeney decide jugar fuerte y ofrece unas imágenes que no se podrán olvidar fácil. Tan dolorosas, como ciertas decisiones extremas."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Body horror avalado por la iglesia\n\nUna joven que está por iniciar el camino de Dios como monja, viaja a Italia para dar el gran paso. Entre suspicacias, situaciones extrañas y mucho simbolismo religioso, queda embarazada por obra y gracia del Señor. Ese será solo el principio, en ***Inmaculada***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cecilia (Sydney Sweeney), una monja fervientemente devota, se aventura hacia un remoto convento en la campiña italiana en busca de la consagración espiritual. Sin embargo, lo que inicialmente prometía ser un encuentro espiritual se transforma en una oscura y aterradora pesadilla. A medida que explora los pasillos y los rincones ocultos del convento, Cecilia descubre secretos siniestros y horrores indescriptibles que desafían toda lógica y razón."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El terror religioso funciona extrañamente bien en Latinoamérica, y especialmente Argentina. Películas que fueron muy mal en taquilla con esta temática en Estados Unidos, acá funcionaban extraordinariamente bien. Inmaculada viene a paliar esa necesidad.\n\n![]({{INLINE_IMAGE:inmaculada-04-1024x576.jpg}})\n\nEstamos frente a un proyecto personal para **Sydney Sweeney**, la actriz que hoy es tendencia por sus dotes físicos y desnudos en pantalla, pero que busca algo más.\n\nEn Inmaculada no sólo le pone el cuerpo a Cecilia, la protagonista, sino que también es productora.\n\nLa historia tiene muchos puntos de contacto con *La primera profecía* (The First Omen, 2024), que se estrenó un poco tiempo antes. En ambas tenemos iniciadas viajando a otra región para finalizar su proyecto de devoción a Dios, y a ambas le comienzan a suceder cosas extrañas.\n\n![]({{INLINE_IMAGE:inmaculada-03-1024x576.jpg}})\n\nInmaculada tiene cierta libertad que su contraparte no tiene, ya que no forma parte de ninguna franquicia. La posibilidad de jugar sin ataduras, la lleva a comenzar como una película de terror / suspenso religioso, para finalizar en un body horror con imágenes que parecen salidas del extremismo francés.\n\nSu protagonista atraviesa situaciones diversas que la llevan siempre a estar al límite, permitiendo dudar si lo que sucede es real o no.\n\nMientras tanto, el relato deconstruye los pilares de la religión para mostrar las grietas desde donde se filtrará la oscuridad.\n\n![]({{INLINE_IMAGE:inmaculada-02-1024x576.jpg}})\n\nUno de los obispos fuma como marrano, el cura Sal Tedeschi (interpretado por **Álvaro Morte**, el Profesor de *La casa de papel*) dejó una carrera en biología para dedicarse al apostolado, sus compañeras monjas la prefieren muerta… todo para ir formando un damero de oscuridad que irá comiendo la luz hasta terminar todo negro.\n\n«Nosotras sufrimos, en nombre de su amor. Es un regalo. El sufrimiento es amor». Le dice una monja a la protagonista, mientras Jesús la observa clavado desde una cruz. Una manera muy gráfica de adivinar cómo va a terminar todo.\n\n![]({{INLINE_IMAGE:inmaculada-01-1024x576.jpg}})\n\nAl quedar embarazada por el ¿Espíritu Santo? toda la abadía festeja y sobreprotege a Cecilia, que comienza a entender que algo no está bien. La conexión con su propia oscuridad, y la que ahora habita en ella la llevan a pergeñar un plan para escapar de ahí.\n\nLa película se transforma en un juego del gato y el ratón, que finaliza en una secuencia larguísima y dolorosa, en donde Sydney Sweeney decide jugar fuerte y ofrece unas imágenes que no se podrán olvidar fácil. Tan dolorosas, como ciertas decisiones extremas."
+        }
+      ]
+    },
+    {
+      "wp_id": 13678,
+      "title": "Furiosa: De la saga Mad Max – Más historias en el páramo final",
+      "slug": "furiosa-de-la-saga-mad-max-mas-historias-en-el-paramo-final",
+      "originalUrl": "https://elian.neftis.tv/cine/furiosa-de-la-saga-mad-max-mas-historias-en-el-paramo-final/",
+      "publishedAt": "2024-05-23T23:54:00.000Z",
+      "createdAt": "2024-05-23T23:54:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Anya Taylor-Joy",
+          "slug": "anya-taylor-joy"
+        },
+        {
+          "name": "Charlize Theron",
+          "slug": "charlize-theron"
+        },
+        {
+          "name": "Chris Hemsworth",
+          "slug": "chris-hemsworth"
+        },
+        {
+          "name": "Furiosa",
+          "slug": "furiosa"
+        },
+        {
+          "name": "Furiosa: De la saga Mad Max",
+          "slug": "furiosa-de-la-saga-mad-max"
+        },
+        {
+          "name": "George Miller",
+          "slug": "george-miller"
+        },
+        {
+          "name": "Immortan Joe",
+          "slug": "immortan-joe"
+        },
+        {
+          "name": "Mad Max",
+          "slug": "mad-max"
+        },
+        {
+          "name": "Mad Max: Fury Road",
+          "slug": "mad-max-fury-road"
+        },
+        {
+          "name": "Mel Gibson",
+          "slug": "mel-gibson"
+        },
+        {
+          "name": "Tom Burke",
+          "slug": "tom-burke"
+        },
+        {
+          "name": "tom hardy",
+          "slug": "tom-hardy"
+        }
+      ],
+      "description": "Una franquicia de ciencia ficción que se reinventa a cada paso, pero que mantiene a un director mayor de edad pero joven en sus conceptos. Conocimos a Max y a Furiosa cuando eran adultos, ahora es momento de ver la historia de origen de la manca más peligrosa de los páramos en Furiosa: De la saga Mad Max.",
+      "cover": {
+        "filename": "Furiosa-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-13/Furiosa-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Furiosa-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Furiosa-thumb.jpg",
+        "alt": "",
+        "bytes": 144985
+      },
+      "inlineImages": [
+        {
+          "filename": "Furiosa-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Furiosa-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Furiosa-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/Furiosa-01-1024x576.jpg",
+          "bytes": 78655
+        },
+        {
+          "filename": "Furiosa-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Furiosa-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Furiosa-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/Furiosa-03-1024x576.jpg",
+          "bytes": 115720
+        },
+        {
+          "filename": "Furiosa-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Furiosa-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Furiosa-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/Furiosa-02-1024x576.jpg",
+          "bytes": 112532
+        },
+        {
+          "filename": "Furiosa-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Furiosa-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Furiosa-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/Furiosa-04-1024x576.jpg",
+          "bytes": 64650
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## George Miller vuelve a la épica de Mad Max\n\nUna franquicia de ciencia ficción que se reinventa a cada paso, pero que mantiene a un director mayor de edad pero joven en sus conceptos. Conocimos a Max y a Furiosa cuando eran adultos, ahora es momento de ver la historia de origen de la manca más peligrosa de los páramos en ***Furiosa: De la saga Mad Max***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Mientras el mundo caía, la joven Furiosa es arrebatada del Lugar Verde de Muchas Madres y cae en manos de una gran Horda de Motociclistas liderada por el Señor de la Guerra Dementus. Navegando por Wasteland, se encuentran con la Ciudadela presidida por The Immortan Joe. Mientras los dos Tiranos luchan por el dominio, Furiosa debe sobrevivir a muchas pruebas mientras reúne los medios para encontrar el camino a casa."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine de ciencia ficción occidental tiene como primera cuna Estados Unidos, luego sigue Europa, Oriente y muy en el fondo otros países menos industriales en términos cinematográficos. La saga de *Mad Max*, venida desde Australia, no sólo posicionó al ícono de estrella a **Mel Gibson** sino también a su director **George Miller**.\n\nEste hombre -de hoy unos jóvenes 79 años- logró canalizar cada una de sus inquietudes en una historia que no reparaba en ser ordenada y canónica, sino en generar sensaciones y preguntas mientras se descontrolaba en escenas de acción con nivel superlativo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Furiosa-01-1024x576.jpg)\n\nPero los tiempos cambian, y la franquicia tuvo su reverdecer en *Mad Max: Fury Road* (2015), un regreso demoledor que volvió a poner en el centro de la escena a un director algo olvidado por el gran sistema. Y eso tiene su costo: «queremos saber más sobre este universo».\n\nMad Max: Fury Road se desarrolla algunos años después de lo visto en la trilogía protagonizada por Mel Gibson, y aunque aparece un personaje llamado igual -e interpretado por el gran **Tom Hardy**– la cronología confirmaría que es otro hombre con el mismo nombre.\n\nEn Furiosa: De la saga Mad Max volvemos algunos años atrás y vemos a **Anya Taylor-Joy** interpretando a una joven Furiosa, personaje que inmortalizó **Charlize Theron**.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Furiosa-03-1024x576.jpg)\n\nY acá comienzan los problemas. Evidentemente George Miller no gusta de seguir los estándares occidentales de entretenimiento, donde todo debe ser un gran entramado multimedial que permita exprimir historias con personajes entremezclados y sagas ordenadas.\n\nEl punto más flojo de Furiosa: De la saga Mad Max es su guion, co-escrito con el co-guionista de Fury Road, **Nico Lathouris**.\n\nEl universo planteado en la trilogía original tenía visos del cine de zombies: algo ocurría que destruía el mundo (un evento catastrófico nuclear) pero del que no sabíamos ni veíamos nada. Y lo que quedaba era ver cómo se vivía en esa nueva realidad. Hoy todo tiene que ser sobre-explicado.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Furiosa-02-1024x576.jpg)\n\nLa historia busca no sólo mostrar el origen de Furiosa, sino que rellenar el vacío entre la trilogía original y Fury Road. Y eso lleva a situaciones arbitrarias y algo bobaliconas, el personaje de Anya es transportada de lugar en lugar sin mucha relación de continuidad.\n\nSi uno se pone a pensar en la causalidad, el velo se rompe.\n\n¿Cómo se soluciona? Con secuencias de acción espectaculares, que no abundan en CGI generador de situaciones, promoviendo un uso más práctico de los efectos visuales que los hacen sentir que se te vienen encima. Y se agradece, porque cuando usan croma se nota demasiado.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Furiosa-04-1024x576.jpg)\n\nLo dicho: Anya Talyor-Joy tiene la dificultosa tarea de llenar los zapatos de Theron, y lo hace a base de carisma y buenos primeros planos. **Chris Hemsworth** (**Dementus**, uno de los villanos y némesis de la protagonista) no puede despegarse tanto de su papel de bufón, y la sobre-explotación de su personaje le baja el precio cuando se la compara con las breves pero potentes apariciones de **Immortan Joe**.\n\nLa aparición de un tercer protagonista pasada la mitad de película (**Praetorian Jack**, interpretado por **Tom Burke**) genera una sensación de falta de cohesión que sorprende.\n\nFuriosa: De la saga Mad Max a pesar de sus traspiés a nivel narrativo, ofrece un espectáculo visual que demuestra que para hacer cosas que se vean bien sólo es necesario un director con visión y personalidad. Una semilla para pensar en un futuro más prometedor, y que se parezca menos al páramo que ofrece Wasteland."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## George Miller vuelve a la épica de Mad Max\n\nUna franquicia de ciencia ficción que se reinventa a cada paso, pero que mantiene a un director mayor de edad pero joven en sus conceptos. Conocimos a Max y a Furiosa cuando eran adultos, ahora es momento de ver la historia de origen de la manca más peligrosa de los páramos en ***Furiosa: De la saga Mad Max***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Mientras el mundo caía, la joven Furiosa es arrebatada del Lugar Verde de Muchas Madres y cae en manos de una gran Horda de Motociclistas liderada por el Señor de la Guerra Dementus. Navegando por Wasteland, se encuentran con la Ciudadela presidida por The Immortan Joe. Mientras los dos Tiranos luchan por el dominio, Furiosa debe sobrevivir a muchas pruebas mientras reúne los medios para encontrar el camino a casa."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine de ciencia ficción occidental tiene como primera cuna Estados Unidos, luego sigue Europa, Oriente y muy en el fondo otros países menos industriales en términos cinematográficos. La saga de *Mad Max*, venida desde Australia, no sólo posicionó al ícono de estrella a **Mel Gibson** sino también a su director **George Miller**.\n\nEste hombre -de hoy unos jóvenes 79 años- logró canalizar cada una de sus inquietudes en una historia que no reparaba en ser ordenada y canónica, sino en generar sensaciones y preguntas mientras se descontrolaba en escenas de acción con nivel superlativo.\n\n![]({{INLINE_IMAGE:Furiosa-01-1024x576.jpg}})\n\nPero los tiempos cambian, y la franquicia tuvo su reverdecer en *Mad Max: Fury Road* (2015), un regreso demoledor que volvió a poner en el centro de la escena a un director algo olvidado por el gran sistema. Y eso tiene su costo: «queremos saber más sobre este universo».\n\nMad Max: Fury Road se desarrolla algunos años después de lo visto en la trilogía protagonizada por Mel Gibson, y aunque aparece un personaje llamado igual -e interpretado por el gran **Tom Hardy**– la cronología confirmaría que es otro hombre con el mismo nombre.\n\nEn Furiosa: De la saga Mad Max volvemos algunos años atrás y vemos a **Anya Taylor-Joy** interpretando a una joven Furiosa, personaje que inmortalizó **Charlize Theron**.\n\n![]({{INLINE_IMAGE:Furiosa-03-1024x576.jpg}})\n\nY acá comienzan los problemas. Evidentemente George Miller no gusta de seguir los estándares occidentales de entretenimiento, donde todo debe ser un gran entramado multimedial que permita exprimir historias con personajes entremezclados y sagas ordenadas.\n\nEl punto más flojo de Furiosa: De la saga Mad Max es su guion, co-escrito con el co-guionista de Fury Road, **Nico Lathouris**.\n\nEl universo planteado en la trilogía original tenía visos del cine de zombies: algo ocurría que destruía el mundo (un evento catastrófico nuclear) pero del que no sabíamos ni veíamos nada. Y lo que quedaba era ver cómo se vivía en esa nueva realidad. Hoy todo tiene que ser sobre-explicado.\n\n![]({{INLINE_IMAGE:Furiosa-02-1024x576.jpg}})\n\nLa historia busca no sólo mostrar el origen de Furiosa, sino que rellenar el vacío entre la trilogía original y Fury Road. Y eso lleva a situaciones arbitrarias y algo bobaliconas, el personaje de Anya es transportada de lugar en lugar sin mucha relación de continuidad.\n\nSi uno se pone a pensar en la causalidad, el velo se rompe.\n\n¿Cómo se soluciona? Con secuencias de acción espectaculares, que no abundan en CGI generador de situaciones, promoviendo un uso más práctico de los efectos visuales que los hacen sentir que se te vienen encima. Y se agradece, porque cuando usan croma se nota demasiado.\n\n![]({{INLINE_IMAGE:Furiosa-04-1024x576.jpg}})\n\nLo dicho: Anya Talyor-Joy tiene la dificultosa tarea de llenar los zapatos de Theron, y lo hace a base de carisma y buenos primeros planos. **Chris Hemsworth** (**Dementus**, uno de los villanos y némesis de la protagonista) no puede despegarse tanto de su papel de bufón, y la sobre-explotación de su personaje le baja el precio cuando se la compara con las breves pero potentes apariciones de **Immortan Joe**.\n\nLa aparición de un tercer protagonista pasada la mitad de película (**Praetorian Jack**, interpretado por **Tom Burke**) genera una sensación de falta de cohesión que sorprende.\n\nFuriosa: De la saga Mad Max a pesar de sus traspiés a nivel narrativo, ofrece un espectáculo visual que demuestra que para hacer cosas que se vean bien sólo es necesario un director con visión y personalidad. Una semilla para pensar en un futuro más prometedor, y que se parezca menos al páramo que ofrece Wasteland."
+        }
+      ]
+    },
+    {
+      "wp_id": 13647,
+      "title": "Monkey Man: El despertar de la bestia – De ambos mundos",
+      "slug": "monkey-man-el-despertar-de-la-bestia-de-ambos-mundos",
+      "originalUrl": "https://elian.neftis.tv/cine/monkey-man-el-despertar-de-la-bestia-de-ambos-mundos/",
+      "publishedAt": "2024-05-16T23:07:29.000Z",
+      "createdAt": "2024-05-16T23:07:29.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Dev Patel",
+          "slug": "dev-patel"
+        },
+        {
+          "name": "Jordan Peele",
+          "slug": "jordan-peele"
+        },
+        {
+          "name": "Monkey Man",
+          "slug": "monkey-man"
+        },
+        {
+          "name": "Monkey Man: El despertar de la bestia",
+          "slug": "monkey-man-el-despertar-de-la-bestia"
+        }
+      ],
+      "description": "El cine de acción en Estados Unidos sigue en fase de reconversión. Símbolo del entretenimiento y parámetro de la sociedad, el género de piñas y patadas no se deja estar. Ahora es el actor Dev Patel que se pone delante y detrás de cámara para fusionar a John Wick con lo mejor de la India. Esto es Monkey Man: El despertar de la bestia.",
+      "cover": {
+        "filename": "Monkey_man-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-13/Monkey_man-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Monkey_man-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Monkey_man-thumb.jpg",
+        "alt": "",
+        "bytes": 108684
+      },
+      "inlineImages": [
+        {
+          "filename": "Monkey_man-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Monkey_man-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Monkey_man-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/Monkey_man-01-1024x576.jpg",
+          "bytes": 50457
+        },
+        {
+          "filename": "Monkey_man-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Monkey_man-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Monkey_man-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/Monkey_man-02-1024x576.jpg",
+          "bytes": 64917
+        },
+        {
+          "filename": "Monkey_man-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Monkey_man-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Monkey_man-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/Monkey_man-04-1024x576.jpg",
+          "bytes": 38148
+        },
+        {
+          "filename": "Monkey_man-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Monkey_man-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Monkey_man-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/Monkey_man-03-1024x576.jpg",
+          "bytes": 30941
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## John Wick conoce Bollywood\n\nEl cine de acción en Estados Unidos sigue en fase de reconversión. Símbolo del entretenimiento y parámetro de la sociedad, el género de piñas y patadas no se deja estar. Ahora es el actor **Dev Patel** que se pone delante y detrás de cámara para fusionar a *John Wick* con lo mejor de la India. Esto es ***Monkey Man: El despertar de la bestia***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Kid (Dev Patel), sobrevive noche tras noche oculto tras una máscara de gorila en un mundo de lucha clandestina donde recibe golpizas de brutales luchadores implacables a cambio de dinero. Esto terminará al infiltrarse en la élite criminal de la ciudad. Con su pasado lleno de traumas y rencores, Kid desatará una explosiva campaña de venganza para ajustar cuentas con aquellos que le arrebataron todo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Hanuman**, el dios mono es una leyenda que se remonta al año 1500 a.C. y aparece por primera vez en un himno del *Rigveda*, una colección de himnos antiguos considerada uno de los cuatro textos canónicos sagrados del hinduismo.\n\nEse fue el punto de partida de Dev para escribir la historia y desarrollar a Kid.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Monkey_man-01-1024x576.jpg)\n\nLa historia de Monkey Man puede considerarse prima hermana de John Wick por la capacidad para generar inventiva en la coreografía y puesta en escena de las peleas.\n\nPero es un bicho completamente diferente.\n\nKid no es metódico, no desarrolló sus capacidades de ataque con los años, ni tiene un plan demasiado claro. En su sangre lleva la venganza clavada a fuego. Una venganza que como es moneda corriente en el cine de oriente, es contra el poder.\n\nCon Patel como protagonista, director y guionista, fue necesario traer alguien con potencia para equilibrar desde la producción y ahí apareció **Jordan Peele**. Su presencia afina la crítica social y le da un poco más de vuelo a la cinta en valor de producción.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Monkey_man-02-1024x576.jpg)\n\nRealizativamente Monkey Man: El despertar de la bestia lleva en su adn la pasión y la urgencia de una voz primeriza que quiere comerse la cancha. Las peleas están pensadas para ser claras, pero a la vez potentes a nivel imagen.\n\nY algo que llama la atención: también tienen una progresión. Se van poniendo cada vez mejores a medida que avanza el metraje.\n\nKid busca venganza contra la gente que asesinó a su pueblo, y para ello se infiltra en un grupo de gente oscura que trafica personas. Para esto aprende sobre las mieles del poder y los excesos, ahí se ve más claramente la posición de Peele, en ese contraste de mundos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Monkey_man-04-1024x576.jpg)\n\nEl contraste entre los lujos de su trabajo infiltrado y el mundo que habita cada noche también crean un buen antagonismo. Cómo si fuera una suerte de *Spider-Man* barato de principios de era, o una versión bizarra de *El Duro*, Kid se pone una máscara de mono y se deja golpear dentro de una jaula.\n\nEl dinero le dará la solución al laberinto que quiere atravesar y olvidar. Los golpes no duelen tanto como su necesidad de venganza.\n\nEl crecimiento en sus capacidades de pelea, que llevan a una secuencia final espectacular, tiene muchos condimentos del cine de los ochenta.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Monkey_man-03-1024x576.jpg)\n\nY quizás allí aparezca la única crítica: la película se enrosca demasiado en un conflicto clásico y concreto, lo que lleva a casi dos horas que podrían ser veinte minutos menos.\n\nAdemás, la transición a entrenar con una persona en un montaje de crecimiento personal en un par de movimientos, le quita la construcción que tiene el cine de acción actual. El cambio del personaje se parece más a los héroes de acción de antaño.\n\nSin embargo Monkey Man: El despertar de la bestia es un espectáculo visual impactante, un trabajo autoral que busca trascender, mezclando la acción estadounidense con los tropos de India, un poco del cine de *Bruce Lee* y la nueva marea coreana.\n\nIdeal para un fin de semana en una sala a oscuras."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## John Wick conoce Bollywood\n\nEl cine de acción en Estados Unidos sigue en fase de reconversión. Símbolo del entretenimiento y parámetro de la sociedad, el género de piñas y patadas no se deja estar. Ahora es el actor **Dev Patel** que se pone delante y detrás de cámara para fusionar a *John Wick* con lo mejor de la India. Esto es ***Monkey Man: El despertar de la bestia***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Kid (Dev Patel), sobrevive noche tras noche oculto tras una máscara de gorila en un mundo de lucha clandestina donde recibe golpizas de brutales luchadores implacables a cambio de dinero. Esto terminará al infiltrarse en la élite criminal de la ciudad. Con su pasado lleno de traumas y rencores, Kid desatará una explosiva campaña de venganza para ajustar cuentas con aquellos que le arrebataron todo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Hanuman**, el dios mono es una leyenda que se remonta al año 1500 a.C. y aparece por primera vez en un himno del *Rigveda*, una colección de himnos antiguos considerada uno de los cuatro textos canónicos sagrados del hinduismo.\n\nEse fue el punto de partida de Dev para escribir la historia y desarrollar a Kid.\n\n![]({{INLINE_IMAGE:Monkey_man-01-1024x576.jpg}})\n\nLa historia de Monkey Man puede considerarse prima hermana de John Wick por la capacidad para generar inventiva en la coreografía y puesta en escena de las peleas.\n\nPero es un bicho completamente diferente.\n\nKid no es metódico, no desarrolló sus capacidades de ataque con los años, ni tiene un plan demasiado claro. En su sangre lleva la venganza clavada a fuego. Una venganza que como es moneda corriente en el cine de oriente, es contra el poder.\n\nCon Patel como protagonista, director y guionista, fue necesario traer alguien con potencia para equilibrar desde la producción y ahí apareció **Jordan Peele**. Su presencia afina la crítica social y le da un poco más de vuelo a la cinta en valor de producción.\n\n![]({{INLINE_IMAGE:Monkey_man-02-1024x576.jpg}})\n\nRealizativamente Monkey Man: El despertar de la bestia lleva en su adn la pasión y la urgencia de una voz primeriza que quiere comerse la cancha. Las peleas están pensadas para ser claras, pero a la vez potentes a nivel imagen.\n\nY algo que llama la atención: también tienen una progresión. Se van poniendo cada vez mejores a medida que avanza el metraje.\n\nKid busca venganza contra la gente que asesinó a su pueblo, y para ello se infiltra en un grupo de gente oscura que trafica personas. Para esto aprende sobre las mieles del poder y los excesos, ahí se ve más claramente la posición de Peele, en ese contraste de mundos.\n\n![]({{INLINE_IMAGE:Monkey_man-04-1024x576.jpg}})\n\nEl contraste entre los lujos de su trabajo infiltrado y el mundo que habita cada noche también crean un buen antagonismo. Cómo si fuera una suerte de *Spider-Man* barato de principios de era, o una versión bizarra de *El Duro*, Kid se pone una máscara de mono y se deja golpear dentro de una jaula.\n\nEl dinero le dará la solución al laberinto que quiere atravesar y olvidar. Los golpes no duelen tanto como su necesidad de venganza.\n\nEl crecimiento en sus capacidades de pelea, que llevan a una secuencia final espectacular, tiene muchos condimentos del cine de los ochenta.\n\n![]({{INLINE_IMAGE:Monkey_man-03-1024x576.jpg}})\n\nY quizás allí aparezca la única crítica: la película se enrosca demasiado en un conflicto clásico y concreto, lo que lleva a casi dos horas que podrían ser veinte minutos menos.\n\nAdemás, la transición a entrenar con una persona en un montaje de crecimiento personal en un par de movimientos, le quita la construcción que tiene el cine de acción actual. El cambio del personaje se parece más a los héroes de acción de antaño.\n\nSin embargo Monkey Man: El despertar de la bestia es un espectáculo visual impactante, un trabajo autoral que busca trascender, mezclando la acción estadounidense con los tropos de India, un poco del cine de *Bruce Lee* y la nueva marea coreana.\n\nIdeal para un fin de semana en una sala a oscuras."
+        }
+      ]
+    },
+    {
+      "wp_id": 13630,
+      "title": "El Planeta de los Simios: Nuevo Reino – El nuevo testamento",
+      "slug": "el-planeta-de-los-simios-nuevo-reino-el-nuevo-testamento",
+      "originalUrl": "https://elian.neftis.tv/cine/el-planeta-de-los-simios-nuevo-reino-el-nuevo-testamento/",
+      "publishedAt": "2024-05-09T16:35:31.000Z",
+      "createdAt": "2024-05-09T16:35:31.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Charles Heston",
+          "slug": "charles-heston"
+        },
+        {
+          "name": "El Planeta de los Simios",
+          "slug": "el-planeta-de-los-simios"
+        },
+        {
+          "name": "El Planeta de los Simios: Nuevo Reino",
+          "slug": "el-planeta-de-los-simios-nuevo-reino"
+        },
+        {
+          "name": "Freya Allan",
+          "slug": "freya-allan"
+        },
+        {
+          "name": "Kevin Durand",
+          "slug": "kevin-durand"
+        },
+        {
+          "name": "Matt Reeves",
+          "slug": "matt-reeves"
+        },
+        {
+          "name": "Owen Teague",
+          "slug": "owen-teague"
+        },
+        {
+          "name": "Rupert Wyatt",
+          "slug": "rupert-wyatt"
+        },
+        {
+          "name": "tim burton",
+          "slug": "tim-burton"
+        },
+        {
+          "name": "Wes Ball",
+          "slug": "wes-ball"
+        }
+      ],
+      "description": "Ciencia ficción, sorpresas, crítica social y política, aventura, guerra, efectos especiales y maquillajes de avanzada, épica… la franquicia de El Planeta de los Simios ha sabido perpetuarse en el tiempo y reconfigurarse. Ahora, luego de una trilogía que dejó un buen sabor de boca, llega una continuación con otra búsqueda, El Planeta de los Simios: Nuevo Reino.",
+      "cover": {
+        "filename": "el_planeta_de_los_simios_nr-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-13/el_planeta_de_los_simios_nr-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el_planeta_de_los_simios_nr-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el_planeta_de_los_simios_nr-thumb.jpg",
+        "alt": "",
+        "bytes": 136022
+      },
+      "inlineImages": [
+        {
+          "filename": "el_planeta_de_los_simios_nr-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el_planeta_de_los_simios_nr-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el_planeta_de_los_simios_nr-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/el_planeta_de_los_simios_nr-02-1024x576.jpg",
+          "bytes": 58309
+        },
+        {
+          "filename": "el_planeta_de_los_simios_nr-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el_planeta_de_los_simios_nr-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el_planeta_de_los_simios_nr-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/el_planeta_de_los_simios_nr-01-1024x576.jpg",
+          "bytes": 80112
+        },
+        {
+          "filename": "el_planeta_de_los_simios_nr-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el_planeta_de_los_simios_nr-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el_planeta_de_los_simios_nr-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/el_planeta_de_los_simios_nr-03-1024x576.jpg",
+          "bytes": 89857
+        },
+        {
+          "filename": "el_planeta_de_los_simios_nr-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el_planeta_de_los_simios_nr-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el_planeta_de_los_simios_nr-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/el_planeta_de_los_simios_nr-04-1024x576.jpg",
+          "bytes": 57634
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El César ha muerto, larga vida al César\n\nCiencia ficción, sorpresas, crítica social y política, aventura, guerra, efectos especiales y maquillajes de avanzada, épica… la franquicia de *El Planeta de los Simios* ha sabido perpetuarse en el tiempo y reconfigurarse. Ahora, luego de una trilogía que dejó un buen sabor de boca, llega una continuación con otra búsqueda, ***El Planeta de los Simios: Nuevo Reino***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Han pasado varias generaciones tras el reinado de César, en este futuro los simios son la especie dominante que vive en armonía y los humanos han quedado reducidos a vivir en las sombras. Mientras un nuevo y tiránico líder simio construye su imperio, un joven simio emprende un viaje desgarrador que le llevará a cuestionarse todo lo que sabe sobre el pasado y a tomar decisiones que definirán el futuro de simios y humanos por igual."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El planeta de los simios es una franquicia todo terreno. Ha sabido atravesar los inicios de la alta ciencia ficción, con máscaras de primera calidad y **Charles Heston** gritándole a la estatua de la libertad; luego intentó reflotar con un director de renombre como **Tim Burton** en comienzos de siglo; para finalmente establecer una trilogía de renombre para nuevas generaciones con el trabajo de **Matt Reeves** y **Rupert Wyatt**.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el_planeta_de_los_simios_nr-02-1024x576.jpg)\n\nLa saga tiene los elementos necesarios para enamorar: permite subirse a una aventura con personajes que se alejan de la humanidad, para terminar pareciéndose demasiado a nosotros.\n\nEl camino que cada uno de los protagonistas atravesó (a diferencia de la película de Burton, donde la focalización era sobre todo humana) permitió discutir sobre lo que nos hace humanos.\n\nLuego de *El Planeta de los Simios: La Guerra*, en 2017, todo podría haber terminado allí. Y por eso no sorprende que **Wes Ball** haya tenido reparos a la hora de dirigir el proyecto. Pero supo capitalizar su aprendizaje en la franqucia de *The Maze Runner* y revitalizar con su propia visión.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el_planeta_de_los_simios_nr-01-1024x576.jpg)\n\nEl Planeta de los Simios: Nuevo Reino es una muy buena puerta de entrada para nuevos fanáticos. Se encuentra fuertemente ligada a la trilogía anterior, pero no se pierde en su propio laberinto intentando volver atrás. Si la saga que pergeñaron Matt Reeves y Rupert Wyatt fuese el Antiguo Testamento, éste es el Nuevo.\n\nEl mundo pertenece por completo a los simios. Y eso se muestra con imágenes que recuerdan mucho a *The Last of Us* o la ya nombrada Maze Runner: al no incidir la mano humana, la naturaleza encontró su camino. Esta secuencia inicial en una ciudad destruida ayuda a setear el tono general.\n\n**Noa** (**Owen Teague**) es el protagonista, y para evitar intentar llenar las botas de César, su orígen y personalidad parecen remontarse a otra vida. Forma parte de un clan de entrenadores de aves que viven en paz con el entorno.\n\nPero eso va a cambiar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el_planeta_de_los_simios_nr-03-1024x576.jpg)\n\n**Próximus César** (**Kevin Durand**), un simio con conocimiento del pasado, es el villano de esta iteración. Apalancándose en la figura de César, y pervirtiendo sus enseñanzas, se encarga de esclavizar simios para abrir una bóveda inquebrantable.\n\nPregona el «simios más poderosos juntos» pero olvida el «simio no mata simio», lo que lo convierte en una gran analogía en épocas de post-verdad y discursos alterados.\n\nCésar, a pesar de las generaciones, sigue estando en el centro de todo como una figura bíblica.\n\nEn el medio de todo eso aparece **Nova/Mae** (**Freya Allan**), una humana con un secreto que va a cambiar la cosmovisión del protagonista.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el_planeta_de_los_simios_nr-04-1024x576.jpg)\n\nEl Planeta de los Simios: Nuevo Reino se despega un poco del tono bélico de la trilogía anterior, y se dedica más a explotar el lado aventurero de la franquicia. Además, comienza a tejer conexiones con la saga original de los sesenta.\n\nLos efectos visuales, los escenarios y la integración con los personajes humanos es de altísima calidad, ya no parecen habitar dos espacios diferenciados. Además, augura un enfrentamiento a futuro en una construcción previa que anticipa grandes momentos.\n\nEl Planeta de los Simios: Nuevo Reino es una aventura cargada de acción, enseñanzas filosóficas, y algunas sorpresas. Pero también es un alegato sobre como a pesar de que pase el tiempo, la humanidad sigue eligiendo el camino de la violencia, eso que nos hace humanos."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El César ha muerto, larga vida al César\n\nCiencia ficción, sorpresas, crítica social y política, aventura, guerra, efectos especiales y maquillajes de avanzada, épica… la franquicia de *El Planeta de los Simios* ha sabido perpetuarse en el tiempo y reconfigurarse. Ahora, luego de una trilogía que dejó un buen sabor de boca, llega una continuación con otra búsqueda, ***El Planeta de los Simios: Nuevo Reino***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Han pasado varias generaciones tras el reinado de César, en este futuro los simios son la especie dominante que vive en armonía y los humanos han quedado reducidos a vivir en las sombras. Mientras un nuevo y tiránico líder simio construye su imperio, un joven simio emprende un viaje desgarrador que le llevará a cuestionarse todo lo que sabe sobre el pasado y a tomar decisiones que definirán el futuro de simios y humanos por igual."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El planeta de los simios es una franquicia todo terreno. Ha sabido atravesar los inicios de la alta ciencia ficción, con máscaras de primera calidad y **Charles Heston** gritándole a la estatua de la libertad; luego intentó reflotar con un director de renombre como **Tim Burton** en comienzos de siglo; para finalmente establecer una trilogía de renombre para nuevas generaciones con el trabajo de **Matt Reeves** y **Rupert Wyatt**.\n\n![]({{INLINE_IMAGE:el_planeta_de_los_simios_nr-02-1024x576.jpg}})\n\nLa saga tiene los elementos necesarios para enamorar: permite subirse a una aventura con personajes que se alejan de la humanidad, para terminar pareciéndose demasiado a nosotros.\n\nEl camino que cada uno de los protagonistas atravesó (a diferencia de la película de Burton, donde la focalización era sobre todo humana) permitió discutir sobre lo que nos hace humanos.\n\nLuego de *El Planeta de los Simios: La Guerra*, en 2017, todo podría haber terminado allí. Y por eso no sorprende que **Wes Ball** haya tenido reparos a la hora de dirigir el proyecto. Pero supo capitalizar su aprendizaje en la franqucia de *The Maze Runner* y revitalizar con su propia visión.\n\n![]({{INLINE_IMAGE:el_planeta_de_los_simios_nr-01-1024x576.jpg}})\n\nEl Planeta de los Simios: Nuevo Reino es una muy buena puerta de entrada para nuevos fanáticos. Se encuentra fuertemente ligada a la trilogía anterior, pero no se pierde en su propio laberinto intentando volver atrás. Si la saga que pergeñaron Matt Reeves y Rupert Wyatt fuese el Antiguo Testamento, éste es el Nuevo.\n\nEl mundo pertenece por completo a los simios. Y eso se muestra con imágenes que recuerdan mucho a *The Last of Us* o la ya nombrada Maze Runner: al no incidir la mano humana, la naturaleza encontró su camino. Esta secuencia inicial en una ciudad destruida ayuda a setear el tono general.\n\n**Noa** (**Owen Teague**) es el protagonista, y para evitar intentar llenar las botas de César, su orígen y personalidad parecen remontarse a otra vida. Forma parte de un clan de entrenadores de aves que viven en paz con el entorno.\n\nPero eso va a cambiar.\n\n![]({{INLINE_IMAGE:el_planeta_de_los_simios_nr-03-1024x576.jpg}})\n\n**Próximus César** (**Kevin Durand**), un simio con conocimiento del pasado, es el villano de esta iteración. Apalancándose en la figura de César, y pervirtiendo sus enseñanzas, se encarga de esclavizar simios para abrir una bóveda inquebrantable.\n\nPregona el «simios más poderosos juntos» pero olvida el «simio no mata simio», lo que lo convierte en una gran analogía en épocas de post-verdad y discursos alterados.\n\nCésar, a pesar de las generaciones, sigue estando en el centro de todo como una figura bíblica.\n\nEn el medio de todo eso aparece **Nova/Mae** (**Freya Allan**), una humana con un secreto que va a cambiar la cosmovisión del protagonista.\n\n![]({{INLINE_IMAGE:el_planeta_de_los_simios_nr-04-1024x576.jpg}})\n\nEl Planeta de los Simios: Nuevo Reino se despega un poco del tono bélico de la trilogía anterior, y se dedica más a explotar el lado aventurero de la franquicia. Además, comienza a tejer conexiones con la saga original de los sesenta.\n\nLos efectos visuales, los escenarios y la integración con los personajes humanos es de altísima calidad, ya no parecen habitar dos espacios diferenciados. Además, augura un enfrentamiento a futuro en una construcción previa que anticipa grandes momentos.\n\nEl Planeta de los Simios: Nuevo Reino es una aventura cargada de acción, enseñanzas filosóficas, y algunas sorpresas. Pero también es un alegato sobre como a pesar de que pase el tiempo, la humanidad sigue eligiendo el camino de la violencia, eso que nos hace humanos."
+        }
+      ]
+    },
+    {
+      "wp_id": 13599,
+      "title": "Profesión Peligro (The Fall Guy) : Una carta de amor al cine de acción",
+      "slug": "profesion-peligro-the-fall-guy-una-carta-de-amor-al-cine-de-accion",
+      "originalUrl": "https://elian.neftis.tv/cine/profesion-peligro-the-fall-guy-una-carta-de-amor-al-cine-de-accion/",
+      "publishedAt": "2024-05-03T01:22:00.000Z",
+      "createdAt": "2024-05-03T01:22:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Aaron Taylor-Johnson",
+          "slug": "aaron-taylor-johnson"
+        },
+        {
+          "name": "David Leitch",
+          "slug": "david-leitch"
+        },
+        {
+          "name": "Emily Blunt",
+          "slug": "emily-blunt"
+        },
+        {
+          "name": "Profesión Peligro",
+          "slug": "profesion-peligro"
+        },
+        {
+          "name": "Profesión Peligro (The Fall Guy)",
+          "slug": "profesion-peligro-the-fall-guy"
+        },
+        {
+          "name": "Ryan Gosling",
+          "slug": "ryan-gosling"
+        },
+        {
+          "name": "The Fall Guy",
+          "slug": "the-fall-guy"
+        }
+      ],
+      "description": "El cine de acción es la base del entretenimiento. Se ha acomodado a los tiempos, ha evolucionado e involucionado a pedir del consumo, pero siempre ha tenido un electrón frecuentemente olvidado: el doble de acción. Esa persona arrojada al vacío, golpeada, prendida fuego, colocada en un auto que se estrella… Profesión Peligro (The Fall Guy), es un homenaje a esos héroes.",
+      "cover": {
+        "filename": "profesion-peligro-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-13/profesion-peligro-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/profesion-peligro-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/profesion-peligro-thumb.jpg",
+        "alt": "",
+        "bytes": 98820
+      },
+      "inlineImages": [
+        {
+          "filename": "profesion-peligro-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/profesion-peligro-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/profesion-peligro-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/profesion-peligro-04-1024x576.jpg",
+          "bytes": 80033
+        },
+        {
+          "filename": "profesion-peligro-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/profesion-peligro-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/profesion-peligro-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/profesion-peligro-01-1024x576.jpg",
+          "bytes": 71692
+        },
+        {
+          "filename": "profesion-peligro-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/profesion-peligro-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/profesion-peligro-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/profesion-peligro-03-1024x576.jpg",
+          "bytes": 83517
+        },
+        {
+          "filename": "profesion-peligro-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/profesion-peligro-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/profesion-peligro-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/profesion-peligro-02-1024x576.jpg",
+          "bytes": 67201
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Ryan Gosling y Emily Blunt no pueden dejar de brillar\n\nEl cine de acción es la base del entretenimiento. Se ha acomodado a los tiempos, ha evolucionado e involucionado a pedir del consumo, pero siempre ha tenido un electrón frecuentemente olvidado: el doble de acción. Esa persona arrojada al vacío, golpeada, prendida fuego, colocada en un auto que se estrella… ***Profesión Peligro (The Fall Guy)***, es un homenaje a esos héroes.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Él es un doble de riesgo, y como todos, es explotado por los aires, disparado, chocado, lanzado a través de ventanas y arrojado desde las alturas más altas, todo para nuestro entretenimiento. Y ahora, recién salido de un accidente casi devastador para su carrera, este héroe de la clase trabajadora tiene que rastrear a una estrella de cine desaparecida, resolver un caso y tratar de recuperar el amor de su vida mientras sigue haciendo su trabajo diario. ¿Qué podría salir bien?"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Profesión Peligro es ante todo un chiste, un gran chiste. Además de ser plenamente autoconsciente su director –**David Leitch**– logra no sólo criticar el olvido de los dobles de acción, sino también un sistema cinematográfico, que en muchos puntos se parece al que muestra *Babylon* (de **Damien Chazelle**), pero de manera menos aburrida.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/profesion-peligro-04-1024x576.jpg)\n\nEl protagonismo se reparte entre Colt Seavers (**Ryan Gosling**), un doble de acción caído en desgracia, y Jody Moreno (**Emily Blunt**), una directora primeriza que finalmente está cumpliendo su sueño de dirigir.\n\nLa química y el carisma de ellos dos es lo que hace posible que esto funcione. Profesión Peligro, al ser tan autoconsciente, se parece tanto a un chiste que se le puede dejar de tomar en serio. Una suerte de pérdida de la atención tan propia de estos tiempos.\n\nPero no se puede dejar de mirar, reír y emocionarse con los protagonistas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/profesion-peligro-01-1024x576.jpg)\n\nEl *McGuffin* (objeto ficticio que moviliza la trama, pero que -básicamente- a nadie le importa) es la desaparición del actor **Tom Ryder** (**Aaron Taylor-Johnson**), un ególatra que le dice a todo el mundo que hace sus propias escenas de acción.\n\nEl nombre y el apellido dan la pauta de porqué lado va la crítica. El director David Leitch (responsable de cosas como *Bullet Train, Deadpool 2, Atomic Blonde* y *Fast & Furious Presents: Hobbs & Shaw*; y productor de *John Wick*) decidió «adaptar» su historia de vida en la industria para contar.\n\n¿Pasó algo similar? Si es así podríamos saber qué actor y especular en qué película.\n\nAunque hay otro dato contradictorio: además es una reversión de una serie televisiva con dobles de acción de 1981, y algunos de sus protagonistas como **Lee Majors** y **Heather Thomas** aparecen en la secuencia del final.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/profesion-peligro-03-1024x576.jpg)\n\nEl gran problema de Profesión Peligro (The Fall Guy) es que de tan autoconsciente, cae en un problema de nuestros tiempos: la ruptura de la cuarta pared apelando a cuestiones de la cultura pop actual. Es posible que esos chistes tengan fecha de caducidad en cinco años.\n\nLa utilización de la comedia no está tan balanceada con la acción, lo que crea un híbrido similar a algunas películas fallidas de los noventa o principios del 2000. Esas «*buddies comedies*» (comedias protagonizadas por dos personajes antagónicos en sus características) que nadie recuerda a hoy.\n\nClaro que esas películas no tenían protagonistas tan angelados.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/profesion-peligro-02-1024x576.jpg)\n\nProfesión Peligro (The Fall Guy) es una divertida comedia de acción, un homenaje a los héroes de acción olvidados: los dobles de acción. Pero también es una desacralización del cine y sus modos de hacerse, con mofas a los productores, el uso del CGI y de la Inteligencia Artificial.\n\nEsto es algo que no se ve tanto (capaz en cosas como la serie *The Boy*s), y se agradece, no hay que tomar tan en serio al cine de entretenimiento. Debe contar una buena historia que nos lleve a otros mundos, como el que quieren crear con *Metalstorm*."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Ryan Gosling y Emily Blunt no pueden dejar de brillar\n\nEl cine de acción es la base del entretenimiento. Se ha acomodado a los tiempos, ha evolucionado e involucionado a pedir del consumo, pero siempre ha tenido un electrón frecuentemente olvidado: el doble de acción. Esa persona arrojada al vacío, golpeada, prendida fuego, colocada en un auto que se estrella… ***Profesión Peligro (The Fall Guy)***, es un homenaje a esos héroes.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Él es un doble de riesgo, y como todos, es explotado por los aires, disparado, chocado, lanzado a través de ventanas y arrojado desde las alturas más altas, todo para nuestro entretenimiento. Y ahora, recién salido de un accidente casi devastador para su carrera, este héroe de la clase trabajadora tiene que rastrear a una estrella de cine desaparecida, resolver un caso y tratar de recuperar el amor de su vida mientras sigue haciendo su trabajo diario. ¿Qué podría salir bien?"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Profesión Peligro es ante todo un chiste, un gran chiste. Además de ser plenamente autoconsciente su director –**David Leitch**– logra no sólo criticar el olvido de los dobles de acción, sino también un sistema cinematográfico, que en muchos puntos se parece al que muestra *Babylon* (de **Damien Chazelle**), pero de manera menos aburrida.\n\n![]({{INLINE_IMAGE:profesion-peligro-04-1024x576.jpg}})\n\nEl protagonismo se reparte entre Colt Seavers (**Ryan Gosling**), un doble de acción caído en desgracia, y Jody Moreno (**Emily Blunt**), una directora primeriza que finalmente está cumpliendo su sueño de dirigir.\n\nLa química y el carisma de ellos dos es lo que hace posible que esto funcione. Profesión Peligro, al ser tan autoconsciente, se parece tanto a un chiste que se le puede dejar de tomar en serio. Una suerte de pérdida de la atención tan propia de estos tiempos.\n\nPero no se puede dejar de mirar, reír y emocionarse con los protagonistas.\n\n![]({{INLINE_IMAGE:profesion-peligro-01-1024x576.jpg}})\n\nEl *McGuffin* (objeto ficticio que moviliza la trama, pero que -básicamente- a nadie le importa) es la desaparición del actor **Tom Ryder** (**Aaron Taylor-Johnson**), un ególatra que le dice a todo el mundo que hace sus propias escenas de acción.\n\nEl nombre y el apellido dan la pauta de porqué lado va la crítica. El director David Leitch (responsable de cosas como *Bullet Train, Deadpool 2, Atomic Blonde* y *Fast & Furious Presents: Hobbs & Shaw*; y productor de *John Wick*) decidió «adaptar» su historia de vida en la industria para contar.\n\n¿Pasó algo similar? Si es así podríamos saber qué actor y especular en qué película.\n\nAunque hay otro dato contradictorio: además es una reversión de una serie televisiva con dobles de acción de 1981, y algunos de sus protagonistas como **Lee Majors** y **Heather Thomas** aparecen en la secuencia del final.\n\n![]({{INLINE_IMAGE:profesion-peligro-03-1024x576.jpg}})\n\nEl gran problema de Profesión Peligro (The Fall Guy) es que de tan autoconsciente, cae en un problema de nuestros tiempos: la ruptura de la cuarta pared apelando a cuestiones de la cultura pop actual. Es posible que esos chistes tengan fecha de caducidad en cinco años.\n\nLa utilización de la comedia no está tan balanceada con la acción, lo que crea un híbrido similar a algunas películas fallidas de los noventa o principios del 2000. Esas «*buddies comedies*» (comedias protagonizadas por dos personajes antagónicos en sus características) que nadie recuerda a hoy.\n\nClaro que esas películas no tenían protagonistas tan angelados.\n\n![]({{INLINE_IMAGE:profesion-peligro-02-1024x576.jpg}})\n\nProfesión Peligro (The Fall Guy) es una divertida comedia de acción, un homenaje a los héroes de acción olvidados: los dobles de acción. Pero también es una desacralización del cine y sus modos de hacerse, con mofas a los productores, el uso del CGI y de la Inteligencia Artificial.\n\nEsto es algo que no se ve tanto (capaz en cosas como la serie *The Boy*s), y se agradece, no hay que tomar tan en serio al cine de entretenimiento. Debe contar una buena historia que nos lleve a otros mundos, como el que quieren crear con *Metalstorm*."
+        }
+      ]
+    },
+    {
+      "wp_id": 13620,
+      "title": "Desafiantes: el hilo rojo y la competencia eterna",
+      "slug": "desafiantes-el-hilo-rojo-y-la-competencia-eterna",
+      "originalUrl": "https://elian.neftis.tv/cine/desafiantes-el-hilo-rojo-y-la-competencia-eterna/",
+      "publishedAt": "2024-04-27T15:46:00.000Z",
+      "createdAt": "2024-04-27T15:46:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Challengers",
+          "slug": "challengers"
+        },
+        {
+          "name": "Desafiantes",
+          "slug": "desafiantes"
+        },
+        {
+          "name": "Josh O'Connor",
+          "slug": "josh-oconnor"
+        },
+        {
+          "name": "Luca Guadagnino",
+          "slug": "luca-guadagnino"
+        },
+        {
+          "name": "Mike Faist",
+          "slug": "mike-faist"
+        },
+        {
+          "name": "Zendaya",
+          "slug": "zendaya"
+        }
+      ],
+      "description": "Una historia de amor que se desarrolla por casi veinte años, una suerte de drama shakespeareano que une a tres personas a través de un hilo rojo cargado de mentiras, engaños y evolución personal. Luca Guadagnino se junta con la popular Zendaya para Desafiantes, un partido de tenis con demasiada carga.",
+      "cover": {
+        "filename": "desafiantes-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-13/desafiantes-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/desafiantes-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/desafiantes-thumb.jpg",
+        "alt": "",
+        "bytes": 115884
+      },
+      "inlineImages": [
+        {
+          "filename": "desafiantes-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/desafiantes-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/desafiantes-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/desafiantes-04-1024x576.jpg",
+          "bytes": 70855
+        },
+        {
+          "filename": "desafiantes-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/desafiantes-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/desafiantes-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/desafiantes-01-1024x576.jpg",
+          "bytes": 76621
+        },
+        {
+          "filename": "desafiantes-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/desafiantes-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/desafiantes-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/desafiantes-02-1024x576.jpg",
+          "bytes": 81888
+        },
+        {
+          "filename": "desafiantes-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/desafiantes-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/desafiantes-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/desafiantes-03-1024x576.jpg",
+          "bytes": 83812
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El director Luca Guadagnino vuelve a incomodar\n\nUna historia de amor que se desarrolla por casi veinte años, una suerte de drama shakespeareano que une a tres personas a través de un hilo rojo cargado de mentiras, engaños y evolución personal. **Luca Guadagnino** se junta con la popular **Zendaya** para ***Desafiantes***, un partido de tenis con demasiada carga.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Casada con un campeón en una racha de derrotas (Mike Faist), la estrategia de Tashi Duncan -una ex prodigio del tenis convertida en entrenadora intrepretada por Zendaya- para la redención de su marido da un giro sorprendente cuando debe enfrentarse al fracasado Patrick (Josh O’Connor), su ex mejor amigo y ex novio de Tashi. Mientras sus pasados y presentes chocan y las tensiones aumentan, Tashi debe preguntarse: ¿cuánto costará ganar?"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Luca Guadagnino vuelve a la carga para seguir ostentando el título de ser uno de los directores más convocantes y disruptivos de la actualidad. Luego de *Call me by your name* (2017) se hizo popular, y también arrastró al estrellato a **Timothée Chalamet**, con quien repitió en *Bones and all* (2022).\n\nEn el medio, se animó a realizar una remake del clásico del *giallo* italiano *Suspiria* (2018), que dividió aguas entre los fanáticos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/desafiantes-04-1024x576.jpg)\n\nEn Desafiantes vuelve a lo que le gusta: retratar la vida de un adolescente que está haciendo sus primeros pasos en el mundo adulto.\n\nEscondiendo esa «normalidad» del proceso, en alguna situación extraordinaria logra experimentar con diferentes géneros. Lo hizo en un pueblo detenido en el tiempo en Europa, o en una carretera de Estados Unidos con caníbales.\n\nLa vida de los tres protagonistas se observa desde un panóptico irregular que juega con la información, yendo y viniendo en el tiempo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/desafiantes-01-1024x576.jpg)\n\nLa estructura narrativa tiene un valor muy positivo, y otro menos efectivo.\n\nLa historia va yendo y viniendo en el tiempo, logrando que vayamos completando el rompecabezas a medida que va avanzando el relato. La herramienta, que durante los primeros dos actos maravilla y sorprende, para un tercer acto que se estira demasiado queda algo predecible.\n\nSin embargo, se agradece el ejercicio de guión, que nos permite salir de las estructuras más clásicas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/desafiantes-02-1024x576.jpg)\n\nLo menos efectivo se encuentra alrededor de la figura de Zendaya.\n\nLa actriz -que no tiene demasiados recursos actorales- oficia de productora. Esto hace pensar que ciertas decisiones del guión estuvieron más atado a eso, que a algo que pedía la historia.\n\nElla se convierte en algo más importante que los otros dos protagonistas, personajes más complejos e interesantes, que están unidos por una amistad y años. El nuevo escenario y quienes son en ese nuevo mundo parecía más interesante para explorar.\n\nSon dos personajes en una competencia eterna, que siguen unidos por un hilo rojo a pesar de los años.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/desafiantes-03-1024x576.jpg)\n\nA nivel realizativo todo es lúdico. Luca parece querer divertirse, apelando a diversos recursos estilísticos. Pero llega un momento que son tantos que confunden, perdiendo la identidad de Desafiantes entre tanta experimentación.\n\nTermina siendo una suerte de película realizada a base de tiktoks, muy bien hechos pero que en el total perjudica. Lo mismo sucede con la música y el *late motiv* ochentoso que aparece de la nada, se nota como Luca se diverte con eso, pero a veces desconcentra.\n\nDesafiantes es otro peldaño en la cadena de un director con peso propio que sigue luchando para mantener su propia visión."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El director Luca Guadagnino vuelve a incomodar\n\nUna historia de amor que se desarrolla por casi veinte años, una suerte de drama shakespeareano que une a tres personas a través de un hilo rojo cargado de mentiras, engaños y evolución personal. **Luca Guadagnino** se junta con la popular **Zendaya** para ***Desafiantes***, un partido de tenis con demasiada carga.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Casada con un campeón en una racha de derrotas (Mike Faist), la estrategia de Tashi Duncan -una ex prodigio del tenis convertida en entrenadora intrepretada por Zendaya- para la redención de su marido da un giro sorprendente cuando debe enfrentarse al fracasado Patrick (Josh O’Connor), su ex mejor amigo y ex novio de Tashi. Mientras sus pasados y presentes chocan y las tensiones aumentan, Tashi debe preguntarse: ¿cuánto costará ganar?"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Luca Guadagnino vuelve a la carga para seguir ostentando el título de ser uno de los directores más convocantes y disruptivos de la actualidad. Luego de *Call me by your name* (2017) se hizo popular, y también arrastró al estrellato a **Timothée Chalamet**, con quien repitió en *Bones and all* (2022).\n\nEn el medio, se animó a realizar una remake del clásico del *giallo* italiano *Suspiria* (2018), que dividió aguas entre los fanáticos.\n\n![]({{INLINE_IMAGE:desafiantes-04-1024x576.jpg}})\n\nEn Desafiantes vuelve a lo que le gusta: retratar la vida de un adolescente que está haciendo sus primeros pasos en el mundo adulto.\n\nEscondiendo esa «normalidad» del proceso, en alguna situación extraordinaria logra experimentar con diferentes géneros. Lo hizo en un pueblo detenido en el tiempo en Europa, o en una carretera de Estados Unidos con caníbales.\n\nLa vida de los tres protagonistas se observa desde un panóptico irregular que juega con la información, yendo y viniendo en el tiempo.\n\n![]({{INLINE_IMAGE:desafiantes-01-1024x576.jpg}})\n\nLa estructura narrativa tiene un valor muy positivo, y otro menos efectivo.\n\nLa historia va yendo y viniendo en el tiempo, logrando que vayamos completando el rompecabezas a medida que va avanzando el relato. La herramienta, que durante los primeros dos actos maravilla y sorprende, para un tercer acto que se estira demasiado queda algo predecible.\n\nSin embargo, se agradece el ejercicio de guión, que nos permite salir de las estructuras más clásicas.\n\n![]({{INLINE_IMAGE:desafiantes-02-1024x576.jpg}})\n\nLo menos efectivo se encuentra alrededor de la figura de Zendaya.\n\nLa actriz -que no tiene demasiados recursos actorales- oficia de productora. Esto hace pensar que ciertas decisiones del guión estuvieron más atado a eso, que a algo que pedía la historia.\n\nElla se convierte en algo más importante que los otros dos protagonistas, personajes más complejos e interesantes, que están unidos por una amistad y años. El nuevo escenario y quienes son en ese nuevo mundo parecía más interesante para explorar.\n\nSon dos personajes en una competencia eterna, que siguen unidos por un hilo rojo a pesar de los años.\n\n![]({{INLINE_IMAGE:desafiantes-03-1024x576.jpg}})\n\nA nivel realizativo todo es lúdico. Luca parece querer divertirse, apelando a diversos recursos estilísticos. Pero llega un momento que son tantos que confunden, perdiendo la identidad de Desafiantes entre tanta experimentación.\n\nTermina siendo una suerte de película realizada a base de tiktoks, muy bien hechos pero que en el total perjudica. Lo mismo sucede con la música y el *late motiv* ochentoso que aparece de la nada, se nota como Luca se diverte con eso, pero a veces desconcentra.\n\nDesafiantes es otro peldaño en la cadena de un director con peso propio que sigue luchando para mantener su propia visión."
+        }
+      ]
+    },
+    {
+      "wp_id": 13575,
+      "title": "Vermin – La Plaga: no apta para aracnofóbicos",
+      "slug": "vermin-la-plaga-no-apta-para-aracnofobicos",
+      "originalUrl": "https://elian.neftis.tv/cine/vermin-la-plaga-no-apta-para-aracnofobicos/",
+      "publishedAt": "2024-04-26T19:46:00.000Z",
+      "createdAt": "2024-04-26T19:46:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "cine de terror",
+          "slug": "cine-de-terror"
+        },
+        {
+          "name": "infected",
+          "slug": "infected"
+        },
+        {
+          "name": "Sébastien Vaniček",
+          "slug": "sebastien-vanicek"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "vermin",
+          "slug": "vermin"
+        },
+        {
+          "name": "vermin: la plaga",
+          "slug": "vermin-la-plaga"
+        }
+      ],
+      "description": "El subgénero de animales asesinos había quedado relegado a las producciones más bizarras. El éxito de propuestas como Sharknado (con tiburones que viajan en tornados y pueden romper el espacio-tiempo), le quitaron terror y solemnidad. Pero desde tierras francesas llega Vermin: La Plaga, para discutir eso. Arañas que dan miedo.",
+      "cover": {
+        "filename": "vermin-laplaga-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-13/vermin-laplaga-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/vermin-laplaga-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/vermin-laplaga-thumb.jpg",
+        "alt": "",
+        "bytes": 61205
+      },
+      "inlineImages": [
+        {
+          "filename": "vermin-laplaga-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/vermin-laplaga-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/vermin-laplaga-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/vermin-laplaga-01-1024x576.jpg",
+          "bytes": 43477
+        },
+        {
+          "filename": "vermin-laplaga-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/vermin-laplaga-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/vermin-laplaga-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/vermin-laplaga-02-1024x576.jpg",
+          "bytes": 38903
+        },
+        {
+          "filename": "vermin-laplaga-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/vermin-laplaga-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/vermin-laplaga-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/vermin-laplaga-03-1024x576.jpg",
+          "bytes": 99543
+        },
+        {
+          "filename": "vermin-laplaga-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/vermin-laplaga-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/vermin-laplaga-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/vermin-laplaga-04-1024x576.jpg",
+          "bytes": 38319
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Arañas que pueden columpiar elefantes\n\nEl subgénero de animales asesinos había quedado relegado a las producciones más bizarras. El éxito de propuestas como Sharknado (con tiburones que viajan en tornados y pueden romper el espacio-tiempo), le quitaron terror y solemnidad. Pero desde tierras francesas llega ***Vermin: La Plaga***, para discutir eso. Arañas que dan miedo.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Kaleb está a punto de cumplir 30 años y nunca se ha sentido tan solo. En medio de una disputa con su hermana por cuestiones de herencia y habiendo cortado lazos con su mejor amigo, su vida da un giro inesperado. Como amante de los animales exóticos, un día llega a casa con una araña sumamente venenosa que accidentalmente escapa. Pronto, estas criaturas se reproducen sin control y los habitantes del edificio se ven obligados a enfrentar una peligrosa plaga que amenaza con salirse de control."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine es catártico, nos permite enfrentar miedos desde la seguridad de la pantalla y la ficción. Pero también es un espacio de fascinación por lo prohibido. Hay algo en temerle a los animales que pueden asesinarnos. Es ancestral y atávico.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/vermin-laplaga-01-1024x576.jpg)\n\nDurante muchos años, las películas de animales aterradores lograron capitalizar ese miedo y que resulte en taquilla: tiburones, orcas, cocodrilos, anacondas, arañas… Cada uno de estos depredadores tienen en su haber una «película seria de culto» que nos devolvió el terror en un verosímil cada vez más citadino.\n\nPero eso cambió con la llegada del nuevo milenio. Los tiburones pasaron a ser cada vez más bizarros, con escualos en tornados, hielo, arena, de tres a cinco cabezas; también sucedió con los cocodrilos, que terminaron luchando con mega boas en muy pobres efectos visuales.\n\nEso sí, la diversión por los vfxs baratos y el pobre presupuesto se volvió un valor en sí mismo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/vermin-laplaga-02-1024x576.jpg)\n\nPero se extrañaba volver a las bases. Y eso ofrece ***Vermin: La Plaga***, un gran debut como director de **Sébastien Vaniček**.\n\nLa película, que tuvo un muy buen paso por el festival de Sitges (en donde se enfrentó y perdió con la argentina -y nos ponemos de pie- *Cuando Acecha la Maldad*, del gigante **Demian Rugna**), logra un retorno con regusto a revancha para el terror con animales.\n\nNo quiere decir que sea solemne tampoco, es inevitable tener situaciones ridículas o que puedan llegar a causar gracia, pero la búsqueda es terrorífica.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/vermin-laplaga-03-1024x576.jpg)\n\nY funciona no sólo por las arañas, sino también el espacio. Una suerte de remake de *Attack the Block* que nos mete de lleno en paredes grises y monumentos de lo amuchado que se convierte en un lugar ideal para la dinámica de presa y cazador.\n\nEso también le da otro tono, diferente a las películas de Estados Unidos. No existen lugares como Dock Sud en América del Norte.\n\nLas arañas crecen, se reproducen a un ritmo anormal y van estableciéndose a paso lento pero firme, creando un halo de tensión que permite que nos vayamos incomodando.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/vermin-laplaga-04-1024x576.jpg)\n\nQuizás lo menos logrado es empatizar con los personajes. Se nota el trabajo para tridimensionalizarlos, pero nunca llega a ser tan potente, porque la amenaza y ataque de los arácnidos se llevan todo el foco. Al final, no llegan a importarnos tanto, y quizás eso hubiese subido aún más la vara.\n\nObviamente Vermin: La Plaga nos remite directamente a *Aracnofobia*, esa película que en los noventa -y durante la primavera del VHS- creó fobias nuevas en ocho patas a toda una generación; pero también dialoga con *REC*, con la aparición de las fuerzas de la ley no cómo solución sino como limpieza. Europa bebiendo de su propio cine de género.\n\nAhora, sólo queda observar si esto fue una botella arrojada al mar, o el inicio de una nueva manía por animales asesinos que sí dan miedo. Lo hicieron con *Crawl* (*Infierno en la tormenta*) hace algunos años, aún hay esperanzas de volver a horrorizarnos y maravillarnos con los depredadores de nuestra humanidad."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Arañas que pueden columpiar elefantes\n\nEl subgénero de animales asesinos había quedado relegado a las producciones más bizarras. El éxito de propuestas como Sharknado (con tiburones que viajan en tornados y pueden romper el espacio-tiempo), le quitaron terror y solemnidad. Pero desde tierras francesas llega ***Vermin: La Plaga***, para discutir eso. Arañas que dan miedo.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Kaleb está a punto de cumplir 30 años y nunca se ha sentido tan solo. En medio de una disputa con su hermana por cuestiones de herencia y habiendo cortado lazos con su mejor amigo, su vida da un giro inesperado. Como amante de los animales exóticos, un día llega a casa con una araña sumamente venenosa que accidentalmente escapa. Pronto, estas criaturas se reproducen sin control y los habitantes del edificio se ven obligados a enfrentar una peligrosa plaga que amenaza con salirse de control."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine es catártico, nos permite enfrentar miedos desde la seguridad de la pantalla y la ficción. Pero también es un espacio de fascinación por lo prohibido. Hay algo en temerle a los animales que pueden asesinarnos. Es ancestral y atávico.\n\n![]({{INLINE_IMAGE:vermin-laplaga-01-1024x576.jpg}})\n\nDurante muchos años, las películas de animales aterradores lograron capitalizar ese miedo y que resulte en taquilla: tiburones, orcas, cocodrilos, anacondas, arañas… Cada uno de estos depredadores tienen en su haber una «película seria de culto» que nos devolvió el terror en un verosímil cada vez más citadino.\n\nPero eso cambió con la llegada del nuevo milenio. Los tiburones pasaron a ser cada vez más bizarros, con escualos en tornados, hielo, arena, de tres a cinco cabezas; también sucedió con los cocodrilos, que terminaron luchando con mega boas en muy pobres efectos visuales.\n\nEso sí, la diversión por los vfxs baratos y el pobre presupuesto se volvió un valor en sí mismo.\n\n![]({{INLINE_IMAGE:vermin-laplaga-02-1024x576.jpg}})\n\nPero se extrañaba volver a las bases. Y eso ofrece ***Vermin: La Plaga***, un gran debut como director de **Sébastien Vaniček**.\n\nLa película, que tuvo un muy buen paso por el festival de Sitges (en donde se enfrentó y perdió con la argentina -y nos ponemos de pie- *Cuando Acecha la Maldad*, del gigante **Demian Rugna**), logra un retorno con regusto a revancha para el terror con animales.\n\nNo quiere decir que sea solemne tampoco, es inevitable tener situaciones ridículas o que puedan llegar a causar gracia, pero la búsqueda es terrorífica.\n\n![]({{INLINE_IMAGE:vermin-laplaga-03-1024x576.jpg}})\n\nY funciona no sólo por las arañas, sino también el espacio. Una suerte de remake de *Attack the Block* que nos mete de lleno en paredes grises y monumentos de lo amuchado que se convierte en un lugar ideal para la dinámica de presa y cazador.\n\nEso también le da otro tono, diferente a las películas de Estados Unidos. No existen lugares como Dock Sud en América del Norte.\n\nLas arañas crecen, se reproducen a un ritmo anormal y van estableciéndose a paso lento pero firme, creando un halo de tensión que permite que nos vayamos incomodando.\n\n![]({{INLINE_IMAGE:vermin-laplaga-04-1024x576.jpg}})\n\nQuizás lo menos logrado es empatizar con los personajes. Se nota el trabajo para tridimensionalizarlos, pero nunca llega a ser tan potente, porque la amenaza y ataque de los arácnidos se llevan todo el foco. Al final, no llegan a importarnos tanto, y quizás eso hubiese subido aún más la vara.\n\nObviamente Vermin: La Plaga nos remite directamente a *Aracnofobia*, esa película que en los noventa -y durante la primavera del VHS- creó fobias nuevas en ocho patas a toda una generación; pero también dialoga con *REC*, con la aparición de las fuerzas de la ley no cómo solución sino como limpieza. Europa bebiendo de su propio cine de género.\n\nAhora, sólo queda observar si esto fue una botella arrojada al mar, o el inicio de una nueva manía por animales asesinos que sí dan miedo. Lo hicieron con *Crawl* (*Infierno en la tormenta*) hace algunos años, aún hay esperanzas de volver a horrorizarnos y maravillarnos con los depredadores de nuestra humanidad."
+        }
+      ]
+    },
+    {
+      "wp_id": 13583,
+      "title": "Guerra Civil: este es el fin, amigos, es el final",
+      "slug": "guerra-civil-este-es-el-fin-amigos-es-el-final",
+      "originalUrl": "https://elian.neftis.tv/cine/guerra-civil-este-es-el-fin-amigos-es-el-final/",
+      "publishedAt": "2024-04-19T23:15:00.000Z",
+      "createdAt": "2024-04-19T23:15:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Alex Garland",
+          "slug": "alex-garland"
+        },
+        {
+          "name": "Cailee Spaeny",
+          "slug": "cailee-spaeny"
+        },
+        {
+          "name": "civil war",
+          "slug": "civil-war"
+        },
+        {
+          "name": "Guerra Civil",
+          "slug": "guerra-civil"
+        },
+        {
+          "name": "Kirsten Dunst",
+          "slug": "kirsten-dunst"
+        },
+        {
+          "name": "Stephen McKinley Henderson",
+          "slug": "stephen-mckinley-henderson"
+        },
+        {
+          "name": "Wagner Moura",
+          "slug": "wagner-moura"
+        }
+      ],
+      "description": "Alex Garland -director de Ex-Machina, Annihilation y Men- vuelve a la carga, y lo hace por la puerta grande. Una historia de corte fantástico y especulativo, que es aterradoramente real y posible. Una carta de amor al periodismo, y una foto de la actualidad a nivel mundial. Guerra Civil es un pedido de atención antes de presionar el botón rojo.",
+      "cover": {
+        "filename": "guerra-civil-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-13/guerra-civil-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/guerra-civil-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/guerra-civil-thumb.jpg",
+        "alt": "",
+        "bytes": 92319
+      },
+      "inlineImages": [
+        {
+          "filename": "guerra-civil-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/guerra-civil-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/guerra-civil-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/guerra-civil-02-1024x576.jpg",
+          "bytes": 63053
+        },
+        {
+          "filename": "guerra-civil-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/guerra-civil-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/guerra-civil-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/guerra-civil-03-1024x576.jpg",
+          "bytes": 97932
+        },
+        {
+          "filename": "guerra-civil-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/guerra-civil-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/guerra-civil-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/guerra-civil-01-1024x576.jpg",
+          "bytes": 55743
+        },
+        {
+          "filename": "guerra-civil-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/guerra-civil-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/guerra-civil-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/guerra-civil-04-1024x576.jpg",
+          "bytes": 82101
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Narrativas ficticias que chocan con la realidad\n\n**Alex Garland** -director de *Ex-Machina*, *Annihilation* y *Men*– vuelve a la carga, y lo hace por la puerta grande. Una historia de corte fantástico y especulativo, que es aterradoramente real y posible. Una carta de amor al periodismo, y una foto de la actualidad a nivel mundial. ***Guerra Civil*** es un pedido de atención antes de presionar el botón rojo.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cuatro periodistas se adentrarán en un arriesgado viaje a través de un país devastado por una nueva y explosiva guerra civil. Enfrentándose a peligros inimaginables, este valiente grupo recorrerá miles de kilómetros en búsqueda de su objetivo: documentar la toma de posesión del gobierno. Entre trincheras, tanques, ataques aéreos y enfrentamientos llenos de acción al borde de la muerte con la adrenalina corriendo por sus venas y el destino de la nación en juego."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Enfrentar ***Guerra Civil*** (***Civil War***) no es gratuito. No es entretenimiento pochoclero *no-brainer* (aunque funciona en lo entretenido) ni busca perpetuarse como franquicia para abrir algún que otro multiverso. Por eso es tan necesaria.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/guerra-civil-02-1024x576.jpg)\n\nEn un futuro «distópico», dos estados de Estados Unidos deciden separarse e iniciar una guerra de secesión como antaño. Claro que ahora hay armas de destrucción masiva, tanques y sobreinformación a través de los medios.\n\nUn grupo de periodistas (interpretados por **Kirsten Dunst, Wagner Moura, Cailee Spaeny** y **Stephen McKinley Henderson**) deciden hacer un viaje de Nueva York a Washington DC -aproximadamente 1500 kilómetros- para poder entrevistar al presidente antes de la sublevación final.\n\nTres generaciones amantes del fotoperiodismo, a punto de entrar a una zona de guerra en su propio país.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/guerra-civil-03-1024x576.jpg)\n\nGarland vuelve a interpretar con buen timing el sentimiento de la época. Con Ex-Machina se adelantó un poco a la discusión sobre Inteligencia Artificial. Acá parece haber llegado justo a la balcanización de ciertos territorios por todo el mundo.\n\nLo que sucede entre Ucrania y Rusia, que también sucede en otras regiones… incluso Argentina.\n\nGuerra Civil lo muestra sin sutilezas, generando los peldaños de a poco para que no sea demasiado fuerte el golpe de esta nueva realidad para el que se embarca sin saber que va a encontrar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/guerra-civil-01-1024x576.jpg)\n\nEs una película sobre la guerra. Pero entre hermanos, entre propios… corolario de una erosión mediática y de las redes sociales que fue separando cada una de las burbujas y nos convirtió en enemigos de nuestros propios vecinos.\n\nTambién una muestra de lo que una persona débil y cobarde en el poder puede llegar a generar. Es imposible no ver en el personaje del presidente a algunas personalidades de la política derecha actual que se muestran altaneros y maleducados, pero ante el primer atisbo de violencia esconden la cola entre las piernas.\n\nRespeta todos los tropos del cine de catástrofe, pero llevándolo hacia un lugar de contemplación y normalización que solo produce -aún más- escozor.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/guerra-civil-04-1024x576.jpg)\n\nLas actuaciones, el sonido, la puesta de cámaras y el manejo de la tensión destacan, conviviendo y potenciándose para dar vida a una película de la que se le puede criticar pocas cosas.\n\nLo de Kirsten Dunst ya es conocido, pero la irrupción de Cailee Spaeny le ofrece frescura y sorpresa al elenco. Algunas secuencias nos llevan a cosas más propias como Okupas, mientras que la secuencia final es un espectáculo que vale el IMAX por sí mismo.\n\nGuerra Civil es una bocanada de aire fresco, una muestra de que el entretenimiento y la crítica social pueden ampararse en el fantástico y el cine de catástrofe para hacernos pensar mientras nos maravillamos con lo que vemos."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Narrativas ficticias que chocan con la realidad\n\n**Alex Garland** -director de *Ex-Machina*, *Annihilation* y *Men*– vuelve a la carga, y lo hace por la puerta grande. Una historia de corte fantástico y especulativo, que es aterradoramente real y posible. Una carta de amor al periodismo, y una foto de la actualidad a nivel mundial. ***Guerra Civil*** es un pedido de atención antes de presionar el botón rojo.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cuatro periodistas se adentrarán en un arriesgado viaje a través de un país devastado por una nueva y explosiva guerra civil. Enfrentándose a peligros inimaginables, este valiente grupo recorrerá miles de kilómetros en búsqueda de su objetivo: documentar la toma de posesión del gobierno. Entre trincheras, tanques, ataques aéreos y enfrentamientos llenos de acción al borde de la muerte con la adrenalina corriendo por sus venas y el destino de la nación en juego."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Enfrentar ***Guerra Civil*** (***Civil War***) no es gratuito. No es entretenimiento pochoclero *no-brainer* (aunque funciona en lo entretenido) ni busca perpetuarse como franquicia para abrir algún que otro multiverso. Por eso es tan necesaria.\n\n![]({{INLINE_IMAGE:guerra-civil-02-1024x576.jpg}})\n\nEn un futuro «distópico», dos estados de Estados Unidos deciden separarse e iniciar una guerra de secesión como antaño. Claro que ahora hay armas de destrucción masiva, tanques y sobreinformación a través de los medios.\n\nUn grupo de periodistas (interpretados por **Kirsten Dunst, Wagner Moura, Cailee Spaeny** y **Stephen McKinley Henderson**) deciden hacer un viaje de Nueva York a Washington DC -aproximadamente 1500 kilómetros- para poder entrevistar al presidente antes de la sublevación final.\n\nTres generaciones amantes del fotoperiodismo, a punto de entrar a una zona de guerra en su propio país.\n\n![]({{INLINE_IMAGE:guerra-civil-03-1024x576.jpg}})\n\nGarland vuelve a interpretar con buen timing el sentimiento de la época. Con Ex-Machina se adelantó un poco a la discusión sobre Inteligencia Artificial. Acá parece haber llegado justo a la balcanización de ciertos territorios por todo el mundo.\n\nLo que sucede entre Ucrania y Rusia, que también sucede en otras regiones… incluso Argentina.\n\nGuerra Civil lo muestra sin sutilezas, generando los peldaños de a poco para que no sea demasiado fuerte el golpe de esta nueva realidad para el que se embarca sin saber que va a encontrar.\n\n![]({{INLINE_IMAGE:guerra-civil-01-1024x576.jpg}})\n\nEs una película sobre la guerra. Pero entre hermanos, entre propios… corolario de una erosión mediática y de las redes sociales que fue separando cada una de las burbujas y nos convirtió en enemigos de nuestros propios vecinos.\n\nTambién una muestra de lo que una persona débil y cobarde en el poder puede llegar a generar. Es imposible no ver en el personaje del presidente a algunas personalidades de la política derecha actual que se muestran altaneros y maleducados, pero ante el primer atisbo de violencia esconden la cola entre las piernas.\n\nRespeta todos los tropos del cine de catástrofe, pero llevándolo hacia un lugar de contemplación y normalización que solo produce -aún más- escozor.\n\n![]({{INLINE_IMAGE:guerra-civil-04-1024x576.jpg}})\n\nLas actuaciones, el sonido, la puesta de cámaras y el manejo de la tensión destacan, conviviendo y potenciándose para dar vida a una película de la que se le puede criticar pocas cosas.\n\nLo de Kirsten Dunst ya es conocido, pero la irrupción de Cailee Spaeny le ofrece frescura y sorpresa al elenco. Algunas secuencias nos llevan a cosas más propias como Okupas, mientras que la secuencia final es un espectáculo que vale el IMAX por sí mismo.\n\nGuerra Civil es una bocanada de aire fresco, una muestra de que el entretenimiento y la crítica social pueden ampararse en el fantástico y el cine de catástrofe para hacernos pensar mientras nos maravillamos con lo que vemos."
+        }
+      ]
+    },
+    {
+      "wp_id": 13541,
+      "title": "La primera profecía: precuela en clave pesadillesca",
+      "slug": "la-primera-profecia-precuela-en-clave-pesadillesca",
+      "originalUrl": "https://elian.neftis.tv/cine/la-primera-profecia-precuela-en-clave-pesadillesca/",
+      "publishedAt": "2024-04-07T01:11:00.000Z",
+      "createdAt": "2024-04-07T01:11:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Arkasha Stevenson",
+          "slug": "arkasha-stevenson"
+        },
+        {
+          "name": "Bill Nighy",
+          "slug": "bill-nighy"
+        },
+        {
+          "name": "Charles Dance",
+          "slug": "charles-dance"
+        },
+        {
+          "name": "cine de terror",
+          "slug": "cine-de-terror"
+        },
+        {
+          "name": "El Exorcista",
+          "slug": "el-exorcista"
+        },
+        {
+          "name": "la primera profecia",
+          "slug": "la-primera-profecia"
+        },
+        {
+          "name": "la profecia",
+          "slug": "la-profecia"
+        },
+        {
+          "name": "Nell Tiger Free",
+          "slug": "nell-tiger-free"
+        },
+        {
+          "name": "richard donner",
+          "slug": "richard-donner"
+        },
+        {
+          "name": "Sonia Braga",
+          "slug": "sonia-braga"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "the first omen",
+          "slug": "the-first-omen"
+        },
+        {
+          "name": "the omen",
+          "slug": "the-omen"
+        }
+      ],
+      "description": "Richard Donner (el mismo de Superman, Los Goonies y Arma Mortal) aterró al mundo con La Profecía (The Omen, 1976) hace casi cincuenta años, luego que los vómitos de El Exorcista (The Exorcist, 1973) tomaran por sorpresa a toda una generación. Así, la historia de Damien -el mismísimo anticristo- se convirtió en una franquicia que hoy vuelve a sus fuentes con La primera profecía.",
+      "cover": {
+        "filename": "la-primera-profecia-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-13/la-primera-profecia-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-primera-profecia-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-primera-profecia-thumbnail.jpg",
+        "alt": "",
+        "bytes": 52486
+      },
+      "inlineImages": [
+        {
+          "filename": "la-primera-profecia-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-primera-profecia-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-primera-profecia-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/la-primera-profecia-03-1024x576.jpg",
+          "bytes": 68109
+        },
+        {
+          "filename": "la-primera-profecia-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-primera-profecia-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-primera-profecia-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/la-primera-profecia-01-1024x576.jpg",
+          "bytes": 52121
+        },
+        {
+          "filename": "la-primera-profecia-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-primera-profecia-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-primera-profecia-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/la-primera-profecia-04-1024x576.jpg",
+          "bytes": 72927
+        },
+        {
+          "filename": "la-primera-profecia-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-primera-profecia-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-primera-profecia-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-13/la-primera-profecia-02-1024x576.jpg",
+          "bytes": 64321
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un clásico del terror para las nuevas generaciones\n\n**Richard Donner** (el mismo de *Superman*, *Los Goonies* y *Arma Mortal*) aterró al mundo con *La Profecía* (The Omen, 1976) hace casi cincuenta años, luego que los vómitos de *El Exorcista* (The Exorcist, 1973) tomaran por sorpresa a toda una generación. Así, la historia de Damien -el mismísimo anticristo- se convirtió en una franquicia que hoy vuelve a sus fuentes con ***La primera profecía***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La primera profecía está ambientada en 1971 y sigue a Margaret, una joven estadounidense que es enviada a Roma para comenzar una vida de servicio en la Iglesia. Allí, se encuentra con una oscuridad que la lleva a cuestionar su propia fe, y descubre una aterradora conspiración que tiene como propósito provocar el nacimiento del mal encarnado."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Estamos en tiempos de recuelas, donde los conceptos que fueron clásicos se renuevan para otro público más púber pero sin olvidar el valor nostálgico. ¿Pero cómo asustar con viejas fórmulas? Mejor, volver al inicio.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-primera-profecia-03-1024x576.jpg)\n\nLa directora **Arkasha Stevenson** tenía una doble dificultad: encarar de manera precisa su primera incursión haciéndose cargo de un largometraje, y con un clásico absoluto del horror que venía de capa caída.\n\nLuego de la cuarta (sí, hubo cuatro) parte realizada directo para video, vino una remake en 2006 que intentó revitalizar el mito… pero la realidad ya parecía más aterradora que la ficción.\n\nAsí que en tiempos más oscuros, donde nacen falsos profetas, era necesario regresar a las fuentes.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-primera-profecia-01-1024x576.jpg)\n\nLa primera profecía viene a responder una pregunta que nadie se hizo: «¿quién fue la madre del hijo del diablo?». Pero no parece configurarse como pereza intelectual, sino un atajo para evitar los malos tragos del pasado.\n\n¿Cómo mantener la marca registrada en orden y convocar nuevo público?\n\nLa apuesta parece algo arriesgada, teniendo en cuenta que busca conectar puntos con la película original volviendo a la década del setenta, en Roma. La falta de conexión con ese momento histórico, pero a la vez similitudes espirituales parecen ser el dardo más certero de este experimento.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-primera-profecia-04-1024x576.jpg)\n\nEs un experimento porque no apela a grandes nombres (salvo los papeles secundarios de **Charles Dance**, **Sonia Braga** y **Bill Nighy**). Escapa del convencionalismo narrativo para buscar generar emociones.\n\nLa primera profecía es una suerte de pesadilla tiktokera que va buscando movilizar el horror más primitivo en cada escena. Hay muertes potentes, algo de sexo, pero sobre todo muchas imágenes que se conectan más con el surrealismo que con el cine actual.\n\nLa instancia de conectar con otro ritmo cinematográfico, como el de la película original, la deja en un lugar intermedio más cercano a un Frankenstein.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-primera-profecia-02-1024x576.jpg)\n\n**Nell Tiger Free** (como Margaret) le agrega extrañamiento. Su actuación tiene mucho del espíritu de A24 y menos de lo más comercial occidental actual. Sin embargo, algunas veces, el tono la aleja de lo que se genera en el conjunto. Cómo un jugador novato que no aprende a salir del *offside*.\n\n***La última profecía*** no tiene destino de clásico, pero puede ser una experiencia potente si están dadas las condiciones. No se recomienda su consumo con psicotrópicos, podría ser una pesadilla de la que nunca despierten."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un clásico del terror para las nuevas generaciones\n\n**Richard Donner** (el mismo de *Superman*, *Los Goonies* y *Arma Mortal*) aterró al mundo con *La Profecía* (The Omen, 1976) hace casi cincuenta años, luego que los vómitos de *El Exorcista* (The Exorcist, 1973) tomaran por sorpresa a toda una generación. Así, la historia de Damien -el mismísimo anticristo- se convirtió en una franquicia que hoy vuelve a sus fuentes con ***La primera profecía***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La primera profecía está ambientada en 1971 y sigue a Margaret, una joven estadounidense que es enviada a Roma para comenzar una vida de servicio en la Iglesia. Allí, se encuentra con una oscuridad que la lleva a cuestionar su propia fe, y descubre una aterradora conspiración que tiene como propósito provocar el nacimiento del mal encarnado."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Estamos en tiempos de recuelas, donde los conceptos que fueron clásicos se renuevan para otro público más púber pero sin olvidar el valor nostálgico. ¿Pero cómo asustar con viejas fórmulas? Mejor, volver al inicio.\n\n![]({{INLINE_IMAGE:la-primera-profecia-03-1024x576.jpg}})\n\nLa directora **Arkasha Stevenson** tenía una doble dificultad: encarar de manera precisa su primera incursión haciéndose cargo de un largometraje, y con un clásico absoluto del horror que venía de capa caída.\n\nLuego de la cuarta (sí, hubo cuatro) parte realizada directo para video, vino una remake en 2006 que intentó revitalizar el mito… pero la realidad ya parecía más aterradora que la ficción.\n\nAsí que en tiempos más oscuros, donde nacen falsos profetas, era necesario regresar a las fuentes.\n\n![]({{INLINE_IMAGE:la-primera-profecia-01-1024x576.jpg}})\n\nLa primera profecía viene a responder una pregunta que nadie se hizo: «¿quién fue la madre del hijo del diablo?». Pero no parece configurarse como pereza intelectual, sino un atajo para evitar los malos tragos del pasado.\n\n¿Cómo mantener la marca registrada en orden y convocar nuevo público?\n\nLa apuesta parece algo arriesgada, teniendo en cuenta que busca conectar puntos con la película original volviendo a la década del setenta, en Roma. La falta de conexión con ese momento histórico, pero a la vez similitudes espirituales parecen ser el dardo más certero de este experimento.\n\n![]({{INLINE_IMAGE:la-primera-profecia-04-1024x576.jpg}})\n\nEs un experimento porque no apela a grandes nombres (salvo los papeles secundarios de **Charles Dance**, **Sonia Braga** y **Bill Nighy**). Escapa del convencionalismo narrativo para buscar generar emociones.\n\nLa primera profecía es una suerte de pesadilla tiktokera que va buscando movilizar el horror más primitivo en cada escena. Hay muertes potentes, algo de sexo, pero sobre todo muchas imágenes que se conectan más con el surrealismo que con el cine actual.\n\nLa instancia de conectar con otro ritmo cinematográfico, como el de la película original, la deja en un lugar intermedio más cercano a un Frankenstein.\n\n![]({{INLINE_IMAGE:la-primera-profecia-02-1024x576.jpg}})\n\n**Nell Tiger Free** (como Margaret) le agrega extrañamiento. Su actuación tiene mucho del espíritu de A24 y menos de lo más comercial occidental actual. Sin embargo, algunas veces, el tono la aleja de lo que se genera en el conjunto. Cómo un jugador novato que no aprende a salir del *offside*.\n\n***La última profecía*** no tiene destino de clásico, pero puede ser una experiencia potente si están dadas las condiciones. No se recomienda su consumo con psicotrópicos, podría ser una pesadilla de la que nunca despierten."
+        }
+      ]
+    }
+  ]
+}
