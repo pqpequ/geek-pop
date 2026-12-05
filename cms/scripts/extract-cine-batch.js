@@ -278,6 +278,12 @@ function wrapInlineEmphasis(marker, innerText) {
     return normalized;
   }
 
+  // Do not wrap punctuation/symbol-only text in emphasis (e.g. accidental WYSIWYG `<em>.</em>` or `<strong>, </strong>`),
+  // which is visually meaningless and breaks CommonMark flanking rules (`Alien*.*`).
+  if (!/[\p{L}\p{N}]/u.test(core)) {
+    return normalized;
+  }
+
   return `${lead}${marker}${core}${marker}${trail}`;
 }
 
@@ -349,10 +355,34 @@ function convertHtmlToStrapiBlocks(html, articleSlug, allocateFilename) {
     };
   }
 
+  function canonicalInlineTag(tag) {
+    if (tag === 'b' || tag === 'strong') return 'strong';
+    if (tag === 'i' || tag === 'em') return 'em';
+    return null;
+  }
+
+  function coalesceAdjacentInlineNodes(nodes) {
+    const merged = [];
+    for (const node of nodes || []) {
+      const prev = merged[merged.length - 1];
+      const prevCanon = prev && prev.type === 'element' ? canonicalInlineTag(prev.tag) : null;
+      const currCanon = node && node.type === 'element' ? canonicalInlineTag(node.tag) : null;
+      if (prevCanon && currCanon && prevCanon === currCanon) {
+        merged[merged.length - 1] = {
+          ...prev,
+          children: [...(prev.children || []), ...(node.children || [])],
+        };
+      } else {
+        merged.push(node);
+      }
+    }
+    return merged;
+  }
+
   function renderInlineNodes(nodes, mode) {
     // mode: 'gcs' | 'template'
     let out = '';
-    for (const node of nodes || []) {
+    for (const node of coalesceAdjacentInlineNodes(nodes)) {
       if (node.type === 'text') {
         // Escape literal `*` in HTML text (e.g. movie title `Thunderbolts*`) so it never collides with Markdown emphasis
         out += node.value.replace(/\*/g, '\\*');
