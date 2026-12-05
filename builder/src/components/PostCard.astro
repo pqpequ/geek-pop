@@ -2,6 +2,7 @@
 import { Icon } from "astro-icon/components"
 import { strapi_image_url } from "@lib/strapi.ts"
 import { getArticleUrl } from "@lib/urls.ts"
+import { EDITORIAL_CATEGORY_SLUGS } from "@lib/categories.ts"
 
 interface Category {
 	name: string;
@@ -28,6 +29,7 @@ interface Props {
 	author?: Author;
 	showDate?: boolean;
 	showCategories?: boolean;
+	maxCategories?: number;
 	fullHeightImage?: boolean;
 }
 
@@ -46,9 +48,24 @@ const {
 	author,
 	showDate = true,
 	showCategories = true,
+	maxCategories,
 	fullHeightImage = false,
 } = Astro.props;
 const postLink = link || getArticleUrl({ slug, mainCategory, categories });
+
+const displayedCategories = (() => {
+	if (!categories || categories.length === 0) return [];
+	if (maxCategories === undefined || maxCategories <= 0) return categories;
+	const priority = (cat: Category): number => {
+		if (cat.slug === 'cine') return 0;
+		if (mainCategory?.slug && cat.slug === mainCategory.slug) return 1;
+		if (EDITORIAL_CATEGORY_SLUGS.has(cat.slug)) return 2;
+		return 3;
+	};
+	return [...categories]
+		.sort((a, b) => priority(a) - priority(b))
+		.slice(0, maxCategories);
+})();
 
 const coverUrl = coverDirectUrl || (cover ? strapi_image_url(cover) : null);
 const displayDate = date || publishedAt || createdAt;
@@ -87,9 +104,9 @@ if (displayDate) {
 		</div>
 	)}
 	<div class="card-content">
-		{showCategories && categories && categories.length > 0 && (
+		{showCategories && displayedCategories.length > 0 && (
 			<div class="card-categories">
-				{categories.map((cat) => (
+				{displayedCategories.map((cat) => (
 					<a href={`/category/${cat.slug}`} class="category-badge">
 						{cat.name}
 					</a>

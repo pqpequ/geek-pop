@@ -76,7 +76,7 @@ const slides: SlideItem[] = articles.slice(0, 3).map((article) => {
 				<div class="content-row">
 					<!-- Main Column (3/4) -->
 					<div class="main-column">
-						<BlogGrid posts={homepagePosts} />
+						<BlogGrid posts={homepagePosts} maxCategories={2} />
 						{hasMorePosts && (
 							<div class="all-posts-cta">
 								<a href="/all-posts" class="btn-all-posts">

@@ -5,9 +5,10 @@ import type { StrapiArticle } from '@lib/article';
 interface Props {
 	posts: StrapiArticle[];
 	title?: string;
+	maxCategories?: number;
 }
 
-const { posts = [], title = "Ultimas publicaciones" } = Astro.props;
+const { posts = [], title = "Ultimas publicaciones", maxCategories = 2 } = Astro.props;
 ---
 
 <section class="blog-grid-section">
@@ -33,6 +34,7 @@ const { posts = [], title = "Ultimas publicaciones" } = Astro.props;
 						categories={post.categories}
 						mainCategory={post.mainCategory}
 						author={post.author}
+						maxCategories={maxCategories}
 					/>
 				</div>
 			))}
