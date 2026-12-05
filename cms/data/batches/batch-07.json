@@ -1,0 +1,1476 @@
+{
+  "batch": "Batch 7",
+  "batchNumber": 7,
+  "generatedAt": "2026-12-05T13:24:29.803Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-07",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 14604,
+      "title": "Exterminio: La evolución – Podridos e inmortales",
+      "slug": "exterminio-la-evolucion-podridos-e-inmortales",
+      "originalUrl": "https://elian.neftis.tv/cine/exterminio-la-evolucion-podridos-e-inmortales/",
+      "publishedAt": "2025-06-20T16:00:00.000Z",
+      "createdAt": "2025-06-20T16:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "28 days later",
+          "slug": "28-days-later"
+        },
+        {
+          "name": "28 weeks later",
+          "slug": "28-weeks-later"
+        },
+        {
+          "name": "28 years later",
+          "slug": "28-years-later"
+        },
+        {
+          "name": "Aaron Taylor-Johnson",
+          "slug": "aaron-taylor-johnson"
+        },
+        {
+          "name": "Alex Garland",
+          "slug": "alex-garland"
+        },
+        {
+          "name": "Alfie Williams",
+          "slug": "alfie-williams"
+        },
+        {
+          "name": "Cillian Murphy",
+          "slug": "cillian-murphy"
+        },
+        {
+          "name": "danny boyle",
+          "slug": "danny-boyle"
+        },
+        {
+          "name": "Exterminio",
+          "slug": "exterminio"
+        },
+        {
+          "name": "Exterminio: La evolución",
+          "slug": "exterminio-la-evolucion"
+        },
+        {
+          "name": "Jack O’Connell",
+          "slug": "jack-oconnell"
+        },
+        {
+          "name": "Jodie Comer",
+          "slug": "jodie-comer"
+        },
+        {
+          "name": "Ralph Fiennes",
+          "slug": "ralph-fiennes"
+        }
+      ],
+      "description": "En 2002 Danny Boyle y Alex Garland revolucionaron el cine de zombies con Exterminio (28 days later), que mezclaba lo que había creado George Romero con la bronca acumulada de una sociedad. Un experimento en video que redefinió el subgénero para siempre. 23 años después, se vuelven a juntar para Exterminio: La Evolución.",
+      "cover": {
+        "filename": "exterminio-la-evolucion-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-07/exterminio-la-evolucion-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/exterminio-la-evolucion-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/exterminio-la-evolucion-thumbnail.jpg",
+        "alt": "",
+        "bytes": 131161
+      },
+      "inlineImages": [
+        {
+          "filename": "exterminio-la-evolucion-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/exterminio-la-evolucion-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/exterminio-la-evolucion-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/exterminio-la-evolucion-01-1024x576.jpg",
+          "bytes": 111775
+        },
+        {
+          "filename": "exterminio-la-evolucion-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/exterminio-la-evolucion-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/exterminio-la-evolucion-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/exterminio-la-evolucion-04-1024x576.jpg",
+          "bytes": 144183
+        },
+        {
+          "filename": "exterminio-la-evolucion-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/exterminio-la-evolucion-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/exterminio-la-evolucion-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/exterminio-la-evolucion-02-1024x576.jpg",
+          "bytes": 143437
+        },
+        {
+          "filename": "exterminio-la-evolucion-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/exterminio-la-evolucion-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/exterminio-la-evolucion-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/exterminio-la-evolucion-03-1024x576.jpg",
+          "bytes": 95532
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un nuevo reverdecer zombie\n\nEn 2002 **Danny Boyle** y **Alex Garland** revolucionaron el cine de zombies con *Exterminio* (*28 days later*), que mezclaba lo que había creado **George Romero** con la bronca acumulada de una sociedad. Un experimento en video que redefinió el subgénero para siempre. 23 años después, se vuelven a juntar para ***Exterminio: La Evolución***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Han pasado casi tres décadas desde que el virus de la furia escapó de un laboratorio especializado en armas biológicas. Y, ahora, aún inmersos en una implacable y forzosa cuarentena, algunos han hallado maneras para existir entre los infectados. Uno de estos grupos de supervivientes vive en una pequeña isla que conecta con el continente gracias a una carretera elevada profusamente defendida. Un integrante del grupo abandona la isla a fin de cumplir con una misión en el oscuro corazón del continente, y ahí, en tierra firme, descubrirá los secretos, las maravillas y los horrores que han contribuido a las mutaciones tanto de los infectados como de otros sobrevivientes."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Existen pocos subgéneros propios del cine, la mayoría fueron heredados del teatro y la literatura. El western logró convertirse en un éxito hace algunos años en Estados Unidos, pero fue perdiendo fuerza hasta le extinción. Pero a mitad de la década del setenta, apareció **George Romero** con sus zombies y nada fue lo mismo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/exterminio-la-evolucion-01-1024x576.jpg)\n\nEl cine de zombies nunca más desapareció. Fue evolucionando, siempre apalancado por su capacidad para desnudar miserias sociales o coyunturas complejas. En 2002, algo cansado, el subgénero recibió una descarga de vitalidad cuando un joven **Danny Boyle** se unió a un joven **Alex Garland** para crear Exterminio (28 days later).\n\nUn hombre se despierta en una londres vacía luego de despertar de un coma. Hace 28 días, un virus de nombre Furia / Rabia se escapó de un laboratorio convirtiendo a los humanos en máquinas asesinas y sedientas. No sólo sorprendía por ver a toda una ciudad vacía, sino porque los zombies ahora corrían, y nadie estaba a salvo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/exterminio-la-evolucion-04-1024x576.jpg)\n\n23 años después, y con una secuela aparecida en 2007, el dúo original (más **Cillian Murphy**, el protagonista de la primera, ahora como productor ejecutivo) vuelve a su creación primigenia para contar lo que sucedió casi tres décadas luego del brote originario. Y lo hace desde la novedad y la experimentación, algo raro en estos tiempos.\n\nTodo está grabado con *iPhones*, utilizando equipos complementarios que permiten una calidad similar al cine pero ofreciendo más movilidad y posibilidades estéticas. Esto hace que aparezcan montajes con cortes en el eje, que dan vueltas alrededor de los no-vivos en un par de frames, o permiten planos completamente panorámicos uniendo varios celulares.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/exterminio-la-evolucion-02-1024x576.jpg)\n\nAsí, la evolución no sólo es diegética en la historia, recordando la primera película dirigida con una cámara *minidv* digital, que permitió costos muy bajos pero a costa de una calidad magra. Acá se siente la búsqueda de una visión particular, con una buena calidad. Calidad que tanto Boyle como Garland pueden ponerle dada su experiencia.\n\nDesde la historia vemos lo que ocurre en las islas británicas, que quedaron en cuarentena luego que el inicio cuenta que el virus fue exterminado del continente (por lo sucedido en la segunda parte). Allí toda una nueva generación vive al estilo medieval, sin acceso a la tecnología ni a los servicios básicos. ¿Una crítica al *Brexit*?\n\nMientras, los infectados por el virus lograron sobrevivir comiendo en los bosques y evolucionando a diferentes fenotipos. Y por encima de ellos, los alfas, una evolución dotada de algo de inteligencia, y un falo gigantesco que exponen al estar desnudos todo el tiempo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/exterminio-la-evolucion-03-1024x576.jpg)\n\nEl espíritu de ***Exterminio: La Evolución***, como en sus anteriores iteraciones, está basado en los personajes y lo que les sucede. Es siempre una historia de supervivencia en un mundo hostil. Y, como sucedió anteriormente, se llena de profesionales de renombre como **Jodie Comer, Aaron Taylor-Johnson, Jack O’Connell** y **Ralph Fiennes** (**Voldemort** está musculado nivel *gymbro*).\n\nPero quien se roba todo es el pequeño protagonista **Alfie Williams**, que se pone la historia al hombro y atraviesa diferentes infiernos con una ductilidad que no se empareja con su edad.\n\n***Exterminio: La Evolución*** vuelve a apoyarse en los lugares comunes del género, para reinventarlos con dosis de desesperación y terror. Pero también para hablar de la salud mental, los ritos iniciáticos, el concepto de la muerte y nuestros lazos como sociedad. No es poco para «solo una película de zombies»."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un nuevo reverdecer zombie\n\nEn 2002 **Danny Boyle** y **Alex Garland** revolucionaron el cine de zombies con *Exterminio* (*28 days later*), que mezclaba lo que había creado **George Romero** con la bronca acumulada de una sociedad. Un experimento en video que redefinió el subgénero para siempre. 23 años después, se vuelven a juntar para ***Exterminio: La Evolución***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Han pasado casi tres décadas desde que el virus de la furia escapó de un laboratorio especializado en armas biológicas. Y, ahora, aún inmersos en una implacable y forzosa cuarentena, algunos han hallado maneras para existir entre los infectados. Uno de estos grupos de supervivientes vive en una pequeña isla que conecta con el continente gracias a una carretera elevada profusamente defendida. Un integrante del grupo abandona la isla a fin de cumplir con una misión en el oscuro corazón del continente, y ahí, en tierra firme, descubrirá los secretos, las maravillas y los horrores que han contribuido a las mutaciones tanto de los infectados como de otros sobrevivientes."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Existen pocos subgéneros propios del cine, la mayoría fueron heredados del teatro y la literatura. El western logró convertirse en un éxito hace algunos años en Estados Unidos, pero fue perdiendo fuerza hasta le extinción. Pero a mitad de la década del setenta, apareció **George Romero** con sus zombies y nada fue lo mismo.\n\n![]({{INLINE_IMAGE:exterminio-la-evolucion-01-1024x576.jpg}})\n\nEl cine de zombies nunca más desapareció. Fue evolucionando, siempre apalancado por su capacidad para desnudar miserias sociales o coyunturas complejas. En 2002, algo cansado, el subgénero recibió una descarga de vitalidad cuando un joven **Danny Boyle** se unió a un joven **Alex Garland** para crear Exterminio (28 days later).\n\nUn hombre se despierta en una londres vacía luego de despertar de un coma. Hace 28 días, un virus de nombre Furia / Rabia se escapó de un laboratorio convirtiendo a los humanos en máquinas asesinas y sedientas. No sólo sorprendía por ver a toda una ciudad vacía, sino porque los zombies ahora corrían, y nadie estaba a salvo.\n\n![]({{INLINE_IMAGE:exterminio-la-evolucion-04-1024x576.jpg}})\n\n23 años después, y con una secuela aparecida en 2007, el dúo original (más **Cillian Murphy**, el protagonista de la primera, ahora como productor ejecutivo) vuelve a su creación primigenia para contar lo que sucedió casi tres décadas luego del brote originario. Y lo hace desde la novedad y la experimentación, algo raro en estos tiempos.\n\nTodo está grabado con *iPhones*, utilizando equipos complementarios que permiten una calidad similar al cine pero ofreciendo más movilidad y posibilidades estéticas. Esto hace que aparezcan montajes con cortes en el eje, que dan vueltas alrededor de los no-vivos en un par de frames, o permiten planos completamente panorámicos uniendo varios celulares.\n\n![]({{INLINE_IMAGE:exterminio-la-evolucion-02-1024x576.jpg}})\n\nAsí, la evolución no sólo es diegética en la historia, recordando la primera película dirigida con una cámara *minidv* digital, que permitió costos muy bajos pero a costa de una calidad magra. Acá se siente la búsqueda de una visión particular, con una buena calidad. Calidad que tanto Boyle como Garland pueden ponerle dada su experiencia.\n\nDesde la historia vemos lo que ocurre en las islas británicas, que quedaron en cuarentena luego que el inicio cuenta que el virus fue exterminado del continente (por lo sucedido en la segunda parte). Allí toda una nueva generación vive al estilo medieval, sin acceso a la tecnología ni a los servicios básicos. ¿Una crítica al *Brexit*?\n\nMientras, los infectados por el virus lograron sobrevivir comiendo en los bosques y evolucionando a diferentes fenotipos. Y por encima de ellos, los alfas, una evolución dotada de algo de inteligencia, y un falo gigantesco que exponen al estar desnudos todo el tiempo.\n\n![]({{INLINE_IMAGE:exterminio-la-evolucion-03-1024x576.jpg}})\n\nEl espíritu de ***Exterminio: La Evolución***, como en sus anteriores iteraciones, está basado en los personajes y lo que les sucede. Es siempre una historia de supervivencia en un mundo hostil. Y, como sucedió anteriormente, se llena de profesionales de renombre como **Jodie Comer, Aaron Taylor-Johnson, Jack O’Connell** y **Ralph Fiennes** (**Voldemort** está musculado nivel *gymbro*).\n\nPero quien se roba todo es el pequeño protagonista **Alfie Williams**, que se pone la historia al hombro y atraviesa diferentes infiernos con una ductilidad que no se empareja con su edad.\n\n***Exterminio: La Evolución*** vuelve a apoyarse en los lugares comunes del género, para reinventarlos con dosis de desesperación y terror. Pero también para hablar de la salud mental, los ritos iniciáticos, el concepto de la muerte y nuestros lazos como sociedad. No es poco para «solo una película de zombies»."
+        }
+      ]
+    },
+    {
+      "wp_id": 14593,
+      "title": "Cómo entrenar a tu dragón: el regreso alado",
+      "slug": "como-entrenar-a-tu-dragon-el-regreso-alado",
+      "originalUrl": "https://elian.neftis.tv/cine/como-entrenar-a-tu-dragon-el-regreso-alado/",
+      "publishedAt": "2025-06-13T16:00:00.000Z",
+      "createdAt": "2025-06-13T16:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Chimuelo",
+          "slug": "chimuelo"
+        },
+        {
+          "name": "Cómo entrenar a tu dragón",
+          "slug": "como-entrenar-a-tu-dragon"
+        },
+        {
+          "name": "Cressida Cowell",
+          "slug": "cressida-cowell"
+        },
+        {
+          "name": "Dean Deblois",
+          "slug": "dean-deblois"
+        },
+        {
+          "name": "Estoico",
+          "slug": "estoico"
+        },
+        {
+          "name": "Gerard Butler",
+          "slug": "gerard-butler"
+        },
+        {
+          "name": "Hiccup",
+          "slug": "hiccup"
+        },
+        {
+          "name": "Hipo",
+          "slug": "hipo"
+        },
+        {
+          "name": "live action",
+          "slug": "live-action"
+        },
+        {
+          "name": "Marc Platt",
+          "slug": "marc-platt"
+        },
+        {
+          "name": "Mason Thames",
+          "slug": "mason-thames"
+        },
+        {
+          "name": "Nick Frost",
+          "slug": "nick-frost"
+        },
+        {
+          "name": "Nico Parker",
+          "slug": "nico-parker"
+        },
+        {
+          "name": "Toothless",
+          "slug": "toothless"
+        }
+      ],
+      "description": "En una época donde la novedad es una adaptación, una secuela o una remake, aparece un nuevo monstruo: llevar a vida real las películas animadas que conmovieron nuestro mundo. Desde Berk, Hipo y Chimuelo nos dan la esperanza de que no siempre esto es una mala idea en Cómo entrenar a tu dragón.",
+      "cover": {
+        "filename": "como-entrenar-a-tu-dragon-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-07/como-entrenar-a-tu-dragon-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/como-entrenar-a-tu-dragon-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/como-entrenar-a-tu-dragon-thumbnail.jpg",
+        "alt": "",
+        "bytes": 105994
+      },
+      "inlineImages": [
+        {
+          "filename": "como-entrenar-a-tu-dragon-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/como-entrenar-a-tu-dragon-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/como-entrenar-a-tu-dragon-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/como-entrenar-a-tu-dragon-02-1024x576.jpg",
+          "bytes": 84910
+        },
+        {
+          "filename": "como-entrenar-a-tu-dragon-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/como-entrenar-a-tu-dragon-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/como-entrenar-a-tu-dragon-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/como-entrenar-a-tu-dragon-04-1024x576.jpg",
+          "bytes": 84526
+        },
+        {
+          "filename": "como-entrenar-a-tu-dragon-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/como-entrenar-a-tu-dragon-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/como-entrenar-a-tu-dragon-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/como-entrenar-a-tu-dragon-01-1024x576.jpg",
+          "bytes": 126858
+        },
+        {
+          "filename": "como-entrenar-a-tu-dragon-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/como-entrenar-a-tu-dragon-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/como-entrenar-a-tu-dragon-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/como-entrenar-a-tu-dragon-03-1024x576.jpg",
+          "bytes": 69702
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Chimuelo regresa más vivo que nunca\n\nEn una época donde la novedad es una adaptación, una secuela o una *remake*, aparece un nuevo monstruo: llevar a vida real las películas animadas que conmovieron nuestro mundo. Desde *Berk*, **Hipo** y **Chimuelo** nos dan la esperanza de que no siempre esto es una mala idea en ***Cómo entrenar a tu dragón***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En la escarpada isla de Berk, donde vikingos y dragones han sido enemigos acérrimos durante generaciones, Hipo llama la atención por ser diferente. Hipo, el ingenioso pero ignorado hijo del jefe Estoico el Vasto, desafía siglos de tradición cuando se hace amigo de Chimuelo, un temido dragón Furia Nocturna. Su insólito vínculo revela la verdadera naturaleza de los dragones, desafiando los fundamentos de la sociedad vikinga."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay un tema musical de Sabina que dicta: «al lugar donde has sido feliz, no debieras tratar de volver». Una suerte de mantra sobre la posibilidad del desencanto. Con la experiencia tan próxima de la adaptación de película animada a *live action* de *Lilo y Stitch*, todo podía ser dolor en el mundo de *Berk*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/como-entrenar-a-tu-dragon-02-1024x576.jpg)\n\nCómo entrenar a tu dragón es una trilogía animada, más algunas series en formato spin off, que se basa en los libros de **Cressida Cowell**. Con una historia repleta de emoción, acción, oscuridad y rendención, se convirtió en un nuevo clásico animado, lugar que comparte con joyas como *Shrek* o *Mi villano favorito*.\n\n¿Era necesario reversionarla con actores reales? Quince años pasaron desde el estreno de la primera parte, no tanto tiempo como para interpelar a una nueva generación… ¿o si?. El diferencial es la presencia del director original de la trilogía: **Dean Debois**, que tiene la titánica tarea de reinventar su propia mirada en un formato similar y a la vez completamente diferente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/como-entrenar-a-tu-dragon-04-1024x576.jpg)\n\n¿Lo bueno? La nueva adaptación es casi calcada plano a plano de la película original. ¿Lo malo? Eso mismo. ***Cómo entrenar a tu dragón*** es una experiencia inmersiva, emocional, tensa y fresca… pero no aporta nada nuevo al mito construido. Es un camino similar al de **George Lucas** con sus *Star Wars*: la posibilidad de «arreglar» la propia obra sin modificarla demasiado.\n\nPero acá no había nada que arreglar. Todo lo que funciona de maravillas en la nueva adaptación, es lo que ya funcionaba en la película animada original, las secuencias se hilvanan de igual manera, con pequeños (y efectivos) cambios que no modifican nada del espíritu originario. Los personajes tienen alma y corazón, siendo tan funcionales a la trama, como reales en esa narrativa.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/como-entrenar-a-tu-dragon-01-1024x576.jpg)\n\n¿Entonces, cuál es la búsqueda? ¿Conformar un nuevo bloque de fanáticos de los dragones, que no hayan visto la original y se maravillen con esta adaptación? ¿Fidelizar fuertemente a la masa de fanáticos originales? Este modelo, utilizado por *Disney* estos últimos años, no fue totalmente efectivo, ni en críticas ni taquilla. Esta pregunta no parece aún contener una respuesta clara.\n\nCómo entrenar a tu dragón absorbe como papel secante todos los puntos positivos del material original para recargarle un *boost* de calidad con las actuaciones. **Mason Thames** y **Nico Parker** (que interpretan a **Hipo** y **Astrid**) mantienen la epicidad y tensión romántica de sus contrapartes.\n\nPero todo se vuelve *premium* con la presencia de **Gerard Butler** como **Estoico**, que repite el papel animado poniéndole el cuerpo y sumándole un aura de humanidad. Y en el medio de todo eso, el ala que conjuga todas las líneas narrativas del pueblo de *Berk*: **Nick Frost** como **Bocón**. El personaje que menos se parece al original, y que cada vez que aparece en pantalla todo brilla más.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/como-entrenar-a-tu-dragon-03-1024x576.jpg)\n\nEl maquillaje, peinado (la perfección del pelo de **Hipo** no tiene sentido) y vestuario nos dan esperanza luego de las aberraciones en productos como *Blancanieves*, al igual que los decorados, que se sienten reales y cercanos. Pero el punto más fuerte son los efectos visuales: una calidad superior, con un diseño de dragones a la altura de la apuesta.\n\n***Cómo entrenar a tu dragón*** se resiente en un sólo punto: que hace quince años descubrimos *Berk* y sus secretos, y desde ahí nos enamoramos para siempre. Repitiendo la misma historia, plano a plano, no nos dejamos de emocionar, pero ya no nos sorprendemos. Quizás haya una nueva generación que mire el cielo y lo imagine lleno de dragones."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Chimuelo regresa más vivo que nunca\n\nEn una época donde la novedad es una adaptación, una secuela o una *remake*, aparece un nuevo monstruo: llevar a vida real las películas animadas que conmovieron nuestro mundo. Desde *Berk*, **Hipo** y **Chimuelo** nos dan la esperanza de que no siempre esto es una mala idea en ***Cómo entrenar a tu dragón***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En la escarpada isla de Berk, donde vikingos y dragones han sido enemigos acérrimos durante generaciones, Hipo llama la atención por ser diferente. Hipo, el ingenioso pero ignorado hijo del jefe Estoico el Vasto, desafía siglos de tradición cuando se hace amigo de Chimuelo, un temido dragón Furia Nocturna. Su insólito vínculo revela la verdadera naturaleza de los dragones, desafiando los fundamentos de la sociedad vikinga."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay un tema musical de Sabina que dicta: «al lugar donde has sido feliz, no debieras tratar de volver». Una suerte de mantra sobre la posibilidad del desencanto. Con la experiencia tan próxima de la adaptación de película animada a *live action* de *Lilo y Stitch*, todo podía ser dolor en el mundo de *Berk*.\n\n![]({{INLINE_IMAGE:como-entrenar-a-tu-dragon-02-1024x576.jpg}})\n\nCómo entrenar a tu dragón es una trilogía animada, más algunas series en formato spin off, que se basa en los libros de **Cressida Cowell**. Con una historia repleta de emoción, acción, oscuridad y rendención, se convirtió en un nuevo clásico animado, lugar que comparte con joyas como *Shrek* o *Mi villano favorito*.\n\n¿Era necesario reversionarla con actores reales? Quince años pasaron desde el estreno de la primera parte, no tanto tiempo como para interpelar a una nueva generación… ¿o si?. El diferencial es la presencia del director original de la trilogía: **Dean Debois**, que tiene la titánica tarea de reinventar su propia mirada en un formato similar y a la vez completamente diferente.\n\n![]({{INLINE_IMAGE:como-entrenar-a-tu-dragon-04-1024x576.jpg}})\n\n¿Lo bueno? La nueva adaptación es casi calcada plano a plano de la película original. ¿Lo malo? Eso mismo. ***Cómo entrenar a tu dragón*** es una experiencia inmersiva, emocional, tensa y fresca… pero no aporta nada nuevo al mito construido. Es un camino similar al de **George Lucas** con sus *Star Wars*: la posibilidad de «arreglar» la propia obra sin modificarla demasiado.\n\nPero acá no había nada que arreglar. Todo lo que funciona de maravillas en la nueva adaptación, es lo que ya funcionaba en la película animada original, las secuencias se hilvanan de igual manera, con pequeños (y efectivos) cambios que no modifican nada del espíritu originario. Los personajes tienen alma y corazón, siendo tan funcionales a la trama, como reales en esa narrativa.\n\n![]({{INLINE_IMAGE:como-entrenar-a-tu-dragon-01-1024x576.jpg}})\n\n¿Entonces, cuál es la búsqueda? ¿Conformar un nuevo bloque de fanáticos de los dragones, que no hayan visto la original y se maravillen con esta adaptación? ¿Fidelizar fuertemente a la masa de fanáticos originales? Este modelo, utilizado por *Disney* estos últimos años, no fue totalmente efectivo, ni en críticas ni taquilla. Esta pregunta no parece aún contener una respuesta clara.\n\nCómo entrenar a tu dragón absorbe como papel secante todos los puntos positivos del material original para recargarle un *boost* de calidad con las actuaciones. **Mason Thames** y **Nico Parker** (que interpretan a **Hipo** y **Astrid**) mantienen la epicidad y tensión romántica de sus contrapartes.\n\nPero todo se vuelve *premium* con la presencia de **Gerard Butler** como **Estoico**, que repite el papel animado poniéndole el cuerpo y sumándole un aura de humanidad. Y en el medio de todo eso, el ala que conjuga todas las líneas narrativas del pueblo de *Berk*: **Nick Frost** como **Bocón**. El personaje que menos se parece al original, y que cada vez que aparece en pantalla todo brilla más.\n\n![]({{INLINE_IMAGE:como-entrenar-a-tu-dragon-03-1024x576.jpg}})\n\nEl maquillaje, peinado (la perfección del pelo de **Hipo** no tiene sentido) y vestuario nos dan esperanza luego de las aberraciones en productos como *Blancanieves*, al igual que los decorados, que se sienten reales y cercanos. Pero el punto más fuerte son los efectos visuales: una calidad superior, con un diseño de dragones a la altura de la apuesta.\n\n***Cómo entrenar a tu dragón*** se resiente en un sólo punto: que hace quince años descubrimos *Berk* y sus secretos, y desde ahí nos enamoramos para siempre. Repitiendo la misma historia, plano a plano, no nos dejamos de emocionar, pero ya no nos sorprendemos. Quizás haya una nueva generación que mire el cielo y lo imagine lleno de dragones."
+        }
+      ]
+    },
+    {
+      "wp_id": 14547,
+      "title": "Bailarina: Ella (no) baila sola",
+      "slug": "bailarina-ella-no-baila-sola-ana-de-armas",
+      "originalUrl": "https://elian.neftis.tv/cine/bailarina-ella-no-baila-sola-ana-de-armas/",
+      "publishedAt": "2025-06-05T18:00:00.000Z",
+      "createdAt": "2025-06-05T18:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Ana de Armas",
+          "slug": "ana-de-armas"
+        },
+        {
+          "name": "Anjelica Huston",
+          "slug": "anjelica-huston"
+        },
+        {
+          "name": "Bailarina",
+          "slug": "bailarina"
+        },
+        {
+          "name": "cine de acción",
+          "slug": "cine-de-accion-2"
+        },
+        {
+          "name": "gabriel byrne",
+          "slug": "gabriel-byrne"
+        },
+        {
+          "name": "Ian McShane",
+          "slug": "ian-mcshane"
+        },
+        {
+          "name": "John Wick",
+          "slug": "john-wick"
+        },
+        {
+          "name": "Keanu Reeves",
+          "slug": "keanu-reeves"
+        },
+        {
+          "name": "Lance Reddick",
+          "slug": "lance-reddick"
+        },
+        {
+          "name": "Len Wiseman",
+          "slug": "len-wiseman"
+        },
+        {
+          "name": "Norman Reedus",
+          "slug": "norman-reedus"
+        }
+      ],
+      "description": "John Wick es una de las franquicias más novedosas que lograron penetrar en el público. La venganza por la muerte de un perro que abre un un mundo de asesinos y reglas. Luego de cuatro partes protagonizadas por Keanu Reeves, llega su segundo spin-off de la mano de Ana de Armas: Bailarina.",
+      "cover": {
+        "filename": "bailarina-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-07/bailarina-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/bailarina-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/bailarina-thumbnail.jpg",
+        "alt": "",
+        "bytes": 94402
+      },
+      "inlineImages": [
+        {
+          "filename": "bailarina-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/bailarina-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/bailarina-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/bailarina-02-1024x576.jpg",
+          "bytes": 83325
+        },
+        {
+          "filename": "bailarina-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/bailarina-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/bailarina-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/bailarina-01-1024x576.jpg",
+          "bytes": 76442
+        },
+        {
+          "filename": "bailarina-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/bailarina-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/bailarina-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/bailarina-03-1024x576.jpg",
+          "bytes": 80905
+        },
+        {
+          "filename": "bailarina-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/bailarina-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/bailarina-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/bailarina-04-1024x576.jpg",
+          "bytes": 70695
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Construyendo el universo de John Wick\n\n*John Wick* es una de las franquicias más novedosas que lograron penetrar en el público. La venganza por la muerte de un perro que abre un un mundo de asesinos y reglas. Luego de cuatro partes protagonizadas por **Keanu Reeves**, llega su segundo *spin-off* de la mano de **Ana de Armas**: ***Bailarina***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Ambientada durante los eventos de John Wick: Capítulo 3 – Parabellum, Bailarina sigue a Eve Macarro (Ana de Armas), una bailarina convertida en asesina, entrenada por los Ruska Roma, que descubre secretos del pasado de su familia."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "*John Wick*, junto con la saga de *Rápidos y Furiosos*, logró construir una franquicia con sendas continuaciones y spin-offs. A diferencia de las franquicias de ciencia ficción o fantasía, la historia de un hombre capaz de asesinar con un lápiz, se convirtió en un negocio millonario con fans en todo el mundo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/bailarina-02-1024x576.jpg)\n\nLuego de cuatro películas, y con el destino del protagonista (el incombustible **Keanu Reeves**) en las sombras, llegó el momento de expandir la historia a la pantalla grande. Luego de la serie *The Continental*, que funcionó como una precuela que indagó más en las reglas de este mundo, es momento de volver a las salas.\n\n**Ana de Armas**, que demostró sus capacidades para la acción en *No Time to Die* (de la franquicia de 007), pura de participar en la movida comiquera de los últimos años, fue convocada para darle una sobrevida a este entramado de asesinos y ¿religiosos?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/bailarina-01-1024x576.jpg)\n\nTodas las películas previas de esta saga formaron un mapa bastante claro de las reglas de este mundo: debajo del día a día que habitamos existe un grupo de asesinos que usan teléfonos celulares antiguos, se manejan con monedas de oro, usan ropa antibala, se refugian en hoteles especiales y nunca (NUNCA) quiebran las reglas.\n\n¿Qué podría aportar un desprendimiento a esta saga, además de ser protagonizada por una mujer? ¿Nuevas escenas de acción, nuevas armas? De eso hay. Pero a diferencia de lo que uno podría imaginar en un principio, no vamos a conocer tanto sobre la organización rusa de las bailarinas, sino de otras facciones para-asesinas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/bailarina-03-1024x576.jpg)\n\nLa inclusión de **Anjelica Huston** como la **Directora**, podría hacer pensar que será todo puertas adentro. Pues no, ***Bailarina*** sólo suma. Busca expandir algunas ideas hacia costas diferentes, inexploradas, y sumamente divertidas.\n\nSi hay asesinos, ¿son fanáticos?, ¿son religiosos?, ¿hay generaciones familiares?. Preguntas que no aparecieron en sus anteriores iteraciones, pero que abren ahora un panorama interesante que suma elementos similares al *folk horror* inglés, como *The Wicker Man* (en el tercer acto de la película).\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/bailarina-04-1024x576.jpg)\n\nNo es spoiler contar que Keanu Reeves tiene su cameo, al igual que **Ian McShane** o el recientemente fallecido **Lance Reddick**. A estos se suman dos pesos pesados como **Norman Reedus** y **Gabriel Byrne**. A pesar de estos nombres, Ana de Armas se pone al hombro su protagónico aportando ángel, belleza y destrucción masiva.\n\nBailarina es un espectáculo de disparos, golpes y colores, con una propuesta más genérica desde lo visual que sus antecesoras, pero totalmente efectiva. Abre las puertas a querer conocer más y más sobre este universo, en un tren que parece nunca detenerse. Ni siquiera por *Baba Yaga*."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Construyendo el universo de John Wick\n\n*John Wick* es una de las franquicias más novedosas que lograron penetrar en el público. La venganza por la muerte de un perro que abre un un mundo de asesinos y reglas. Luego de cuatro partes protagonizadas por **Keanu Reeves**, llega su segundo *spin-off* de la mano de **Ana de Armas**: ***Bailarina***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Ambientada durante los eventos de John Wick: Capítulo 3 – Parabellum, Bailarina sigue a Eve Macarro (Ana de Armas), una bailarina convertida en asesina, entrenada por los Ruska Roma, que descubre secretos del pasado de su familia."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "*John Wick*, junto con la saga de *Rápidos y Furiosos*, logró construir una franquicia con sendas continuaciones y spin-offs. A diferencia de las franquicias de ciencia ficción o fantasía, la historia de un hombre capaz de asesinar con un lápiz, se convirtió en un negocio millonario con fans en todo el mundo.\n\n![]({{INLINE_IMAGE:bailarina-02-1024x576.jpg}})\n\nLuego de cuatro películas, y con el destino del protagonista (el incombustible **Keanu Reeves**) en las sombras, llegó el momento de expandir la historia a la pantalla grande. Luego de la serie *The Continental*, que funcionó como una precuela que indagó más en las reglas de este mundo, es momento de volver a las salas.\n\n**Ana de Armas**, que demostró sus capacidades para la acción en *No Time to Die* (de la franquicia de 007), pura de participar en la movida comiquera de los últimos años, fue convocada para darle una sobrevida a este entramado de asesinos y ¿religiosos?\n\n![]({{INLINE_IMAGE:bailarina-01-1024x576.jpg}})\n\nTodas las películas previas de esta saga formaron un mapa bastante claro de las reglas de este mundo: debajo del día a día que habitamos existe un grupo de asesinos que usan teléfonos celulares antiguos, se manejan con monedas de oro, usan ropa antibala, se refugian en hoteles especiales y nunca (NUNCA) quiebran las reglas.\n\n¿Qué podría aportar un desprendimiento a esta saga, además de ser protagonizada por una mujer? ¿Nuevas escenas de acción, nuevas armas? De eso hay. Pero a diferencia de lo que uno podría imaginar en un principio, no vamos a conocer tanto sobre la organización rusa de las bailarinas, sino de otras facciones para-asesinas.\n\n![]({{INLINE_IMAGE:bailarina-03-1024x576.jpg}})\n\nLa inclusión de **Anjelica Huston** como la **Directora**, podría hacer pensar que será todo puertas adentro. Pues no, ***Bailarina*** sólo suma. Busca expandir algunas ideas hacia costas diferentes, inexploradas, y sumamente divertidas.\n\nSi hay asesinos, ¿son fanáticos?, ¿son religiosos?, ¿hay generaciones familiares?. Preguntas que no aparecieron en sus anteriores iteraciones, pero que abren ahora un panorama interesante que suma elementos similares al *folk horror* inglés, como *The Wicker Man* (en el tercer acto de la película).\n\n![]({{INLINE_IMAGE:bailarina-04-1024x576.jpg}})\n\nNo es spoiler contar que Keanu Reeves tiene su cameo, al igual que **Ian McShane** o el recientemente fallecido **Lance Reddick**. A estos se suman dos pesos pesados como **Norman Reedus** y **Gabriel Byrne**. A pesar de estos nombres, Ana de Armas se pone al hombro su protagónico aportando ángel, belleza y destrucción masiva.\n\nBailarina es un espectáculo de disparos, golpes y colores, con una propuesta más genérica desde lo visual que sus antecesoras, pero totalmente efectiva. Abre las puertas a querer conocer más y más sobre este universo, en un tren que parece nunca detenerse. Ni siquiera por *Baba Yaga*."
+        }
+      ]
+    },
+    {
+      "wp_id": 14536,
+      "title": "Cuando el demonio llama: ni Lali atendió",
+      "slug": "cuando-el-demonio-llama-ni-lali-atendio",
+      "originalUrl": "https://elian.neftis.tv/cine/cuando-el-demonio-llama-ni-lali-atendio/",
+      "publishedAt": "2025-05-30T16:00:00.000Z",
+      "createdAt": "2025-05-30T16:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Carmelo Chimera",
+          "slug": "carmelo-chimera"
+        },
+        {
+          "name": "Cuando el demonio llama",
+          "slug": "cuando-el-demonio-llama"
+        },
+        {
+          "name": "exorcismo",
+          "slug": "exorcismo"
+        },
+        {
+          "name": "found footage",
+          "slug": "found-footage"
+        },
+        {
+          "name": "Name the Demon",
+          "slug": "name-the-demon"
+        },
+        {
+          "name": "Nicholas Chimera",
+          "slug": "nicholas-chimera"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "terror sobrenatural",
+          "slug": "terror-sobrenatural"
+        }
+      ],
+      "description": "En Argentina el subgénero de los exorcismos es de los más exitosos, sea cual fuese su exponente. En cines se estrena una película que combina al demonio con el found footage -decisión estética que transformó al terror en Paranormal Activity y The Blair Witch Project-, se trata de Cuando el demonio llama. Pero, ¿funciona?",
+      "cover": {
+        "filename": "cuando-el-demonio-llama-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-07/cuando-el-demonio-llama-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cuando-el-demonio-llama-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cuando-el-demonio-llama-thumb.jpg",
+        "alt": "",
+        "bytes": 95833
+      },
+      "inlineImages": [
+        {
+          "filename": "cuando-el-demonio-llama-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cuando-el-demonio-llama-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cuando-el-demonio-llama-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/cuando-el-demonio-llama-04-1024x576.jpg",
+          "bytes": 44620
+        },
+        {
+          "filename": "cuando-el-demonio-llama-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cuando-el-demonio-llama-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cuando-el-demonio-llama-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/cuando-el-demonio-llama-01-1024x576.jpg",
+          "bytes": 45170
+        },
+        {
+          "filename": "cuando-el-demonio-llama-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cuando-el-demonio-llama-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cuando-el-demonio-llama-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/cuando-el-demonio-llama-03-1024x576.jpg",
+          "bytes": 36755
+        },
+        {
+          "filename": "cuando-el-demonio-llama-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cuando-el-demonio-llama-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cuando-el-demonio-llama-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/cuando-el-demonio-llama-02-1024x576.jpg",
+          "bytes": 51270
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El exorcismo found footage new age\n\nEn Argentina el subgénero de los exorcismos es de los más exitosos, sea cual fuese su exponente. En cines se estrena una película que combina al demonio con el *found footage* -decisión estética que transformó al terror en *Paranormal Activity* y *The Blair Witch Project*-, se trata de ***Cuando el demonio llama***. Pero, ¿funciona?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Basada en hechos reales, Cuando el Demonio Llama es una película de terror en formato found footage que narra el caso extremo de posesión demoníaca vivido por Anna, una joven cuya salvación depende de una única cosa: descubrir el nombre del ente que la habita. Filmada como una única toma continua y sin cortes aparentes, la película se sumerge en el horror desde la primera escena, siguiendo en tiempo real el intento desesperado de su esposo David y un grupo de exorcistas por rescatarla."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Siempre es celebratorio que se estrene en salas comerciales un título independiente, entre tanta franquicia y producto sobre hormonado, ver el primer trabajo de un artista es una brisa de aire fresco. Claro que eso no siempre sale bien.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/cuando-el-demonio-llama-04-1024x576.jpg)\n\nLos hermanos italoamericanos **Carmelo y Nicholas Chimera** apostaron por lo simple: la historia de una mujer poseída por un demonio, un esposo desesperado y un grupo de curas que se encargan de resolver esos problemas.\n\nPara eso eligieron dos caminos estéticos, por un lado el *found footage* (técnica que emula la existencia de una cámara real que sigue a los protagonistas y que apuesta -e intensifica- el sentimiento de «realidad de lo que estamos viendo») y por otro el plano secuencia (estilo que emula la sensación que la cámara nunca se detiene, dando una idea de fluidez y «tiempo real»).\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/cuando-el-demonio-llama-01-1024x576.jpg)\n\nPero claro, aunque se consideran estas herramientas audiovisuales como forma simple de realización («ponemos a uno con una cámara siguiendo todo, y ya») requieren un trabajo potente en la iluminación (cada lugar tiene diferentes puestas de luz), en la planificación (todo se vuelve una suerte de baile coreografiado) y en la actuación (si algún actor/actriz equivoca su línea o queda mal en su marcación, todo arranca de cero).\n\nSi a eso le sumamos que hay que lograr buenos planos sin que parezcan «puestos» (ya que la idea es que una persona desesperada en una situación extraordinaria no va a estar acomodando el plano para que quede lindo), estamos frente a un escenario de *expertise* en el que no todo el mundo sale airoso. Eso sucede con ***Cuando el demonio llama***.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/cuando-el-demonio-llama-03-1024x576.jpg)\n\nDesde lo narrativo, la película va a lo seguro. Nada tiene una doble lectura o alguna disrupción en las reglas del subgénero. La única «sorpresa» se adivina en la primera secuencia, que -torpemente- está puesta para explicar cosas, restando asombro cuando la narrativa decide sacarlo a la luz.\n\nDesde lo realizativo todo se siente *amateur*. Lo burdo, lo mersa y lo simplista están a la orden del día. No hay un juego inteligente con el fuera de campo, los «sustos» se adivinan siempre antes que ocurran y la imagen tiene tan poco trabajo de fotografía que se ve pastosa e insípida.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/cuando-el-demonio-llama-02-1024x576.jpg)\n\nPero el gran problema de ***Cuando el demonio llama*** son sus actuaciones. En total aparecen siete personajes (una muestra de lo independiente de la propuesta), el 80% parece haber sido algún amigo o familiar que decidió sumarse al proyecto. La falta de tridimensionalidad, verdad en las palabras y corporalidad frente a la cámara es apabullante, no permitiendo que uno entre a lo que se está contando.\n\nUna ópera prima es una apuesta, no siempre sale bien la primera vez. ***Cuando el demonio llama*** es una obra fallida, un experimento bienintencionado que naufraga en la inexperiencia de quienes la llevaron a cabo. Otra muestra que importamos peores cosas de las que podemos producir. Si sólo existiese el INCAA…"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El exorcismo found footage new age\n\nEn Argentina el subgénero de los exorcismos es de los más exitosos, sea cual fuese su exponente. En cines se estrena una película que combina al demonio con el *found footage* -decisión estética que transformó al terror en *Paranormal Activity* y *The Blair Witch Project*-, se trata de ***Cuando el demonio llama***. Pero, ¿funciona?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Basada en hechos reales, Cuando el Demonio Llama es una película de terror en formato found footage que narra el caso extremo de posesión demoníaca vivido por Anna, una joven cuya salvación depende de una única cosa: descubrir el nombre del ente que la habita. Filmada como una única toma continua y sin cortes aparentes, la película se sumerge en el horror desde la primera escena, siguiendo en tiempo real el intento desesperado de su esposo David y un grupo de exorcistas por rescatarla."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Siempre es celebratorio que se estrene en salas comerciales un título independiente, entre tanta franquicia y producto sobre hormonado, ver el primer trabajo de un artista es una brisa de aire fresco. Claro que eso no siempre sale bien.\n\n![]({{INLINE_IMAGE:cuando-el-demonio-llama-04-1024x576.jpg}})\n\nLos hermanos italoamericanos **Carmelo y Nicholas Chimera** apostaron por lo simple: la historia de una mujer poseída por un demonio, un esposo desesperado y un grupo de curas que se encargan de resolver esos problemas.\n\nPara eso eligieron dos caminos estéticos, por un lado el *found footage* (técnica que emula la existencia de una cámara real que sigue a los protagonistas y que apuesta -e intensifica- el sentimiento de «realidad de lo que estamos viendo») y por otro el plano secuencia (estilo que emula la sensación que la cámara nunca se detiene, dando una idea de fluidez y «tiempo real»).\n\n![]({{INLINE_IMAGE:cuando-el-demonio-llama-01-1024x576.jpg}})\n\nPero claro, aunque se consideran estas herramientas audiovisuales como forma simple de realización («ponemos a uno con una cámara siguiendo todo, y ya») requieren un trabajo potente en la iluminación (cada lugar tiene diferentes puestas de luz), en la planificación (todo se vuelve una suerte de baile coreografiado) y en la actuación (si algún actor/actriz equivoca su línea o queda mal en su marcación, todo arranca de cero).\n\nSi a eso le sumamos que hay que lograr buenos planos sin que parezcan «puestos» (ya que la idea es que una persona desesperada en una situación extraordinaria no va a estar acomodando el plano para que quede lindo), estamos frente a un escenario de *expertise* en el que no todo el mundo sale airoso. Eso sucede con ***Cuando el demonio llama***.\n\n![]({{INLINE_IMAGE:cuando-el-demonio-llama-03-1024x576.jpg}})\n\nDesde lo narrativo, la película va a lo seguro. Nada tiene una doble lectura o alguna disrupción en las reglas del subgénero. La única «sorpresa» se adivina en la primera secuencia, que -torpemente- está puesta para explicar cosas, restando asombro cuando la narrativa decide sacarlo a la luz.\n\nDesde lo realizativo todo se siente *amateur*. Lo burdo, lo mersa y lo simplista están a la orden del día. No hay un juego inteligente con el fuera de campo, los «sustos» se adivinan siempre antes que ocurran y la imagen tiene tan poco trabajo de fotografía que se ve pastosa e insípida.\n\n![]({{INLINE_IMAGE:cuando-el-demonio-llama-02-1024x576.jpg}})\n\nPero el gran problema de ***Cuando el demonio llama*** son sus actuaciones. En total aparecen siete personajes (una muestra de lo independiente de la propuesta), el 80% parece haber sido algún amigo o familiar que decidió sumarse al proyecto. La falta de tridimensionalidad, verdad en las palabras y corporalidad frente a la cámara es apabullante, no permitiendo que uno entre a lo que se está contando.\n\nUna ópera prima es una apuesta, no siempre sale bien la primera vez. ***Cuando el demonio llama*** es una obra fallida, un experimento bienintencionado que naufraga en la inexperiencia de quienes la llevaron a cabo. Otra muestra que importamos peores cosas de las que podemos producir. Si sólo existiese el INCAA…"
+        }
+      ]
+    },
+    {
+      "wp_id": 14524,
+      "title": "Lilo y Stitch: Lo viejo funciona",
+      "slug": "lilo-y-stitch-lo-viejo-funciona",
+      "originalUrl": "https://elian.neftis.tv/cine/lilo-y-stitch-lo-viejo-funciona/",
+      "publishedAt": "2025-05-23T21:00:00.000Z",
+      "createdAt": "2025-05-23T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "disney",
+          "slug": "disney"
+        },
+        {
+          "name": "Lilo & Stich",
+          "slug": "lilo-stich"
+        },
+        {
+          "name": "Lilo y Stich",
+          "slug": "lilo-y-stich"
+        }
+      ],
+      "description": "Disney vuelve a la carga con el live-action de un clásico de la última etapa fuerte de animación del estudio del ratón: Lilo y Stitch. Una adaptación que se aleja un poco de la original para acomodarse a la idea de «que se entienda más para los más chicos». ¿Es tan así?",
+      "cover": {
+        "filename": "lilo-stich-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-07/lilo-stich-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/lilo-stich-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/lilo-stich-thumbnail.jpg",
+        "alt": "",
+        "bytes": 93799
+      },
+      "inlineImages": [
+        {
+          "filename": "lilo-stich-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/lilo-stich-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/lilo-stich-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/lilo-stich-04-1024x576.jpg",
+          "bytes": 74917
+        },
+        {
+          "filename": "lilo-stich-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/lilo-stich-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/lilo-stich-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/lilo-stich-03-1024x576.jpg",
+          "bytes": 45717
+        },
+        {
+          "filename": "lilo-stich-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/lilo-stich-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/lilo-stich-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/lilo-stich-02-1024x576.jpg",
+          "bytes": 70808
+        },
+        {
+          "filename": "lilo-stich-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/lilo-stich-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/lilo-stich-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/lilo-stich-01-1024x576.jpg",
+          "bytes": 67241
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Ohana significa familia\n\n*Disney* vuelve a la carga con el *live-actio*n de un clásico de la última etapa fuerte de animación del estudio del ratón: ***Lilo y Stitch***. Una adaptación que se aleja un poco de la original para acomodarse a la idea de «que se entienda más para los más chicos». ¿Es tan así?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Lilo Pelekai es una niña de 6 años que vive en Hawái anhelando tener un mejor amigo. Tras la trágica\nmuerte de sus padres, ella y su hermana mayor Nani, quien tiene 18 años, se ven obligadas a enfrentarse\nsolas a la vida. Lilo lleva a casa una criatura salvaje e impulsiva que parece decidida a sembrar el caos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Ya era algo grande cuando estrenó ***Lilo y Stitch***, así que nunca la había visto completa de principio a fin. Capaz la arrancaba empezada en el televisor, o secuencias específicas en algún que otro video. Así que antes de ver la remake me dispuse a ver la original… ¡Gran error!\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/lilo-stich-04-1024x576.jpg)\n\nLa película original es una belleza visual, con fondos acuarelados y animación a mano, que se define por un guión inteligente donde la repetición construye el chiste, los personajes viven en un mundo de claroscuros y el tercer acto te estruja el corazón.\n\nLos tiempos cambian y con eso los relatos. Hoy, hacer una película infantil es reducirla a situaciones burdas con humor físico primitivo, malos y buenos claros y estáticos, más un acento en la bajada ideológica y moral del final. Y esta versión cae un poco en eso.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/lilo-stich-03-1024x576.jpg)\n\nDe la playa de ensueño y las calles de casa bajas, pasamos a un Hawái de la gentrificación y los hoteles *all inclusive*. Los chistes sutiles se convierten en algo burdo y obvio, intentando conectar con situaciones del pasado (como el chiste del mal bronceado, y el helado que se le cae) o cayendo en simplificaciones que parecen decir «sino, los nenes no lo entienden».\n\nEso sí, lo de **Stitch** es de otro planeta. La calidad y adaptación parece traernos a un alienígena capaz de existir en nuestro mundo. La manera de mezlcar la actuación, las texturas y la iluminación son de lo mejor en muchos años. No pasa lo mismo con el resto de la realización.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/lilo-stich-02-1024x576.jpg)\n\nTodo parece falso o de mala calidad: las escenas en la playa o dentro de la casa de la familia **Pelekai** recuerdan a publicidades de baja estirpe o a un episodio de alguna serie de *Disney Channel*. La iluminación y el vestuario vuelven a fallar, como sucedió con la reciente *Blancanieves*.\n\nLas actuaciones son correctas, sobre todo de la debutante protagonista; pero la elección de, por ejemplo, **Zach Galifianakis** se siente fuera de timing y estilo. Algunas decisiones narrativas, como la de desdoblar personajes de la original, o desaparecer otros, conspiran en contra del entramado total.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/lilo-stich-01-1024x576.jpg)\n\nSeguramente, para toda una nueva generación, **Stitch** se va a convertir en su deseo máximo de mascota o compañero de aventuras porque la adaptación es correcta. Sin embargo, existiendo una original más cargada de tensión, desparpajo y juego, uno no puede lamentarse más sobre la actualidad.\n\nLo viejo funciona. Lo bueno es que ambas coexisten, y seguirán existiendo para diferentes generaciones. «Siempre tendremos París», decía **Bogart**; y sabemos que las buenas historias nunca nos abandonan…"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Ohana significa familia\n\n*Disney* vuelve a la carga con el *live-actio*n de un clásico de la última etapa fuerte de animación del estudio del ratón: ***Lilo y Stitch***. Una adaptación que se aleja un poco de la original para acomodarse a la idea de «que se entienda más para los más chicos». ¿Es tan así?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Lilo Pelekai es una niña de 6 años que vive en Hawái anhelando tener un mejor amigo. Tras la trágica\nmuerte de sus padres, ella y su hermana mayor Nani, quien tiene 18 años, se ven obligadas a enfrentarse\nsolas a la vida. Lilo lleva a casa una criatura salvaje e impulsiva que parece decidida a sembrar el caos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Ya era algo grande cuando estrenó ***Lilo y Stitch***, así que nunca la había visto completa de principio a fin. Capaz la arrancaba empezada en el televisor, o secuencias específicas en algún que otro video. Así que antes de ver la remake me dispuse a ver la original… ¡Gran error!\n\n![]({{INLINE_IMAGE:lilo-stich-04-1024x576.jpg}})\n\nLa película original es una belleza visual, con fondos acuarelados y animación a mano, que se define por un guión inteligente donde la repetición construye el chiste, los personajes viven en un mundo de claroscuros y el tercer acto te estruja el corazón.\n\nLos tiempos cambian y con eso los relatos. Hoy, hacer una película infantil es reducirla a situaciones burdas con humor físico primitivo, malos y buenos claros y estáticos, más un acento en la bajada ideológica y moral del final. Y esta versión cae un poco en eso.\n\n![]({{INLINE_IMAGE:lilo-stich-03-1024x576.jpg}})\n\nDe la playa de ensueño y las calles de casa bajas, pasamos a un Hawái de la gentrificación y los hoteles *all inclusive*. Los chistes sutiles se convierten en algo burdo y obvio, intentando conectar con situaciones del pasado (como el chiste del mal bronceado, y el helado que se le cae) o cayendo en simplificaciones que parecen decir «sino, los nenes no lo entienden».\n\nEso sí, lo de **Stitch** es de otro planeta. La calidad y adaptación parece traernos a un alienígena capaz de existir en nuestro mundo. La manera de mezlcar la actuación, las texturas y la iluminación son de lo mejor en muchos años. No pasa lo mismo con el resto de la realización.\n\n![]({{INLINE_IMAGE:lilo-stich-02-1024x576.jpg}})\n\nTodo parece falso o de mala calidad: las escenas en la playa o dentro de la casa de la familia **Pelekai** recuerdan a publicidades de baja estirpe o a un episodio de alguna serie de *Disney Channel*. La iluminación y el vestuario vuelven a fallar, como sucedió con la reciente *Blancanieves*.\n\nLas actuaciones son correctas, sobre todo de la debutante protagonista; pero la elección de, por ejemplo, **Zach Galifianakis** se siente fuera de timing y estilo. Algunas decisiones narrativas, como la de desdoblar personajes de la original, o desaparecer otros, conspiran en contra del entramado total.\n\n![]({{INLINE_IMAGE:lilo-stich-01-1024x576.jpg}})\n\nSeguramente, para toda una nueva generación, **Stitch** se va a convertir en su deseo máximo de mascota o compañero de aventuras porque la adaptación es correcta. Sin embargo, existiendo una original más cargada de tensión, desparpajo y juego, uno no puede lamentarse más sobre la actualidad.\n\nLo viejo funciona. Lo bueno es que ambas coexisten, y seguirán existiendo para diferentes generaciones. «Siempre tendremos París», decía **Bogart**; y sabemos que las buenas historias nunca nos abandonan…"
+        }
+      ]
+    },
+    {
+      "wp_id": 14519,
+      "title": "Misión Imposible: La sentencia final – El héroe definitivo, el colectivo",
+      "slug": "mision-imposible-la-sentencia-final-el-heroe",
+      "originalUrl": "https://elian.neftis.tv/cine/mision-imposible-la-sentencia-final-el-heroe/",
+      "publishedAt": "2025-05-22T21:00:00.000Z",
+      "createdAt": "2025-05-22T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Angela Bassett",
+          "slug": "angela-bassett"
+        },
+        {
+          "name": "Charles Parnell",
+          "slug": "charles-parnell"
+        },
+        {
+          "name": "Christopher McQuarrie",
+          "slug": "christopher-mcquarrie"
+        },
+        {
+          "name": "cine de accion",
+          "slug": "cine-de-accion"
+        },
+        {
+          "name": "cine de acción",
+          "slug": "cine-de-accion-2"
+        },
+        {
+          "name": "Esai Morales",
+          "slug": "esai-morales"
+        },
+        {
+          "name": "Ethan Hunt",
+          "slug": "ethan-hunt"
+        },
+        {
+          "name": "Greg Tarzan Davis",
+          "slug": "greg-tarzan-davis"
+        },
+        {
+          "name": "Hannah Waddingham",
+          "slug": "hannah-waddingham"
+        },
+        {
+          "name": "Hayley Atwell",
+          "slug": "hayley-atwell"
+        },
+        {
+          "name": "Henry Czerny",
+          "slug": "henry-czerny"
+        },
+        {
+          "name": "Holt McCallany",
+          "slug": "holt-mccallany"
+        },
+        {
+          "name": "Janet McTeer",
+          "slug": "janet-mcteer"
+        },
+        {
+          "name": "Lucy Tulugarjuk",
+          "slug": "lucy-tulugarjuk"
+        },
+        {
+          "name": "Mariela Garriga",
+          "slug": "mariela-garriga"
+        },
+        {
+          "name": "Mark Gatiss",
+          "slug": "mark-gatiss"
+        },
+        {
+          "name": "Misión Imposible: La sentencia final",
+          "slug": "mision-imposible-la-sentencia-final"
+        },
+        {
+          "name": "Nick Offerman",
+          "slug": "nick-offerman"
+        },
+        {
+          "name": "Pom Klementieff",
+          "slug": "pom-klementieff"
+        },
+        {
+          "name": "Rolf Saxon",
+          "slug": "rolf-saxon"
+        },
+        {
+          "name": "Shea Whigham",
+          "slug": "shea-whigham"
+        },
+        {
+          "name": "Simon Pegg",
+          "slug": "simon-pegg"
+        },
+        {
+          "name": "Tom Cruise",
+          "slug": "tom-cruise"
+        },
+        {
+          "name": "Tramell Tillman",
+          "slug": "tramell-tillman"
+        },
+        {
+          "name": "Ving Rhames",
+          "slug": "ving-rhames"
+        }
+      ],
+      "description": "Luche y vuelva, Tom Cruise decide ¿finalizar? su derrotero como Ethan Hunt en un mastodonte de casi tres horas que tiene altas dosis de acción y una conexión con las anteriores, para cerrar un círculo de casi 30 años. Misión Imposible: La sentencia final.",
+      "cover": {
+        "filename": "mision-imposible-la-sentencia-final-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-07/mision-imposible-la-sentencia-final-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mision-imposible-la-sentencia-final-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mision-imposible-la-sentencia-final-thumbnail.jpg",
+        "alt": "",
+        "bytes": 84511
+      },
+      "inlineImages": [
+        {
+          "filename": "mision-imposible-la-sentencia-final-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mision-imposible-la-sentencia-final-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mision-imposible-la-sentencia-final-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/mision-imposible-la-sentencia-final-01-1024x576.jpg",
+          "bytes": 98621
+        },
+        {
+          "filename": "mision-imposible-la-sentencia-final-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mision-imposible-la-sentencia-final-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mision-imposible-la-sentencia-final-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/mision-imposible-la-sentencia-final-04-1024x576.jpg",
+          "bytes": 87496
+        },
+        {
+          "filename": "mision-imposible-la-sentencia-final-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mision-imposible-la-sentencia-final-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mision-imposible-la-sentencia-final-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/mision-imposible-la-sentencia-final-02-1024x576.jpg",
+          "bytes": 75852
+        },
+        {
+          "filename": "mision-imposible-la-sentencia-final-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mision-imposible-la-sentencia-final-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mision-imposible-la-sentencia-final-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/mision-imposible-la-sentencia-final-03-1024x576.jpg",
+          "bytes": 50084
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El fin de una era\n\nLuche y vuelva, **Tom Cruise** decide ¿finalizar? su derrotero como **Ethan Hunt** en un mastodonte de casi tres horas que tiene altas dosis de acción y una conexión con las anteriores, para cerrar un círculo de casi 30 años. ***Misión Imposible: La sentencia final***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El agente Ethan Hunt continúa su misión de impedir que Gabriel controle el tecnológicamente omnipotente programa de IA conocido como «la Entidad»."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Pasa el tiempo, inexorable. Salvo para él, el héroe de acción definitivo: el actor y productor **Tom Cruise**. El cientólogo definitivo labró una carrera basada en la pericia como doble de riesgo, y en ser el motor a sangre para que el cine siga siendo lo que es: un espectáculo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/mision-imposible-la-sentencia-final-01-1024x576.jpg)\n\nPero saber decir adios es crecer, y todo concluye al fin. Y al amanecer de la octava entrega de la saga *Misión Imposible*, llegamos al final. Una franquicia con estéticas diferentes de acuerdo a su director, pero que a partir de la quinta parte descansó en **Christopher McQuarrie** (el mismo de *Jack Reacher*) para llevar la batuta.\n\nAsi, Cruise se aseguró tener el control creativo completo, sin un director (con tanta personalidad como él) que lo desafíe. Y allí comenzó una cierta repetición -seguida de una anabolización en espectacularidad- que fue desgastando a la saga. Una de las más longevas del entretenimiento.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/mision-imposible-la-sentencia-final-04-1024x576.jpg)\n\nOriginalmente, esta era una segunda parte y continuación directa de la séptima iteración. Pero como los números no fueron los esperados, se borró la «parte 1» de la anterior y se renombró «La sentencia final» a este cierre.\n\nContinúa directamente de la anterior, pero intenta -como una suerte de uroboro cinemático- conectar con las anteriores. Olvidando a varias, pero realzando otras… como la tercera parte, dirigida por **J. J. Abrams**. Luego de casi una treintena de años la memoria es frágil, así que tenemos sendos *flashbacks* explicativos que destruyen un poco el ritmo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/mision-imposible-la-sentencia-final-02-1024x576.jpg)\n\nLa acción es completamente espectacular. Continua, nos lleva de un lugar a otro sin parar: desde lo más profundo de la Tierra, al cielo. El espacio es el límite… aún.\n\n**Simon Pegg** demuestra su excelencia, siempre alejado del reflector, componiendo al sidekick definitivo que tiene su recibida definitiva. **Ving Rhames** le pone corazón, y **Hayley Atwell** sangre fresca (con la química apagada). **Pom Klementieff** es otro personaje que crece mucho de su anterior aparición. Hay muchas participaciones, en un elenco espectacular que falla en un villano a la medida.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/mision-imposible-la-sentencia-final-03-1024x576.jpg)\n\nPorque… ¿cómo enfrentas a una IA que todo lo puede? **Esai Morales** termina desdibujado como el *Harbinger* de **La Entidad**, pero ahí es donde **Tom Cruise** se pone al frente. Se pone demasiado al frente, como si su ego le hiciese olvidar su edad, y la necesidad dramática de darle un conflicto a un personaje para que se desarrolle con luces y sombras.\n\n**Ethan Hunt** es prácticamente inmortal en esta entrega. Casi de manera exagerada e infantil. Debemos empatizar, pero sabemos que pase lo que pase, nada va a fallar. Y además, sus escenas para demostrar que realiza sus propios *stunts* se vuelven largas en extremo, destruyendo el ritmo. Mientras que la realidad es que sin su equipo, sería Imposible; el héroe siempre es colectivo.\n\nIgualmente, ***Misión Imposible: La sentencia final*** es una experiencia para vivir en pantalla grande, en la pantalla más grande que se pueda. Para ser parte de una manera de ver el cine, donde los buenos siempre ganan no importa quien se ponga enfrente, y lo hacen de la manera más espectacular que exista. Al estilo **Ethan Hunt**, al estilo **Tom Cruise**."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El fin de una era\n\nLuche y vuelva, **Tom Cruise** decide ¿finalizar? su derrotero como **Ethan Hunt** en un mastodonte de casi tres horas que tiene altas dosis de acción y una conexión con las anteriores, para cerrar un círculo de casi 30 años. ***Misión Imposible: La sentencia final***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El agente Ethan Hunt continúa su misión de impedir que Gabriel controle el tecnológicamente omnipotente programa de IA conocido como «la Entidad»."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Pasa el tiempo, inexorable. Salvo para él, el héroe de acción definitivo: el actor y productor **Tom Cruise**. El cientólogo definitivo labró una carrera basada en la pericia como doble de riesgo, y en ser el motor a sangre para que el cine siga siendo lo que es: un espectáculo.\n\n![]({{INLINE_IMAGE:mision-imposible-la-sentencia-final-01-1024x576.jpg}})\n\nPero saber decir adios es crecer, y todo concluye al fin. Y al amanecer de la octava entrega de la saga *Misión Imposible*, llegamos al final. Una franquicia con estéticas diferentes de acuerdo a su director, pero que a partir de la quinta parte descansó en **Christopher McQuarrie** (el mismo de *Jack Reacher*) para llevar la batuta.\n\nAsi, Cruise se aseguró tener el control creativo completo, sin un director (con tanta personalidad como él) que lo desafíe. Y allí comenzó una cierta repetición -seguida de una anabolización en espectacularidad- que fue desgastando a la saga. Una de las más longevas del entretenimiento.\n\n![]({{INLINE_IMAGE:mision-imposible-la-sentencia-final-04-1024x576.jpg}})\n\nOriginalmente, esta era una segunda parte y continuación directa de la séptima iteración. Pero como los números no fueron los esperados, se borró la «parte 1» de la anterior y se renombró «La sentencia final» a este cierre.\n\nContinúa directamente de la anterior, pero intenta -como una suerte de uroboro cinemático- conectar con las anteriores. Olvidando a varias, pero realzando otras… como la tercera parte, dirigida por **J. J. Abrams**. Luego de casi una treintena de años la memoria es frágil, así que tenemos sendos *flashbacks* explicativos que destruyen un poco el ritmo.\n\n![]({{INLINE_IMAGE:mision-imposible-la-sentencia-final-02-1024x576.jpg}})\n\nLa acción es completamente espectacular. Continua, nos lleva de un lugar a otro sin parar: desde lo más profundo de la Tierra, al cielo. El espacio es el límite… aún.\n\n**Simon Pegg** demuestra su excelencia, siempre alejado del reflector, componiendo al sidekick definitivo que tiene su recibida definitiva. **Ving Rhames** le pone corazón, y **Hayley Atwell** sangre fresca (con la química apagada). **Pom Klementieff** es otro personaje que crece mucho de su anterior aparición. Hay muchas participaciones, en un elenco espectacular que falla en un villano a la medida.\n\n![]({{INLINE_IMAGE:mision-imposible-la-sentencia-final-03-1024x576.jpg}})\n\nPorque… ¿cómo enfrentas a una IA que todo lo puede? **Esai Morales** termina desdibujado como el *Harbinger* de **La Entidad**, pero ahí es donde **Tom Cruise** se pone al frente. Se pone demasiado al frente, como si su ego le hiciese olvidar su edad, y la necesidad dramática de darle un conflicto a un personaje para que se desarrolle con luces y sombras.\n\n**Ethan Hunt** es prácticamente inmortal en esta entrega. Casi de manera exagerada e infantil. Debemos empatizar, pero sabemos que pase lo que pase, nada va a fallar. Y además, sus escenas para demostrar que realiza sus propios *stunts* se vuelven largas en extremo, destruyendo el ritmo. Mientras que la realidad es que sin su equipo, sería Imposible; el héroe siempre es colectivo.\n\nIgualmente, ***Misión Imposible: La sentencia final*** es una experiencia para vivir en pantalla grande, en la pantalla más grande que se pueda. Para ser parte de una manera de ver el cine, donde los buenos siempre ganan no importa quien se ponga enfrente, y lo hacen de la manera más espectacular que exista. Al estilo **Ethan Hunt**, al estilo **Tom Cruise**."
+        }
+      ]
+    },
+    {
+      "wp_id": 14500,
+      "title": "Destino Final: Lazos de Sangre – El final es en donde partí",
+      "slug": "destino-final-lazos-de-sangre-el-final",
+      "originalUrl": "https://elian.neftis.tv/cine/destino-final-lazos-de-sangre-el-final/",
+      "publishedAt": "2025-05-16T16:00:00.000Z",
+      "createdAt": "2025-05-16T16:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Adam Stein",
+          "slug": "adam-stein"
+        },
+        {
+          "name": "Anna Lore",
+          "slug": "anna-lore"
+        },
+        {
+          "name": "Brec Bassinger",
+          "slug": "brec-bassinger"
+        },
+        {
+          "name": "cine de terror",
+          "slug": "cine-de-terror"
+        },
+        {
+          "name": "Destino Final",
+          "slug": "destino-final"
+        },
+        {
+          "name": "Destino Final Lazos de Sangre",
+          "slug": "destino-final-lazos-de-sangre"
+        },
+        {
+          "name": "Final Destination",
+          "slug": "final-destination"
+        },
+        {
+          "name": "Final Destination Bloodlines",
+          "slug": "final-destination-bloodlines"
+        },
+        {
+          "name": "Kaitlyn Santa Juana",
+          "slug": "kaitlyn-santa-juana"
+        },
+        {
+          "name": "Owen Patrick Joyner",
+          "slug": "owen-patrick-joyner"
+        },
+        {
+          "name": "Richard Harmon",
+          "slug": "richard-harmon"
+        },
+        {
+          "name": "Teo Briones",
+          "slug": "teo-briones"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "Tony Todd",
+          "slug": "tony-todd"
+        },
+        {
+          "name": "Zach Lipovsky",
+          "slug": "zach-lipovsky"
+        }
+      ],
+      "description": "Una franquicia que se niega a desaparecer. Inevitable, como la muerte. Un espectáculo de hemoglobina y miedos primitivos. Luego de cinco partes, y un hiato de catorce años, regresa la asesina imbatible en Destino Final: Lazos de Sangre.",
+      "cover": {
+        "filename": "destino-final-lazos-de-sangre-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-07/destino-final-lazos-de-sangre-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/destino-final-lazos-de-sangre-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/destino-final-lazos-de-sangre-thumbnail.jpg",
+        "alt": "",
+        "bytes": 143152
+      },
+      "inlineImages": [
+        {
+          "filename": "destino-final-lazos-de-sangre-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/destino-final-lazos-de-sangre-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/destino-final-lazos-de-sangre-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/destino-final-lazos-de-sangre-04-1024x576.jpg",
+          "bytes": 80697
+        },
+        {
+          "filename": "destino-final-lazos-de-sangre-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/destino-final-lazos-de-sangre-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/destino-final-lazos-de-sangre-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/destino-final-lazos-de-sangre-03-1024x576.jpg",
+          "bytes": 59446
+        },
+        {
+          "filename": "destino-final-lazos-de-sangre-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/destino-final-lazos-de-sangre-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/destino-final-lazos-de-sangre-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/destino-final-lazos-de-sangre-02-1024x576.jpg",
+          "bytes": 55423
+        },
+        {
+          "filename": "destino-final-lazos-de-sangre-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/destino-final-lazos-de-sangre-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/destino-final-lazos-de-sangre-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/destino-final-lazos-de-sangre-01-1024x576.jpg",
+          "bytes": 49583
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## De la muerte y los cuernos, nadie se salva\n\nUna franquicia que se niega a desaparecer. Inevitable, como la muerte. Un espectáculo de hemoglobina y miedos primitivos. Luego de cinco partes, y un hiato de catorce años, regresa la asesina imbatible en ***Destino Final: Lazos de Sangre***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Atragantada por una violenta pesadilla recurrente, la estudiante universitaria Stefanie regresa a casa para encontrar a la única persona que podría romper el ciclo y salvar a su familia de la horrible muerte que inevitablemente les espera a todos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Desde que *Halloween* irrumpió en la pantalla grande, los asesinos (in)mortales que persiguen víctimas regaladas (casi siempre adolescentes) se convirtieron en un subgénero exitoso. El *slasher* se impuso en un nicho de sábados a la madrugada, abrazos, toques en las rodillas y pochoclos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/destino-final-lazos-de-sangre-04-1024x576.jpg)\n\nEn el subgénero del *slasher*, se volvió una constante la insistente necesidad de hacer que cada muerte sea más espectacular y épica que las anteriores. Así **Jason Voorhees**, **Michael Myers** y **Freddy Krueger** se convirtieron en sádicos creativos, haciendo que cada asesinato sea único.\n\nEl tiempo pasó, el fanatismo menguó y como pasa con todos los subgéneros, la efervecencia bajó. Luego, llegó el tiempo del metalenguaje y la exacerbación con *Scream* y todos sus derivados. Pero algo se modificó, y fue la aparición de *Terrifier*, un payaso capaz de cometer las atrocidades más espantosas en primer plano. Y nadie se sintió sensible al respecto -o al menos eso dijo la taquilla-.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/destino-final-lazos-de-sangre-03-1024x576.jpg)\n\n***Destino Final: Lazos de Sangre*** es la exacerbación del morbo sangriento. Un espectáculo de luces, colores y sonidos que se reinventa desde la noción más pura de «¿cuánto podes aguantar hasta cerrar los ojos?». Quienes nos criamos en los ochenta volvemos a conectar con esa felicidad casi pornográfica de la muerte que colisiona con la risa catártica.\n\nCon una lógica de recuela (mezcla de remake con secuela), se *aggiorna* el concepto para llevarlo más hacia el lado de lo oculto e inevitable, y sumando lo estadístico y secuencial. Si tenes dones adivinatorios, y no sufrís el síndrome de **Cassandra**, cada persona que vos salves de una muerte ya aprobada sufrirá de un destino funesto.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/destino-final-lazos-de-sangre-02-1024x576.jpg)\n\n¿Por qué algunos personajes tienen estos ataques de visiones? ¿Por qué ahora esas visiones tienen un trasvasamiento generacional? Bueno, no hay porqué… eso no tiene respuesta. La única verdad: si lograste salvar gente, tu vida va a ser perseguida por la sin nombre, la acompañante final, la de los dedos huesudos.\n\nY esa persecusión continuará con tu línea familiar: si una persona logra sobrevivir a un accidente y tiene hijos, ellos no «deberían existir», más allá incluso los nietos. Un genocidio controlado que hasta tiene cintura para decir «y si no sos familiar, pero jugas con esto… también verás el final».\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/destino-final-lazos-de-sangre-01-1024x576.jpg)\n\nUn elenco de caras jóvenes que involucran a **Kaitlyn Santa Juana, Teo Briones, Richard Harmon, Owen Patrick Joyner, Anna Lore, Brec Bassinger** y **Tony Todd**. Éste último haciendo su despedida de la franquicia desde el más allá ya que falleció hace muy poco. Su secuencia es tan nostálgica como movilizadora.\n\nLa dirección es de **Adam Stein** y **Zach Lipovsky,** que dirigieron la muy correcta *Freaks* (2018) y que acá logran mantener la tensión para que el ritmo nunca se detenga. Sin embargo, hay algo extraño en el tono que la asemeja a la reciente *The Monkey*, pero que nunca se tira del todo a la comedia.\n\n***Destino Final: Lazos de Sangre*** es un espectáculo de hemoglobina y miedos primarios. Una suerte de catálogo de las peores muertes que no querríamos tener, y de cómo el ser humano intenta insistentemente sobrepasar lo imposible. También es un homenaje a la saga, no sólo por la cantidad de detalles que conecta con las anteriores, sino por la despedida agridulce de Todd."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## De la muerte y los cuernos, nadie se salva\n\nUna franquicia que se niega a desaparecer. Inevitable, como la muerte. Un espectáculo de hemoglobina y miedos primitivos. Luego de cinco partes, y un hiato de catorce años, regresa la asesina imbatible en ***Destino Final: Lazos de Sangre***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Atragantada por una violenta pesadilla recurrente, la estudiante universitaria Stefanie regresa a casa para encontrar a la única persona que podría romper el ciclo y salvar a su familia de la horrible muerte que inevitablemente les espera a todos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Desde que *Halloween* irrumpió en la pantalla grande, los asesinos (in)mortales que persiguen víctimas regaladas (casi siempre adolescentes) se convirtieron en un subgénero exitoso. El *slasher* se impuso en un nicho de sábados a la madrugada, abrazos, toques en las rodillas y pochoclos.\n\n![]({{INLINE_IMAGE:destino-final-lazos-de-sangre-04-1024x576.jpg}})\n\nEn el subgénero del *slasher*, se volvió una constante la insistente necesidad de hacer que cada muerte sea más espectacular y épica que las anteriores. Así **Jason Voorhees**, **Michael Myers** y **Freddy Krueger** se convirtieron en sádicos creativos, haciendo que cada asesinato sea único.\n\nEl tiempo pasó, el fanatismo menguó y como pasa con todos los subgéneros, la efervecencia bajó. Luego, llegó el tiempo del metalenguaje y la exacerbación con *Scream* y todos sus derivados. Pero algo se modificó, y fue la aparición de *Terrifier*, un payaso capaz de cometer las atrocidades más espantosas en primer plano. Y nadie se sintió sensible al respecto -o al menos eso dijo la taquilla-.\n\n![]({{INLINE_IMAGE:destino-final-lazos-de-sangre-03-1024x576.jpg}})\n\n***Destino Final: Lazos de Sangre*** es la exacerbación del morbo sangriento. Un espectáculo de luces, colores y sonidos que se reinventa desde la noción más pura de «¿cuánto podes aguantar hasta cerrar los ojos?». Quienes nos criamos en los ochenta volvemos a conectar con esa felicidad casi pornográfica de la muerte que colisiona con la risa catártica.\n\nCon una lógica de recuela (mezcla de remake con secuela), se *aggiorna* el concepto para llevarlo más hacia el lado de lo oculto e inevitable, y sumando lo estadístico y secuencial. Si tenes dones adivinatorios, y no sufrís el síndrome de **Cassandra**, cada persona que vos salves de una muerte ya aprobada sufrirá de un destino funesto.\n\n![]({{INLINE_IMAGE:destino-final-lazos-de-sangre-02-1024x576.jpg}})\n\n¿Por qué algunos personajes tienen estos ataques de visiones? ¿Por qué ahora esas visiones tienen un trasvasamiento generacional? Bueno, no hay porqué… eso no tiene respuesta. La única verdad: si lograste salvar gente, tu vida va a ser perseguida por la sin nombre, la acompañante final, la de los dedos huesudos.\n\nY esa persecusión continuará con tu línea familiar: si una persona logra sobrevivir a un accidente y tiene hijos, ellos no «deberían existir», más allá incluso los nietos. Un genocidio controlado que hasta tiene cintura para decir «y si no sos familiar, pero jugas con esto… también verás el final».\n\n![]({{INLINE_IMAGE:destino-final-lazos-de-sangre-01-1024x576.jpg}})\n\nUn elenco de caras jóvenes que involucran a **Kaitlyn Santa Juana, Teo Briones, Richard Harmon, Owen Patrick Joyner, Anna Lore, Brec Bassinger** y **Tony Todd**. Éste último haciendo su despedida de la franquicia desde el más allá ya que falleció hace muy poco. Su secuencia es tan nostálgica como movilizadora.\n\nLa dirección es de **Adam Stein** y **Zach Lipovsky,** que dirigieron la muy correcta *Freaks* (2018) y que acá logran mantener la tensión para que el ritmo nunca se detenga. Sin embargo, hay algo extraño en el tono que la asemeja a la reciente *The Monkey*, pero que nunca se tira del todo a la comedia.\n\n***Destino Final: Lazos de Sangre*** es un espectáculo de hemoglobina y miedos primarios. Una suerte de catálogo de las peores muertes que no querríamos tener, y de cómo el ser humano intenta insistentemente sobrepasar lo imposible. También es un homenaje a la saga, no sólo por la cantidad de detalles que conecta con las anteriores, sino por la despedida agridulce de Todd."
+        }
+      ]
+    },
+    {
+      "wp_id": 14488,
+      "title": "Encerrado: hay que salir del agujero interior",
+      "slug": "encerrado-hay-que-salir-del-agujer-interior",
+      "originalUrl": "https://elian.neftis.tv/cine/encerrado-hay-que-salir-del-agujer-interior/",
+      "publishedAt": "2025-05-09T22:03:26.000Z",
+      "createdAt": "2025-05-09T22:03:26.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "4x4",
+          "slug": "4x4"
+        },
+        {
+          "name": "Anthony Hopkins",
+          "slug": "anthony-hopkins"
+        },
+        {
+          "name": "Bill Skarsgård",
+          "slug": "bill-skarsgard"
+        },
+        {
+          "name": "David Yarovesky",
+          "slug": "david-yarovesky"
+        },
+        {
+          "name": "Encerrado",
+          "slug": "encerrado"
+        },
+        {
+          "name": "Locked",
+          "slug": "locked"
+        }
+      ],
+      "description": "Hace algunos años la película facho-conservadora 4×4 (del mismo riñón que El Ciudadano Ilustre) llevó la discusión sobre el rol de la legítima defensa a las redes sociales argentinas. ¿Quién hubiese imaginado años después que aparecería una remake en EE.UU. con Anthony Hopkins y Bill Skarsgård? Esto es Encerrado.",
+      "cover": {
+        "filename": "encerrado-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-07/encerrado-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/encerrado-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/encerrado-thumbnail.jpg",
+        "alt": "",
+        "bytes": 100410
+      },
+      "inlineImages": [
+        {
+          "filename": "encerrado-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/encerrado-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/encerrado-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/encerrado-02-1024x576.jpg",
+          "bytes": 76010
+        },
+        {
+          "filename": "encerrado-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/encerrado-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/encerrado-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/encerrado-03-1024x576.jpg",
+          "bytes": 99967
+        },
+        {
+          "filename": "encerrado-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/encerrado-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/encerrado-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/encerrado-04-1024x576.jpg",
+          "bytes": 43487
+        },
+        {
+          "filename": "encerrado-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/encerrado-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/encerrado-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/encerrado-01-1024x576.jpg",
+          "bytes": 80427
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## No es Peter Lanzani, es Pennywise\n\nHace algunos años la película facho-conservadora *4×4* (del mismo riñón que *El Ciudadano Ilustre*) llevó la discusión sobre el rol de la legítima defensa a las redes sociales argentinas. ¿Quién hubiese imaginado años después que aparecería una remake en EE.UU. con **Anthony Hopkins** y **Bill Skarsgård**? Esto es ***Encerrado***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Del productor Sam Raimi, este thriller de terror sigue a un ladrón (Bill Skarsgård) que irrumpe en el auto equivocado y se convierte en presa de su vengativo dueño (Anthony Hopkins). Eddie enfrenta un juego mortal de supervivencia, donde escapar es una ilusión y la justicia pisa el acelerador."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "La cuestión de la inseguridad y el sesgo social que eso implica es una conversación global. Y ***Encerrado*** es una muestra de ello. ¿Se puede hacer una remake de una película claramente gorila, con un espíritu del *wanna-be-porteño* que cree que es más de lo que es y por eso está encima de la ley? Bueno, si.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/encerrado-02-1024x576.jpg)\n\nEstados Unidos no es la panacea capitalista que nos quieren hacer creer, la desigualdad social y económica, sumado al flagelo de la droga -como es el caso del fentanilo- hace que zonas como Los Angeles parezca más una distopía del fin del mundo que una playa a visitar.\n\nA partir de eso, la posibilidad de hacer verosímil una remake de 4×4 se vuelve una realidad. Estamos viendo la misma matriz, pero adaptada a una sociedad extrañamente (y pesadillescamente) similar. No hay necesidad de andar diciendo «boludo» a cada rato o hablar sobre Boca Jrs, los tropos están ahí y la narrativa los ordena.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/encerrado-03-1024x576.jpg)\n\n***Encerrado*** sigue funcionando como una crítica a un sistema visiblemente quebrado, en donde la sociedad toda decide fingir demencia y seguir resistiendo el día a día. El personaje de **Eddie Barrish** (**Bill Skarsgård**) tranquilamente podría convertirse en una victima más del conurbano, intentando darle de comer a su hija y sufriendo en el tren o en viajes kilométricos en colectivo.\n\nMientras que su némesis **William** (**Anthony Hopkins**) sí responde a un arquetipo más exagerado y pasado de revoluciones para ayudar al desarrollo del conflicto. Una mezcla de **Mengele** con torturador de mente fría y pasado «presuntamente» descorazonador. Mientras que el primero lleva adelante toda la historia con fineza y entereza, el segundo aporta la mística con su voz.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/encerrado-04-1024x576.jpg)\n\nPero quien logra que todo funcione es **David Yarovesky,** el director. Una persona que viene de dos películas de tinte fantástico efectivas: *Brightburn* y *Nightbooks*. Se lo nota inteligente en las decisiones, y capaz de explotar al máximo con las cartas que le tocan.\n\nA pesar de que todo se desarrolla dentro de un rodado, el fuera de campo de la ciudad está siempre presente y permite respirar ante tanto encierro. Su L.A. nocturna se parece mucho a la *Collateral* de **Michael Mann**. La capacidad para *switchear* entre el adentro y el afuera con buen tino y ritmo la convierten en un gran producto audiovisual.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/encerrado-01-1024x576.jpg)\n\n***Encerrado*** es un gran ejercicio de guión y de formas. Es la muestra que una adaptación es posible atendiendo a los nudos narrativos que hacen al ADN propio de lo que se quiere contar. Con un buen montaje y diálogos cortantes, se apoya en la labor interpretativa del Skarsgård que más pista pide ultimamente, y en la épica de Hopkins.\n\nNo es una coronación de gloria como tal, sino una muestra que además de nuestros problemas como sociedad, la inseguridad y el miedo, las vaquitas también son ajenas."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## No es Peter Lanzani, es Pennywise\n\nHace algunos años la película facho-conservadora *4×4* (del mismo riñón que *El Ciudadano Ilustre*) llevó la discusión sobre el rol de la legítima defensa a las redes sociales argentinas. ¿Quién hubiese imaginado años después que aparecería una remake en EE.UU. con **Anthony Hopkins** y **Bill Skarsgård**? Esto es ***Encerrado***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Del productor Sam Raimi, este thriller de terror sigue a un ladrón (Bill Skarsgård) que irrumpe en el auto equivocado y se convierte en presa de su vengativo dueño (Anthony Hopkins). Eddie enfrenta un juego mortal de supervivencia, donde escapar es una ilusión y la justicia pisa el acelerador."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "La cuestión de la inseguridad y el sesgo social que eso implica es una conversación global. Y ***Encerrado*** es una muestra de ello. ¿Se puede hacer una remake de una película claramente gorila, con un espíritu del *wanna-be-porteño* que cree que es más de lo que es y por eso está encima de la ley? Bueno, si.\n\n![]({{INLINE_IMAGE:encerrado-02-1024x576.jpg}})\n\nEstados Unidos no es la panacea capitalista que nos quieren hacer creer, la desigualdad social y económica, sumado al flagelo de la droga -como es el caso del fentanilo- hace que zonas como Los Angeles parezca más una distopía del fin del mundo que una playa a visitar.\n\nA partir de eso, la posibilidad de hacer verosímil una remake de 4×4 se vuelve una realidad. Estamos viendo la misma matriz, pero adaptada a una sociedad extrañamente (y pesadillescamente) similar. No hay necesidad de andar diciendo «boludo» a cada rato o hablar sobre Boca Jrs, los tropos están ahí y la narrativa los ordena.\n\n![]({{INLINE_IMAGE:encerrado-03-1024x576.jpg}})\n\n***Encerrado*** sigue funcionando como una crítica a un sistema visiblemente quebrado, en donde la sociedad toda decide fingir demencia y seguir resistiendo el día a día. El personaje de **Eddie Barrish** (**Bill Skarsgård**) tranquilamente podría convertirse en una victima más del conurbano, intentando darle de comer a su hija y sufriendo en el tren o en viajes kilométricos en colectivo.\n\nMientras que su némesis **William** (**Anthony Hopkins**) sí responde a un arquetipo más exagerado y pasado de revoluciones para ayudar al desarrollo del conflicto. Una mezcla de **Mengele** con torturador de mente fría y pasado «presuntamente» descorazonador. Mientras que el primero lleva adelante toda la historia con fineza y entereza, el segundo aporta la mística con su voz.\n\n![]({{INLINE_IMAGE:encerrado-04-1024x576.jpg}})\n\nPero quien logra que todo funcione es **David Yarovesky,** el director. Una persona que viene de dos películas de tinte fantástico efectivas: *Brightburn* y *Nightbooks*. Se lo nota inteligente en las decisiones, y capaz de explotar al máximo con las cartas que le tocan.\n\nA pesar de que todo se desarrolla dentro de un rodado, el fuera de campo de la ciudad está siempre presente y permite respirar ante tanto encierro. Su L.A. nocturna se parece mucho a la *Collateral* de **Michael Mann**. La capacidad para *switchear* entre el adentro y el afuera con buen tino y ritmo la convierten en un gran producto audiovisual.\n\n![]({{INLINE_IMAGE:encerrado-01-1024x576.jpg}})\n\n***Encerrado*** es un gran ejercicio de guión y de formas. Es la muestra que una adaptación es posible atendiendo a los nudos narrativos que hacen al ADN propio de lo que se quiere contar. Con un buen montaje y diálogos cortantes, se apoya en la labor interpretativa del Skarsgård que más pista pide ultimamente, y en la épica de Hopkins.\n\nNo es una coronación de gloria como tal, sino una muestra que además de nuestros problemas como sociedad, la inseguridad y el miedo, las vaquitas también son ajenas."
+        }
+      ]
+    },
+    {
+      "wp_id": 14484,
+      "title": "Infierno en el pantano: Pánico y locura selvática",
+      "slug": "infierno-en-el-pantano-panico-y-locura-selva",
+      "originalUrl": "https://elian.neftis.tv/cine/infierno-en-el-pantano-panico-y-locura-selva/",
+      "publishedAt": "2025-05-05T21:19:17.000Z",
+      "createdAt": "2025-05-05T21:19:17.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Cocodrilos",
+          "slug": "cocodrilos"
+        },
+        {
+          "name": "Cocodrilos asesinos",
+          "slug": "cocodrilos-asesinos"
+        },
+        {
+          "name": "Infierno en el pantano",
+          "slug": "infierno-en-el-pantano"
+        },
+        {
+          "name": "The Bayou",
+          "slug": "the-bayou"
+        }
+      ],
+      "description": "Una redada a narcotraficantes convierte a un grupo de cocodrilos en una banda de asesinos sanguinarios con sed de hemoglobina y placer por la carne humana. Un grupo de sobrevivientes de un accidente aéreo van a tener que llegar a destino en Infierno en el pantano, una mezcla de película de animales asesinos y survival horror.",
+      "cover": {
+        "filename": "infierno-en-el-pantano-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-07/infierno-en-el-pantano-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/infierno-en-el-pantano-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/infierno-en-el-pantano-thumbnail.jpg",
+        "alt": "",
+        "bytes": 91434
+      },
+      "inlineImages": [
+        {
+          "filename": "infierno-en-el-pantano-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/infierno-en-el-pantano-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/infierno-en-el-pantano-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/infierno-en-el-pantano-01-1024x576.jpg",
+          "bytes": 122565
+        },
+        {
+          "filename": "infierno-en-el-pantano-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/infierno-en-el-pantano-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/infierno-en-el-pantano-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/infierno-en-el-pantano-03-1024x576.jpg",
+          "bytes": 71360
+        },
+        {
+          "filename": "infierno-en-el-pantano-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/infierno-en-el-pantano-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/infierno-en-el-pantano-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/infierno-en-el-pantano-04-1024x576.jpg",
+          "bytes": 97292
+        },
+        {
+          "filename": "infierno-en-el-pantano-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/infierno-en-el-pantano-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/infierno-en-el-pantano-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/infierno-en-el-pantano-02-1024x576.jpg",
+          "bytes": 35007
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Locos locos cocodrilos\n\nUna redada a narcotraficantes convierte a un grupo de cocodrilos en una banda de asesinos sanguinarios con sed de hemoglobina y placer por la carne humana. Un grupo de sobrevivientes de un accidente aéreo van a tener que llegar a destino en ***Infierno en el pantano***, una mezcla de película de animales asesinos y survival horror.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un grupo de jóvenes se va de vacaciones. Toman un avión pero éste cae en un pantano. Será el comienzo de una aventura de supervivencia donde el viaje de celebración se convierte en una pesadilla tras un accidente aéreo que los deja varados en un paraje inhóspito. Sin embargo, el verdadero terror no es el accidente, sino lo que acecha bajo el agua."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Es un milagro que una película como ésta se estrene en cines comerciales de nuestro país. ***Infierno en el pantano (The Bayou)*** es una *monster movie* de bajo presupuesto, de esas pepitas de oro que se encuentran en el cable un sábado a la madrugada.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/infierno-en-el-pantano-01-1024x576.jpg)\n\nQue en un momento dónde la oferta cinematográfica se encuentra atestada de franquicias y remakes, con poco espacio para el cine «arte» o de autor, que aparezca un entretenimiento de bajo presupuesto para un nicho particular de quienes se ríen en una sala de un efecto berreta, es un milagro.\n\n***Infierno en el pantano*** arranca dictando las bases del relato: nada va a tener mucho trabajo, nada va a tener doble lectura, los personajes serán clichés andantes, al igual que todo lo que suceda. Pero lo hace explícito y es coherente consigo misma, allí radica su poder.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/infierno-en-el-pantano-03-1024x576.jpg)\n\nNada nos puede importar menos que estos personajes. Sólo sabemos que hay una protagonista conflictuada, su amiga de toda la vida y una infumable que nadie sabe porqué está ahí. Luego, se suma un grupo de futuros asesinados que sólo sirven a la trama para ser carne de cañón de los cocodrilos drogadictos.\n\nSí, la película mezcla el concepto de *Anaconda*, *The Crawl* o *Black Water: Abbys* con *Cocaine Bear*. Ya que un alijo de anfetamina gigante cae en el río y hace que los reptiles de vuelvan sediciosos y perversos. La explicación no reviste más análisis que eso, y nuevamente… se agradece.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/infierno-en-el-pantano-04-1024x576.jpg)\n\n¿Qué sigue? Un grupo de gente caminando en una zona con mucho verde (que pocas veces abre mucho el plano para mostrar dónde están), que emulando la estructura de un videojuego van llegando a «puntos de resguardo» mientras son atacados por cocodrilos.\n\nMientras que en *Jurassic Park 3* uno de los personajes robaba los huevos de Velocirraptor para venderlos, acá uno lo hace porque sí. Y eso justifica la cacería. Claro que eso no tiene ningún desarrollo luego, incluso tiene un gran momento *gore* con un chiste al respecto. La anarquía audiovisual a derecho del entretenimiento rancio.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/infierno-en-el-pantano-02-1024x576.jpg)\n\n***Infierno en el pantano*** es la típica película que podría aparecer en *SyFy Channel* después de alguna con un escualo de cinco cabezas. Es la dinámica del lugar común como refugio del entretenimiento pasatista *no-brainer.* Es la conexión con el miedo primitivo a esos animales que casi nunca vamos a cruzar.\n\nQue llegue a los cines es un milagro y una alegría, porque el cine es tanto arte como espectáculo, y que mejor que maravillarnos con el horror, los gritos, los miembros desprendidos, la hemoglobina y cocodrilos de dudoso CGI inundando la pantalla."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Locos locos cocodrilos\n\nUna redada a narcotraficantes convierte a un grupo de cocodrilos en una banda de asesinos sanguinarios con sed de hemoglobina y placer por la carne humana. Un grupo de sobrevivientes de un accidente aéreo van a tener que llegar a destino en ***Infierno en el pantano***, una mezcla de película de animales asesinos y survival horror.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un grupo de jóvenes se va de vacaciones. Toman un avión pero éste cae en un pantano. Será el comienzo de una aventura de supervivencia donde el viaje de celebración se convierte en una pesadilla tras un accidente aéreo que los deja varados en un paraje inhóspito. Sin embargo, el verdadero terror no es el accidente, sino lo que acecha bajo el agua."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Es un milagro que una película como ésta se estrene en cines comerciales de nuestro país. ***Infierno en el pantano (The Bayou)*** es una *monster movie* de bajo presupuesto, de esas pepitas de oro que se encuentran en el cable un sábado a la madrugada.\n\n![]({{INLINE_IMAGE:infierno-en-el-pantano-01-1024x576.jpg}})\n\nQue en un momento dónde la oferta cinematográfica se encuentra atestada de franquicias y remakes, con poco espacio para el cine «arte» o de autor, que aparezca un entretenimiento de bajo presupuesto para un nicho particular de quienes se ríen en una sala de un efecto berreta, es un milagro.\n\n***Infierno en el pantano*** arranca dictando las bases del relato: nada va a tener mucho trabajo, nada va a tener doble lectura, los personajes serán clichés andantes, al igual que todo lo que suceda. Pero lo hace explícito y es coherente consigo misma, allí radica su poder.\n\n![]({{INLINE_IMAGE:infierno-en-el-pantano-03-1024x576.jpg}})\n\nNada nos puede importar menos que estos personajes. Sólo sabemos que hay una protagonista conflictuada, su amiga de toda la vida y una infumable que nadie sabe porqué está ahí. Luego, se suma un grupo de futuros asesinados que sólo sirven a la trama para ser carne de cañón de los cocodrilos drogadictos.\n\nSí, la película mezcla el concepto de *Anaconda*, *The Crawl* o *Black Water: Abbys* con *Cocaine Bear*. Ya que un alijo de anfetamina gigante cae en el río y hace que los reptiles de vuelvan sediciosos y perversos. La explicación no reviste más análisis que eso, y nuevamente… se agradece.\n\n![]({{INLINE_IMAGE:infierno-en-el-pantano-04-1024x576.jpg}})\n\n¿Qué sigue? Un grupo de gente caminando en una zona con mucho verde (que pocas veces abre mucho el plano para mostrar dónde están), que emulando la estructura de un videojuego van llegando a «puntos de resguardo» mientras son atacados por cocodrilos.\n\nMientras que en *Jurassic Park 3* uno de los personajes robaba los huevos de Velocirraptor para venderlos, acá uno lo hace porque sí. Y eso justifica la cacería. Claro que eso no tiene ningún desarrollo luego, incluso tiene un gran momento *gore* con un chiste al respecto. La anarquía audiovisual a derecho del entretenimiento rancio.\n\n![]({{INLINE_IMAGE:infierno-en-el-pantano-02-1024x576.jpg}})\n\n***Infierno en el pantano*** es la típica película que podría aparecer en *SyFy Channel* después de alguna con un escualo de cinco cabezas. Es la dinámica del lugar común como refugio del entretenimiento pasatista *no-brainer.* Es la conexión con el miedo primitivo a esos animales que casi nunca vamos a cruzar.\n\nQue llegue a los cines es un milagro y una alegría, porque el cine es tanto arte como espectáculo, y que mejor que maravillarnos con el horror, los gritos, los miembros desprendidos, la hemoglobina y cocodrilos de dudoso CGI inundando la pantalla."
+        }
+      ]
+    },
+    {
+      "wp_id": 14470,
+      "title": "Thunderbolts*: …y el viento los amontona.",
+      "slug": "thunderbolts-y-el-viento-los-amontona",
+      "originalUrl": "https://elian.neftis.tv/cine/thunderbolts-y-el-viento-los-amontona/",
+      "publishedAt": "2025-05-02T16:00:00.000Z",
+      "createdAt": "2025-05-02T16:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "avengers",
+          "slug": "avengers"
+        },
+        {
+          "name": "Chris Bauer",
+          "slug": "chris-bauer"
+        },
+        {
+          "name": "David Harbour",
+          "slug": "david-harbour"
+        },
+        {
+          "name": "Florence Pugh",
+          "slug": "florence-pugh"
+        },
+        {
+          "name": "Geraldine Viswanathan",
+          "slug": "geraldine-viswanathan"
+        },
+        {
+          "name": "Hannah John-Kamen",
+          "slug": "hannah-john-kamen"
+        },
+        {
+          "name": "Julia Louis-Dreyfus",
+          "slug": "julia-louis-dreyfus"
+        },
+        {
+          "name": "Lewis Pullman",
+          "slug": "lewis-pullman"
+        },
+        {
+          "name": "marvel",
+          "slug": "marvel"
+        },
+        {
+          "name": "MCU",
+          "slug": "mcu"
+        },
+        {
+          "name": "Olga Kurylenko",
+          "slug": "olga-kurylenko"
+        },
+        {
+          "name": "Sebastian Stan",
+          "slug": "sebastian-stan"
+        },
+        {
+          "name": "Thunderbolts",
+          "slug": "thunderbolts"
+        },
+        {
+          "name": "Wendell Pierce",
+          "slug": "wendell-pierce"
+        },
+        {
+          "name": "Wyatt Russell",
+          "slug": "wyatt-russell"
+        }
+      ],
+      "description": "El Universo Cinematográfico de Marvel está en reconstrucción. Mientras todos esperan Avengers: Doomsday, y los Cuatro Fantásticos están a punto de estrenar, un nuevo equipo de personajes se pone al frente de los flashes de luz. Ellos son los Thunderbolts* (o capaz no).",
+      "cover": {
+        "filename": "thunderbolts-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-07/thunderbolts-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thunderbolts-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thunderbolts-thumbnail.jpg",
+        "alt": "",
+        "bytes": 127917
+      },
+      "inlineImages": [
+        {
+          "filename": "thunderbolts-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thunderbolts-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thunderbolts-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/thunderbolts-02-1024x576.jpg",
+          "bytes": 54849
+        },
+        {
+          "filename": "thunderbolts-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thunderbolts-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thunderbolts-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/thunderbolts-03-1024x576.jpg",
+          "bytes": 49296
+        },
+        {
+          "filename": "thunderbolts-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thunderbolts-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thunderbolts-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/thunderbolts-04-1024x576.jpg",
+          "bytes": 58074
+        },
+        {
+          "filename": "thunderbolts-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thunderbolts-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thunderbolts-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-07/thunderbolts-01-1024x576.jpg",
+          "bytes": 68491
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Llega un nuevo equipo al MCU\n\nEl *Universo Cinematográfico de Marvel* está en reconstrucción. Mientras todos esperan *Avengers: Doomsday*, y los *Cuatro Fantásticos* están a punto de estrenar, un nuevo equipo de personajes se pone al frente de los flashes de luz. Ellos son los ***Thunderbolts\\**** (o capaz no).\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En Thunderbolts\\*, Marvel Studios presenta al equipo poco convencional de antihéroes integrado por Yelena Belova, Bucky Barnes, Guardián Rojo, Fantasma, Taskmaster y John Walker. Tras verse atrapados en una trampa mortal tendida por Valentina Allegra de Fontaine, estos desilusionados inadaptados deben embarcarse en una peligrosa misión que los obligará a enfrentarse a los rincones más oscuros de sus pasados. ¿Este grupo disfuncional se dividirá, o encontrará la redención y se unirá como algo mucho más grande antes de que sea demasiado tarde?"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine de superhéroes está en baja. Punto. Quizás el estreno de *Fantastic Four* o *Superman* le den un quinto/sexto aire, pero como todo género está desgastado por el paso del tiempo y la repetición. Ahora, en ese agotamiento podes hacer buenas o malas películas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/thunderbolts-02-1024x576.jpg)\n\n***Thunderbolts\\**** (su título original es otro, y lo sabemos al finalizar) es el intento por retomar un concepto que siempre funciona: los equipos de inadaptados, de personajes habitando en los grises, de los antihéroes. Frente a la solemnidad de los grandes e indestructibles héroes, hoy la gente está buscando otra cosa.\n\n*Deadpool, The Boys, Invencible*… cómo sucedió en los 90s, el clima de época limó los límites del subgénero cómic para preguntarse: ¿qué pasaría si alguien no tan correcto, pero con habilidades superiores, decide hacer algo con eso?. Y podremos quejarnos de la sobre-explotación de *Disney+* y sus series en la cuarta y quinta fase del *MCU*, pero dejaron mucho material para reutilizar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/thunderbolts-03-1024x576.jpg)\n\nThunderbolts\\* (no voy a caer en la trampa del spoiler, y poner el título original) basa su potencia en dos aspectos: un guión que capitaliza a buenos personajes y los pinta de cuerpo entero a través de diálogos inteligentes e interacciones divertidas, y un reparto de actrices y actores infalibles.\n\n**Florence Pugh, Sebastian Stan, Wyatt Russell, David Harbour** y **Julia Louis-Dreyfus** ya de por sí podrían protagonizar el próximo film ganador del Oscar a mejor película. Sin embargo, se ponen a disposición de esta historia y parecen divertirse con ello. Y una escritura robusta los acompaña.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/thunderbolts-04-1024x576.jpg)\n\nEl diferencial frente a las anteriores películas de estas últimas fases también se divide en dos: por un lado el uso del tópico de salud mental, no sólo por la aparición de Bob y su sinuoso camino de idas y vueltas, sino también en lo que les pasa a cada uno de los protagonistas; por otro lado una puesta en escena con planos menos espectaculares pero efectivos.\n\nNo caigan en la chicana que es la película más *A24* de Marvel, pero la búsqueda -por lo menos- está. La música se vuelve menos intrusiva, y se aleja de esa necesidad -desde *Guardianes de la Galaxia*– de vender más en Spotify que en las salas. La duración si es un poco excesiva, justificándose en el desarrollo de todo el equipo… allí puede haber un fallo en la efectividad del contar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/thunderbolts-01-1024x576.jpg)\n\nCada uno de los personajes tiene su momento (salvo **Ghost**, que se pierde un poco), pero la acción principal se centra en **Black Widow, Winter Soldier** y **Bob**. **Valentina** brilla en cada aparición, al igual que el **Red Guardian**. **US Agent** termina convirtiéndose en un personaje interesante al llegar al final, algo que la serie de *Falcon & Winter Soldier* no pudo capitalizar.\n\n***Thunderbolts\\**** mezcla la acción superheroíca con secuencias que parecen salidas de *Eternal Sunshine of the Spotless Mind*, se toma el tiempo en construir personajes y sus relaciones, y confecciona una unidad que no se venía sintiendo lógica en Marvel hace tiempo. Hay dos escenas post-créditos, nuevamente son interesantes. Albricias."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Llega un nuevo equipo al MCU\n\nEl *Universo Cinematográfico de Marvel* está en reconstrucción. Mientras todos esperan *Avengers: Doomsday*, y los *Cuatro Fantásticos* están a punto de estrenar, un nuevo equipo de personajes se pone al frente de los flashes de luz. Ellos son los ***Thunderbolts\\**** (o capaz no).\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En Thunderbolts\\*, Marvel Studios presenta al equipo poco convencional de antihéroes integrado por Yelena Belova, Bucky Barnes, Guardián Rojo, Fantasma, Taskmaster y John Walker. Tras verse atrapados en una trampa mortal tendida por Valentina Allegra de Fontaine, estos desilusionados inadaptados deben embarcarse en una peligrosa misión que los obligará a enfrentarse a los rincones más oscuros de sus pasados. ¿Este grupo disfuncional se dividirá, o encontrará la redención y se unirá como algo mucho más grande antes de que sea demasiado tarde?"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine de superhéroes está en baja. Punto. Quizás el estreno de *Fantastic Four* o *Superman* le den un quinto/sexto aire, pero como todo género está desgastado por el paso del tiempo y la repetición. Ahora, en ese agotamiento podes hacer buenas o malas películas.\n\n![]({{INLINE_IMAGE:thunderbolts-02-1024x576.jpg}})\n\n***Thunderbolts\\**** (su título original es otro, y lo sabemos al finalizar) es el intento por retomar un concepto que siempre funciona: los equipos de inadaptados, de personajes habitando en los grises, de los antihéroes. Frente a la solemnidad de los grandes e indestructibles héroes, hoy la gente está buscando otra cosa.\n\n*Deadpool, The Boys, Invencible*… cómo sucedió en los 90s, el clima de época limó los límites del subgénero cómic para preguntarse: ¿qué pasaría si alguien no tan correcto, pero con habilidades superiores, decide hacer algo con eso?. Y podremos quejarnos de la sobre-explotación de *Disney+* y sus series en la cuarta y quinta fase del *MCU*, pero dejaron mucho material para reutilizar.\n\n![]({{INLINE_IMAGE:thunderbolts-03-1024x576.jpg}})\n\nThunderbolts\\* (no voy a caer en la trampa del spoiler, y poner el título original) basa su potencia en dos aspectos: un guión que capitaliza a buenos personajes y los pinta de cuerpo entero a través de diálogos inteligentes e interacciones divertidas, y un reparto de actrices y actores infalibles.\n\n**Florence Pugh, Sebastian Stan, Wyatt Russell, David Harbour** y **Julia Louis-Dreyfus** ya de por sí podrían protagonizar el próximo film ganador del Oscar a mejor película. Sin embargo, se ponen a disposición de esta historia y parecen divertirse con ello. Y una escritura robusta los acompaña.\n\n![]({{INLINE_IMAGE:thunderbolts-04-1024x576.jpg}})\n\nEl diferencial frente a las anteriores películas de estas últimas fases también se divide en dos: por un lado el uso del tópico de salud mental, no sólo por la aparición de Bob y su sinuoso camino de idas y vueltas, sino también en lo que les pasa a cada uno de los protagonistas; por otro lado una puesta en escena con planos menos espectaculares pero efectivos.\n\nNo caigan en la chicana que es la película más *A24* de Marvel, pero la búsqueda -por lo menos- está. La música se vuelve menos intrusiva, y se aleja de esa necesidad -desde *Guardianes de la Galaxia*– de vender más en Spotify que en las salas. La duración si es un poco excesiva, justificándose en el desarrollo de todo el equipo… allí puede haber un fallo en la efectividad del contar.\n\n![]({{INLINE_IMAGE:thunderbolts-01-1024x576.jpg}})\n\nCada uno de los personajes tiene su momento (salvo **Ghost**, que se pierde un poco), pero la acción principal se centra en **Black Widow, Winter Soldier** y **Bob**. **Valentina** brilla en cada aparición, al igual que el **Red Guardian**. **US Agent** termina convirtiéndose en un personaje interesante al llegar al final, algo que la serie de *Falcon & Winter Soldier* no pudo capitalizar.\n\n***Thunderbolts\\**** mezcla la acción superheroíca con secuencias que parecen salidas de *Eternal Sunshine of the Spotless Mind*, se toma el tiempo en construir personajes y sus relaciones, y confecciona una unidad que no se venía sintiendo lógica en Marvel hace tiempo. Hay dos escenas post-créditos, nuevamente son interesantes. Albricias."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1351 @@
+{
+  "batch": "Batch 5",
+  "batchNumber": 5,
+  "generatedAt": "2026-12-05T12:47:10.736Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-05",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 14866,
+      "title": "Tron: Ares – La virtualidad ya no es lo que era",
+      "slug": "tron-ares-la-virtualidad-ciencia-ficcion",
+      "originalUrl": "https://elian.neftis.tv/cine/tron-ares-la-virtualidad-ciencia-ficcion/",
+      "publishedAt": "2025-10-09T18:44:58.000Z",
+      "createdAt": "2025-10-09T18:44:58.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "ciencia ficcion",
+          "slug": "ciencia-ficcion"
+        },
+        {
+          "name": "Evan Peters",
+          "slug": "evan-peters"
+        },
+        {
+          "name": "Gillian Anderson",
+          "slug": "gillian-anderson"
+        },
+        {
+          "name": "Greta Lee",
+          "slug": "greta-lee"
+        },
+        {
+          "name": "jared leto",
+          "slug": "jared-leto"
+        },
+        {
+          "name": "Jeff Bridges",
+          "slug": "jeff-bridges"
+        },
+        {
+          "name": "Nine Inch Nails",
+          "slug": "nine-inch-nails"
+        },
+        {
+          "name": "reseña",
+          "slug": "resena"
+        },
+        {
+          "name": "Tron",
+          "slug": "tron"
+        },
+        {
+          "name": "Tron: Ares",
+          "slug": "tron-ares"
+        }
+      ],
+      "description": "Es una de las sagas que más nostalgia genera, cuando los efectos visuales no eran efectivos ni se veían bien. Hoy llega a una tercera parte, luego de una secuela que fue un fracaso comercial. ¿Por qué es que existe Tron: Ares entonces?",
+      "cover": {
+        "filename": "tron-ares-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-05/tron-ares-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/tron-ares-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/tron-ares-thumbnail.jpg",
+        "alt": "",
+        "bytes": 133721
+      },
+      "inlineImages": [
+        {
+          "filename": "tron-ares-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/tron-ares-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/tron-ares-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/tron-ares-01-1024x576.jpg",
+          "bytes": 66008
+        },
+        {
+          "filename": "tron-ares-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/tron-ares-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/tron-ares-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/tron-ares-03-1024x576.jpg",
+          "bytes": 47931
+        },
+        {
+          "filename": "tron-ares-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/tron-ares-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/tron-ares-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/tron-ares-04-1024x576.jpg",
+          "bytes": 85105
+        },
+        {
+          "filename": "tron-ares-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/tron-ares-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/tron-ares-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/tron-ares-02-1024x576.jpg",
+          "bytes": 42742
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La tercera es la vencida\n\nEs una de las sagas que más nostalgia genera, cuando los efectos visuales no eran efectivos ni se veían bien. Hoy llega a una tercera parte, luego de una secuela que fue un fracaso comercial. ¿Por qué es que existe ***Tron: Ares*** entonces?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En TRON: ARES, un sofisticado Programa digital, Ares (Jared Leto), es enviado al mundo real a llevar a cabo una peligrosa misión, marcando el primer encuentro cara a cara de la humanidad con la inteligencia artificial. Encuentra una aliada inesperada en la brillante tecnóloga, programadora y actual CEO de ENCOM, Eve Kim (Greta Lee), que está intentando descubrir un código de importancia crucial escrito por Kevin Flynn (Jeff Bridges)."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "¿Cómo fue que una película ochentosa que emulaba la moda de los videojuegos de escasa calidad gráfica en ese momento se convirtió en un ícono nostálgico que aún sigue vivo? Algunas preguntas son difíciles de responder, pero acá estamos 43 años después en el estreno de ***Tron: Ares***.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/tron-ares-01-1024x576.jpg)\n\nLa saga, nacida como espejo de un cambio coyuntural en los consumos culturales (por ejemplo *War Games*, se estrenó un año después), fue pionera en el uso de VFXs, forjando un universo de bits con escasa calidad pero -evidentemente- potente potencialidad.\n\nEn 2010 se estrenó *Tron: Legacy*, el regreso a la franquicia -ya bajo el paragüas de Disney- reconvertida a la conversación epocal: los videojuegos como herramienta de construcción de tecnología para otros fines más espurios. La idea, que potenciaba la guerra corporativista y traía un muy dudoso **Jeff Bridges** joven con CGI (un año antes de lo logrado con **Cesar** en la saga de *Planet of the apes*) fue un fracaso comercial.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/tron-ares-03-1024x576.jpg)\n\n15 años después nos encontramos con la nueva iteración de una saga que no parece dispuesta a rendirse. En este caso, en lugar de ir hacia la virtualidad, ella avanza hacia lo corporal aprovechando las herramientas de impresión 3D. La IA generada a partir del primer juego Tron engendró a «programas» (al estilo *The Matrix*) con capacidad de aprendizaje y letales. Pero que sólo viven 29 minutos.\n\nLa compañía que **Kevin Flynn** (**Jeff Bridges**) forjó se convirtió en el gigante ENCOM, y en ese primer gérmen parece estar la solución a esta vida útil reducida de la tecnología para crear vida. Mientras **Julian Dillinger** (**Evan Peters**) lo quiere para la guerra, **Eve Kim** (**Greta Lee**) lo busca para otros fines. Cual si fuese *Terminator*, **Ares** (**Jared Leto**) sale del mundo virtual primero para asesinar a la joven idealista, pero en el medio va a aprender sobre empatía.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/tron-ares-04-1024x576.jpg)\n\nLa tercera parte de alguna manera «limpia» lo sucedido en la secuela, pudiéndose ver por separado. No obstante, se disfruta más si se conoce todo el universo. El personaje de **Ares** es genérico, **Leto** parece haber perdido su ángel hace mucho tiempo, y los proyectos elegidos desde su **Joker** en *Suicide Squad* dejan mucho que desear.\n\n**Lee** aguanta el protagónico, pero nunca se pone al frente de la película; algo que sí intenta **Peters**, pero que se ve cercado por un villano modular y genérico que nunca construye un arco narrativo interesante. Peor a sabiendas que el papel de su madre es interpretado por **Gillian Anderson**, que atraviesa todo el metraje con absoluta instrascendencia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/tron-ares-02-1024x576.jpg)\n\nLa aparición de **Bridges**, adelantada por la comunicación oficial mucho tiempo antes del estreno, le aporta la gota de melancolía necesaria para condensar la franquicia, pero termina demostrando la falta de un protagonista carismático. Su breve tiempo en pantalla la hace vibrar más que el resto del metraje.\n\nEl uso de la banda de sonido de *Nine Inch Nails (NIN)* le imprime una cuota de «noventosidad» que la equipara aún más con *The Matrix*, sin embargo si no sos fan de la banda vas a sentir que la banda de sonido carece de matices y niveles, haciendo que todo parezca un viernes a la noche en el boliche *Requiem*. Todo el tiempo.\n\n**Tron Ares** es un producto de nuestra época, bien realizado (los vfxs son de mucha calidad), pero no cuenta nada. Ya estrenada queda antigüa, a pesar de haber sido un faro de lo-que-estaba-por-venir en conceptos e ideología. Es un entretenimiento correcto pero intrascendente, que ofrece un buen espectáculo de luces y colores y no mucho más. Un falso aliado en tiempos de guerra contra la IA."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La tercera es la vencida\n\nEs una de las sagas que más nostalgia genera, cuando los efectos visuales no eran efectivos ni se veían bien. Hoy llega a una tercera parte, luego de una secuela que fue un fracaso comercial. ¿Por qué es que existe ***Tron: Ares*** entonces?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En TRON: ARES, un sofisticado Programa digital, Ares (Jared Leto), es enviado al mundo real a llevar a cabo una peligrosa misión, marcando el primer encuentro cara a cara de la humanidad con la inteligencia artificial. Encuentra una aliada inesperada en la brillante tecnóloga, programadora y actual CEO de ENCOM, Eve Kim (Greta Lee), que está intentando descubrir un código de importancia crucial escrito por Kevin Flynn (Jeff Bridges)."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "¿Cómo fue que una película ochentosa que emulaba la moda de los videojuegos de escasa calidad gráfica en ese momento se convirtió en un ícono nostálgico que aún sigue vivo? Algunas preguntas son difíciles de responder, pero acá estamos 43 años después en el estreno de ***Tron: Ares***.\n\n![]({{INLINE_IMAGE:tron-ares-01-1024x576.jpg}})\n\nLa saga, nacida como espejo de un cambio coyuntural en los consumos culturales (por ejemplo *War Games*, se estrenó un año después), fue pionera en el uso de VFXs, forjando un universo de bits con escasa calidad pero -evidentemente- potente potencialidad.\n\nEn 2010 se estrenó *Tron: Legacy*, el regreso a la franquicia -ya bajo el paragüas de Disney- reconvertida a la conversación epocal: los videojuegos como herramienta de construcción de tecnología para otros fines más espurios. La idea, que potenciaba la guerra corporativista y traía un muy dudoso **Jeff Bridges** joven con CGI (un año antes de lo logrado con **Cesar** en la saga de *Planet of the apes*) fue un fracaso comercial.\n\n![]({{INLINE_IMAGE:tron-ares-03-1024x576.jpg}})\n\n15 años después nos encontramos con la nueva iteración de una saga que no parece dispuesta a rendirse. En este caso, en lugar de ir hacia la virtualidad, ella avanza hacia lo corporal aprovechando las herramientas de impresión 3D. La IA generada a partir del primer juego Tron engendró a «programas» (al estilo *The Matrix*) con capacidad de aprendizaje y letales. Pero que sólo viven 29 minutos.\n\nLa compañía que **Kevin Flynn** (**Jeff Bridges**) forjó se convirtió en el gigante ENCOM, y en ese primer gérmen parece estar la solución a esta vida útil reducida de la tecnología para crear vida. Mientras **Julian Dillinger** (**Evan Peters**) lo quiere para la guerra, **Eve Kim** (**Greta Lee**) lo busca para otros fines. Cual si fuese *Terminator*, **Ares** (**Jared Leto**) sale del mundo virtual primero para asesinar a la joven idealista, pero en el medio va a aprender sobre empatía.\n\n![]({{INLINE_IMAGE:tron-ares-04-1024x576.jpg}})\n\nLa tercera parte de alguna manera «limpia» lo sucedido en la secuela, pudiéndose ver por separado. No obstante, se disfruta más si se conoce todo el universo. El personaje de **Ares** es genérico, **Leto** parece haber perdido su ángel hace mucho tiempo, y los proyectos elegidos desde su **Joker** en *Suicide Squad* dejan mucho que desear.\n\n**Lee** aguanta el protagónico, pero nunca se pone al frente de la película; algo que sí intenta **Peters**, pero que se ve cercado por un villano modular y genérico que nunca construye un arco narrativo interesante. Peor a sabiendas que el papel de su madre es interpretado por **Gillian Anderson**, que atraviesa todo el metraje con absoluta instrascendencia.\n\n![]({{INLINE_IMAGE:tron-ares-02-1024x576.jpg}})\n\nLa aparición de **Bridges**, adelantada por la comunicación oficial mucho tiempo antes del estreno, le aporta la gota de melancolía necesaria para condensar la franquicia, pero termina demostrando la falta de un protagonista carismático. Su breve tiempo en pantalla la hace vibrar más que el resto del metraje.\n\nEl uso de la banda de sonido de *Nine Inch Nails (NIN)* le imprime una cuota de «noventosidad» que la equipara aún más con *The Matrix*, sin embargo si no sos fan de la banda vas a sentir que la banda de sonido carece de matices y niveles, haciendo que todo parezca un viernes a la noche en el boliche *Requiem*. Todo el tiempo.\n\n**Tron Ares** es un producto de nuestra época, bien realizado (los vfxs son de mucha calidad), pero no cuenta nada. Ya estrenada queda antigüa, a pesar de haber sido un faro de lo-que-estaba-por-venir en conceptos e ideología. Es un entretenimiento correcto pero intrascendente, que ofrece un buen espectáculo de luces y colores y no mucho más. Un falso aliado en tiempos de guerra contra la IA."
+        }
+      ]
+    },
+    {
+      "wp_id": 14858,
+      "title": "Animales peligrosos: el peor, es bípedo",
+      "slug": "animales-peligrosos-tiburones-asesinos",
+      "originalUrl": "https://elian.neftis.tv/cine/animales-peligrosos-tiburones-asesinos/",
+      "publishedAt": "2025-10-06T21:00:00.000Z",
+      "createdAt": "2025-10-06T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Animales peligrosos",
+          "slug": "animales-peligrosos"
+        },
+        {
+          "name": "Hassie Harrison",
+          "slug": "hassie-harrison"
+        },
+        {
+          "name": "Jai Courtney",
+          "slug": "jai-courtney"
+        },
+        {
+          "name": "Josh Heuston",
+          "slug": "josh-heuston"
+        },
+        {
+          "name": "reseña",
+          "slug": "resena"
+        },
+        {
+          "name": "Sean Byrne​",
+          "slug": "sean-byrne"
+        }
+      ],
+      "description": "‘De todos los animales, el hombre es el único que es cruel. Es el único que infringe dolor por el placer de hacerlo.’ dijo Mark Twain. Y Animales peligrosos lo comprueba. Un thriller que mezcla el cine de tiburones y la compulsión actual por filmarlo todo.",
+      "cover": {
+        "filename": "animales-peligrosos-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-05/animales-peligrosos-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/animales-peligrosos-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/animales-peligrosos-thumbnail.jpg",
+        "alt": "",
+        "bytes": 75577
+      },
+      "inlineImages": [
+        {
+          "filename": "animales-peligrosos-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/animales-peligrosos-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/animales-peligrosos-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/animales-peligrosos-01-1024x576.jpg",
+          "bytes": 85976
+        },
+        {
+          "filename": "animales-peligrosos-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/animales-peligrosos-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/animales-peligrosos-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/animales-peligrosos-02-1024x576.jpg",
+          "bytes": 65082
+        },
+        {
+          "filename": "animales-peligrosos-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/animales-peligrosos-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/animales-peligrosos-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/animales-peligrosos-03-1024x576.jpg",
+          "bytes": 67586
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "‘De todos los animales, el hombre es el único que es cruel. Es el único que infringe dolor por el placer de hacerlo.’ dijo Mark Twain. Y ***Animales peligrosos*** lo comprueba. Un thriller que mezcla el cine de tiburones y la compulsión actual por filmarlo todo.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Zephyr, una surfista rebelde, es secuestrada por un asesino obsesionado con los tiburones y llevada mar adentro, donde nadie puede oír sus gritos. Atrapada en su bote, deberá enfrentarlo e intentar escapar antes de convertirse en su próximo sacrificio."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El poster de esta película es algo mentiroso. Tiburones rodeando a una damisela en peligro sangrando, en el gran mar donde los gritos se ahogan. Pero a no confundir, no siempre el engaño es algo negativo. Esperando una clásica muestra del cine de escualos, nos sorprendemos con la aparición del peor asesino de todos: el hombre.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/animales-peligrosos-01-1024x576.jpg)\n\n***Animales peligrosos*** tiene personalidad, no apunta a lo obvio y va construyendo la tensión poco a poco. Arranca con las situaciones obvias en el subgénero de animales asesinos y desde allí va espiralizando hasta la aparición de **Bruce Tucker** (**Jai Courtney**) el dueño de un barco encargado de llevar a turistas a conocer tiburones.\n\nLa construcción sutil tiene una explicación: su director. **Sean Byrne** no es una estrella, ni tampoco muy prolífico, sin embargo se hizo un nombre con su ópera prima *The Loved Ones* (2009) y se consolidó con *The Devil’s Candy* (2015). En ambas producciones una constante: un asesino carismático.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/animales-peligrosos-02-1024x576.jpg)\n\nLa heroína es **Zephyr** (**Hassie Harrison**), una víctima que debe defenderse sola en el medio de un barco en altamar, con un fascineroso que se entretiene con su dolor. Su papel es completamente físico, pero nunca se convierte en una superheroína de acción.\n\nEl que parece divertirse y haber encontrado la horma de su zapato es **Jai Courtney,** a quien seguramente recuerden de *Suicide Squad* -donde hacía de **Boomerang**-, que acá disfruta cada segundo de la crapulencia del villano de la cinta. Su sonrisa socarrona, sus silencios o miradas fulminantes construyen alguien a quien temer.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/animales-peligrosos-03-1024x576.jpg)\n\nY el último elemento que aglutina es la construcción de un morbo por la imagen y el registro del dolor. En tiempos de redes sociales, y del celular/cámara siendo testigo de todo lo que sucede, es irónico que el placer del villano sea grabar a los tiburones atacando a sus víctimas con una cámara de video gigante. Una (para nada) sutil manera de retratar el presente.\n\n***Animales peligrosos*** es un thriller, es una película de tiburones asesinos, es un survival, y ante todo es sorpresiva. Una buena forma de *mixear* los tropos de diferentes subgéneros para dar algo entretenido y diferente. Y hoy, no es poca cosa."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "‘De todos los animales, el hombre es el único que es cruel. Es el único que infringe dolor por el placer de hacerlo.’ dijo Mark Twain. Y ***Animales peligrosos*** lo comprueba. Un thriller que mezcla el cine de tiburones y la compulsión actual por filmarlo todo.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Zephyr, una surfista rebelde, es secuestrada por un asesino obsesionado con los tiburones y llevada mar adentro, donde nadie puede oír sus gritos. Atrapada en su bote, deberá enfrentarlo e intentar escapar antes de convertirse en su próximo sacrificio."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El poster de esta película es algo mentiroso. Tiburones rodeando a una damisela en peligro sangrando, en el gran mar donde los gritos se ahogan. Pero a no confundir, no siempre el engaño es algo negativo. Esperando una clásica muestra del cine de escualos, nos sorprendemos con la aparición del peor asesino de todos: el hombre.\n\n![]({{INLINE_IMAGE:animales-peligrosos-01-1024x576.jpg}})\n\n***Animales peligrosos*** tiene personalidad, no apunta a lo obvio y va construyendo la tensión poco a poco. Arranca con las situaciones obvias en el subgénero de animales asesinos y desde allí va espiralizando hasta la aparición de **Bruce Tucker** (**Jai Courtney**) el dueño de un barco encargado de llevar a turistas a conocer tiburones.\n\nLa construcción sutil tiene una explicación: su director. **Sean Byrne** no es una estrella, ni tampoco muy prolífico, sin embargo se hizo un nombre con su ópera prima *The Loved Ones* (2009) y se consolidó con *The Devil’s Candy* (2015). En ambas producciones una constante: un asesino carismático.\n\n![]({{INLINE_IMAGE:animales-peligrosos-02-1024x576.jpg}})\n\nLa heroína es **Zephyr** (**Hassie Harrison**), una víctima que debe defenderse sola en el medio de un barco en altamar, con un fascineroso que se entretiene con su dolor. Su papel es completamente físico, pero nunca se convierte en una superheroína de acción.\n\nEl que parece divertirse y haber encontrado la horma de su zapato es **Jai Courtney,** a quien seguramente recuerden de *Suicide Squad* -donde hacía de **Boomerang**-, que acá disfruta cada segundo de la crapulencia del villano de la cinta. Su sonrisa socarrona, sus silencios o miradas fulminantes construyen alguien a quien temer.\n\n![]({{INLINE_IMAGE:animales-peligrosos-03-1024x576.jpg}})\n\nY el último elemento que aglutina es la construcción de un morbo por la imagen y el registro del dolor. En tiempos de redes sociales, y del celular/cámara siendo testigo de todo lo que sucede, es irónico que el placer del villano sea grabar a los tiburones atacando a sus víctimas con una cámara de video gigante. Una (para nada) sutil manera de retratar el presente.\n\n***Animales peligrosos*** es un thriller, es una película de tiburones asesinos, es un survival, y ante todo es sorpresiva. Una buena forma de *mixear* los tropos de diferentes subgéneros para dar algo entretenido y diferente. Y hoy, no es poca cosa."
+        }
+      ]
+    },
+    {
+      "wp_id": 14855,
+      "title": "Dibujos imaginarios: el arte como sanación",
+      "slug": "dibujos-imaginarios-el-arte-sanacion-sketch",
+      "originalUrl": "https://elian.neftis.tv/cine/dibujos-imaginarios-el-arte-sanacion-sketch/",
+      "publishedAt": "2025-10-04T21:00:54.000Z",
+      "createdAt": "2025-10-04T21:00:54.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Bianca Belle",
+          "slug": "bianca-belle"
+        },
+        {
+          "name": "Dibujos imaginarios",
+          "slug": "dibujos-imaginarios"
+        },
+        {
+          "name": "D’Arcy Carden",
+          "slug": "darcy-carden"
+        },
+        {
+          "name": "monstruos",
+          "slug": "monstruos"
+        },
+        {
+          "name": "reseña",
+          "slug": "resena"
+        },
+        {
+          "name": "Seth Worley",
+          "slug": "seth-worley"
+        },
+        {
+          "name": "Sketch",
+          "slug": "sketch"
+        },
+        {
+          "name": "Tony Hale",
+          "slug": "tony-hale"
+        }
+      ],
+      "description": "¿Existe algo más poderoso que la imaginación de un niño? En Dibujos Imaginarios esa pregunta se contesta de manera literal. Cuando el dolor no se puede comunicar con las palabras, llega el arte para destruir y a la vez sanar. Una historia ATP con gustito al cine de monstruos.",
+      "cover": {
+        "filename": "dibujos-imaginarios-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-05/dibujos-imaginarios-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dibujos-imaginarios-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dibujos-imaginarios-thumbnail.jpg",
+        "alt": "",
+        "bytes": 126166
+      },
+      "inlineImages": [
+        {
+          "filename": "dibujos-imaginarios-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dibujos-imaginarios-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dibujos-imaginarios-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/dibujos-imaginarios-04-1024x576.jpg",
+          "bytes": 90673
+        },
+        {
+          "filename": "dibujos-imaginarios-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dibujos-imaginarios-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dibujos-imaginarios-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/dibujos-imaginarios-01-1024x576.jpg",
+          "bytes": 57730
+        },
+        {
+          "filename": "dibujos-imaginarios-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dibujos-imaginarios-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dibujos-imaginarios-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/dibujos-imaginarios-02-1024x576.jpg",
+          "bytes": 151371
+        },
+        {
+          "filename": "dibujos-imaginarios-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dibujos-imaginarios-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dibujos-imaginarios-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/dibujos-imaginarios-03-1024x576.jpg",
+          "bytes": 69693
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La imaginación al poder\n\n¿Existe algo más poderoso que la imaginación de un niño? En ***Dibujos Imaginarios*** esa pregunta se contesta de manera literal. Cuando el dolor no se puede comunicar con las palabras, llega el arte para destruir y a la vez sanar. Una historia ATP con gustito al cine de monstruos.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Todavía conmocionado por la pérdida inesperada de su esposa, un padre soltero navega en territorio desconocido cuando los dibujos cómicamente oscuros y garabateados de su hija comienzan a cobrar vida y causan estragos en su pequeño pueblo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine infantil muchas veces tiene fama de *naive* y simple. El lugar común de «los chicos no piensan tanto» se termina pervirtiendo en una estructura infantilista casi denigrante, mientras los sobre-estímulos y las pantallas continuas se van convirtiendo en enemigos casi imposibles de sortear.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dibujos-imaginarios-04-1024x576.jpg)\n\n**Seth Worley** es un director novel, y esa frescura se transparenta en su ópera prima. **Dibujos imaginarios** comienza con el pie derecho: pone el foco en los niños, que actúan como tales y nunca se los toma como tontos.\n\nLa historia rompe convenciones para entrar por las gigantescas puertas del verosímil desde el inicio: una familia (que tuvo una gran pérdida) está por vender su casa para comenzar su vida de cero. El hijo, que cree tener todo en control, descubre una laguna mágica donde todo lo que se arroja se arregla o vuelve a la vida.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dibujos-imaginarios-01-1024x576.jpg)\n\nLa capacidad lúdica de los protagonistas infantiles, más el buen hacer de los adultos (**D’Arcy Carden** –*The Good Place*– y **Tony Hale** –*Veep*-) crea una estructura dramática donde todo es posible. Una dónde vemos un pequeño apocalipsis a base de colores, texturas y *glitter*.\n\nAmber (una estupenda **Bianca Belle**) se encuentra en tiempos de duelo y dolor silencioso. Con la partida de su madre, el silencio de su padre y la sobre adaptación de su hermano, termina creando un mundo a base de dibujos oscuros, retorcidos y peligrosamente imaginativos. Cuando todos ellos cobran vida… todo se complica.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dibujos-imaginarios-02-1024x576.jpg)\n\nEn ***Dibujos Imaginarios*** no hay buenos o malos, incluso no hay héroes y villanos, sólo seres humanos intentando sobrevivir un día a la vez haciendo lo que pueden con la realidad que les toca. La aparición de los monstruos realza ese atributo, ¿están escapando de un bípedo gigante de *glitter* azul que está por comerse su micro escolar? Sí, pero además pueden estar hablando de lo que les pasa.\n\nCómo si fuese un videojuego, el trío protagonista infantil irá derrotando a los monstruos cuál si fuesen *final bosses*, mientras piensan cuál es la solución antes que todo se salga (más) de control. El diseño de cada uno de los bichos, la ejecución de los vfxs -entre serios y caricaturescos- crea un micro universo donde nos comenzamos a preocupar como si todo fuese real.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dibujos-imaginarios-03-1024x576.jpg)\n\nEstamos ante una película independiente, diferente y cargada de ideas visuales. Actuaciones con corazón y en el tono justo -tanto de los niños cómo los adultos-, y el entendimiento del dispositivo audiovisual para conmover, hablar sobre temas profundos y nunca burlarse de la etapa más difícil, ingenua, idealista y creativa que existe.\n\nY una de los aciertos más importantes: nunca quiere aleccionar o meter un «momento de llorar». ***Dibujos imaginarios*** entiende que cómo los monstruos son los miedos de una niña que atraviesa un duelo sin saber que hacer con la pérdida, el sentimiento no es necesario de sobre-exponer… sino se quema el material foto sensible. Todo se siente real, y a corazón abierto esa magia de la emoción sucede."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La imaginación al poder\n\n¿Existe algo más poderoso que la imaginación de un niño? En ***Dibujos Imaginarios*** esa pregunta se contesta de manera literal. Cuando el dolor no se puede comunicar con las palabras, llega el arte para destruir y a la vez sanar. Una historia ATP con gustito al cine de monstruos.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Todavía conmocionado por la pérdida inesperada de su esposa, un padre soltero navega en territorio desconocido cuando los dibujos cómicamente oscuros y garabateados de su hija comienzan a cobrar vida y causan estragos en su pequeño pueblo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine infantil muchas veces tiene fama de *naive* y simple. El lugar común de «los chicos no piensan tanto» se termina pervirtiendo en una estructura infantilista casi denigrante, mientras los sobre-estímulos y las pantallas continuas se van convirtiendo en enemigos casi imposibles de sortear.\n\n![]({{INLINE_IMAGE:dibujos-imaginarios-04-1024x576.jpg}})\n\n**Seth Worley** es un director novel, y esa frescura se transparenta en su ópera prima. **Dibujos imaginarios** comienza con el pie derecho: pone el foco en los niños, que actúan como tales y nunca se los toma como tontos.\n\nLa historia rompe convenciones para entrar por las gigantescas puertas del verosímil desde el inicio: una familia (que tuvo una gran pérdida) está por vender su casa para comenzar su vida de cero. El hijo, que cree tener todo en control, descubre una laguna mágica donde todo lo que se arroja se arregla o vuelve a la vida.\n\n![]({{INLINE_IMAGE:dibujos-imaginarios-01-1024x576.jpg}})\n\nLa capacidad lúdica de los protagonistas infantiles, más el buen hacer de los adultos (**D’Arcy Carden** –*The Good Place*– y **Tony Hale** –*Veep*-) crea una estructura dramática donde todo es posible. Una dónde vemos un pequeño apocalipsis a base de colores, texturas y *glitter*.\n\nAmber (una estupenda **Bianca Belle**) se encuentra en tiempos de duelo y dolor silencioso. Con la partida de su madre, el silencio de su padre y la sobre adaptación de su hermano, termina creando un mundo a base de dibujos oscuros, retorcidos y peligrosamente imaginativos. Cuando todos ellos cobran vida… todo se complica.\n\n![]({{INLINE_IMAGE:dibujos-imaginarios-02-1024x576.jpg}})\n\nEn ***Dibujos Imaginarios*** no hay buenos o malos, incluso no hay héroes y villanos, sólo seres humanos intentando sobrevivir un día a la vez haciendo lo que pueden con la realidad que les toca. La aparición de los monstruos realza ese atributo, ¿están escapando de un bípedo gigante de *glitter* azul que está por comerse su micro escolar? Sí, pero además pueden estar hablando de lo que les pasa.\n\nCómo si fuese un videojuego, el trío protagonista infantil irá derrotando a los monstruos cuál si fuesen *final bosses*, mientras piensan cuál es la solución antes que todo se salga (más) de control. El diseño de cada uno de los bichos, la ejecución de los vfxs -entre serios y caricaturescos- crea un micro universo donde nos comenzamos a preocupar como si todo fuese real.\n\n![]({{INLINE_IMAGE:dibujos-imaginarios-03-1024x576.jpg}})\n\nEstamos ante una película independiente, diferente y cargada de ideas visuales. Actuaciones con corazón y en el tono justo -tanto de los niños cómo los adultos-, y el entendimiento del dispositivo audiovisual para conmover, hablar sobre temas profundos y nunca burlarse de la etapa más difícil, ingenua, idealista y creativa que existe.\n\nY una de los aciertos más importantes: nunca quiere aleccionar o meter un «momento de llorar». ***Dibujos imaginarios*** entiende que cómo los monstruos son los miedos de una niña que atraviesa un duelo sin saber que hacer con la pérdida, el sentimiento no es necesario de sobre-exponer… sino se quema el material foto sensible. Todo se siente real, y a corazón abierto esa magia de la emoción sucede."
+        }
+      ]
+    },
+    {
+      "wp_id": 14849,
+      "title": "Los Extraños: Capítulo 2 – El sufrimiento eterno",
+      "slug": "los-extranos-capitulo-2-renny-harlin-terror",
+      "originalUrl": "https://elian.neftis.tv/cine/los-extranos-capitulo-2-renny-harlin-terror/",
+      "publishedAt": "2025-10-03T21:00:00.000Z",
+      "createdAt": "2025-10-03T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "horror",
+          "slug": "horror"
+        },
+        {
+          "name": "Los Extraños",
+          "slug": "los-extranos"
+        },
+        {
+          "name": "Los Extraños: Capítulo 2",
+          "slug": "los-extranos-capitulo-2"
+        },
+        {
+          "name": "Madelaine Petsch",
+          "slug": "madelaine-petsch"
+        },
+        {
+          "name": "Renny Harlin",
+          "slug": "renny-harlin"
+        },
+        {
+          "name": "reseña",
+          "slug": "resena"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "The Strangers",
+          "slug": "the-strangers"
+        }
+      ],
+      "description": "Maya (Madelaine Petsch) sigue su derrotero de sufrimiento en una segunda parte que la despega del slasher y la lleva hacia una survival movie con mucho de la estructura de los videojuegos. Los Extraños: Capítulo 2 es un subrayado a lo bueno de su primera parte.",
+      "cover": {
+        "filename": "los-extranos2-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-05/los-extranos2-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/los-extranos2-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/los-extranos2-thumbnail.jpg",
+        "alt": "",
+        "bytes": 136467
+      },
+      "inlineImages": [
+        {
+          "filename": "los-extranos2-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/los-extranos2-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/los-extranos2-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/los-extranos2-03-1024x576.jpg",
+          "bytes": 33642
+        },
+        {
+          "filename": "los-extranos2-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/los-extranos2-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/los-extranos2-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/los-extranos2-04-1024x576.jpg",
+          "bytes": 47332
+        },
+        {
+          "filename": "los-extranos2-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/los-extranos2-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/los-extranos2-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/los-extranos2-02-1024x576.jpg",
+          "bytes": 50164
+        },
+        {
+          "filename": "los-extranos2-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/los-extranos2-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/los-extranos2-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/los-extranos2-01-1024x576.jpg",
+          "bytes": 23980
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Continúa la saga desde su reboot\n\n**Maya (Madelaine Petsch)** sigue su derrotero de sufrimiento en una segunda parte que la despega del *slasher* y la lleva hacia una *survival movie* con mucho de la estructura de los videojuegos. ***Los Extraños: Capítulo 2*** es un subrayado a lo bueno de su primera parte.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La historia sigue a una pareja recién casada que, durante su luna de miel, queda varada en un remoto Airbnb tras una falla en su auto. La calma se rompe con la llegada de tres desconocidos enmascarados que los someten a una interminable noche de terror. Esta vez, el terror escala aún más: cuando descubren que Maya (Petsch) ha sobrevivido a su primer encuentro, los Extraños regresan con un solo objetivo: acabar lo que empezaron."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "No es raro encontrarse con sagas de terror que tienen un *reboot* (quiere decir, arrancar de cero pero manteniendo la misma idea base y estructuras gráficas macro), se busca juntar a nuevas generaciones y a la vez convocar a los fanáticos de la primera hora. Pero algo diferente ocurrió con la saga de *The Strangers* (*Los Extraños*)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/los-extranos2-03-1024x576.jpg)\n\nCuando la película original se estrenó en 2008, generó un éxito aprovechando el sub-género de *home invasion* que no era tan común en ese momento. Pasaron diez años para ver una continuación, y en 2018 se estrenó *The Strangers: Prey at Night*, donde **Bryan Bertino** (director y escritor de la original) volvía para los guiones.\n\n¿Por qué no siguió esa línea? No lo sabemos, lo que sí ocurrió es que el polémico director **Renny Harlin** (*Die Hard 2, The Pirate, Exorcist: The Beginning*) fue convocado para dirigir un nuevo comienzo y no sólo eso: lo convertiría en una trilogía que fue grabada completa de un tirón.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/los-extranos2-04-1024x576.jpg)\n\nLa primera parte, estrenada el año pasado, imitaba el modelo de la primera parte pero más asentada en el concepto del *slasher* y del pueblo maldito lleno de secretos que calla. **Maya** (**Madelaine Petsch**) y **Ryan** (**Froy Gutierrez**) tenían la poca fortuna de sufrir la rotura del motor de su auto y quedar atrapados en el pueblo de Venus, donde a la noche dos mujeres y un hombre con máscaras se divertían matándolos.\n\nLa segunda parte comienza exactamente donde finalizó la primera, que termina siendo -a relectura de hoy- una suerte de Obertura o Prefacio, más que una película en sí misma. Algo similar a lo que sucede en esta segunda parte. ¿Era mejor resumir todo en una sola y más potente película? Nunca lo sabremos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/los-extranos2-02-1024x576.jpg)\n\nEn esta oportunidad Petsch, conocida por su papel de pelirroja problemática en la serie *Riverdale*, se pone al hombro el protagonismo absoluto, y tiene con qué. Un *tour de force* que la pone en el centro de los peores sufrimientos y las peores vejaciones, tanto físicas como mentales. ¿La premisa? Todos pueden ser culpables.\n\nEn ***Los Extraños: Capítulo 2*** directamente estamos frente a una *survival movie*, donde la protagonista Maya logra escapar del hospital donde estaba al terminar la primera parte, y vive en los márgenes de un pueblo que no quiere que se investigue lo que ocurre dentro de sus límites. Con una estructura de videojuegos, ella irá pasando niveles, encontrando herramientas y destrabando nuevos desafíos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/los-extranos2-01-1024x576.jpg)\n\n¿Lo mejor? El manejo de la tensión (que resulta agobiante y continua), el maquillaje y la actuación de la protagonista, capaz de ser fuerte y a la vez víctima. ¿Lo más flojo? Si no entraste en la primera parte, te convertis en fácilmente expulsable, la estructura está pensada como una gran película dividida en tres. Tampoco funciona a nivel guión cuando intentan darle *backend* a los villanos.\n\n***Los Extraños: Capítulo 2*** es ideal para fanáticos de la saga original, o los que se subieron en la primera parte de este *reboot*. Mejora todo lo conseguido en sus inicios, posiciona a Madelaine Petsch como una gran figura del terror, pero expulsa rápidamente a quien no sea habitué de la tertulia del horror. Algo similar a los que habitan el pueblo de Venus."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Continúa la saga desde su reboot\n\n**Maya (Madelaine Petsch)** sigue su derrotero de sufrimiento en una segunda parte que la despega del *slasher* y la lleva hacia una *survival movie* con mucho de la estructura de los videojuegos. ***Los Extraños: Capítulo 2*** es un subrayado a lo bueno de su primera parte.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La historia sigue a una pareja recién casada que, durante su luna de miel, queda varada en un remoto Airbnb tras una falla en su auto. La calma se rompe con la llegada de tres desconocidos enmascarados que los someten a una interminable noche de terror. Esta vez, el terror escala aún más: cuando descubren que Maya (Petsch) ha sobrevivido a su primer encuentro, los Extraños regresan con un solo objetivo: acabar lo que empezaron."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "No es raro encontrarse con sagas de terror que tienen un *reboot* (quiere decir, arrancar de cero pero manteniendo la misma idea base y estructuras gráficas macro), se busca juntar a nuevas generaciones y a la vez convocar a los fanáticos de la primera hora. Pero algo diferente ocurrió con la saga de *The Strangers* (*Los Extraños*)\n\n![]({{INLINE_IMAGE:los-extranos2-03-1024x576.jpg}})\n\nCuando la película original se estrenó en 2008, generó un éxito aprovechando el sub-género de *home invasion* que no era tan común en ese momento. Pasaron diez años para ver una continuación, y en 2018 se estrenó *The Strangers: Prey at Night*, donde **Bryan Bertino** (director y escritor de la original) volvía para los guiones.\n\n¿Por qué no siguió esa línea? No lo sabemos, lo que sí ocurrió es que el polémico director **Renny Harlin** (*Die Hard 2, The Pirate, Exorcist: The Beginning*) fue convocado para dirigir un nuevo comienzo y no sólo eso: lo convertiría en una trilogía que fue grabada completa de un tirón.\n\n![]({{INLINE_IMAGE:los-extranos2-04-1024x576.jpg}})\n\nLa primera parte, estrenada el año pasado, imitaba el modelo de la primera parte pero más asentada en el concepto del *slasher* y del pueblo maldito lleno de secretos que calla. **Maya** (**Madelaine Petsch**) y **Ryan** (**Froy Gutierrez**) tenían la poca fortuna de sufrir la rotura del motor de su auto y quedar atrapados en el pueblo de Venus, donde a la noche dos mujeres y un hombre con máscaras se divertían matándolos.\n\nLa segunda parte comienza exactamente donde finalizó la primera, que termina siendo -a relectura de hoy- una suerte de Obertura o Prefacio, más que una película en sí misma. Algo similar a lo que sucede en esta segunda parte. ¿Era mejor resumir todo en una sola y más potente película? Nunca lo sabremos.\n\n![]({{INLINE_IMAGE:los-extranos2-02-1024x576.jpg}})\n\nEn esta oportunidad Petsch, conocida por su papel de pelirroja problemática en la serie *Riverdale*, se pone al hombro el protagonismo absoluto, y tiene con qué. Un *tour de force* que la pone en el centro de los peores sufrimientos y las peores vejaciones, tanto físicas como mentales. ¿La premisa? Todos pueden ser culpables.\n\nEn ***Los Extraños: Capítulo 2*** directamente estamos frente a una *survival movie*, donde la protagonista Maya logra escapar del hospital donde estaba al terminar la primera parte, y vive en los márgenes de un pueblo que no quiere que se investigue lo que ocurre dentro de sus límites. Con una estructura de videojuegos, ella irá pasando niveles, encontrando herramientas y destrabando nuevos desafíos.\n\n![]({{INLINE_IMAGE:los-extranos2-01-1024x576.jpg}})\n\n¿Lo mejor? El manejo de la tensión (que resulta agobiante y continua), el maquillaje y la actuación de la protagonista, capaz de ser fuerte y a la vez víctima. ¿Lo más flojo? Si no entraste en la primera parte, te convertis en fácilmente expulsable, la estructura está pensada como una gran película dividida en tres. Tampoco funciona a nivel guión cuando intentan darle *backend* a los villanos.\n\n***Los Extraños: Capítulo 2*** es ideal para fanáticos de la saga original, o los que se subieron en la primera parte de este *reboot*. Mejora todo lo conseguido en sus inicios, posiciona a Madelaine Petsch como una gran figura del terror, pero expulsa rápidamente a quien no sea habitué de la tertulia del horror. Algo similar a los que habitan el pueblo de Venus."
+        }
+      ]
+    },
+    {
+      "wp_id": 14844,
+      "title": "Ne Zha 2: El renacer del alma – Elegía a un mundo perdido",
+      "slug": "ne-zha-2-el-renacer-del-alma-animacion-china",
+      "originalUrl": "https://elian.neftis.tv/cine/ne-zha-2-el-renacer-del-alma-animacion-china/",
+      "publishedAt": "2025-10-02T23:00:00.000Z",
+      "createdAt": "2025-10-02T23:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "animación",
+          "slug": "animacion-2"
+        },
+        {
+          "name": "Jiaozi",
+          "slug": "jiaozi"
+        },
+        {
+          "name": "Ne Zha",
+          "slug": "ne-zha"
+        },
+        {
+          "name": "Ne Zha 2",
+          "slug": "ne-zha-2"
+        },
+        {
+          "name": "Ne Zha 2: El renacer del alma",
+          "slug": "ne-zha-2-el-renacer-del-alma"
+        },
+        {
+          "name": "Nezha: Mo tong nao hai",
+          "slug": "nezha-mo-tong-nao-hai"
+        },
+        {
+          "name": "reseña",
+          "slug": "resena"
+        },
+        {
+          "name": "Yu Yang",
+          "slug": "yu-yang"
+        }
+      ],
+      "description": "Algo está ocurriendo en materia audiovisual en Oriente. Poco a poco, el lugar reservado al cine de Estados Unidos está siendo tomado a base de grandes historias y cuidado trabajo cinematográfico por China, Corea y Japón. Ne Zha 2: El renacer del alma estrena en cines argentinos y explica el porqué de su éxito.",
+      "cover": {
+        "filename": "ne-zha2-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-05/ne-zha2-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/ne-zha2-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ne-zha2-thumbnail.jpg",
+        "alt": "",
+        "bytes": 146198
+      },
+      "inlineImages": [
+        {
+          "filename": "ne-zha2-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/ne-zha2-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ne-zha2-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/ne-zha2-03-1024x576.jpg",
+          "bytes": 92019
+        },
+        {
+          "filename": "ne-zha2-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/ne-zha2-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ne-zha2-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/ne-zha2-04-1024x576.jpg",
+          "bytes": 103410
+        },
+        {
+          "filename": "ne-zha2-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/ne-zha2-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ne-zha2-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/ne-zha2-02-1024x576.jpg",
+          "bytes": 71209
+        },
+        {
+          "filename": "ne-zha2-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/ne-zha2-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ne-zha2-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/ne-zha2-01-1024x576.jpg",
+          "bytes": 107293
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La película animada más taquillera\n\nAlgo está ocurriendo en materia audiovisual en Oriente. Poco a poco, el lugar reservado al cine de Estados Unidos está siendo tomado a base de grandes historias y cuidado trabajo cinematográfico por China, Corea y Japón. ***Ne Zha 2: El renacer del alma*** estrena en cines argentinos y explica el porqué de su éxito.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En Ne Zha 2, el joven espíritu mitológico debe enfrentar nuevos peligros que amenazan no solo su mundo, sino también su identidad. Conflictos internos y dilemas morales marcan su travesía, que alterna entre batallas colosales y momentos íntimos de profunda emoción. Enfrentando a enemigos antiguos y a nuevos aliados, Ne Zha deberá lidiar con el peso de sus decisiones y redescubrir su papel en el delicado equilibrio entre dioses y humanos. Esta secuela profundiza en el universo mitológico chino con una narrativa visualmente deslumbrante, emocionalmente conmovedora y técnicamente ambiciosa."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El terreno de la animación infantil es complejo y competitivo, y al ser un espacio de sendos dividendos siempre está en conflicto. La sorpresa es que el podio lo lleven dos películas chinas que mezclan personajes cómicos, épica belicista con fantasía y mitología oriental y muchas peleas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/ne-zha2-03-1024x576.jpg)\n\n***Ne Zha 2: El renacer del alma***, con una recaudación final reportada de **US $2.213 mil millones** frente a un presupuesto de unos **US $80 millones**, se consolidó como la **película animada más taquillera de la historia**, la **película no angloparlante más exitosa** y hasta julio ese año era la quinta más taquillera a nivel mundial y la de mayor recaudación anual en 2025.\n\nPero fuera de la esfera de los números estamos ante una obra gigante, que atraviesa por diversos climas y que además tiene mucho corazón. **Ne Zha** es la reencarnación de una fuerza demoníaca, con capacidad para cambiar el mundo o destruirlo, y ese juego constante lo pone en cuerpo de un personaje tan gracioso como peligroso.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/ne-zha2-04-1024x576.jpg)\n\nEstamos ante una película ATP con una profundidad inaudita para Occidente. Nunca se toma por estúpido al espectador, nunca se sobre-explican las cosas, los personajes están llenos de matices y cuando algo debe ser duro y crudo, no se oculta. Y sin spoilear, el giro del villano es por demás sorpresivo.\n\nCuando el escenario se vuelve bélico, la acción supera a la saga de *El Señor de los Anillos* o a la secuencia final de *Avengers Endgame*, con batallas de miles de criaturas, con situaciones sucediendo simultáneamente pero sin dejar de ser claras para la vista. La cantidad de ideas visuales de ***Ne Zha 2***: ***El renacer del alma*** es casi irresponsable.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/ne-zha2-02-1024x576.jpg)\n\nLa secuela logra atravesar los momentos más extravagantes y los conceptos más complejos de la mitología oriental, pero a la vez concentrarse en los sentimientos más cercanos y humanos. Un juego que logra construir a la par de un manejo matemático del ritmo, que en sus más de dos horas de metraje nunca aburre.\n\nLa familia y la búsqueda del ser como centro neurálgico, mientras que se cumplen a rajatabla todos los pasos del camino del héroe dictado por **Joseph Campbell**. ¿Y se pueden tener chistes de pedos? ¿O de pis? ¿O dragones traicionando a su líder en el infierno? ¿O demonios animalísticos vengativos? Bueno… sí, puede con todo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/ne-zha2-01-1024x576.jpg)\n\n¿Es necesario ver la primera parte estrenada en 2019? Obviamente ayuda, pero los primeros cinco minutos explican lo necesario. No obstante, es tan fuerte la mitología que lo mejor es empaparse, para más placer. Claro que eso no importa a la hora de las peleas: un combo de animación y texturas perfectas, con un montaje casi diáfano que permite disfrutar de todos los movimientos con claridad y epicidad. Una maravilla para la vista.\n\n***Ne Zha 2: El renacer del alma*** no se explica sólo por sus números. Es un espectáculo más grande que la vida, que a la vez la explica desde lo más profundo de sus preguntas. Un héroe que se debate entre la luz y la oscuridad, que moriría por sus amigos o familia, y que siempre (siempre) va a luchar por lo que importa. ¿Qué mejor enseñanza para los más pequeños?"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La película animada más taquillera\n\nAlgo está ocurriendo en materia audiovisual en Oriente. Poco a poco, el lugar reservado al cine de Estados Unidos está siendo tomado a base de grandes historias y cuidado trabajo cinematográfico por China, Corea y Japón. ***Ne Zha 2: El renacer del alma*** estrena en cines argentinos y explica el porqué de su éxito.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En Ne Zha 2, el joven espíritu mitológico debe enfrentar nuevos peligros que amenazan no solo su mundo, sino también su identidad. Conflictos internos y dilemas morales marcan su travesía, que alterna entre batallas colosales y momentos íntimos de profunda emoción. Enfrentando a enemigos antiguos y a nuevos aliados, Ne Zha deberá lidiar con el peso de sus decisiones y redescubrir su papel en el delicado equilibrio entre dioses y humanos. Esta secuela profundiza en el universo mitológico chino con una narrativa visualmente deslumbrante, emocionalmente conmovedora y técnicamente ambiciosa."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El terreno de la animación infantil es complejo y competitivo, y al ser un espacio de sendos dividendos siempre está en conflicto. La sorpresa es que el podio lo lleven dos películas chinas que mezclan personajes cómicos, épica belicista con fantasía y mitología oriental y muchas peleas.\n\n![]({{INLINE_IMAGE:ne-zha2-03-1024x576.jpg}})\n\n***Ne Zha 2: El renacer del alma***, con una recaudación final reportada de **US $2.213 mil millones** frente a un presupuesto de unos **US $80 millones**, se consolidó como la **película animada más taquillera de la historia**, la **película no angloparlante más exitosa** y hasta julio ese año era la quinta más taquillera a nivel mundial y la de mayor recaudación anual en 2025.\n\nPero fuera de la esfera de los números estamos ante una obra gigante, que atraviesa por diversos climas y que además tiene mucho corazón. **Ne Zha** es la reencarnación de una fuerza demoníaca, con capacidad para cambiar el mundo o destruirlo, y ese juego constante lo pone en cuerpo de un personaje tan gracioso como peligroso.\n\n![]({{INLINE_IMAGE:ne-zha2-04-1024x576.jpg}})\n\nEstamos ante una película ATP con una profundidad inaudita para Occidente. Nunca se toma por estúpido al espectador, nunca se sobre-explican las cosas, los personajes están llenos de matices y cuando algo debe ser duro y crudo, no se oculta. Y sin spoilear, el giro del villano es por demás sorpresivo.\n\nCuando el escenario se vuelve bélico, la acción supera a la saga de *El Señor de los Anillos* o a la secuencia final de *Avengers Endgame*, con batallas de miles de criaturas, con situaciones sucediendo simultáneamente pero sin dejar de ser claras para la vista. La cantidad de ideas visuales de ***Ne Zha 2***: ***El renacer del alma*** es casi irresponsable.\n\n![]({{INLINE_IMAGE:ne-zha2-02-1024x576.jpg}})\n\nLa secuela logra atravesar los momentos más extravagantes y los conceptos más complejos de la mitología oriental, pero a la vez concentrarse en los sentimientos más cercanos y humanos. Un juego que logra construir a la par de un manejo matemático del ritmo, que en sus más de dos horas de metraje nunca aburre.\n\nLa familia y la búsqueda del ser como centro neurálgico, mientras que se cumplen a rajatabla todos los pasos del camino del héroe dictado por **Joseph Campbell**. ¿Y se pueden tener chistes de pedos? ¿O de pis? ¿O dragones traicionando a su líder en el infierno? ¿O demonios animalísticos vengativos? Bueno… sí, puede con todo.\n\n![]({{INLINE_IMAGE:ne-zha2-01-1024x576.jpg}})\n\n¿Es necesario ver la primera parte estrenada en 2019? Obviamente ayuda, pero los primeros cinco minutos explican lo necesario. No obstante, es tan fuerte la mitología que lo mejor es empaparse, para más placer. Claro que eso no importa a la hora de las peleas: un combo de animación y texturas perfectas, con un montaje casi diáfano que permite disfrutar de todos los movimientos con claridad y epicidad. Una maravilla para la vista.\n\n***Ne Zha 2: El renacer del alma*** no se explica sólo por sus números. Es un espectáculo más grande que la vida, que a la vez la explica desde lo más profundo de sus preguntas. Un héroe que se debate entre la luz y la oscuridad, que moriría por sus amigos o familia, y que siempre (siempre) va a luchar por lo que importa. ¿Qué mejor enseñanza para los más pequeños?"
+        }
+      ]
+    },
+    {
+      "wp_id": 14840,
+      "title": "Nadie va a escuchar tu grito: Slasher Argento",
+      "slug": "nadie-va-a-escuchar-tu-grito-slasher-argento",
+      "originalUrl": "https://elian.neftis.tv/cine/nadie-va-a-escuchar-tu-grito-slasher-argento/",
+      "publishedAt": "2025-10-02T21:00:00.000Z",
+      "createdAt": "2025-10-02T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Byron Barbieri",
+          "slug": "byron-barbieri"
+        },
+        {
+          "name": "Germán Baudino",
+          "slug": "german-baudino"
+        },
+        {
+          "name": "Mariano Cattaneo",
+          "slug": "mariano-cattaneo"
+        },
+        {
+          "name": "Nadie va a escuchar tu grito",
+          "slug": "nadie-va-a-escuchar-tu-grito"
+        },
+        {
+          "name": "reseña",
+          "slug": "resena"
+        },
+        {
+          "name": "slasher",
+          "slug": "slasher"
+        },
+        {
+          "name": "Sol Wainer",
+          "slug": "sol-wainer"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "terror argentino",
+          "slug": "terror-argentino"
+        },
+        {
+          "name": "terror nacional",
+          "slug": "terror-nacional"
+        }
+      ],
+      "description": "Se estrena en salas comerciales la nueva película de Mariano Cattaneo, director que supo trabajar con el terror religioso, el policial oscuro o la fantasía infantil. Ahora, junto a la productora Black Mandala, estrena Nadie va a escuchar tu grito con todos los elementos del subgénero slasher, pero nacional",
+      "cover": {
+        "filename": "nadie-va-a-escuchar-tu-grito-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-05/nadie-va-a-escuchar-tu-grito-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/nadie-va-a-escuchar-tu-grito-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/nadie-va-a-escuchar-tu-grito-thumbnail.jpg",
+        "alt": "",
+        "bytes": 138498
+      },
+      "inlineImages": [
+        {
+          "filename": "nadie-va-a-escuchar-tu-grito-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/nadie-va-a-escuchar-tu-grito-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/nadie-va-a-escuchar-tu-grito-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/nadie-va-a-escuchar-tu-grito-01-1024x576.jpg",
+          "bytes": 82119
+        },
+        {
+          "filename": "nadie-va-a-escuchar-tu-grito-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/nadie-va-a-escuchar-tu-grito-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/nadie-va-a-escuchar-tu-grito-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/nadie-va-a-escuchar-tu-grito-03-1024x576.jpg",
+          "bytes": 64271
+        },
+        {
+          "filename": "nadie-va-a-escuchar-tu-grito-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/nadie-va-a-escuchar-tu-grito-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/nadie-va-a-escuchar-tu-grito-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/nadie-va-a-escuchar-tu-grito-04-1024x576.jpg",
+          "bytes": 76470
+        },
+        {
+          "filename": "nadie-va-a-escuchar-tu-grito-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/nadie-va-a-escuchar-tu-grito-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/nadie-va-a-escuchar-tu-grito-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/nadie-va-a-escuchar-tu-grito-02-1024x576.jpg",
+          "bytes": 43275
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Las tropelías del asesino del mundial 90\n\nSe estrena en salas comerciales la nueva película de **Mariano Cattaneo**, director que supo trabajar con el terror religioso, el policial oscuro o la fantasía infantil. Ahora, junto a la productora *Black Mandala*, estrena ***Nadie va a escuchar tu grito*** con todos los elementos del subgénero slasher, pero nacional\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Mientras un país entero está atento al Mundial de Italia ’90, alguien aprovecha los partidos de Argentina para cometer brutales asesinatos. Micaela, una joven que trabaja en una disquería armando compilados en casete, descubre que el asesino está vinculado a su trabajo a través de una mezcla que ella misma creó y vendió. Cada partido trae una nueva víctima, y mientras intenta descubrir su identidad, Micaela ignora un detalle crucial: ¿Cuántos partidos quedan antes de que sea su turno?"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Mariano Cattaneo** nunca dejó de buscar. Desde lo márgenes, desarrolló una carrera que tuvo películas como *Incidente*, *Corazón Muerto*, *Una tumba para tres* y *La Chica Más Rara Del Mundo*. Pero finalmente con ***Nadie va a escuchar tu grito*** logró un objetivo pendiente: hacer un slasher con personalidad rioplatense.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/nadie-va-a-escuchar-tu-grito-01-1024x576.jpg)\n\nLa generación que consumió VHS entre 1980 y 1999 concibió el mundo con estrellas, líneas rojas y águilas imperialistas. *Spielberg, Lucas, Stallone, Jurassic Park, Indiana Jones, Halloween, Freddy Krueger*… nació entendiendo más el papel del *quarterback* del equipo en una película de terror, que el defensor de *El 5 de Talleres*.\n\nPor eso, la concepción del horror cinematográfico en nuestro país tuvo un camino cuesta arriba intentando encontrar el gen argento, aquello que tomaba elementos de lo consumido previamente desde Estados Unidos, pero ofreciendo una impronta propia. **Demian Rugna** lo había logrado… era el momento de ver si sucedía lo mismo con un enmascarado destripando inocentes.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/nadie-va-a-escuchar-tu-grito-03-1024x576.jpg)\n\n***Nadie va a escuchar tu grito*** es un slasher pura cepa, sigue al pie de la letra toda las reglas que hacen propio al subgénero y su verosímil: hay una *final girl*, hay un asesino del que desconocemos su rostro e intenciones, e incluso hay una escena inicial con una actor reconocido que fenece para demostrar que nadie está a salvo.\n\nPero se siente argentina. No padece de *copypastear* conceptos y situaciones para largar diatribas en español, sino que aprovecha el *ethos* del subgénero para desde allí construir una historia local. Los espacios, los elementos, las conversaciones, la música, el vestuario y esos raros peinados nuevos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/nadie-va-a-escuchar-tu-grito-04-1024x576.jpg)\n\nArgentina está atravesando el Mundial de fubol de 1990, y las calles se vacían cuando juega la celeste y blanca. Allí aparece un asesino, que aprovecha esto en tiempos de diarios y cuatro canales de televisión, para hacer sus fechorías. El silencio cómplice del «no-me-importa-estoy-viendo-fulbo» marida con el silencio de algunos mundiales anteriores, mientras que todo ese espíritu inunda la cinta de argentinidad.\n\nEl elenco, con una muy efectiva **Sol Wainer** (*Una muerte silenciosa, Perdida*) se viste para la ocasión y encarna a una juventud que luchaba contra australes que no paraban de crecer, la llegada de nuevos formatos, músicas desde lejos en inglés, y los fichines como espacio de resguardo y construcción de personalidad.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/nadie-va-a-escuchar-tu-grito-02-1024x576.jpg)\n\nCortita y al pie ***Nadie va a escuchar tu grito*** dura 80 minutos, nunca se detiene a sobre explicar algo o a abrir alguna línea argumental innecesaria. Un asesino despiadado disfruta recolectando víctimas hasta que cruza su camino con la *final girl*, desde allí todos son gritos y sangre (afortunadamente, bastante más hemoglobina de la que venimos viendo en otros productos similares desde Estados Unidos).\n\nUn *slasher* con *pedigree*, un buen manejo del ritmo, grandes cantidades de locaciones, acertado trabajo de arte y vestuario, una protagonista con carácter y personalidad, y muertes donde la cámara no escapa. ¿Qué más podemos pedir los amantes del terror? Que sea argentina… bueno, ¡Albricias!"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Las tropelías del asesino del mundial 90\n\nSe estrena en salas comerciales la nueva película de **Mariano Cattaneo**, director que supo trabajar con el terror religioso, el policial oscuro o la fantasía infantil. Ahora, junto a la productora *Black Mandala*, estrena ***Nadie va a escuchar tu grito*** con todos los elementos del subgénero slasher, pero nacional\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Mientras un país entero está atento al Mundial de Italia ’90, alguien aprovecha los partidos de Argentina para cometer brutales asesinatos. Micaela, una joven que trabaja en una disquería armando compilados en casete, descubre que el asesino está vinculado a su trabajo a través de una mezcla que ella misma creó y vendió. Cada partido trae una nueva víctima, y mientras intenta descubrir su identidad, Micaela ignora un detalle crucial: ¿Cuántos partidos quedan antes de que sea su turno?"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Mariano Cattaneo** nunca dejó de buscar. Desde lo márgenes, desarrolló una carrera que tuvo películas como *Incidente*, *Corazón Muerto*, *Una tumba para tres* y *La Chica Más Rara Del Mundo*. Pero finalmente con ***Nadie va a escuchar tu grito*** logró un objetivo pendiente: hacer un slasher con personalidad rioplatense.\n\n![]({{INLINE_IMAGE:nadie-va-a-escuchar-tu-grito-01-1024x576.jpg}})\n\nLa generación que consumió VHS entre 1980 y 1999 concibió el mundo con estrellas, líneas rojas y águilas imperialistas. *Spielberg, Lucas, Stallone, Jurassic Park, Indiana Jones, Halloween, Freddy Krueger*… nació entendiendo más el papel del *quarterback* del equipo en una película de terror, que el defensor de *El 5 de Talleres*.\n\nPor eso, la concepción del horror cinematográfico en nuestro país tuvo un camino cuesta arriba intentando encontrar el gen argento, aquello que tomaba elementos de lo consumido previamente desde Estados Unidos, pero ofreciendo una impronta propia. **Demian Rugna** lo había logrado… era el momento de ver si sucedía lo mismo con un enmascarado destripando inocentes.\n\n![]({{INLINE_IMAGE:nadie-va-a-escuchar-tu-grito-03-1024x576.jpg}})\n\n***Nadie va a escuchar tu grito*** es un slasher pura cepa, sigue al pie de la letra toda las reglas que hacen propio al subgénero y su verosímil: hay una *final girl*, hay un asesino del que desconocemos su rostro e intenciones, e incluso hay una escena inicial con una actor reconocido que fenece para demostrar que nadie está a salvo.\n\nPero se siente argentina. No padece de *copypastear* conceptos y situaciones para largar diatribas en español, sino que aprovecha el *ethos* del subgénero para desde allí construir una historia local. Los espacios, los elementos, las conversaciones, la música, el vestuario y esos raros peinados nuevos.\n\n![]({{INLINE_IMAGE:nadie-va-a-escuchar-tu-grito-04-1024x576.jpg}})\n\nArgentina está atravesando el Mundial de fubol de 1990, y las calles se vacían cuando juega la celeste y blanca. Allí aparece un asesino, que aprovecha esto en tiempos de diarios y cuatro canales de televisión, para hacer sus fechorías. El silencio cómplice del «no-me-importa-estoy-viendo-fulbo» marida con el silencio de algunos mundiales anteriores, mientras que todo ese espíritu inunda la cinta de argentinidad.\n\nEl elenco, con una muy efectiva **Sol Wainer** (*Una muerte silenciosa, Perdida*) se viste para la ocasión y encarna a una juventud que luchaba contra australes que no paraban de crecer, la llegada de nuevos formatos, músicas desde lejos en inglés, y los fichines como espacio de resguardo y construcción de personalidad.\n\n![]({{INLINE_IMAGE:nadie-va-a-escuchar-tu-grito-02-1024x576.jpg}})\n\nCortita y al pie ***Nadie va a escuchar tu grito*** dura 80 minutos, nunca se detiene a sobre explicar algo o a abrir alguna línea argumental innecesaria. Un asesino despiadado disfruta recolectando víctimas hasta que cruza su camino con la *final girl*, desde allí todos son gritos y sangre (afortunadamente, bastante más hemoglobina de la que venimos viendo en otros productos similares desde Estados Unidos).\n\nUn *slasher* con *pedigree*, un buen manejo del ritmo, grandes cantidades de locaciones, acertado trabajo de arte y vestuario, una protagonista con carácter y personalidad, y muertes donde la cámara no escapa. ¿Qué más podemos pedir los amantes del terror? Que sea argentina… bueno, ¡Albricias!"
+        }
+      ]
+    },
+    {
+      "wp_id": 14835,
+      "title": "Una batalla tras otra: Breve repaso por la historia actual",
+      "slug": "una-batalla-tras-otra-paul-thomas-anderson",
+      "originalUrl": "https://elian.neftis.tv/cine/una-batalla-tras-otra-paul-thomas-anderson/",
+      "publishedAt": "2025-09-27T21:00:00.000Z",
+      "createdAt": "2025-09-27T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Benicio Del Toro",
+          "slug": "benicio-del-toro"
+        },
+        {
+          "name": "Chase Infiniti",
+          "slug": "chase-infiniti"
+        },
+        {
+          "name": "leonardo dicaprio",
+          "slug": "leonardo-dicaprio"
+        },
+        {
+          "name": "One Battle After Another",
+          "slug": "one-battle-after-another"
+        },
+        {
+          "name": "Paul Thomas Anderson",
+          "slug": "paul-thomas-anderson"
+        },
+        {
+          "name": "Regina Hall",
+          "slug": "regina-hall"
+        },
+        {
+          "name": "reseña",
+          "slug": "resena"
+        },
+        {
+          "name": "Sean Penn",
+          "slug": "sean-penn"
+        },
+        {
+          "name": "Teyana Taylor",
+          "slug": "teyana-taylor"
+        },
+        {
+          "name": "Una batalla tras otra",
+          "slug": "una-batalla-tras-otra"
+        }
+      ],
+      "description": "Paul Thomas Anderson vuelve a la pantalla grande con una radiografía en tono sátira, qué -como lo agridulce de la realidad actual- hace reír e indigna en partes iguales. El patetismo, la progresía, los lugares concentrados de poder y las nuevas revoluciones en Una batalla tras otra.",
+      "cover": {
+        "filename": "una-batalla-tras-otra-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-05/una-batalla-tras-otra-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/una-batalla-tras-otra-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/una-batalla-tras-otra-thumbnail.jpg",
+        "alt": "",
+        "bytes": 116995
+      },
+      "inlineImages": [
+        {
+          "filename": "una-batalla-tras-otra-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/una-batalla-tras-otra-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/una-batalla-tras-otra-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/una-batalla-tras-otra-01-1024x576.jpg",
+          "bytes": 66607
+        },
+        {
+          "filename": "una-batalla-tras-otra-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/una-batalla-tras-otra-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/una-batalla-tras-otra-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/una-batalla-tras-otra-04-1024x576.jpg",
+          "bytes": 67251
+        },
+        {
+          "filename": "una-batalla-tras-otra-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/una-batalla-tras-otra-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/una-batalla-tras-otra-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/una-batalla-tras-otra-02-1024x576.jpg",
+          "bytes": 69050
+        },
+        {
+          "filename": "una-batalla-tras-otra-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/una-batalla-tras-otra-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/una-batalla-tras-otra-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/una-batalla-tras-otra-03-1024x576.jpg",
+          "bytes": 85416
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## ¡Viva la revolución!\n\n**Paul Thomas Anderson** vuelve a la pantalla grande con una radiografía en tono sátira, qué -como lo agridulce de la realidad actual- hace reír e indigna en partes iguales. El patetismo, la progresía, los lugares concentrados de poder y las nuevas revoluciones en ***Una batalla tras otra***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El revolucionario fracasado Bob (DiCaprio) vive en un estado de paranoia por culpa de los efectos de las drogas, sobreviviendo de forma aislada con su enérgica e independiente hija, Willa (Infiniti). Cuando su malvado némesis (Penn) reaparece después de 16 años y su hija desaparece, el ex radical lucha por encontrarla, padre e hija lucharan contra las consecuencias de su pasado."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine se viste de fiesta cuando **Paul Thomas Anderson** decide regalarnos su arte. Uno de esos directores capaces de convocar sólo con su nombre, un camaleon que atraviesa diversos géneros invocando una sola variable: su propia manera de ver el mundo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/una-batalla-tras-otra-01-1024x576.jpg)\n\nUna historia que funciona de excusa para todas las historias. La lucha de un padre al que el título y la vida le quedan algo grande, pero que su propio patetismo *naive* es el motor benigno para salvar el mundo. Un militar por demás limítrofe, que ante el menor atisbo de poder se convierte en una máquina de sortear la ley. Y luego, muchos héroes impensados, callados, en los márgenes, siempre disponibles.\n\nYa desde el primer plano de la película, cuando el seguimiento de la cámara a un personaje se divide en un montaje interno con una banda de inmigrantes a la izquierda del plano y a uno de los revolucionarios a la derecha sobre un puente, nos damos cuenta que estamos ante el material con el que se hace el CINE.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/una-batalla-tras-otra-04-1024x576.jpg)\n\nPero eso no es suficiente, ya que el cine es un arte complejo y plural. Y allí aparece la vida, los actores, la encarnación de una visión reflejada en un tridente masculino imparable (**Leonardo DiCaprio, Sean Penn** y **Benicio Del Toro**) y una sangre joven femenina, brillante y exaltada (**Regina Hall, Teyana Taylor** y sobre todo la recién llegada **Chase Infiniti**).\n\nPTA (iniciales inconfudibles del director) sabe jugar el juego de la comunicación, y ***Una batalla tras otra*** es tanto una historia cargada y tensa, llena de momentos desesperantes y risas incómodas, cómo también una radiografía mordaz sobre la Estados Unidos que nadie quiere retratar, por miedo a seguir bajándola del pedestal que el capitalismo la colocó.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/una-batalla-tras-otra-02-1024x576.jpg)\n\n*Homeland Security,* o la Seguridad Interna es de esas preocupaciones que cambió el modo de ver el mundo en el 2001. Desde la caída de las torres, el peor enemigo es el que está adentro, aquel que puede ser un vecino. Y allí aparece el grupo paramilitar de izquierda *French 75*, que tiene ideas revolucionarias para cambiar hacia algo mejor, pero olvidan estar compuestos por seres humanos.\n\nY el dominó que se activa: una traición, un hombre obesionado, un escondite y el paso del tiempo para demostrar que aunque pasen 16 años, casi todo sigue igual. PTA educa que no hay «buenos y malos», sino un sistema frenético y sombrío que excluye y no deja de excluir.\n\nY que cada día hay héroes anónimos batallando desde las sombras para cuidar a quienes nadie cuida.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/una-batalla-tras-otra-03-1024x576.jpg)\n\n***Una batalla tras otra*** es un vademecum cinematográfico, el uso de la temporalidad, los planos precisos con el tiempo justo, el montaje como creador de tensión, el humor físico con el timing perfecto, los planos-secuencia estudiados hasta el milímetro. Quizás puede criticarse algo lo excedido del metraje, pero el resto es una experiencia recomendable en el cine, donde ocurre la magia.\n\nQuizás sea la natural decisión de DiCaprio por proyectos exitosos, la fortaleza actoral de Penn o la sutil ironía de Del Toro, o tal vez que la presencia de un autor con voz propia y visión tan efectiva como un *sniper*, pero cada película de **Paul Thomas Anderson** sigue siendo una apuesta a ganador absoluta."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## ¡Viva la revolución!\n\n**Paul Thomas Anderson** vuelve a la pantalla grande con una radiografía en tono sátira, qué -como lo agridulce de la realidad actual- hace reír e indigna en partes iguales. El patetismo, la progresía, los lugares concentrados de poder y las nuevas revoluciones en ***Una batalla tras otra***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El revolucionario fracasado Bob (DiCaprio) vive en un estado de paranoia por culpa de los efectos de las drogas, sobreviviendo de forma aislada con su enérgica e independiente hija, Willa (Infiniti). Cuando su malvado némesis (Penn) reaparece después de 16 años y su hija desaparece, el ex radical lucha por encontrarla, padre e hija lucharan contra las consecuencias de su pasado."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine se viste de fiesta cuando **Paul Thomas Anderson** decide regalarnos su arte. Uno de esos directores capaces de convocar sólo con su nombre, un camaleon que atraviesa diversos géneros invocando una sola variable: su propia manera de ver el mundo.\n\n![]({{INLINE_IMAGE:una-batalla-tras-otra-01-1024x576.jpg}})\n\nUna historia que funciona de excusa para todas las historias. La lucha de un padre al que el título y la vida le quedan algo grande, pero que su propio patetismo *naive* es el motor benigno para salvar el mundo. Un militar por demás limítrofe, que ante el menor atisbo de poder se convierte en una máquina de sortear la ley. Y luego, muchos héroes impensados, callados, en los márgenes, siempre disponibles.\n\nYa desde el primer plano de la película, cuando el seguimiento de la cámara a un personaje se divide en un montaje interno con una banda de inmigrantes a la izquierda del plano y a uno de los revolucionarios a la derecha sobre un puente, nos damos cuenta que estamos ante el material con el que se hace el CINE.\n\n![]({{INLINE_IMAGE:una-batalla-tras-otra-04-1024x576.jpg}})\n\nPero eso no es suficiente, ya que el cine es un arte complejo y plural. Y allí aparece la vida, los actores, la encarnación de una visión reflejada en un tridente masculino imparable (**Leonardo DiCaprio, Sean Penn** y **Benicio Del Toro**) y una sangre joven femenina, brillante y exaltada (**Regina Hall, Teyana Taylor** y sobre todo la recién llegada **Chase Infiniti**).\n\nPTA (iniciales inconfudibles del director) sabe jugar el juego de la comunicación, y ***Una batalla tras otra*** es tanto una historia cargada y tensa, llena de momentos desesperantes y risas incómodas, cómo también una radiografía mordaz sobre la Estados Unidos que nadie quiere retratar, por miedo a seguir bajándola del pedestal que el capitalismo la colocó.\n\n![]({{INLINE_IMAGE:una-batalla-tras-otra-02-1024x576.jpg}})\n\n*Homeland Security,* o la Seguridad Interna es de esas preocupaciones que cambió el modo de ver el mundo en el 2001. Desde la caída de las torres, el peor enemigo es el que está adentro, aquel que puede ser un vecino. Y allí aparece el grupo paramilitar de izquierda *French 75*, que tiene ideas revolucionarias para cambiar hacia algo mejor, pero olvidan estar compuestos por seres humanos.\n\nY el dominó que se activa: una traición, un hombre obesionado, un escondite y el paso del tiempo para demostrar que aunque pasen 16 años, casi todo sigue igual. PTA educa que no hay «buenos y malos», sino un sistema frenético y sombrío que excluye y no deja de excluir.\n\nY que cada día hay héroes anónimos batallando desde las sombras para cuidar a quienes nadie cuida.\n\n![]({{INLINE_IMAGE:una-batalla-tras-otra-03-1024x576.jpg}})\n\n***Una batalla tras otra*** es un vademecum cinematográfico, el uso de la temporalidad, los planos precisos con el tiempo justo, el montaje como creador de tensión, el humor físico con el timing perfecto, los planos-secuencia estudiados hasta el milímetro. Quizás puede criticarse algo lo excedido del metraje, pero el resto es una experiencia recomendable en el cine, donde ocurre la magia.\n\nQuizás sea la natural decisión de DiCaprio por proyectos exitosos, la fortaleza actoral de Penn o la sutil ironía de Del Toro, o tal vez que la presencia de un autor con voz propia y visión tan efectiva como un *sniper*, pero cada película de **Paul Thomas Anderson** sigue siendo una apuesta a ganador absoluta."
+        }
+      ]
+    },
+    {
+      "wp_id": 14801,
+      "title": "Camina o Muere: El largo recorrido a la nada",
+      "slug": "camina-o-muere-stephen-king",
+      "originalUrl": "https://elian.neftis.tv/cine/camina-o-muere-stephen-king/",
+      "publishedAt": "2025-09-25T23:00:00.000Z",
+      "createdAt": "2025-09-25T23:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Ben Wang",
+          "slug": "ben-wang"
+        },
+        {
+          "name": "Camina o Muere",
+          "slug": "camina-o-muere"
+        },
+        {
+          "name": "Charlie Plummer",
+          "slug": "charlie-plummer"
+        },
+        {
+          "name": "Cooper Hoffman",
+          "slug": "cooper-hoffman"
+        },
+        {
+          "name": "Francis Lawrence",
+          "slug": "francis-lawrence"
+        },
+        {
+          "name": "Judy Greer",
+          "slug": "judy-greer"
+        },
+        {
+          "name": "La larga marcha",
+          "slug": "la-larga-marcha"
+        },
+        {
+          "name": "Mark Hamill",
+          "slug": "mark-hamill"
+        },
+        {
+          "name": "Roman Griffin Davis",
+          "slug": "roman-griffin-davis"
+        },
+        {
+          "name": "Stephen King",
+          "slug": "stephen-king"
+        },
+        {
+          "name": "The Long Walk",
+          "slug": "the-long-walk"
+        }
+      ],
+      "description": "El futuro como estepa vacía y triste, el cuerpo como sacrificio de sangre y la utopía como pesimismo a cinco kilometros por hora. Stephen King actúa como oráculo de Delfos del futuro mediato en una adaptación de sus primeros textos, «Camina o Muere».",
+      "cover": {
+        "filename": "camina-o-muere-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-05/camina-o-muere-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/camina-o-muere-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/camina-o-muere-thumbnail.jpg",
+        "alt": "",
+        "bytes": 109025
+      },
+      "inlineImages": [
+        {
+          "filename": "camina-o-muere-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/camina-o-muere-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/camina-o-muere-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/camina-o-muere-01-1024x576.jpg",
+          "bytes": 101938
+        },
+        {
+          "filename": "camina-o-muere-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/camina-o-muere-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/camina-o-muere-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/camina-o-muere-02-1024x576.jpg",
+          "bytes": 68388
+        },
+        {
+          "filename": "camina-o-muere-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/camina-o-muere-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/camina-o-muere-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/camina-o-muere-03-1024x576.jpg",
+          "bytes": 101055
+        },
+        {
+          "filename": "camina-o-muere-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/camina-o-muere-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/camina-o-muere-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/camina-o-muere-04-1024x576.jpg",
+          "bytes": 50277
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El oráculo de Stephen King\n\nEl futuro como estepa vacía y triste, el cuerpo como sacrificio de sangre y la utopía como pesimismo a cinco kilometros por hora. **Stephen King** actúa como oráculo de **Delfos** del futuro mediato en una adaptación de sus primeros textos, «***Camina o Muere***«.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En un futuro distópico, cien adolescentes participan en una brutal competición conocida como «La larga marcha», donde deben caminar sin descanso: si se detienen o reducen la velocidad de la marcha, mueren. Solo uno sobrevivirá. Adaptación cinematográfica de la novela de Stephen King."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El tiempo nunca repite las cosas, pero sí las hace rimar. Por eso asusta -o adelanta lo que viene-, la adaptación del primer texto publicado de **Stephen King**, que presenta una sociedad de post-guerra donde se sacrifican jóvenes de diferentes lugares de Estados Unidos para crear un sentimiento de patriotismo y disciplinamiento. ¿Les suena a algo?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/camina-o-muere-01-1024x576.jpg)\n\n***Camina o Muere*** parece haber estado esperando en la banca de suplentes toda la vida, para estrenarse en una coyuntura que la vuelve aterradoramente relevante. La juventud como sacrificio de sangre, al igual que en tiempos de guerra, pero ahora grabados y seguidos sin cesar mientras deben caminar sin detenerse jamás.\n\nJamás quiere decir nunca, no pueden dormir ni detenerse a hacer sus necesidades básicas siquiera. La cuestión del espectáculo para entretener a las masas que observan, *matchea* a esta película con la saga de *The Hunger Games* y por ello repite a su director: **Francis Lawrence**.\n\nExperto, luego de encarar productos como *Constantine* (la que protagoniza **Keanu Reeves**), *I am Legend* o *Red Sparrow*, en la capacidad de mantener la tensión y poder llevar a la «realidad» cuestiones distópicas y alineadas a la ciencia ficción, Lawrence logra a la perfección contar una situación monótona de manera épica y con humanidad.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/camina-o-muere-02-1024x576.jpg)\n\nPorque lo que vamos a ver es a jóvenes caminando sin parar, *so pena de* detenerse y ser exterminados al instante, interactuando y ofreciendo humanidad a una situación cruel e insensible. Animales ofrecidos al entretenimiento, por un Estado que adoctrina y asusta a través de la muerte y el «sentido de patriotismo».\n\nCuando en el medio del camino uno de los adolescentes pregunta «¿se dieron cuenta que nos hacen creer que tenemos una opción de no participar, pero aquí nadie la pudo tomar?», entendemos cómo funciona ese mundo capitalista, productivista y dictatorial populista. Nada que ver con este presente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/camina-o-muere-03-1024x576.jpg)\n\nEl fuerte de ***Camina o Muere*** está en sus actuaciones, capaces de resistir un *tour de force* físico constante y una montaña rusa de emociones y cambios estructurales en su forma de ver el mundo. La incapacidad de dormir puede ser la puerta de entrada para una apertura a nuevas visiones.\n\nEs allí donde **Cooper Hoffman** vuelve a brillar (y van…), mientras que **David Jonsson** (*Alien Romulus*) se reivindica de su cyborg anodino y falto de matices. El resto del elenco no desentona, permitiendo una diversidad que da esperanza en las nuevas generaciones.\n\nY es imposible no nombrar a **Mark Hamill**, que viene de representar a otro personaje del universo de **Stephen King** (en *The Life of Chuck*), y que parece divertirse a lo grande con su villanía militar, construyendo a un dictador vestido de populista llamado **The Major** (El Mayor).\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/camina-o-muere-04-1024x576.jpg)\n\nLa crudeza y cierta morbosidad sorprende, teniendo que levantar un semáforo amarillo para ciertas almas sensibles. Asesinatos, defecaciones y vómitos en primer plano, y otras vejaciones, son moneda corriente en este retrato que nunca llega a regodearse de eso.\n\n***Camina o Muere*** usa la deshumanización como parábola del sustento que nos hace humanos. La amistad, el compañerismo, el sacrificio, el perdón, comer, dormir, cojer… Aquello que este futuro distópico quiere exterminar o borrar, ¿o estamos retratando de manera ALGO exagerada un presente tenebroso y lúgubre?\n\n¿Es acaso una advertencia? El final de la película puede que sea el grito definitivo, o un grito de atención. No vamos a parar de caminar, ¿son capaces de seguirnos el paso?"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El oráculo de Stephen King\n\nEl futuro como estepa vacía y triste, el cuerpo como sacrificio de sangre y la utopía como pesimismo a cinco kilometros por hora. **Stephen King** actúa como oráculo de **Delfos** del futuro mediato en una adaptación de sus primeros textos, «***Camina o Muere***«.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En un futuro distópico, cien adolescentes participan en una brutal competición conocida como «La larga marcha», donde deben caminar sin descanso: si se detienen o reducen la velocidad de la marcha, mueren. Solo uno sobrevivirá. Adaptación cinematográfica de la novela de Stephen King."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El tiempo nunca repite las cosas, pero sí las hace rimar. Por eso asusta -o adelanta lo que viene-, la adaptación del primer texto publicado de **Stephen King**, que presenta una sociedad de post-guerra donde se sacrifican jóvenes de diferentes lugares de Estados Unidos para crear un sentimiento de patriotismo y disciplinamiento. ¿Les suena a algo?\n\n![]({{INLINE_IMAGE:camina-o-muere-01-1024x576.jpg}})\n\n***Camina o Muere*** parece haber estado esperando en la banca de suplentes toda la vida, para estrenarse en una coyuntura que la vuelve aterradoramente relevante. La juventud como sacrificio de sangre, al igual que en tiempos de guerra, pero ahora grabados y seguidos sin cesar mientras deben caminar sin detenerse jamás.\n\nJamás quiere decir nunca, no pueden dormir ni detenerse a hacer sus necesidades básicas siquiera. La cuestión del espectáculo para entretener a las masas que observan, *matchea* a esta película con la saga de *The Hunger Games* y por ello repite a su director: **Francis Lawrence**.\n\nExperto, luego de encarar productos como *Constantine* (la que protagoniza **Keanu Reeves**), *I am Legend* o *Red Sparrow*, en la capacidad de mantener la tensión y poder llevar a la «realidad» cuestiones distópicas y alineadas a la ciencia ficción, Lawrence logra a la perfección contar una situación monótona de manera épica y con humanidad.\n\n![]({{INLINE_IMAGE:camina-o-muere-02-1024x576.jpg}})\n\nPorque lo que vamos a ver es a jóvenes caminando sin parar, *so pena de* detenerse y ser exterminados al instante, interactuando y ofreciendo humanidad a una situación cruel e insensible. Animales ofrecidos al entretenimiento, por un Estado que adoctrina y asusta a través de la muerte y el «sentido de patriotismo».\n\nCuando en el medio del camino uno de los adolescentes pregunta «¿se dieron cuenta que nos hacen creer que tenemos una opción de no participar, pero aquí nadie la pudo tomar?», entendemos cómo funciona ese mundo capitalista, productivista y dictatorial populista. Nada que ver con este presente.\n\n![]({{INLINE_IMAGE:camina-o-muere-03-1024x576.jpg}})\n\nEl fuerte de ***Camina o Muere*** está en sus actuaciones, capaces de resistir un *tour de force* físico constante y una montaña rusa de emociones y cambios estructurales en su forma de ver el mundo. La incapacidad de dormir puede ser la puerta de entrada para una apertura a nuevas visiones.\n\nEs allí donde **Cooper Hoffman** vuelve a brillar (y van…), mientras que **David Jonsson** (*Alien Romulus*) se reivindica de su cyborg anodino y falto de matices. El resto del elenco no desentona, permitiendo una diversidad que da esperanza en las nuevas generaciones.\n\nY es imposible no nombrar a **Mark Hamill**, que viene de representar a otro personaje del universo de **Stephen King** (en *The Life of Chuck*), y que parece divertirse a lo grande con su villanía militar, construyendo a un dictador vestido de populista llamado **The Major** (El Mayor).\n\n![]({{INLINE_IMAGE:camina-o-muere-04-1024x576.jpg}})\n\nLa crudeza y cierta morbosidad sorprende, teniendo que levantar un semáforo amarillo para ciertas almas sensibles. Asesinatos, defecaciones y vómitos en primer plano, y otras vejaciones, son moneda corriente en este retrato que nunca llega a regodearse de eso.\n\n***Camina o Muere*** usa la deshumanización como parábola del sustento que nos hace humanos. La amistad, el compañerismo, el sacrificio, el perdón, comer, dormir, cojer… Aquello que este futuro distópico quiere exterminar o borrar, ¿o estamos retratando de manera ALGO exagerada un presente tenebroso y lúgubre?\n\n¿Es acaso una advertencia? El final de la película puede que sea el grito definitivo, o un grito de atención. No vamos a parar de caminar, ¿son capaces de seguirnos el paso?"
+        }
+      ]
+    },
+    {
+      "wp_id": 14787,
+      "title": "Noise: Sonidos del más allá – el terror vecinal",
+      "slug": "noise-sonidos-del-mas-alla-el-terror-vecinal",
+      "originalUrl": "https://elian.neftis.tv/cine/noise-sonidos-del-mas-alla-el-terror-vecinal/",
+      "publishedAt": "2025-09-18T21:00:00.000Z",
+      "createdAt": "2025-09-18T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "corea",
+          "slug": "corea"
+        },
+        {
+          "name": "Jeon Ik-ryeong",
+          "slug": "jeon-ik-ryeong"
+        },
+        {
+          "name": "Kim Soo-jin",
+          "slug": "kim-soo-jin"
+        },
+        {
+          "name": "Lee Sun-bin",
+          "slug": "lee-sun-bin"
+        },
+        {
+          "name": "noise",
+          "slug": "noise"
+        },
+        {
+          "name": "noise - sonidos del más allá",
+          "slug": "noise-sonidos-del-mas-alla"
+        },
+        {
+          "name": "Ryu Kyung-Soo",
+          "slug": "ryu-kyung-soo"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        }
+      ],
+      "description": "Corea sigue ofreciendo opciones audiovisuales complejas, sorpresivas e inmersivas. Una historia que es tanto un relato de fantasmas, como una carta de protesta sobre la gentrificación. Y con una protagonista con una discapacidad auditiva. Esto es Noise: Sonidos del más allá.",
+      "cover": {
+        "filename": "noise-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-05/noise-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/noise-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/noise-thumbnail.jpg",
+        "alt": "",
+        "bytes": 106997
+      },
+      "inlineImages": [
+        {
+          "filename": "noise-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/noise-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/noise-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/noise-01-1024x576.jpg",
+          "bytes": 44638
+        },
+        {
+          "filename": "noise-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/noise-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/noise-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/noise-03-1024x576.jpg",
+          "bytes": 49507
+        },
+        {
+          "filename": "noise-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/noise-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/noise-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/noise-04-1024x576.jpg",
+          "bytes": 80856
+        },
+        {
+          "filename": "noise-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/noise-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/noise-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/noise-02-1024x576.jpg",
+          "bytes": 64771
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Viviendo con el sonido en mute\n\nCorea sigue ofreciendo opciones audiovisuales complejas, sorpresivas e inmersivas. Una historia que es tanto un relato de fantasmas, como una carta de protesta sobre la gentrificación. Y con una protagonista con una discapacidad auditiva. Esto es ***Noise: Sonidos del más allá***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Joo‑young, padece pérdida auditiva y vive con su hermana Joo‑hee en un edificio nuevo. Joo‑hee desaparece y Joo‑young, alarmada, vuelve desde el campo para buscarla. Pronto descubre que ruidos inexplicables emanan de las paredes, sumiéndola en una pesadilla sensorial que revela verdades horribles escondidas entre los muros."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Ya no es sorpresivo decir que las mejores narrativas vienen de oriente. Pero quizás no sea un tema de moda o gusto coyuntural, sino una construcción basada en una libertad de acción y forma de ver el mundo que cada vez se aleja más del acartonamiento yanqui.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/noise-01-1024x576.jpg)\n\nLas películas funcionan como motores de búsquedas estéticas, filosóficas y sociales. Si estos tres parámetros se cruzan en una historia eficaz, todo se convierte en una fiesta para los sentidos. ***Noise: Sonidos del más allá*** se mueve en este universo, y suma el factor del miedo.\n\nLa ópera prima de **Kim Soo-jin** utiliza una narrativa conocida por el horror oriental: el fantasma. Una dinámica reconocida que gusta de los *jumpscares*, la gente con la piel consumida y mucho pelo negro. En este caso suma la búsqueda de una protagonista, con discapacidad auditiva, de su hermana desaparecida. Un pasado doloroso, una sociedad fracturada y un secreto escondido en el fondo del capitalismo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/noise-03-1024x576.jpg)\n\n***Noise: Sonidos del más allá*** maneja un tono que desequilibra, porque nunca termina de confirmar si estamos ante un thriller o una historia con tintes fantásticos. La búsqueda pone de manifiesto un problema habitacional, vecinos con oscuras intenciones y malestar general. ¿Puede que todo sea simplemente una discusión vecinal?\n\nEn este juego de verosímiles se apoya en el universo sonoro para ofrecer una experiencia inmersiva, focalizada en su protagonista, **Joo‑young (Lee Sun-bin)**, que debe utilizar aparatos auditivos para oir, disfrutando al máximo el silencio. Ponernos en sus oídos nos mete de lleno en su mundo y la forma de vivirlo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/noise-04-1024x576.jpg)\n\nLa gentrificación es otro elemento que sale a la luz, y que está siendo la base de muchas películas coreanas. El cine como forma de retratar una coyuntura. La necesidad de vender un edificio que tiene en sus bases un basural ilegal, convierten el espacio en una tumba de silencio cómplice, una desaparición puede romper ese equilibrio.\n\nLos personajes son extremos e incómodos, y pocas veces se comportan de la manera que esperamos. Los villanos no lo son tanto, y quienes creemos pueden ser responsables se van turnando en la masacre. Es cierto que el final se adivina a partir de la segunda mitad, pero eso no corta el disfrute del camino.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/noise-02-1024x576.jpg)\n\nLa tensión como incomodidad, la familia como motor a caballo de fé, y el silencio como escudo de contención social son los pilares desde donde la película se apoya para retratar una situación que muchos coreanos viven. La cultura siendo retratada en una historia fantasmagórica.\n\n***Noise: Sonidos del más allá*** no ofrece demasiada novedad, además del tema sonoro, pero vuelve a demostrar la fortaleza y constancia de un cine oriental que tiene algo para decir. Es correcto, toma decisiones arriesgadas y ofrece un espectáculo que aterra y además ayuda a pensar. Y eso no es poca cosa."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Viviendo con el sonido en mute\n\nCorea sigue ofreciendo opciones audiovisuales complejas, sorpresivas e inmersivas. Una historia que es tanto un relato de fantasmas, como una carta de protesta sobre la gentrificación. Y con una protagonista con una discapacidad auditiva. Esto es ***Noise: Sonidos del más allá***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Joo‑young, padece pérdida auditiva y vive con su hermana Joo‑hee en un edificio nuevo. Joo‑hee desaparece y Joo‑young, alarmada, vuelve desde el campo para buscarla. Pronto descubre que ruidos inexplicables emanan de las paredes, sumiéndola en una pesadilla sensorial que revela verdades horribles escondidas entre los muros."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Ya no es sorpresivo decir que las mejores narrativas vienen de oriente. Pero quizás no sea un tema de moda o gusto coyuntural, sino una construcción basada en una libertad de acción y forma de ver el mundo que cada vez se aleja más del acartonamiento yanqui.\n\n![]({{INLINE_IMAGE:noise-01-1024x576.jpg}})\n\nLas películas funcionan como motores de búsquedas estéticas, filosóficas y sociales. Si estos tres parámetros se cruzan en una historia eficaz, todo se convierte en una fiesta para los sentidos. ***Noise: Sonidos del más allá*** se mueve en este universo, y suma el factor del miedo.\n\nLa ópera prima de **Kim Soo-jin** utiliza una narrativa conocida por el horror oriental: el fantasma. Una dinámica reconocida que gusta de los *jumpscares*, la gente con la piel consumida y mucho pelo negro. En este caso suma la búsqueda de una protagonista, con discapacidad auditiva, de su hermana desaparecida. Un pasado doloroso, una sociedad fracturada y un secreto escondido en el fondo del capitalismo.\n\n![]({{INLINE_IMAGE:noise-03-1024x576.jpg}})\n\n***Noise: Sonidos del más allá*** maneja un tono que desequilibra, porque nunca termina de confirmar si estamos ante un thriller o una historia con tintes fantásticos. La búsqueda pone de manifiesto un problema habitacional, vecinos con oscuras intenciones y malestar general. ¿Puede que todo sea simplemente una discusión vecinal?\n\nEn este juego de verosímiles se apoya en el universo sonoro para ofrecer una experiencia inmersiva, focalizada en su protagonista, **Joo‑young (Lee Sun-bin)**, que debe utilizar aparatos auditivos para oir, disfrutando al máximo el silencio. Ponernos en sus oídos nos mete de lleno en su mundo y la forma de vivirlo.\n\n![]({{INLINE_IMAGE:noise-04-1024x576.jpg}})\n\nLa gentrificación es otro elemento que sale a la luz, y que está siendo la base de muchas películas coreanas. El cine como forma de retratar una coyuntura. La necesidad de vender un edificio que tiene en sus bases un basural ilegal, convierten el espacio en una tumba de silencio cómplice, una desaparición puede romper ese equilibrio.\n\nLos personajes son extremos e incómodos, y pocas veces se comportan de la manera que esperamos. Los villanos no lo son tanto, y quienes creemos pueden ser responsables se van turnando en la masacre. Es cierto que el final se adivina a partir de la segunda mitad, pero eso no corta el disfrute del camino.\n\n![]({{INLINE_IMAGE:noise-02-1024x576.jpg}})\n\nLa tensión como incomodidad, la familia como motor a caballo de fé, y el silencio como escudo de contención social son los pilares desde donde la película se apoya para retratar una situación que muchos coreanos viven. La cultura siendo retratada en una historia fantasmagórica.\n\n***Noise: Sonidos del más allá*** no ofrece demasiada novedad, además del tema sonoro, pero vuelve a demostrar la fortaleza y constancia de un cine oriental que tiene algo para decir. Es correcto, toma decisiones arriesgadas y ofrece un espectáculo que aterra y además ayuda a pensar. Y eso no es poca cosa."
+        }
+      ]
+    },
+    {
+      "wp_id": 14776,
+      "title": "Together: Juntos hasta la muerte – Al principio, fueron dos",
+      "slug": "together-juntos-hasta-la-muerte-alison-brie",
+      "originalUrl": "https://elian.neftis.tv/cine/together-juntos-hasta-la-muerte-alison-brie/",
+      "publishedAt": "2025-09-12T21:00:00.000Z",
+      "createdAt": "2025-09-12T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Alison Brie",
+          "slug": "alison-brie"
+        },
+        {
+          "name": "Body Horror",
+          "slug": "body-horror"
+        },
+        {
+          "name": "Dave Franco",
+          "slug": "dave-franco"
+        },
+        {
+          "name": "Michael Shanks",
+          "slug": "michael-shanks"
+        },
+        {
+          "name": "Together",
+          "slug": "together"
+        },
+        {
+          "name": "Together: Juntos hasta la muerte",
+          "slug": "together-juntos-hasta-la-muerte"
+        }
+      ],
+      "description": "Llega a los cines argentinos una de las películas más comentadas de los últimos meses. Michael Shanks consagra una ópera prima cargada de body horror, problemáticas actuales y preguntas filosóficas tan antiguas como el amor, en Together: Juntos hasta la muerte.",
+      "cover": {
+        "filename": "together-juntos-hasta-la-muerte-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-05/together-juntos-hasta-la-muerte-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/together-juntos-hasta-la-muerte-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/together-juntos-hasta-la-muerte-thumbnail.jpg",
+        "alt": "",
+        "bytes": 178743
+      },
+      "inlineImages": [
+        {
+          "filename": "together-juntos-hasta-la-muerte-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/together-juntos-hasta-la-muerte-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/together-juntos-hasta-la-muerte-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/together-juntos-hasta-la-muerte-04-1024x576.jpg",
+          "bytes": 46900
+        },
+        {
+          "filename": "together-juntos-hasta-la-muerte-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/together-juntos-hasta-la-muerte-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/together-juntos-hasta-la-muerte-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/together-juntos-hasta-la-muerte-03-1024x576.jpg",
+          "bytes": 63692
+        },
+        {
+          "filename": "together-juntos-hasta-la-muerte-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/together-juntos-hasta-la-muerte-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/together-juntos-hasta-la-muerte-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/together-juntos-hasta-la-muerte-02-1024x576.jpg",
+          "bytes": 40935
+        },
+        {
+          "filename": "together-juntos-hasta-la-muerte-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/together-juntos-hasta-la-muerte-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/together-juntos-hasta-la-muerte-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-05/together-juntos-hasta-la-muerte-01-1024x576.jpg",
+          "bytes": 70116
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## ¿Platón tenía razón?\n\nLlega a los cines argentinos una de las películas más comentadas de los últimos meses. **Michael Shanks** consagra una ópera prima cargada de *body horror*, problemáticas actuales y preguntas filosóficas tan antiguas como el amor, en ***Together: Juntos hasta la muerte***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Tras mudarse al campo en busca de una nueva vida, una pareja comienza a experimentar fenómenos sobrenaturales que no solo alteran su vínculo, sino también su percepción de la relación… y de sí mismos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "La mayoría de las reseñas de este sitio arrancan hablando sobre el agotamiento actual del cine estadounidense, basado en franquicias, remakes y universos compartidos. Por eso es celebratoria la aparición de una película como ***Together: Juntos hasta la muerte*** para inocular sangre fresca a una industria algo desgastada.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/together-juntos-hasta-la-muerte-04-1024x576.jpg)\n\n***Together: Juntos hasta la muerte*** no es una película de terror. Tiene secuencias que buscan generar terror, más ligadas al *body horror* (que se volvió *mainstream* luego del éxito de *La Sustancia*) y como forma de poner en valor una idea que subyace, una suerte de sótano oscuro que opera desde las sombras: la dificultad del compromiso y el amor en tiempos modernos.\n\n¿Es entonces una historia de amor? Es algo similar a un tratado filosófico sobre esa idea platónica que al inicio de los tiempos el hombre y la mujer no existían escindidos uno del otro, sino que eran perfectos en su conjunto y completitud. Separados, se debilitaron, y es la razón por la que buscamos el amor para no sentirnos incompletos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/together-juntos-hasta-la-muerte-03-1024x576.jpg)\n\nEsta idea, algo perimida en tiempos de ruptura de binomios deterministas, encuentra su vuelo en la literalidad de este concepto: **Tim (Dave Franco)** y **Millie (Alison Brie)** son una pareja que luego de encontrar una cueva con un líquido extraño, comienzan a notar que sus cuerpos buscan mezclarse… literalmente.\n\nLo interesante, y juego que funciona también para incomodarnos en el punto de vista e ir cambiando de favorito en la relación, es que a pesar de ser una pareja heteronormativa ella lleva la «energía masculina» y él «la femenina». Millie al principio parece intensa, mandona incluso, pero es quien lleva adelante la relación, toma las decisiones y hace que la cosa avance. Pragmatismo puro.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/together-juntos-hasta-la-muerte-02-1024x576.jpg)\n\nTim en cambio, siempre parece estancado, depresivo y se lo pinta como un soñador utópico que no toma ninguna decisión y no deja de quejarse. El juego pone de manifiesto la idea que existe sobre el rol del hombre y la mujer en las relaciones del cine, y lo hace de manera sutil y efectiva.\n\nLo de **Alison Brie** es espectacular, el camino recorrido por la actriz desde *Community* es de celebrar, **Dave Franco** repite alguno de sus lugares comunes pero se favorece de un guión sólido que va ofreciendo información a cuentagotas, con buenos momentos de tensión y hemoglobina.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/together-juntos-hasta-la-muerte-01-1024x576.jpg)\n\nLa tríada se completa con **Jamie (Damon Herriman)** que oficia de oráculo oscuro lleno de matices, en este proceso de transformación que lleva a cabo la pareja. Una pareja que va a enfrentarse ante el terror de haber tomado una decisión en conjunto de comprometerse, en tiempos donde el miedo y «la libertad» son moneda corriente. Nuevamente el género fantástico discutiendo la coyuntura a través de la narrativa.\n\n***Together: Juntos hasta la muerte*** es un brisa de aire fresco, una historia contenida pero efectiva, que se cocina a fuego lento y que es coherente y verosímil hasta el final. Una experiencia tensionante y asfixiante sobre el miedo al compromiso y las eternas preguntas que nos persiguen hace más de dos mil años… esas que siguen ahí, en alguna cueva escondida."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## ¿Platón tenía razón?\n\nLlega a los cines argentinos una de las películas más comentadas de los últimos meses. **Michael Shanks** consagra una ópera prima cargada de *body horror*, problemáticas actuales y preguntas filosóficas tan antiguas como el amor, en ***Together: Juntos hasta la muerte***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Tras mudarse al campo en busca de una nueva vida, una pareja comienza a experimentar fenómenos sobrenaturales que no solo alteran su vínculo, sino también su percepción de la relación… y de sí mismos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "La mayoría de las reseñas de este sitio arrancan hablando sobre el agotamiento actual del cine estadounidense, basado en franquicias, remakes y universos compartidos. Por eso es celebratoria la aparición de una película como ***Together: Juntos hasta la muerte*** para inocular sangre fresca a una industria algo desgastada.\n\n![]({{INLINE_IMAGE:together-juntos-hasta-la-muerte-04-1024x576.jpg}})\n\n***Together: Juntos hasta la muerte*** no es una película de terror. Tiene secuencias que buscan generar terror, más ligadas al *body horror* (que se volvió *mainstream* luego del éxito de *La Sustancia*) y como forma de poner en valor una idea que subyace, una suerte de sótano oscuro que opera desde las sombras: la dificultad del compromiso y el amor en tiempos modernos.\n\n¿Es entonces una historia de amor? Es algo similar a un tratado filosófico sobre esa idea platónica que al inicio de los tiempos el hombre y la mujer no existían escindidos uno del otro, sino que eran perfectos en su conjunto y completitud. Separados, se debilitaron, y es la razón por la que buscamos el amor para no sentirnos incompletos.\n\n![]({{INLINE_IMAGE:together-juntos-hasta-la-muerte-03-1024x576.jpg}})\n\nEsta idea, algo perimida en tiempos de ruptura de binomios deterministas, encuentra su vuelo en la literalidad de este concepto: **Tim (Dave Franco)** y **Millie (Alison Brie)** son una pareja que luego de encontrar una cueva con un líquido extraño, comienzan a notar que sus cuerpos buscan mezclarse… literalmente.\n\nLo interesante, y juego que funciona también para incomodarnos en el punto de vista e ir cambiando de favorito en la relación, es que a pesar de ser una pareja heteronormativa ella lleva la «energía masculina» y él «la femenina». Millie al principio parece intensa, mandona incluso, pero es quien lleva adelante la relación, toma las decisiones y hace que la cosa avance. Pragmatismo puro.\n\n![]({{INLINE_IMAGE:together-juntos-hasta-la-muerte-02-1024x576.jpg}})\n\nTim en cambio, siempre parece estancado, depresivo y se lo pinta como un soñador utópico que no toma ninguna decisión y no deja de quejarse. El juego pone de manifiesto la idea que existe sobre el rol del hombre y la mujer en las relaciones del cine, y lo hace de manera sutil y efectiva.\n\nLo de **Alison Brie** es espectacular, el camino recorrido por la actriz desde *Community* es de celebrar, **Dave Franco** repite alguno de sus lugares comunes pero se favorece de un guión sólido que va ofreciendo información a cuentagotas, con buenos momentos de tensión y hemoglobina.\n\n![]({{INLINE_IMAGE:together-juntos-hasta-la-muerte-01-1024x576.jpg}})\n\nLa tríada se completa con **Jamie (Damon Herriman)** que oficia de oráculo oscuro lleno de matices, en este proceso de transformación que lleva a cabo la pareja. Una pareja que va a enfrentarse ante el terror de haber tomado una decisión en conjunto de comprometerse, en tiempos donde el miedo y «la libertad» son moneda corriente. Nuevamente el género fantástico discutiendo la coyuntura a través de la narrativa.\n\n***Together: Juntos hasta la muerte*** es un brisa de aire fresco, una historia contenida pero efectiva, que se cocina a fuego lento y que es coherente y verosímil hasta el final. Una experiencia tensionante y asfixiante sobre el miedo al compromiso y las eternas preguntas que nos persiguen hace más de dos mil años… esas que siguen ahí, en alguna cueva escondida."
+        }
+      ]
+    }
+  ]
+}

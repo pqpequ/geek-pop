@@ -1,0 +1,1260 @@
+{
+  "batch": "Batch 10",
+  "batchNumber": 10,
+  "generatedAt": "2026-12-05T13:25:47.266Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-10",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 14248,
+      "title": "El Conde de Montecristo – Un plato helado",
+      "slug": "el-conde-de-montecristo-un-plato-helado",
+      "originalUrl": "https://elian.neftis.tv/cine/el-conde-de-montecristo-un-plato-helado/",
+      "publishedAt": "2025-01-10T00:00:00.000Z",
+      "createdAt": "2025-01-10T00:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Alejandro Dumas",
+          "slug": "alejandro-dumas"
+        },
+        {
+          "name": "Alexandre de La Patellière",
+          "slug": "alexandre-de-la-patelliere"
+        },
+        {
+          "name": "El Conde de Montecristo",
+          "slug": "el-conde-de-montecristo"
+        },
+        {
+          "name": "Matthieu Delaporte",
+          "slug": "matthieu-delaporte"
+        },
+        {
+          "name": "Pierre Niney",
+          "slug": "pierre-niney"
+        }
+      ],
+      "description": "Luego del éxito de la versión de los Tres Mosqueteros, que se estrenó el año pasado, el cine francés vuelve a sus fuentes clásicas para contar nuevamente la historia de venganza definitiva. Con un nivel de producción y actuaciones a la altura, El Conde de Montecristo renace.",
+      "cover": {
+        "filename": "el-conde-de-montecristo-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-10/el-conde-de-montecristo-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-conde-de-montecristo-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-conde-de-montecristo-thumb.jpg",
+        "alt": "",
+        "bytes": 108193
+      },
+      "inlineImages": [
+        {
+          "filename": "el-conde-de-montecristo-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-conde-de-montecristo-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-conde-de-montecristo-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/el-conde-de-montecristo-01-1024x576.jpg",
+          "bytes": 124741
+        },
+        {
+          "filename": "el-conde-de-montecristo-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-conde-de-montecristo-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-conde-de-montecristo-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/el-conde-de-montecristo-03-1024x576.jpg",
+          "bytes": 75733
+        },
+        {
+          "filename": "el-conde-de-montecristo-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-conde-de-montecristo-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-conde-de-montecristo-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/el-conde-de-montecristo-04-1024x576.jpg",
+          "bytes": 145168
+        },
+        {
+          "filename": "el-conde-de-montecristo-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-conde-de-montecristo-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-conde-de-montecristo-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/el-conde-de-montecristo-02-1024x576.jpg",
+          "bytes": 64090
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La venganza nunca es buena, mata el alma y la envenena\n\nLuego del éxito de la versión de los *Tres Mosqueteros*, que se estrenó el año pasado, el cine francés vuelve a sus fuentes clásicas para contar nuevamente la historia de venganza definitiva. Con un nivel de producción y actuaciones a la altura, ***El Conde de Montecristo*** renace.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Edmundo Dantès, un joven marinero de 19 años, está a punto de alcanzar el sueño de su vida: casarse con Mercedes Herrera y convertirse en capitán de su barco. Sin embargo, lo acusan falsamente de conspirar a favor de Napoleón Bonaparte. Encerrado durante 14 años en la prisión del Château d’If, Dantès logra escapar gracias a un audaz plan y se apodera de un tesoro escondido en la isla de Montecristo. Ahora, bajo una nueva identidad, trazará un elaborado plan para vengarse de aquellos que destruyeron su vida."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay historias que son eternas. Aquellas que apelan a lo más brutal y animal de nuestra concepción como humanos, aquello que nos acerca más a lo animal de nuestra existencia. Y dos son los tópicos que siempre las circundan: el amor y la muerte.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-conde-de-montecristo-01-1024x576.jpg)\n\n***El Conde de Montecristo***, historia pergeñada en 1884 por **Alejandro Dumas**, sigue siendo actual. Y lo hace apelando a esos dos sentimientos, el alfa y omega de nuestros destinos, pero encadenados por una unión poderosa y eterna: la venganza.\n\nExiste desde el amor, acaba en la muerte, y es guiada por la venganza. Por eso mismo se siente siempre moderna.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-conde-de-montecristo-03-1024x576.jpg)\n\n**Matthieu Delaporte** y **Alexandre de La Patellière** dirigen una super producción gigantesca, luego de su éxito como guionistas de las dos películas de los Tres Mosqueteros estrenadas el año pasado: *Los tres mosqueteros: D’Artagnan* y *Los tres mosqueteros: Milady*.\n\nY vuelven a apostar por lo mismo: un cuidado en el arte y los vestuarios, y un nulo escatimar en el presupuesto. El Conde de Montecristo se ve y se siente inmensa. Desde las primeras secuencias donde vemos un puerto de 1800 con cientos de extras sabemos lo que nos vamos a encontrar: un *blockbuster* con aroma a Europa.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-conde-de-montecristo-04-1024x576.jpg)\n\nPero nada funciona si la actuación no está a la altura de la producción, y más en una historia de tres horas donde su protagonista atraviesa más estadios y sufrimiento que *La Pasión de Cristo*. Ahí es donde aparece **Pierre Niney**, dando una interpretación plagada de matices, donde el cuerpo se pone al servicio del relato.\n\nEl resto del elenco dan en el clavo, pero es imposible no centrar la atención en el Conde. Observar su transición desde la ingenuidad adolescente, al cinismo vengativo adulto más estratégico y frío es tan disfrutable como ser testigos de su plan programado.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-conde-de-montecristo-02-1024x576.jpg)\n\nLo más complejo es su duración, en tiempos de tik toks encerrarse en una sala durante más de tres horas puede parecer un sufrimiento; pero El Conde de Montecristo paga bien por ello. El relato, ya mítico a estas alturas, va encadenando todo con tanta rigurosidad, que nada parece sobrar.\n\nLos clásicos siempre van a seguir sonando, y la venganza como un plato frío siempre va a seguir sirviéndose. *Aggiornarse* a los tiempos modernos, y hacerlo con respeto a la obra original no hace más que enaltecer una película que podrá seguir disfrutándose en el tiempo. Como toda obra perenne que se precie de tal."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La venganza nunca es buena, mata el alma y la envenena\n\nLuego del éxito de la versión de los *Tres Mosqueteros*, que se estrenó el año pasado, el cine francés vuelve a sus fuentes clásicas para contar nuevamente la historia de venganza definitiva. Con un nivel de producción y actuaciones a la altura, ***El Conde de Montecristo*** renace.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Edmundo Dantès, un joven marinero de 19 años, está a punto de alcanzar el sueño de su vida: casarse con Mercedes Herrera y convertirse en capitán de su barco. Sin embargo, lo acusan falsamente de conspirar a favor de Napoleón Bonaparte. Encerrado durante 14 años en la prisión del Château d’If, Dantès logra escapar gracias a un audaz plan y se apodera de un tesoro escondido en la isla de Montecristo. Ahora, bajo una nueva identidad, trazará un elaborado plan para vengarse de aquellos que destruyeron su vida."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay historias que son eternas. Aquellas que apelan a lo más brutal y animal de nuestra concepción como humanos, aquello que nos acerca más a lo animal de nuestra existencia. Y dos son los tópicos que siempre las circundan: el amor y la muerte.\n\n![]({{INLINE_IMAGE:el-conde-de-montecristo-01-1024x576.jpg}})\n\n***El Conde de Montecristo***, historia pergeñada en 1884 por **Alejandro Dumas**, sigue siendo actual. Y lo hace apelando a esos dos sentimientos, el alfa y omega de nuestros destinos, pero encadenados por una unión poderosa y eterna: la venganza.\n\nExiste desde el amor, acaba en la muerte, y es guiada por la venganza. Por eso mismo se siente siempre moderna.\n\n![]({{INLINE_IMAGE:el-conde-de-montecristo-03-1024x576.jpg}})\n\n**Matthieu Delaporte** y **Alexandre de La Patellière** dirigen una super producción gigantesca, luego de su éxito como guionistas de las dos películas de los Tres Mosqueteros estrenadas el año pasado: *Los tres mosqueteros: D’Artagnan* y *Los tres mosqueteros: Milady*.\n\nY vuelven a apostar por lo mismo: un cuidado en el arte y los vestuarios, y un nulo escatimar en el presupuesto. El Conde de Montecristo se ve y se siente inmensa. Desde las primeras secuencias donde vemos un puerto de 1800 con cientos de extras sabemos lo que nos vamos a encontrar: un *blockbuster* con aroma a Europa.\n\n![]({{INLINE_IMAGE:el-conde-de-montecristo-04-1024x576.jpg}})\n\nPero nada funciona si la actuación no está a la altura de la producción, y más en una historia de tres horas donde su protagonista atraviesa más estadios y sufrimiento que *La Pasión de Cristo*. Ahí es donde aparece **Pierre Niney**, dando una interpretación plagada de matices, donde el cuerpo se pone al servicio del relato.\n\nEl resto del elenco dan en el clavo, pero es imposible no centrar la atención en el Conde. Observar su transición desde la ingenuidad adolescente, al cinismo vengativo adulto más estratégico y frío es tan disfrutable como ser testigos de su plan programado.\n\n![]({{INLINE_IMAGE:el-conde-de-montecristo-02-1024x576.jpg}})\n\nLo más complejo es su duración, en tiempos de tik toks encerrarse en una sala durante más de tres horas puede parecer un sufrimiento; pero El Conde de Montecristo paga bien por ello. El relato, ya mítico a estas alturas, va encadenando todo con tanta rigurosidad, que nada parece sobrar.\n\nLos clásicos siempre van a seguir sonando, y la venganza como un plato frío siempre va a seguir sirviéndose. *Aggiornarse* a los tiempos modernos, y hacerlo con respeto a la obra original no hace más que enaltecer una película que podrá seguir disfrutándose en el tiempo. Como toda obra perenne que se precie de tal."
+        }
+      ]
+    },
+    {
+      "wp_id": 14209,
+      "title": "Mufasa: El rey león",
+      "slug": "mufasa-el-rey-leon",
+      "originalUrl": "https://elian.neftis.tv/cine/mufasa-el-rey-leon/",
+      "publishedAt": "2024-12-19T22:00:00.000Z",
+      "createdAt": "2024-12-19T22:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Barry Jenkins",
+          "slug": "barry-jenkins"
+        },
+        {
+          "name": "disney",
+          "slug": "disney"
+        },
+        {
+          "name": "el rey leon",
+          "slug": "el-rey-leon"
+        },
+        {
+          "name": "kiara",
+          "slug": "kiara"
+        },
+        {
+          "name": "Lin-Manuel Miranda",
+          "slug": "lin-manuel-miranda"
+        },
+        {
+          "name": "mufasa",
+          "slug": "mufasa"
+        },
+        {
+          "name": "mufasa el rey leon",
+          "slug": "mufasa-el-rey-leon"
+        },
+        {
+          "name": "simba",
+          "slug": "simba"
+        }
+      ],
+      "description": "La versión live action de El rey león consigue una secuela / precuela que olvida las secuelas de la original animada, pero las homenajea. La historia de origen de Mufasa, el padre de Simba, y el futuro del nuevo reino. Es hora de volver al lugar que siempre ilumina el sol en Mufasa: El rey león.",
+      "cover": {
+        "filename": "mufasa-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-10/mufasa-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mufasa-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mufasa-thumbnail.jpg",
+        "alt": "",
+        "bytes": 101473
+      },
+      "inlineImages": [
+        {
+          "filename": "mufasa-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mufasa-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mufasa-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/mufasa-03-1024x576.jpg",
+          "bytes": 60381
+        },
+        {
+          "filename": "mufasa-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mufasa-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mufasa-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/mufasa-02-1024x576.jpg",
+          "bytes": 69103
+        },
+        {
+          "filename": "mufasa-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mufasa-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mufasa-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/mufasa-01-1024x576.jpg",
+          "bytes": 67635
+        },
+        {
+          "filename": "mufasa-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mufasa-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mufasa-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/mufasa-04-1024x576.jpg",
+          "bytes": 96753
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## ¿Todo tiempo pasado fue mejor?\n\nLa versión *live action* de *El rey león* consigue una secuela / precuela que olvida las secuelas de la original animada, pero las homenajea. La historia de origen de **Mufasa**, el padre de **Simba**, y el futuro del nuevo reino. Es hora de volver al lugar que siempre ilumina el sol en ***Mufasa: El rey león***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Rafiki es el encargado de transmitir la leyenda del inesperado ascenso del amado rey de las Tierras del Orgullo presentando a un cachorro huérfano llamado Mufasa, un simpático león llamado Taka, heredero de un linaje real, y su viaje junto a un extraordinario grupo de excluidos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Cuando **Jon Favreau** revivió el mito de Simba en 2019 nadie esperaba que continuara en una secuela. Pero el mundo de las franquicias está más vivo que nunca, y nos mete de lleno en la historia de origen del padre del nuevo rey.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/mufasa-03-1024x576.jpg)\n\nEl director **Barry Jenkins** decidió disfrazar de secuela a una precuela (o al revés). La historia en un principio se centra en **Kiara** -la hija de **Simba** y **Nala**-, que queda sola en el reino cuando sus padres van a parir en la lejanía.\n\nLa historia recoge elementos de la segunda y tercera parte de la historia animada original. Por un lado mostrando el futuro de la hija de Simba, y por el otro con la reinterpretación de una narración en manos de **Timón** y **Pumba**. A esto, se suma el reconocido **Lin-Manuel Miranda** con nuevas canciones originales.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/mufasa-02-1024x576.jpg)\n\nEn medio de una tormenta, **Rafiki** y el par de humoristas (que no sólo se encargan de darle el toque de comedia, sino que rompen la cuarta pared todo el tiempo) aprovechan para contar la historia de origen del patriarca del reino que falleció por una estampida y una traición.\n\nTraición que es de lo más flojo de la narrativa, ya que *Taka* -que se convierte en hermano postizo de Mufasa- acompaña al protagonista todo el tiempo, hasta traicionar y recibir una cicatriz en la cara. Cicatriz se dice **Scar** en inglés. Bueno…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/mufasa-01-1024x576.jpg)\n\nA nivel visual Mufasa: El rey león es deslumbrante. Luego de una mala experiencia con el apego «realista» del primer experimento, aquí los personajes tienen expresiones similares a la animación, pero sin olvidar su faceta más animal. Los colores, las texturas y el agua (elemento vital de la historia) son de una calidad superior.\n\nEl gran problema radica en la narrativa. La historia no genera ningún tipo de tensión porque al ser una precuela nada puede sorprender. Eso podría haberse solucionado con una profundización en el vínculo de «los hermanos» o en la historia de Kiara, pero la película no explota eso.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/mufasa-04-1024x576.jpg)\n\nTodo es obvio y desordenado. El recurso de que todo sea una anécdota contada por Rafiki hace que las cosas se sucedan de manera arbitraria y antojadiza. Con volver al presente ya está todo listo para ir a donde querramos del pasado. Y con esa falta de encadenamiento, el relato queda caótico y sin desarrollo.\n\nMufasa: El rey león mejora lo gráfico de su antecesora, pero al quedar atrapada entre una precuela-secuela la historia se resiente haciendo que todo sea correcto pero monótono. Ni las canciones, ni el final (que debería emocionar) terminan de emocionar. ¿Un mal de época?"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## ¿Todo tiempo pasado fue mejor?\n\nLa versión *live action* de *El rey león* consigue una secuela / precuela que olvida las secuelas de la original animada, pero las homenajea. La historia de origen de **Mufasa**, el padre de **Simba**, y el futuro del nuevo reino. Es hora de volver al lugar que siempre ilumina el sol en ***Mufasa: El rey león***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Rafiki es el encargado de transmitir la leyenda del inesperado ascenso del amado rey de las Tierras del Orgullo presentando a un cachorro huérfano llamado Mufasa, un simpático león llamado Taka, heredero de un linaje real, y su viaje junto a un extraordinario grupo de excluidos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Cuando **Jon Favreau** revivió el mito de Simba en 2019 nadie esperaba que continuara en una secuela. Pero el mundo de las franquicias está más vivo que nunca, y nos mete de lleno en la historia de origen del padre del nuevo rey.\n\n![]({{INLINE_IMAGE:mufasa-03-1024x576.jpg}})\n\nEl director **Barry Jenkins** decidió disfrazar de secuela a una precuela (o al revés). La historia en un principio se centra en **Kiara** -la hija de **Simba** y **Nala**-, que queda sola en el reino cuando sus padres van a parir en la lejanía.\n\nLa historia recoge elementos de la segunda y tercera parte de la historia animada original. Por un lado mostrando el futuro de la hija de Simba, y por el otro con la reinterpretación de una narración en manos de **Timón** y **Pumba**. A esto, se suma el reconocido **Lin-Manuel Miranda** con nuevas canciones originales.\n\n![]({{INLINE_IMAGE:mufasa-02-1024x576.jpg}})\n\nEn medio de una tormenta, **Rafiki** y el par de humoristas (que no sólo se encargan de darle el toque de comedia, sino que rompen la cuarta pared todo el tiempo) aprovechan para contar la historia de origen del patriarca del reino que falleció por una estampida y una traición.\n\nTraición que es de lo más flojo de la narrativa, ya que *Taka* -que se convierte en hermano postizo de Mufasa- acompaña al protagonista todo el tiempo, hasta traicionar y recibir una cicatriz en la cara. Cicatriz se dice **Scar** en inglés. Bueno…\n\n![]({{INLINE_IMAGE:mufasa-01-1024x576.jpg}})\n\nA nivel visual Mufasa: El rey león es deslumbrante. Luego de una mala experiencia con el apego «realista» del primer experimento, aquí los personajes tienen expresiones similares a la animación, pero sin olvidar su faceta más animal. Los colores, las texturas y el agua (elemento vital de la historia) son de una calidad superior.\n\nEl gran problema radica en la narrativa. La historia no genera ningún tipo de tensión porque al ser una precuela nada puede sorprender. Eso podría haberse solucionado con una profundización en el vínculo de «los hermanos» o en la historia de Kiara, pero la película no explota eso.\n\n![]({{INLINE_IMAGE:mufasa-04-1024x576.jpg}})\n\nTodo es obvio y desordenado. El recurso de que todo sea una anécdota contada por Rafiki hace que las cosas se sucedan de manera arbitraria y antojadiza. Con volver al presente ya está todo listo para ir a donde querramos del pasado. Y con esa falta de encadenamiento, el relato queda caótico y sin desarrollo.\n\nMufasa: El rey león mejora lo gráfico de su antecesora, pero al quedar atrapada entre una precuela-secuela la historia se resiente haciendo que todo sea correcto pero monótono. Ni las canciones, ni el final (que debería emocionar) terminan de emocionar. ¿Un mal de época?"
+        }
+      ]
+    },
+    {
+      "wp_id": 14193,
+      "title": "Moana 2: El encanto de conocer el mundo",
+      "slug": "moana-2-el-encanto-de-conocer-el-mundo",
+      "originalUrl": "https://elian.neftis.tv/cine/moana-2-el-encanto-de-conocer-el-mundo/",
+      "publishedAt": "2024-11-27T18:39:57.000Z",
+      "createdAt": "2024-11-27T18:39:57.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Auli'i Cravalho",
+          "slug": "aulii-cravalho"
+        },
+        {
+          "name": "Dwayne Johnson",
+          "slug": "dwayne-johnson"
+        },
+        {
+          "name": "Moana",
+          "slug": "moana"
+        },
+        {
+          "name": "Moana 2",
+          "slug": "moana-2"
+        }
+      ],
+      "description": "Moana y Maui regresan luego de algunos años para expandir el concepto de entender que el hombre no es una isla, y que vivir en comunidad permite crecer como sociedad. En el medio, animales chistosos, nuevos personajes divertidos y un despliegue visual que inunda las retinas. Esto es Moana 2.",
+      "cover": {
+        "filename": "moana2-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-10/moana2-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/moana2-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/moana2-thumb.jpg",
+        "alt": "",
+        "bytes": 139168
+      },
+      "inlineImages": [
+        {
+          "filename": "moana2-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/moana2-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/moana2-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/moana2-04-1024x576.jpg",
+          "bytes": 58525
+        },
+        {
+          "filename": "moana2-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/moana2-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/moana2-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/moana2-01-1024x576.jpg",
+          "bytes": 114034
+        },
+        {
+          "filename": "moana2-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/moana2-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/moana2-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/moana2-03-1024x576.jpg",
+          "bytes": 91801
+        },
+        {
+          "filename": "moana2-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/moana2-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/moana2-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/moana2-02-1024x576.jpg",
+          "bytes": 104443
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La secuela del éxito de Disney amplia el universo\n\n**Moana** y **Maui** regresan luego de algunos años para expandir el concepto de entender que el hombre no es una isla, y que vivir en comunidad permite crecer como sociedad. En el medio, animales chistosos, nuevos personajes divertidos y un despliegue visual que inunda las retinas. Esto es ***Moana 2***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Moana (voz en inglés de Auli’i Cravalho) y Maui (voz en inglés de Dwayne Johnson) se reencuentran luego de tres años en un nuevo y extenso viaje junto a una tripulación de inusuales marineros. Tras recibir una inesperada llamada de sus ancestros, Moana debe viajar por los lejanos mares de Oceanía y hacia aguas peligrosas, olvidadas durante mucho tiempo, para vivir una aventura sin precedentes."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Al finalizar la primera parte de ***Moana***, el mundo de Oceanía se expandía más allá. Ahora, con su secuela -y con una protagonista adolescente- la cosa se vuelve más… interesante.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/moana2-04-1024x576.jpg)\n\nMoana quizás no era la franquicia que uno podía pensar que tenía futuro de secuelas. Sin embargo, su segunda parte demuestra que es posible sacar frutos hasta del suelo menos fértil.\n\nLa estructura de Moana 2 es extraña, puede ser producto de la presencia de diversos directores, o del juego entre complejidad narrativa y consumo infantil. Es necesario jugar con el conocimiento del mundo australiano y su idiosincracia, y a la vez contar una historia grande como la reconstrucción de toda una sociedad.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/moana2-01-1024x576.jpg)\n\nLa protagonista absoluta es la niña del título, tanto que Maui queda desaparecido más de la mitad de la trama. Ella creció y, sin hacer foco en una cuestión de empoderamiento forzada, así lo hicieron también sus responsabilidades.\n\nLa idea de la familia, las amistades y encontrar a más personas es el centro neurálgico del relato. Eso, luego, se llena de animales fantásticos, dioses y colores estridentes.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/moana2-03-1024x576.jpg)\n\nLos nuevos personajes secundarios son demasiados para el tiempo que se toma la película en darlos a conocer. Son queribles, sí. Pero en términos de estructura se podrían haber fusionado para usar más el tiempo en desarrollar el conflicto.\n\nUn conflicto algo antojadizo, que tiene momentos muy emocionales e interesantes (los fanáticos de Hércules gustarán) pero otros arbitrarios y mal resueltos. El personaje de **Matangi** es una incógnita total, parece haber sido puesto para permitir una tercera parte.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/moana2-02-1024x576.jpg)\n\nLa gran mayoría de los chistes son muy efectivos, parte de la frescura de los personajes y la relación entre ellos. El alivio cómico de los dos animales acompañantes podría haber sido mayor, pero brillan en sus intervenciones.\n\nEl apartado gráfico merece su propio párrafo: la paleta de colores, la saturación y la diversidad de conceptos justifican el visionado en la pantalla más grande que se encuentre. La experiencia visual de Moana 2 es una maravilla de texturas y pigmentos, dan ganas de vivir en ese mundo y conocer mucho más allá de sus límites.\n\nAgarren sus botes y salgan al mar."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La secuela del éxito de Disney amplia el universo\n\n**Moana** y **Maui** regresan luego de algunos años para expandir el concepto de entender que el hombre no es una isla, y que vivir en comunidad permite crecer como sociedad. En el medio, animales chistosos, nuevos personajes divertidos y un despliegue visual que inunda las retinas. Esto es ***Moana 2***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Moana (voz en inglés de Auli’i Cravalho) y Maui (voz en inglés de Dwayne Johnson) se reencuentran luego de tres años en un nuevo y extenso viaje junto a una tripulación de inusuales marineros. Tras recibir una inesperada llamada de sus ancestros, Moana debe viajar por los lejanos mares de Oceanía y hacia aguas peligrosas, olvidadas durante mucho tiempo, para vivir una aventura sin precedentes."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Al finalizar la primera parte de ***Moana***, el mundo de Oceanía se expandía más allá. Ahora, con su secuela -y con una protagonista adolescente- la cosa se vuelve más… interesante.\n\n![]({{INLINE_IMAGE:moana2-04-1024x576.jpg}})\n\nMoana quizás no era la franquicia que uno podía pensar que tenía futuro de secuelas. Sin embargo, su segunda parte demuestra que es posible sacar frutos hasta del suelo menos fértil.\n\nLa estructura de Moana 2 es extraña, puede ser producto de la presencia de diversos directores, o del juego entre complejidad narrativa y consumo infantil. Es necesario jugar con el conocimiento del mundo australiano y su idiosincracia, y a la vez contar una historia grande como la reconstrucción de toda una sociedad.\n\n![]({{INLINE_IMAGE:moana2-01-1024x576.jpg}})\n\nLa protagonista absoluta es la niña del título, tanto que Maui queda desaparecido más de la mitad de la trama. Ella creció y, sin hacer foco en una cuestión de empoderamiento forzada, así lo hicieron también sus responsabilidades.\n\nLa idea de la familia, las amistades y encontrar a más personas es el centro neurálgico del relato. Eso, luego, se llena de animales fantásticos, dioses y colores estridentes.\n\n![]({{INLINE_IMAGE:moana2-03-1024x576.jpg}})\n\nLos nuevos personajes secundarios son demasiados para el tiempo que se toma la película en darlos a conocer. Son queribles, sí. Pero en términos de estructura se podrían haber fusionado para usar más el tiempo en desarrollar el conflicto.\n\nUn conflicto algo antojadizo, que tiene momentos muy emocionales e interesantes (los fanáticos de Hércules gustarán) pero otros arbitrarios y mal resueltos. El personaje de **Matangi** es una incógnita total, parece haber sido puesto para permitir una tercera parte.\n\n![]({{INLINE_IMAGE:moana2-02-1024x576.jpg}})\n\nLa gran mayoría de los chistes son muy efectivos, parte de la frescura de los personajes y la relación entre ellos. El alivio cómico de los dos animales acompañantes podría haber sido mayor, pero brillan en sus intervenciones.\n\nEl apartado gráfico merece su propio párrafo: la paleta de colores, la saturación y la diversidad de conceptos justifican el visionado en la pantalla más grande que se encuentre. La experiencia visual de Moana 2 es una maravilla de texturas y pigmentos, dan ganas de vivir en ese mundo y conocer mucho más allá de sus límites.\n\nAgarren sus botes y salgan al mar."
+        }
+      ]
+    },
+    {
+      "wp_id": 14191,
+      "title": "Criaturas: Línea de extinción – Este es el fin, mis amigos",
+      "slug": "criaturas-linea-de-extincion-este-es-el-fin-mis-amigos",
+      "originalUrl": "https://elian.neftis.tv/cine/criaturas-linea-de-extincion-este-es-el-fin-mis-amigos/",
+      "publishedAt": "2024-11-27T16:09:36.000Z",
+      "createdAt": "2024-11-27T16:09:36.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Anthony Mackie",
+          "slug": "anthony-mackie"
+        },
+        {
+          "name": "Criaturas: Línea de extinción",
+          "slug": "criaturas-linea-de-extincion"
+        },
+        {
+          "name": "Elevation",
+          "slug": "elevation"
+        },
+        {
+          "name": "George Nolfi",
+          "slug": "george-nolfi"
+        },
+        {
+          "name": "Maddie Hasson",
+          "slug": "maddie-hasson"
+        },
+        {
+          "name": "Morena Baccarin",
+          "slug": "morena-baccarin"
+        }
+      ],
+      "description": "En tiempos post-pandémicos el fin del mundo no parece algo lejano. El cine, subiéndose al momento histórico, acompaña con relatos como Criaturas: Línea de extinción, donde el fin de la humanidad es una realidad y ya no somos más el Alfa del reino.",
+      "cover": {
+        "filename": "criaturas-linea-de-extincion-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-10/criaturas-linea-de-extincion-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/criaturas-linea-de-extincion-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/criaturas-linea-de-extincion-thumb.jpg",
+        "alt": "",
+        "bytes": 122747
+      },
+      "inlineImages": [
+        {
+          "filename": "criaturas-linea-de-extincion-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/criaturas-linea-de-extincion-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/criaturas-linea-de-extincion-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/criaturas-linea-de-extincion-04-1024x576.jpg",
+          "bytes": 147296
+        },
+        {
+          "filename": "criaturas-linea-de-extincion-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/criaturas-linea-de-extincion-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/criaturas-linea-de-extincion-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/criaturas-linea-de-extincion-01-1024x576.jpg",
+          "bytes": 61228
+        },
+        {
+          "filename": "criaturas-linea-de-extincion-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/criaturas-linea-de-extincion-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/criaturas-linea-de-extincion-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/criaturas-linea-de-extincion-02-1024x576.jpg",
+          "bytes": 79384
+        },
+        {
+          "filename": "criaturas-linea-de-extincion-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/criaturas-linea-de-extincion-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/criaturas-linea-de-extincion-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/criaturas-linea-de-extincion-03-1024x576.jpg",
+          "bytes": 81756
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La humanidad nuevamente en peligro\n\nEn tiempos post-pandémicos el fin del mundo no parece algo lejano. El cine, subiéndose al momento histórico, acompaña con relatos como ***Criaturas: Línea de extinción***, donde el fin de la humanidad es una realidad y ya no somos más el Alfa del reino.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un padre soltero y dos mujeres deciden arriesgarse fuera de la seguridad de su hogar para enfrentarse a criaturas monstruosas y luchar por la vida de su hijo. La trama, llena de tensión y momentos de acción, explora los lazos familiares y la valentía en un contexto post apocalíptico."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En un mundo destruido, con la población diezmada viviendo a más de 2400 metros de altura, todo parece perdido. Pero hay algo en la humanidad que siempre lucha por sobrevivir.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/criaturas-linea-de-extincion-04-1024x576.jpg)\n\nEl género fantástico y la ciencia ficción son buenos motores para contar sobre lo más profundo de nuestra propia existencia. ***Criaturas: Línea de extinción*** busca eso, ser una suerte de panfleto sobre la supervivencia por encima de todo.\n\n**Morena Baccarin, Anthony Mackie** y **Maddie Hasson** protagonizan, siendo vecinos de una comunidad de las pocas que quedan en pie en todo el planeta. De un día para el otro, unos insectos gigantes salieron debajo de la tierra, y la única solución fue el exilio a 2400 metros de altura, donde las criaturas no pueden pasar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/criaturas-linea-de-extincion-01-1024x576.jpg)\n\nEl director **George Nolfi** (que antes dirigió *The Adjustment Bureau*) es muy inteligente en el uso que hace de su caja de herramienta. El mundo que ya no existe se deja ver a partir del punto medio, antes todo se reduce a leyendas y explicaciones.\n\nY cuando se sale a lo -ahora- desconocido, el uso de pantalla verde es escaso. Las montañas, Boulder (ciudad que los fanáticos de **Stephen King** deben conocer) y la mina bajo tierra son espacios que se sienten reales y peligrosos. A su vez, el diseño de los «insectos» también se realza inteligentemente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/criaturas-linea-de-extincion-02-1024x576.jpg)\n\nTodo está cimentado sobre los personajes y lo que les sucede en este nuevo mundo. La veta emocional es el motor sobre el que navega todo el resto. Nuevamente, la inteligencia en el uso de los recursos.\n\nQue nunca se llegue al famoso «hombres contra hombres» de la mayoría de películas post-apocalípticas también se agradece. Y el uso de una paleta desaturada y más llevada a los colores fríos también conspira a favor de la tensión y la construcción de estados de ánimo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/criaturas-linea-de-extincion-03-1024x576.jpg)\n\nCriaturas: Línea de extinción es como mezclar *A Quiet Place, Starship Troopers, El Eternauta* y *The Road*. Sin la espectacularidad de otras propuestas, todo se vuelve más mainstream a partir del tercer acto. Las explicaciones científicas intentan despegarla de ciertas arbitrariedades de otras producciones.\n\nMorena Baccarin y Anthony Mackie se reparten el protagónico sin llegar a lucir. A la primera le alcanza el mote de sobreactuación, mientras que el primero aún no parece tener la espalda para soportar ser el centro de las luces. Sin embargo, en la repartija se equilibran y consiguen un saldo positivo.\n\nAl final, la puerta abierta hacia una franquicia. Pero antes, una propuesta que seguramente pasará sin pena ni gloria, pero que logra recrear una efectiva muestra de las posibilidades del cine de ciencia ficción. Un relato que merece su visionado en pantalla grande."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La humanidad nuevamente en peligro\n\nEn tiempos post-pandémicos el fin del mundo no parece algo lejano. El cine, subiéndose al momento histórico, acompaña con relatos como ***Criaturas: Línea de extinción***, donde el fin de la humanidad es una realidad y ya no somos más el Alfa del reino.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un padre soltero y dos mujeres deciden arriesgarse fuera de la seguridad de su hogar para enfrentarse a criaturas monstruosas y luchar por la vida de su hijo. La trama, llena de tensión y momentos de acción, explora los lazos familiares y la valentía en un contexto post apocalíptico."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En un mundo destruido, con la población diezmada viviendo a más de 2400 metros de altura, todo parece perdido. Pero hay algo en la humanidad que siempre lucha por sobrevivir.\n\n![]({{INLINE_IMAGE:criaturas-linea-de-extincion-04-1024x576.jpg}})\n\nEl género fantástico y la ciencia ficción son buenos motores para contar sobre lo más profundo de nuestra propia existencia. ***Criaturas: Línea de extinción*** busca eso, ser una suerte de panfleto sobre la supervivencia por encima de todo.\n\n**Morena Baccarin, Anthony Mackie** y **Maddie Hasson** protagonizan, siendo vecinos de una comunidad de las pocas que quedan en pie en todo el planeta. De un día para el otro, unos insectos gigantes salieron debajo de la tierra, y la única solución fue el exilio a 2400 metros de altura, donde las criaturas no pueden pasar.\n\n![]({{INLINE_IMAGE:criaturas-linea-de-extincion-01-1024x576.jpg}})\n\nEl director **George Nolfi** (que antes dirigió *The Adjustment Bureau*) es muy inteligente en el uso que hace de su caja de herramienta. El mundo que ya no existe se deja ver a partir del punto medio, antes todo se reduce a leyendas y explicaciones.\n\nY cuando se sale a lo -ahora- desconocido, el uso de pantalla verde es escaso. Las montañas, Boulder (ciudad que los fanáticos de **Stephen King** deben conocer) y la mina bajo tierra son espacios que se sienten reales y peligrosos. A su vez, el diseño de los «insectos» también se realza inteligentemente.\n\n![]({{INLINE_IMAGE:criaturas-linea-de-extincion-02-1024x576.jpg}})\n\nTodo está cimentado sobre los personajes y lo que les sucede en este nuevo mundo. La veta emocional es el motor sobre el que navega todo el resto. Nuevamente, la inteligencia en el uso de los recursos.\n\nQue nunca se llegue al famoso «hombres contra hombres» de la mayoría de películas post-apocalípticas también se agradece. Y el uso de una paleta desaturada y más llevada a los colores fríos también conspira a favor de la tensión y la construcción de estados de ánimo.\n\n![]({{INLINE_IMAGE:criaturas-linea-de-extincion-03-1024x576.jpg}})\n\nCriaturas: Línea de extinción es como mezclar *A Quiet Place, Starship Troopers, El Eternauta* y *The Road*. Sin la espectacularidad de otras propuestas, todo se vuelve más mainstream a partir del tercer acto. Las explicaciones científicas intentan despegarla de ciertas arbitrariedades de otras producciones.\n\nMorena Baccarin y Anthony Mackie se reparten el protagónico sin llegar a lucir. A la primera le alcanza el mote de sobreactuación, mientras que el primero aún no parece tener la espalda para soportar ser el centro de las luces. Sin embargo, en la repartija se equilibran y consiguen un saldo positivo.\n\nAl final, la puerta abierta hacia una franquicia. Pero antes, una propuesta que seguramente pasará sin pena ni gloria, pero que logra recrear una efectiva muestra de las posibilidades del cine de ciencia ficción. Un relato que merece su visionado en pantalla grande."
+        }
+      ]
+    },
+    {
+      "wp_id": 14175,
+      "title": "Wicked – Parte Uno: el eterno retorno de los musicales",
+      "slug": "wicked-parte-uno-el-eterno-retorno-de-los-musicales",
+      "originalUrl": "https://elian.neftis.tv/cine/wicked-parte-uno-el-eterno-retorno-de-los-musicales/",
+      "publishedAt": "2024-11-22T18:00:00.000Z",
+      "createdAt": "2024-11-22T18:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Ariana Grande",
+          "slug": "ariana-grande"
+        },
+        {
+          "name": "Cynthia Erivo",
+          "slug": "cynthia-erivo"
+        },
+        {
+          "name": "El mago de Oz",
+          "slug": "el-mago-de-oz"
+        },
+        {
+          "name": "Gregory Maguire",
+          "slug": "gregory-maguire"
+        },
+        {
+          "name": "Jon M. Chu",
+          "slug": "jon-m-chu"
+        },
+        {
+          "name": "musical",
+          "slug": "musical"
+        },
+        {
+          "name": "musicales",
+          "slug": "musicales"
+        },
+        {
+          "name": "Wicked",
+          "slug": "wicked"
+        }
+      ],
+      "description": "Las películas musicales son una rara avis de la cinematografía actual. Con un momento de alza durante la edad de oro del audiovisual, hoy están relegadas a algunas producciones por año. Pero la llegada de Wicked, uno de sus estandartes más reconocidos a nivel mundial por su paso teatral, vuelve a poner a este género bajo el reflector. ¿Estará a la altura?",
+      "cover": {
+        "filename": "wicked-parte1-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-10/wicked-parte1-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/wicked-parte1-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/wicked-parte1-thumb.jpg",
+        "alt": "",
+        "bytes": 85849
+      },
+      "inlineImages": [
+        {
+          "filename": "wicked-parte1-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/wicked-parte1-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/wicked-parte1-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/wicked-parte1-04-1024x576.jpg",
+          "bytes": 79918
+        },
+        {
+          "filename": "wicked-parte1-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/wicked-parte1-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/wicked-parte1-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/wicked-parte1-02-1024x576.jpg",
+          "bytes": 71203
+        },
+        {
+          "filename": "wicked-parte1-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/wicked-parte1-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/wicked-parte1-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/wicked-parte1-03-1024x576.jpg",
+          "bytes": 66496
+        },
+        {
+          "filename": "wicked-parte1-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/wicked-parte1-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/wicked-parte1-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/wicked-parte1-01-1024x576.jpg",
+          "bytes": 91055
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Todos y todas, a desafiar la gravedad\n\nLas películas musicales son una *rara avis* de la cinematografía actual. Con un momento de alza durante la edad de oro del audiovisual, hoy están relegadas a algunas producciones por año. Pero la llegada de ***Wicked***, uno de sus estandartes más reconocidos a nivel mundial por su paso teatral, vuelve a poner a este género bajo el reflector. ¿Estará a la altura?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Wicked, la historia no contada de las brujas de Oz, está protagonizada por Elphaba, una joven incomprendida debido a su inusual piel verde, que aún no ha descubierto su verdadero poder, y como Glinda, una joven popular, favorecida por el privilegio y la ambición, que aún tiene que descubrir su verdadero corazón."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine es, a la postre, un bonito espectáculo de luces y sonidos. Una experiencia inmersiva en donde se construyen universos, una ventana a mundos imposibles. El subgénero musical, durante mucho tiempo, fue la insignia de esta búsqueda; pero como el western, se fue apagando con los años.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/wicked-parte1-04-1024x576.jpg)\n\nHace algún tiempo **Gregory Maguire** escribió una historia en el universo de *El mago de Oz*. El relato permitía entender un poco más el pasado de la Bruja mala del oeste, y terminaba resignificando todo lo conocido en la narrativa principal.\n\nEsto creció hasta convertirse en un musical de *Broadway*, que se mantuvo con éxito durante muchísimos años. Y luego de varias adaptaciones de las otras obras dentro de esta franquicia, es momento de ver la precuela del mentiroso mago.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/wicked-parte1-02-1024x576.jpg)\n\n**Jon M. Chu** (*Jem and the Holograms, Crazy Rich Asians, In the Heights*) dirige conociendo el paño. Con experiencia en el género musical y una sensibilidad notoria, suma a **Cynthia Erivo** (**Elphaba**) y **Ariana Grande** (**G~~a~~linda**) como protagonistas. Y funciona.\n\n***Wicked – Parte Uno*** es un espectáculo audiovisual absoluto. El arte, los colores, las coreografías, las canciones… todo se conecta de manera coherente y potenciada. La extrema longitud (casi tres horas) no va en detrimento de lo que se cuenta, si te gustan este tipo de películas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/wicked-parte1-03-1024x576.jpg)\n\nEl mundo que se genera se nota distintivo, único y también cercano. Los sets se alejan de la idea de una pantalla verde, hay un sentimiento de «realidad» que lo conecta todo. Los personajes son diferentes y las dinámicas entre ellos fluyen.\n\n¿Hay un marcado acento? Sí, la película toma el tono de la obra original, haciendo que todo sea más exagerado. En esa búsqueda, el personaje de Grande termina siendo mucho más sobreactuado que el de Erivo. Sin embargo, algo alquímico sucede y funciona.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/wicked-parte1-01-1024x576.jpg)\n\nTodas las líneas argumentales se van desarrollando, dejando algunas más relegadas que otras. Suponemos, tendrá que ver con el «To be continued» del final. La dirección precisa de Chu y lo bien ejecutados que están los momentos musicales ayudan a mantener el ritmo, mientras que el buen uso de vfxs nos invita a formar parte de este mundo mágico.\n\nWicked – Parte Uno es LA película espectáculo de este año. Un reverdecer de un subgénero fuertemente audiovisual, que aprovecha al máximo las herramientas del dispositivo. Un relato que habla de superarse, de ser empático, de pensar en el otro, de saber perdonar…\n\nAsí que mientras salimos del cine cantando a los gritos, nos ilusionamos con un final que conecte con *El mago de Oz* y convierta a esta franquicia en un clásico. Como lo es la película original."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Todos y todas, a desafiar la gravedad\n\nLas películas musicales son una *rara avis* de la cinematografía actual. Con un momento de alza durante la edad de oro del audiovisual, hoy están relegadas a algunas producciones por año. Pero la llegada de ***Wicked***, uno de sus estandartes más reconocidos a nivel mundial por su paso teatral, vuelve a poner a este género bajo el reflector. ¿Estará a la altura?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Wicked, la historia no contada de las brujas de Oz, está protagonizada por Elphaba, una joven incomprendida debido a su inusual piel verde, que aún no ha descubierto su verdadero poder, y como Glinda, una joven popular, favorecida por el privilegio y la ambición, que aún tiene que descubrir su verdadero corazón."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine es, a la postre, un bonito espectáculo de luces y sonidos. Una experiencia inmersiva en donde se construyen universos, una ventana a mundos imposibles. El subgénero musical, durante mucho tiempo, fue la insignia de esta búsqueda; pero como el western, se fue apagando con los años.\n\n![]({{INLINE_IMAGE:wicked-parte1-04-1024x576.jpg}})\n\nHace algún tiempo **Gregory Maguire** escribió una historia en el universo de *El mago de Oz*. El relato permitía entender un poco más el pasado de la Bruja mala del oeste, y terminaba resignificando todo lo conocido en la narrativa principal.\n\nEsto creció hasta convertirse en un musical de *Broadway*, que se mantuvo con éxito durante muchísimos años. Y luego de varias adaptaciones de las otras obras dentro de esta franquicia, es momento de ver la precuela del mentiroso mago.\n\n![]({{INLINE_IMAGE:wicked-parte1-02-1024x576.jpg}})\n\n**Jon M. Chu** (*Jem and the Holograms, Crazy Rich Asians, In the Heights*) dirige conociendo el paño. Con experiencia en el género musical y una sensibilidad notoria, suma a **Cynthia Erivo** (**Elphaba**) y **Ariana Grande** (**G~~a~~linda**) como protagonistas. Y funciona.\n\n***Wicked – Parte Uno*** es un espectáculo audiovisual absoluto. El arte, los colores, las coreografías, las canciones… todo se conecta de manera coherente y potenciada. La extrema longitud (casi tres horas) no va en detrimento de lo que se cuenta, si te gustan este tipo de películas.\n\n![]({{INLINE_IMAGE:wicked-parte1-03-1024x576.jpg}})\n\nEl mundo que se genera se nota distintivo, único y también cercano. Los sets se alejan de la idea de una pantalla verde, hay un sentimiento de «realidad» que lo conecta todo. Los personajes son diferentes y las dinámicas entre ellos fluyen.\n\n¿Hay un marcado acento? Sí, la película toma el tono de la obra original, haciendo que todo sea más exagerado. En esa búsqueda, el personaje de Grande termina siendo mucho más sobreactuado que el de Erivo. Sin embargo, algo alquímico sucede y funciona.\n\n![]({{INLINE_IMAGE:wicked-parte1-01-1024x576.jpg}})\n\nTodas las líneas argumentales se van desarrollando, dejando algunas más relegadas que otras. Suponemos, tendrá que ver con el «To be continued» del final. La dirección precisa de Chu y lo bien ejecutados que están los momentos musicales ayudan a mantener el ritmo, mientras que el buen uso de vfxs nos invita a formar parte de este mundo mágico.\n\nWicked – Parte Uno es LA película espectáculo de este año. Un reverdecer de un subgénero fuertemente audiovisual, que aprovecha al máximo las herramientas del dispositivo. Un relato que habla de superarse, de ser empático, de pensar en el otro, de saber perdonar…\n\nAsí que mientras salimos del cine cantando a los gritos, nos ilusionamos con un final que conecte con *El mago de Oz* y convierta a esta franquicia en un clásico. Como lo es la película original."
+        }
+      ]
+    },
+    {
+      "wp_id": 14155,
+      "title": "Gladiador II: Aquellos que vamos a morir, te saludamos",
+      "slug": "gladiador-ii-aquellos-que-vamos-a-morir-te-saludamos",
+      "originalUrl": "https://elian.neftis.tv/cine/gladiador-ii-aquellos-que-vamos-a-morir-te-saludamos/",
+      "publishedAt": "2024-11-15T18:00:00.000Z",
+      "createdAt": "2024-11-15T18:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Denzel Washington",
+          "slug": "denzel-washington"
+        },
+        {
+          "name": "Gladiador",
+          "slug": "gladiador"
+        },
+        {
+          "name": "Gladiador 2",
+          "slug": "gladiador-2"
+        },
+        {
+          "name": "Gladiador II",
+          "slug": "gladiador-ii"
+        },
+        {
+          "name": "Paul Mescal",
+          "slug": "paul-mescal"
+        },
+        {
+          "name": "pedro pascal",
+          "slug": "pedro-pascal"
+        },
+        {
+          "name": "Peplum",
+          "slug": "peplum"
+        },
+        {
+          "name": "Ridley Scott",
+          "slug": "ridley-scott"
+        },
+        {
+          "name": "Russell Crowe",
+          "slug": "russell-crowe"
+        }
+      ],
+      "description": "Pasaron 25 años y el director de Alien finalmente regresó al universo de gladiadores y emperadores romanos locos que alguna vez pergeñó. Gladiador II es una secuela directa de la original, dieciséis años después, protagonizada por los «so-hot-right-now» Paul Mescal y Pedro Pascal.",
+      "cover": {
+        "filename": "gladiador2-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-10/gladiador2-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/gladiador2-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/gladiador2-thumb.jpg",
+        "alt": "",
+        "bytes": 130289
+      },
+      "inlineImages": [
+        {
+          "filename": "gladiador2-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/gladiador2-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/gladiador2-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/gladiador2-04-1024x576.jpg",
+          "bytes": 49767
+        },
+        {
+          "filename": "gladiador2-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/gladiador2-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/gladiador2-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/gladiador2-01-1024x576.jpg",
+          "bytes": 99025
+        },
+        {
+          "filename": "gladiador2-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/gladiador2-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/gladiador2-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/gladiador2-02-1024x576.jpg",
+          "bytes": 123810
+        },
+        {
+          "filename": "gladiador2-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/gladiador2-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/gladiador2-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/gladiador2-03-1024x576.jpg",
+          "bytes": 83219
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Ridley Scott vuelve al Peplum\n\nPasaron 25 años y el director de *Alien* finalmente regresó al universo de gladiadores y emperadores romanos locos que alguna vez pergeñó. ***Gladiador II*** es una secuela directa de la original, dieciséis años después, protagonizada por los «so-hot-right-now» **Paul Mescal** y **Pedro Pascal**.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Años después de presenciar la muerte del admirado héroe Máximo a manos de su tío, Lucio se ve forzado a entrar en el Coliseo tras ser testigo de la conquista de su hogar por parte de los tiránicos emperadores que dirigen Roma con puño de hierro. Con un corazón desbordante de furia y el futuro del imperio en juego, Lucio debe rememorar su pasado en busca de la fuerza y el honor que devuelvan al pueblo la gloria perdida de Roma."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Ridley Scott es una máquina de dirigir, con 86 años sigue estando activo habiendo dirigido películas gigantes como *The Last Duel* y *Napoleon* este último tiempo. Y la maquinaria de Hollywood venía pidiendo que vuelva al mundo de Máximo… ¿salió bien?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/gladiador2-04-1024x576.jpg)\n\nEs cierto que el *peplum* (subgénero de espadas y togas) tuvo su reverdecer a principios del nuevo milenio gracias a Gladiador. Pero también es verdad que en los últimos años no hubo grandes cintas de esta categoría. Por alguna razón, la obra protagonizada por **Russell Crowe** pedía una continuación.\n\nNi lentos ni perezosos, los productores y el director decidieron aprovechar la millonada de dólares para volver a crear un espectáculo visual de altísima calidad, haciendo que los nerds de la historia -y la gente en general- vuelvan a maravillarse con la antigua Roma.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/gladiador2-01-1024x576.jpg)\n\nLa historia es una continuación de la original, dieciséis años en su futuro. El devenir de los hechos demostró que el trabajo de **Máximo Décimo Meridio** fue en vano, Roma volvió a caer en la locura de un emperador loco. Bueno, dos… porque son gemelos. Esas cosas de las secuelas.\n\n**Lucio** (**Paul Mescal**) vive en la clandestinidad, pero su pueblo es atacado por los romanos y convertidos en esclavos. El general a cargo es **Marcus Acacius** (**Pedro Pascal**), que está casado con **Lucilla** (**Connie Nielsen**, una de las pocas que vuelve) y tiene algunas dudas espirituales.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/gladiador2-02-1024x576.jpg)\n\nLuego lo de siempre: Lucius descubre que tiene capacidades para convertirse en líder de los gladiadores y lograr el afecto popular. Pero en el medio está **Macrinus** (**Denzel Washington**), la persona encargada de velar por los intereses de los que entran en la arena, y que planea otras cosas para el imperio.\n\nLa historia logra convertirse en un escalón más de la misma escalera. El trabajo de arte y efectos visuales sigue siendo de calidad, logrando una escala de la que el cine actual un poco adolece. La secuencia cuando inundan el Coliseo para una batalla marítima, es hermosa.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/gladiador2-03-1024x576.jpg)\n\nSin embargo, tiene un punto negativo: no está Russell Crowe. El actor imponía una presencia que se llevaba todas las marcas. En la segunda parte, el protagonismo de alguna manera se divide entre Mescal y Pascal. Ambos son las dos monedas del Máximo original.\n\nA su vez, el antagonismo también se duplica, haciendo que se pierda un poco de fuerza en ese conflicto. Todos están muy correctos, pero ALGO falta, eso que sólo tienen la estrella indicada en el momento perfecto. Paul Mescal se pone al hombro el protagonismo, a pesar de no llegar a la altura de su héroe.\n\nGladiador II es de esas películas que deben verse en cines, un espectáculo de luces y sonido que te atrapa y te lleva a otro mundo, a otra época, a otra realidad. Aunque si vemos el entramado del conflicto, el tiempo es un eterno retorno."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Ridley Scott vuelve al Peplum\n\nPasaron 25 años y el director de *Alien* finalmente regresó al universo de gladiadores y emperadores romanos locos que alguna vez pergeñó. ***Gladiador II*** es una secuela directa de la original, dieciséis años después, protagonizada por los «so-hot-right-now» **Paul Mescal** y **Pedro Pascal**.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Años después de presenciar la muerte del admirado héroe Máximo a manos de su tío, Lucio se ve forzado a entrar en el Coliseo tras ser testigo de la conquista de su hogar por parte de los tiránicos emperadores que dirigen Roma con puño de hierro. Con un corazón desbordante de furia y el futuro del imperio en juego, Lucio debe rememorar su pasado en busca de la fuerza y el honor que devuelvan al pueblo la gloria perdida de Roma."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Ridley Scott es una máquina de dirigir, con 86 años sigue estando activo habiendo dirigido películas gigantes como *The Last Duel* y *Napoleon* este último tiempo. Y la maquinaria de Hollywood venía pidiendo que vuelva al mundo de Máximo… ¿salió bien?\n\n![]({{INLINE_IMAGE:gladiador2-04-1024x576.jpg}})\n\nEs cierto que el *peplum* (subgénero de espadas y togas) tuvo su reverdecer a principios del nuevo milenio gracias a Gladiador. Pero también es verdad que en los últimos años no hubo grandes cintas de esta categoría. Por alguna razón, la obra protagonizada por **Russell Crowe** pedía una continuación.\n\nNi lentos ni perezosos, los productores y el director decidieron aprovechar la millonada de dólares para volver a crear un espectáculo visual de altísima calidad, haciendo que los nerds de la historia -y la gente en general- vuelvan a maravillarse con la antigua Roma.\n\n![]({{INLINE_IMAGE:gladiador2-01-1024x576.jpg}})\n\nLa historia es una continuación de la original, dieciséis años en su futuro. El devenir de los hechos demostró que el trabajo de **Máximo Décimo Meridio** fue en vano, Roma volvió a caer en la locura de un emperador loco. Bueno, dos… porque son gemelos. Esas cosas de las secuelas.\n\n**Lucio** (**Paul Mescal**) vive en la clandestinidad, pero su pueblo es atacado por los romanos y convertidos en esclavos. El general a cargo es **Marcus Acacius** (**Pedro Pascal**), que está casado con **Lucilla** (**Connie Nielsen**, una de las pocas que vuelve) y tiene algunas dudas espirituales.\n\n![]({{INLINE_IMAGE:gladiador2-02-1024x576.jpg}})\n\nLuego lo de siempre: Lucius descubre que tiene capacidades para convertirse en líder de los gladiadores y lograr el afecto popular. Pero en el medio está **Macrinus** (**Denzel Washington**), la persona encargada de velar por los intereses de los que entran en la arena, y que planea otras cosas para el imperio.\n\nLa historia logra convertirse en un escalón más de la misma escalera. El trabajo de arte y efectos visuales sigue siendo de calidad, logrando una escala de la que el cine actual un poco adolece. La secuencia cuando inundan el Coliseo para una batalla marítima, es hermosa.\n\n![]({{INLINE_IMAGE:gladiador2-03-1024x576.jpg}})\n\nSin embargo, tiene un punto negativo: no está Russell Crowe. El actor imponía una presencia que se llevaba todas las marcas. En la segunda parte, el protagonismo de alguna manera se divide entre Mescal y Pascal. Ambos son las dos monedas del Máximo original.\n\nA su vez, el antagonismo también se duplica, haciendo que se pierda un poco de fuerza en ese conflicto. Todos están muy correctos, pero ALGO falta, eso que sólo tienen la estrella indicada en el momento perfecto. Paul Mescal se pone al hombro el protagonismo, a pesar de no llegar a la altura de su héroe.\n\nGladiador II es de esas películas que deben verse en cines, un espectáculo de luces y sonido que te atrapa y te lleva a otro mundo, a otra época, a otra realidad. Aunque si vemos el entramado del conflicto, el tiempo es un eterno retorno."
+        }
+      ]
+    },
+    {
+      "wp_id": 14137,
+      "title": "No te sueltes: Creer para sobrevivir",
+      "slug": "no-te-sueltes-creer-para-sobrevivir",
+      "originalUrl": "https://elian.neftis.tv/cine/no-te-sueltes-creer-para-sobrevivir/",
+      "publishedAt": "2024-11-09T13:00:00.000Z",
+      "createdAt": "2024-11-09T13:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Alexandre Aja",
+          "slug": "alexandre-aja"
+        },
+        {
+          "name": "cine de terror",
+          "slug": "cine-de-terror"
+        },
+        {
+          "name": "Halle Berry",
+          "slug": "halle-berry"
+        },
+        {
+          "name": "No te sueltes",
+          "slug": "no-te-sueltes"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        }
+      ],
+      "description": "El cine, como arte y vehículo de las preocupaciones de la sociedad, está viviendo un tiempo de post-pandemia. Mientras las salas luchan por volver a enamorar a un público que dejó de salir a la calle, las narrativas retoman a los zombies y al miedo sobre el fin del mundo. Allí aparece Alexandre Aja para mezclarlo con religión y estrenar No te sueltes.",
+      "cover": {
+        "filename": "no-te-sueltes-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-10/no-te-sueltes-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/no-te-sueltes-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/no-te-sueltes-thumb.jpg",
+        "alt": "",
+        "bytes": 103091
+      },
+      "inlineImages": [
+        {
+          "filename": "no-te-sueltes-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/no-te-sueltes-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/no-te-sueltes-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/no-te-sueltes-04-1024x576.jpg",
+          "bytes": 103421
+        },
+        {
+          "filename": "no-te-sueltes-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/no-te-sueltes-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/no-te-sueltes-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/no-te-sueltes-01-1024x576.jpg",
+          "bytes": 42756
+        },
+        {
+          "filename": "no-te-sueltes-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/no-te-sueltes-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/no-te-sueltes-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/no-te-sueltes-03-1024x576.jpg",
+          "bytes": 68860
+        },
+        {
+          "filename": "no-te-sueltes-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/no-te-sueltes-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/no-te-sueltes-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/no-te-sueltes-02-1024x576.jpg",
+          "bytes": 64541
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Alexandre Aja se une a Halle Berry en post-pandemia\n\nEl cine, como arte y vehículo de las preocupaciones de la sociedad, está viviendo un tiempo de post-pandemia. Mientras las salas luchan por volver a enamorar a un público que dejó de salir a la calle, las narrativas retoman a los zombies y al miedo sobre el fin del mundo. Allí aparece **Alexandre Aja** para mezclarlo con religión y estrenar ***No te sueltes***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Mientras el mal toma el control del mundo más allá de la puerta de su casa, la única protección para una madre y sus hijos gemelos es su casa, y el vínculo protector de su familia. Mientras necesitan estar conectados en todo momento, incluso atándose con cuerdas, se aferran unos a otros, instándose a nunca soltarse. Pero cuando uno de los niños cuestiona si el mal es real, los lazos que los mantenían unidos se rompen, desencadenando una aterradora lucha por la supervivencia."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Alexandre Aja** es uno de los grandes autores de nuestra generación. Con *Haute tension, Furia, Horns, The Hills Have Eyes* o *Crawl*, siempre sabe cómo incomodar y ofrecer algo más al género del terror.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/no-te-sueltes-04-1024x576.jpg)\n\nMientras el mundo se acomoda a la pandemia del virus COVID-19, comienzan a aparecer relatos que intentan retratar -a través de la ficción- los miedos propios de una época. Podría verse a **Halle Berry**, la madre protagonista, como una persona intentando luchas contra las fake news. O ser la generadora de una.\n\n***No te sueltes*** retoma la idea de un mundo que se fue al demonio, pero con un asidero más en lo religioso y apocalíptico. La fe es la única razón y solución, mientras que las reglas se atañen a eso: creer o reventar. Cómo sucedió durante la pandemia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/no-te-sueltes-01-1024x576.jpg)\n\nAja juega un juego donde todo tiene una doble lectura. Y aunque al principio es un juego interesante, se estira y contradice tanto que la duración le juega en contra. Con 100 minutos, que podrían haber sido 85 o 90, tanto ida y vuelta perjudica al tono y espíritu de lo narrado.\n\nHalle Berry hace lo que sabe hacer, y los niños que interpretan a sus hijos (**Matthew Kevin Anderson** y **Christin Park**) secundan a la altura. Una vez establecido el verosímil y las reglas, todo queda en manos de las actuaciones y la relación entre los personajes.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/no-te-sueltes-03-1024x576.jpg)\n\nLa utilización de la casa antigua en el bosque espeso recuerda al cine de **Tim Burton**, permitiendo un espacio que convive entre la realidad y lo teatral. Aunque es una zona pequeña, crea un universo a su alrededor que -hacia el final- se desinfla por sus propias decisiones.\n\nMientras que la *Knock at the cabin* de **M. Night Shyamalan** mostraba sus cartas a mitad del relato, y desde allí crecía con un camino allanado; No te sueltes juega demasiado a ocultarlas, haciendo que uno se aburra de tanta contradicción.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/no-te-sueltes-02-1024x576.jpg)\n\nSin embargo Alexandre Aja sabe lo que hace, y las secuencias de terror logran incomodar y dejar imágenes potentes. La utilización de una paleta desaturada y con tendencias a lo verde, nos lleva a un mundo casi sepia desprovisto de toda esperanza.\n\nNo te sueltes cae en el tecer acto, cuando mezcla los universos del afuera y el adentro; al romper la ceremonia religiosa y de fé, y exponer a los personajes al mundo exterior. Pero no deja de tener un lindo camino terrorífico, pavimentado de secuencias pesadillescas."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Alexandre Aja se une a Halle Berry en post-pandemia\n\nEl cine, como arte y vehículo de las preocupaciones de la sociedad, está viviendo un tiempo de post-pandemia. Mientras las salas luchan por volver a enamorar a un público que dejó de salir a la calle, las narrativas retoman a los zombies y al miedo sobre el fin del mundo. Allí aparece **Alexandre Aja** para mezclarlo con religión y estrenar ***No te sueltes***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Mientras el mal toma el control del mundo más allá de la puerta de su casa, la única protección para una madre y sus hijos gemelos es su casa, y el vínculo protector de su familia. Mientras necesitan estar conectados en todo momento, incluso atándose con cuerdas, se aferran unos a otros, instándose a nunca soltarse. Pero cuando uno de los niños cuestiona si el mal es real, los lazos que los mantenían unidos se rompen, desencadenando una aterradora lucha por la supervivencia."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Alexandre Aja** es uno de los grandes autores de nuestra generación. Con *Haute tension, Furia, Horns, The Hills Have Eyes* o *Crawl*, siempre sabe cómo incomodar y ofrecer algo más al género del terror.\n\n![]({{INLINE_IMAGE:no-te-sueltes-04-1024x576.jpg}})\n\nMientras el mundo se acomoda a la pandemia del virus COVID-19, comienzan a aparecer relatos que intentan retratar -a través de la ficción- los miedos propios de una época. Podría verse a **Halle Berry**, la madre protagonista, como una persona intentando luchas contra las fake news. O ser la generadora de una.\n\n***No te sueltes*** retoma la idea de un mundo que se fue al demonio, pero con un asidero más en lo religioso y apocalíptico. La fe es la única razón y solución, mientras que las reglas se atañen a eso: creer o reventar. Cómo sucedió durante la pandemia.\n\n![]({{INLINE_IMAGE:no-te-sueltes-01-1024x576.jpg}})\n\nAja juega un juego donde todo tiene una doble lectura. Y aunque al principio es un juego interesante, se estira y contradice tanto que la duración le juega en contra. Con 100 minutos, que podrían haber sido 85 o 90, tanto ida y vuelta perjudica al tono y espíritu de lo narrado.\n\nHalle Berry hace lo que sabe hacer, y los niños que interpretan a sus hijos (**Matthew Kevin Anderson** y **Christin Park**) secundan a la altura. Una vez establecido el verosímil y las reglas, todo queda en manos de las actuaciones y la relación entre los personajes.\n\n![]({{INLINE_IMAGE:no-te-sueltes-03-1024x576.jpg}})\n\nLa utilización de la casa antigua en el bosque espeso recuerda al cine de **Tim Burton**, permitiendo un espacio que convive entre la realidad y lo teatral. Aunque es una zona pequeña, crea un universo a su alrededor que -hacia el final- se desinfla por sus propias decisiones.\n\nMientras que la *Knock at the cabin* de **M. Night Shyamalan** mostraba sus cartas a mitad del relato, y desde allí crecía con un camino allanado; No te sueltes juega demasiado a ocultarlas, haciendo que uno se aburra de tanta contradicción.\n\n![]({{INLINE_IMAGE:no-te-sueltes-02-1024x576.jpg}})\n\nSin embargo Alexandre Aja sabe lo que hace, y las secuencias de terror logran incomodar y dejar imágenes potentes. La utilización de una paleta desaturada y con tendencias a lo verde, nos lleva a un mundo casi sepia desprovisto de toda esperanza.\n\nNo te sueltes cae en el tecer acto, cuando mezcla los universos del afuera y el adentro; al romper la ceremonia religiosa y de fé, y exponer a los personajes al mundo exterior. Pero no deja de tener un lindo camino terrorífico, pavimentado de secuencias pesadillescas."
+        }
+      ]
+    },
+    {
+      "wp_id": 14133,
+      "title": "El tiempo que tenemos: Todas las hojas son del viento",
+      "slug": "el-tiempo-que-tenemos-todas-las-hojas-son-del-viento",
+      "originalUrl": "https://elian.neftis.tv/cine/el-tiempo-que-tenemos-todas-las-hojas-son-del-viento/",
+      "publishedAt": "2024-11-08T20:00:00.000Z",
+      "createdAt": "2024-11-08T20:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Andrew Garfield",
+          "slug": "andrew-garfield"
+        },
+        {
+          "name": "El tiempo que tenemos",
+          "slug": "el-tiempo-que-tenemos"
+        },
+        {
+          "name": "Florence Pugh",
+          "slug": "florence-pugh"
+        },
+        {
+          "name": "John Crowley",
+          "slug": "john-crowley"
+        }
+      ],
+      "description": "Cuando no queda tiempo, no queda nada; pero muchas veces se puede decidir qué hacer con eso que se nos entrega que se puede ver como una maldición o un milagro. Andrew Garfield y Florence Pugh demuestran todo su ángel en El tiempo que tenemos.",
+      "cover": {
+        "filename": "el-tiempo-que-tenemos-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-10/el-tiempo-que-tenemos-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-tiempo-que-tenemos-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-tiempo-que-tenemos-thumb.jpg",
+        "alt": "",
+        "bytes": 105344
+      },
+      "inlineImages": [
+        {
+          "filename": "el-tiempo-que-tenemos-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-tiempo-que-tenemos-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-tiempo-que-tenemos-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/el-tiempo-que-tenemos-01-1024x576.jpg",
+          "bytes": 43424
+        },
+        {
+          "filename": "el-tiempo-que-tenemos-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-tiempo-que-tenemos-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-tiempo-que-tenemos-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/el-tiempo-que-tenemos-03-1024x576.jpg",
+          "bytes": 69977
+        },
+        {
+          "filename": "el-tiempo-que-tenemos-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-tiempo-que-tenemos-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-tiempo-que-tenemos-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/el-tiempo-que-tenemos-02-1024x576.jpg",
+          "bytes": 54314
+        },
+        {
+          "filename": "el-tiempo-que-tenemos-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-tiempo-que-tenemos-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-tiempo-que-tenemos-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/el-tiempo-que-tenemos-04-1024x576.jpg",
+          "bytes": 111991
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Manual para derretir corazones\n\nCuando no queda tiempo, no queda nada; pero muchas veces se puede decidir qué hacer con eso que se nos entrega, que se puede ver como una maldición o un milagro. **Andrew Garfield** y **Florence Pugh** demuestran todo su ángel en ***El tiempo que tenemos***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Almut, una chef ingeniosa e imparable y Tobías, un recién divorciado que busca su camino en el mundo, se conocen en un encuentro sorpresa que cambia sus vidas. A través de momentos de su vida juntos, enamorándose el uno del otro, construyendo un hogar, convirtiéndose en una familia, se revela una difícil verdad que sacude sus cimientos. A medida que se embarcan en un camino desafiado por los límites del tiempo, aprenden a apreciar cada momento de la ruta poco convencional que ha tomado su historia de amor."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El director irlandés **John Crowley** dispone de **Andrew Garfield** y **Florence Pugh** para un drama romántico sobre lo inevitable de la vida, aquello que no podemos controlar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-tiempo-que-tenemos-01-1024x576.jpg)\n\n***El tiempo que tenemos*** puede entenderse como esas experiencias lacrimógenas que nos dejan un hueco en el alma cuando las luces del cine se encienden. Pero no.\n\nAfortunadamente, Crowley evita todos los golpes bajos con un conocimiento del género luego de sus experiencias en *Life After Life* y *Modern Love*. Lo que queda al terminar es un sentimiento agridulce.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-tiempo-que-tenemos-03-1024x576.jpg)\n\nLo que se cuenta es, básicamente, el desarrollo de una historia de amor desde sus inicios hasta la instauración de una familia. El truco es la estructura aleatoria, que nos va ofreciendo la información a retazos y nos obliga a estar más atentos.\n\nLo de ambos protagonistas ya es conocido: cuando aparecen en plano, éste mejora. Cada participación de Garfield y Pugh recarga la pantalla de luz y humanidad; se sienten humanos y frágiles, pero con la potencialidad de ser eternos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-tiempo-que-tenemos-02-1024x576.jpg)\n\nEl tiempo que tenemos es bastante *woke*: los personajes son de una clase social alta, con todo resuelto en la pirámide de Maslow; las diatribas y los diálogos complejos buscan respetar las minorías y empatizar siempre con el otro. Quizás en otros intérpretes no hubiese funcionado.\n\nPero lo cierto es que nos enamoramos de esta familia, nos preocupamos por ella y sus problemas del primer mundo, queremos que resuelvan sus rencillas, y discutimos sobre la decisión o no de ser padres. El universo que se crea en ellos es muy potente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-tiempo-que-tenemos-04-1024x576.jpg)\n\nPero la oscuridad siempre está. Ya sea en forma de una de las enfermedades más malaleche del mundo, o de un miedo primitivo a conectar con algo del pasado. Y son esas sombras las que terminan configurando a personajes tridimensionales y que nos permite empatizar con ellos.\n\nPodemos enojarnos con sus decisiones, pero todas tienen un asidero y se discuten. El tiempo que tenemos es un gran complemento para *La habitación de al lado*, de **Almodóvar**, parece existir una discusión en la actualidad sobre la decisión de cómo finalizar el propio camino.\n\nLo dicho, al prenderse las luces del cine puede que alguna lágrima caiga sobre la butaca. Pero no de dolor o de frustración, sino por la idiosincracia propia de la vida. Ella, que es tan infame como preciosa."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Manual para derretir corazones\n\nCuando no queda tiempo, no queda nada; pero muchas veces se puede decidir qué hacer con eso que se nos entrega, que se puede ver como una maldición o un milagro. **Andrew Garfield** y **Florence Pugh** demuestran todo su ángel en ***El tiempo que tenemos***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Almut, una chef ingeniosa e imparable y Tobías, un recién divorciado que busca su camino en el mundo, se conocen en un encuentro sorpresa que cambia sus vidas. A través de momentos de su vida juntos, enamorándose el uno del otro, construyendo un hogar, convirtiéndose en una familia, se revela una difícil verdad que sacude sus cimientos. A medida que se embarcan en un camino desafiado por los límites del tiempo, aprenden a apreciar cada momento de la ruta poco convencional que ha tomado su historia de amor."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El director irlandés **John Crowley** dispone de **Andrew Garfield** y **Florence Pugh** para un drama romántico sobre lo inevitable de la vida, aquello que no podemos controlar.\n\n![]({{INLINE_IMAGE:el-tiempo-que-tenemos-01-1024x576.jpg}})\n\n***El tiempo que tenemos*** puede entenderse como esas experiencias lacrimógenas que nos dejan un hueco en el alma cuando las luces del cine se encienden. Pero no.\n\nAfortunadamente, Crowley evita todos los golpes bajos con un conocimiento del género luego de sus experiencias en *Life After Life* y *Modern Love*. Lo que queda al terminar es un sentimiento agridulce.\n\n![]({{INLINE_IMAGE:el-tiempo-que-tenemos-03-1024x576.jpg}})\n\nLo que se cuenta es, básicamente, el desarrollo de una historia de amor desde sus inicios hasta la instauración de una familia. El truco es la estructura aleatoria, que nos va ofreciendo la información a retazos y nos obliga a estar más atentos.\n\nLo de ambos protagonistas ya es conocido: cuando aparecen en plano, éste mejora. Cada participación de Garfield y Pugh recarga la pantalla de luz y humanidad; se sienten humanos y frágiles, pero con la potencialidad de ser eternos.\n\n![]({{INLINE_IMAGE:el-tiempo-que-tenemos-02-1024x576.jpg}})\n\nEl tiempo que tenemos es bastante *woke*: los personajes son de una clase social alta, con todo resuelto en la pirámide de Maslow; las diatribas y los diálogos complejos buscan respetar las minorías y empatizar siempre con el otro. Quizás en otros intérpretes no hubiese funcionado.\n\nPero lo cierto es que nos enamoramos de esta familia, nos preocupamos por ella y sus problemas del primer mundo, queremos que resuelvan sus rencillas, y discutimos sobre la decisión o no de ser padres. El universo que se crea en ellos es muy potente.\n\n![]({{INLINE_IMAGE:el-tiempo-que-tenemos-04-1024x576.jpg}})\n\nPero la oscuridad siempre está. Ya sea en forma de una de las enfermedades más malaleche del mundo, o de un miedo primitivo a conectar con algo del pasado. Y son esas sombras las que terminan configurando a personajes tridimensionales y que nos permite empatizar con ellos.\n\nPodemos enojarnos con sus decisiones, pero todas tienen un asidero y se discuten. El tiempo que tenemos es un gran complemento para *La habitación de al lado*, de **Almodóvar**, parece existir una discusión en la actualidad sobre la decisión de cómo finalizar el propio camino.\n\nLo dicho, al prenderse las luces del cine puede que alguna lágrima caiga sobre la butaca. Pero no de dolor o de frustración, sino por la idiosincracia propia de la vida. Ella, que es tan infame como preciosa."
+        }
+      ]
+    },
+    {
+      "wp_id": 14121,
+      "title": "Código: Traje Rojo – La Navidad militarizada",
+      "slug": "codigo-traje-rojo-la-navidad-militarizada",
+      "originalUrl": "https://elian.neftis.tv/cine/codigo-traje-rojo-la-navidad-militarizada/",
+      "publishedAt": "2024-11-07T22:00:00.000Z",
+      "createdAt": "2024-11-07T22:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Chris Evans",
+          "slug": "chris-evans"
+        },
+        {
+          "name": "Código: Traje Rojo",
+          "slug": "codigo-traje-rojo"
+        },
+        {
+          "name": "Dwayne Johnson",
+          "slug": "dwayne-johnson"
+        },
+        {
+          "name": "J.K. Simmons",
+          "slug": "j-k-simmons"
+        },
+        {
+          "name": "Jake Kasdan",
+          "slug": "jake-kasdan"
+        },
+        {
+          "name": "Kiernan Shipka",
+          "slug": "kiernan-shipka"
+        },
+        {
+          "name": "Krampus",
+          "slug": "krampus"
+        },
+        {
+          "name": "Lucy Liu",
+          "slug": "lucy-liu"
+        }
+      ],
+      "description": "Se estrenó en cines Código: Traje Rojo, una producción de Amazon Prime con Dwayne Johnson y Chris Evans que retoma el concepto de la navidad con un desparpajo de efectos visuales, y apalancado por el carisma de sus protagonistas.",
+      "cover": {
+        "filename": "codigo-traje-rojo-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-10/codigo-traje-rojo-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/codigo-traje-rojo-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/codigo-traje-rojo-thumb.jpg",
+        "alt": "",
+        "bytes": 118131
+      },
+      "inlineImages": [
+        {
+          "filename": "codigo-traje-rojo-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/codigo-traje-rojo-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/codigo-traje-rojo-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/codigo-traje-rojo-03-1024x576.jpg",
+          "bytes": 104155
+        },
+        {
+          "filename": "codigo-traje-rojo-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/codigo-traje-rojo-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/codigo-traje-rojo-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/codigo-traje-rojo-02-1024x576.jpg",
+          "bytes": 76589
+        },
+        {
+          "filename": "codigo-traje-rojo-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/codigo-traje-rojo-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/codigo-traje-rojo-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/codigo-traje-rojo-04-1024x576.jpg",
+          "bytes": 41055
+        },
+        {
+          "filename": "codigo-traje-rojo-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/codigo-traje-rojo-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/codigo-traje-rojo-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/codigo-traje-rojo-01-1024x576.jpg",
+          "bytes": 84374
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un cuento navideño para tiempos modernos\n\nSe estrenó en cines ***Código: Traje Rojo***, una producción de *Amazon Prime* con **Dwayne Johnson** y **Chris Evans** que retoma el concepto de la navidad con un desparpajo de efectos visuales, y apalancado por el carisma de sus protagonistas.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después de que Santa Claus – Nombre en Código: Traje Rojo – es secuestrado, el Jefe de Seguridad del Polo Norte (Dwayne Johnson) debe unirse al cazarrecompensas más infame del mundo (Chris Evans) en una misión repleta de acción alrededor del mundo para salvar la Navidad."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Que aparezca un tanque que no esté basado en ningún cómic es algo que celebrar ya. Pero, ¿Código: Traje Rojo es un buen producto?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/codigo-traje-rojo-03-1024x576.jpg)\n\nLa nueva película de MGM Amazon busca reproducir la fórmula de la Coca-Cola con el director **Jake Kasdan** (que ya trabajó con el protagonista en las nuevas *Jumanji*) y dos actores súper carismáticos: Dwayne Johnson y Chris Evans.\n\nEl primero -algo de capa caída luego de su mal trago en *Black Adam*-, y el segundo -a la alza luego de su participación en *Deadpool & Wolverine*-, se retroalimentan de angelitud. Pero no llega a ser suficiente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/codigo-traje-rojo-02-1024x576.jpg)\n\nCódigo: Traje Rojo es una efectiva película de Navidad. Tiene todos los elementos para disfrutarla y quedársela viendo un 24 de diciembre a la noche mientras degustamos un vitel toné, pero cae en una de las grandes trampas de la actualidad: es excesivamente larga.\n\nUna película de aventuras para jóvenes no debería durar más que 100 minutos. En este caso, el primer acto es lo mejor de la narrativa, presentando a los dos protagonistas, a Papá Noel (**J.K. Simmons**), al antagonista y a todo el séquito de secundarios.\n\nLa historia, algo arbitraria pero imaginativa, se va desinflando a medida que avanza la trama perdiéndose en su propia actitud de «mirá que espectáculo estoy ofreciendo».\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/codigo-traje-rojo-04-1024x576.jpg)\n\nLos conceptos funcionan, mezclando los tropos de la fantasía mitológica en un mundo real donde algunos poderosos lograron remover el velo. La primera secuencia es un claro ejemplo de cómo establecer un verosímil.\n\nAunque, posicionar a los militares estadounidenses como los buenos que acompañan a Santa Claus es un poco… incoherente.\n\nLos personajes son queribles y los efectos visuales (aunque a veces excesivos al punto de confundir) sitúan las bases de un universo donde todo es posible. Quizás, el exceso de moralina a partir de la mitad del relato sea la razón de que todo se vaya desarmando.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/codigo-traje-rojo-01-1024x576.jpg)\n\nHacen falta historias sobre la Navidad. En tiempos oscuros y aciagos como el que vivimos, sólo nos queda refugiarnos en esos subterfugios luminosos para creer que todo puede llegar a ser mejor. Código: Traje Rojo puede ser la punta de lanza de una nueva generación de niños que elijan creer en Papa Noel.\n\nSin embargo, sus 123 minutos terminan conspirando en contra. Y el carisma de sus protagonistas se vuelve algo torpe. Por ejemplo, toda la secuencia contra los muñecos de nieve no aporta nada. Por otra parte, la labor de **Kiernan Shipka** (*Chilling Adventures of Sabrina*) como villana y de **Krampus** como anti-héroe logran mantener el barco a flote.\n\n¿Estamos ante el inicio de una nueva franquicia en un mundo donde la fantasía y «la realidad» se saludan desde las sombras? Sólo el tiempo -y la taquilla- lo dirán."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un cuento navideño para tiempos modernos\n\nSe estrenó en cines ***Código: Traje Rojo***, una producción de *Amazon Prime* con **Dwayne Johnson** y **Chris Evans** que retoma el concepto de la navidad con un desparpajo de efectos visuales, y apalancado por el carisma de sus protagonistas.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después de que Santa Claus – Nombre en Código: Traje Rojo – es secuestrado, el Jefe de Seguridad del Polo Norte (Dwayne Johnson) debe unirse al cazarrecompensas más infame del mundo (Chris Evans) en una misión repleta de acción alrededor del mundo para salvar la Navidad."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Que aparezca un tanque que no esté basado en ningún cómic es algo que celebrar ya. Pero, ¿Código: Traje Rojo es un buen producto?\n\n![]({{INLINE_IMAGE:codigo-traje-rojo-03-1024x576.jpg}})\n\nLa nueva película de MGM Amazon busca reproducir la fórmula de la Coca-Cola con el director **Jake Kasdan** (que ya trabajó con el protagonista en las nuevas *Jumanji*) y dos actores súper carismáticos: Dwayne Johnson y Chris Evans.\n\nEl primero -algo de capa caída luego de su mal trago en *Black Adam*-, y el segundo -a la alza luego de su participación en *Deadpool & Wolverine*-, se retroalimentan de angelitud. Pero no llega a ser suficiente.\n\n![]({{INLINE_IMAGE:codigo-traje-rojo-02-1024x576.jpg}})\n\nCódigo: Traje Rojo es una efectiva película de Navidad. Tiene todos los elementos para disfrutarla y quedársela viendo un 24 de diciembre a la noche mientras degustamos un vitel toné, pero cae en una de las grandes trampas de la actualidad: es excesivamente larga.\n\nUna película de aventuras para jóvenes no debería durar más que 100 minutos. En este caso, el primer acto es lo mejor de la narrativa, presentando a los dos protagonistas, a Papá Noel (**J.K. Simmons**), al antagonista y a todo el séquito de secundarios.\n\nLa historia, algo arbitraria pero imaginativa, se va desinflando a medida que avanza la trama perdiéndose en su propia actitud de «mirá que espectáculo estoy ofreciendo».\n\n![]({{INLINE_IMAGE:codigo-traje-rojo-04-1024x576.jpg}})\n\nLos conceptos funcionan, mezclando los tropos de la fantasía mitológica en un mundo real donde algunos poderosos lograron remover el velo. La primera secuencia es un claro ejemplo de cómo establecer un verosímil.\n\nAunque, posicionar a los militares estadounidenses como los buenos que acompañan a Santa Claus es un poco… incoherente.\n\nLos personajes son queribles y los efectos visuales (aunque a veces excesivos al punto de confundir) sitúan las bases de un universo donde todo es posible. Quizás, el exceso de moralina a partir de la mitad del relato sea la razón de que todo se vaya desarmando.\n\n![]({{INLINE_IMAGE:codigo-traje-rojo-01-1024x576.jpg}})\n\nHacen falta historias sobre la Navidad. En tiempos oscuros y aciagos como el que vivimos, sólo nos queda refugiarnos en esos subterfugios luminosos para creer que todo puede llegar a ser mejor. Código: Traje Rojo puede ser la punta de lanza de una nueva generación de niños que elijan creer en Papa Noel.\n\nSin embargo, sus 123 minutos terminan conspirando en contra. Y el carisma de sus protagonistas se vuelve algo torpe. Por ejemplo, toda la secuencia contra los muñecos de nieve no aporta nada. Por otra parte, la labor de **Kiernan Shipka** (*Chilling Adventures of Sabrina*) como villana y de **Krampus** como anti-héroe logran mantener el barco a flote.\n\n¿Estamos ante el inicio de una nueva franquicia en un mundo donde la fantasía y «la realidad» se saludan desde las sombras? Sólo el tiempo -y la taquilla- lo dirán."
+        }
+      ]
+    },
+    {
+      "wp_id": 14089,
+      "title": "Cielo Rojo (Gigantes de metal): es mentira la verdad",
+      "slug": "cielo-rojo-gigantes-de-metal-es-mentira-la-verdad",
+      "originalUrl": "https://elian.neftis.tv/cine/cielo-rojo-gigantes-de-metal-es-mentira-la-verdad/",
+      "publishedAt": "2024-11-01T15:00:00.000Z",
+      "createdAt": "2024-11-01T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Cielo Rojo",
+          "slug": "cielo-rojo"
+        },
+        {
+          "name": "Cielo Rojo (Gigantes de metal)",
+          "slug": "cielo-rojo-gigantes-de-metal"
+        },
+        {
+          "name": "Marcelo Leguiza",
+          "slug": "marcelo-leguiza"
+        }
+      ],
+      "description": "Marcelo Leguiza finalmente muestra su largometraje extraño y lisérgico, que pudo verse en varios festivales de género hace un par de años. Cielo Rojo (Gigantes de metal) es una experiencia distinta para tiempos extraños.",
+      "cover": {
+        "filename": "cielo-rojo-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-10/cielo-rojo-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cielo-rojo-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cielo-rojo-thumb.jpg",
+        "alt": "",
+        "bytes": 151780
+      },
+      "inlineImages": [
+        {
+          "filename": "cielo-rojo-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cielo-rojo-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cielo-rojo-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/cielo-rojo-03-1024x576.jpg",
+          "bytes": 51138
+        },
+        {
+          "filename": "cielo-rojo-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cielo-rojo-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cielo-rojo-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/cielo-rojo-02-1024x576.jpg",
+          "bytes": 39477
+        },
+        {
+          "filename": "cielo-rojo-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cielo-rojo-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cielo-rojo-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/cielo-rojo-01-1024x576.jpg",
+          "bytes": 64243
+        },
+        {
+          "filename": "cielo-rojo-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/cielo-rojo-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/cielo-rojo-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-10/cielo-rojo-04-1024x576.jpg",
+          "bytes": 57225
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Terror psicológico argentino\n\n**Marcelo Leguiza** finalmente muestra su largometraje extraño y lisérgico, que pudo verse en varios festivales de género hace un par de años. ***Cielo Rojo (Gigantes de metal)*** es una experiencia distinta para tiempos extraños.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Bianca es una mujer atormentada por oscuros traumas de infancia que se niegan a quedar en el pasado. En su adultez cae en las garras de un siniestro conspiranoico que arrastrará su frágil mente a una guerra entre lo real y lo imaginario de la que todos seremos parte."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "***Cielo Rojo (Gigantes de metal)*** es la consecuencia de la experiencia. De trabajar desde las trincheras del cine ultra-independiente y llegar a conseguir un crédito del INCAA, de conocer las limitaciones para desde allí construir ficciones gigantes.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/cielo-rojo-03-1024x576.jpg)\n\nLa historia puede entenderse como una experiencia psicotrópica en donde la realidad se desvanece para mostrar su verdadera cara. O puede verse como un thriller psicológico. O una de ciencia ficción.\n\nO una búsqueda experimental.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/cielo-rojo-02-1024x576.jpg)\n\nTodo lo conocido de *Mutazion* (la productora del director, ya un estandarte del cine independiente) se refleja en el metraje, pero con «un poco más».\n\nDe no tener nada de dinero para contar, y aún así terminar una película (básicamente un milagro), se nota la presencia de algo de presupuesto en este caso. Y se usa inteligentemente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/cielo-rojo-01-1024x576.jpg)\n\nLa puesta y la iluminación tienen una búsqueda ya conocida, y ayudan a plantear ese límite entre lo real y lo imaginario. Los colores y ciertos trucos de cámara permiten meternos en ese juego discursivo.\n\nY luego lo anecdótico: la aparición del concepto de las fake news, en épocas anteriores al boom de los medios configurando una realidad que no es tal. La aparición de esa categoría en Cielo Rojo (Gigantes de metal) llama la atención y la acomoda a nuestro tiempo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/cielo-rojo-04-1024x576.jpg)\n\nEso sí, algunas piezas de comunicación y el trailer forman una imagen que no es tan parecida al producto final. Las expectativas de encontrar una gran pieza de ciencia ficción pueden jugar en contra a la hora de encarar la historia.\n\nCielo Rojo es una lucha femenina por hallar paz y verdad. Luego que la protagonista haya sido vendida, ultrajada, y re-victimizada. Es otro tipo de anteojo para mirar y discutir la realidad. Para eso sirve el cine."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Terror psicológico argentino\n\n**Marcelo Leguiza** finalmente muestra su largometraje extraño y lisérgico, que pudo verse en varios festivales de género hace un par de años. ***Cielo Rojo (Gigantes de metal)*** es una experiencia distinta para tiempos extraños.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Bianca es una mujer atormentada por oscuros traumas de infancia que se niegan a quedar en el pasado. En su adultez cae en las garras de un siniestro conspiranoico que arrastrará su frágil mente a una guerra entre lo real y lo imaginario de la que todos seremos parte."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "***Cielo Rojo (Gigantes de metal)*** es la consecuencia de la experiencia. De trabajar desde las trincheras del cine ultra-independiente y llegar a conseguir un crédito del INCAA, de conocer las limitaciones para desde allí construir ficciones gigantes.\n\n![]({{INLINE_IMAGE:cielo-rojo-03-1024x576.jpg}})\n\nLa historia puede entenderse como una experiencia psicotrópica en donde la realidad se desvanece para mostrar su verdadera cara. O puede verse como un thriller psicológico. O una de ciencia ficción.\n\nO una búsqueda experimental.\n\n![]({{INLINE_IMAGE:cielo-rojo-02-1024x576.jpg}})\n\nTodo lo conocido de *Mutazion* (la productora del director, ya un estandarte del cine independiente) se refleja en el metraje, pero con «un poco más».\n\nDe no tener nada de dinero para contar, y aún así terminar una película (básicamente un milagro), se nota la presencia de algo de presupuesto en este caso. Y se usa inteligentemente.\n\n![]({{INLINE_IMAGE:cielo-rojo-01-1024x576.jpg}})\n\nLa puesta y la iluminación tienen una búsqueda ya conocida, y ayudan a plantear ese límite entre lo real y lo imaginario. Los colores y ciertos trucos de cámara permiten meternos en ese juego discursivo.\n\nY luego lo anecdótico: la aparición del concepto de las fake news, en épocas anteriores al boom de los medios configurando una realidad que no es tal. La aparición de esa categoría en Cielo Rojo (Gigantes de metal) llama la atención y la acomoda a nuestro tiempo.\n\n![]({{INLINE_IMAGE:cielo-rojo-04-1024x576.jpg}})\n\nEso sí, algunas piezas de comunicación y el trailer forman una imagen que no es tan parecida al producto final. Las expectativas de encontrar una gran pieza de ciencia ficción pueden jugar en contra a la hora de encarar la historia.\n\nCielo Rojo es una lucha femenina por hallar paz y verdad. Luego que la protagonista haya sido vendida, ultrajada, y re-victimizada. Es otro tipo de anteojo para mirar y discutir la realidad. Para eso sirve el cine."
+        }
+      ]
+    }
+  ]
+}

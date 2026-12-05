@@ -1,0 +1,1421 @@
+{
+  "batch": "Batch 6",
+  "batchNumber": 6,
+  "generatedAt": "2026-12-05T13:24:07.109Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-06",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 14765,
+      "title": "El Conjuro 4: Últimos Ritos – El triángulo de fé",
+      "slug": "el-conjuro-4-ultimos-ritos-el-triangulo-de-fe",
+      "originalUrl": "https://elian.neftis.tv/cine/el-conjuro-4-ultimos-ritos-el-triangulo-de-fe/",
+      "publishedAt": "2025-09-05T21:00:00.000Z",
+      "createdAt": "2025-09-05T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "El Conjuro",
+          "slug": "el-conjuro"
+        },
+        {
+          "name": "El Conjuro 4",
+          "slug": "el-conjuro-4"
+        },
+        {
+          "name": "El Conjuro 4: Últimos Ritos",
+          "slug": "el-conjuro-4-ultimos-ritos"
+        },
+        {
+          "name": "james wan",
+          "slug": "james-wan"
+        },
+        {
+          "name": "Michael Chaves",
+          "slug": "michael-chaves"
+        },
+        {
+          "name": "Patrick Wilson",
+          "slug": "patrick-wilson"
+        },
+        {
+          "name": "Peter Safran",
+          "slug": "peter-safran"
+        },
+        {
+          "name": "The Conjuring",
+          "slug": "the-conjuring"
+        },
+        {
+          "name": "Vera Farmiga",
+          "slug": "vera-farmiga"
+        }
+      ],
+      "description": "Todo concluye al fin, y así lo hace la franquicia de terror más redituable de la historia. Una pareja de investigadores de lo paranormal, que abrieron el juego a casi una docena de títulos en un universo compartido. Ahora los Warren enfrentan su final, cuando su hija se pone en juego en El Conjuro 4: Últimos Ritos.",
+      "cover": {
+        "filename": "El-conjuro-4-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-06/El-conjuro-4-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El-conjuro-4-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El-conjuro-4-thumbnail.jpg",
+        "alt": "",
+        "bytes": 83845
+      },
+      "inlineImages": [
+        {
+          "filename": "El-conjuro-4-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El-conjuro-4-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El-conjuro-4-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/El-conjuro-4-04-1024x576.jpg",
+          "bytes": 50876
+        },
+        {
+          "filename": "El-conjuro-4-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El-conjuro-4-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El-conjuro-4-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/El-conjuro-4-03-1024x576.jpg",
+          "bytes": 53881
+        },
+        {
+          "filename": "El-conjuro-4-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El-conjuro-4-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El-conjuro-4-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/El-conjuro-4-01-1024x576.jpg",
+          "bytes": 63155
+        },
+        {
+          "filename": "El-conjuro-4-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El-conjuro-4-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El-conjuro-4-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/El-conjuro-4-02-1024x576.jpg",
+          "bytes": 44100
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Lo primero es la familia\n\nTodo concluye al fin, y así lo hace la franquicia de terror más redituable de la historia. Una pareja de investigadores de lo paranormal, que abrieron el juego a casi una docena de títulos en un universo compartido. Ahora los **Warren** enfrentan su final, cuando su hija se pone en juego en ***El Conjuro 4: Últimos Ritos***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El Conjuro: Último Ritos ofrece otro emocionante capítulo del icónico universo cinematográfico de El Conjuro, basado en hechos reales. Vera Farmiga y Patrick Wilson se reúnen para un último caso como los célebres investigadores paranormales de la vida real, Ed y Lorraine Warren, en una adición poderosa y escalofriante a la franquicia que rompe récords en taquilla global."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "La saga *El Conjuro* es uno de esos casos de estudio para el cine comercial occidental. **James Wan**, había logrado dar con la tecla en un tono terrorífico con I*nsidious – La Noche del Demonio*, y con el mismo protagonista adaptó la historia real de una pareja de investigadores de lo paranormal, los Warren. El resto es leyenda.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/El-conjuro-4-04-1024x576.jpg)\n\nAl éxito de la primera parte se le apareció una secuela y luego un *spin-off*, y luego más productos satélites, en un experimento pocas veces visto: una franquicia de terror que no daba vueltas alrededor de un sólo personaje. Lejos quedaban los monstruos de finales de los ochenta, ahora todo giraba alrededor de **Ed** y **Lorraine Warren** (**Vera Farmiga** y **Patrick Wilson**).\n\nMientras que *La Monja* pasaba sin pena ni gloria, *Anabelle* conseguía establecer una trilogía, con una tercera parte que conectaba directamente con la familia protagonista, y presentaba a **Judy**, la niña que los Warren supieron concebir y educar. Ahora, en ***El Conjuro 4: Últimos Ritos***, conectamos con esa historia y somos testigos del caso final.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/El-conjuro-4-03-1024x576.jpg)\n\nEl protagonismo se licua entre los Warren, su hija (interpretada por **Mia Tomlinson**) y su novio, y luego la familia que vive el acoso fantasmal. Como pasaba en las anteriores, el caso no se cruza con Ed y Lorraine hasta alcanzado un poco más que el punto medio, y acá esa estructura funciona mejor porque nos permite saber más de Judy.\n\nSabemos que nació en lo extraño, y vemos su conexión tanto con la muñeca maldita, como con el demonio de ojos amarillos (para las viudas de *Supernatural*, esto es un flechazo al corazón). Ella se convierte en un vértice importante de la narrativa, y termina construyendo un sólido triángulo con sus padres. El detalle del novio suma, sobre todo cuando conocemos su pasado reciente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/El-conjuro-4-01-1024x576.jpg)\n\nEl caso no es tan potente como los anteriores, es una excusa argumental para unir el pasado con el presente, para traer nuevamente al **Padre Gordon** (**Steve Coulter**) y para aportar la humanidad que nos hará empatizar y sufrir más con su padecimiento. Incluso, repiten tanto la fórmula que no produce terror, sino cierta ansiedad.\n\nQuizás la mano de **James Wan** hubiese sido más efectiva que la de **Michael Chaves,** su director, que tiene experiencia en la franquicia, pero con una visión más genérica. Es el juego entre la «normalidad» y la familia por un lado, y lo horroroso y oscuro por el otro dónde el modelo encuentra su buen funcionamiento. Si antes sufríamos por la pareja Warren, ahora sufrimos más por lo que ellos más temen: perder a su hija.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/El-conjuro-4-02-1024x576.jpg)\n\nPor supuesto que habrá sustos y situaciones para algún *jumpscare*, pero ninguno reviste algún tipo de novedad o parámetro disruptivo. Todo se puede adivinar y adelantar, pero es en el juego de la humanidad de sus protagonistas en donde anidamos para conectar y sufrir por ellos. La idea narrativa de juntar espectros con demonios, también es una manera de cerrar con un moño la franquicia.\n\n***El Conjuro 4: Últimos Ritos*** explica porqué éste fue el último caso de los **Warren** y nos regala una secuencia final digna de *Avengers Endgame*. Corona un camino sinuoso pero efectivo de una saga que puso al terror en el top de consumo sin olvidar lo que hace grande a este género: sus personajes. Que nos de algo de nostalgia hacia el final habla de lo auténtico que fue todo el proceso."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Lo primero es la familia\n\nTodo concluye al fin, y así lo hace la franquicia de terror más redituable de la historia. Una pareja de investigadores de lo paranormal, que abrieron el juego a casi una docena de títulos en un universo compartido. Ahora los **Warren** enfrentan su final, cuando su hija se pone en juego en ***El Conjuro 4: Últimos Ritos***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El Conjuro: Último Ritos ofrece otro emocionante capítulo del icónico universo cinematográfico de El Conjuro, basado en hechos reales. Vera Farmiga y Patrick Wilson se reúnen para un último caso como los célebres investigadores paranormales de la vida real, Ed y Lorraine Warren, en una adición poderosa y escalofriante a la franquicia que rompe récords en taquilla global."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "La saga *El Conjuro* es uno de esos casos de estudio para el cine comercial occidental. **James Wan**, había logrado dar con la tecla en un tono terrorífico con I*nsidious – La Noche del Demonio*, y con el mismo protagonista adaptó la historia real de una pareja de investigadores de lo paranormal, los Warren. El resto es leyenda.\n\n![]({{INLINE_IMAGE:El-conjuro-4-04-1024x576.jpg}})\n\nAl éxito de la primera parte se le apareció una secuela y luego un *spin-off*, y luego más productos satélites, en un experimento pocas veces visto: una franquicia de terror que no daba vueltas alrededor de un sólo personaje. Lejos quedaban los monstruos de finales de los ochenta, ahora todo giraba alrededor de **Ed** y **Lorraine Warren** (**Vera Farmiga** y **Patrick Wilson**).\n\nMientras que *La Monja* pasaba sin pena ni gloria, *Anabelle* conseguía establecer una trilogía, con una tercera parte que conectaba directamente con la familia protagonista, y presentaba a **Judy**, la niña que los Warren supieron concebir y educar. Ahora, en ***El Conjuro 4: Últimos Ritos***, conectamos con esa historia y somos testigos del caso final.\n\n![]({{INLINE_IMAGE:El-conjuro-4-03-1024x576.jpg}})\n\nEl protagonismo se licua entre los Warren, su hija (interpretada por **Mia Tomlinson**) y su novio, y luego la familia que vive el acoso fantasmal. Como pasaba en las anteriores, el caso no se cruza con Ed y Lorraine hasta alcanzado un poco más que el punto medio, y acá esa estructura funciona mejor porque nos permite saber más de Judy.\n\nSabemos que nació en lo extraño, y vemos su conexión tanto con la muñeca maldita, como con el demonio de ojos amarillos (para las viudas de *Supernatural*, esto es un flechazo al corazón). Ella se convierte en un vértice importante de la narrativa, y termina construyendo un sólido triángulo con sus padres. El detalle del novio suma, sobre todo cuando conocemos su pasado reciente.\n\n![]({{INLINE_IMAGE:El-conjuro-4-01-1024x576.jpg}})\n\nEl caso no es tan potente como los anteriores, es una excusa argumental para unir el pasado con el presente, para traer nuevamente al **Padre Gordon** (**Steve Coulter**) y para aportar la humanidad que nos hará empatizar y sufrir más con su padecimiento. Incluso, repiten tanto la fórmula que no produce terror, sino cierta ansiedad.\n\nQuizás la mano de **James Wan** hubiese sido más efectiva que la de **Michael Chaves,** su director, que tiene experiencia en la franquicia, pero con una visión más genérica. Es el juego entre la «normalidad» y la familia por un lado, y lo horroroso y oscuro por el otro dónde el modelo encuentra su buen funcionamiento. Si antes sufríamos por la pareja Warren, ahora sufrimos más por lo que ellos más temen: perder a su hija.\n\n![]({{INLINE_IMAGE:El-conjuro-4-02-1024x576.jpg}})\n\nPor supuesto que habrá sustos y situaciones para algún *jumpscare*, pero ninguno reviste algún tipo de novedad o parámetro disruptivo. Todo se puede adivinar y adelantar, pero es en el juego de la humanidad de sus protagonistas en donde anidamos para conectar y sufrir por ellos. La idea narrativa de juntar espectros con demonios, también es una manera de cerrar con un moño la franquicia.\n\n***El Conjuro 4: Últimos Ritos*** explica porqué éste fue el último caso de los **Warren** y nos regala una secuencia final digna de *Avengers Endgame*. Corona un camino sinuoso pero efectivo de una saga que puso al terror en el top de consumo sin olvidar lo que hace grande a este género: sus personajes. Que nos de algo de nostalgia hacia el final habla de lo auténtico que fue todo el proceso."
+        }
+      ]
+    },
+    {
+      "wp_id": 14757,
+      "title": "Atrapado Robando: el pasado que regresa",
+      "slug": "atrapado-robando-darren-aronofsky",
+      "originalUrl": "https://elian.neftis.tv/cine/atrapado-robando-darren-aronofsky/",
+      "publishedAt": "2025-08-29T21:00:00.000Z",
+      "createdAt": "2025-08-29T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Atrapado Robando",
+          "slug": "atrapado-robando"
+        },
+        {
+          "name": "Austin Butler",
+          "slug": "austin-butler"
+        },
+        {
+          "name": "Benito A Martínez Ocasio",
+          "slug": "benito-a-martinez-ocasio"
+        },
+        {
+          "name": "Carol Kane",
+          "slug": "carol-kane"
+        },
+        {
+          "name": "Caught Stealing",
+          "slug": "caught-stealing"
+        },
+        {
+          "name": "Darren Aronofsky",
+          "slug": "darren-aronofsky"
+        },
+        {
+          "name": "Griffin Dunne",
+          "slug": "griffin-dunne"
+        },
+        {
+          "name": "Liev Schreiber",
+          "slug": "liev-schreiber"
+        },
+        {
+          "name": "Matt Smith",
+          "slug": "matt-smith"
+        },
+        {
+          "name": "Regina King",
+          "slug": "regina-king"
+        },
+        {
+          "name": "Vincent D'Onofrio",
+          "slug": "vincent-donofrio"
+        },
+        {
+          "name": "Zoë Kravitz",
+          "slug": "zoe-kravitz"
+        }
+      ],
+      "description": "Darren Aronofsky vuelve a las salas de cine, pero lo hace con un espíritu urbano más cercano a Pi que a lo que siguió en su cinematografía. Un hombre que sigue siendo un niño asustado, una falta de timing total y una Nueva York de finales de los noventas en Atrapado Robando.",
+      "cover": {
+        "filename": "atrapado-robando-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-06/atrapado-robando-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/atrapado-robando-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/atrapado-robando-thumbnail.jpg",
+        "alt": "",
+        "bytes": 205101
+      },
+      "inlineImages": [
+        {
+          "filename": "atrapado-robando-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/atrapado-robando-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/atrapado-robando-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/atrapado-robando-03-1024x576.jpg",
+          "bytes": 149282
+        },
+        {
+          "filename": "atrapado-robando-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/atrapado-robando-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/atrapado-robando-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/atrapado-robando-01-1024x576.jpg",
+          "bytes": 90059
+        },
+        {
+          "filename": "atrapado-robando-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/atrapado-robando-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/atrapado-robando-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/atrapado-robando-04-1024x576.jpg",
+          "bytes": 92870
+        },
+        {
+          "filename": "atrapado-robando-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/atrapado-robando-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/atrapado-robando-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/atrapado-robando-02-1024x576.jpg",
+          "bytes": 97181
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El Ouroboro de nuestra sociedad\n\n**Darren Aronofsky** vuelve a las salas de cine, pero lo hace con un espíritu urbano más cercano a *Pi* que a lo que siguió en su cinematografía. Un hombre que sigue siendo un niño asustado, una falta de *timing* total y una *Nueva York* de finales de los noventas en ***Atrapado Robando***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Hank Thompson (Austin Butler) era un fenómeno del béisbol en el colegio, que ya no puede jugar, pero en todo lo demás le va bien. Tiene una novia estupenda (Zoë Kravitz), es camarero en un bar de mala muerte de Nueva York y su equipo favorito está de racha. Cuando su vecino punk-rock Russ (Matt Smith) le pide que le cuide a su gato durante algunos días, Hank se ve de repente atrapado en medio de un grupo de peligrosos gángsters. Todos quieren algo de él; el problema es que él no sabe qué."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El director **Aronofsky**, recibido en experto en drama golpebajero con *The Whale*, decide apostar por el pasado y nos lleva a un crudo *tour de force* de un hombre superado por situaciones que no puede controlar ni entender. Todo, ambientado en una Nueva York de finales de los noventa sin celulares ni tanto control.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/atrapado-robando-03-1024x576.jpg)\n\nEn ***Atrapado Robando***, todo se siente fuera de época. No sólo por el momento histórico (que apoya con un gran trabajo de arte y vestuario) sino en cuestiones estilísticas y de tono. La crudeza en las situaciones, la cámara sucia y urbana, casi documental, y la violencia sin tanto pedido de permiso, la vuelven prima hermana del cine menos aséptico que se conseguía en VHS durante esos años.\n\nYa desde el arranque, cuando somos testigos de una escena de sexo entre el protagonista **Hank (Austin Butler)** y su pareja **(Zoë Kravitz)**, sentimos que algo no encaja con la pacatería del cine actual. Esa secuencia abraza más la estética de los thrillers eróticos de fin de siglo pasado, mucho más visceral.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/atrapado-robando-01-1024x576.jpg)\n\nLa película sigue la estructura del camino del héroe, pero de manera accidental. Y ahí aparece la primera alarma: el personaje no toma el control de lo que sucede hasta el tercer acto. La volatilidad de las situaciones y el desorden en el que se convierte su vida nos hace desear que algo se active, esperando a los grandes héroes cinematográficos herederos de **Ronald Reagan**.\n\nY hablando del protagonista, el único desacierto en un reparto repleto de estrellas parece ser el de Butler. Nadie duda de su capacidad luego de lo logrado con su *Elvis*, pero el constante beboteo y la repitencia facial ante recuerdos repetidos, lo colocan muy por detrás del resto de las bestias cinematográficas. Parece un adolescente queriendo formar parte de la mesa de los grandes en una cena navideña.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/atrapado-robando-04-1024x576.jpg)\n\nAnte esto se antepone una caterva de nombres que emocionan al escucharlos: **Regina King, Zoë Kravitz, Matt Smith, Liev Schreiber, Vincent D’Onofrio**, entre otros, forman una suerte de red de contención para darle verosimilitud al relato de Darren, y así evitar la sangría interpretativa de su protagonista. Quizás **Bad Bunny** sea el que más se encuentre en el registro de Austin, al borde de la sobreactuación y sin tantos matices.\n\nLos policías son todos corruptos, los judíos son asesinos y están en guerra con los rusos, los ucranianos son estúpidos y los jóvenes punk son todos idiotas. Esta singular forma de retratar este mundo no sería posible ambientada al día de hoy, hasta puede ser cancelada al leerse en este párrafo. **Aronofsky** parece entender y jugar con eso, restándole seriedad y aportando desde lo realizativo para no detenernos en esa lectura.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/atrapado-robando-02-1024x576.jpg)\n\nLa violencia por la violencia, cómo forma de sobrevivir, cómo estado de sitio de la existencia. Las drogas, el sexo y el alcohol como vehículos de escape. El dinero como motor de las acciones. La indiferencia ante el dolor ajeno como parámetro de la sociedad. Un retrato de un tiempo pasado que se asemeja demasiado al presente.\n\n***Atrapado Robando*** podría haber aparecido en la televisión hace algunas décadas, con nuestros padres tapándonos los ojos cuando aparecía alguna mujer desnuda. Pero nadie nos tapaba en las golpizas, los disparos, en la gente aspirando coca, o en una discusión filosófica sobre «saber perdonar que asesiné a un ser querido tuyo, para que puedas bajarte del auto».\n\nY quizás hoy somos lo que somos por esa experiencia. Y quizás **Darren Aronofsky** lo sabe. O quizás sólo estoy sobreanalizando, y recomiendo que la vean porque tiene un gatito, y no se preocupen… él sí llega al final."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El Ouroboro de nuestra sociedad\n\n**Darren Aronofsky** vuelve a las salas de cine, pero lo hace con un espíritu urbano más cercano a *Pi* que a lo que siguió en su cinematografía. Un hombre que sigue siendo un niño asustado, una falta de *timing* total y una *Nueva York* de finales de los noventas en ***Atrapado Robando***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Hank Thompson (Austin Butler) era un fenómeno del béisbol en el colegio, que ya no puede jugar, pero en todo lo demás le va bien. Tiene una novia estupenda (Zoë Kravitz), es camarero en un bar de mala muerte de Nueva York y su equipo favorito está de racha. Cuando su vecino punk-rock Russ (Matt Smith) le pide que le cuide a su gato durante algunos días, Hank se ve de repente atrapado en medio de un grupo de peligrosos gángsters. Todos quieren algo de él; el problema es que él no sabe qué."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El director **Aronofsky**, recibido en experto en drama golpebajero con *The Whale*, decide apostar por el pasado y nos lleva a un crudo *tour de force* de un hombre superado por situaciones que no puede controlar ni entender. Todo, ambientado en una Nueva York de finales de los noventa sin celulares ni tanto control.\n\n![]({{INLINE_IMAGE:atrapado-robando-03-1024x576.jpg}})\n\nEn ***Atrapado Robando***, todo se siente fuera de época. No sólo por el momento histórico (que apoya con un gran trabajo de arte y vestuario) sino en cuestiones estilísticas y de tono. La crudeza en las situaciones, la cámara sucia y urbana, casi documental, y la violencia sin tanto pedido de permiso, la vuelven prima hermana del cine menos aséptico que se conseguía en VHS durante esos años.\n\nYa desde el arranque, cuando somos testigos de una escena de sexo entre el protagonista **Hank (Austin Butler)** y su pareja **(Zoë Kravitz)**, sentimos que algo no encaja con la pacatería del cine actual. Esa secuencia abraza más la estética de los thrillers eróticos de fin de siglo pasado, mucho más visceral.\n\n![]({{INLINE_IMAGE:atrapado-robando-01-1024x576.jpg}})\n\nLa película sigue la estructura del camino del héroe, pero de manera accidental. Y ahí aparece la primera alarma: el personaje no toma el control de lo que sucede hasta el tercer acto. La volatilidad de las situaciones y el desorden en el que se convierte su vida nos hace desear que algo se active, esperando a los grandes héroes cinematográficos herederos de **Ronald Reagan**.\n\nY hablando del protagonista, el único desacierto en un reparto repleto de estrellas parece ser el de Butler. Nadie duda de su capacidad luego de lo logrado con su *Elvis*, pero el constante beboteo y la repitencia facial ante recuerdos repetidos, lo colocan muy por detrás del resto de las bestias cinematográficas. Parece un adolescente queriendo formar parte de la mesa de los grandes en una cena navideña.\n\n![]({{INLINE_IMAGE:atrapado-robando-04-1024x576.jpg}})\n\nAnte esto se antepone una caterva de nombres que emocionan al escucharlos: **Regina King, Zoë Kravitz, Matt Smith, Liev Schreiber, Vincent D’Onofrio**, entre otros, forman una suerte de red de contención para darle verosimilitud al relato de Darren, y así evitar la sangría interpretativa de su protagonista. Quizás **Bad Bunny** sea el que más se encuentre en el registro de Austin, al borde de la sobreactuación y sin tantos matices.\n\nLos policías son todos corruptos, los judíos son asesinos y están en guerra con los rusos, los ucranianos son estúpidos y los jóvenes punk son todos idiotas. Esta singular forma de retratar este mundo no sería posible ambientada al día de hoy, hasta puede ser cancelada al leerse en este párrafo. **Aronofsky** parece entender y jugar con eso, restándole seriedad y aportando desde lo realizativo para no detenernos en esa lectura.\n\n![]({{INLINE_IMAGE:atrapado-robando-02-1024x576.jpg}})\n\nLa violencia por la violencia, cómo forma de sobrevivir, cómo estado de sitio de la existencia. Las drogas, el sexo y el alcohol como vehículos de escape. El dinero como motor de las acciones. La indiferencia ante el dolor ajeno como parámetro de la sociedad. Un retrato de un tiempo pasado que se asemeja demasiado al presente.\n\n***Atrapado Robando*** podría haber aparecido en la televisión hace algunas décadas, con nuestros padres tapándonos los ojos cuando aparecía alguna mujer desnuda. Pero nadie nos tapaba en las golpizas, los disparos, en la gente aspirando coca, o en una discusión filosófica sobre «saber perdonar que asesiné a un ser querido tuyo, para que puedas bajarte del auto».\n\nY quizás hoy somos lo que somos por esa experiencia. Y quizás **Darren Aronofsky** lo sabe. O quizás sólo estoy sobreanalizando, y recomiendo que la vean porque tiene un gatito, y no se preocupen… él sí llega al final."
+        }
+      ]
+    },
+    {
+      "wp_id": 14746,
+      "title": "Haz que regrese: Horror ancestral",
+      "slug": "haz-que-regrese-horror-ancestral-philippou",
+      "originalUrl": "https://elian.neftis.tv/cine/haz-que-regrese-horror-ancestral-philippou/",
+      "publishedAt": "2025-08-24T21:00:00.000Z",
+      "createdAt": "2025-08-24T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Billy Barratt",
+          "slug": "billy-barratt"
+        },
+        {
+          "name": "bring her back",
+          "slug": "bring-her-back"
+        },
+        {
+          "name": "Danny Philippou",
+          "slug": "danny-philippou"
+        },
+        {
+          "name": "Haz que regrese",
+          "slug": "haz-que-regrese"
+        },
+        {
+          "name": "Jonah Wren Phillips",
+          "slug": "jonah-wren-phillips"
+        },
+        {
+          "name": "Michael Philippou",
+          "slug": "michael-philippou"
+        },
+        {
+          "name": "Mischa Heywood",
+          "slug": "mischa-heywood"
+        },
+        {
+          "name": "Sally Hawkins",
+          "slug": "sally-hawkins"
+        },
+        {
+          "name": "Sally-Anne Upton",
+          "slug": "sally-anne-upton"
+        },
+        {
+          "name": "Sora Wong",
+          "slug": "sora-wong"
+        },
+        {
+          "name": "Stephen Phillips",
+          "slug": "stephen-phillips"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        }
+      ],
+      "description": "No hay peor dolor que el de una madre que lo perdió todo, eso puede llevar a la locura o a jugar con fuerzas más allá de lo conocido. Danny y Michael Philippou vuelven a revolucionar el terror con Haz que regrese, una fábula sobre la férrea determinación de la maternidad. Y bueno… otras cosas muy raras.",
+      "cover": {
+        "filename": "haz-que-regrese-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-06/haz-que-regrese-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/haz-que-regrese-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/haz-que-regrese-thumbnail.jpg",
+        "alt": "",
+        "bytes": 87142
+      },
+      "inlineImages": [
+        {
+          "filename": "haz-que-regrese-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/haz-que-regrese-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/haz-que-regrese-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/haz-que-regrese-04-1024x576.jpg",
+          "bytes": 97306
+        },
+        {
+          "filename": "haz-que-regrese-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/haz-que-regrese-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/haz-que-regrese-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/haz-que-regrese-03-1024x576.jpg",
+          "bytes": 57784
+        },
+        {
+          "filename": "haz-que-regrese-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/haz-que-regrese-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/haz-que-regrese-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/haz-que-regrese-01-1024x576.jpg",
+          "bytes": 115393
+        },
+        {
+          "filename": "haz-que-regrese-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/haz-que-regrese-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/haz-que-regrese-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/haz-que-regrese-02-1024x576.jpg",
+          "bytes": 59555
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La despedida\n\nNo hay peor dolor que el de una madre que lo perdió todo, eso puede llevar a la locura o a jugar con fuerzas más allá de lo conocido. **Danny** y **Michael Philippou** vuelven a revolucionar el terror con ***Haz que regrese***, una fábula sobre la férrea determinación de la maternidad. Y bueno… otras cosas muy raras.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Dos hermanos descubren un terrorífico ritual en la casa de su nueva madre adoptiva."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En 2022 el apellido **Philippou** se convirtió en algo a tener en cuenta; los hermanos Danny y Michael, que venían de realizar videos en YouTube, se despacharon con *Talk To Me*. La película, sobre una mano capaz de conectar con el mundo de los muertos, se volvió un fenómeno viral a la atura de sus videos en internet.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/haz-que-regrese-04-1024x576.jpg)\n\nEl género de terror está de parabienes, en un año cargado de nuevos artistas -y productoras- que nos llevan hacia lo más profundo y oscuro de nuestra existencia. El regreso de los hermanos **Philippou** era esperado, y la apuesta se pagó con creces, ***Haz que regrese*** es incómoda y volátil, tanto como sus protagonistas.\n\nDos hermanos, uno de ellos a punto de alcanzar la mayoría de edad, pierden a su padre -y único tutor legal- en un accidente de baño. La más pequeña del binomio tiene problemas de visión, por lo que el descubrimiento de su pérdida fue aún más traumático. El Estado busca separarlos, pero ellos deciden ser adoptados juntos, a la espera que **Andy** (**Billy Barratt**) llegue a los 18 años.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/haz-que-regrese-03-1024x576.jpg)\n\nAsí aparece **Laura** (**Sally Hawkins**), una madre en duelo que perdió a su hija, y quiere reconectar con su amor maternal con estos niños. En realidad, parece más interesada en **Piper** (**Sora Wong**) que en su hermano mayor, algo que comenzará a definir un juego de maltratos y mentiras que irá escalando a fuego lento.\n\nLa casa se completa con la presencia de **Oliver** (**Jonah Wren Phillips**), un niño demacrado imposibilitado de hablar, que es presentado como sobrino de la familia. Una casa en el bosque llena de recuerdos, un cerco de sal que la rodea y una pileta vacía completan un cuadro bizarro e incómodo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/haz-que-regrese-01-1024x576.jpg)\n\n***Haz que regrese*** no es placentera en absoluto, la capacidad de sus directores por transmitirnos una sensación de alerta y malestar continuo, que se realza por la actuación de **Hawkins** (a quien vimos brillar en *The Shape of Water*, de **Guillermo del Toro**) y la falta absoluta de lugares comunes.\n\nEl adolescente no es tan rebelde como se pinta en este tipo las películas, la niña discapacitada no es una damisela en peligro, y el sistema estadounidense no es tan perfecto. Desde allí se traza un juego del gato y el ratón entre Laura y Andy, que llega a situaciones tensas y desagradables, que recuerdan mucho a personajes como la **Annie Wilkes** de *Misery*, de **Stephen King**.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/haz-que-regrese-02-1024x576.jpg)\n\nLa extrañeza se va recrudeciendo, mientras fuerzas oscuras y demoníacas van tomando lugar para explicar la coyuntura. Un ritual, un dolor convertido en objetivo esquizofrénico, y dos hermanos que se abrazan fuerte para sobrevivir son la base del segundo y tercer acto, que tiene algunas situaciones que te obligan a cerrar los ojos. O a tener pesadillas por varios días.\n\n***Haz que regrese*** es original y oscura, pero a la vez cercana y por ello terrorífica. Pone en el centro a la familia, para desde allí justificar el accionar de cada uno de los protagonistas en pugna. Tiene escenas escalofriantes y directas, filmadas de manera maravillosa y con una sutileza que refuerzan y consolidan el buen estado del cine de terror en este momento.\n\nNo nos queda más que celebrar y aplaudir a los hermanos **Philippou**, eso sí: sin acercarse demasiado a las piletas."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La despedida\n\nNo hay peor dolor que el de una madre que lo perdió todo, eso puede llevar a la locura o a jugar con fuerzas más allá de lo conocido. **Danny** y **Michael Philippou** vuelven a revolucionar el terror con ***Haz que regrese***, una fábula sobre la férrea determinación de la maternidad. Y bueno… otras cosas muy raras.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Dos hermanos descubren un terrorífico ritual en la casa de su nueva madre adoptiva."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En 2022 el apellido **Philippou** se convirtió en algo a tener en cuenta; los hermanos Danny y Michael, que venían de realizar videos en YouTube, se despacharon con *Talk To Me*. La película, sobre una mano capaz de conectar con el mundo de los muertos, se volvió un fenómeno viral a la atura de sus videos en internet.\n\n![]({{INLINE_IMAGE:haz-que-regrese-04-1024x576.jpg}})\n\nEl género de terror está de parabienes, en un año cargado de nuevos artistas -y productoras- que nos llevan hacia lo más profundo y oscuro de nuestra existencia. El regreso de los hermanos **Philippou** era esperado, y la apuesta se pagó con creces, ***Haz que regrese*** es incómoda y volátil, tanto como sus protagonistas.\n\nDos hermanos, uno de ellos a punto de alcanzar la mayoría de edad, pierden a su padre -y único tutor legal- en un accidente de baño. La más pequeña del binomio tiene problemas de visión, por lo que el descubrimiento de su pérdida fue aún más traumático. El Estado busca separarlos, pero ellos deciden ser adoptados juntos, a la espera que **Andy** (**Billy Barratt**) llegue a los 18 años.\n\n![]({{INLINE_IMAGE:haz-que-regrese-03-1024x576.jpg}})\n\nAsí aparece **Laura** (**Sally Hawkins**), una madre en duelo que perdió a su hija, y quiere reconectar con su amor maternal con estos niños. En realidad, parece más interesada en **Piper** (**Sora Wong**) que en su hermano mayor, algo que comenzará a definir un juego de maltratos y mentiras que irá escalando a fuego lento.\n\nLa casa se completa con la presencia de **Oliver** (**Jonah Wren Phillips**), un niño demacrado imposibilitado de hablar, que es presentado como sobrino de la familia. Una casa en el bosque llena de recuerdos, un cerco de sal que la rodea y una pileta vacía completan un cuadro bizarro e incómodo.\n\n![]({{INLINE_IMAGE:haz-que-regrese-01-1024x576.jpg}})\n\n***Haz que regrese*** no es placentera en absoluto, la capacidad de sus directores por transmitirnos una sensación de alerta y malestar continuo, que se realza por la actuación de **Hawkins** (a quien vimos brillar en *The Shape of Water*, de **Guillermo del Toro**) y la falta absoluta de lugares comunes.\n\nEl adolescente no es tan rebelde como se pinta en este tipo las películas, la niña discapacitada no es una damisela en peligro, y el sistema estadounidense no es tan perfecto. Desde allí se traza un juego del gato y el ratón entre Laura y Andy, que llega a situaciones tensas y desagradables, que recuerdan mucho a personajes como la **Annie Wilkes** de *Misery*, de **Stephen King**.\n\n![]({{INLINE_IMAGE:haz-que-regrese-02-1024x576.jpg}})\n\nLa extrañeza se va recrudeciendo, mientras fuerzas oscuras y demoníacas van tomando lugar para explicar la coyuntura. Un ritual, un dolor convertido en objetivo esquizofrénico, y dos hermanos que se abrazan fuerte para sobrevivir son la base del segundo y tercer acto, que tiene algunas situaciones que te obligan a cerrar los ojos. O a tener pesadillas por varios días.\n\n***Haz que regrese*** es original y oscura, pero a la vez cercana y por ello terrorífica. Pone en el centro a la familia, para desde allí justificar el accionar de cada uno de los protagonistas en pugna. Tiene escenas escalofriantes y directas, filmadas de manera maravillosa y con una sutileza que refuerzan y consolidan el buen estado del cine de terror en este momento.\n\nNo nos queda más que celebrar y aplaudir a los hermanos **Philippou**, eso sí: sin acercarse demasiado a las piletas."
+        }
+      ]
+    },
+    {
+      "wp_id": 14740,
+      "title": "La vida de Chuck: Sólo se trata de vivir",
+      "slug": "la-vida-de-chuck-stephen-king-mike-flanagan",
+      "originalUrl": "https://elian.neftis.tv/cine/la-vida-de-chuck-stephen-king-mike-flanagan/",
+      "publishedAt": "2025-08-22T21:00:00.000Z",
+      "createdAt": "2025-08-22T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Chiwetel Ejiofor",
+          "slug": "chiwetel-ejiofor"
+        },
+        {
+          "name": "Karen Gillan",
+          "slug": "karen-gillan"
+        },
+        {
+          "name": "La vida de Chuck",
+          "slug": "la-vida-de-chuck"
+        },
+        {
+          "name": "Life of Chuck",
+          "slug": "life-of-chuck"
+        },
+        {
+          "name": "Mark Hamill",
+          "slug": "mark-hamill"
+        },
+        {
+          "name": "mike flanagan",
+          "slug": "mike-flanagan"
+        },
+        {
+          "name": "Stephen King",
+          "slug": "stephen-king"
+        },
+        {
+          "name": "Tom Hiddleston",
+          "slug": "tom-hiddleston"
+        }
+      ],
+      "description": "Los nombres Mike Flanagan y Stephen King se entienden rápidamente como sinónimos del terror. Pero para ser expertos en el horror, es necesario conocer su reverso, y ambos lo dejan explícito en La vida de Chuck, una historia fantástica sobre una vida normal. ¿O es al revés?",
+      "cover": {
+        "filename": "la-vida-de-chuck-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-06/la-vida-de-chuck-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-vida-de-chuck-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-vida-de-chuck-thumbnail.jpg",
+        "alt": "",
+        "bytes": 142074
+      },
+      "inlineImages": [
+        {
+          "filename": "la-vida-de-chuck-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-vida-de-chuck-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-vida-de-chuck-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/la-vida-de-chuck-03-1024x576.jpg",
+          "bytes": 70046
+        },
+        {
+          "filename": "la-vida-de-chuck-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-vida-de-chuck-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-vida-de-chuck-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/la-vida-de-chuck-04-1024x576.jpg",
+          "bytes": 118949
+        },
+        {
+          "filename": "la-vida-de-chuck-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-vida-de-chuck-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-vida-de-chuck-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/la-vida-de-chuck-02-1024x576.jpg",
+          "bytes": 63515
+        },
+        {
+          "filename": "la-vida-de-chuck-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-vida-de-chuck-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-vida-de-chuck-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/la-vida-de-chuck-01-1024x576.jpg",
+          "bytes": 94547
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La vida es una moneda\n\nLos nombres **Mike Flanagan** y **Stephen King** se entienden rápidamente como sinónimos del terror. Pero para ser expertos en el horror, es necesario conocer su reverso, y ambos lo dejan explícito en ***La vida de Chuck***, una historia fantástica sobre una vida normal. ¿O es al revés?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La vida de Chuck son tres historias separadas que se enlazan para contar la biografía de Charles Krantz en orden inverso, comenzando con su muerte por un tumor cerebral a los 39 años y terminando con su infancia en una casa supuestamente encantada."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "***La vida de Chuck*** utiliza el arte como metáfora de lo que se cuenta. ¿No es sino explícito que toda la gráfica se apoye en tonos azules, como el mar, lugar dónde comenzó la vida como conocemos? **Mike Flanagan** regresa al cine y lo hace en una faceta desconocida para muchos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-vida-de-chuck-03-1024x576.jpg)\n\nLa película se basa en una historia corta de **Stephen King**, que abandona su parte más oscura para conectar con las energías que conocimos en obras como *The Green Mile*. Para conocer el terror y la muerte, hay que amigarse con la vida, y esta historia lo respeta a rajatabla.\n\nLa narrativa se separa en tres «cortometrajes», tres estructuras que funcionan en sí mismas pero se relacionan en el gran esquema de las cosas. Y estos actos a su vez, van del cierre al comienzo. Primero somos testigos del final del mundo, y volvemos hacia donde todo arrancó.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-vida-de-chuck-04-1024x576.jpg)\n\nEn la primera historia el tono apocalíptico se va amigando con lo fantástico en una transición sutil, esperanzadora y bastante terrorífica. La sociedad comienza perdiendo internet, luego el conocimiento, la cordura y finalmente la energía, involucionando en una sombra que sólo enciende un cartel con la frase «39 grandes años, gracias Chuck».\n\nEn el medio, una historia de amor, perdón y reconciliación. Un grito en la oscuridad para escapar de la soledad, para dejar de huir, para reencontrarnos con lo que somos. Y siempre, en todo lugar, la figura -cómo si del **Mago de Oz** se tratase- de Chuck.\n\nLa extrañeza de la sobre comunicación de este «empleado» que se retira tras treinta y nueve años en el fin de una era, se va volviendo más explícita hasta el final, donde se convierte en el nodo central de la historia general. Llegando al paso de la segunda historia, definimos al héroe… ahora sólo resta conocerlo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-vida-de-chuck-02-1024x576.jpg)\n\nEn el segundo acto aparece Chuck, interpretado por **Tom Hiddleston**. La voz en off que relata todo desde sus inicios, nos adentra en sus miedos y contradicciones, generando una empatía y a la vez complejizando a un personaje que es realmente el «que tipazo» definitivo.\n\nMientras, la corporalidad del protagonista se pone en juego, cuando decide -ante un recuerdo que le despierta una conexión con su pasado- compartir un momento con una baterista en la mitad de una calle peatonal y regalarnos una coreografía maravillosa.\n\nSi algo le faltaba a este actor es demostrar que todo lo puede, realizando un baile (primero en solitario y luego acompañado) que además de estético y bonito, es una supuración de sus miedos y frustraciones. Un escape tribal catártico arraigado a sus raíces.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-vida-de-chuck-01-1024x576.jpg)\n\nY en el tercer acto conocemos su niñez, entendemos a que respondía ese recuerdo antes de bailar, y descubrimos a sus abuelos. Flanagan vuelve a confiar en **Mark Hamill**, que apela a su figura de autoridad algo renegada, para esconder un secreto a su nieto. Secreto que será la llave hacia el comienzo (¿o final?), que ya contemplamos de esta historia.\n\n***La vida de Chuck*** es hermosa, pero triste a la vez. Algo empalagosa, pero amarga y cínica. Es un retrato de cada una de las características que hacen a la vida única, singular y extraordinaria. Particular y eterna, como Chuck."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La vida es una moneda\n\nLos nombres **Mike Flanagan** y **Stephen King** se entienden rápidamente como sinónimos del terror. Pero para ser expertos en el horror, es necesario conocer su reverso, y ambos lo dejan explícito en ***La vida de Chuck***, una historia fantástica sobre una vida normal. ¿O es al revés?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La vida de Chuck son tres historias separadas que se enlazan para contar la biografía de Charles Krantz en orden inverso, comenzando con su muerte por un tumor cerebral a los 39 años y terminando con su infancia en una casa supuestamente encantada."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "***La vida de Chuck*** utiliza el arte como metáfora de lo que se cuenta. ¿No es sino explícito que toda la gráfica se apoye en tonos azules, como el mar, lugar dónde comenzó la vida como conocemos? **Mike Flanagan** regresa al cine y lo hace en una faceta desconocida para muchos.\n\n![]({{INLINE_IMAGE:la-vida-de-chuck-03-1024x576.jpg}})\n\nLa película se basa en una historia corta de **Stephen King**, que abandona su parte más oscura para conectar con las energías que conocimos en obras como *The Green Mile*. Para conocer el terror y la muerte, hay que amigarse con la vida, y esta historia lo respeta a rajatabla.\n\nLa narrativa se separa en tres «cortometrajes», tres estructuras que funcionan en sí mismas pero se relacionan en el gran esquema de las cosas. Y estos actos a su vez, van del cierre al comienzo. Primero somos testigos del final del mundo, y volvemos hacia donde todo arrancó.\n\n![]({{INLINE_IMAGE:la-vida-de-chuck-04-1024x576.jpg}})\n\nEn la primera historia el tono apocalíptico se va amigando con lo fantástico en una transición sutil, esperanzadora y bastante terrorífica. La sociedad comienza perdiendo internet, luego el conocimiento, la cordura y finalmente la energía, involucionando en una sombra que sólo enciende un cartel con la frase «39 grandes años, gracias Chuck».\n\nEn el medio, una historia de amor, perdón y reconciliación. Un grito en la oscuridad para escapar de la soledad, para dejar de huir, para reencontrarnos con lo que somos. Y siempre, en todo lugar, la figura -cómo si del **Mago de Oz** se tratase- de Chuck.\n\nLa extrañeza de la sobre comunicación de este «empleado» que se retira tras treinta y nueve años en el fin de una era, se va volviendo más explícita hasta el final, donde se convierte en el nodo central de la historia general. Llegando al paso de la segunda historia, definimos al héroe… ahora sólo resta conocerlo.\n\n![]({{INLINE_IMAGE:la-vida-de-chuck-02-1024x576.jpg}})\n\nEn el segundo acto aparece Chuck, interpretado por **Tom Hiddleston**. La voz en off que relata todo desde sus inicios, nos adentra en sus miedos y contradicciones, generando una empatía y a la vez complejizando a un personaje que es realmente el «que tipazo» definitivo.\n\nMientras, la corporalidad del protagonista se pone en juego, cuando decide -ante un recuerdo que le despierta una conexión con su pasado- compartir un momento con una baterista en la mitad de una calle peatonal y regalarnos una coreografía maravillosa.\n\nSi algo le faltaba a este actor es demostrar que todo lo puede, realizando un baile (primero en solitario y luego acompañado) que además de estético y bonito, es una supuración de sus miedos y frustraciones. Un escape tribal catártico arraigado a sus raíces.\n\n![]({{INLINE_IMAGE:la-vida-de-chuck-01-1024x576.jpg}})\n\nY en el tercer acto conocemos su niñez, entendemos a que respondía ese recuerdo antes de bailar, y descubrimos a sus abuelos. Flanagan vuelve a confiar en **Mark Hamill**, que apela a su figura de autoridad algo renegada, para esconder un secreto a su nieto. Secreto que será la llave hacia el comienzo (¿o final?), que ya contemplamos de esta historia.\n\n***La vida de Chuck*** es hermosa, pero triste a la vez. Algo empalagosa, pero amarga y cínica. Es un retrato de cada una de las características que hacen a la vida única, singular y extraordinaria. Particular y eterna, como Chuck."
+        }
+      ]
+    },
+    {
+      "wp_id": 14712,
+      "title": "Drácula: una historia de amor",
+      "slug": "dracula-una-historia-de-amor-luc-besson",
+      "originalUrl": "https://elian.neftis.tv/cine/dracula-una-historia-de-amor-luc-besson/",
+      "publishedAt": "2025-08-14T18:00:00.000Z",
+      "createdAt": "2025-08-14T18:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Caleb Landry Jones",
+          "slug": "caleb-landry-jones"
+        },
+        {
+          "name": "Christoph Waltz",
+          "slug": "christoph-waltz"
+        },
+        {
+          "name": "Drácula",
+          "slug": "dracula-2"
+        },
+        {
+          "name": "dracula",
+          "slug": "dracula"
+        },
+        {
+          "name": "Luc Besson",
+          "slug": "luc-besson"
+        },
+        {
+          "name": "Zoë Bleu",
+          "slug": "zoe-bleu"
+        }
+      ],
+      "description": "Luc Besson (El Quinto Elemento) vuelve a la pantalla grande, reinterpretando -una vez más- la historia de Vlad Tepes de Valaquia, en una mezcla entre la figura icónica de Coppola y la veta más romántica del amor imposible alla Romeo y Julieta. Drácula, como nunca antes lo viste.",
+      "cover": {
+        "filename": "dracula-a-love-tale-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-06/dracula-a-love-tale-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dracula-a-love-tale-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dracula-a-love-tale-thumbnail.jpg",
+        "alt": "",
+        "bytes": 51061
+      },
+      "inlineImages": [
+        {
+          "filename": "dracula-a-love-tale-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dracula-a-love-tale-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dracula-a-love-tale-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/dracula-a-love-tale-03-1024x576.jpg",
+          "bytes": 53335
+        },
+        {
+          "filename": "dracula-a-love-tale-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dracula-a-love-tale-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dracula-a-love-tale-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/dracula-a-love-tale-02-1024x576.jpg",
+          "bytes": 84190
+        },
+        {
+          "filename": "dracula-a-love-tale-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dracula-a-love-tale-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dracula-a-love-tale-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/dracula-a-love-tale-04-1024x576.jpg",
+          "bytes": 85934
+        },
+        {
+          "filename": "dracula-a-love-tale-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dracula-a-love-tale-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dracula-a-love-tale-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/dracula-a-love-tale-01-1024x576.jpg",
+          "bytes": 76553
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Dame sangre, dame dame sangre\n\n**Luc Besson** (*El Quinto Elemento*) vuelve a la pantalla grande, reinterpretando -una vez más- la historia de **Vlad Tepes** de Valaquia, en una mezcla entre la figura icónica de **Coppola** y la veta más romántica del amor imposible *alla Romeo y Julieta*. ***Drácula***, como nunca antes lo viste.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "«Drácula» reinterpreta el mito del vampiro a través de una narrativa profundamente emocional, donde el amor trasciende el tiempo y la muerte. La historia sigue a un príncipe del siglo XV que, tras perder a su esposa, desafía a Dios y se transforma en vampiro. Siglos después, en el Londres del siglo XIX, encuentra a una mujer que parece ser el reflejo de su amada perdida, iniciando una persecución que sellará su destino."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En tiempos de falta de originalidad, los personajes clásicos están a la orden del día para seguir esquilándolas en aras de un retorno económico. **Lord Dracul**, uno de los personajes más conocidos de Rumania, tuvo hace poco su acercamiento en *Nosferatu*, y ahora el cristal nos muestra otra cara.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dracula-a-love-tale-03-1024x576.jpg)\n\n**Luc Besson** es un director prolífico, que sabe financiar sus obras con productores europeos, apretando los presupuestos utilizando las nuevas tecnologías… a veces con más suerte que otras. Hace tiempo quería adoptar al clásico monstruo, y el estreno de su anterior película *Dogman*, le dio la oportunidad.\n\n**Caleb Landry Jones**, protagonista de aquella historia, estaba obsesionado con hacer de **Vlad Tepes**, eso picó en **Besson**, que sumó a **Christoph Waltz** como un cura simil **Van Helsing** luego que el actor fuera a una premiere de *Dogman*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dracula-a-love-tale-02-1024x576.jpg)\n\nEl título original es Drácula: Una historia de amor, pero la traducción en la mayoría de países suprime la segunda parte, traicionando el pacto tácito entre el espectador y la pantalla. Porque esta iteración es simplemente eso: una película romántica y edulcorada con casi nulo terror.\n\nTodo gira alrededor de la pérdida del gran amor de Drácula, que lo llevó a su maldición hemófaga y a una búsqueda a través de 400 años por su reencarnación. La aparición de **Mina** (**Zoë Bleu**) en una Francia al borde de una revolución, da el marco para el romanticismo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dracula-a-love-tale-04-1024x576.jpg)\n\nHay otros vampiros, hay sangre, hay algo de batallas… pero todo se reduce a la obsesión de un tóxico por su amor perdido. Y a la invención (como si fuese *El Perfume*) de una fragancia capaz de poner de rodillas -literal y figurativamente- a la persona que el elija. Claro que el director nunca termina de definir si los poderes vampíricos existen o no.\n\nY a no olvidar a los pequeños *minions* del castillo, unas gárgolas de piedra realizadas en un dudoso CGI que al final terminan siendo ¿niños?. Luc Besson es un artista, y no teme tomar decisiones que van por fuera de lo conocido. No siempre funcionan.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dracula-a-love-tale-01-1024x576.jpg)\n\n**Christoph Waltz** directamente se está divirtiendo, haciendo gala de su icónico inglés con tono alemán, parece estar en piloto automático entregado a lo que ofrece el material, que nunca termina de recaer en un género específico. Ni hablar de la aparición de **Jonathan Harker** (**Ewens Abid**), que aparece durante toda la primera mitad y luego desaparece.\n\nEl gran problema de ***Drácula de Luc Besson*** es la traición comunicacional. Si uno va esperando un show de sangre, terror y oscuridad, va a salir muy decepcionado. Ahora bien, si la búsqueda es la de un amor imposible, esparcido a través del tiempo, en clave tóxica… puede ser una buena experiencia audiovisual."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Dame sangre, dame dame sangre\n\n**Luc Besson** (*El Quinto Elemento*) vuelve a la pantalla grande, reinterpretando -una vez más- la historia de **Vlad Tepes** de Valaquia, en una mezcla entre la figura icónica de **Coppola** y la veta más romántica del amor imposible *alla Romeo y Julieta*. ***Drácula***, como nunca antes lo viste.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "«Drácula» reinterpreta el mito del vampiro a través de una narrativa profundamente emocional, donde el amor trasciende el tiempo y la muerte. La historia sigue a un príncipe del siglo XV que, tras perder a su esposa, desafía a Dios y se transforma en vampiro. Siglos después, en el Londres del siglo XIX, encuentra a una mujer que parece ser el reflejo de su amada perdida, iniciando una persecución que sellará su destino."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En tiempos de falta de originalidad, los personajes clásicos están a la orden del día para seguir esquilándolas en aras de un retorno económico. **Lord Dracul**, uno de los personajes más conocidos de Rumania, tuvo hace poco su acercamiento en *Nosferatu*, y ahora el cristal nos muestra otra cara.\n\n![]({{INLINE_IMAGE:dracula-a-love-tale-03-1024x576.jpg}})\n\n**Luc Besson** es un director prolífico, que sabe financiar sus obras con productores europeos, apretando los presupuestos utilizando las nuevas tecnologías… a veces con más suerte que otras. Hace tiempo quería adoptar al clásico monstruo, y el estreno de su anterior película *Dogman*, le dio la oportunidad.\n\n**Caleb Landry Jones**, protagonista de aquella historia, estaba obsesionado con hacer de **Vlad Tepes**, eso picó en **Besson**, que sumó a **Christoph Waltz** como un cura simil **Van Helsing** luego que el actor fuera a una premiere de *Dogman*.\n\n![]({{INLINE_IMAGE:dracula-a-love-tale-02-1024x576.jpg}})\n\nEl título original es Drácula: Una historia de amor, pero la traducción en la mayoría de países suprime la segunda parte, traicionando el pacto tácito entre el espectador y la pantalla. Porque esta iteración es simplemente eso: una película romántica y edulcorada con casi nulo terror.\n\nTodo gira alrededor de la pérdida del gran amor de Drácula, que lo llevó a su maldición hemófaga y a una búsqueda a través de 400 años por su reencarnación. La aparición de **Mina** (**Zoë Bleu**) en una Francia al borde de una revolución, da el marco para el romanticismo.\n\n![]({{INLINE_IMAGE:dracula-a-love-tale-04-1024x576.jpg}})\n\nHay otros vampiros, hay sangre, hay algo de batallas… pero todo se reduce a la obsesión de un tóxico por su amor perdido. Y a la invención (como si fuese *El Perfume*) de una fragancia capaz de poner de rodillas -literal y figurativamente- a la persona que el elija. Claro que el director nunca termina de definir si los poderes vampíricos existen o no.\n\nY a no olvidar a los pequeños *minions* del castillo, unas gárgolas de piedra realizadas en un dudoso CGI que al final terminan siendo ¿niños?. Luc Besson es un artista, y no teme tomar decisiones que van por fuera de lo conocido. No siempre funcionan.\n\n![]({{INLINE_IMAGE:dracula-a-love-tale-01-1024x576.jpg}})\n\n**Christoph Waltz** directamente se está divirtiendo, haciendo gala de su icónico inglés con tono alemán, parece estar en piloto automático entregado a lo que ofrece el material, que nunca termina de recaer en un género específico. Ni hablar de la aparición de **Jonathan Harker** (**Ewens Abid**), que aparece durante toda la primera mitad y luego desaparece.\n\nEl gran problema de ***Drácula de Luc Besson*** es la traición comunicacional. Si uno va esperando un show de sangre, terror y oscuridad, va a salir muy decepcionado. Ahora bien, si la búsqueda es la de un amor imposible, esparcido a través del tiempo, en clave tóxica… puede ser una buena experiencia audiovisual."
+        }
+      ]
+    },
+    {
+      "wp_id": 14724,
+      "title": "La hora de la desaparición: solo los chicos, solo los chicos",
+      "slug": "la-hora-de-la-desaparicion-zach-cregger",
+      "originalUrl": "https://elian.neftis.tv/cine/la-hora-de-la-desaparicion-zach-cregger/",
+      "publishedAt": "2025-08-08T13:00:00.000Z",
+      "createdAt": "2025-08-08T13:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Alden Ehrenreich",
+          "slug": "alden-ehrenreich"
+        },
+        {
+          "name": "Amy Madigan",
+          "slug": "amy-madigan"
+        },
+        {
+          "name": "Austin Abrams",
+          "slug": "austin-abrams"
+        },
+        {
+          "name": "Benedict Wong",
+          "slug": "benedict-wong"
+        },
+        {
+          "name": "Cary Christopher",
+          "slug": "cary-christopher"
+        },
+        {
+          "name": "Josh Brolin",
+          "slug": "josh-brolin"
+        },
+        {
+          "name": "Julia Garner",
+          "slug": "julia-garner"
+        },
+        {
+          "name": "La hora de la desaparición",
+          "slug": "la-hora-de-la-desaparicion"
+        },
+        {
+          "name": "Weapons",
+          "slug": "weapons"
+        },
+        {
+          "name": "Zach Cregger",
+          "slug": "zach-cregger"
+        }
+      ],
+      "description": "Zach Cregger regresa. El director de Barbarian, uno de los nombres más sorprendentes de la nueva generación de realizadores, vuelve a poner patas para arriba al cine de género con una historia llena de giros y sorpresas. En La hora de la desaparición, nada es lo que parece.",
+      "cover": {
+        "filename": "la-hora-de-la-desaparicion-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-06/la-hora-de-la-desaparicion-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-hora-de-la-desaparicion-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-hora-de-la-desaparicion-thumbnail.jpg",
+        "alt": "",
+        "bytes": 74887
+      },
+      "inlineImages": [
+        {
+          "filename": "la-hora-de-la-desaparicion-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-hora-de-la-desaparicion-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-hora-de-la-desaparicion-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/la-hora-de-la-desaparicion-01-1024x576.jpg",
+          "bytes": 48964
+        },
+        {
+          "filename": "la-hora-de-la-desaparicion-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-hora-de-la-desaparicion-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-hora-de-la-desaparicion-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/la-hora-de-la-desaparicion-03-1024x576.jpg",
+          "bytes": 61266
+        },
+        {
+          "filename": "la-hora-de-la-desaparicion-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-hora-de-la-desaparicion-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-hora-de-la-desaparicion-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/la-hora-de-la-desaparicion-04-1024x576.jpg",
+          "bytes": 105948
+        },
+        {
+          "filename": "la-hora-de-la-desaparicion-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-hora-de-la-desaparicion-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-hora-de-la-desaparicion-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/la-hora-de-la-desaparicion-02-1024x576.jpg",
+          "bytes": 90893
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El juego de la sorpresa\n\n**Zach Cregger** regresa. El director de *Barbarian*, uno de los nombres más sorprendentes de la nueva generación de realizadores, vuelve a poner patas para arriba al cine de género con una historia llena de giros y sorpresas. En ***La hora de la desaparición***, nada es lo que parece.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cuando todos, excepto un niño de la misma clase, desaparecen misteriosamente en la misma noche y exactamente al mismo tiempo, una comunidad se queda preguntándose quién o qué está detrás de su desaparición."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Renovados y frescos aires, esos que sólo algunos realizadores (como el caso de los hermanos **Philippou** con *Bring Her Back*) logran ofrecer a una pantalla grande algo cansina y aburrida. ***La hora de la desaparición*** se siente como una heredera natural de su opus anterior *Barbarian*, y comparte su actitud algo punk y disruptiva.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-hora-de-la-desaparicion-01-1024x576.jpg)\n\nLa historia toma un tropo común en la ciencia ficción pero aplicado al terror: a las 2:17 de la mañana de un día de semana todos los niños de una misma clase (a excepción de uno) salen corriendo de su casa con los brazos abiertos, desapareciendo.\n\nEsto crea un conflicto en todo el pueblo, que no duda en agarrársela con la maestra en cuestión (interpretada por **Julia Garner**). La primera buena decisión es dar lugar a un relato fragmentado, que va cambiando la focalización en cada uno de los actores sociales de la situación.\n\nPrimero vemos a la maestra, luego a uno de los abrumados padres (**Josh Brolin**), también a la policía (**Alden Ehrenreich**), el director de la escuela (**Benedict Wong**) y finalmente el niño sobreviviente (**Cary Christopher**). Esta estructura, medio Tarantinesca, permite estirar el misterio e ir descubriendo el misterio de a gotas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-hora-de-la-desaparicion-03-1024x576.jpg)\n\nLo más potente que tiene el cine de **Zach Cregger** es su capacidad de manejar la información para nunca ofrecer una situación esperable u obvia, generando ese sentimiento lúdico y sorpresivo del maravillarse con una historia. Algo más ligado a la infancia, y no tanto a lo solemne de las reglas conocidas del género.\n\n¿Estamos ante una película de terror? ¿De ciencia ficción? ¿De monstruos? ¿De *satanic panic*? ¿De zombies? El juego está en encontrarlo a medida que el relato avanza, un relato que pone el foco en los personajes y que a partir de los retazos de su rutina, ofrecen información que va completando el rompecabezas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-hora-de-la-desaparicion-04-1024x576.jpg)\n\n***La hora de la desaparición*** (*Weapons*, en su nombre original) es incómoda, pero no aprovecha la oportunidad de regodearse con el horror que generan los niños y su desaparición. Ellos son la excusa para poner en movimiento las cosas, para contar lo que el autor quiere contar.\n\nTeniendo en cuenta que el director es también guionista, todo parece encajar para lo que se está relatando. El ritmo, los cortes, la elección de situaciones… se nota la ausencia de confrontación artística, convirtiendo la película en un bloque coherente y potente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-hora-de-la-desaparicion-02-1024x576.jpg)\n\nY los últimos dos puntos positivos por remarcar, y que conectan con lo anterior: el tono correcto de las actuaciones (todos viven en una instancia entre lo mundano y lo exagerado, permitiendo que en los momentos más estrafalarios nada desentona) y la conformación de reglas claras y coherentes del universo y su verosímil.\n\n***La hora de la desaparición*** es una gema de esas que no abundan. Un muestra que el cine de autor aplica a cualquier género, y que las pesadillas se pueden generar desde cualquier resquicio oscuro de nuestra cotidianeidad. Sólo debemos ser valientes para adentrarnos en ellos."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El juego de la sorpresa\n\n**Zach Cregger** regresa. El director de *Barbarian*, uno de los nombres más sorprendentes de la nueva generación de realizadores, vuelve a poner patas para arriba al cine de género con una historia llena de giros y sorpresas. En ***La hora de la desaparición***, nada es lo que parece.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cuando todos, excepto un niño de la misma clase, desaparecen misteriosamente en la misma noche y exactamente al mismo tiempo, una comunidad se queda preguntándose quién o qué está detrás de su desaparición."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Renovados y frescos aires, esos que sólo algunos realizadores (como el caso de los hermanos **Philippou** con *Bring Her Back*) logran ofrecer a una pantalla grande algo cansina y aburrida. ***La hora de la desaparición*** se siente como una heredera natural de su opus anterior *Barbarian*, y comparte su actitud algo punk y disruptiva.\n\n![]({{INLINE_IMAGE:la-hora-de-la-desaparicion-01-1024x576.jpg}})\n\nLa historia toma un tropo común en la ciencia ficción pero aplicado al terror: a las 2:17 de la mañana de un día de semana todos los niños de una misma clase (a excepción de uno) salen corriendo de su casa con los brazos abiertos, desapareciendo.\n\nEsto crea un conflicto en todo el pueblo, que no duda en agarrársela con la maestra en cuestión (interpretada por **Julia Garner**). La primera buena decisión es dar lugar a un relato fragmentado, que va cambiando la focalización en cada uno de los actores sociales de la situación.\n\nPrimero vemos a la maestra, luego a uno de los abrumados padres (**Josh Brolin**), también a la policía (**Alden Ehrenreich**), el director de la escuela (**Benedict Wong**) y finalmente el niño sobreviviente (**Cary Christopher**). Esta estructura, medio Tarantinesca, permite estirar el misterio e ir descubriendo el misterio de a gotas.\n\n![]({{INLINE_IMAGE:la-hora-de-la-desaparicion-03-1024x576.jpg}})\n\nLo más potente que tiene el cine de **Zach Cregger** es su capacidad de manejar la información para nunca ofrecer una situación esperable u obvia, generando ese sentimiento lúdico y sorpresivo del maravillarse con una historia. Algo más ligado a la infancia, y no tanto a lo solemne de las reglas conocidas del género.\n\n¿Estamos ante una película de terror? ¿De ciencia ficción? ¿De monstruos? ¿De *satanic panic*? ¿De zombies? El juego está en encontrarlo a medida que el relato avanza, un relato que pone el foco en los personajes y que a partir de los retazos de su rutina, ofrecen información que va completando el rompecabezas.\n\n![]({{INLINE_IMAGE:la-hora-de-la-desaparicion-04-1024x576.jpg}})\n\n***La hora de la desaparición*** (*Weapons*, en su nombre original) es incómoda, pero no aprovecha la oportunidad de regodearse con el horror que generan los niños y su desaparición. Ellos son la excusa para poner en movimiento las cosas, para contar lo que el autor quiere contar.\n\nTeniendo en cuenta que el director es también guionista, todo parece encajar para lo que se está relatando. El ritmo, los cortes, la elección de situaciones… se nota la ausencia de confrontación artística, convirtiendo la película en un bloque coherente y potente.\n\n![]({{INLINE_IMAGE:la-hora-de-la-desaparicion-02-1024x576.jpg}})\n\nY los últimos dos puntos positivos por remarcar, y que conectan con lo anterior: el tono correcto de las actuaciones (todos viven en una instancia entre lo mundano y lo exagerado, permitiendo que en los momentos más estrafalarios nada desentona) y la conformación de reglas claras y coherentes del universo y su verosímil.\n\n***La hora de la desaparición*** es una gema de esas que no abundan. Un muestra que el cine de autor aplica a cualquier género, y que las pesadillas se pueden generar desde cualquier resquicio oscuro de nuestra cotidianeidad. Sólo debemos ser valientes para adentrarnos en ellos."
+        }
+      ]
+    },
+    {
+      "wp_id": 14716,
+      "title": "Otro Viernes de Locos: nuevas lecciones",
+      "slug": "otro-viernes-de-locos-nuevas-lecciones",
+      "originalUrl": "https://elian.neftis.tv/cine/otro-viernes-de-locos-nuevas-lecciones/",
+      "publishedAt": "2025-08-07T21:00:00.000Z",
+      "createdAt": "2025-08-07T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Freakier Friday",
+          "slug": "freakier-friday"
+        },
+        {
+          "name": "Freaky Friday",
+          "slug": "freaky-friday"
+        },
+        {
+          "name": "Jamie Lee Curtis",
+          "slug": "jamie-lee-curtis"
+        },
+        {
+          "name": "Lindsay Lohan",
+          "slug": "lindsay-lohan"
+        },
+        {
+          "name": "Otro viernes de locos",
+          "slug": "otro-viernes-de-locos"
+        },
+        {
+          "name": "Viernes de locos",
+          "slug": "viernes-de-locos"
+        }
+      ],
+      "description": "La nostalgia se encuentra a flor de piel. Y extrañamente, está ocurriendo con obras que ya pasan los 20 años de edad. Viernes de Locos, una remake que antes protagonizó una jovencísima Jodie Foster, fue un éxito que definió a toda una generación. ¿Era necesario volver? Otro Viernes de Locos parece contestar a los gritos: ¡si!",
+      "cover": {
+        "filename": "otro-viernes-de-loco-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-06/otro-viernes-de-loco-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/otro-viernes-de-loco-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/otro-viernes-de-loco-thumbnail.jpg",
+        "alt": "",
+        "bytes": 120308
+      },
+      "inlineImages": [
+        {
+          "filename": "otro-viernes-de-loco-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/otro-viernes-de-loco-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/otro-viernes-de-loco-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/otro-viernes-de-loco-01-1024x576.jpg",
+          "bytes": 79413
+        },
+        {
+          "filename": "otro-viernes-de-loco-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/otro-viernes-de-loco-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/otro-viernes-de-loco-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/otro-viernes-de-loco-03-1024x576.jpg",
+          "bytes": 78096
+        },
+        {
+          "filename": "otro-viernes-de-loco-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/otro-viernes-de-loco-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/otro-viernes-de-loco-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/otro-viernes-de-loco-04-1024x576.jpg",
+          "bytes": 89094
+        },
+        {
+          "filename": "otro-viernes-de-loco-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/otro-viernes-de-loco-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/otro-viernes-de-loco-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/otro-viernes-de-loco-02-1024x576.jpg",
+          "bytes": 83861
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Otro intercambio, nuevos aprendizajes\n\nLa nostalgia se encuentra a flor de piel. Y extrañamente, está ocurriendo con obras que ya pasan los 20 años de edad. *Viernes de Locos,* una remake que antes protagonizó una jovencísima **Jodie Foster**, fue un éxito que definió a toda una generación. ¿Era necesario volver? ***Otro Viernes de Locos*** parece contestar a los gritos: ¡si!\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Jamie Lee Curtis y Lindsay Lohan vuelven a interpretar a Tess y Anna Coleman. La historia\ncontinúa años después de que Tess (Curtis) y Anna (Lohan) sufrieran una crisis de identidad. Anna\ntiene ahora su propia hija y pronto tendrá una hijastra. Mientras afrontan los innumerables retos\nque surgen cuando dos familias se fusionan, Tess y Anna descubren que el rayo podría, de hecho,\ncaer dos veces en el mismo lugar."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay relatos que tienden a la eternidad, que calan a fondo en el alma de quien los toma, y nunca puede librarse de ellos. Así funciona el arte. Como esa canción que nunca te podes quitar de la cabeza. También ocurre con las películas, y *Viernes de Locos* (*Freaky Friday*), es una muestra de ello.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/otro-viernes-de-loco-01-1024x576.jpg)\n\n**Jamie Lee Curtis** y **Lindsay Lohan** crearon un clásico instantaneo, que hizo olvidar una versión audiovisual anterior (que a su vez adapta un libro) protagonizada por **Jodie Foster**, y que se volvió referencia pop para toda una generación. *Viernes de Locos* mezcló humor y corazón y siguió vigente.\n\nMucha agua pasó debajo del puente, **Jamie Lee Curtis** en su status de estrella perenne se encuentra en un momento de su carrera que puede hacer lo que quiera; por otro lado **Lindsay Lohan** está teniendo su regreso luego de años tumultuosos, dónde los escándalos hablaban más que sus interpretaciones. Aunque no lo sabíamos, era el momento justo para una secuela.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/otro-viernes-de-loco-03-1024x576.jpg)\n\nPero para que una secuela luego de tantos años funcione tenes que lograr algo difícil: que todos regresen. Y ***Otro Viernes de Locos*** lo hace, y redobla la apuesta: pone en el foco a aquellos personajes que son necesarios para hacer avanzar la historia, mientras el resto funciona como «garantes de gobernabilidad», para acentuar que todo forma parte del mismo unvierso.\n\nA las protagonistas se suman las jóvenes **Harper** (**Julia Butters**) y **Lily** (**Sophia Hammons**), hija y futura hijastra de Anna, que serán parte de una nueva mezcla de cuerpos y personalidades. En este caso, no sólo se busca entender el lugar del otro en una relación compleja, sino también las responsabilidades con familias ensambladas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/otro-viernes-de-loco-04-1024x576.jpg)\n\nAnna cria a Harper con ayuda (a veces en demasía) de Tess, y la llegada de **Eric Davies** (**Manny Jacinto**) -padre soltero y tipazo- hace que toda la dinámica se ponga patas para arriba. Las responsabilidades de vivir en dos partes diferentes del mundo, la construcción de una dinámica de hermanastras, y la falta de comunicación en lo importante, son lo que acentúa esta continuación.\n\nUna secuela REPLETA de humor, efectivo, impoluto y *naive*, que marida con un buen trabajo de sensiblería y pequeños golpes bajos. El equilibrio lo da las actuaciones de ambas protagonistas, con una Curtis que a esta altura es todo terreno y maravillosa, y una Lohan con los pies en la tierra y súper firme, que oficia de *partennaire*.\n\nEl resto del elenco está completamente a la altura, pero todas las secuencias en donde las protagonistas originales están al frente, es un espectáculo de frescura, ridiculez, comicidad y nostalgia, que raya la perfección en su búsqueda.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/otro-viernes-de-loco-02-1024x576.jpg)\n\nLos chistes y cameos son infinitos, incluso con otras obras como *Mean Girls* o *Juego de Gemelas*, demostrando la potencia de esa nostalgia, que de manera invisible encadena todo. El regreso de **Chad Michael Murray** como **Jake** demuestra que la mayoría de los hombres debemos escondernos y no salir más, mientras que la veta mística y pluri-empleada de **Madame Jen** (**Vanessa Bayer**), aporta la locura para no tomarse nada en serio.\n\n***Otro Viernes de Locos*** es una carta de amor a un pasado reciente, que no es tan próximo pero tampoco llegamos a acariciar ya. Los niños y niñas que vieron la original, hoy son adultos responsables que quieren volver a esas risas, y ese sentimiento donde todo era posible.\n\nLa emoción del final, con la veta musical (que se agradece), nos deja con una sonrisa en el rostro y la certeza de que otro mundo es posible, uno dónde el amor romántico, fraternal y maternal es la piedra basal desde donde construirnos. Y sino, una maldición nos cambia de cuerpo, y lo aprendemos a la fuerza."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Otro intercambio, nuevos aprendizajes\n\nLa nostalgia se encuentra a flor de piel. Y extrañamente, está ocurriendo con obras que ya pasan los 20 años de edad. *Viernes de Locos,* una remake que antes protagonizó una jovencísima **Jodie Foster**, fue un éxito que definió a toda una generación. ¿Era necesario volver? ***Otro Viernes de Locos*** parece contestar a los gritos: ¡si!\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Jamie Lee Curtis y Lindsay Lohan vuelven a interpretar a Tess y Anna Coleman. La historia\ncontinúa años después de que Tess (Curtis) y Anna (Lohan) sufrieran una crisis de identidad. Anna\ntiene ahora su propia hija y pronto tendrá una hijastra. Mientras afrontan los innumerables retos\nque surgen cuando dos familias se fusionan, Tess y Anna descubren que el rayo podría, de hecho,\ncaer dos veces en el mismo lugar."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay relatos que tienden a la eternidad, que calan a fondo en el alma de quien los toma, y nunca puede librarse de ellos. Así funciona el arte. Como esa canción que nunca te podes quitar de la cabeza. También ocurre con las películas, y *Viernes de Locos* (*Freaky Friday*), es una muestra de ello.\n\n![]({{INLINE_IMAGE:otro-viernes-de-loco-01-1024x576.jpg}})\n\n**Jamie Lee Curtis** y **Lindsay Lohan** crearon un clásico instantaneo, que hizo olvidar una versión audiovisual anterior (que a su vez adapta un libro) protagonizada por **Jodie Foster**, y que se volvió referencia pop para toda una generación. *Viernes de Locos* mezcló humor y corazón y siguió vigente.\n\nMucha agua pasó debajo del puente, **Jamie Lee Curtis** en su status de estrella perenne se encuentra en un momento de su carrera que puede hacer lo que quiera; por otro lado **Lindsay Lohan** está teniendo su regreso luego de años tumultuosos, dónde los escándalos hablaban más que sus interpretaciones. Aunque no lo sabíamos, era el momento justo para una secuela.\n\n![]({{INLINE_IMAGE:otro-viernes-de-loco-03-1024x576.jpg}})\n\nPero para que una secuela luego de tantos años funcione tenes que lograr algo difícil: que todos regresen. Y ***Otro Viernes de Locos*** lo hace, y redobla la apuesta: pone en el foco a aquellos personajes que son necesarios para hacer avanzar la historia, mientras el resto funciona como «garantes de gobernabilidad», para acentuar que todo forma parte del mismo unvierso.\n\nA las protagonistas se suman las jóvenes **Harper** (**Julia Butters**) y **Lily** (**Sophia Hammons**), hija y futura hijastra de Anna, que serán parte de una nueva mezcla de cuerpos y personalidades. En este caso, no sólo se busca entender el lugar del otro en una relación compleja, sino también las responsabilidades con familias ensambladas.\n\n![]({{INLINE_IMAGE:otro-viernes-de-loco-04-1024x576.jpg}})\n\nAnna cria a Harper con ayuda (a veces en demasía) de Tess, y la llegada de **Eric Davies** (**Manny Jacinto**) -padre soltero y tipazo- hace que toda la dinámica se ponga patas para arriba. Las responsabilidades de vivir en dos partes diferentes del mundo, la construcción de una dinámica de hermanastras, y la falta de comunicación en lo importante, son lo que acentúa esta continuación.\n\nUna secuela REPLETA de humor, efectivo, impoluto y *naive*, que marida con un buen trabajo de sensiblería y pequeños golpes bajos. El equilibrio lo da las actuaciones de ambas protagonistas, con una Curtis que a esta altura es todo terreno y maravillosa, y una Lohan con los pies en la tierra y súper firme, que oficia de *partennaire*.\n\nEl resto del elenco está completamente a la altura, pero todas las secuencias en donde las protagonistas originales están al frente, es un espectáculo de frescura, ridiculez, comicidad y nostalgia, que raya la perfección en su búsqueda.\n\n![]({{INLINE_IMAGE:otro-viernes-de-loco-02-1024x576.jpg}})\n\nLos chistes y cameos son infinitos, incluso con otras obras como *Mean Girls* o *Juego de Gemelas*, demostrando la potencia de esa nostalgia, que de manera invisible encadena todo. El regreso de **Chad Michael Murray** como **Jake** demuestra que la mayoría de los hombres debemos escondernos y no salir más, mientras que la veta mística y pluri-empleada de **Madame Jen** (**Vanessa Bayer**), aporta la locura para no tomarse nada en serio.\n\n***Otro Viernes de Locos*** es una carta de amor a un pasado reciente, que no es tan próximo pero tampoco llegamos a acariciar ya. Los niños y niñas que vieron la original, hoy son adultos responsables que quieren volver a esas risas, y ese sentimiento donde todo era posible.\n\nLa emoción del final, con la veta musical (que se agradece), nos deja con una sonrisa en el rostro y la certeza de que otro mundo es posible, uno dónde el amor romántico, fraternal y maternal es la piedra basal desde donde construirnos. Y sino, una maldición nos cambia de cuerpo, y lo aprendemos a la fuerza."
+        }
+      ]
+    },
+    {
+      "wp_id": 14671,
+      "title": "Los 4 Fantásticos: Primeros Pasos – Tabula Rasa",
+      "slug": "los-4-fantasticos-primeros-pasos-kirby-pascal",
+      "originalUrl": "https://elian.neftis.tv/cine/los-4-fantasticos-primeros-pasos-kirby-pascal/",
+      "publishedAt": "2025-07-24T15:00:00.000Z",
+      "createdAt": "2025-07-24T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "comics",
+          "slug": "comics"
+        },
+        {
+          "name": "Ebon Moss-Bachrach",
+          "slug": "ebon-moss-bachrach"
+        },
+        {
+          "name": "Joseph Quinn",
+          "slug": "joseph-quinn"
+        },
+        {
+          "name": "Julia Garner",
+          "slug": "julia-garner"
+        },
+        {
+          "name": "Los 4 Fantásticos",
+          "slug": "los-4-fantasticos"
+        },
+        {
+          "name": "Los 4 Fantásticos: Primeros Pasos",
+          "slug": "los-4-fantasticos-primeros-pasos"
+        },
+        {
+          "name": "marvel",
+          "slug": "marvel"
+        },
+        {
+          "name": "Matt Shakman",
+          "slug": "matt-shakman"
+        },
+        {
+          "name": "pedro pascal",
+          "slug": "pedro-pascal"
+        },
+        {
+          "name": "Ralph Ineson",
+          "slug": "ralph-ineson"
+        },
+        {
+          "name": "Vanessa Kirby",
+          "slug": "vanessa-kirby"
+        }
+      ],
+      "description": "La tríada superheroíca que arrancó con Thunderbolts, siguió con Superman y ahora presenta Los 4 Fantásticos: Primeros Pasos, confirma la revitalización de un subgénero que estaba de capacaída. Ciencia ficción, monstruos gigantes, y la familia como centro de todo, en la nueva apuesta de Marvel Studios.",
+      "cover": {
+        "filename": "Fantastic-Four-First-Steps-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-06/Fantastic-Four-First-Steps-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Fantastic-Four-First-Steps-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Fantastic-Four-First-Steps-thumbnail.jpg",
+        "alt": "",
+        "bytes": 233902
+      },
+      "inlineImages": [
+        {
+          "filename": "Fantastic-Four-First-Steps-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Fantastic-Four-First-Steps-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Fantastic-Four-First-Steps-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/Fantastic-Four-First-Steps-03-1024x576.jpg",
+          "bytes": 106650
+        },
+        {
+          "filename": "Fantastic-Four-First-Steps-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Fantastic-Four-First-Steps-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Fantastic-Four-First-Steps-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/Fantastic-Four-First-Steps-01-1024x576.jpg",
+          "bytes": 51937
+        },
+        {
+          "filename": "Fantastic-Four-First-Steps-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Fantastic-Four-First-Steps-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Fantastic-Four-First-Steps-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/Fantastic-Four-First-Steps-04-1024x576.jpg",
+          "bytes": 59740
+        },
+        {
+          "filename": "Fantastic-Four-First-Steps-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Fantastic-Four-First-Steps-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Fantastic-Four-First-Steps-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/Fantastic-Four-First-Steps-02-1024x576.jpg",
+          "bytes": 82981
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Lo primero es la familia\n\nLa tríada superheroíca que arrancó con *Thunderbolts*, siguió con *Superman* y ahora presenta ***Los 4 Fantásticos: Primeros Pasos***, confirma la revitalización de un subgénero que estaba de capacaída. Ciencia ficción, monstruos gigantes, y la familia como centro de todo, en la nueva apuesta de *Marvel Studios*.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Reed Richards / Sr. Fantástico (Pedro Pascal), Sue Storm / Mujer Invisible (Vanessa Kirby), Johnny Storm / La Antorcha Humana (Joseph Quinn) y Ben Grimm / La Mole (Ebon Moss-Bachrach) mientras enfrentan su más grande desafío hasta el momento. Obligados a equilibrar sus roles de héroes con la fuerza de su vínculo familiar, deben defender la Tierra de un voraz dios del espacio llamado Galactus (Ralph Ineson) y su enigmática Heralda, Silver Surfer (Julia Garner). Y si el plan de Galactus de devorar todo el planeta y consigo a todos sus habitantes no fuera suficiente, las cosas pueden complicarse aún más."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Las apuestas estaban a la orden del día: la suerte de **Los 4 Fantásticos** en cine nunca fue completa, el MCU repetía fórmulas y la atención en salas decaía. Pero vino **Pedro Pascal** y llenó de *hype* la narrativa. El estreno de la primera familia es el escalón antes de *Avengers: Doomsday*, ¿está a la altura?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Fantastic-Four-First-Steps-03-1024x576.jpg)\n\nEl primer punto a considerar: estamos ante la primera película del *Marvel Cinematic Universe* (MCU) que se desarrolla única y completamente en un universo diferente al que conocemos. Hubo cruces a otros, como en *Doctor Strange in the Multiverse of Madness* o *The Marvels*, pero nunca habíamos tenido narrativas *stand alone* de estas características.\n\nEsto permitió hacer *tabula rasa* de lo conocido y ayudar a meternos de lleno en esta historia familiar, que se preocupa poco por contar una historia de origen, y más por maravillar y sorprender. Finalmente, *Marvel Studios* entendió que lo importante no está en vender próximas películas o héroes que vendrán.\n\n***Los 4 Fantásticos: Primeros Pasos*** es una divertida película de ciencia ficción y aventuras; y como sucedió con Superman, no pierde el tiempo construyendo un verosímil que se sienta REAL, abraza lo lúdico y crea un contrato tácito donde nos apegamos a ese juego y creemos todo lo que nos relata.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Fantastic-Four-First-Steps-01-1024x576.jpg)\n\nEl fuerte está en su reparto: **Pedro Pascal (Reed Richards/Sr. Fantástico), Vanessa Kirby (Sue Storm/Mujer Invisible), Joseph Quinn (Johnny Storm/La Antorcha Humana)** y **Ebon Moss-Bachrach (Ben Grimm/La Mole)** están frente a la cámara durante toda la película. La columna vertebral es un protagonismo coral que se auto regula y ecualiza, para que todos brillen.\n\nContra todo pronóstico quien menos brilla es **Pedro Pascal,** ya que su personaje no abraza ninguna de las facetas marcadas de **Reed Richards** en los cómics: no es tan inteligente, ni tan cínico, ni tan desapegado, ni tan mental. Su natural empatía y angelidad, choca con lo constitutivo del protagonista. Pedro no puede dejar de ser tan Pedro.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Fantastic-Four-First-Steps-04-1024x576.jpg)\n\nHay un robot gracioso que funciona como factor *cute* (difícil para vender muñecos), y dos «villanos» que se convierten en el peligro / conflicto de la historia: **Ralph Ineson** como **Galactus**, y **Julia Garner** como **Silver Surfer**. El peligro del gigante violeta alinea esta película a *Eternals*, ¿sirve tener antagonistas tan poderosos en una primera instancia?\n\nLa estética retro-futurista, los props, los vestuarios, el tono de las actuaciones… todo funciona perfecto con la búsqueda, algo que su director **Matt Shakman** entiende bien, tras su paso por *WandaVision*. Llama la atención su carrera, desarrollada casi exclusivamente en televisión. Acá ofrece un espectáculo más-grande-que-la-vida, que en el tercer acto no da respiro.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Fantastic-Four-First-Steps-02-1024x576.jpg)\n\nSabiendo que el regreso de **Robert Downey Jr** como **Victor Von Doom** es el vértice en el que se va a apoyar todo el plan del MCU en el corto plazo, y que en este universo existe *Latveria* (el país del villano), todo hace pensar que desde acá todo se va a derramar. Pero lo bueno es que no importa tanto.\n\nPorque ***Los 4 Fantásticos: Primeros Pasos*** es una aventura auto-contenida divertida, sorprendente y algo *naive*, con un reparto multicoral que cumple y más, con efectos visuales correctos (salvo el bebé… ¿qué pasa con usar bebés digitales siempre?), y un espíritu de aventura y ciencia ficción que se parece mucho a nuestras tardes frente al televisor tomando la chocolatada.\n\nUn paso en concreto, dentro de un plan grande que no le salió bien a *Marvel*, pero que parece haber acomodado para darnos un cierre de fase a toda espectacularidad, una botella lanzada al espacio de esperanza, un futuro promisorio y fantástico."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Lo primero es la familia\n\nLa tríada superheroíca que arrancó con *Thunderbolts*, siguió con *Superman* y ahora presenta ***Los 4 Fantásticos: Primeros Pasos***, confirma la revitalización de un subgénero que estaba de capacaída. Ciencia ficción, monstruos gigantes, y la familia como centro de todo, en la nueva apuesta de *Marvel Studios*.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Reed Richards / Sr. Fantástico (Pedro Pascal), Sue Storm / Mujer Invisible (Vanessa Kirby), Johnny Storm / La Antorcha Humana (Joseph Quinn) y Ben Grimm / La Mole (Ebon Moss-Bachrach) mientras enfrentan su más grande desafío hasta el momento. Obligados a equilibrar sus roles de héroes con la fuerza de su vínculo familiar, deben defender la Tierra de un voraz dios del espacio llamado Galactus (Ralph Ineson) y su enigmática Heralda, Silver Surfer (Julia Garner). Y si el plan de Galactus de devorar todo el planeta y consigo a todos sus habitantes no fuera suficiente, las cosas pueden complicarse aún más."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Las apuestas estaban a la orden del día: la suerte de **Los 4 Fantásticos** en cine nunca fue completa, el MCU repetía fórmulas y la atención en salas decaía. Pero vino **Pedro Pascal** y llenó de *hype* la narrativa. El estreno de la primera familia es el escalón antes de *Avengers: Doomsday*, ¿está a la altura?\n\n![]({{INLINE_IMAGE:Fantastic-Four-First-Steps-03-1024x576.jpg}})\n\nEl primer punto a considerar: estamos ante la primera película del *Marvel Cinematic Universe* (MCU) que se desarrolla única y completamente en un universo diferente al que conocemos. Hubo cruces a otros, como en *Doctor Strange in the Multiverse of Madness* o *The Marvels*, pero nunca habíamos tenido narrativas *stand alone* de estas características.\n\nEsto permitió hacer *tabula rasa* de lo conocido y ayudar a meternos de lleno en esta historia familiar, que se preocupa poco por contar una historia de origen, y más por maravillar y sorprender. Finalmente, *Marvel Studios* entendió que lo importante no está en vender próximas películas o héroes que vendrán.\n\n***Los 4 Fantásticos: Primeros Pasos*** es una divertida película de ciencia ficción y aventuras; y como sucedió con Superman, no pierde el tiempo construyendo un verosímil que se sienta REAL, abraza lo lúdico y crea un contrato tácito donde nos apegamos a ese juego y creemos todo lo que nos relata.\n\n![]({{INLINE_IMAGE:Fantastic-Four-First-Steps-01-1024x576.jpg}})\n\nEl fuerte está en su reparto: **Pedro Pascal (Reed Richards/Sr. Fantástico), Vanessa Kirby (Sue Storm/Mujer Invisible), Joseph Quinn (Johnny Storm/La Antorcha Humana)** y **Ebon Moss-Bachrach (Ben Grimm/La Mole)** están frente a la cámara durante toda la película. La columna vertebral es un protagonismo coral que se auto regula y ecualiza, para que todos brillen.\n\nContra todo pronóstico quien menos brilla es **Pedro Pascal,** ya que su personaje no abraza ninguna de las facetas marcadas de **Reed Richards** en los cómics: no es tan inteligente, ni tan cínico, ni tan desapegado, ni tan mental. Su natural empatía y angelidad, choca con lo constitutivo del protagonista. Pedro no puede dejar de ser tan Pedro.\n\n![]({{INLINE_IMAGE:Fantastic-Four-First-Steps-04-1024x576.jpg}})\n\nHay un robot gracioso que funciona como factor *cute* (difícil para vender muñecos), y dos «villanos» que se convierten en el peligro / conflicto de la historia: **Ralph Ineson** como **Galactus**, y **Julia Garner** como **Silver Surfer**. El peligro del gigante violeta alinea esta película a *Eternals*, ¿sirve tener antagonistas tan poderosos en una primera instancia?\n\nLa estética retro-futurista, los props, los vestuarios, el tono de las actuaciones… todo funciona perfecto con la búsqueda, algo que su director **Matt Shakman** entiende bien, tras su paso por *WandaVision*. Llama la atención su carrera, desarrollada casi exclusivamente en televisión. Acá ofrece un espectáculo más-grande-que-la-vida, que en el tercer acto no da respiro.\n\n![]({{INLINE_IMAGE:Fantastic-Four-First-Steps-02-1024x576.jpg}})\n\nSabiendo que el regreso de **Robert Downey Jr** como **Victor Von Doom** es el vértice en el que se va a apoyar todo el plan del MCU en el corto plazo, y que en este universo existe *Latveria* (el país del villano), todo hace pensar que desde acá todo se va a derramar. Pero lo bueno es que no importa tanto.\n\nPorque ***Los 4 Fantásticos: Primeros Pasos*** es una aventura auto-contenida divertida, sorprendente y algo *naive*, con un reparto multicoral que cumple y más, con efectos visuales correctos (salvo el bebé… ¿qué pasa con usar bebés digitales siempre?), y un espíritu de aventura y ciencia ficción que se parece mucho a nuestras tardes frente al televisor tomando la chocolatada.\n\nUn paso en concreto, dentro de un plan grande que no le salió bien a *Marvel*, pero que parece haber acomodado para darnos un cierre de fase a toda espectacularidad, una botella lanzada al espacio de esperanza, un futuro promisorio y fantástico."
+        }
+      ]
+    },
+    {
+      "wp_id": 14624,
+      "title": "Superman: Krypto, la película",
+      "slug": "superman-krypto-la-pelicula-james-gunn",
+      "originalUrl": "https://elian.neftis.tv/cine/superman-krypto-la-pelicula-james-gunn/",
+      "publishedAt": "2025-07-11T15:00:00.000Z",
+      "createdAt": "2025-07-11T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "David Corenswet",
+          "slug": "david-corenswet"
+        },
+        {
+          "name": "dc comics",
+          "slug": "dc-comics"
+        },
+        {
+          "name": "james gunn",
+          "slug": "james-gunn"
+        },
+        {
+          "name": "Krypto",
+          "slug": "krypto"
+        },
+        {
+          "name": "Nicholas Hoult",
+          "slug": "nicholas-hoult"
+        },
+        {
+          "name": "Rachel Brosnahan",
+          "slug": "rachel-brosnahan"
+        },
+        {
+          "name": "superheroes",
+          "slug": "superheroes"
+        },
+        {
+          "name": "superman",
+          "slug": "superman"
+        }
+      ],
+      "description": "«Es un pájaro, es un avión»… no, es Krypto. El súper perro más marketinero de internet estrena su presencia en la película de Superman, una nueva apuesta por crear un universo compartido en DC Comics, guiado por James Gunn, la mente detrás de Guardianes de la Galaxia.",
+      "cover": {
+        "filename": "superman-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-06/superman-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/superman-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/superman-thumbnail.jpg",
+        "alt": "",
+        "bytes": 98191
+      },
+      "inlineImages": [
+        {
+          "filename": "superman-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/superman-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/superman-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/superman-01-1024x576.jpg",
+          "bytes": 66515
+        },
+        {
+          "filename": "superman-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/superman-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/superman-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/superman-03-1024x576.jpg",
+          "bytes": 127955
+        },
+        {
+          "filename": "superman-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/superman-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/superman-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/superman-02-1024x576.jpg",
+          "bytes": 104473
+        },
+        {
+          "filename": "superman-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/superman-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/superman-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/superman-04-1024x576.jpg",
+          "bytes": 86761
+        },
+        {
+          "filename": "superman-05-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/superman-05-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/superman-05-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/superman-05-1024x576.jpg",
+          "bytes": 47562
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un mundo completamente nuevo\n\n«Es un pájaro, es un avión»… no, es **Krypto**. El súper perro más marketinero de internet estrena su presencia en la película de ***Superman***, una nueva apuesta por crear un universo compartido en *DC Comics*, guiado por **James Gunn**, la mente detrás de *Guardianes de la Galaxia*.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En un mundo cínico que ha perdido la fe en la bondad, Superman lucha por reconciliar su herencia kryptoniana con su crianza humana en Smallville como Clark Kent. Mientras protege a la humanidad, encarna la verdad, la justicia y el estilo americano, desafiando una era que considera estos valores obsoletos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Una nueva era comienza. Luego del intento fallido por parte de *Warner* para competirle al *Marvel* de *Disney* con **Zack Snyder** y su versión en cámara lenta y oscura, somos testigos de una (otra) tábula rasa con el primer superhéroe de la historia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/superman-01-1024x576.jpg)\n\nOtro reinicio, luego de una experiencia dolorosa y a destiempo, que no pudo aprovechar el viento de cola del género superheroíco que **Iron Man** inició. Hoy es otra la situación, ¿era necesaria entonces una nueva iteración de **Kal-El**? ***Superman***, como los grandes mitos, siempre es necesario.\n\n**James Gunn** comparte su forma de ver el mundo, luminosa, esperanzadora y con la saturación lo suficientemente alta para olvidar al *Hombre de Acero* de **Henry Cavill**. Pero el aporte del otrora director de *Slithers* también se ve en la interacción de cada uno de los protagonistas, y los personajes secundarios.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/superman-03-1024x576.jpg)\n\n***Superman*** no reviste demasiado análisis en lo formal o estilístico, los planos son correctos y por suerte (salvo algún que otro bebé extraño) los efectos visuales se mantienen en un alto nivel en todo el metraje. El diferencial está en la sustancia de donde nace, narrativamente hablando.\n\nEs una historia de origen, pero sin volver a ver a un bebé saliendo de un planeta por explotar, o siendo recibido por dos granjeros de *Smallville*. Es el origen de un nuevo modo de ver el mundo, la crisis del paso de la adolescencia a la adultez, el fin de los ídolos de barro que son los propios padres, el descubrimiento de la vulnerabilidad del amor, y por supuesto: muchas piñas. ¡Y **Krypto**!\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/superman-02-1024x576.jpg)\n\n**James Gunn** pone todo su amor hacia los cánidos en el súper perro. Un desborde de anarquía, energía y tridimensionalidad que nos lleva a preocuparnos constantemente por él. De alguna manera, **Krypto** es el protagonista espiritual, una suerte de demonio de tasmania enchufado a 220V. Cada una de sus secuencias, hacen brillar más a la pantalla.\n\nEl tridente formado por **David Corenswet** (**Superman/Clark Kent**), **Rachel Brosnahan** (**Lois Lane**) y **Nicholas Hoult** (**Lex Luthor**) es el equilibrio necesario para que la receta no se desmorone. En una simbología numérica explícita que tiene la película, esta tríada personifica al máximo la belleza del número 3 y su perfección.\n\nTodo mejora por la coreografía de carisma y angelamiento de los actores, y cómo personifican a sus contrapartes. Aunque algunas veces **Superman** recae en el rol de niño caprichoso (exacerbado hasta el paroxismo en la versión de **Snyder**), la dulzura de **Lois** y el desafío cínico de **Lex**, ayudan a contrarrestarlo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/superman-04-1024x576.jpg)\n\nEl resto de los secundarios brillan, con tres personajes que se erigen muy por encima de la media: **Nathan Fillion** como **Guy Gardner** (tan altanero como querible), **Edi Gathegi** como **Mr. Terrific** (responsable que exista el segundo acto) y **Skyler Gisondo** como **Jimmy Olsen** (que es el gran héroe de la película).\n\n¿Hay cameos? Por supuesto, pero se sienten reales y no forzados. Ver el *Salón de la Justicia*, o a **Metamorpho** (interpretado por **Anthony Carrigan**) desplegando sus extravagantes poderes sin querer que parezca «realista» van envolviendo a los espectadores hasta la sensación de aceptación y alegría por este nuevo tono.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/superman-05-1024x576.jpg)\n\n***Superman*** no es una reinvención del mito de los superhéroes, evoca a un espíritu más arte pop y comiquero de los sesenta, y desde allí construye un relato previsible pero efectivo. Apalancado por la tensión romántica sexual entre el tridente protagónico, un *partennaire* de lujo como **Krypto** y personajes secundarios con carnadura, ofrece entretenimiento del más puro.\n\nY no se le debe pedir más. ¿O acaso se lo pedimos en 2008 a Iron Man? **James Gunn** es un niño jugando con los muñecos en su habitación. Las piezas comienzan a acomodarse y sin lugar a dudas este universo tiene mucho más potencial que su antecesor, aunque den por hecho que todos entendemos como funciona un universo de bolsillo…"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un mundo completamente nuevo\n\n«Es un pájaro, es un avión»… no, es **Krypto**. El súper perro más marketinero de internet estrena su presencia en la película de ***Superman***, una nueva apuesta por crear un universo compartido en *DC Comics*, guiado por **James Gunn**, la mente detrás de *Guardianes de la Galaxia*.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En un mundo cínico que ha perdido la fe en la bondad, Superman lucha por reconciliar su herencia kryptoniana con su crianza humana en Smallville como Clark Kent. Mientras protege a la humanidad, encarna la verdad, la justicia y el estilo americano, desafiando una era que considera estos valores obsoletos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Una nueva era comienza. Luego del intento fallido por parte de *Warner* para competirle al *Marvel* de *Disney* con **Zack Snyder** y su versión en cámara lenta y oscura, somos testigos de una (otra) tábula rasa con el primer superhéroe de la historia.\n\n![]({{INLINE_IMAGE:superman-01-1024x576.jpg}})\n\nOtro reinicio, luego de una experiencia dolorosa y a destiempo, que no pudo aprovechar el viento de cola del género superheroíco que **Iron Man** inició. Hoy es otra la situación, ¿era necesaria entonces una nueva iteración de **Kal-El**? ***Superman***, como los grandes mitos, siempre es necesario.\n\n**James Gunn** comparte su forma de ver el mundo, luminosa, esperanzadora y con la saturación lo suficientemente alta para olvidar al *Hombre de Acero* de **Henry Cavill**. Pero el aporte del otrora director de *Slithers* también se ve en la interacción de cada uno de los protagonistas, y los personajes secundarios.\n\n![]({{INLINE_IMAGE:superman-03-1024x576.jpg}})\n\n***Superman*** no reviste demasiado análisis en lo formal o estilístico, los planos son correctos y por suerte (salvo algún que otro bebé extraño) los efectos visuales se mantienen en un alto nivel en todo el metraje. El diferencial está en la sustancia de donde nace, narrativamente hablando.\n\nEs una historia de origen, pero sin volver a ver a un bebé saliendo de un planeta por explotar, o siendo recibido por dos granjeros de *Smallville*. Es el origen de un nuevo modo de ver el mundo, la crisis del paso de la adolescencia a la adultez, el fin de los ídolos de barro que son los propios padres, el descubrimiento de la vulnerabilidad del amor, y por supuesto: muchas piñas. ¡Y **Krypto**!\n\n![]({{INLINE_IMAGE:superman-02-1024x576.jpg}})\n\n**James Gunn** pone todo su amor hacia los cánidos en el súper perro. Un desborde de anarquía, energía y tridimensionalidad que nos lleva a preocuparnos constantemente por él. De alguna manera, **Krypto** es el protagonista espiritual, una suerte de demonio de tasmania enchufado a 220V. Cada una de sus secuencias, hacen brillar más a la pantalla.\n\nEl tridente formado por **David Corenswet** (**Superman/Clark Kent**), **Rachel Brosnahan** (**Lois Lane**) y **Nicholas Hoult** (**Lex Luthor**) es el equilibrio necesario para que la receta no se desmorone. En una simbología numérica explícita que tiene la película, esta tríada personifica al máximo la belleza del número 3 y su perfección.\n\nTodo mejora por la coreografía de carisma y angelamiento de los actores, y cómo personifican a sus contrapartes. Aunque algunas veces **Superman** recae en el rol de niño caprichoso (exacerbado hasta el paroxismo en la versión de **Snyder**), la dulzura de **Lois** y el desafío cínico de **Lex**, ayudan a contrarrestarlo.\n\n![]({{INLINE_IMAGE:superman-04-1024x576.jpg}})\n\nEl resto de los secundarios brillan, con tres personajes que se erigen muy por encima de la media: **Nathan Fillion** como **Guy Gardner** (tan altanero como querible), **Edi Gathegi** como **Mr. Terrific** (responsable que exista el segundo acto) y **Skyler Gisondo** como **Jimmy Olsen** (que es el gran héroe de la película).\n\n¿Hay cameos? Por supuesto, pero se sienten reales y no forzados. Ver el *Salón de la Justicia*, o a **Metamorpho** (interpretado por **Anthony Carrigan**) desplegando sus extravagantes poderes sin querer que parezca «realista» van envolviendo a los espectadores hasta la sensación de aceptación y alegría por este nuevo tono.\n\n![]({{INLINE_IMAGE:superman-05-1024x576.jpg}})\n\n***Superman*** no es una reinvención del mito de los superhéroes, evoca a un espíritu más arte pop y comiquero de los sesenta, y desde allí construye un relato previsible pero efectivo. Apalancado por la tensión romántica sexual entre el tridente protagónico, un *partennaire* de lujo como **Krypto** y personajes secundarios con carnadura, ofrece entretenimiento del más puro.\n\nY no se le debe pedir más. ¿O acaso se lo pedimos en 2008 a Iron Man? **James Gunn** es un niño jugando con los muñecos en su habitación. Las piezas comienzan a acomodarse y sin lugar a dudas este universo tiene mucho más potencial que su antecesor, aunque den por hecho que todos entendemos como funciona un universo de bolsillo…"
+        }
+      ]
+    },
+    {
+      "wp_id": 14616,
+      "title": "Jurassic World: Renace – Los dinosaurios van a desaparecer",
+      "slug": "jurassic-world-renace-dinosaurios-regresan",
+      "originalUrl": "https://elian.neftis.tv/cine/jurassic-world-renace-dinosaurios-regresan/",
+      "publishedAt": "2025-07-04T16:00:00.000Z",
+      "createdAt": "2025-07-04T16:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Audrina Miranda",
+          "slug": "audrina-miranda"
+        },
+        {
+          "name": "Bechir Sylvain",
+          "slug": "bechir-sylvain"
+        },
+        {
+          "name": "David Iacono",
+          "slug": "david-iacono"
+        },
+        {
+          "name": "David Koepp",
+          "slug": "david-koepp"
+        },
+        {
+          "name": "Ed Skrein",
+          "slug": "ed-skrein"
+        },
+        {
+          "name": "Gareth Edwards",
+          "slug": "gareth-edwards"
+        },
+        {
+          "name": "Jonathan Bailey",
+          "slug": "jonathan-bailey"
+        },
+        {
+          "name": "jurassic park",
+          "slug": "jurassic-park"
+        },
+        {
+          "name": "Jurassic World",
+          "slug": "jurassic-world"
+        },
+        {
+          "name": "Jurassic World: Renace",
+          "slug": "jurassic-world-renace"
+        },
+        {
+          "name": "Luna Blaise",
+          "slug": "luna-blaise"
+        },
+        {
+          "name": "Mahershala Ali",
+          "slug": "mahershala-ali"
+        },
+        {
+          "name": "Manuel García-Rulfo",
+          "slug": "manuel-garcia-rulfo"
+        },
+        {
+          "name": "Philippine Velge",
+          "slug": "philippine-velge"
+        },
+        {
+          "name": "Rupert Friend",
+          "slug": "rupert-friend"
+        },
+        {
+          "name": "Scarlett Johansson",
+          "slug": "scarlett-johansson"
+        }
+      ],
+      "description": "En 2022, la segunda trilogía de los dinosaurios en el tiempo actual llegaba a su final con Jurassic World: Dominio, que buscaba unir a los elencos de toda la franquicia. Tres años después, estamos ante un ¿nuevo reboot? de la saga, ahora protagonizado por Scarlett Johansson: Jurassic World: Renace.",
+      "cover": {
+        "filename": "jurassic-world-renace-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-06/jurassic-world-renace-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/jurassic-world-renace-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/jurassic-world-renace-thumbnail.jpg",
+        "alt": "",
+        "bytes": 123041
+      },
+      "inlineImages": [
+        {
+          "filename": "jurassic-world-renace-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/jurassic-world-renace-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/jurassic-world-renace-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/jurassic-world-renace-01-1024x576.jpg",
+          "bytes": 71951
+        },
+        {
+          "filename": "jurassic-world-renace-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/jurassic-world-renace-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/jurassic-world-renace-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/jurassic-world-renace-03-1024x576.jpg",
+          "bytes": 155594
+        },
+        {
+          "filename": "jurassic-world-renace-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/jurassic-world-renace-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/jurassic-world-renace-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/jurassic-world-renace-02-1024x576.jpg",
+          "bytes": 82324
+        },
+        {
+          "filename": "jurassic-world-renace-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/jurassic-world-renace-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/jurassic-world-renace-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-06/jurassic-world-renace-04-1024x576.jpg",
+          "bytes": 103901
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un regreso… ¿apresurado?\n\nEn 2022, la segunda trilogía de los dinosaurios en el tiempo actual llegaba a su final con *Jurassic World: Dominio*, que buscaba unir a los elencos de toda la franquicia. Tres años después, estamos ante un ¿nuevo *reboot*? de la saga, ahora protagonizado por **Scarlett Johansson**: ***Jurassic World: Renace***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cinco años después de los eventos de Jurassic World: Dominio, la ecología del planeta ha demostrado ser, en gran parte, inhóspita para los dinosaurios. Los pocos que quedan existen en entornos ecuatoriales aislados, con climas similares a aquellos en los que alguna vez prosperaron. Las tres criaturas más colosales —de tierra, mar y aire— dentro de esa biosfera tropical contienen en su ADN la clave para un fármaco con beneficios milagrosos para la humanidad."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Steven Spielberg** demostró en 1993 que otro mundo audiovisual era posible con *Jurassic Park*. Una historia basada en el libro de **Michael Crichton**, que mezclaba aventura, terror y dilemas biotécnicos y éticos. Los dinosaurios tomaron el control y gobernaron la pantalla grande.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/jurassic-world-renace-01-1024x576.jpg)\n\nUna niña de esa generación que vio la primera película de la franquicia con apenas 11 años, hoy está protagonizando otra iteración. Estamos hablando de **Scarlett Johansson**, reina indiscutida de la acción luego de interpretar a *Black Widow*. Casi podría entenderse que esta séptima parte existe por ella.\n\n***Jurassic World: Renace*** no es una película fallida, pero comete dos errores imperdonables: no sorprende, y tiene graves problemas de efectos visuales en algunas secuencias. ¿Cuál era el apuro para estrenar tres años después un nuevo capítulo si no es con algo que sea disruptivo y tenga razón de ser contado?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/jurassic-world-renace-03-1024x576.jpg)\n\nOtros dos nombres pueden justificar este estreno, el del guionista **David Koepp** (responsable de la primera parte de la saga) y el del director **Gareth Edwards**. El responsable detrás de cámaras de *Godzilla* (2014), *Rogue One* (2016) y *The Creator* (2023) parecía reunir todas las características para revolucionar el dino-mundo.\n\nPero no fue tan así.\n\nPrimero, ***Jurassic World: Renace*** fuerza las relaciones con la primera trilogía en *easter-eggs* burdos y obvios, pero también imita situaciones ya vistas. Pone en imagen secuencias del libro original que nunca habían sido adaptadas, y trae conceptos que quedaron descartados para la tercera parte, pero esa mezcla no se vuelve consistente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/jurassic-world-renace-02-1024x576.jpg)\n\nNo estamos frente a una mala película. El ritmo y la puesta de cámara es correctísima, pero la construcción narrativa del mundo, y sobre todo la flojera en la definición de los personajes, le resta potencia. ¿Para qué armamos un mundo total en donde ahora los dinosaurios conviven con la humanidad si en la siguiente película avanzas en años y borrás esto de un plumazo?\n\nTodas las situaciones de humanos conviviendo en sus hábitats con estos seres milenarios nunca lo terminamos de ver, y para el comienzo de esta séptima parte lo quitan del camino con un «no aguantaron». ¿La nostalgia por volver a las islas se volvió un corset para la narrativa?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/jurassic-world-renace-04-1024x576.jpg)\n\nMientras, los personajes se vuelven peones en una estructura endeble que imita lo sucedido en *Jurassic Park: The Lost World (1997)*, fuerzas paramilitares que tienen que atrapar dinosaurios o algo de ellos. Ninguno tiene más profundidad que «lo hago por dinero», ni siquiera lo que sucede con **Mahershala Ali** lo resuelve, por la poca participación y relevancia que tiene en los grandes momentos.\n\nY lo imperdonable: algunas secuencias tienen efectos visuales que son inferiores incluso a la original. Hay una secuencia en un río, que involucra a un T-Rex (que nunca se explica porqué está ahí, dado el verosímil de lo relatado) y que parece un juego de *PlayStation* con la composición rota. Los personajes parecen puestos de una pantalla verde directo. Ni hablemos de los planos desde lo alto de un pico, o los delfines del final…\n\n***Jurassic World: Renace*** funciona sólo desde la nostalgia, una aventura con seres que sólo imaginamos conocer. Los momentos terroríficos son los más efectivos, pero se pierden en un mar de arbitrariedades y falta de profundidad narrativa. Un entretenimiento vacío para tiempos ansiosos."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un regreso… ¿apresurado?\n\nEn 2022, la segunda trilogía de los dinosaurios en el tiempo actual llegaba a su final con *Jurassic World: Dominio*, que buscaba unir a los elencos de toda la franquicia. Tres años después, estamos ante un ¿nuevo *reboot*? de la saga, ahora protagonizado por **Scarlett Johansson**: ***Jurassic World: Renace***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cinco años después de los eventos de Jurassic World: Dominio, la ecología del planeta ha demostrado ser, en gran parte, inhóspita para los dinosaurios. Los pocos que quedan existen en entornos ecuatoriales aislados, con climas similares a aquellos en los que alguna vez prosperaron. Las tres criaturas más colosales —de tierra, mar y aire— dentro de esa biosfera tropical contienen en su ADN la clave para un fármaco con beneficios milagrosos para la humanidad."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Steven Spielberg** demostró en 1993 que otro mundo audiovisual era posible con *Jurassic Park*. Una historia basada en el libro de **Michael Crichton**, que mezclaba aventura, terror y dilemas biotécnicos y éticos. Los dinosaurios tomaron el control y gobernaron la pantalla grande.\n\n![]({{INLINE_IMAGE:jurassic-world-renace-01-1024x576.jpg}})\n\nUna niña de esa generación que vio la primera película de la franquicia con apenas 11 años, hoy está protagonizando otra iteración. Estamos hablando de **Scarlett Johansson**, reina indiscutida de la acción luego de interpretar a *Black Widow*. Casi podría entenderse que esta séptima parte existe por ella.\n\n***Jurassic World: Renace*** no es una película fallida, pero comete dos errores imperdonables: no sorprende, y tiene graves problemas de efectos visuales en algunas secuencias. ¿Cuál era el apuro para estrenar tres años después un nuevo capítulo si no es con algo que sea disruptivo y tenga razón de ser contado?\n\n![]({{INLINE_IMAGE:jurassic-world-renace-03-1024x576.jpg}})\n\nOtros dos nombres pueden justificar este estreno, el del guionista **David Koepp** (responsable de la primera parte de la saga) y el del director **Gareth Edwards**. El responsable detrás de cámaras de *Godzilla* (2014), *Rogue One* (2016) y *The Creator* (2023) parecía reunir todas las características para revolucionar el dino-mundo.\n\nPero no fue tan así.\n\nPrimero, ***Jurassic World: Renace*** fuerza las relaciones con la primera trilogía en *easter-eggs* burdos y obvios, pero también imita situaciones ya vistas. Pone en imagen secuencias del libro original que nunca habían sido adaptadas, y trae conceptos que quedaron descartados para la tercera parte, pero esa mezcla no se vuelve consistente.\n\n![]({{INLINE_IMAGE:jurassic-world-renace-02-1024x576.jpg}})\n\nNo estamos frente a una mala película. El ritmo y la puesta de cámara es correctísima, pero la construcción narrativa del mundo, y sobre todo la flojera en la definición de los personajes, le resta potencia. ¿Para qué armamos un mundo total en donde ahora los dinosaurios conviven con la humanidad si en la siguiente película avanzas en años y borrás esto de un plumazo?\n\nTodas las situaciones de humanos conviviendo en sus hábitats con estos seres milenarios nunca lo terminamos de ver, y para el comienzo de esta séptima parte lo quitan del camino con un «no aguantaron». ¿La nostalgia por volver a las islas se volvió un corset para la narrativa?\n\n![]({{INLINE_IMAGE:jurassic-world-renace-04-1024x576.jpg}})\n\nMientras, los personajes se vuelven peones en una estructura endeble que imita lo sucedido en *Jurassic Park: The Lost World (1997)*, fuerzas paramilitares que tienen que atrapar dinosaurios o algo de ellos. Ninguno tiene más profundidad que «lo hago por dinero», ni siquiera lo que sucede con **Mahershala Ali** lo resuelve, por la poca participación y relevancia que tiene en los grandes momentos.\n\nY lo imperdonable: algunas secuencias tienen efectos visuales que son inferiores incluso a la original. Hay una secuencia en un río, que involucra a un T-Rex (que nunca se explica porqué está ahí, dado el verosímil de lo relatado) y que parece un juego de *PlayStation* con la composición rota. Los personajes parecen puestos de una pantalla verde directo. Ni hablemos de los planos desde lo alto de un pico, o los delfines del final…\n\n***Jurassic World: Renace*** funciona sólo desde la nostalgia, una aventura con seres que sólo imaginamos conocer. Los momentos terroríficos son los más efectivos, pero se pierden en un mar de arbitrariedades y falta de profundidad narrativa. Un entretenimiento vacío para tiempos ansiosos."
+        }
+      ]
+    }
+  ]
+}

@@ -186,8 +186,8 @@
         "title": "Zona Cero: un desgaste natural"
       }
     ],
-    "alreadyMigratedCineCount": 50,
-    "unmigratedCineCount": 279,
+    "alreadyMigratedCineCount": 110,
+    "unmigratedCineCount": 219,
     "totalUnmigratedBatchesOf10": 32,
     "unmigratedYearBreakdown": {
       "2018": 3,
@@ -15369,7 +15369,7 @@
       "publishedAt": "2025-10-09T18:44:58.000Z",
       "date_local": "2025-10-09T15:44:58",
       "date_gmt": "2025-10-09T18:44:58",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 5",
       "author": {
@@ -15440,7 +15440,9 @@
           "slug": "tron-ares"
         }
       ],
-      "featured_media": 14865
+      "featured_media": 14865,
+      "strapiDocumentId": "fyuyz4713l3q50g1l3eceb62",
+      "migratedAt": "2026-12-05T12:49:58.906Z"
     },
     {
       "wp_id": 14858,
@@ -15450,7 +15452,7 @@
       "publishedAt": "2025-10-06T21:00:00.000Z",
       "date_local": "2025-10-06T18:00:00",
       "date_gmt": "2025-10-06T21:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 5",
       "author": {
@@ -15501,7 +15503,9 @@
           "slug": "sean-byrne"
         }
       ],
-      "featured_media": 14819
+      "featured_media": 14819,
+      "strapiDocumentId": "ccc7l6n2sxwaj4pb4pkeosij",
+      "migratedAt": "2026-12-05T12:49:58.906Z"
     },
     {
       "wp_id": 14855,
@@ -15511,7 +15515,7 @@
       "publishedAt": "2025-10-04T21:00:54.000Z",
       "date_local": "2025-10-04T18:00:54",
       "date_gmt": "2025-10-04T21:00:54",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 5",
       "author": {
@@ -15572,7 +15576,9 @@
           "slug": "tony-hale"
         }
       ],
-      "featured_media": 14824
+      "featured_media": 14824,
+      "strapiDocumentId": "vc0qosruu98z14lhlq54xoer",
+      "migratedAt": "2026-12-05T12:49:58.906Z"
     },
     {
       "wp_id": 14849,
@@ -15582,7 +15588,7 @@
       "publishedAt": "2025-10-03T21:00:00.000Z",
       "date_local": "2025-10-03T18:00:00",
       "date_gmt": "2025-10-03T21:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 5",
       "author": {
@@ -15643,7 +15649,9 @@
           "slug": "the-strangers"
         }
       ],
-      "featured_media": 14800
+      "featured_media": 14800,
+      "strapiDocumentId": "nmmk94zhzezd9uxtuno0adz9",
+      "migratedAt": "2026-12-05T12:49:58.906Z"
     },
     {
       "wp_id": 14844,
@@ -15653,7 +15661,7 @@
       "publishedAt": "2025-10-02T23:00:00.000Z",
       "date_local": "2025-10-02T20:00:00",
       "date_gmt": "2025-10-02T23:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 5",
       "author": {
@@ -15714,7 +15722,9 @@
           "slug": "yu-yang"
         }
       ],
-      "featured_media": 14834
+      "featured_media": 14834,
+      "strapiDocumentId": "rrap3ykv6k523kxk4ikirkiy",
+      "migratedAt": "2026-12-05T12:49:58.906Z"
     },
     {
       "wp_id": 14840,
@@ -15724,7 +15734,7 @@
       "publishedAt": "2025-10-02T21:00:00.000Z",
       "date_local": "2025-10-02T18:00:00",
       "date_gmt": "2025-10-02T21:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 5",
       "author": {
@@ -15795,7 +15805,9 @@
           "slug": "terror-nacional"
         }
       ],
-      "featured_media": 14829
+      "featured_media": 14829,
+      "strapiDocumentId": "gz9sstmf2l5fuka1l6q670h6",
+      "migratedAt": "2026-12-05T12:49:58.906Z"
     },
     {
       "wp_id": 14835,
@@ -15805,7 +15817,7 @@
       "publishedAt": "2025-09-27T21:00:00.000Z",
       "date_local": "2025-09-27T18:00:00",
       "date_gmt": "2025-09-27T21:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 5",
       "author": {
@@ -15876,7 +15888,9 @@
           "slug": "una-batalla-tras-otra"
         }
       ],
-      "featured_media": 14814
+      "featured_media": 14814,
+      "strapiDocumentId": "mcjlduvf7czh8ty5ez6f7h4j",
+      "migratedAt": "2026-12-05T12:49:58.906Z"
     },
     {
       "wp_id": 14801,
@@ -15886,7 +15900,7 @@
       "publishedAt": "2025-09-25T23:00:00.000Z",
       "date_local": "2025-09-25T20:00:00",
       "date_gmt": "2025-09-25T23:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 5",
       "author": {
@@ -15962,7 +15976,9 @@
           "slug": "the-long-walk"
         }
       ],
-      "featured_media": 14791
+      "featured_media": 14791,
+      "strapiDocumentId": "tglas1204o7hrkj5gsu7bn4z",
+      "migratedAt": "2026-12-05T12:49:58.906Z"
     },
     {
       "wp_id": 14787,
@@ -15972,7 +15988,7 @@
       "publishedAt": "2025-09-18T21:00:00.000Z",
       "date_local": "2025-09-18T18:00:00",
       "date_gmt": "2025-09-18T21:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 5",
       "author": {
@@ -16033,7 +16049,9 @@
           "slug": "terror"
         }
       ],
-      "featured_media": 14786
+      "featured_media": 14786,
+      "strapiDocumentId": "rzclu5bnuzwjdxcvoox04qmc",
+      "migratedAt": "2026-12-05T12:49:58.906Z"
     },
     {
       "wp_id": 14776,
@@ -16043,7 +16061,7 @@
       "publishedAt": "2025-09-12T21:00:00.000Z",
       "date_local": "2025-09-12T18:00:00",
       "date_gmt": "2025-09-12T21:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 5",
       "author": {
@@ -16094,7 +16112,9 @@
           "slug": "together-juntos-hasta-la-muerte"
         }
       ],
-      "featured_media": 14775
+      "featured_media": 14775,
+      "strapiDocumentId": "k8p0qv3ozlqijllboagwrmoz",
+      "migratedAt": "2026-12-05T12:49:58.906Z"
     },
     {
       "wp_id": 14765,
@@ -16104,7 +16124,7 @@
       "publishedAt": "2025-09-05T21:00:00.000Z",
       "date_local": "2025-09-05T18:00:00",
       "date_gmt": "2025-09-05T21:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 6",
       "author": {
@@ -16170,7 +16190,9 @@
           "slug": "vera-farmiga"
         }
       ],
-      "featured_media": 14764
+      "featured_media": 14764,
+      "strapiDocumentId": "x1hffpwr2xlkcxbz2wxy4a23",
+      "migratedAt": "2026-12-05T13:33:30.700Z"
     },
     {
       "wp_id": 14757,
@@ -16180,7 +16202,7 @@
       "publishedAt": "2025-08-29T21:00:00.000Z",
       "date_local": "2025-08-29T18:00:00",
       "date_gmt": "2025-08-29T21:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 6",
       "author": {
@@ -16261,7 +16283,9 @@
           "slug": "zoe-kravitz"
         }
       ],
-      "featured_media": 14756
+      "featured_media": 14756,
+      "strapiDocumentId": "hygloezfo19l6eq4hkjx3fjw",
+      "migratedAt": "2026-12-05T13:33:30.700Z"
     },
     {
       "wp_id": 14746,
@@ -16271,7 +16295,7 @@
       "publishedAt": "2025-08-24T21:00:00.000Z",
       "date_local": "2025-08-24T18:00:00",
       "date_gmt": "2025-08-24T21:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 6",
       "author": {
@@ -16352,7 +16376,9 @@
           "slug": "terror"
         }
       ],
-      "featured_media": 14734
+      "featured_media": 14734,
+      "strapiDocumentId": "qwq79w5mwii2y3si04bf6ti1",
+      "migratedAt": "2026-12-05T13:33:30.700Z"
     },
     {
       "wp_id": 14740,
@@ -16362,7 +16388,7 @@
       "publishedAt": "2025-08-22T21:00:00.000Z",
       "date_local": "2025-08-22T18:00:00",
       "date_gmt": "2025-08-22T21:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 6",
       "author": {
@@ -16423,7 +16449,9 @@
           "slug": "tom-hiddleston"
         }
       ],
-      "featured_media": 14739
+      "featured_media": 14739,
+      "strapiDocumentId": "m7hqpikg5j6pijjp5gnsawa0",
+      "migratedAt": "2026-12-05T13:33:30.700Z"
     },
     {
       "wp_id": 14712,
@@ -16433,7 +16461,7 @@
       "publishedAt": "2025-08-14T18:00:00.000Z",
       "date_local": "2025-08-14T15:00:00",
       "date_gmt": "2025-08-14T18:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 6",
       "author": {
@@ -16484,7 +16512,9 @@
           "slug": "zoe-bleu"
         }
       ],
-      "featured_media": 14693
+      "featured_media": 14693,
+      "strapiDocumentId": "ygvr4fu79yi48h8dyreyq5aq",
+      "migratedAt": "2026-12-05T13:33:30.700Z"
     },
     {
       "wp_id": 14724,
@@ -16494,7 +16524,7 @@
       "publishedAt": "2025-08-08T13:00:00.000Z",
       "date_local": "2025-08-08T10:00:00",
       "date_gmt": "2025-08-08T13:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 6",
       "author": {
@@ -16565,7 +16595,9 @@
           "slug": "zach-cregger"
         }
       ],
-      "featured_media": 14723
+      "featured_media": 14723,
+      "strapiDocumentId": "mdxvl059e531ywfsxrwyf5p0",
+      "migratedAt": "2026-12-05T13:33:30.700Z"
     },
     {
       "wp_id": 14716,
@@ -16575,7 +16607,7 @@
       "publishedAt": "2025-08-07T21:00:00.000Z",
       "date_local": "2025-08-07T18:00:00",
       "date_gmt": "2025-08-07T21:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 6",
       "author": {
@@ -16626,7 +16658,9 @@
           "slug": "viernes-de-locos"
         }
       ],
-      "featured_media": 14698
+      "featured_media": 14698,
+      "strapiDocumentId": "v81n75mqflt2fje8rdptk8y9",
+      "migratedAt": "2026-12-05T13:33:30.700Z"
     },
     {
       "wp_id": 14671,
@@ -16636,7 +16670,7 @@
       "publishedAt": "2025-07-24T15:00:00.000Z",
       "date_local": "2025-07-24T12:00:00",
       "date_gmt": "2025-07-24T15:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 6",
       "author": {
@@ -16712,7 +16746,9 @@
           "slug": "vanessa-kirby"
         }
       ],
-      "featured_media": 14670
+      "featured_media": 14670,
+      "strapiDocumentId": "va8hxqraxd3p4ge05z6ps6h7",
+      "migratedAt": "2026-12-05T13:33:30.700Z"
     },
     {
       "wp_id": 14624,
@@ -16722,7 +16758,7 @@
       "publishedAt": "2025-07-11T15:00:00.000Z",
       "date_local": "2025-07-11T12:00:00",
       "date_gmt": "2025-07-11T15:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 6",
       "author": {
@@ -16783,7 +16819,9 @@
           "slug": "superman"
         }
       ],
-      "featured_media": 14623
+      "featured_media": 14623,
+      "strapiDocumentId": "ckj52x8xjfshrlu1vcurvgtf",
+      "migratedAt": "2026-12-05T13:33:30.700Z"
     },
     {
       "wp_id": 14616,
@@ -16793,7 +16831,7 @@
       "publishedAt": "2025-07-04T16:00:00.000Z",
       "date_local": "2025-07-04T13:00:00",
       "date_gmt": "2025-07-04T16:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 6",
       "author": {
@@ -16894,7 +16932,9 @@
           "slug": "scarlett-johansson"
         }
       ],
-      "featured_media": 14615
+      "featured_media": 14615,
+      "strapiDocumentId": "taumg6efcqzidck06r0mg22s",
+      "migratedAt": "2026-12-05T13:33:30.700Z"
     },
     {
       "wp_id": 14604,
@@ -16904,7 +16944,7 @@
       "publishedAt": "2025-06-20T16:00:00.000Z",
       "date_local": "2025-06-20T13:00:00",
       "date_gmt": "2025-06-20T16:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 7",
       "author": {
@@ -16990,7 +17030,9 @@
           "slug": "ralph-fiennes"
         }
       ],
-      "featured_media": 14603
+      "featured_media": 14603,
+      "strapiDocumentId": "u0l784sq5x66f7oq72522pkj",
+      "migratedAt": "2026-12-05T13:40:05.164Z"
     },
     {
       "wp_id": 14593,
@@ -17000,7 +17042,7 @@
       "publishedAt": "2025-06-13T16:00:00.000Z",
       "date_local": "2025-06-13T13:00:00",
       "date_gmt": "2025-06-13T16:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 7",
       "author": {
@@ -17091,7 +17133,9 @@
           "slug": "toothless"
         }
       ],
-      "featured_media": 14592
+      "featured_media": 14592,
+      "strapiDocumentId": "jnu2jwp2pxryysj6rkzcc16b",
+      "migratedAt": "2026-12-05T13:40:05.164Z"
     },
     {
       "wp_id": 14547,
@@ -17101,7 +17145,7 @@
       "publishedAt": "2025-06-05T18:00:00.000Z",
       "date_local": "2025-06-05T15:00:00",
       "date_gmt": "2025-06-05T18:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 7",
       "author": {
@@ -17177,7 +17221,9 @@
           "slug": "norman-reedus"
         }
       ],
-      "featured_media": 14546
+      "featured_media": 14546,
+      "strapiDocumentId": "k9alni1krn61iipjx8f57ytv",
+      "migratedAt": "2026-12-05T13:40:05.164Z"
     },
     {
       "wp_id": 14536,
@@ -17187,7 +17233,7 @@
       "publishedAt": "2025-05-30T16:00:00.000Z",
       "date_local": "2025-05-30T13:00:00",
       "date_gmt": "2025-05-30T16:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 7",
       "author": {
@@ -17248,7 +17294,9 @@
           "slug": "terror-sobrenatural"
         }
       ],
-      "featured_media": 14535
+      "featured_media": 14535,
+      "strapiDocumentId": "w775z4ui8f3n84ps1rniosbu",
+      "migratedAt": "2026-12-05T13:40:05.164Z"
     },
     {
       "wp_id": 14524,
@@ -17258,7 +17306,7 @@
       "publishedAt": "2025-05-23T21:00:00.000Z",
       "date_local": "2025-05-23T18:00:00",
       "date_gmt": "2025-05-23T21:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 7",
       "author": {
@@ -17294,7 +17342,9 @@
           "slug": "lilo-y-stich"
         }
       ],
-      "featured_media": 14513
+      "featured_media": 14513,
+      "strapiDocumentId": "t57a6p7i02yc5a2sjzexvsrm",
+      "migratedAt": "2026-12-05T13:40:05.164Z"
     },
     {
       "wp_id": 14519,
@@ -17304,7 +17354,7 @@
       "publishedAt": "2025-05-22T21:00:00.000Z",
       "date_local": "2025-05-22T18:00:00",
       "date_gmt": "2025-05-22T21:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 7",
       "author": {
@@ -17450,7 +17500,9 @@
           "slug": "ving-rhames"
         }
       ],
-      "featured_media": 14518
+      "featured_media": 14518,
+      "strapiDocumentId": "g976dxmfcuiqvo4t81c78uvo",
+      "migratedAt": "2026-12-05T13:40:05.164Z"
     },
     {
       "wp_id": 14500,
@@ -17460,7 +17512,7 @@
       "publishedAt": "2025-05-16T16:00:00.000Z",
       "date_local": "2025-05-16T13:00:00",
       "date_gmt": "2025-05-16T16:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 7",
       "author": {
@@ -17556,7 +17608,9 @@
           "slug": "zach-lipovsky"
         }
       ],
-      "featured_media": 14499
+      "featured_media": 14499,
+      "strapiDocumentId": "alratxfjekk1rg73bnl93q6c",
+      "migratedAt": "2026-12-05T13:40:05.164Z"
     },
     {
       "wp_id": 14488,
@@ -17566,7 +17620,7 @@
       "publishedAt": "2025-05-09T22:03:26.000Z",
       "date_local": "2025-05-09T19:03:26",
       "date_gmt": "2025-05-09T22:03:26",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 7",
       "author": {
@@ -17617,7 +17671,9 @@
           "slug": "locked"
         }
       ],
-      "featured_media": 14483
+      "featured_media": 14483,
+      "strapiDocumentId": "eoppf2gcbs9xzpcvxyv6zz5f",
+      "migratedAt": "2026-12-05T13:40:05.164Z"
     },
     {
       "wp_id": 14484,
@@ -17627,7 +17683,7 @@
       "publishedAt": "2025-05-05T21:19:17.000Z",
       "date_local": "2025-05-05T18:19:17",
       "date_gmt": "2025-05-05T21:19:17",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 7",
       "author": {
@@ -17668,7 +17724,9 @@
           "slug": "the-bayou"
         }
       ],
-      "featured_media": 14478
+      "featured_media": 14478,
+      "strapiDocumentId": "kuya0xefx9ygls5hw7luvhqc",
+      "migratedAt": "2026-12-05T13:40:05.164Z"
     },
     {
       "wp_id": 14470,
@@ -17678,7 +17736,7 @@
       "publishedAt": "2025-05-02T16:00:00.000Z",
       "date_local": "2025-05-02T13:00:00",
       "date_gmt": "2025-05-02T16:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 7",
       "author": {
@@ -17774,7 +17832,9 @@
           "slug": "wyatt-russell"
         }
       ],
-      "featured_media": 14461
+      "featured_media": 14461,
+      "strapiDocumentId": "zhssc7697th7t2tpk5kxyi1l",
+      "migratedAt": "2026-12-05T13:40:05.164Z"
     },
     {
       "wp_id": 14462,
@@ -17784,7 +17844,7 @@
       "publishedAt": "2025-04-28T16:00:00.000Z",
       "date_local": "2025-04-28T13:00:00",
       "date_gmt": "2025-04-28T16:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 8",
       "author": {
@@ -17850,7 +17910,9 @@
           "slug": "the-accountant-2"
         }
       ],
-      "featured_media": 14456
+      "featured_media": 14456,
+      "strapiDocumentId": "lslvl669od2eeaxunpz4hnf3",
+      "migratedAt": "2026-12-05T13:35:33.539Z"
     },
     {
       "wp_id": 14446,
@@ -17860,7 +17922,7 @@
       "publishedAt": "2025-04-25T16:00:00.000Z",
       "date_local": "2025-04-25T13:00:00",
       "date_gmt": "2025-04-25T16:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 8",
       "author": {
@@ -17946,7 +18008,9 @@
           "slug": "videojuegos"
         }
       ],
-      "featured_media": 14445
+      "featured_media": 14445,
+      "strapiDocumentId": "es7ojfvn1dp3v3gt6lnsdqyh",
+      "migratedAt": "2026-12-05T13:35:33.539Z"
     },
     {
       "wp_id": 14437,
@@ -17956,7 +18020,7 @@
       "publishedAt": "2025-04-22T16:00:00.000Z",
       "date_local": "2025-04-22T13:00:00",
       "date_gmt": "2025-04-22T16:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 8",
       "author": {
@@ -18032,7 +18096,9 @@
           "slug": "wunmi-mosaku"
         }
       ],
-      "featured_media": 14429
+      "featured_media": 14429,
+      "strapiDocumentId": "vklosxzk267t168fw885lm2o",
+      "migratedAt": "2026-12-05T13:35:33.539Z"
     },
     {
       "wp_id": 14430,
@@ -18042,7 +18108,7 @@
       "publishedAt": "2025-04-18T16:00:00.000Z",
       "date_local": "2025-04-18T13:00:00",
       "date_gmt": "2025-04-18T16:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 8",
       "author": {
@@ -18098,7 +18164,9 @@
           "slug": "una-pelicula-de-looney-tunes"
         }
       ],
-      "featured_media": 14424
+      "featured_media": 14424,
+      "strapiDocumentId": "ehv0ejvg27gelkxrkipqauxr",
+      "migratedAt": "2026-12-05T13:35:33.539Z"
     },
     {
       "wp_id": 14414,
@@ -18108,7 +18176,7 @@
       "publishedAt": "2025-03-28T22:00:00.000Z",
       "date_local": "2025-03-28T19:00:00",
       "date_gmt": "2025-03-28T22:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 8",
       "author": {
@@ -18159,7 +18227,9 @@
           "slug": "sing-sing"
         }
       ],
-      "featured_media": 14413
+      "featured_media": 14413,
+      "strapiDocumentId": "k4jzitxn0e7z3uci9b48wdjj",
+      "migratedAt": "2026-12-05T13:35:33.539Z"
     },
     {
       "wp_id": 14406,
@@ -18169,7 +18239,7 @@
       "publishedAt": "2025-03-14T22:00:00.000Z",
       "date_local": "2025-03-14T19:00:00",
       "date_gmt": "2025-03-14T22:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 8",
       "author": {
@@ -18210,7 +18280,9 @@
           "slug": "steven-soderbergh"
         }
       ],
-      "featured_media": 14398
+      "featured_media": 14398,
+      "strapiDocumentId": "up5niisqketc51js0fbrvtmv",
+      "migratedAt": "2026-12-05T13:35:33.539Z"
     },
     {
       "wp_id": 14388,
@@ -18220,7 +18292,7 @@
       "publishedAt": "2025-03-07T22:00:00.000Z",
       "date_local": "2025-03-07T19:00:00",
       "date_gmt": "2025-03-07T22:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 8",
       "author": {
@@ -18276,7 +18348,9 @@
           "slug": "toni-collette"
         }
       ],
-      "featured_media": 14393
+      "featured_media": 14393,
+      "strapiDocumentId": "ol9qgts6fid7qokq4m5ujx44",
+      "migratedAt": "2026-12-05T13:35:33.539Z"
     },
     {
       "wp_id": 14381,
@@ -18286,7 +18360,7 @@
       "publishedAt": "2025-03-03T22:00:00.000Z",
       "date_local": "2025-03-03T19:00:00",
       "date_gmt": "2025-03-03T22:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 8",
       "author": {
@@ -18337,7 +18411,9 @@
           "slug": "the-greatest-showman"
         }
       ],
-      "featured_media": 14359
+      "featured_media": 14359,
+      "strapiDocumentId": "p3e3alzqgnazbx7ibignypcy",
+      "migratedAt": "2026-12-05T13:35:33.539Z"
     },
     {
       "wp_id": 14373,
@@ -18347,7 +18423,7 @@
       "publishedAt": "2025-03-01T22:00:00.000Z",
       "date_local": "2025-03-01T19:00:00",
       "date_gmt": "2025-03-01T22:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 8",
       "author": {
@@ -18443,7 +18519,9 @@
           "slug": "zinedine-soualem"
         }
       ],
-      "featured_media": 14369
+      "featured_media": 14369,
+      "strapiDocumentId": "opaf1yle3m5pctvevowihfrl",
+      "migratedAt": "2026-12-05T13:35:33.539Z"
     },
     {
       "wp_id": 14354,
@@ -18453,7 +18531,7 @@
       "publishedAt": "2025-02-27T22:00:00.000Z",
       "date_local": "2025-02-27T19:00:00",
       "date_gmt": "2025-02-27T22:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 8",
       "author": {
@@ -18489,7 +18567,9 @@
           "slug": "gints-zilbalodis"
         }
       ],
-      "featured_media": 14364
+      "featured_media": 14364,
+      "strapiDocumentId": "t0qe79b6hl4138na6ko27ngo",
+      "migratedAt": "2026-12-05T13:35:33.539Z"
     },
     {
       "wp_id": 14346,
@@ -18499,7 +18579,7 @@
       "publishedAt": "2025-02-13T21:00:00.000Z",
       "date_local": "2025-02-13T18:00:00",
       "date_gmt": "2025-02-13T21:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 9",
       "author": {
@@ -18560,7 +18640,9 @@
           "slug": "tim-blake-nelson"
         }
       ],
-      "featured_media": 14345
+      "featured_media": 14345,
+      "strapiDocumentId": "ucszr8zs6zod7xtg50iozpb9",
+      "migratedAt": "2026-12-05T13:41:58.665Z"
     },
     {
       "wp_id": 14339,
@@ -18570,7 +18652,7 @@
       "publishedAt": "2025-02-03T21:00:00.000Z",
       "date_local": "2025-02-03T18:00:00",
       "date_gmt": "2025-02-03T21:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 9",
       "author": {
@@ -18626,7 +18708,9 @@
           "slug": "un-completo-desconocido"
         }
       ],
-      "featured_media": 14338
+      "featured_media": 14338,
+      "strapiDocumentId": "hd6xgl6n3rxayq6jji9eqzgu",
+      "migratedAt": "2026-12-05T13:41:58.665Z"
     },
     {
       "wp_id": 14331,
@@ -18636,7 +18720,7 @@
       "publishedAt": "2025-02-01T13:00:00.000Z",
       "date_local": "2025-02-01T10:00:00",
       "date_gmt": "2025-02-01T13:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 9",
       "author": {
@@ -18687,7 +18771,9 @@
           "slug": "lucas-ebel"
         }
       ],
-      "featured_media": 14327
+      "featured_media": 14327,
+      "strapiDocumentId": "yj0ykeyhp8f1bjbxrhb3x64s",
+      "migratedAt": "2026-12-05T13:41:58.665Z"
     },
     {
       "wp_id": 14329,
@@ -18697,7 +18783,7 @@
       "publishedAt": "2025-01-31T21:00:00.000Z",
       "date_local": "2025-01-31T18:00:00",
       "date_gmt": "2025-01-31T21:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 9",
       "author": {
@@ -18753,7 +18839,9 @@
           "slug": "stanley-tucci"
         }
       ],
-      "featured_media": 14322
+      "featured_media": 14322,
+      "strapiDocumentId": "vovjsjbfxml735e1zj0s8tnh",
+      "migratedAt": "2026-12-05T13:41:58.665Z"
     },
     {
       "wp_id": 14316,
@@ -18763,7 +18851,7 @@
       "publishedAt": "2025-01-24T17:00:00.000Z",
       "date_local": "2025-01-24T14:00:00",
       "date_gmt": "2025-01-24T17:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 9",
       "author": {
@@ -18799,7 +18887,9 @@
           "slug": "un-dolor-real"
         }
       ],
-      "featured_media": 14304
+      "featured_media": 14304,
+      "strapiDocumentId": "p1j1gds260vuho4zinnh3z3r",
+      "migratedAt": "2026-12-05T13:41:58.665Z"
     },
     {
       "wp_id": 14314,
@@ -18809,7 +18899,7 @@
       "publishedAt": "2025-01-24T16:00:00.000Z",
       "date_local": "2025-01-24T13:00:00",
       "date_gmt": "2025-01-24T16:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 9",
       "author": {
@@ -18855,7 +18945,9 @@
           "slug": "zoe-saldana-2"
         }
       ],
-      "featured_media": 14309
+      "featured_media": 14309,
+      "strapiDocumentId": "etq1vdd9tk6hkbix2p7w5q95",
+      "migratedAt": "2026-12-05T13:41:58.665Z"
     },
     {
       "wp_id": 14289,
@@ -18865,7 +18957,7 @@
       "publishedAt": "2025-01-24T13:00:00.000Z",
       "date_local": "2025-01-24T10:00:00",
       "date_gmt": "2025-01-24T13:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 9",
       "author": {
@@ -18926,7 +19018,9 @@
           "slug": "seven-los-siete-pecados-capitales"
         }
       ],
-      "featured_media": 14297
+      "featured_media": 14297,
+      "strapiDocumentId": "lymbar6x67qoax8w85z00h9m",
+      "migratedAt": "2026-12-05T13:41:58.665Z"
     },
     {
       "wp_id": 14281,
@@ -18936,7 +19030,7 @@
       "publishedAt": "2025-01-17T13:00:00.000Z",
       "date_local": "2025-01-17T10:00:00",
       "date_gmt": "2025-01-17T13:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 9",
       "author": {
@@ -18977,7 +19071,9 @@
           "slug": "oddity"
         }
       ],
-      "featured_media": 14274
+      "featured_media": 14274,
+      "strapiDocumentId": "szizm8o2gnybl46y731xe7qx",
+      "migratedAt": "2026-12-05T13:41:58.665Z"
     },
     {
       "wp_id": 14264,
@@ -18987,7 +19083,7 @@
       "publishedAt": "2025-01-16T16:00:00.000Z",
       "date_local": "2025-01-16T13:00:00",
       "date_gmt": "2025-01-16T16:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 9",
       "author": {
@@ -19028,7 +19124,9 @@
           "slug": "sean-baker"
         }
       ],
-      "featured_media": 14263
+      "featured_media": 14263,
+      "strapiDocumentId": "ea7vrlk18gldz77d6pz1jekr",
+      "migratedAt": "2026-12-05T13:41:58.665Z"
     },
     {
       "wp_id": 14256,
@@ -19038,7 +19136,7 @@
       "publishedAt": "2025-01-11T00:00:00.000Z",
       "date_local": "2025-01-10T21:00:00",
       "date_gmt": "2025-01-11T00:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 9",
       "author": {
@@ -19094,7 +19192,9 @@
           "slug": "stephen-roach"
         }
       ],
-      "featured_media": 14253
+      "featured_media": 14253,
+      "strapiDocumentId": "jvs9a6wejmrdag9v0prnpvcq",
+      "migratedAt": "2026-12-05T13:41:58.665Z"
     },
     {
       "wp_id": 14248,
@@ -19104,7 +19204,7 @@
       "publishedAt": "2025-01-10T00:00:00.000Z",
       "date_local": "2025-01-09T21:00:00",
       "date_gmt": "2025-01-10T00:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 10",
       "author": {
@@ -19150,7 +19250,9 @@
           "slug": "pierre-niney"
         }
       ],
-      "featured_media": 14247
+      "featured_media": 14247,
+      "strapiDocumentId": "fqyzn2nczi2fkbtxn6w8312w",
+      "migratedAt": "2026-12-05T13:37:28.784Z"
     },
     {
       "wp_id": 14209,
@@ -19160,7 +19262,7 @@
       "publishedAt": "2024-12-19T22:00:00.000Z",
       "date_local": "2024-12-19T19:00:00",
       "date_gmt": "2024-12-19T22:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 10",
       "author": {
@@ -19221,7 +19323,9 @@
           "slug": "simba"
         }
       ],
-      "featured_media": 14208
+      "featured_media": 14208,
+      "strapiDocumentId": "d5merh3gtfepz5c2k7rg4fm7",
+      "migratedAt": "2026-12-05T13:37:28.784Z"
     },
     {
       "wp_id": 14193,
@@ -19231,7 +19335,7 @@
       "publishedAt": "2024-11-27T18:39:57.000Z",
       "date_local": "2024-11-27T15:39:57",
       "date_gmt": "2024-11-27T18:39:57",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 10",
       "author": {
@@ -19272,7 +19376,9 @@
           "slug": "moana-2"
         }
       ],
-      "featured_media": 14190
+      "featured_media": 14190,
+      "strapiDocumentId": "kfo5m1cnxqrvglo08zs4xbbh",
+      "migratedAt": "2026-12-05T13:37:28.784Z"
     },
     {
       "wp_id": 14191,
@@ -19282,7 +19388,7 @@
       "publishedAt": "2024-11-27T16:09:36.000Z",
       "date_local": "2024-11-27T13:09:36",
       "date_gmt": "2024-11-27T16:09:36",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 10",
       "author": {
@@ -19333,7 +19439,9 @@
           "slug": "morena-baccarin"
         }
       ],
-      "featured_media": 14185
+      "featured_media": 14185,
+      "strapiDocumentId": "snm60xb02b4ocjgt28utep7y",
+      "migratedAt": "2026-12-05T13:37:28.784Z"
     },
     {
       "wp_id": 14175,
@@ -19343,7 +19451,7 @@
       "publishedAt": "2024-11-22T18:00:00.000Z",
       "date_local": "2024-11-22T15:00:00",
       "date_gmt": "2024-11-22T18:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 10",
       "author": {
@@ -19404,7 +19512,9 @@
           "slug": "wicked"
         }
       ],
-      "featured_media": 14172
+      "featured_media": 14172,
+      "strapiDocumentId": "b86hlu352uiupl09tr1k6u0h",
+      "migratedAt": "2026-12-05T13:37:28.784Z"
     },
     {
       "wp_id": 14155,
@@ -19414,7 +19524,7 @@
       "publishedAt": "2024-11-15T18:00:00.000Z",
       "date_local": "2024-11-15T15:00:00",
       "date_gmt": "2024-11-15T18:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 10",
       "author": {
@@ -19480,7 +19590,9 @@
           "slug": "russell-crowe"
         }
       ],
-      "featured_media": 14154
+      "featured_media": 14154,
+      "strapiDocumentId": "jupkeo55rqo14mt4xo3fezii",
+      "migratedAt": "2026-12-05T13:37:28.784Z"
     },
     {
       "wp_id": 14137,
@@ -19490,7 +19602,7 @@
       "publishedAt": "2024-11-09T13:00:00.000Z",
       "date_local": "2024-11-09T10:00:00",
       "date_gmt": "2024-11-09T13:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 10",
       "author": {
@@ -19536,7 +19648,9 @@
           "slug": "terror"
         }
       ],
-      "featured_media": 14120
+      "featured_media": 14120,
+      "strapiDocumentId": "c1q7gy05ljn7dekg8u499v3u",
+      "migratedAt": "2026-12-05T13:37:28.784Z"
     },
     {
       "wp_id": 14133,
@@ -19546,7 +19660,7 @@
       "publishedAt": "2024-11-08T20:00:00.000Z",
       "date_local": "2024-11-08T17:00:00",
       "date_gmt": "2024-11-08T20:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 10",
       "author": {
@@ -19587,7 +19701,9 @@
           "slug": "john-crowley"
         }
       ],
-      "featured_media": 14132
+      "featured_media": 14132,
+      "strapiDocumentId": "v3jqjw6crsolwnim036osnwq",
+      "migratedAt": "2026-12-05T13:37:28.784Z"
     },
     {
       "wp_id": 14121,
@@ -19597,7 +19713,7 @@
       "publishedAt": "2024-11-07T22:00:00.000Z",
       "date_local": "2024-11-07T19:00:00",
       "date_gmt": "2024-11-07T22:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 10",
       "author": {
@@ -19658,7 +19774,9 @@
           "slug": "lucy-liu"
         }
       ],
-      "featured_media": 14115
+      "featured_media": 14115,
+      "strapiDocumentId": "pbwo0267fy812vud7jvidppv",
+      "migratedAt": "2026-12-05T13:37:28.784Z"
     },
     {
       "wp_id": 14089,
@@ -19668,7 +19786,7 @@
       "publishedAt": "2024-11-01T15:00:00.000Z",
       "date_local": "2024-11-01T12:00:00",
       "date_gmt": "2024-11-01T15:00:00",
-      "migrated": false,
+      "migrated": true,
       "in_latest_10_json": false,
       "batch": "Batch 10",
       "author": {
@@ -19704,7 +19822,9 @@
           "slug": "marcelo-leguiza"
         }
       ],
-      "featured_media": 14052
+      "featured_media": 14052,
+      "strapiDocumentId": "pn1wh4fibeuntgfclw4ms728",
+      "migratedAt": "2026-12-05T13:37:28.784Z"
     },
     {
       "wp_id": 14057,

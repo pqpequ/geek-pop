@@ -1,0 +1,1344 @@
+{
+  "batch": "Batch 8",
+  "batchNumber": 8,
+  "generatedAt": "2026-12-05T13:24:55.861Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-08",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 14462,
+      "title": "El Contador 2: lo primero es la familia",
+      "slug": "el-contador-2-lo-primero-es-la-familia",
+      "originalUrl": "https://elian.neftis.tv/cine/el-contador-2-lo-primero-es-la-familia/",
+      "publishedAt": "2025-04-28T16:00:00.000Z",
+      "createdAt": "2025-04-28T16:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "accion",
+          "slug": "accion"
+        },
+        {
+          "name": "ben affleck",
+          "slug": "ben-affleck"
+        },
+        {
+          "name": "cine de accion",
+          "slug": "cine-de-accion"
+        },
+        {
+          "name": "Cynthia Addai-Robinson",
+          "slug": "cynthia-addai-robinson"
+        },
+        {
+          "name": "El Contador 2",
+          "slug": "el-contador-2"
+        },
+        {
+          "name": "Gavin O´Connor",
+          "slug": "gavin-oconnor"
+        },
+        {
+          "name": "Jon Bernthal",
+          "slug": "jon-bernthal"
+        },
+        {
+          "name": "The accountant",
+          "slug": "the-accountant"
+        },
+        {
+          "name": "The accountant 2",
+          "slug": "the-accountant-2"
+        }
+      ],
+      "description": "Mientras los superhéroes comienzan a perder brillo en un escenario lógico de agotamiento, los otros subgéneros levantan la cabeza para tomar su lugar. El cine de acción retoma una película de 2016 para posicionarla como franquicia. Tiros, personas con capacidades diferentes y mucho corazón en El Contador 2.",
+      "cover": {
+        "filename": "el-contador-2-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-08/el-contador-2-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-contador-2-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-contador-2-thumbnail.jpg",
+        "alt": "",
+        "bytes": 131924
+      },
+      "inlineImages": [
+        {
+          "filename": "el-contador-2-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-contador-2-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-contador-2-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/el-contador-2-01-1024x576.jpg",
+          "bytes": 80650
+        },
+        {
+          "filename": "el-contador-2-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-contador-2-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-contador-2-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/el-contador-2-04-1024x576.jpg",
+          "bytes": 85772
+        },
+        {
+          "filename": "el-contador-2-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-contador-2-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-contador-2-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/el-contador-2-02-1024x576.jpg",
+          "bytes": 89076
+        },
+        {
+          "filename": "el-contador-2-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-contador-2-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-contador-2-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/el-contador-2-03-1024x576.jpg",
+          "bytes": 96651
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El amanecer de una nueva franquicia de acción\n\nMientras los superhéroes comienzan a perder brillo en un escenario lógico de agotamiento, los otros subgéneros levantan la cabeza para tomar su lugar. El cine de acción retoma una película de 2016 para posicionarla como franquicia. Tiros, personas con capacidades diferentes y mucho corazón en ***El Contador 2***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Christian Wolff (Ben Affleck) tiene un don para resolver problemas complejos. Cuando asesinan a un viejo conocidoWolff se siente obligado a resolver el caso y recluta a su hermano, de quien está distanciado, Brax (Jon Bernthal). En colaboración con Marybeth Medina (Cynthia Addai-Robinson), subdirectora del Tesoro de Estados Unidos, descubren una conspiración mortal y se convierten en objetivo de una red de asesinos despiadados que no se detendrán ante nada para mantener sus secretos enterrados."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El director **Gavin O´Connor** no es demasiado prolífico. Siempre atento a la acción y al drama (con otras películas como *The Way Back, Pride and Glory* y la hermosa *Warrior*), también sabe utilizar la familia como aglutinante para cualquier tipo de acción.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-contador-2-01-1024x576.jpg)\n\nCuando apareció *El Contador* en 2016, no fue un éxito. Pero con el tiempo se volvió de culto. **Ben Affleck** estaba en boca de todos por su *Batman-alla-Snyder* y esa espuma había tapado una gema que se dedicaba a mezclar a *John Wick* con problemas de salud mental. Además, se tomaba el tiempo en definir y hacer crecer personajes. Un oasis en tiempos de *fast food* cinematográfico.\n\nPero parece que algo resonó, porque nueve (NUEVE) años después llega una secuela que trae a todo el equipo nuevamente, exceptuando a **Anna Kendrick**. Continúa respetando su genoma original, sumando más humor para atraer a un nuevo público. ¿Será eso problemático?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-contador-2-04-1024x576.jpg)\n\nLa primera secuencia de la película es la que más se asemeja a John Wick, el uso de las cámaras, los *stunts* de acción y sobre todo la fotografía: un juego de colores que no se respetará en el resto del metraje. Una suerte de paraje *blockbuster* para abrir el panorama a quienes no conozcan de que va esta nueva franquicia.\n\nCuando la balacera se detiene, nos despedimos de un personaje de la película original para vengarlo y motorizar lo que viene. El personaje de **Wolff** (**Affleck**) sigue igual, quizás menos logrado que su versión anterior; pero esto sucede por lo que crece y se ramifica **Brax** (**Bernthal**). El hermano menor tuvo menos despegue en la iteración anterior y acá florece con claroscuros muy bien logrados.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-contador-2-02-1024x576.jpg)\n\nLa trama es un poco compleja hasta el tercer acto, donde todo confluye y nos encuentra con un «aaaaaaaah» a flor de boca. Pero si nos enfrentamos a una segunda visualización todo parece más enrevesado y arbitrario de lo que podría haber sido.\n\nEso lleva también a una duración extensa de más de dos horas, cómo su primera parte. Lo bueno es que se usa para darle más carnadura a los hermanos, a la subdirectora del tesoro de EE.UU. y sobre todo a la banda de niños especiales del *Harbor Neuroscience Institute* (donde se desarrolló el protagonista), que ofician como una suerte de *hackers* todo terreno.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-contador-2-03-1024x576.jpg)\n\nLas escenas de acción, aunque algo escasas para lo esperado, son contundentes y precisas. Los golpes se sienten pesados y peligrosos, pero algo alejados de la realidad. ***El Contador 2***, en su búsqueda de convertirse en franquicia, está coqueteando con el *mood* de *Rápidos y Furiosos*.\n\nY en ese intento de seguir lucrando es que el humor aparece como un posible enemigo a futuro. Los chistes y las situaciones «cómicas» funcionan pero al límite. ¿Qué pasará si se agrandan en una siguiente iteración y los personajes terminan siendo queribles *pseudo Guardianes de la Galaxia*? Recemos porque no suceda.\n\nEl Contador 2 es una gran película de acción, con una trama compleja y valores humanos que se enraizan en personajes tridimensionales y queribles. Una entelequia divertida en tiempos de agotamiento del entretenimiento. Cuando termina sólo queremos una continuación. ¿Sucederá?"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El amanecer de una nueva franquicia de acción\n\nMientras los superhéroes comienzan a perder brillo en un escenario lógico de agotamiento, los otros subgéneros levantan la cabeza para tomar su lugar. El cine de acción retoma una película de 2016 para posicionarla como franquicia. Tiros, personas con capacidades diferentes y mucho corazón en ***El Contador 2***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Christian Wolff (Ben Affleck) tiene un don para resolver problemas complejos. Cuando asesinan a un viejo conocidoWolff se siente obligado a resolver el caso y recluta a su hermano, de quien está distanciado, Brax (Jon Bernthal). En colaboración con Marybeth Medina (Cynthia Addai-Robinson), subdirectora del Tesoro de Estados Unidos, descubren una conspiración mortal y se convierten en objetivo de una red de asesinos despiadados que no se detendrán ante nada para mantener sus secretos enterrados."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El director **Gavin O´Connor** no es demasiado prolífico. Siempre atento a la acción y al drama (con otras películas como *The Way Back, Pride and Glory* y la hermosa *Warrior*), también sabe utilizar la familia como aglutinante para cualquier tipo de acción.\n\n![]({{INLINE_IMAGE:el-contador-2-01-1024x576.jpg}})\n\nCuando apareció *El Contador* en 2016, no fue un éxito. Pero con el tiempo se volvió de culto. **Ben Affleck** estaba en boca de todos por su *Batman-alla-Snyder* y esa espuma había tapado una gema que se dedicaba a mezclar a *John Wick* con problemas de salud mental. Además, se tomaba el tiempo en definir y hacer crecer personajes. Un oasis en tiempos de *fast food* cinematográfico.\n\nPero parece que algo resonó, porque nueve (NUEVE) años después llega una secuela que trae a todo el equipo nuevamente, exceptuando a **Anna Kendrick**. Continúa respetando su genoma original, sumando más humor para atraer a un nuevo público. ¿Será eso problemático?\n\n![]({{INLINE_IMAGE:el-contador-2-04-1024x576.jpg}})\n\nLa primera secuencia de la película es la que más se asemeja a John Wick, el uso de las cámaras, los *stunts* de acción y sobre todo la fotografía: un juego de colores que no se respetará en el resto del metraje. Una suerte de paraje *blockbuster* para abrir el panorama a quienes no conozcan de que va esta nueva franquicia.\n\nCuando la balacera se detiene, nos despedimos de un personaje de la película original para vengarlo y motorizar lo que viene. El personaje de **Wolff** (**Affleck**) sigue igual, quizás menos logrado que su versión anterior; pero esto sucede por lo que crece y se ramifica **Brax** (**Bernthal**). El hermano menor tuvo menos despegue en la iteración anterior y acá florece con claroscuros muy bien logrados.\n\n![]({{INLINE_IMAGE:el-contador-2-02-1024x576.jpg}})\n\nLa trama es un poco compleja hasta el tercer acto, donde todo confluye y nos encuentra con un «aaaaaaaah» a flor de boca. Pero si nos enfrentamos a una segunda visualización todo parece más enrevesado y arbitrario de lo que podría haber sido.\n\nEso lleva también a una duración extensa de más de dos horas, cómo su primera parte. Lo bueno es que se usa para darle más carnadura a los hermanos, a la subdirectora del tesoro de EE.UU. y sobre todo a la banda de niños especiales del *Harbor Neuroscience Institute* (donde se desarrolló el protagonista), que ofician como una suerte de *hackers* todo terreno.\n\n![]({{INLINE_IMAGE:el-contador-2-03-1024x576.jpg}})\n\nLas escenas de acción, aunque algo escasas para lo esperado, son contundentes y precisas. Los golpes se sienten pesados y peligrosos, pero algo alejados de la realidad. ***El Contador 2***, en su búsqueda de convertirse en franquicia, está coqueteando con el *mood* de *Rápidos y Furiosos*.\n\nY en ese intento de seguir lucrando es que el humor aparece como un posible enemigo a futuro. Los chistes y las situaciones «cómicas» funcionan pero al límite. ¿Qué pasará si se agrandan en una siguiente iteración y los personajes terminan siendo queribles *pseudo Guardianes de la Galaxia*? Recemos porque no suceda.\n\nEl Contador 2 es una gran película de acción, con una trama compleja y valores humanos que se enraizan en personajes tridimensionales y queribles. Una entelequia divertida en tiempos de agotamiento del entretenimiento. Cuando termina sólo queremos una continuación. ¿Sucederá?"
+        }
+      ]
+    },
+    {
+      "wp_id": 14446,
+      "title": "Until Dawn – Noche de terror: el morbo del espectáculo de la muerte",
+      "slug": "until-dawn-noche-de-terror-el-morbo-muerte",
+      "originalUrl": "https://elian.neftis.tv/cine/until-dawn-noche-de-terror-el-morbo-muerte/",
+      "publishedAt": "2025-04-25T16:00:00.000Z",
+      "createdAt": "2025-04-25T16:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Belmont Cameli",
+          "slug": "belmont-cameli"
+        },
+        {
+          "name": "David F. Sandberg",
+          "slug": "david-f-sandberg"
+        },
+        {
+          "name": "Ella Rubin",
+          "slug": "ella-rubin"
+        },
+        {
+          "name": "Ji-young Yoo",
+          "slug": "ji-young-yoo"
+        },
+        {
+          "name": "Maia Mitchell",
+          "slug": "maia-mitchell"
+        },
+        {
+          "name": "Michael Cimino",
+          "slug": "michael-cimino"
+        },
+        {
+          "name": "Odessa A’zion",
+          "slug": "odessa-azion"
+        },
+        {
+          "name": "Peter Stormare",
+          "slug": "peter-stormare"
+        },
+        {
+          "name": "playstation",
+          "slug": "playstation"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "Until Dawn",
+          "slug": "until-dawn"
+        },
+        {
+          "name": "Until Dawn - Noche de terror",
+          "slug": "until-dawn-noche-de-terror"
+        },
+        {
+          "name": "videojuegos",
+          "slug": "videojuegos"
+        }
+      ],
+      "description": "Se estrena en cines argentinos una nueva adaptación de videojuegos. En este caso, Until Dawn – Noche de terror, bebe de una idea muy cinematográfica en su material original. ¿Pero funciona en pantalla grande?",
+      "cover": {
+        "filename": "until-dawn-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-08/until-dawn-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/until-dawn-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/until-dawn-thumbnail.jpg",
+        "alt": "",
+        "bytes": 110758
+      },
+      "inlineImages": [
+        {
+          "filename": "until-dawn-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/until-dawn-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/until-dawn-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/until-dawn-03-1024x576.jpg",
+          "bytes": 34249
+        },
+        {
+          "filename": "until-dawn-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/until-dawn-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/until-dawn-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/until-dawn-01-1024x576.jpg",
+          "bytes": 93257
+        },
+        {
+          "filename": "until-dawn-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/until-dawn-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/until-dawn-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/until-dawn-04-1024x576.jpg",
+          "bytes": 96466
+        },
+        {
+          "filename": "until-dawn-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/until-dawn-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/until-dawn-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/until-dawn-02-1024x576.jpg",
+          "bytes": 118836
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El día de la marmota sangriento\n\nSe estrena en cines argentinos una nueva adaptación de videojuegos. En este caso, ***Until Dawn – Noche de terror***, bebe de una idea muy cinematográfica en su material original. ¿Pero funciona en pantalla grande?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un año después de que su hermana Melanie desapareciera misteriosamente, Clover y sus amigos se dirigen al remoto valle donde desapareció en busca de respuestas. Explorando un centro de visitantes abandonado, se encuentran acechados por un asesino enmascarado y son asesinados horriblemente uno a uno… sólo para despertar y encontrarse de nuevo al principio de la misma noche. Atrapados en el valle, se ven obligados a revivir esa noche una y otra vez, sólo que cada vez la amenaza asesina es diferente, cada vez más aterradora que la anterior."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "*PlayStation* siempre se encargó de llevar títulos exclusivos que se parezcan a un gran evento cinematográfico, pero lúdico. *The Last of Us*, *Uncharted,* o *God of War* son ejemplos de eso. En 2015 salió ***Until Dawn***, una aventura gráfica donde el usuario debía tomar decisiones y esas ramificaciones modificaban todo en una suerte de efecto mariposa.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/until-dawn-03-1024x576.jpg)\n\nLuego de décadas de sequía, finalmente los videojuegos están logrando adaptaciones exitosas en las grandes pantallas. Con eso en mente, la llegada de Until Dawn parecía una jugada natural. Su estructura narrativa cinematográfica, y los planos salidos de una obra audiovisual lo convertían en un heredero natural luego del *Uncharted* de **Tom Holland**.\n\nLa adaptación se olvida de la obra original (aunque aparecen algunos easter eggs) y reconvierte el concepto en una historia nueva. **Peter Stormare** (que en el juego original aparecía) repite rol, sumando a un elenco de varias caras novedosas entre las que se encuentran **Ella Rubin, Michael Cimino, Odessa A’zion, Ji-young Yoo, Belmont Cameli** y **Maia Mitchell**.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/until-dawn-01-1024x576.jpg)\n\nAhora la cabaña en una montaña helada se convierte en un bosque espeso que protege a un pueblo olvidado por Dios. Figuras como las brujas, los wendigos o asesinos seriales enmascarados vuelven a ser protagonistas como en la obra original.\n\nUntil Dawn – Noche de terror es una experiencia que mezcla cosas de *Groundhog Day, Cabin in the Woods* y *Evil Dead*. Y de todas ellas mantiene algo de vital importancia: es una experiencia divertida. Busca entretener en su veta más autoconsciente y desde allí se permite ser inconsistente y algo arbitraria sin restarle al resultado final.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/until-dawn-04-1024x576.jpg)\n\nAlgunas cosas no se terminan de entender/explicar. La cuestión del verosímil en el mundo gamer, donde los conceptos son mucho más osados y se desarrollan y esclarecen luego de horas y horas de experiencia lúdica, es algo complejo para adaptar. Until Dawn – Noche de terror decide explicitar «no preguntes tanto, acompañame y disfruta conmigo de estos sustos».\n\nAsí, la bruma explicativa (cómo si fuera una prima hermana de *Silent Hill*) rodea casi todo el metraje, dejando muchas mas preguntas que respuestas al finalizar. Pero el recorrido, plagado de homenajes a varios subgéneros de terror, personajes ambiguos que intentan no caer en estereotipos y efectos visuales sangrientos y prácticos, es tan potente que nos desvía de pensar demasiado.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/until-dawn-02-1024x576.jpg)\n\nUntil Dawn – Noche de terror es más una película para amantes del cine terrorífico que para amantes del *gaming*. Quien no haya jugado al material original no va a sentir que está viendo una adaptación sino un evento meta con muertes imaginativas y extrañeza narrativa.\n\nLo mágico es que esta obra (dirigida por **David F. Sandberg** -que hizo *Lights Out* y *Anabelle 2*-), con todas sus deficiencias y arbitrariedades, nos lleva a jugar con lo que ocurre en pantalla y maravillarnos con el gore, los miembros mutilados, los monstruos, los gritos y la lucha por la supervivencia. Cómo una buena película de sábado a la medianoche para disfrutar con amigos sin joystick de por medio, o abrazar a tu pareja mientras comparten el pochoclo."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El día de la marmota sangriento\n\nSe estrena en cines argentinos una nueva adaptación de videojuegos. En este caso, ***Until Dawn – Noche de terror***, bebe de una idea muy cinematográfica en su material original. ¿Pero funciona en pantalla grande?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un año después de que su hermana Melanie desapareciera misteriosamente, Clover y sus amigos se dirigen al remoto valle donde desapareció en busca de respuestas. Explorando un centro de visitantes abandonado, se encuentran acechados por un asesino enmascarado y son asesinados horriblemente uno a uno… sólo para despertar y encontrarse de nuevo al principio de la misma noche. Atrapados en el valle, se ven obligados a revivir esa noche una y otra vez, sólo que cada vez la amenaza asesina es diferente, cada vez más aterradora que la anterior."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "*PlayStation* siempre se encargó de llevar títulos exclusivos que se parezcan a un gran evento cinematográfico, pero lúdico. *The Last of Us*, *Uncharted,* o *God of War* son ejemplos de eso. En 2015 salió ***Until Dawn***, una aventura gráfica donde el usuario debía tomar decisiones y esas ramificaciones modificaban todo en una suerte de efecto mariposa.\n\n![]({{INLINE_IMAGE:until-dawn-03-1024x576.jpg}})\n\nLuego de décadas de sequía, finalmente los videojuegos están logrando adaptaciones exitosas en las grandes pantallas. Con eso en mente, la llegada de Until Dawn parecía una jugada natural. Su estructura narrativa cinematográfica, y los planos salidos de una obra audiovisual lo convertían en un heredero natural luego del *Uncharted* de **Tom Holland**.\n\nLa adaptación se olvida de la obra original (aunque aparecen algunos easter eggs) y reconvierte el concepto en una historia nueva. **Peter Stormare** (que en el juego original aparecía) repite rol, sumando a un elenco de varias caras novedosas entre las que se encuentran **Ella Rubin, Michael Cimino, Odessa A’zion, Ji-young Yoo, Belmont Cameli** y **Maia Mitchell**.\n\n![]({{INLINE_IMAGE:until-dawn-01-1024x576.jpg}})\n\nAhora la cabaña en una montaña helada se convierte en un bosque espeso que protege a un pueblo olvidado por Dios. Figuras como las brujas, los wendigos o asesinos seriales enmascarados vuelven a ser protagonistas como en la obra original.\n\nUntil Dawn – Noche de terror es una experiencia que mezcla cosas de *Groundhog Day, Cabin in the Woods* y *Evil Dead*. Y de todas ellas mantiene algo de vital importancia: es una experiencia divertida. Busca entretener en su veta más autoconsciente y desde allí se permite ser inconsistente y algo arbitraria sin restarle al resultado final.\n\n![]({{INLINE_IMAGE:until-dawn-04-1024x576.jpg}})\n\nAlgunas cosas no se terminan de entender/explicar. La cuestión del verosímil en el mundo gamer, donde los conceptos son mucho más osados y se desarrollan y esclarecen luego de horas y horas de experiencia lúdica, es algo complejo para adaptar. Until Dawn – Noche de terror decide explicitar «no preguntes tanto, acompañame y disfruta conmigo de estos sustos».\n\nAsí, la bruma explicativa (cómo si fuera una prima hermana de *Silent Hill*) rodea casi todo el metraje, dejando muchas mas preguntas que respuestas al finalizar. Pero el recorrido, plagado de homenajes a varios subgéneros de terror, personajes ambiguos que intentan no caer en estereotipos y efectos visuales sangrientos y prácticos, es tan potente que nos desvía de pensar demasiado.\n\n![]({{INLINE_IMAGE:until-dawn-02-1024x576.jpg}})\n\nUntil Dawn – Noche de terror es más una película para amantes del cine terrorífico que para amantes del *gaming*. Quien no haya jugado al material original no va a sentir que está viendo una adaptación sino un evento meta con muertes imaginativas y extrañeza narrativa.\n\nLo mágico es que esta obra (dirigida por **David F. Sandberg** -que hizo *Lights Out* y *Anabelle 2*-), con todas sus deficiencias y arbitrariedades, nos lleva a jugar con lo que ocurre en pantalla y maravillarnos con el gore, los miembros mutilados, los monstruos, los gritos y la lucha por la supervivencia. Cómo una buena película de sábado a la medianoche para disfrutar con amigos sin joystick de por medio, o abrazar a tu pareja mientras comparten el pochoclo."
+        }
+      ]
+    },
+    {
+      "wp_id": 14437,
+      "title": "Pecadores: canción para mi muerte",
+      "slug": "pecadores-cancion-para-mi-muerte",
+      "originalUrl": "https://elian.neftis.tv/cine/pecadores-cancion-para-mi-muerte/",
+      "publishedAt": "2025-04-22T16:00:00.000Z",
+      "createdAt": "2025-04-22T16:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Delroy Lindo",
+          "slug": "delroy-lindo"
+        },
+        {
+          "name": "Hailee Steinfeld",
+          "slug": "hailee-steinfeld"
+        },
+        {
+          "name": "Jack O’Connell",
+          "slug": "jack-oconnell"
+        },
+        {
+          "name": "Jayme Lawson",
+          "slug": "jayme-lawson"
+        },
+        {
+          "name": "Michael B Jordan",
+          "slug": "michael-b-jordan-2"
+        },
+        {
+          "name": "Miles Caton",
+          "slug": "miles-caton"
+        },
+        {
+          "name": "Omar Miller",
+          "slug": "omar-miller"
+        },
+        {
+          "name": "Pecadores",
+          "slug": "pecadores"
+        },
+        {
+          "name": "Ryan Coogler",
+          "slug": "ryan-coogler"
+        },
+        {
+          "name": "Sinners",
+          "slug": "sinners"
+        },
+        {
+          "name": "Wunmi Mosaku",
+          "slug": "wunmi-mosaku"
+        }
+      ],
+      "description": "Mientras la ley seca y el trabajo en las algodoneras por parte de afro-americanos es la tendencia de Estados Unidos, la música es el salvataje para las pasiones y también la invocación para uno de los demonios más antiguos. Dos universos colapsan en Pecadores.",
+      "cover": {
+        "filename": "Pecadores-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-08/Pecadores-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Pecadores-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Pecadores-thumbnail.jpg",
+        "alt": "",
+        "bytes": 149534
+      },
+      "inlineImages": [
+        {
+          "filename": "Pecadores-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Pecadores-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Pecadores-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/Pecadores-01-1024x576.jpg",
+          "bytes": 100969
+        },
+        {
+          "filename": "Pecadores-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Pecadores-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Pecadores-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/Pecadores-03-1024x576.jpg",
+          "bytes": 67436
+        },
+        {
+          "filename": "Pecadores-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Pecadores-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Pecadores-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/Pecadores-04-1024x576.jpg",
+          "bytes": 45546
+        },
+        {
+          "filename": "Pecadores-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Pecadores-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Pecadores-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/Pecadores-02-1024x576.jpg",
+          "bytes": 27120
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Tócala de nuevo, Ryan\n\nMientras la ley seca y el trabajo en las algodoneras por parte de afro-americanos es la tendencia de Estados Unidos, la música es el salvataje para las pasiones y también la invocación para uno de los demonios más antiguos. Dos universos colapsan en ***Pecadores***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Intentando dejar atrás sus vidas problemáticas, los hermanos gemelos (Jordan) regresan a su pueblo natal para empezar de nuevo, solo para descubrir que un mal aún mayor los espera para darles la bienvenida."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Es difícil abordar la nueva película de **Ryan Coogler** (el mismo de *Creed* y *Black Panther*) sin arruinar la experiencia. Saber menos es disfrutar más. Así que es hora de avanzar entre los intricados acordes libres de spoilers.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Pecadores-01-1024x576.jpg)\n\n**Michael B Jordan** interpreta a dos hermanos mellizos que escaparon del yugo de **Capone**, malandras desde su infancia, se hicieron con un cargamento de alcohol (en tiempos de ley seca) y deciden convertirse en dueños de un bar.\n\nPara eso vuelven a su hogar. Una acción que cuesta recuerdos, que abre viejas heridas, que los enfrenta a aquello de lo que huyeron. Pero además del Ku Klux Kan y esas memorias dolorosas, su enemigo también es un demonio ancestral.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Pecadores-03-1024x576.jpg)\n\nPecadores es otro intento de Coogler por ofrecer ALGO MÁS. No se queda en la superficie, en los «planos que cuentan lo que tienen que contar», busca cierta trascendencia en una apuesta que algunas veces no funciona del todo, pero se agradece.\n\nLa principal fortaleza radica en el elenco, al doblete de Jordan se une un variopinto grupo de personas que van desde familiares, viejos amores, amistades eternas y demonios en cuerpos humanos. **Hailee Steinfeld, Miles Caton, Jack O’Connell, Wunmi Mosaku, Jayme Lawson, Omar Miller** y **Delroy Lindo** suman y entronizan la obra.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Pecadores-04-1024x576.jpg)\n\nSu otro factor determinante es la música. Pecadores es ante todas las cosas un musical. Urbano, social, metafórico y rítmico. La música se convierte en el alfa y omega del relato, es lo que propicia el conflicto y en donde se da por terminado (con escenas post-créditos importante luego de los títulos principales). La base de blues, mezclada con lo moderno, forman algo similar al canto de las sirenas.\n\nAdemás, se suma lo realizativo. **Ryan Coogler** sabe filmar, entiende donde tiene que ir la cámara. Además de manejar bien la acción, y apelar a prostéticos para el «gore» (entre grandes comillas), también deja lugar para la sensualidad y el sexo. En tiempos tan pacatos, se agradece un poco de fuego.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Pecadores-02-1024x576.jpg)\n\nTodo esto no significa que sea una película pareja, ***Pecadores*** abre tantos frentes que termina dispersándose. Tanto narrativamente como a nivel duración. Las más de dos horas y cuarto se vuelven tediosas llegando al final, y el pequeño arco del cuarto acto se siente soso y apresurado.\n\nParecería ser una película sobre el perdón, sobre la importancia de encontrarse a uno mismo, sobre la música como conexión espacio/temporal, sobre el descubrimiento del amor, o sobre una horda de asesinos fuera de este mundo. ***Pecadores*** es todo eso, pero entre todo el ruido disonante, alguna melodía se queda rebotando en la memoria."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Tócala de nuevo, Ryan\n\nMientras la ley seca y el trabajo en las algodoneras por parte de afro-americanos es la tendencia de Estados Unidos, la música es el salvataje para las pasiones y también la invocación para uno de los demonios más antiguos. Dos universos colapsan en ***Pecadores***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Intentando dejar atrás sus vidas problemáticas, los hermanos gemelos (Jordan) regresan a su pueblo natal para empezar de nuevo, solo para descubrir que un mal aún mayor los espera para darles la bienvenida."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Es difícil abordar la nueva película de **Ryan Coogler** (el mismo de *Creed* y *Black Panther*) sin arruinar la experiencia. Saber menos es disfrutar más. Así que es hora de avanzar entre los intricados acordes libres de spoilers.\n\n![]({{INLINE_IMAGE:Pecadores-01-1024x576.jpg}})\n\n**Michael B Jordan** interpreta a dos hermanos mellizos que escaparon del yugo de **Capone**, malandras desde su infancia, se hicieron con un cargamento de alcohol (en tiempos de ley seca) y deciden convertirse en dueños de un bar.\n\nPara eso vuelven a su hogar. Una acción que cuesta recuerdos, que abre viejas heridas, que los enfrenta a aquello de lo que huyeron. Pero además del Ku Klux Kan y esas memorias dolorosas, su enemigo también es un demonio ancestral.\n\n![]({{INLINE_IMAGE:Pecadores-03-1024x576.jpg}})\n\nPecadores es otro intento de Coogler por ofrecer ALGO MÁS. No se queda en la superficie, en los «planos que cuentan lo que tienen que contar», busca cierta trascendencia en una apuesta que algunas veces no funciona del todo, pero se agradece.\n\nLa principal fortaleza radica en el elenco, al doblete de Jordan se une un variopinto grupo de personas que van desde familiares, viejos amores, amistades eternas y demonios en cuerpos humanos. **Hailee Steinfeld, Miles Caton, Jack O’Connell, Wunmi Mosaku, Jayme Lawson, Omar Miller** y **Delroy Lindo** suman y entronizan la obra.\n\n![]({{INLINE_IMAGE:Pecadores-04-1024x576.jpg}})\n\nSu otro factor determinante es la música. Pecadores es ante todas las cosas un musical. Urbano, social, metafórico y rítmico. La música se convierte en el alfa y omega del relato, es lo que propicia el conflicto y en donde se da por terminado (con escenas post-créditos importante luego de los títulos principales). La base de blues, mezclada con lo moderno, forman algo similar al canto de las sirenas.\n\nAdemás, se suma lo realizativo. **Ryan Coogler** sabe filmar, entiende donde tiene que ir la cámara. Además de manejar bien la acción, y apelar a prostéticos para el «gore» (entre grandes comillas), también deja lugar para la sensualidad y el sexo. En tiempos tan pacatos, se agradece un poco de fuego.\n\n![]({{INLINE_IMAGE:Pecadores-02-1024x576.jpg}})\n\nTodo esto no significa que sea una película pareja, ***Pecadores*** abre tantos frentes que termina dispersándose. Tanto narrativamente como a nivel duración. Las más de dos horas y cuarto se vuelven tediosas llegando al final, y el pequeño arco del cuarto acto se siente soso y apresurado.\n\nParecería ser una película sobre el perdón, sobre la importancia de encontrarse a uno mismo, sobre la música como conexión espacio/temporal, sobre el descubrimiento del amor, o sobre una horda de asesinos fuera de este mundo. ***Pecadores*** es todo eso, pero entre todo el ruido disonante, alguna melodía se queda rebotando en la memoria."
+        }
+      ]
+    },
+    {
+      "wp_id": 14430,
+      "title": "El día que la tierra explotó. Una película de Looney Tunes: Neo-clásicos",
+      "slug": "el-dia-que-la-tierra-exploto-una-pelicula",
+      "originalUrl": "https://elian.neftis.tv/cine/el-dia-que-la-tierra-exploto-una-pelicula/",
+      "publishedAt": "2025-04-18T16:00:00.000Z",
+      "createdAt": "2025-04-18T16:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "animacion",
+          "slug": "animacion"
+        },
+        {
+          "name": "ciencia ficción",
+          "slug": "ciencia-ficcion-2"
+        },
+        {
+          "name": "El día que la tierra explotó",
+          "slug": "el-dia-que-la-tierra-exploto"
+        },
+        {
+          "name": "looney tunes",
+          "slug": "looney-tunes"
+        },
+        {
+          "name": "Lucas",
+          "slug": "lucas"
+        },
+        {
+          "name": "Porky",
+          "slug": "porky"
+        },
+        {
+          "name": "Una película de Looney Tunes",
+          "slug": "una-pelicula-de-looney-tunes"
+        }
+      ],
+      "description": "En tiempos de algoritmos, aparece una obra audiovisual que nadie pidió. Pero necesitábamos. Una película animada con slaptick para niños, pero chistes con doble sentido para adultos. Protagonizada por personajes clásicos, pero reverdecidos. El día que la tierra explotó. Una película de Looney Tunes.",
+      "cover": {
+        "filename": "El-dia-que-la-Tierra-exploto-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-08/El-dia-que-la-Tierra-exploto-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El-dia-que-la-Tierra-exploto-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El-dia-que-la-Tierra-exploto-thumbnail.jpg",
+        "alt": "",
+        "bytes": 112607
+      },
+      "inlineImages": [
+        {
+          "filename": "El-dia-que-la-Tierra-exploto-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El-dia-que-la-Tierra-exploto-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El-dia-que-la-Tierra-exploto-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/El-dia-que-la-Tierra-exploto-01-1024x576.jpg",
+          "bytes": 52627
+        },
+        {
+          "filename": "El-dia-que-la-Tierra-exploto-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El-dia-que-la-Tierra-exploto-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El-dia-que-la-Tierra-exploto-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/El-dia-que-la-Tierra-exploto-02-1024x576.jpg",
+          "bytes": 57814
+        },
+        {
+          "filename": "El-dia-que-la-Tierra-exploto-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El-dia-que-la-Tierra-exploto-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El-dia-que-la-Tierra-exploto-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/El-dia-que-la-Tierra-exploto-03-1024x576.jpg",
+          "bytes": 59695
+        },
+        {
+          "filename": "El-dia-que-la-Tierra-exploto-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El-dia-que-la-Tierra-exploto-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El-dia-que-la-Tierra-exploto-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/El-dia-que-la-Tierra-exploto-04-1024x576.jpg",
+          "bytes": 61572
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Eso no es todo, amigos\n\nEn tiempos de algoritmos, aparece una obra audiovisual que nadie pidió. Pero necesitábamos. Una película animada con slaptick para niños, pero chistes con doble sentido para adultos. Protagonizada por personajes clásicos, pero reverdecidos. ***El día que la tierra explotó. Una película de Looney Tunes***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cuando un error en la fábrica local de chicles los pone en el centro de un siniestro complot alienígena de control mental, Porky y Lucas se convierten, sin quererlo, en los únicos héroes capaces de salvar la Tierra… o al menos intentarlo sin volverse locos entre ellos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "A veces aparecen milagros. Películas que no buscan seguir la tendencia del momento (tendencia que al ser el cine costoso y trabajoso, siempre llega tarde) y que sólo desean contar una historia, divertir o emocionar. ***El día que la tierra explotó. Una película de Looney Tunes***, con sus luces y sombras, es un ejemplo de eso.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/El-dia-que-la-Tierra-exploto-01-1024x576.jpg)\n\nApalancada desde el cine de ciencia ficción de los sesenta (su título hace referencia al clásico *El día que la Tierra se paralizó*, que fue remake con **Keanu Reeves** también), y completamente auto-consciente de su historia animada con los *Looney Tunes*, esta *rara avis* de 90 minutos intenta unir a abuelos, padres e hijos bajo el mismo paraguas.\n\nSeguramente fracase en taquilla. No busca vender. Es un ejercicio de nostalgia y chistes que van desde lo maravilloso a lo más estúpido. Es la ruleta del *slapstick* (subgénero dónde se hace hinchapié en lo físico, con referentes en **Buster Keaton** o **Chaplin**), dónde una humorada puede parecer una gema o una risotada que tiene como público objetivo a un nene de 4 años.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/El-dia-que-la-Tierra-exploto-02-1024x576.jpg)\n\nLa animación, más arraigada a la estética original realizada a mano (que recuerda mucho a *Who framed Roger Rabbit?*) se convierte en un deleite nostálgico en tiempos de CGI. Si a eso se le suma un efecto gráfico similar a *Ren & Stimpy* en los primeros planos, tenemos una gran experiencia para los mayores de 30 años.\n\nLa historia, una suerte de invasión alienígena *old school* con una clara bajada de línea contra el consumismo y las teorías conspirativas, se despega de lo actual mostrando un mundo menos amarrado a la digitalidad y más conectado con el *milkshake* y los valores tradicionales estadounidenses de hace varias décadas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/El-dia-que-la-Tierra-exploto-03-1024x576.jpg)\n\nEsto le da algo de universalidad al relato, como una suerte de línea dibujada en la arena del consumo, dónde la película se despega de lo efímero e intenta gritar «esto no es Tik Tok, esto va a durar un poco más». Lo dicho anteriormente: El día que la Tierra explotó va a fracasar en taquilla, pero va a convertirse en un clásico.\n\nLa dupla de **Porky** y **Lucas** se siente natural y eterna. Cómo una suerte de *Tonto y Retonto* universal: aunque hacía mucho no los veíamos, siempre estuvieron con nosotros. Pero a la vez se acomoda a estos tiempos, exagerando rasgos y reconvirtiendo otros para darle más carnadura a lo que se cuenta. La adición del personaje de Petunia suma mucho.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/El-dia-que-la-Tierra-exploto-04-1024x576.jpg)\n\nEl día que la tierra explotó. Una película de Looney Tunes es un milagro. Un oasis inexplicable. Una historia que nadie pidió, con una estética que casi todo el mundo olvidó y con personajes que se habían dejado en el fondo de un armario. Pero sin olor a naftalina.\n\nY funciona. A pesar de apuntar a varios nichos al mismo tiempo, funciona. Si pueden, disfrutenla en pantalla grande, no sabemos cuando volveremos a tener una oportunidad así."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Eso no es todo, amigos\n\nEn tiempos de algoritmos, aparece una obra audiovisual que nadie pidió. Pero necesitábamos. Una película animada con slaptick para niños, pero chistes con doble sentido para adultos. Protagonizada por personajes clásicos, pero reverdecidos. ***El día que la tierra explotó. Una película de Looney Tunes***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cuando un error en la fábrica local de chicles los pone en el centro de un siniestro complot alienígena de control mental, Porky y Lucas se convierten, sin quererlo, en los únicos héroes capaces de salvar la Tierra… o al menos intentarlo sin volverse locos entre ellos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "A veces aparecen milagros. Películas que no buscan seguir la tendencia del momento (tendencia que al ser el cine costoso y trabajoso, siempre llega tarde) y que sólo desean contar una historia, divertir o emocionar. ***El día que la tierra explotó. Una película de Looney Tunes***, con sus luces y sombras, es un ejemplo de eso.\n\n![]({{INLINE_IMAGE:El-dia-que-la-Tierra-exploto-01-1024x576.jpg}})\n\nApalancada desde el cine de ciencia ficción de los sesenta (su título hace referencia al clásico *El día que la Tierra se paralizó*, que fue remake con **Keanu Reeves** también), y completamente auto-consciente de su historia animada con los *Looney Tunes*, esta *rara avis* de 90 minutos intenta unir a abuelos, padres e hijos bajo el mismo paraguas.\n\nSeguramente fracase en taquilla. No busca vender. Es un ejercicio de nostalgia y chistes que van desde lo maravilloso a lo más estúpido. Es la ruleta del *slapstick* (subgénero dónde se hace hinchapié en lo físico, con referentes en **Buster Keaton** o **Chaplin**), dónde una humorada puede parecer una gema o una risotada que tiene como público objetivo a un nene de 4 años.\n\n![]({{INLINE_IMAGE:El-dia-que-la-Tierra-exploto-02-1024x576.jpg}})\n\nLa animación, más arraigada a la estética original realizada a mano (que recuerda mucho a *Who framed Roger Rabbit?*) se convierte en un deleite nostálgico en tiempos de CGI. Si a eso se le suma un efecto gráfico similar a *Ren & Stimpy* en los primeros planos, tenemos una gran experiencia para los mayores de 30 años.\n\nLa historia, una suerte de invasión alienígena *old school* con una clara bajada de línea contra el consumismo y las teorías conspirativas, se despega de lo actual mostrando un mundo menos amarrado a la digitalidad y más conectado con el *milkshake* y los valores tradicionales estadounidenses de hace varias décadas.\n\n![]({{INLINE_IMAGE:El-dia-que-la-Tierra-exploto-03-1024x576.jpg}})\n\nEsto le da algo de universalidad al relato, como una suerte de línea dibujada en la arena del consumo, dónde la película se despega de lo efímero e intenta gritar «esto no es Tik Tok, esto va a durar un poco más». Lo dicho anteriormente: El día que la Tierra explotó va a fracasar en taquilla, pero va a convertirse en un clásico.\n\nLa dupla de **Porky** y **Lucas** se siente natural y eterna. Cómo una suerte de *Tonto y Retonto* universal: aunque hacía mucho no los veíamos, siempre estuvieron con nosotros. Pero a la vez se acomoda a estos tiempos, exagerando rasgos y reconvirtiendo otros para darle más carnadura a lo que se cuenta. La adición del personaje de Petunia suma mucho.\n\n![]({{INLINE_IMAGE:El-dia-que-la-Tierra-exploto-04-1024x576.jpg}})\n\nEl día que la tierra explotó. Una película de Looney Tunes es un milagro. Un oasis inexplicable. Una historia que nadie pidió, con una estética que casi todo el mundo olvidó y con personajes que se habían dejado en el fondo de un armario. Pero sin olor a naftalina.\n\nY funciona. A pesar de apuntar a varios nichos al mismo tiempo, funciona. Si pueden, disfrutenla en pantalla grande, no sabemos cuando volveremos a tener una oportunidad así."
+        }
+      ]
+    },
+    {
+      "wp_id": 14414,
+      "title": "Las vidas de Sing Sing: segundo aire",
+      "slug": "las-vidas-de-sing-sing-segundo-aire",
+      "originalUrl": "https://elian.neftis.tv/cine/las-vidas-de-sing-sing-segundo-aire/",
+      "publishedAt": "2025-03-28T22:00:00.000Z",
+      "createdAt": "2025-03-28T22:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Colman Domingo",
+          "slug": "colman-domingo"
+        },
+        {
+          "name": "Divine G",
+          "slug": "divine-g"
+        },
+        {
+          "name": "Greg Kwedar",
+          "slug": "greg-kwedar"
+        },
+        {
+          "name": "John Divine G Whitfield",
+          "slug": "john-divine-g-whitfield"
+        },
+        {
+          "name": "Las vidas de Sing Sing",
+          "slug": "las-vidas-de-sing-sing"
+        },
+        {
+          "name": "Sing Sing",
+          "slug": "sing-sing"
+        }
+      ],
+      "description": "Se estrena en cines una de las menos comentadas de las películas participantes en los Oscar de este año. Una muestra de cómo el arte se convierte en un instrumento de transformación y salvación. Una fotografía donde los buenos no son tan buenos, ni los malos tan malos. Las vidas de Sing Sing.",
+      "cover": {
+        "filename": "las-vidas-de-sing-sing-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-08/las-vidas-de-sing-sing-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/las-vidas-de-sing-sing-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/las-vidas-de-sing-sing-thumbnail.jpg",
+        "alt": "",
+        "bytes": 107000
+      },
+      "inlineImages": [
+        {
+          "filename": "las-vidas-de-sing-sing-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/las-vidas-de-sing-sing-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/las-vidas-de-sing-sing-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/las-vidas-de-sing-sing-02-1024x576.jpg",
+          "bytes": 68113
+        },
+        {
+          "filename": "las-vidas-de-sing-sing-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/las-vidas-de-sing-sing-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/las-vidas-de-sing-sing-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/las-vidas-de-sing-sing-01-1024x576.jpg",
+          "bytes": 60461
+        },
+        {
+          "filename": "las-vidas-de-sing-sing-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/las-vidas-de-sing-sing-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/las-vidas-de-sing-sing-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/las-vidas-de-sing-sing-03-1024x576.jpg",
+          "bytes": 65441
+        },
+        {
+          "filename": "las-vidas-de-sing-sing-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/las-vidas-de-sing-sing-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/las-vidas-de-sing-sing-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/las-vidas-de-sing-sing-04-1024x576.jpg",
+          "bytes": 74800
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El arte como salvamento\n\nSe estrena en cines una de las menos comentadas de las películas participantes en los Oscar de este año. Una muestra de cómo el arte se convierte en un instrumento de transformación y salvación. Una fotografía donde los buenos no son tan buenos, ni los malos tan malos. ***Las vidas de Sing Sing***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Tras ser encarcelado en Sing Sing por un delito que no cometió, Divine G (Colman Domingo) encuentra su propósito actuando en un grupo de teatro junto a otros hombres encarcelados en esta historia de resiliencia, humanidad y el poder transformador del arte."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Las historias basadas en hechos reales son la comidilla ideal para la temporada de premios. Si a eso le sumamos el factor racial, las chances de ser elegidas aumentan. ¿Es entonces el segundo largometraje de **Greg Kwedar** como director otra decisión del ala *woke* del jurado?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/las-vidas-de-sing-sing-02-1024x576.jpg)\n\n***Las vidas de Sing Sing*** es un juego de cajas chinas por descubrir. Se basa en un hecho de la vida real, donde reclusos deciden estudiar y llevar a cabo obras de teatro como parte de su tratamiento dentro de las prisiones. Pero a la vez, reinterpreta las obras que crearon, y que los convirtieron en noticia.\n\nIncluso, la mayoría de quienes actúan se interpretan a sí mismos. Varios aún pasando su condena tras las rejas. **Colman Domingo** -que interpreta a **John Divine G Whitfield** con una asertividad y empatía despampanante- tiene incluso su momento con su contraparte real, que realiza un cameo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/las-vidas-de-sing-sing-01-1024x576.jpg)\n\nLa película se basa en las actuaciones y el guión, permitiendo a la cámara manejarse con soltura y naturalidad. Con un registro rozando lo documental, más mundano y urbano. La diferencia aparece a la hora de la puesta teatral, ya que el espacio confinado se convierte en lúdico y rompe ciertas barreras en las texturas y colores.\n\nCada uno de los personajes tiene su momento de brillar, apalancado en una construcción sólida y coherente, pero por sobre todas las cosas tridimensional. Las vidas de Sing Sing no busca marcar quien es bueno o malo, quien hizo tal o cuál cosa, son artistas intentando llevar adelante una obra con su corporalidad e historia personal.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/las-vidas-de-sing-sing-03-1024x576.jpg)\n\nPara quienes buscan un drama, todos los condimentos están a la orden del día. Pero la película funciona aún mejor para aquellos que amen cualquier tipo de representación artística. Las frases, las frustraciones, las esperanzas, las vergüenzas, los egos, las alegrías, los clásicos… todo sobrevuela y se entrelaza, haciéndonos redescubrir lo necesario y atávico del arte.\n\n¿Qué hace tan único a la actuación, al teatro, a una historia? Esa es una de las preguntas que se potencia con la condición de estos presidiarios. ¿Hay salvación a través del arte? ¿Esto compensa lo que hayan hecho? ¿Es tan sencillo volverse permeable en una situación así? ¿Es todo esto una gran farsa para tener tiempo libre?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/las-vidas-de-sing-sing-04-1024x576.jpg)\n\nTodo lleva a la obra de fin de año, una obra que se construye a partir de retazos. No es una comedia, no es un drama, no es una fantasía épica, no es ciencia ficción, es todo eso junto. Viajes en el tiempo, Hamlet y dinosaurios se convierten en un cocoliche lúdico y desprejuiciado, propio de quienes hacen arte sin la academia detrás. Renovación, punk, desparpajo, alegría, un segundo aire.\n\nLas vidas de Sing Sing es una manera de repensar este momento de binarismo, de buenos y malos, de blancos y negros. El arte como instrumento transformador y vehículo movilizante. La cultura como espacio de salvación y desahogo. La vida con más color."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El arte como salvamento\n\nSe estrena en cines una de las menos comentadas de las películas participantes en los Oscar de este año. Una muestra de cómo el arte se convierte en un instrumento de transformación y salvación. Una fotografía donde los buenos no son tan buenos, ni los malos tan malos. ***Las vidas de Sing Sing***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Tras ser encarcelado en Sing Sing por un delito que no cometió, Divine G (Colman Domingo) encuentra su propósito actuando en un grupo de teatro junto a otros hombres encarcelados en esta historia de resiliencia, humanidad y el poder transformador del arte."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Las historias basadas en hechos reales son la comidilla ideal para la temporada de premios. Si a eso le sumamos el factor racial, las chances de ser elegidas aumentan. ¿Es entonces el segundo largometraje de **Greg Kwedar** como director otra decisión del ala *woke* del jurado?\n\n![]({{INLINE_IMAGE:las-vidas-de-sing-sing-02-1024x576.jpg}})\n\n***Las vidas de Sing Sing*** es un juego de cajas chinas por descubrir. Se basa en un hecho de la vida real, donde reclusos deciden estudiar y llevar a cabo obras de teatro como parte de su tratamiento dentro de las prisiones. Pero a la vez, reinterpreta las obras que crearon, y que los convirtieron en noticia.\n\nIncluso, la mayoría de quienes actúan se interpretan a sí mismos. Varios aún pasando su condena tras las rejas. **Colman Domingo** -que interpreta a **John Divine G Whitfield** con una asertividad y empatía despampanante- tiene incluso su momento con su contraparte real, que realiza un cameo.\n\n![]({{INLINE_IMAGE:las-vidas-de-sing-sing-01-1024x576.jpg}})\n\nLa película se basa en las actuaciones y el guión, permitiendo a la cámara manejarse con soltura y naturalidad. Con un registro rozando lo documental, más mundano y urbano. La diferencia aparece a la hora de la puesta teatral, ya que el espacio confinado se convierte en lúdico y rompe ciertas barreras en las texturas y colores.\n\nCada uno de los personajes tiene su momento de brillar, apalancado en una construcción sólida y coherente, pero por sobre todas las cosas tridimensional. Las vidas de Sing Sing no busca marcar quien es bueno o malo, quien hizo tal o cuál cosa, son artistas intentando llevar adelante una obra con su corporalidad e historia personal.\n\n![]({{INLINE_IMAGE:las-vidas-de-sing-sing-03-1024x576.jpg}})\n\nPara quienes buscan un drama, todos los condimentos están a la orden del día. Pero la película funciona aún mejor para aquellos que amen cualquier tipo de representación artística. Las frases, las frustraciones, las esperanzas, las vergüenzas, los egos, las alegrías, los clásicos… todo sobrevuela y se entrelaza, haciéndonos redescubrir lo necesario y atávico del arte.\n\n¿Qué hace tan único a la actuación, al teatro, a una historia? Esa es una de las preguntas que se potencia con la condición de estos presidiarios. ¿Hay salvación a través del arte? ¿Esto compensa lo que hayan hecho? ¿Es tan sencillo volverse permeable en una situación así? ¿Es todo esto una gran farsa para tener tiempo libre?\n\n![]({{INLINE_IMAGE:las-vidas-de-sing-sing-04-1024x576.jpg}})\n\nTodo lleva a la obra de fin de año, una obra que se construye a partir de retazos. No es una comedia, no es un drama, no es una fantasía épica, no es ciencia ficción, es todo eso junto. Viajes en el tiempo, Hamlet y dinosaurios se convierten en un cocoliche lúdico y desprejuiciado, propio de quienes hacen arte sin la academia detrás. Renovación, punk, desparpajo, alegría, un segundo aire.\n\nLas vidas de Sing Sing es una manera de repensar este momento de binarismo, de buenos y malos, de blancos y negros. El arte como instrumento transformador y vehículo movilizante. La cultura como espacio de salvación y desahogo. La vida con más color."
+        }
+      ]
+    },
+    {
+      "wp_id": 14406,
+      "title": "Presencia: todas las hojas son del viento",
+      "slug": "presencia-todas-las-hojas-son-del-viento",
+      "originalUrl": "https://elian.neftis.tv/cine/presencia-todas-las-hojas-son-del-viento/",
+      "publishedAt": "2025-03-14T22:00:00.000Z",
+      "createdAt": "2025-03-14T22:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "David Koepp",
+          "slug": "david-koepp"
+        },
+        {
+          "name": "Lucy Liu",
+          "slug": "lucy-liu"
+        },
+        {
+          "name": "Presencia",
+          "slug": "presencia"
+        },
+        {
+          "name": "Steven Soderbergh",
+          "slug": "steven-soderbergh"
+        }
+      ],
+      "description": "Una familia que llega a una casa con una entidad fantasmagórica. Pero no es la típica película de terror. Steven Soderbergh dirige un drama con tintes fantásticos que encaran ciertos temas molestos del hoy. Presencia es el dolor y el encuentro de una familia hecha pedazos.",
+      "cover": {
+        "filename": "presencia-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-08/presencia-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/presencia-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/presencia-thumbnail.jpg",
+        "alt": "",
+        "bytes": 145261
+      },
+      "inlineImages": [
+        {
+          "filename": "presencia-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/presencia-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/presencia-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/presencia-01-1024x576.jpg",
+          "bytes": 29007
+        },
+        {
+          "filename": "presencia-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/presencia-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/presencia-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/presencia-02-1024x576.jpg",
+          "bytes": 73849
+        },
+        {
+          "filename": "presencia-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/presencia-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/presencia-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/presencia-04-1024x576.jpg",
+          "bytes": 57433
+        },
+        {
+          "filename": "presencia-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/presencia-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/presencia-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/presencia-03-1024x576.jpg",
+          "bytes": 74306
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un fantasma atrapado\n\nUna familia que llega a una casa con una entidad fantasmagórica. Pero no es la típica película de terror. **Steven Soderbergh** dirige un drama con tintes fantásticos que encaran ciertos temas molestos del hoy. ***Presencia*** es el dolor y el encuentro de una familia hecha pedazos.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Rebekah (Lucy Liu), su marido (Chris Sullivan) y sus dos hijos, Chloe y Tyler, comienzan a sentir una extraña presencia tras mudarse a una nueva casa. Estos sucesos los llevarán a cuestionarse la naturaleza de la misteriosa entidad. Desde la perspectiva del espectro observamos cómo la dinámica familiar se ve perturbada por un pasado que los acecha."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El factor sorpresa hoy es un bien escaso. Así que el regreso de un director prolífico como **Steven Soderbergh** para traernos algo diferente y que funciona, se recibe con fanfarrias y emoción.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/presencia-01-1024x576.jpg)\n\n***Presencia*** se basa en una propuesta estética: todo el punto de vista de la película y su focalización se basa en un fantasma que habita un hogar al que se muda una familia. Realizativamente la cámara representa ese punto y lo lleva a cabo con total concentración, nunca pervirtiendo la búsqueda.\n\nPero eso no va en detrimento de la historia. Con *Nickel Boys* (que estuvo nominada como mejor película en los Oscar) la «idea disruptiva» de grabar todo desde el punto de vista de su protagonista terminaba siendo un yunque, sintiéndose estirada y arbitraria. Acá no ocurre eso.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/presencia-02-1024x576.jpg)\n\n¿Pero por qué funciona? Uno de los pilares es la inteligencia del guión, escrito por **David Koepp**. Con clásicos absolutos y fracasos estrepitosos, el guionista logra un buen equilibrio en la historia y los diálogos, acercando a Presencia a otro de sus clásicos de culto *Stir of Echoes*.\n\nEl manejo de la información y el armado del rompecabezas desde un sólo punto de vista (alejándonos del narrador omnisciente y omnipresente) es lo que nos mantiene atentos y conectados. Que cada cosa esté fragmentada, y nosotros tengamos que completar lo sabido, es lo que nos vuelve cómplices y leales.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/presencia-04-1024x576.jpg)\n\nPresencia vuelca todos los lugares comunes de la dinámica familiar, pero con un buen balance entre las responsabilidades y los cariños. Ambos padres no son buenos o malos, hacen lo que pueden con lo que tienen, y la falta de herramientas los coloca en situaciones de extremo stress.\n\nNo se sienten orgullosos de sus propias crapulencias, navegan en el medio de una tormenta dónde el horizonte está difuso. Lo mismo ocurre con los hijos, pero justificado por la soberbia de la juventud y la falta de herramientas emocionales.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/presencia-03-1024x576.jpg)\n\nLlegando al tercer acto algunas cosas se exageran (sobre todo el accionar del fantasma), cayendo en algunos lugares comunes. ¿Pero cómo accionas sin un protagonista que pueda alterar la situación?. La discusión sobre los abusos y los abusadores del final es ideal para discutir con hijos adolescentes.\n\nHacia el final el camino se siente algo arbitrario. La cuestión cuántica se hace antojadiza y algo perezosa. Pero llegando al último plano todo se acomoda, con una Lucy Liu que te hace poner los pelos de punta y un silencio atronador mientras corren los créditos.\n\nEn ***Presencia*** no existe el pasado, presente o futuro. Todos somos parte del universo, todas las hojas son del viento."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un fantasma atrapado\n\nUna familia que llega a una casa con una entidad fantasmagórica. Pero no es la típica película de terror. **Steven Soderbergh** dirige un drama con tintes fantásticos que encaran ciertos temas molestos del hoy. ***Presencia*** es el dolor y el encuentro de una familia hecha pedazos.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Rebekah (Lucy Liu), su marido (Chris Sullivan) y sus dos hijos, Chloe y Tyler, comienzan a sentir una extraña presencia tras mudarse a una nueva casa. Estos sucesos los llevarán a cuestionarse la naturaleza de la misteriosa entidad. Desde la perspectiva del espectro observamos cómo la dinámica familiar se ve perturbada por un pasado que los acecha."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El factor sorpresa hoy es un bien escaso. Así que el regreso de un director prolífico como **Steven Soderbergh** para traernos algo diferente y que funciona, se recibe con fanfarrias y emoción.\n\n![]({{INLINE_IMAGE:presencia-01-1024x576.jpg}})\n\n***Presencia*** se basa en una propuesta estética: todo el punto de vista de la película y su focalización se basa en un fantasma que habita un hogar al que se muda una familia. Realizativamente la cámara representa ese punto y lo lleva a cabo con total concentración, nunca pervirtiendo la búsqueda.\n\nPero eso no va en detrimento de la historia. Con *Nickel Boys* (que estuvo nominada como mejor película en los Oscar) la «idea disruptiva» de grabar todo desde el punto de vista de su protagonista terminaba siendo un yunque, sintiéndose estirada y arbitraria. Acá no ocurre eso.\n\n![]({{INLINE_IMAGE:presencia-02-1024x576.jpg}})\n\n¿Pero por qué funciona? Uno de los pilares es la inteligencia del guión, escrito por **David Koepp**. Con clásicos absolutos y fracasos estrepitosos, el guionista logra un buen equilibrio en la historia y los diálogos, acercando a Presencia a otro de sus clásicos de culto *Stir of Echoes*.\n\nEl manejo de la información y el armado del rompecabezas desde un sólo punto de vista (alejándonos del narrador omnisciente y omnipresente) es lo que nos mantiene atentos y conectados. Que cada cosa esté fragmentada, y nosotros tengamos que completar lo sabido, es lo que nos vuelve cómplices y leales.\n\n![]({{INLINE_IMAGE:presencia-04-1024x576.jpg}})\n\nPresencia vuelca todos los lugares comunes de la dinámica familiar, pero con un buen balance entre las responsabilidades y los cariños. Ambos padres no son buenos o malos, hacen lo que pueden con lo que tienen, y la falta de herramientas los coloca en situaciones de extremo stress.\n\nNo se sienten orgullosos de sus propias crapulencias, navegan en el medio de una tormenta dónde el horizonte está difuso. Lo mismo ocurre con los hijos, pero justificado por la soberbia de la juventud y la falta de herramientas emocionales.\n\n![]({{INLINE_IMAGE:presencia-03-1024x576.jpg}})\n\nLlegando al tercer acto algunas cosas se exageran (sobre todo el accionar del fantasma), cayendo en algunos lugares comunes. ¿Pero cómo accionas sin un protagonista que pueda alterar la situación?. La discusión sobre los abusos y los abusadores del final es ideal para discutir con hijos adolescentes.\n\nHacia el final el camino se siente algo arbitrario. La cuestión cuántica se hace antojadiza y algo perezosa. Pero llegando al último plano todo se acomoda, con una Lucy Liu que te hace poner los pelos de punta y un silencio atronador mientras corren los créditos.\n\nEn ***Presencia*** no existe el pasado, presente o futuro. Todos somos parte del universo, todas las hojas son del viento."
+        }
+      ]
+    },
+    {
+      "wp_id": 14388,
+      "title": "Mickey 17: el futuro es el otro",
+      "slug": "mickey-17-el-futuro-es-el-otro",
+      "originalUrl": "https://elian.neftis.tv/cine/mickey-17-el-futuro-es-el-otro/",
+      "publishedAt": "2025-03-07T22:00:00.000Z",
+      "createdAt": "2025-03-07T22:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "bong joon ho",
+          "slug": "bong-joon-ho"
+        },
+        {
+          "name": "Mark Ruffalo",
+          "slug": "mark-ruffalo"
+        },
+        {
+          "name": "Mickey 17",
+          "slug": "mickey-17"
+        },
+        {
+          "name": "Naomi Ackie",
+          "slug": "naomi-ackie"
+        },
+        {
+          "name": "robert pattinson",
+          "slug": "robert-pattinson"
+        },
+        {
+          "name": "Steven Yeun",
+          "slug": "steven-yeun"
+        },
+        {
+          "name": "Toni Collette",
+          "slug": "toni-collette"
+        }
+      ],
+      "description": "En un futuro distópico donde la ultraderecha nazi se ve representada por un político estúpido y narcisista, el cambio climático lleva a que se pruebe la vida en otros planetas. En esta misión, un héroe -del que nadie esperaba nada- se convierte en el faro de una revolución en Mickey 17.",
+      "cover": {
+        "filename": "mickey-17-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-08/mickey-17-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mickey-17-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mickey-17-thumbnail.jpg",
+        "alt": "",
+        "bytes": 290263
+      },
+      "inlineImages": [
+        {
+          "filename": "mickey-17-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mickey-17-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mickey-17-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/mickey-17-01-1024x576.jpg",
+          "bytes": 87268
+        },
+        {
+          "filename": "mickey-17-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mickey-17-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mickey-17-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/mickey-17-04-1024x576.jpg",
+          "bytes": 78052
+        },
+        {
+          "filename": "mickey-17-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mickey-17-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mickey-17-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/mickey-17-02-1024x576.jpg",
+          "bytes": 63774
+        },
+        {
+          "filename": "mickey-17-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/mickey-17-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mickey-17-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/mickey-17-03-1024x576.jpg",
+          "bytes": 71582
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Bong Joon Ho sigue desnudando el mundo\n\nEn un futuro distópico donde la ultraderecha nazi se ve representada por un político estúpido y narcisista, el cambio climático lleva a que se pruebe la vida en otros planetas. En esta misión, un héroe -del que nadie esperaba nada- se convierte en el faro de una revolución en ***Mickey 17***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Del escritor/director ganador del Premio de la Academia por “Parasite”, Bong Joon Ho, llega su próxima experiencia cinematográfica innovadora, “Mickey 17”. El improbable héroe, Mickey Barnes (Robert Pattinson), se encuentra en la extraordinaria circunstancia de trabajar para un empleador que exige el compromiso máximo con el trabajo… morir, para ganarse la vida."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Bong Joon Ho** es un experto en el arte de utilizar los géneros cinematográficos más «fantásticos», para desplegar críticas o re-lecturas del momento actual. Aunque gran parte del público conozca al director coreano por *Parasite*, sus primeros pasos para darse a conocer en occidente se dieron con *Gwoemul* (*The Host*), *Snowpiecer* y *Okja*.\n\nEn cada una de estas películas hay un gérmen de lo que es ***Mickey 17***, su nueva película ya totalmente albergado en el *mainstream* de Estados Unidos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/mickey-17-01-1024x576.jpg)\n\nUn futuro distópico donde la idiotez en los altos mandos (y que derrama en gran parte de la plebe) es la regla general, es el acercamiento -en clave ciencia ficción- que el director realiza a un mundo bastante similar al actual. Es como si a *Idiocracy* la llevásemos a conocer el espacio.\n\nAllí **Mickey Barnes**, un **Robert Pattinson** arrollador, se anota como «Prescindible». Un experimento donde copian el cuerpo y la mente de la persona, exponiéndolo a pruebas de supervivencia en el nuevo mundo, para morir, y luego volver a «imprimirlo» y conocer los resultados.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/mickey-17-04-1024x576.jpg)\n\nHuyendo de la tierra junto con su «amigo» **Timo** (interpretado por **Steven Yeun**), no le queda otra que convertirse en lo peor de una sociedad. El escalafón más bajo, allí donde la vida no importa en lo absoluto. Mickey, con una idiotez *soft* algo *naive*, parece aguantar toda la muerte que le tiran encima… hasta que aparece el amor.\n\nLa relación con **Nasha** (**Naomi Ackie**) nunca termina de construirse desde el subgénero romántico, es más como una baliza de luz entre tanta oscuridad. El humor y la frescura de ambos intérpretes consigue hacernos creer que esa pareja es posible.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/mickey-17-02-1024x576.jpg)\n\nLiderando la misión está la pareja de **Ylfa** (**Toni Collette**) y **Kenneth Marshall** (**Mark Ruffalo**), éste último un político fracasado con mucho dinero que quiere conquistar otro planeta para llenarlo de «humanos puros». La cantidad de situaciones similares a la derecha actual son devastadoras.\n\nEn el medio, un grupo de animales extraterrestres que no son lo que parecen, y el descubrimiento que el proceso de «Impresión» de Mickey puede tener consecuencias graves para lo que consideramos humanidad.\n\nBong Joon Ho logra mantener los elementos del humor, la ciencia ficción y la crítica equilibrados. Sí, es mucho más edulcorada y «ATP» que el resto de su filmografía, pero los buenos momentos nos guían por sus más de dos horas a un buen sabor de boca al final.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/mickey-17-03-1024x576.jpg)\n\nMickey 17 tiene una fotografía muy precisa, y un trabajo de guión con varias sutilezas. La aparición de un segundo Barnes, nos abre un universo de preguntas que no son necesarias de explicar, pero que no eran pausibles de aparecer antes. La focalización en el protagonista no nos permitía llegar a esos cuestionamientos.\n\nLo de Pattinson como protagonista es otro escalón hacia el lugar que merece. La cantidad de matices, el trabajo con la voz y lo gestual lo vuelven tridimensional casi desde el primer fotograma. El resto del elenco eleva la calidad, con los siempre brillantes Ruffalo y Collete.\n\nMickey 17 es una gran aventura de ciencia ficción con mucho humor, también es una crítica al modelo actual capitalista y consumista, cómo también a la lucha de poderes y visiones en la política. Los aliens, como representación de la otredad, pero no los bichos de este nuevo planeta sino quienes vienen desde ese planeta azul que ellos mismos destruyeron.\n\nNadie se salva solo, el futuro se asegura con el otro."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Bong Joon Ho sigue desnudando el mundo\n\nEn un futuro distópico donde la ultraderecha nazi se ve representada por un político estúpido y narcisista, el cambio climático lleva a que se pruebe la vida en otros planetas. En esta misión, un héroe -del que nadie esperaba nada- se convierte en el faro de una revolución en ***Mickey 17***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Del escritor/director ganador del Premio de la Academia por “Parasite”, Bong Joon Ho, llega su próxima experiencia cinematográfica innovadora, “Mickey 17”. El improbable héroe, Mickey Barnes (Robert Pattinson), se encuentra en la extraordinaria circunstancia de trabajar para un empleador que exige el compromiso máximo con el trabajo… morir, para ganarse la vida."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Bong Joon Ho** es un experto en el arte de utilizar los géneros cinematográficos más «fantásticos», para desplegar críticas o re-lecturas del momento actual. Aunque gran parte del público conozca al director coreano por *Parasite*, sus primeros pasos para darse a conocer en occidente se dieron con *Gwoemul* (*The Host*), *Snowpiecer* y *Okja*.\n\nEn cada una de estas películas hay un gérmen de lo que es ***Mickey 17***, su nueva película ya totalmente albergado en el *mainstream* de Estados Unidos.\n\n![]({{INLINE_IMAGE:mickey-17-01-1024x576.jpg}})\n\nUn futuro distópico donde la idiotez en los altos mandos (y que derrama en gran parte de la plebe) es la regla general, es el acercamiento -en clave ciencia ficción- que el director realiza a un mundo bastante similar al actual. Es como si a *Idiocracy* la llevásemos a conocer el espacio.\n\nAllí **Mickey Barnes**, un **Robert Pattinson** arrollador, se anota como «Prescindible». Un experimento donde copian el cuerpo y la mente de la persona, exponiéndolo a pruebas de supervivencia en el nuevo mundo, para morir, y luego volver a «imprimirlo» y conocer los resultados.\n\n![]({{INLINE_IMAGE:mickey-17-04-1024x576.jpg}})\n\nHuyendo de la tierra junto con su «amigo» **Timo** (interpretado por **Steven Yeun**), no le queda otra que convertirse en lo peor de una sociedad. El escalafón más bajo, allí donde la vida no importa en lo absoluto. Mickey, con una idiotez *soft* algo *naive*, parece aguantar toda la muerte que le tiran encima… hasta que aparece el amor.\n\nLa relación con **Nasha** (**Naomi Ackie**) nunca termina de construirse desde el subgénero romántico, es más como una baliza de luz entre tanta oscuridad. El humor y la frescura de ambos intérpretes consigue hacernos creer que esa pareja es posible.\n\n![]({{INLINE_IMAGE:mickey-17-02-1024x576.jpg}})\n\nLiderando la misión está la pareja de **Ylfa** (**Toni Collette**) y **Kenneth Marshall** (**Mark Ruffalo**), éste último un político fracasado con mucho dinero que quiere conquistar otro planeta para llenarlo de «humanos puros». La cantidad de situaciones similares a la derecha actual son devastadoras.\n\nEn el medio, un grupo de animales extraterrestres que no son lo que parecen, y el descubrimiento que el proceso de «Impresión» de Mickey puede tener consecuencias graves para lo que consideramos humanidad.\n\nBong Joon Ho logra mantener los elementos del humor, la ciencia ficción y la crítica equilibrados. Sí, es mucho más edulcorada y «ATP» que el resto de su filmografía, pero los buenos momentos nos guían por sus más de dos horas a un buen sabor de boca al final.\n\n![]({{INLINE_IMAGE:mickey-17-03-1024x576.jpg}})\n\nMickey 17 tiene una fotografía muy precisa, y un trabajo de guión con varias sutilezas. La aparición de un segundo Barnes, nos abre un universo de preguntas que no son necesarias de explicar, pero que no eran pausibles de aparecer antes. La focalización en el protagonista no nos permitía llegar a esos cuestionamientos.\n\nLo de Pattinson como protagonista es otro escalón hacia el lugar que merece. La cantidad de matices, el trabajo con la voz y lo gestual lo vuelven tridimensional casi desde el primer fotograma. El resto del elenco eleva la calidad, con los siempre brillantes Ruffalo y Collete.\n\nMickey 17 es una gran aventura de ciencia ficción con mucho humor, también es una crítica al modelo actual capitalista y consumista, cómo también a la lucha de poderes y visiones en la política. Los aliens, como representación de la otredad, pero no los bichos de este nuevo planeta sino quienes vienen desde ese planeta azul que ellos mismos destruyeron.\n\nNadie se salva solo, el futuro se asegura con el otro."
+        }
+      ]
+    },
+    {
+      "wp_id": 14381,
+      "title": "Better Man: No quiero rock, DJ",
+      "slug": "better-man-no-quiero-rock-dj",
+      "originalUrl": "https://elian.neftis.tv/cine/better-man-no-quiero-rock-dj/",
+      "publishedAt": "2025-03-03T22:00:00.000Z",
+      "createdAt": "2025-03-03T22:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Better Man",
+          "slug": "better-man"
+        },
+        {
+          "name": "Michael Gracey",
+          "slug": "michael-gracey"
+        },
+        {
+          "name": "musical",
+          "slug": "musical"
+        },
+        {
+          "name": "musicales",
+          "slug": "musicales"
+        },
+        {
+          "name": "Robbie Williams",
+          "slug": "robbie-williams"
+        },
+        {
+          "name": "the greatest showman",
+          "slug": "the-greatest-showman"
+        }
+      ],
+      "description": "En el reverdecer de las ficciones basadas en la vida real de músicos estrellas, llega la historia de Robbie Williams. Una narrativa armada a base de traumas infantiles, shows musicales y mucho pelo de mono. El director de The Greatest Showman, Michael Gracey, vuelve a la carga con Better Man.",
+      "cover": {
+        "filename": "better-man-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-08/better-man-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/better-man-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/better-man-thumbnail.jpg",
+        "alt": "",
+        "bytes": 130443
+      },
+      "inlineImages": [
+        {
+          "filename": "better-man-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/better-man-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/better-man-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/better-man-02-1024x576.jpg",
+          "bytes": 104839
+        },
+        {
+          "filename": "better-man-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/better-man-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/better-man-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/better-man-01-1024x576.jpg",
+          "bytes": 61161
+        },
+        {
+          "filename": "better-man-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/better-man-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/better-man-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/better-man-03-1024x576.jpg",
+          "bytes": 134601
+        },
+        {
+          "filename": "better-man-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/better-man-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/better-man-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/better-man-04-1024x576.jpg",
+          "bytes": 132973
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vida y obra de un mono\n\nEn el reverdecer de las ficciones basadas en la vida real de músicos estrellas, llega la historia de **Robbie Williams**. Una narrativa armada a base de traumas infantiles, shows musicales y mucho pelo de mono. El director de *The Greatest Showman*, **Michael Gracey**, vuelve a la carga con ***Better Man***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Interpretado por Robbie Williams, esta película nos invita a recorrer los altibajos de su historia. Conocemos la vida de esta superestrella pop desde su niñez, su despegue hacia la fama, su estrepitoso descenso y su remarcable vuelta al mundo del espectáculo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En tiempos dónde **Elton John** o **Freddy Mercury** pueden jugar con las melodías que rodeaban sus vidas escondidas, o **Amy Winehouse** o **The Doors** tenían la posibilidad de ennegrecer la pantalla con sus tragedias, el cine musical sigue invirtiendo en personajes… atípicos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/better-man-02-1024x576.jpg)\n\n**Robbie Williams** es una estrella. Quizás no una mega estrella, pero en el cielo su constelación tiene un lugar de relevancia. Pocos recuerdan a *Take That* (porque luego *Boy Band*s como *Backstreet Boys* o *NSYNC* coaptaron ese espacio memorioso completamente), pero allí fue masivo.\n\nY también en su etapa como solista. Quizás se recuerda más los escándalos que las canciones en sí. Pero allí está, en un lugar donde el merecimiento audiovisual lo espera. Y lo hace apelando a algo más…\n\nMientras que la película del cantante de *Queen* intentaba buscar la mayor similitud con la realidad (los actores se parecían demasiado a sus originales) y la del *Sir Elton John* apelaba a lo lúdico y sensorial, ***Better Man*** decide convertir al protagonista en un mono. El único personaje así, y en un mundo dónde para todos es normal.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/better-man-01-1024x576.jpg)\n\nEs así una de las películas en la historia del cine con más efectos visuales. Casi no existe un plano no intervenido. ¿Pero es un capricho? Puede que haya algo de eso, ya que el pedido vino directamente del artista. Él quería demostrar como siempre tuvo que ser un mono de feria para que la gente lo mirara y lo convirtiera en lo que es.\n\n***Better Man*** es el camino de auto redención frente al síndrome de impostor, es la carrera contra la neurosis y el miedo por el abandono paternal, es una batalla contra las sustancias psicotrópicas. Y en el medio, el show, las luces, los colores y la música.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/better-man-03-1024x576.jpg)\n\n¿El diferencial? La figura de **Michael Gracey**, el director detrás de *The Greatest Showman*; a mi entender, una de los mejores productos audiovisuales de los últimos diez años. La capacidad narrativa y de espectáculo visual de este artista es diferente a la gran mayoría de la industria.\n\nQuizás la historia de ***Better Man*** no haya estado al nivel para brillar como una supernova. Sin embargo, la catarata de imágenes, bailes y construcciones estéticas encadenadas permiten maravillarse con lo que se ve sobre el paño de la pantalla.\n\n¿Es un problema de expectativas? Desde este lugar digo: SIN DUDAS. ***Better Man*** es un espectáculo superior a la media, una historia simple pero con corazón, que a partir del final del segundo acto te estruja el corazón al punto de terminar a llanto puro cuando los títulos aparecen.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/better-man-04-1024x576.jpg)\n\nPero encuentro una torpeza narrativa en la primera mitad, con situaciones que se repiten y no hacen avanzar la trama más que hacia el lugar que «tiene-que-ir-porque-así-fue-la-vida-real». Y el cine es más grande que la vida. Y la búsqueda estética de esta película también.\n\nPero esa historia, que hacia el final se acomoda y emociona, termina siendo un ancla constante que nunca permite hacerla volar. Quizás porque la vida de **Robbie Williams** no sea tan interesante, o porque el enfoque se hace algo anodino teniendo en cuenta todo lo ya consumido, o porque simplemente no terminamos de empatizar con el simio.\n\n***Better Man***, sin embargo, es un espectáculo audiovisual sin precedentes, en un momento donde la vara está muy por debajo de las menores expectativas. Los números musicales son pegadizos e imaginativos, y sobre todo el final del segundo acto y todo el tercero son el material con el que está hecha la redención."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vida y obra de un mono\n\nEn el reverdecer de las ficciones basadas en la vida real de músicos estrellas, llega la historia de **Robbie Williams**. Una narrativa armada a base de traumas infantiles, shows musicales y mucho pelo de mono. El director de *The Greatest Showman*, **Michael Gracey**, vuelve a la carga con ***Better Man***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Interpretado por Robbie Williams, esta película nos invita a recorrer los altibajos de su historia. Conocemos la vida de esta superestrella pop desde su niñez, su despegue hacia la fama, su estrepitoso descenso y su remarcable vuelta al mundo del espectáculo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En tiempos dónde **Elton John** o **Freddy Mercury** pueden jugar con las melodías que rodeaban sus vidas escondidas, o **Amy Winehouse** o **The Doors** tenían la posibilidad de ennegrecer la pantalla con sus tragedias, el cine musical sigue invirtiendo en personajes… atípicos.\n\n![]({{INLINE_IMAGE:better-man-02-1024x576.jpg}})\n\n**Robbie Williams** es una estrella. Quizás no una mega estrella, pero en el cielo su constelación tiene un lugar de relevancia. Pocos recuerdan a *Take That* (porque luego *Boy Band*s como *Backstreet Boys* o *NSYNC* coaptaron ese espacio memorioso completamente), pero allí fue masivo.\n\nY también en su etapa como solista. Quizás se recuerda más los escándalos que las canciones en sí. Pero allí está, en un lugar donde el merecimiento audiovisual lo espera. Y lo hace apelando a algo más…\n\nMientras que la película del cantante de *Queen* intentaba buscar la mayor similitud con la realidad (los actores se parecían demasiado a sus originales) y la del *Sir Elton John* apelaba a lo lúdico y sensorial, ***Better Man*** decide convertir al protagonista en un mono. El único personaje así, y en un mundo dónde para todos es normal.\n\n![]({{INLINE_IMAGE:better-man-01-1024x576.jpg}})\n\nEs así una de las películas en la historia del cine con más efectos visuales. Casi no existe un plano no intervenido. ¿Pero es un capricho? Puede que haya algo de eso, ya que el pedido vino directamente del artista. Él quería demostrar como siempre tuvo que ser un mono de feria para que la gente lo mirara y lo convirtiera en lo que es.\n\n***Better Man*** es el camino de auto redención frente al síndrome de impostor, es la carrera contra la neurosis y el miedo por el abandono paternal, es una batalla contra las sustancias psicotrópicas. Y en el medio, el show, las luces, los colores y la música.\n\n![]({{INLINE_IMAGE:better-man-03-1024x576.jpg}})\n\n¿El diferencial? La figura de **Michael Gracey**, el director detrás de *The Greatest Showman*; a mi entender, una de los mejores productos audiovisuales de los últimos diez años. La capacidad narrativa y de espectáculo visual de este artista es diferente a la gran mayoría de la industria.\n\nQuizás la historia de ***Better Man*** no haya estado al nivel para brillar como una supernova. Sin embargo, la catarata de imágenes, bailes y construcciones estéticas encadenadas permiten maravillarse con lo que se ve sobre el paño de la pantalla.\n\n¿Es un problema de expectativas? Desde este lugar digo: SIN DUDAS. ***Better Man*** es un espectáculo superior a la media, una historia simple pero con corazón, que a partir del final del segundo acto te estruja el corazón al punto de terminar a llanto puro cuando los títulos aparecen.\n\n![]({{INLINE_IMAGE:better-man-04-1024x576.jpg}})\n\nPero encuentro una torpeza narrativa en la primera mitad, con situaciones que se repiten y no hacen avanzar la trama más que hacia el lugar que «tiene-que-ir-porque-así-fue-la-vida-real». Y el cine es más grande que la vida. Y la búsqueda estética de esta película también.\n\nPero esa historia, que hacia el final se acomoda y emociona, termina siendo un ancla constante que nunca permite hacerla volar. Quizás porque la vida de **Robbie Williams** no sea tan interesante, o porque el enfoque se hace algo anodino teniendo en cuenta todo lo ya consumido, o porque simplemente no terminamos de empatizar con el simio.\n\n***Better Man***, sin embargo, es un espectáculo audiovisual sin precedentes, en un momento donde la vara está muy por debajo de las menores expectativas. Los números musicales son pegadizos e imaginativos, y sobre todo el final del segundo acto y todo el tercero son el material con el que está hecha la redención."
+        }
+      ]
+    },
+    {
+      "wp_id": 14373,
+      "title": "Septiembre 5: la urgencia de la necesidad",
+      "slug": "septiembre-5-la-urgencia-de-la-necesidad",
+      "originalUrl": "https://elian.neftis.tv/cine/septiembre-5-la-urgencia-de-la-necesidad/",
+      "publishedAt": "2025-03-01T22:00:00.000Z",
+      "createdAt": "2025-03-01T22:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Ben Chaplin",
+          "slug": "ben-chaplin"
+        },
+        {
+          "name": "Benjamin Walker",
+          "slug": "benjamin-walker"
+        },
+        {
+          "name": "Corey Johnson",
+          "slug": "corey-johnson"
+        },
+        {
+          "name": "Daniel Adeosun",
+          "slug": "daniel-adeosun"
+        },
+        {
+          "name": "Ferdinand Dörfler",
+          "slug": "ferdinand-dorfler"
+        },
+        {
+          "name": "Georgina Rich",
+          "slug": "georgina-rich"
+        },
+        {
+          "name": "John Magaro",
+          "slug": "john-magaro"
+        },
+        {
+          "name": "Leonie Benesch",
+          "slug": "leonie-benesch"
+        },
+        {
+          "name": "Marcus Rutherford",
+          "slug": "marcus-rutherford"
+        },
+        {
+          "name": "Peter Sarsgaard",
+          "slug": "peter-sarsgaard"
+        },
+        {
+          "name": "Sean Penn",
+          "slug": "sean-penn"
+        },
+        {
+          "name": "September 5",
+          "slug": "september-5"
+        },
+        {
+          "name": "Septiembre 5",
+          "slug": "septiembre-5"
+        },
+        {
+          "name": "Tim Fehlbaum",
+          "slug": "tim-fehlbaum"
+        },
+        {
+          "name": "Zinedine Soualem",
+          "slug": "zinedine-soualem"
+        }
+      ],
+      "description": "Munich, 1972. En un mundo aún ardido por las esquirlas de Hitler y la Segunda Gran Guerra, un equipo de periodistas deportivos deberán acomodar su tecnología y experiencia a una situación por fuera de los Juegos Olímpicos. Septiembre 5 es la lucha por informar en tiempos sin redes sociales.",
+      "cover": {
+        "filename": "septiembre-5-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-08/septiembre-5-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/septiembre-5-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/septiembre-5-thumbnail.jpg",
+        "alt": "",
+        "bytes": 88178
+      },
+      "inlineImages": [
+        {
+          "filename": "septiembre-5-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/septiembre-5-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/septiembre-5-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/septiembre-5-01-1024x576.jpg",
+          "bytes": 74407
+        },
+        {
+          "filename": "septiembre-5-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/septiembre-5-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/septiembre-5-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/septiembre-5-04-1024x576.jpg",
+          "bytes": 103323
+        },
+        {
+          "filename": "septiembre-5-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/septiembre-5-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/septiembre-5-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/septiembre-5-03-1024x576.jpg",
+          "bytes": 79472
+        },
+        {
+          "filename": "septiembre-5-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/septiembre-5-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/septiembre-5-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/septiembre-5-02-1024x576.jpg",
+          "bytes": 97388
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Cuando lo que ocurre nos desborda\n\nMunich, 1972. En un mundo aún ardido por las esquirlas de Hitler y la Segunda Gran Guerra, un equipo de periodistas deportivos deberán acomodar su tecnología y experiencia a una situación por fuera de los Juegos Olímpicos. ***Septiembre 5*** es la lucha por informar en tiempos sin redes sociales.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Septiembre 5 revela el momento decisivo que cambió para siempre la cobertura mediática y que sigue desafiando las noticias en vivo hasta el día de hoy. Ambientada durante los Juegos Olímpicos de Verano de Múnich de 1972, la película sigue al equipo de transmisión de ABC Sports, que pasó rápidamente de cubrir deportes a ofrecer una cobertura en vivo de los atletas israelíes que fueron tomados como rehenes."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En tiempos de post-verdad y *fake news*, ***Septiembre 5*** nos lleva al tatarabuelo de las transmisiones amarillistas en vivo. Una historia de crisis, miedos y resignificaciones sobre el rol de los medios.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/septiembre-5-01-1024x576.jpg)\n\nEl director suizo **Tim Fehlbaum** venía de dirigir hace algunos años una película de ciencia ficción chiquita, que tuvo bastante prensa llamada *Tides*. Algunos años después, estrena un drama periodístico que se lleva a cabo -casi- en tiempo real.\n\n***Septiembre 5*** es una carta de amor a la televisión. El lado B de la película *Saturday Night* que se estrenó hace algunos meses. En ambas, se puede ver detrás del velo de lo que sucedía en una transmisión en vivo, previo a la tecnología de hoy en día.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/septiembre-5-04-1024x576.jpg)\n\nCada uno de los personajes tiene su momento, y de manera coral bastante organizada, van enlazando las acciones que llevan adelante el relato. No hay grandes superhéroes o salvadores, el heroísmo es colectivo. Algo así como el periodismo.\n\nLa calidad actoral permite un equilibrio sano. **Peter Sarsgaard, John Magaro, Ben Chaplin, Leonie Benesch, Zinedine Soualem, Georgina Rich, Corey Johnson, Marcus Rutherford, Daniel Adeosun, Benjamin Walker** y **Ferdinand Dörfler** logran hacernos sentir parte de la *crew*. Sus cansancios, frustraciones y buenas ideas se experimentan como propias.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/septiembre-5-03-1024x576.jpg)\n\nAunque hay una parte del «hecho periodístico» que falta (la razón del secuestro), lo que vemos es el proceso de configuración de lo que hoy denominamos televisión en vivo frente a un hecho de relevancia internacional. Así, cada imagen, palabra, frase, fuente, traducción y silencio se vuelven cuestiones de Estado.\n\nEl amor por el dispositivo televisión se respira en cada técnico que intenta conectar dos llamadas telefónicas simultáneas al aire, en colocar las mastodónticas cámaras fuera del estudio, o llevar de manera ilegal material fílmico para poder tener algo que mostrar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/septiembre-5-02-1024x576.jpg)\n\nY ese amor se ve también en las debilidades: la postura de empequeñecer al equipo porque sólo son «de deportes», la gris moralidad de mostrar o no lo que sucede frente al posible amarillismo, o los cansancios y frustraciones de personas teniendo que llevar a cabo lo imposible. Una suerte de caso de estudio para los *coaching* de grupos.\n\n***Septiembre 5*** aprovecha la estética setentista para transicionar con lo que sucede dentro y fuera del aire, un tema candente para tensionarnos minuto a minuto, y un elenco equilibrado para que empaticemos con lo que sucede. Una pieza de relojería que se hace indispensable en tiempos de poca búsqueda."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Cuando lo que ocurre nos desborda\n\nMunich, 1972. En un mundo aún ardido por las esquirlas de Hitler y la Segunda Gran Guerra, un equipo de periodistas deportivos deberán acomodar su tecnología y experiencia a una situación por fuera de los Juegos Olímpicos. ***Septiembre 5*** es la lucha por informar en tiempos sin redes sociales.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Septiembre 5 revela el momento decisivo que cambió para siempre la cobertura mediática y que sigue desafiando las noticias en vivo hasta el día de hoy. Ambientada durante los Juegos Olímpicos de Verano de Múnich de 1972, la película sigue al equipo de transmisión de ABC Sports, que pasó rápidamente de cubrir deportes a ofrecer una cobertura en vivo de los atletas israelíes que fueron tomados como rehenes."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En tiempos de post-verdad y *fake news*, ***Septiembre 5*** nos lleva al tatarabuelo de las transmisiones amarillistas en vivo. Una historia de crisis, miedos y resignificaciones sobre el rol de los medios.\n\n![]({{INLINE_IMAGE:septiembre-5-01-1024x576.jpg}})\n\nEl director suizo **Tim Fehlbaum** venía de dirigir hace algunos años una película de ciencia ficción chiquita, que tuvo bastante prensa llamada *Tides*. Algunos años después, estrena un drama periodístico que se lleva a cabo -casi- en tiempo real.\n\n***Septiembre 5*** es una carta de amor a la televisión. El lado B de la película *Saturday Night* que se estrenó hace algunos meses. En ambas, se puede ver detrás del velo de lo que sucedía en una transmisión en vivo, previo a la tecnología de hoy en día.\n\n![]({{INLINE_IMAGE:septiembre-5-04-1024x576.jpg}})\n\nCada uno de los personajes tiene su momento, y de manera coral bastante organizada, van enlazando las acciones que llevan adelante el relato. No hay grandes superhéroes o salvadores, el heroísmo es colectivo. Algo así como el periodismo.\n\nLa calidad actoral permite un equilibrio sano. **Peter Sarsgaard, John Magaro, Ben Chaplin, Leonie Benesch, Zinedine Soualem, Georgina Rich, Corey Johnson, Marcus Rutherford, Daniel Adeosun, Benjamin Walker** y **Ferdinand Dörfler** logran hacernos sentir parte de la *crew*. Sus cansancios, frustraciones y buenas ideas se experimentan como propias.\n\n![]({{INLINE_IMAGE:septiembre-5-03-1024x576.jpg}})\n\nAunque hay una parte del «hecho periodístico» que falta (la razón del secuestro), lo que vemos es el proceso de configuración de lo que hoy denominamos televisión en vivo frente a un hecho de relevancia internacional. Así, cada imagen, palabra, frase, fuente, traducción y silencio se vuelven cuestiones de Estado.\n\nEl amor por el dispositivo televisión se respira en cada técnico que intenta conectar dos llamadas telefónicas simultáneas al aire, en colocar las mastodónticas cámaras fuera del estudio, o llevar de manera ilegal material fílmico para poder tener algo que mostrar.\n\n![]({{INLINE_IMAGE:septiembre-5-02-1024x576.jpg}})\n\nY ese amor se ve también en las debilidades: la postura de empequeñecer al equipo porque sólo son «de deportes», la gris moralidad de mostrar o no lo que sucede frente al posible amarillismo, o los cansancios y frustraciones de personas teniendo que llevar a cabo lo imposible. Una suerte de caso de estudio para los *coaching* de grupos.\n\n***Septiembre 5*** aprovecha la estética setentista para transicionar con lo que sucede dentro y fuera del aire, un tema candente para tensionarnos minuto a minuto, y un elenco equilibrado para que empaticemos con lo que sucede. Una pieza de relojería que se hace indispensable en tiempos de poca búsqueda."
+        }
+      ]
+    },
+    {
+      "wp_id": 14354,
+      "title": "Flow: la unión de las (nuevas) especies",
+      "slug": "flow-la-union-de-las-nuevas-especies",
+      "originalUrl": "https://elian.neftis.tv/cine/flow-la-union-de-las-nuevas-especies/",
+      "publishedAt": "2025-02-27T22:00:00.000Z",
+      "createdAt": "2025-02-27T22:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "animacion",
+          "slug": "animacion"
+        },
+        {
+          "name": "Flow",
+          "slug": "flow"
+        },
+        {
+          "name": "Gints Zilbalodis",
+          "slug": "gints-zilbalodis"
+        }
+      ],
+      "description": "Un mundo al final de sus días, el agua inundándolo todo, la humanidad desaparecida… y en el medio, un gato negro capaz de enfrentarse (junto con un equipo imposible) a lo que está por llegar. Flow es una experiencia audiovisual de excelencia en tiempos de narrativas endebles.",
+      "cover": {
+        "filename": "flow-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-08/flow-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/flow-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/flow-thumbnail.jpg",
+        "alt": "",
+        "bytes": 163182
+      },
+      "inlineImages": [
+        {
+          "filename": "flow-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/flow-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/flow-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/flow-01-1024x576.jpg",
+          "bytes": 115288
+        },
+        {
+          "filename": "flow-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/flow-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/flow-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/flow-04-1024x576.jpg",
+          "bytes": 87729
+        },
+        {
+          "filename": "flow-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/flow-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/flow-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/flow-02-1024x576.jpg",
+          "bytes": 114966
+        },
+        {
+          "filename": "flow-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/flow-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/flow-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-08/flow-03-1024x576.jpg",
+          "bytes": 59881
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El camino del héroe gatuno\n\nUn mundo al final de sus días, el agua inundándolo todo, la humanidad desaparecida… y en el medio, un gato negro capaz de enfrentarse (junto con un equipo imposible) a lo que está por llegar. ***Flow*** es una experiencia audiovisual de excelencia en tiempos de narrativas endebles.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Flow se ambienta en un mundo al borde del colapso donde un gato solitario se embarca en un viaje a través de paisajes místicos y desbordados tras una gran inundación. Junto a un grupo diverso de especies en un barco flotante, deberá aprender a colaborar para sobrevivir y adaptarse a su nuevo hogar. Un viaje lleno de desafíos y belleza visual que hará reflexionar sobre la adaptación y la convivencia."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El mundo de la animación continúa siendo el espacio de trinchera para nuevas narrativas. Aquellas capaces de convertirse en éxitos de culto con una película sin diálogos y de *Letonia*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/flow-01-1024x576.jpg)\n\n**Gints Zilbalodis** dirige, apalancándose en la capacidad de las imágenes para sorprender y llevarnos a través de las emociones. La historia, sencilla en sus inicios, relata un posible fin del mundo en dónde el agua está inundándolo todo.\n\nPero finalizando el primer acto es cuándo se comienza a sentir que la búsqueda no es sólo de supervivencia. Hay algo más en Flow, una crítica al modelo occidental de consumo y vivencial, pero con la sutileza y el buen gusto como soldados en primera línea.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/flow-04-1024x576.jpg)\n\nLa estética acuarelada pero realista, con sesgos de «render-que-no-finalizó», se suma a un manejo ejemplar en las acciones de los animales y la fotografía de los lugares que habitan, creando una sensación de limbo entre la extrañeza y el mundo conocido.\n\nUna nota disonante, un armónico algo desvencijado, que nos permite meternos de lleno en el universo que el director propone.\n\nSufrimos por estos animales (el gato protagonista, un perro bobalicón pero bueno, un carpincho sabio, un mono con tendencias compulsivas y un ave que conoce algo que nosotros no), nos divertimos con ellos y nos maravillamos con sus descubrimientos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/flow-02-1024x576.jpg)\n\nCómo si se tratase de la Odisea, nuestro héroe oscuro de cuatro patas se sube a un barco para descubrir lo que está más allá de su conocimiento. Estará a merced de animales que lo quieren asesinar, del agua que no para de crecer y de un clima cambiante que pone a todos en peligro.\n\nPero todo caos es cambio, y todo cambio oportunidad. Y Flow apunta a eso. La veta oriental, pseudo budista, se va infiltrando a borbotones, convirtiendo a esta película en un híbrido entre el cine de **Miyazaki** y *The Wild Robot*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/flow-03-1024x576.jpg)\n\nCuando nos golpea la extrañeza, aparece alguna situación que nos recuerda a nuestras mascotas, y volvemos a sentirnos a resguardo. Para luego volver a llevarnos por situaciones que se asemejan más a **David Lynch** que a un «dibujito».\n\n***Flow*** es una gota de agua en un desierto, una posibilidad de deleitarnos con un bonito espectáculo de luces y colores que se queda habitando nuestro pecho días después de consumirlo. Una experiencia inmersiva que vale la pena ver en pantalla grande, y volverla a ver.\n\nPorque todo es cíclico. Y si no, rima."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El camino del héroe gatuno\n\nUn mundo al final de sus días, el agua inundándolo todo, la humanidad desaparecida… y en el medio, un gato negro capaz de enfrentarse (junto con un equipo imposible) a lo que está por llegar. ***Flow*** es una experiencia audiovisual de excelencia en tiempos de narrativas endebles.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Flow se ambienta en un mundo al borde del colapso donde un gato solitario se embarca en un viaje a través de paisajes místicos y desbordados tras una gran inundación. Junto a un grupo diverso de especies en un barco flotante, deberá aprender a colaborar para sobrevivir y adaptarse a su nuevo hogar. Un viaje lleno de desafíos y belleza visual que hará reflexionar sobre la adaptación y la convivencia."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El mundo de la animación continúa siendo el espacio de trinchera para nuevas narrativas. Aquellas capaces de convertirse en éxitos de culto con una película sin diálogos y de *Letonia*.\n\n![]({{INLINE_IMAGE:flow-01-1024x576.jpg}})\n\n**Gints Zilbalodis** dirige, apalancándose en la capacidad de las imágenes para sorprender y llevarnos a través de las emociones. La historia, sencilla en sus inicios, relata un posible fin del mundo en dónde el agua está inundándolo todo.\n\nPero finalizando el primer acto es cuándo se comienza a sentir que la búsqueda no es sólo de supervivencia. Hay algo más en Flow, una crítica al modelo occidental de consumo y vivencial, pero con la sutileza y el buen gusto como soldados en primera línea.\n\n![]({{INLINE_IMAGE:flow-04-1024x576.jpg}})\n\nLa estética acuarelada pero realista, con sesgos de «render-que-no-finalizó», se suma a un manejo ejemplar en las acciones de los animales y la fotografía de los lugares que habitan, creando una sensación de limbo entre la extrañeza y el mundo conocido.\n\nUna nota disonante, un armónico algo desvencijado, que nos permite meternos de lleno en el universo que el director propone.\n\nSufrimos por estos animales (el gato protagonista, un perro bobalicón pero bueno, un carpincho sabio, un mono con tendencias compulsivas y un ave que conoce algo que nosotros no), nos divertimos con ellos y nos maravillamos con sus descubrimientos.\n\n![]({{INLINE_IMAGE:flow-02-1024x576.jpg}})\n\nCómo si se tratase de la Odisea, nuestro héroe oscuro de cuatro patas se sube a un barco para descubrir lo que está más allá de su conocimiento. Estará a merced de animales que lo quieren asesinar, del agua que no para de crecer y de un clima cambiante que pone a todos en peligro.\n\nPero todo caos es cambio, y todo cambio oportunidad. Y Flow apunta a eso. La veta oriental, pseudo budista, se va infiltrando a borbotones, convirtiendo a esta película en un híbrido entre el cine de **Miyazaki** y *The Wild Robot*.\n\n![]({{INLINE_IMAGE:flow-03-1024x576.jpg}})\n\nCuando nos golpea la extrañeza, aparece alguna situación que nos recuerda a nuestras mascotas, y volvemos a sentirnos a resguardo. Para luego volver a llevarnos por situaciones que se asemejan más a **David Lynch** que a un «dibujito».\n\n***Flow*** es una gota de agua en un desierto, una posibilidad de deleitarnos con un bonito espectáculo de luces y colores que se queda habitando nuestro pecho días después de consumirlo. Una experiencia inmersiva que vale la pena ver en pantalla grande, y volverla a ver.\n\nPorque todo es cíclico. Y si no, rima."
+        }
+      ]
+    }
+  ]
+}

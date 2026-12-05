@@ -1,0 +1,1256 @@
+{
+  "batch": "Batch 9",
+  "batchNumber": 9,
+  "generatedAt": "2026-12-05T13:25:21.319Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-09",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 14346,
+      "title": "Capitán América: Un nuevo mundo – ¿Llega tarde?",
+      "slug": "capitan-america-un-nuevo-mundo-llega-tarde",
+      "originalUrl": "https://elian.neftis.tv/cine/capitan-america-un-nuevo-mundo-llega-tarde/",
+      "publishedAt": "2025-02-13T21:00:00.000Z",
+      "createdAt": "2025-02-13T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Anthony Mackie",
+          "slug": "anthony-mackie"
+        },
+        {
+          "name": "Danny Ramirez",
+          "slug": "danny-ramirez"
+        },
+        {
+          "name": "Giancarlo Esposito",
+          "slug": "giancarlo-esposito"
+        },
+        {
+          "name": "harrison ford",
+          "slug": "harrison-ford"
+        },
+        {
+          "name": "Liv Tyler",
+          "slug": "liv-tyler"
+        },
+        {
+          "name": "marvel",
+          "slug": "marvel"
+        },
+        {
+          "name": "MCU",
+          "slug": "mcu"
+        },
+        {
+          "name": "Tim Blake Nelson",
+          "slug": "tim-blake-nelson"
+        }
+      ],
+      "description": "El Capitán América se convierte en el segundo personaje de Marvel en llegar a las cuatro películas en solitario dentro del MCU. Con cinco fases y más de 30 películas en su haber este universo parece haber llegado a su límite, ¿cuánto tiene para ofrecer el nuevo Capi en Capitán América: Un nuevo mundo?",
+      "cover": {
+        "filename": "capitan-america-un-nuevo-mundo-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-09/capitan-america-un-nuevo-mundo-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/capitan-america-un-nuevo-mundo-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/capitan-america-un-nuevo-mundo-thumb.jpg",
+        "alt": "",
+        "bytes": 93860
+      },
+      "inlineImages": [
+        {
+          "filename": "capitan-america-un-nuevo-mundo-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/capitan-america-un-nuevo-mundo-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/capitan-america-un-nuevo-mundo-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/capitan-america-un-nuevo-mundo-03-1024x576.jpg",
+          "bytes": 82402
+        },
+        {
+          "filename": "capitan-america-un-nuevo-mundo-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/capitan-america-un-nuevo-mundo-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/capitan-america-un-nuevo-mundo-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/capitan-america-un-nuevo-mundo-04-1024x576.jpg",
+          "bytes": 74806
+        },
+        {
+          "filename": "capitan-america-un-nuevo-mundo-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/capitan-america-un-nuevo-mundo-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/capitan-america-un-nuevo-mundo-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/capitan-america-un-nuevo-mundo-02-1024x576.jpg",
+          "bytes": 78240
+        },
+        {
+          "filename": "capitan-america-un-nuevo-mundo-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/capitan-america-un-nuevo-mundo-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/capitan-america-un-nuevo-mundo-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/capitan-america-un-nuevo-mundo-01-1024x576.jpg",
+          "bytes": 86493
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El clima desangelado en tiempos de nuevas narrativas\n\nEl **Capitán América** se convierte en el segundo personaje de *Marvel* en llegar a las cuatro películas en solitario dentro del *MCU*. Con cinco fases y más de 30 películas en su haber este universo parece haber llegado a su límite, ¿cuánto tiene para ofrecer el nuevo Capi en ***Capitán América: Un nuevo mundo***?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Tras reunirse con el recientemente electo presidente de los Estados Unidos Thaddeus Ross, Sam se encuentra en medio de un conflicto internacional. Debe descubrir la razón de un nefasto complot mundial antes de que el verdadero artífice detrás del mismo haga que el mundo entero entre en caos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Mucho ha cambiado desde el momento que **Steve Rogers**, el súper soldado conocido como **Captain America** decidió colgar los guantes y legarle su lugar a **Sam Wilson**, un hombre regular. Mucho cambió fuera y dentro de la pantalla.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/capitan-america-un-nuevo-mundo-03-1024x576.jpg)\n\nDentro de la diégesis el mundo sigue conmocionado por la presencia de un Celestial gigantesco en el medio del océano Índico, algo que parecía importar poco en las anteriores narrativas trasmedia del *MCU*. También, hace tres años que **Sam** trabaja como **Captain America** junto al nuevo **Falcon**, **Joaquin Torres**.\n\nCon tecnología de *Wakanda*, el traje tiene nuevos *gadgets* que le permite estar a la altura, luego de haber decidido no tomar el suero de súper soldado en su serie propia. Mientras, Estados Unidos elige a su nuevo presidente **Thadeus «Thunderbolt» Ross**, el tipo que perseguía a *Hulk* desde Cemento.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/capitan-america-un-nuevo-mundo-04-1024x576.jpg)\n\nPor fuera de la diégesis, la fase 5 de Marvel se siente cansada, finalizada antes de arrancar. La falta de una visión clara se suma al agotamiento de la sobre-exposición (ya son casi CUARENTA películas y varias series) llevando a la desidia del espectador promedio que antes vitoreaba hasta los trailers en la sala.\n\nCapitán América: Un nuevo mundo es divertida, siempre pasa algo y el carisma de los actores (sobre todo **Anthony Mackie**, **Danny Ramirez** y por supuesto **Harrison Ford**) impregna a la pantalla de algo de verdad. Y a pesar de estar dentro de la foto general de este universo, intenta contar algo propio y único.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/capitan-america-un-nuevo-mundo-02-1024x576.jpg)\n\nLa película sorprende con dos villanos (dos y medio, a fuerza de la verdad) que incumplen -afortunadamente- la regla general y no son asesinados. **Sidewinder** (**Giancarlo Esposito** haciendo de él mismo) y **Samuel Sterns** (**Tim Blake Nelson** regresando tras su participación en *The Incredible Hulk*) son menos físicos, equilibrando la falta de «poder» del protagonista.\n\nAsí, la película intenta formar una suerte de thriller político alrededor de la soberanía del Celestial y los minerales extraños (uno que conocemos todos y es presentado acá) que existen en él, sumando algunos visos de escenas de acción más superheroícas.\n\nPero Capitán América: Un nuevo mundo, a pesar de ser correcta en varios momentos, nunca llega a «emocionar», un rasgo absolutamente subjetivo y que podría explicarse por el sentimiento personal. Pero no, el problema es que es una pieza irregular.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/capitan-america-un-nuevo-mundo-01-1024x576.jpg)\n\nLos efectos visuales tienen momentos muy buenos y otros espantosos (la secuencia final, en su clímax tiene uno de los peores fondos verdes vistos), las peleas no llegan ni a los talones a las de *Captain America: The Winter Soldier*, incluso la primera secuencia se ve tosca y el traje parece de cosplay. Luego, en las siguientes secuencias, mejora.\n\nY sobre todo: no se juega por nada. El final, pasteurizado, ni siquiera aprovecha para darle un guiño al próximo estreno *Thunderbolts\\**, y todo parece responder a la idea de «contentar a la máxima cantidad de gente posible». La escena post-créditos, demuestra la falta de planificación haciendo que todo sea poco claro y específico.\n\nCapitán América: Un nuevo mundo es de esas películas que pasarán sin pena ni gloria, que quizás enganchemos y nos quedemos mirando. Capaz nos perdamos en los silencios y miradas de Harrison Ford o en las humoradas entre el protagonista y su sidekick. Pero esperábamos más."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El clima desangelado en tiempos de nuevas narrativas\n\nEl **Capitán América** se convierte en el segundo personaje de *Marvel* en llegar a las cuatro películas en solitario dentro del *MCU*. Con cinco fases y más de 30 películas en su haber este universo parece haber llegado a su límite, ¿cuánto tiene para ofrecer el nuevo Capi en ***Capitán América: Un nuevo mundo***?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Tras reunirse con el recientemente electo presidente de los Estados Unidos Thaddeus Ross, Sam se encuentra en medio de un conflicto internacional. Debe descubrir la razón de un nefasto complot mundial antes de que el verdadero artífice detrás del mismo haga que el mundo entero entre en caos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Mucho ha cambiado desde el momento que **Steve Rogers**, el súper soldado conocido como **Captain America** decidió colgar los guantes y legarle su lugar a **Sam Wilson**, un hombre regular. Mucho cambió fuera y dentro de la pantalla.\n\n![]({{INLINE_IMAGE:capitan-america-un-nuevo-mundo-03-1024x576.jpg}})\n\nDentro de la diégesis el mundo sigue conmocionado por la presencia de un Celestial gigantesco en el medio del océano Índico, algo que parecía importar poco en las anteriores narrativas trasmedia del *MCU*. También, hace tres años que **Sam** trabaja como **Captain America** junto al nuevo **Falcon**, **Joaquin Torres**.\n\nCon tecnología de *Wakanda*, el traje tiene nuevos *gadgets* que le permite estar a la altura, luego de haber decidido no tomar el suero de súper soldado en su serie propia. Mientras, Estados Unidos elige a su nuevo presidente **Thadeus «Thunderbolt» Ross**, el tipo que perseguía a *Hulk* desde Cemento.\n\n![]({{INLINE_IMAGE:capitan-america-un-nuevo-mundo-04-1024x576.jpg}})\n\nPor fuera de la diégesis, la fase 5 de Marvel se siente cansada, finalizada antes de arrancar. La falta de una visión clara se suma al agotamiento de la sobre-exposición (ya son casi CUARENTA películas y varias series) llevando a la desidia del espectador promedio que antes vitoreaba hasta los trailers en la sala.\n\nCapitán América: Un nuevo mundo es divertida, siempre pasa algo y el carisma de los actores (sobre todo **Anthony Mackie**, **Danny Ramirez** y por supuesto **Harrison Ford**) impregna a la pantalla de algo de verdad. Y a pesar de estar dentro de la foto general de este universo, intenta contar algo propio y único.\n\n![]({{INLINE_IMAGE:capitan-america-un-nuevo-mundo-02-1024x576.jpg}})\n\nLa película sorprende con dos villanos (dos y medio, a fuerza de la verdad) que incumplen -afortunadamente- la regla general y no son asesinados. **Sidewinder** (**Giancarlo Esposito** haciendo de él mismo) y **Samuel Sterns** (**Tim Blake Nelson** regresando tras su participación en *The Incredible Hulk*) son menos físicos, equilibrando la falta de «poder» del protagonista.\n\nAsí, la película intenta formar una suerte de thriller político alrededor de la soberanía del Celestial y los minerales extraños (uno que conocemos todos y es presentado acá) que existen en él, sumando algunos visos de escenas de acción más superheroícas.\n\nPero Capitán América: Un nuevo mundo, a pesar de ser correcta en varios momentos, nunca llega a «emocionar», un rasgo absolutamente subjetivo y que podría explicarse por el sentimiento personal. Pero no, el problema es que es una pieza irregular.\n\n![]({{INLINE_IMAGE:capitan-america-un-nuevo-mundo-01-1024x576.jpg}})\n\nLos efectos visuales tienen momentos muy buenos y otros espantosos (la secuencia final, en su clímax tiene uno de los peores fondos verdes vistos), las peleas no llegan ni a los talones a las de *Captain America: The Winter Soldier*, incluso la primera secuencia se ve tosca y el traje parece de cosplay. Luego, en las siguientes secuencias, mejora.\n\nY sobre todo: no se juega por nada. El final, pasteurizado, ni siquiera aprovecha para darle un guiño al próximo estreno *Thunderbolts\\**, y todo parece responder a la idea de «contentar a la máxima cantidad de gente posible». La escena post-créditos, demuestra la falta de planificación haciendo que todo sea poco claro y específico.\n\nCapitán América: Un nuevo mundo es de esas películas que pasarán sin pena ni gloria, que quizás enganchemos y nos quedemos mirando. Capaz nos perdamos en los silencios y miradas de Harrison Ford o en las humoradas entre el protagonista y su sidekick. Pero esperábamos más."
+        }
+      ]
+    },
+    {
+      "wp_id": 14339,
+      "title": "Un completo desconocido: el acorde eterno",
+      "slug": "un-completo-desconocido-el-acorde-eterno",
+      "originalUrl": "https://elian.neftis.tv/cine/un-completo-desconocido-el-acorde-eterno/",
+      "publishedAt": "2025-02-03T21:00:00.000Z",
+      "createdAt": "2025-02-03T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Bob Dylan",
+          "slug": "bob-dylan"
+        },
+        {
+          "name": "Edward Norton",
+          "slug": "edward-norton"
+        },
+        {
+          "name": "Elle Fanning",
+          "slug": "elle-fanning"
+        },
+        {
+          "name": "James Mangold",
+          "slug": "james-mangold"
+        },
+        {
+          "name": "Monica Barbaro",
+          "slug": "monica-barbaro"
+        },
+        {
+          "name": "Timothée Chalamet",
+          "slug": "timothee-chalamet"
+        },
+        {
+          "name": "Un completo desconocido",
+          "slug": "un-completo-desconocido"
+        }
+      ],
+      "description": "Un director todo terreno como James Mangold se une a la estrella del momento Timothée Chalamet para contar un momento de la vida del primer músico en ganar un premio Nobel de literatura: Bob Dylan. Un completo desconocido no es sólo un registro histórico, es además un posicionamiento filosófico.",
+      "cover": {
+        "filename": "un-completo-desconocido-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-09/un-completo-desconocido-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/un-completo-desconocido-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/un-completo-desconocido-thumb.jpg",
+        "alt": "",
+        "bytes": 100597
+      },
+      "inlineImages": [
+        {
+          "filename": "un-completo-desconocido-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/un-completo-desconocido-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/un-completo-desconocido-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/un-completo-desconocido-01-1024x576.jpg",
+          "bytes": 101564
+        },
+        {
+          "filename": "un-completo-desconocido-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/un-completo-desconocido-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/un-completo-desconocido-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/un-completo-desconocido-04-1024x576.jpg",
+          "bytes": 51287
+        },
+        {
+          "filename": "un-completo-desconocido-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/un-completo-desconocido-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/un-completo-desconocido-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/un-completo-desconocido-02-1024x576.jpg",
+          "bytes": 77569
+        },
+        {
+          "filename": "un-completo-desconocido-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/un-completo-desconocido-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/un-completo-desconocido-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/un-completo-desconocido-03-1024x576.jpg",
+          "bytes": 44817
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El hijo de la lágrima\n\nUn director todo terreno como **James Mangold** se une a la estrella del momento **Timothée Chalamet** para contar un momento de la vida del primer músico en ganar un premio Nobel de literatura: **Bob Dylan**. ***Un completo desconocido*** no es sólo un registro histórico, es además un posicionamiento filosófico.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Ambientada en la vibrante escena musical neoyorquina de principios de los 60´ en pleno revuelo cultural, un enigmático joven de 19 años de Minnesota llega al West Village con su guitarra y un talento revolucionario, destinado a cambiar el curso de la música estadounidense. Mientras entabla sus relaciones más íntimas durante su ascenso a la fama, se siente insatisfecho con el movimiento folk y, negándose a ser encasillado, toma una decisión controversial que resuena culturalmente en todo el mundo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El camino a los premios *Oscar* siempre concentra prodes, esperanzas y lugares comunes. ***Un completo desconocido*** marca muchas de las «características *oscareables*«, ¿pero es más que eso?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/un-completo-desconocido-01-1024x576.jpg)\n\n***Un completo desconocido*** es más que simplemente una búsqueda por llevarse los premios en la jornada de idem. Como la figura de **Bob Dylan** fue más que simplemente un cantante folk con acordes sencillos y letras profundas.\n\nLa historia, basada en un libro, se desarrolla de 1961 a 1965, un momento seminal en Estados Unidos. La guerra contra el racismo que llevo a la muerte de **Malcom X**, el asesinato de **Kennedy**, la crisis de los misiles en *Cuba*… y la llegada de una nueva ola musical en su punto máximo con la aparición de cuatro loquitos en Inglaterra.\n\nTodo esto es anecdótico, y funciona como sostén y melodía para ver el crecimiento de un músico que busca su lugar, aunque no tiene bien claro cuál es.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/un-completo-desconocido-04-1024x576.jpg)\n\nBob Dylan es un rufían, un juglar mentiroso que usa las palabras como dagas. Un eterno inconformista que transmuta su frustración en canciones. Nada es verdad, todo es construcción de ella. **Timothée Chalamet** ofrece una visión algo desprolija del personaje, pero funciona.\n\nEl momento histórico y la eterna lucha entre el conservadurismo y el progresismo rebelde se ve claramente en la lucha de **Pete Seeger**, un cantante folk que busca que ese género se convierta en popular, interpretado de manera hermosa por **Edward Norton**. La búsqueda llena de matices, pero terrenalmente humana, conmueve incluso cuando se equivoca.\n\n**Elle Fanning** y **Monica Barbaro** configuran el triángulo amoroso que guiara las idas y vueltas de Bob intentando encontrar su lugar en el mundo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/un-completo-desconocido-02-1024x576.jpg)\n\nEl arte y vestuario de la Nueva York de fines de 1960 es una suerte de entelequia *aesthetic* que relaja y magnifica la vista en cada plano. Cada edificio, cada instrumento, cada esquina… todo parece salir de un cuidado dominio de Pinterest. El grano y la iluminación lo potencian, llevándolo a un espectáculo audiovisual completo.\n\nEspectáculo que no sería completo sin las canciones. Una playlist infinita de *wholesome*, donde cada inicio de acorde te transporta a algún momento de tu vida… hayas vivido o no esa ola musical. Cada uno de los temas es un clásico absoluto que funciona como herencia de una generación.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/un-completo-desconocido-03-1024x576.jpg)\n\nTodo se resume a los conservadores evitando la ola nueva de la música rock, y a un trovador trotamundos que no se haya en ninguno de esos dos mundos. La aparición de **Johnny Cash** (que el director James Mangold ya retrató en *Johnny & June: Pasión y locura*), interpretado por **Boyd Holbrook**, potencia un multiverso musical que da gusto compartir.\n\n***Un completo desconocido*** no busca sorprender desde su lenguaje, ni ser disruptivo desde su narrativa. Cuenta una historia durante más de dos horas (que no se sienten tales), transportándonos a un mundo en donde los tiempos están cambiando. Una suerte de alquimia de elementos que terminan en una orquesta perfecta."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El hijo de la lágrima\n\nUn director todo terreno como **James Mangold** se une a la estrella del momento **Timothée Chalamet** para contar un momento de la vida del primer músico en ganar un premio Nobel de literatura: **Bob Dylan**. ***Un completo desconocido*** no es sólo un registro histórico, es además un posicionamiento filosófico.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Ambientada en la vibrante escena musical neoyorquina de principios de los 60´ en pleno revuelo cultural, un enigmático joven de 19 años de Minnesota llega al West Village con su guitarra y un talento revolucionario, destinado a cambiar el curso de la música estadounidense. Mientras entabla sus relaciones más íntimas durante su ascenso a la fama, se siente insatisfecho con el movimiento folk y, negándose a ser encasillado, toma una decisión controversial que resuena culturalmente en todo el mundo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El camino a los premios *Oscar* siempre concentra prodes, esperanzas y lugares comunes. ***Un completo desconocido*** marca muchas de las «características *oscareables*«, ¿pero es más que eso?\n\n![]({{INLINE_IMAGE:un-completo-desconocido-01-1024x576.jpg}})\n\n***Un completo desconocido*** es más que simplemente una búsqueda por llevarse los premios en la jornada de idem. Como la figura de **Bob Dylan** fue más que simplemente un cantante folk con acordes sencillos y letras profundas.\n\nLa historia, basada en un libro, se desarrolla de 1961 a 1965, un momento seminal en Estados Unidos. La guerra contra el racismo que llevo a la muerte de **Malcom X**, el asesinato de **Kennedy**, la crisis de los misiles en *Cuba*… y la llegada de una nueva ola musical en su punto máximo con la aparición de cuatro loquitos en Inglaterra.\n\nTodo esto es anecdótico, y funciona como sostén y melodía para ver el crecimiento de un músico que busca su lugar, aunque no tiene bien claro cuál es.\n\n![]({{INLINE_IMAGE:un-completo-desconocido-04-1024x576.jpg}})\n\nBob Dylan es un rufían, un juglar mentiroso que usa las palabras como dagas. Un eterno inconformista que transmuta su frustración en canciones. Nada es verdad, todo es construcción de ella. **Timothée Chalamet** ofrece una visión algo desprolija del personaje, pero funciona.\n\nEl momento histórico y la eterna lucha entre el conservadurismo y el progresismo rebelde se ve claramente en la lucha de **Pete Seeger**, un cantante folk que busca que ese género se convierta en popular, interpretado de manera hermosa por **Edward Norton**. La búsqueda llena de matices, pero terrenalmente humana, conmueve incluso cuando se equivoca.\n\n**Elle Fanning** y **Monica Barbaro** configuran el triángulo amoroso que guiara las idas y vueltas de Bob intentando encontrar su lugar en el mundo.\n\n![]({{INLINE_IMAGE:un-completo-desconocido-02-1024x576.jpg}})\n\nEl arte y vestuario de la Nueva York de fines de 1960 es una suerte de entelequia *aesthetic* que relaja y magnifica la vista en cada plano. Cada edificio, cada instrumento, cada esquina… todo parece salir de un cuidado dominio de Pinterest. El grano y la iluminación lo potencian, llevándolo a un espectáculo audiovisual completo.\n\nEspectáculo que no sería completo sin las canciones. Una playlist infinita de *wholesome*, donde cada inicio de acorde te transporta a algún momento de tu vida… hayas vivido o no esa ola musical. Cada uno de los temas es un clásico absoluto que funciona como herencia de una generación.\n\n![]({{INLINE_IMAGE:un-completo-desconocido-03-1024x576.jpg}})\n\nTodo se resume a los conservadores evitando la ola nueva de la música rock, y a un trovador trotamundos que no se haya en ninguno de esos dos mundos. La aparición de **Johnny Cash** (que el director James Mangold ya retrató en *Johnny & June: Pasión y locura*), interpretado por **Boyd Holbrook**, potencia un multiverso musical que da gusto compartir.\n\n***Un completo desconocido*** no busca sorprender desde su lenguaje, ni ser disruptivo desde su narrativa. Cuenta una historia durante más de dos horas (que no se sienten tales), transportándonos a un mundo en donde los tiempos están cambiando. Una suerte de alquimia de elementos que terminan en una orquesta perfecta."
+        }
+      ]
+    },
+    {
+      "wp_id": 14331,
+      "title": "Catástrofe Inminente: el final de todo",
+      "slug": "catastrofe-inminente-el-final-de-todo",
+      "originalUrl": "https://elian.neftis.tv/cine/catastrofe-inminente-el-final-de-todo/",
+      "publishedAt": "2025-02-01T13:00:00.000Z",
+      "createdAt": "2025-02-01T13:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Andreas Pietschmann",
+          "slug": "andreas-pietschmann"
+        },
+        {
+          "name": "Catástrofe Inminente",
+          "slug": "catastrofe-inminente"
+        },
+        {
+          "name": "Émilie Dequenne",
+          "slug": "emilie-dequenne"
+        },
+        {
+          "name": "Frédéric Jardin",
+          "slug": "frederic-jardin"
+        },
+        {
+          "name": "Lisa Delamar",
+          "slug": "lisa-delamar"
+        },
+        {
+          "name": "Lucas Ebel",
+          "slug": "lucas-ebel"
+        }
+      ],
+      "description": "Una familia navega tranquila cuando el planeta Tierra decide rebelarse y cambiar el orden de los polos, llevando a la destrucción de la mayoría de la humanidad. Catástrofe Inminente busca problematizar sobre los riesgos de nuestro planeta en tiempos de hiperconsumo.",
+      "cover": {
+        "filename": "catastrofe-inminente-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-09/catastrofe-inminente-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/catastrofe-inminente-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/catastrofe-inminente-thumb.jpg",
+        "alt": "",
+        "bytes": 114400
+      },
+      "inlineImages": [
+        {
+          "filename": "catastrofe-inminente-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/catastrofe-inminente-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/catastrofe-inminente-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/catastrofe-inminente-04-1024x576.jpg",
+          "bytes": 89896
+        },
+        {
+          "filename": "catastrofe-inminente-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/catastrofe-inminente-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/catastrofe-inminente-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/catastrofe-inminente-03-1024x576.jpg",
+          "bytes": 84087
+        },
+        {
+          "filename": "catastrofe-inminente-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/catastrofe-inminente-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/catastrofe-inminente-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/catastrofe-inminente-02-1024x576.jpg",
+          "bytes": 74208
+        },
+        {
+          "filename": "catastrofe-inminente-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/catastrofe-inminente-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/catastrofe-inminente-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/catastrofe-inminente-01-1024x576.jpg",
+          "bytes": 89065
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Yo estoy al derecho, dado vuelta estás vos\n\nUna familia navega tranquila cuando el planeta Tierra decide rebelarse y cambiar el orden de los polos, llevando a la destrucción de la mayoría de la humanidad. ***Catástrofe Inminente*** busca problematizar sobre los riesgos de nuestro planeta en tiempos de hiperconsumo.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Una catástrofe sacude el planeta: los polos magnéticos de la Tierra se han invertido. Los océanos han arrasado los continentes, dejando tras de sí un vasto desierto. En este mundo devastado, una familia debe luchar por sobrevivir. Cuando los polos vuelvan a invertirse, será demasiado tarde."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine fantástico siempre supo como dialogar sobre los problemas del presente, mostrando los mundos del mañana. Y en el caso de Catástrofe Inminente eso vuelve a suceder.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/catastrofe-inminente-04-1024x576.jpg)\n\nNunca hago esto, pero debo comenzar posicionándome desde el personalismo: no entiendo lo que el director **Frédéric Jardin** quiso hacer con este proyecto. Desde su alcance es pequeño -se encarga de retratar un fin del mundo desde una familia de cuatro sin mostrar nada de lo que ocurre alrededor-, pero luego se mete de lleno en unos paisajes gigantescos y complejos.\n\nAcostumbrado a diferenciar entre cintas independientes, de mediano presupuesto y blockbusters, Catástrofe Inminente podría estar entre las primeras dos categorías, pero sin querer nunca bajarse del lugar de super-producción. Una rara avis.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/catastrofe-inminente-03-1024x576.jpg)\n\nEl verosimil es algo endeble: una familia navega cuando comienzan a sentirse extraños, y una tormenta fuera de todo pronóstico los coloca con su barco en el medio de un desierto. ¿La explicación? La Tierra enloqueció y decidió torcer ambos polos. Lo que era agua ahora es desierto y viceversa.\n\n¿Cómo sobrevivió esta familia en un barquito a tamaño evento cataclísmico? Bueno… Allí no radica el *quid* de la cuestión. Lo que busca el director es hablar sobre lo que la humanidad está haciendo con nuestro propio planeta y entre nosotros mismos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/catastrofe-inminente-02-1024x576.jpg)\n\nLa familia, compuesta por **Andreas Pietschmann** (conocido por la serie *Dark*), **Émilie Dequenne**, **Lucas Ebel** y **Lisa Delamar** deberá entender su lugar en este nuevo mundo, donde nada parece tener sentido. Cuándo todo es peligroso, vivir es un milagro.\n\nLa idea celular de una familia se siente justificada, ya que la construcción dramática es casi nula. Son ellos: los padres se aman, los hermanos se detestan… la idea no es construir desde los personajes sino desde la acción en esta nueva realidad.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/catastrofe-inminente-01-1024x576.jpg)\n\nLa humanidad como peligro aparece, al igual que otros géneros post-apocalípticos, pero también la figura del monstruo, con unos seres de las profundidades que vuelven para poner boca arriba el mundo. Todo en una suerte de trampa de tiempo donde los polos volverán a modificarse y el desierto será oceáno.\n\nCatástrofe Inminente tiene imágenes potentes y momentos tensionantes. Algunos enganches de montaje se sienten desprolijos, pero lo suple con unos paños de imágenes que parecen salidas de un museo. El arte como modelo de denuncia social apocalíptica, en el medio del fin del mundo."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Yo estoy al derecho, dado vuelta estás vos\n\nUna familia navega tranquila cuando el planeta Tierra decide rebelarse y cambiar el orden de los polos, llevando a la destrucción de la mayoría de la humanidad. ***Catástrofe Inminente*** busca problematizar sobre los riesgos de nuestro planeta en tiempos de hiperconsumo.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Una catástrofe sacude el planeta: los polos magnéticos de la Tierra se han invertido. Los océanos han arrasado los continentes, dejando tras de sí un vasto desierto. En este mundo devastado, una familia debe luchar por sobrevivir. Cuando los polos vuelvan a invertirse, será demasiado tarde."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine fantástico siempre supo como dialogar sobre los problemas del presente, mostrando los mundos del mañana. Y en el caso de Catástrofe Inminente eso vuelve a suceder.\n\n![]({{INLINE_IMAGE:catastrofe-inminente-04-1024x576.jpg}})\n\nNunca hago esto, pero debo comenzar posicionándome desde el personalismo: no entiendo lo que el director **Frédéric Jardin** quiso hacer con este proyecto. Desde su alcance es pequeño -se encarga de retratar un fin del mundo desde una familia de cuatro sin mostrar nada de lo que ocurre alrededor-, pero luego se mete de lleno en unos paisajes gigantescos y complejos.\n\nAcostumbrado a diferenciar entre cintas independientes, de mediano presupuesto y blockbusters, Catástrofe Inminente podría estar entre las primeras dos categorías, pero sin querer nunca bajarse del lugar de super-producción. Una rara avis.\n\n![]({{INLINE_IMAGE:catastrofe-inminente-03-1024x576.jpg}})\n\nEl verosimil es algo endeble: una familia navega cuando comienzan a sentirse extraños, y una tormenta fuera de todo pronóstico los coloca con su barco en el medio de un desierto. ¿La explicación? La Tierra enloqueció y decidió torcer ambos polos. Lo que era agua ahora es desierto y viceversa.\n\n¿Cómo sobrevivió esta familia en un barquito a tamaño evento cataclísmico? Bueno… Allí no radica el *quid* de la cuestión. Lo que busca el director es hablar sobre lo que la humanidad está haciendo con nuestro propio planeta y entre nosotros mismos.\n\n![]({{INLINE_IMAGE:catastrofe-inminente-02-1024x576.jpg}})\n\nLa familia, compuesta por **Andreas Pietschmann** (conocido por la serie *Dark*), **Émilie Dequenne**, **Lucas Ebel** y **Lisa Delamar** deberá entender su lugar en este nuevo mundo, donde nada parece tener sentido. Cuándo todo es peligroso, vivir es un milagro.\n\nLa idea celular de una familia se siente justificada, ya que la construcción dramática es casi nula. Son ellos: los padres se aman, los hermanos se detestan… la idea no es construir desde los personajes sino desde la acción en esta nueva realidad.\n\n![]({{INLINE_IMAGE:catastrofe-inminente-01-1024x576.jpg}})\n\nLa humanidad como peligro aparece, al igual que otros géneros post-apocalípticos, pero también la figura del monstruo, con unos seres de las profundidades que vuelven para poner boca arriba el mundo. Todo en una suerte de trampa de tiempo donde los polos volverán a modificarse y el desierto será oceáno.\n\nCatástrofe Inminente tiene imágenes potentes y momentos tensionantes. Algunos enganches de montaje se sienten desprolijos, pero lo suple con unos paños de imágenes que parecen salidas de un museo. El arte como modelo de denuncia social apocalíptica, en el medio del fin del mundo."
+        }
+      ]
+    },
+    {
+      "wp_id": 14329,
+      "title": "Cónclave: Juego de tronos papal",
+      "slug": "conclave-juego-de-tronos-papal",
+      "originalUrl": "https://elian.neftis.tv/cine/conclave-juego-de-tronos-papal/",
+      "publishedAt": "2025-01-31T21:00:00.000Z",
+      "createdAt": "2025-01-31T21:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Conclave",
+          "slug": "conclave-2"
+        },
+        {
+          "name": "Cónclave",
+          "slug": "conclave"
+        },
+        {
+          "name": "Edward Berger",
+          "slug": "edward-berger"
+        },
+        {
+          "name": "Isabella Rossellini",
+          "slug": "isabella-rossellini"
+        },
+        {
+          "name": "John Lithgow",
+          "slug": "john-lithgow"
+        },
+        {
+          "name": "Ralph Fiennes",
+          "slug": "ralph-fiennes"
+        },
+        {
+          "name": "Stanley Tucci",
+          "slug": "stanley-tucci"
+        }
+      ],
+      "description": "El rey ha muerto… larga vida al rey. Cuando el Papa fallece, comienza la rosca eterna por ocupar uno de los puestos más importantes de poder en todo occidente. Cónclave dialoga con la actualidad desde el espacio de pensar «¿qué determina al líder definitivo hoy?».",
+      "cover": {
+        "filename": "conclave-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-09/conclave-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/conclave-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/conclave-thumb.jpg",
+        "alt": "",
+        "bytes": 88175
+      },
+      "inlineImages": [
+        {
+          "filename": "conclave-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/conclave-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/conclave-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/conclave-04-1024x576.jpg",
+          "bytes": 84532
+        },
+        {
+          "filename": "conclave-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/conclave-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/conclave-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/conclave-02-1024x576.jpg",
+          "bytes": 73880
+        },
+        {
+          "filename": "conclave-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/conclave-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/conclave-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/conclave-01-1024x576.jpg",
+          "bytes": 72876
+        },
+        {
+          "filename": "conclave-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/conclave-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/conclave-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/conclave-03-1024x576.jpg",
+          "bytes": 63936
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La rosca pontífica\n\nEl rey ha muerto… larga vida al rey. Cuando el Papa fallece, comienza la rosca eterna por ocupar uno de los puestos más importantes de poder en todo occidente. ***Cónclave*** dialoga con la actualidad desde el espacio de pensar «¿qué determina al líder definitivo hoy?».\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Tras la inesperada muerte del Sumo Pontífice, el cardenal Lawrence (Ralph Fiennes) es designado como responsable para liderar uno de los rituales más secretos y antiguos del mundo: la elección de un nuevo Papa. Cuando los líderes más poderosos de la Iglesia Católica se reúnen en los salones del Vaticano, Lawrence se ve atrapado dentro de una compleja conspiración a la vez que descubre un secreto que podría sacudir los cimientos de la Iglesia."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El rito de elegir un nuevo Papa es conocido por Argentina, debido a la presencia de un coterraneo en el trono. ¿Pero qué ocurre en esas elecciones hasta llegar al humo blanco?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/conclave-04-1024x576.jpg)\n\nNada existe más intoxicante que el poder. Cuánto más cerca de él, mayor la atracción a las mentiras, la rosca política y la paranoia. Es una droga peligrosa que corrompe a todos por igual. Imaginen la elección para llegar al nuevo Papa de toda la iglesia Católica, Apostólica y Romana de Occidente.\n\nLa obra dirigida por **Edward Berger** apela al foco del juego de poder alrededor de la elección. Cada mirada, frase, lleva y trae de información es lo que configura el relato. No importa tanto el lugar específico, sino como se refleja la humanidad en esa decisión.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/conclave-02-1024x576.jpg)\n\nPorque el problema de la elección entre Cardenales (los más fuertes debajo del Papa) es que la moralidad comienza a convertirse en un elemento indiscutiblemente necesario para aglutinar y congregar. No estamos hablando de cualquier lider, sino del de la religión más convocante.\n\n¿Y cómo juega el progresismo y el conservadurismo? ¿Qué sucede con los escándalos que llevaron a la renuncia de **Joseph Aloisius Ratzinger** en 2013? ¿Estamos a la vera de un nuevo catolicismo? Cónclave es una suerte de bibliografía actual sobre la concepción del lider perfecto en tiempos de post-modernismo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/conclave-01-1024x576.jpg)\n\nUn elenco maravilloso, liderado por **Ralph Fiennes**, y que tiene entre sus participantes a figuras como **Stanley Tucci, John Lithgow** o **Isabella Rossellini**, aprovecha para jugar a la entrevista de trabajo definitiva. La elección debe ser absoluta, la rendición del bando contrario debe ser total, ¿cómo se tejen las alianzas?\n\nCon susurros e intrigas palaciegas, nos deslumbramos con los espacios pornográficamente bellos del Vaticano. Cada conversación, caminata o discusión nos lleva a lugares de colores, mármoles y columnas que nos recuerdan lo pequeños que somos como seres seculares.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/conclave-03-1024x576.jpg)\n\nCónclave es un entretenimiento ideal para los *gordos-real-politik*, una versión santa de *Game of Thrones* o *House of Cards*, dónde se cumplen a rajatabla cada uno de los elementos indispensables del género: el líder carismático, el conservador con peso político, el comodín que nadie esperaba, el progresista con secretos…\n\nY también la figura de la mujer, que -aunque parezca dejada de lado- permite unir los puntos sueltos de una tela que no deja de tironear para diferentes lugares al mismo tiempo. Cómo nosotros no entendemos el mundo hoy, los Cardenales tampoco entienden para dónde va la religión.\n\nCónclave es una de las favoritas del Óscar porque llena todos los casilleros correctos: una historia realista, un elenco de excelencia, una calidad cinematográfica alta en fotografía y arte, pero sobre todo una temática que acerca a todos los espectadores a la pantalla. Como polillas al fuego, como creyentes a una iglesia."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La rosca pontífica\n\nEl rey ha muerto… larga vida al rey. Cuando el Papa fallece, comienza la rosca eterna por ocupar uno de los puestos más importantes de poder en todo occidente. ***Cónclave*** dialoga con la actualidad desde el espacio de pensar «¿qué determina al líder definitivo hoy?».\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Tras la inesperada muerte del Sumo Pontífice, el cardenal Lawrence (Ralph Fiennes) es designado como responsable para liderar uno de los rituales más secretos y antiguos del mundo: la elección de un nuevo Papa. Cuando los líderes más poderosos de la Iglesia Católica se reúnen en los salones del Vaticano, Lawrence se ve atrapado dentro de una compleja conspiración a la vez que descubre un secreto que podría sacudir los cimientos de la Iglesia."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El rito de elegir un nuevo Papa es conocido por Argentina, debido a la presencia de un coterraneo en el trono. ¿Pero qué ocurre en esas elecciones hasta llegar al humo blanco?\n\n![]({{INLINE_IMAGE:conclave-04-1024x576.jpg}})\n\nNada existe más intoxicante que el poder. Cuánto más cerca de él, mayor la atracción a las mentiras, la rosca política y la paranoia. Es una droga peligrosa que corrompe a todos por igual. Imaginen la elección para llegar al nuevo Papa de toda la iglesia Católica, Apostólica y Romana de Occidente.\n\nLa obra dirigida por **Edward Berger** apela al foco del juego de poder alrededor de la elección. Cada mirada, frase, lleva y trae de información es lo que configura el relato. No importa tanto el lugar específico, sino como se refleja la humanidad en esa decisión.\n\n![]({{INLINE_IMAGE:conclave-02-1024x576.jpg}})\n\nPorque el problema de la elección entre Cardenales (los más fuertes debajo del Papa) es que la moralidad comienza a convertirse en un elemento indiscutiblemente necesario para aglutinar y congregar. No estamos hablando de cualquier lider, sino del de la religión más convocante.\n\n¿Y cómo juega el progresismo y el conservadurismo? ¿Qué sucede con los escándalos que llevaron a la renuncia de **Joseph Aloisius Ratzinger** en 2013? ¿Estamos a la vera de un nuevo catolicismo? Cónclave es una suerte de bibliografía actual sobre la concepción del lider perfecto en tiempos de post-modernismo.\n\n![]({{INLINE_IMAGE:conclave-01-1024x576.jpg}})\n\nUn elenco maravilloso, liderado por **Ralph Fiennes**, y que tiene entre sus participantes a figuras como **Stanley Tucci, John Lithgow** o **Isabella Rossellini**, aprovecha para jugar a la entrevista de trabajo definitiva. La elección debe ser absoluta, la rendición del bando contrario debe ser total, ¿cómo se tejen las alianzas?\n\nCon susurros e intrigas palaciegas, nos deslumbramos con los espacios pornográficamente bellos del Vaticano. Cada conversación, caminata o discusión nos lleva a lugares de colores, mármoles y columnas que nos recuerdan lo pequeños que somos como seres seculares.\n\n![]({{INLINE_IMAGE:conclave-03-1024x576.jpg}})\n\nCónclave es un entretenimiento ideal para los *gordos-real-politik*, una versión santa de *Game of Thrones* o *House of Cards*, dónde se cumplen a rajatabla cada uno de los elementos indispensables del género: el líder carismático, el conservador con peso político, el comodín que nadie esperaba, el progresista con secretos…\n\nY también la figura de la mujer, que -aunque parezca dejada de lado- permite unir los puntos sueltos de una tela que no deja de tironear para diferentes lugares al mismo tiempo. Cómo nosotros no entendemos el mundo hoy, los Cardenales tampoco entienden para dónde va la religión.\n\nCónclave es una de las favoritas del Óscar porque llena todos los casilleros correctos: una historia realista, un elenco de excelencia, una calidad cinematográfica alta en fotografía y arte, pero sobre todo una temática que acerca a todos los espectadores a la pantalla. Como polillas al fuego, como creyentes a una iglesia."
+        }
+      ]
+    },
+    {
+      "wp_id": 14316,
+      "title": "Un dolor real: las penas son de nosotros, las vaquitas son ajenas",
+      "slug": "un-dolor-real-las-penas-son-de-nosotros-las-vaquitas-son-ajenas",
+      "originalUrl": "https://elian.neftis.tv/cine/un-dolor-real-las-penas-son-de-nosotros-las-vaquitas-son-ajenas/",
+      "publishedAt": "2025-01-24T17:00:00.000Z",
+      "createdAt": "2025-01-24T17:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Jesse Eisenberg",
+          "slug": "jesse-eisenberg"
+        },
+        {
+          "name": "Kieran Culkin",
+          "slug": "kieran-culkin"
+        },
+        {
+          "name": "Un dolor real",
+          "slug": "un-dolor-real"
+        }
+      ],
+      "description": "Jesse Eisenberg dirige su primer largometraje, conectando con su propia experiencia. El dolor, la transformación, el viaje como descubrimiento y un Kieran Culkin espectacular, convierten a Un dolor real en una hermosa fábula sobre la sanación.",
+      "cover": {
+        "filename": "un-dolor-real-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-09/un-dolor-real-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/un-dolor-real-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/un-dolor-real-thumbnail.jpg",
+        "alt": "",
+        "bytes": 109341
+      },
+      "inlineImages": [
+        {
+          "filename": "un-dolor-real-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/un-dolor-real-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/un-dolor-real-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/un-dolor-real-04-1024x576.jpg",
+          "bytes": 89349
+        },
+        {
+          "filename": "un-dolor-real-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/un-dolor-real-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/un-dolor-real-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/un-dolor-real-02-1024x576.jpg",
+          "bytes": 78126
+        },
+        {
+          "filename": "un-dolor-real-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/un-dolor-real-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/un-dolor-real-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/un-dolor-real-03-1024x576.jpg",
+          "bytes": 72868
+        },
+        {
+          "filename": "un-dolor-real-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/un-dolor-real-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/un-dolor-real-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/un-dolor-real-01-1024x576.jpg",
+          "bytes": 76878
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La transformación de Jesse Eisenberg en Woody Allen\n\n**Jesse Eisenberg** dirige su primer largometraje, conectando con su propia experiencia. El dolor, la transformación, el viaje como descubrimiento y un **Kieran Culkin** espectacular, convierten a ***Un dolor real*** en una hermosa fábula sobre la sanación.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un dolor real cuenta la historia de David (Jesse Eisenberg) y Benji (Kieran Culkin), dos primos disparejos que se reúnen para hacer un viaje a través de Polonia para honrar a su querida abuela. La aventura da un giro cuando las viejas tensiones de la improbable dupla resurgen en el contexto de su historia familiar."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Cada familia es un mundo, y cada persona un universo. En estas contradicciones, asperezas o cariño se pueden encontrar miles de historias por contar. ***Un dolor real*** es una de ellas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/un-dolor-real-04-1024x576.jpg)\n\n**Ismael Serrano** decía en una de sus canciones: «Los viajes que trajeron a otros, vistiendo nuestros cuerpos», problematizando sobre el poder transformador de salir del espacio de confort o conocimiento. Pero también el tiempo hace lo suyo.\n\n**Jesse Eisenberg** y **Kieran Culkin** son primos alejados. Vivencias diferentes los convirtieron en personas renovadas, y en esa diferencia se desconocen. Pero un aglutinante aparece, de esos tristes y transformadores: la muerte de su abuela.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/un-dolor-real-02-1024x576.jpg)\n\nUno formó una familia y se siente a gusto en su aburguesamiento, el otro es un agente libre que parece disfrutar de vivir en aeropuertos. Los únicos elementos que los unen son la sangre y el amor hacia la figura que cada uno formó de su abuela.\n\nEn esta lucha de subjetividades ninguno intenta conectar con la nueva realidad del otro, pero la organización de un viaje a Polonia para conocer el lugar de nacimiento de la recientemente fallecida es la excusa perfecta para volver a conocerse.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/un-dolor-real-03-1024x576.jpg)\n\nUn dolor real aborda diferentes tipos de dolores. El dolor histórico del exterminio nazi al pueblo judío, el dolor de la pérdida de un ser querido, el dolor de una sociedad que no recibe con brazos abiertos a quienes padecen enfermedades de índole mental.\n\nVivir el día a día también se convierte en un dolor real.\n\nPero todo podría ser exagerado y obvio. Y acá la labor de Eisenberg como director y guionista se nota mucho: la sutileza, la falta de victimización y el respeto hacia su propio pasado nos sumerge en una suerte de rito iniciático de conocimiento. Nos entrega un par de anteojos nuevos para volver a observar lo ya conocido.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/un-dolor-real-01-1024x576.jpg)\n\nLo mismo con el papel de Culkin. La cantidad de matices que tiene el personaje lo convierten en un actante tridimensional capaz de sorprender, emocionar, indignar o empatizar. Un agente del caos de los sentimientos, que nunca define de qué lado de la historia quiere estar. Es héroe y villano al mismo tiempo.\n\nEl grupo de personajes secundarios que acompañan, enaltecen la receta del director. Su presencia real no sólo justifica el desarrollo de los protagonistas, sino que nos permiten discutir en disidencia o conocordancia. Cada uno de ellos cumple un rol a la hora de conectar.\n\nEl clímax de Un dolor real es muy inteligente. Porque ocurre luego de recorrer un campo de concentración, por lo que la búsqueda se aleja de ese dolor acentuado y potente, para interpretar la despedida desde la nostalgia y la reconciliación con nuestros nuevos familiares. Una obra pequeña y gigante al mismo tiempo."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La transformación de Jesse Eisenberg en Woody Allen\n\n**Jesse Eisenberg** dirige su primer largometraje, conectando con su propia experiencia. El dolor, la transformación, el viaje como descubrimiento y un **Kieran Culkin** espectacular, convierten a ***Un dolor real*** en una hermosa fábula sobre la sanación.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un dolor real cuenta la historia de David (Jesse Eisenberg) y Benji (Kieran Culkin), dos primos disparejos que se reúnen para hacer un viaje a través de Polonia para honrar a su querida abuela. La aventura da un giro cuando las viejas tensiones de la improbable dupla resurgen en el contexto de su historia familiar."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Cada familia es un mundo, y cada persona un universo. En estas contradicciones, asperezas o cariño se pueden encontrar miles de historias por contar. ***Un dolor real*** es una de ellas.\n\n![]({{INLINE_IMAGE:un-dolor-real-04-1024x576.jpg}})\n\n**Ismael Serrano** decía en una de sus canciones: «Los viajes que trajeron a otros, vistiendo nuestros cuerpos», problematizando sobre el poder transformador de salir del espacio de confort o conocimiento. Pero también el tiempo hace lo suyo.\n\n**Jesse Eisenberg** y **Kieran Culkin** son primos alejados. Vivencias diferentes los convirtieron en personas renovadas, y en esa diferencia se desconocen. Pero un aglutinante aparece, de esos tristes y transformadores: la muerte de su abuela.\n\n![]({{INLINE_IMAGE:un-dolor-real-02-1024x576.jpg}})\n\nUno formó una familia y se siente a gusto en su aburguesamiento, el otro es un agente libre que parece disfrutar de vivir en aeropuertos. Los únicos elementos que los unen son la sangre y el amor hacia la figura que cada uno formó de su abuela.\n\nEn esta lucha de subjetividades ninguno intenta conectar con la nueva realidad del otro, pero la organización de un viaje a Polonia para conocer el lugar de nacimiento de la recientemente fallecida es la excusa perfecta para volver a conocerse.\n\n![]({{INLINE_IMAGE:un-dolor-real-03-1024x576.jpg}})\n\nUn dolor real aborda diferentes tipos de dolores. El dolor histórico del exterminio nazi al pueblo judío, el dolor de la pérdida de un ser querido, el dolor de una sociedad que no recibe con brazos abiertos a quienes padecen enfermedades de índole mental.\n\nVivir el día a día también se convierte en un dolor real.\n\nPero todo podría ser exagerado y obvio. Y acá la labor de Eisenberg como director y guionista se nota mucho: la sutileza, la falta de victimización y el respeto hacia su propio pasado nos sumerge en una suerte de rito iniciático de conocimiento. Nos entrega un par de anteojos nuevos para volver a observar lo ya conocido.\n\n![]({{INLINE_IMAGE:un-dolor-real-01-1024x576.jpg}})\n\nLo mismo con el papel de Culkin. La cantidad de matices que tiene el personaje lo convierten en un actante tridimensional capaz de sorprender, emocionar, indignar o empatizar. Un agente del caos de los sentimientos, que nunca define de qué lado de la historia quiere estar. Es héroe y villano al mismo tiempo.\n\nEl grupo de personajes secundarios que acompañan, enaltecen la receta del director. Su presencia real no sólo justifica el desarrollo de los protagonistas, sino que nos permiten discutir en disidencia o conocordancia. Cada uno de ellos cumple un rol a la hora de conectar.\n\nEl clímax de Un dolor real es muy inteligente. Porque ocurre luego de recorrer un campo de concentración, por lo que la búsqueda se aleja de ese dolor acentuado y potente, para interpretar la despedida desde la nostalgia y la reconciliación con nuestros nuevos familiares. Una obra pequeña y gigante al mismo tiempo."
+        }
+      ]
+    },
+    {
+      "wp_id": 14314,
+      "title": "Emilia Pérez: la falta de cortesía en la tolerancia",
+      "slug": "emilia-perez-la-falta-de-cortesia-en-la-tolerancia",
+      "originalUrl": "https://elian.neftis.tv/cine/emilia-perez-la-falta-de-cortesia-en-la-tolerancia/",
+      "publishedAt": "2025-01-24T16:00:00.000Z",
+      "createdAt": "2025-01-24T16:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Emilia Pérez",
+          "slug": "emilia-perez"
+        },
+        {
+          "name": "Jacques Audiard",
+          "slug": "jacques-audiard"
+        },
+        {
+          "name": "Karla Sofía Gascón",
+          "slug": "karla-sofia-gascon"
+        },
+        {
+          "name": "Selena Gomez",
+          "slug": "selena-gomez"
+        },
+        {
+          "name": "Zoe Saldaña",
+          "slug": "zoe-saldana-2"
+        }
+      ],
+      "description": "El cine existe para retratar, incomodar, despertar emociones o construir puentes. Desde la creación de los relatos, nos configuramos como sociedad narrándonos, intentando comprender el mundo que nos rodea. Y a veces sale mal, como en el caso de Emilia Pérez.",
+      "cover": {
+        "filename": "emilia-perez-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-09/emilia-perez-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/emilia-perez-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/emilia-perez-thumbnail.jpg",
+        "alt": "",
+        "bytes": 94230
+      },
+      "inlineImages": [
+        {
+          "filename": "emilia-perez-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/emilia-perez-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/emilia-perez-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/emilia-perez-04-1024x576.jpg",
+          "bytes": 104743
+        },
+        {
+          "filename": "emilia-perez-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/emilia-perez-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/emilia-perez-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/emilia-perez-03-1024x576.jpg",
+          "bytes": 45296
+        },
+        {
+          "filename": "emilia-perez-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/emilia-perez-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/emilia-perez-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/emilia-perez-02-1024x576.jpg",
+          "bytes": 56449
+        },
+        {
+          "filename": "emilia-perez-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/emilia-perez-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/emilia-perez-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/emilia-perez-01-1024x576.jpg",
+          "bytes": 129139
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una derrota en la batalla cultural\n\nEl cine existe para retratar, incomodar, despertar emociones o construir puentes. Desde la creación de los relatos, nos configuramos como sociedad narrándonos, intentando comprender el mundo que nos rodea. Y a veces sale mal, como en el caso de ***Emilia Pérez***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En el México contemporáneo, la talentosa pero infravalorada abogada Rita se encuentra atrapada en una rutina sofocante trabajando para una firma que prefiere encubrir crímenes antes que hacer justicia. Todo cambia cuando recibe una oferta insólita de Juan «Manitas» Del Monte, el peligroso líder de un cartel que quiere dejar atrás su vida de violencia y finalmente convertirse en quien siempre ha soñado ser: una mujer."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "No, no vamos a criticar el español de **Selena Gomez**, ni hablaremos de su pinche vulva. Vamos a problematizar sobre la oportunidad desperdiciada de ***Emilia Pérez*** en tiempos de LA batalla cultural.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/emilia-perez-04-1024x576.jpg)\n\nEl concepto de la otredad se discute hace siglos. La idea de entender que existen otros, que son diferentes -o peligrosamente similares- nos pone en la incomodidad de entender que no somos una isla.\n\nCómo seres humanos evolucionamos y a través del raciocinio conformamos nuestras sociedades y culturas, y cuando algo nuevo aparece solemos ponerlo en términos de evolucionados o involucionados. Pasó con la invasión europea a América durante el siglo XV, y pasa hoy con ciertos países de latinoamérica.\n\nEmilia Pérez, quizás sin buscarlo, se convierte en una justificación a la involución latinoamericana frente a otros países del mundo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/emilia-perez-03-1024x576.jpg)\n\nImaginen a un alemán realizando un musical sobre los desaparecidos de Argentina, en donde Rafael Videla se alía con Victoria Villarruel para hacerse un cambio de género, para acto seguido sentirse culpable por las miles de personas que arrojó al mar atados de pies y manos.\n\nY que la película lo reivindique desde ese lugar de culpa.\n\n**Jacques Audiard**, el director francés de la película, nunca viajó a México. Desconoce del tema, desconoce la idiosincrasia y el idioma del lugar que retrata. Es un europeo hablando de latinoamérica como inferiores desde la otredad de la ignorancia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/emilia-perez-02-1024x576.jpg)\n\nSi hubiese realizado una obra exagerada, grotesca o desvergonzada, otra hubiese sido la recepción. Hay una extraña unanimidad (en tiempos de binarismos extremos) en la molestia hacia la búsqueda. Algunos cayendo en lo simplista -la falta de conocimiento del español de una de sus protagonistas- y otros yendo demasiado al sobre-análisis.\n\nSi se busca encontrar un resquicio moral para cambiar el mundo a través del arte, hay que conocer el símbolo que se utilizará como vector de contagio. Sino, la marea de regreso se comporta como un tsunami de odio que termina perjudicando aún más a los objetos -ya profundamente- estigmatizados.\n\nHoy hay un grupo muy ruidoso con acceso a una voz que antes tenía menos repercusión, con ganas de hablar de lo mal que está que existan personas trans, que los mexicanos son todos narcotraficantes o que las mujeres son todas mentirosas. El racismo como forma de vida.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/emilia-perez-01-1024x576.jpg)\n\nEmilia Pérez tiene momentos musicales con buenas búsquedas visuales, pero las canciones al haber sido escritas al inglés y traducidas con Google Translate, no respetan métrica, cadencia, sentido, o musicalidad. ¿Cuánto costaba contratar a un perfil experto que las adapte? La soberbia como modo de acción.\n\n**Karla Sofía Gascón** y **Zoe Saldaña**, hacen lo que pueden mientras que Selena Gomez aparece poco. La brújula moral averiada del director hace que dejemos de empatizar con ambas protagonistas, mientras que el resto del elenco aparecen y desaparecen como piezas de baile de un burdel exagerado y obvio.\n\nEmilia Pérez con todas sus nominaciones termina dándole de comer a una minoría ruidosa «anti-woke» que encuentra en este adefesio moral un espacio para canalizar todas sus crapulencias. Demostrando también, lo poco que trabaja el jurado en su búsqueda audiovisual. Ni olvido ni perdón."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una derrota en la batalla cultural\n\nEl cine existe para retratar, incomodar, despertar emociones o construir puentes. Desde la creación de los relatos, nos configuramos como sociedad narrándonos, intentando comprender el mundo que nos rodea. Y a veces sale mal, como en el caso de ***Emilia Pérez***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En el México contemporáneo, la talentosa pero infravalorada abogada Rita se encuentra atrapada en una rutina sofocante trabajando para una firma que prefiere encubrir crímenes antes que hacer justicia. Todo cambia cuando recibe una oferta insólita de Juan «Manitas» Del Monte, el peligroso líder de un cartel que quiere dejar atrás su vida de violencia y finalmente convertirse en quien siempre ha soñado ser: una mujer."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "No, no vamos a criticar el español de **Selena Gomez**, ni hablaremos de su pinche vulva. Vamos a problematizar sobre la oportunidad desperdiciada de ***Emilia Pérez*** en tiempos de LA batalla cultural.\n\n![]({{INLINE_IMAGE:emilia-perez-04-1024x576.jpg}})\n\nEl concepto de la otredad se discute hace siglos. La idea de entender que existen otros, que son diferentes -o peligrosamente similares- nos pone en la incomodidad de entender que no somos una isla.\n\nCómo seres humanos evolucionamos y a través del raciocinio conformamos nuestras sociedades y culturas, y cuando algo nuevo aparece solemos ponerlo en términos de evolucionados o involucionados. Pasó con la invasión europea a América durante el siglo XV, y pasa hoy con ciertos países de latinoamérica.\n\nEmilia Pérez, quizás sin buscarlo, se convierte en una justificación a la involución latinoamericana frente a otros países del mundo.\n\n![]({{INLINE_IMAGE:emilia-perez-03-1024x576.jpg}})\n\nImaginen a un alemán realizando un musical sobre los desaparecidos de Argentina, en donde Rafael Videla se alía con Victoria Villarruel para hacerse un cambio de género, para acto seguido sentirse culpable por las miles de personas que arrojó al mar atados de pies y manos.\n\nY que la película lo reivindique desde ese lugar de culpa.\n\n**Jacques Audiard**, el director francés de la película, nunca viajó a México. Desconoce del tema, desconoce la idiosincrasia y el idioma del lugar que retrata. Es un europeo hablando de latinoamérica como inferiores desde la otredad de la ignorancia.\n\n![]({{INLINE_IMAGE:emilia-perez-02-1024x576.jpg}})\n\nSi hubiese realizado una obra exagerada, grotesca o desvergonzada, otra hubiese sido la recepción. Hay una extraña unanimidad (en tiempos de binarismos extremos) en la molestia hacia la búsqueda. Algunos cayendo en lo simplista -la falta de conocimiento del español de una de sus protagonistas- y otros yendo demasiado al sobre-análisis.\n\nSi se busca encontrar un resquicio moral para cambiar el mundo a través del arte, hay que conocer el símbolo que se utilizará como vector de contagio. Sino, la marea de regreso se comporta como un tsunami de odio que termina perjudicando aún más a los objetos -ya profundamente- estigmatizados.\n\nHoy hay un grupo muy ruidoso con acceso a una voz que antes tenía menos repercusión, con ganas de hablar de lo mal que está que existan personas trans, que los mexicanos son todos narcotraficantes o que las mujeres son todas mentirosas. El racismo como forma de vida.\n\n![]({{INLINE_IMAGE:emilia-perez-01-1024x576.jpg}})\n\nEmilia Pérez tiene momentos musicales con buenas búsquedas visuales, pero las canciones al haber sido escritas al inglés y traducidas con Google Translate, no respetan métrica, cadencia, sentido, o musicalidad. ¿Cuánto costaba contratar a un perfil experto que las adapte? La soberbia como modo de acción.\n\n**Karla Sofía Gascón** y **Zoe Saldaña**, hacen lo que pueden mientras que Selena Gomez aparece poco. La brújula moral averiada del director hace que dejemos de empatizar con ambas protagonistas, mientras que el resto del elenco aparecen y desaparecen como piezas de baile de un burdel exagerado y obvio.\n\nEmilia Pérez con todas sus nominaciones termina dándole de comer a una minoría ruidosa «anti-woke» que encuentra en este adefesio moral un espacio para canalizar todas sus crapulencias. Demostrando también, lo poco que trabaja el jurado en su búsqueda audiovisual. Ni olvido ni perdón."
+        }
+      ]
+    },
+    {
+      "wp_id": 14289,
+      "title": "Seven: Los Siete Pecados Capitales – Retrato de un asesino",
+      "slug": "seven-los-siete-pecados-capitales-retrato-de-un-asesino",
+      "originalUrl": "https://elian.neftis.tv/cine/seven-los-siete-pecados-capitales-retrato-de-un-asesino/",
+      "publishedAt": "2025-01-24T13:00:00.000Z",
+      "createdAt": "2025-01-24T13:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "brad pitt",
+          "slug": "brad-pitt"
+        },
+        {
+          "name": "David Fincher",
+          "slug": "david-fincher"
+        },
+        {
+          "name": "Gwyneth Paltrow",
+          "slug": "gwyneth-paltrow"
+        },
+        {
+          "name": "Kevin Spacey",
+          "slug": "kevin-spacey"
+        },
+        {
+          "name": "Los Siete Pecados Capitales",
+          "slug": "los-siete-pecados-capitales"
+        },
+        {
+          "name": "Morgan Freeman",
+          "slug": "morgan-freeman"
+        },
+        {
+          "name": "Seven",
+          "slug": "seven"
+        },
+        {
+          "name": "Seven: Los Siete Pecados Capitales",
+          "slug": "seven-los-siete-pecados-capitales"
+        }
+      ],
+      "description": "Una ciudad oscura, violenta y lluviosa alberga lo peor de la sociedad. En este lugar dos detectives enfrentan atrocidades casi bíblicas cuando un asesino serial decide poner un intrincado plan en marcha. Seven: Los Siete Pecados Capitales, la segunda película de David Fincher, vuelve a los cines.",
+      "cover": {
+        "filename": "seven-thumbnail-1.jpg",
+        "localPath": "cms/data/uploads/batch-09/seven-thumbnail-1.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/seven-thumbnail-1.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/seven-thumbnail-1.jpg",
+        "alt": "",
+        "bytes": 106416
+      },
+      "inlineImages": [
+        {
+          "filename": "seven-01-1-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/seven-01-1-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/seven-01-1-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/seven-01-1-1024x576.jpg",
+          "bytes": 69909
+        },
+        {
+          "filename": "seven-03-1-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/seven-03-1-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/seven-03-1-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/seven-03-1-1024x576.jpg",
+          "bytes": 79469
+        },
+        {
+          "filename": "seven-02-1-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/seven-02-1-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/seven-02-1-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/seven-02-1-1024x576.jpg",
+          "bytes": 68908
+        },
+        {
+          "filename": "seven-04-1-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/seven-04-1-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/seven-04-1-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/seven-04-1-1024x576.jpg",
+          "bytes": 79220
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Hello darkness, my old friend\n\nUna ciudad oscura, violenta y lluviosa alberga lo peor de la sociedad. En este lugar dos detectives enfrentan atrocidades casi bíblicas cuando un asesino serial decide poner un intrincado plan en marcha. ***Seven: Los Siete Pecados Capitales***, la segunda película de **David Fincher**, vuelve a los cines.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Gula, avaricia, pereza, envidia, ira, orgullo, lujuria: todos tienen un pecado. Para los detectives William Somerset y David Mills, vivir entre estos pecados es una realidad diaria en una ciudad en ruinas y plagada de crímenes. Lo que empieza como un crimen extraño se convierte en una serie de asesinatos cuando un depredador llamado John Doe comienza a ejecutar a sus víctimas, rindiendo homenaje al «pecado mortal» que representan."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**David Fincher** es hoy uno de los directores más importantes de la escena, pero para 1997 había intentado entrar al mainstream con *Alien3* y todo había sido decepción. Su segunda película debía ser su pasaje al reconocimiento, o quizás todo quedaría en la nada.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/seven-01-1-1024x576.jpg)\n\nCon una estética sucia y derruida -una constante bandera del director en varias de sus obras- apareció en 1997 ***Seven: Los Siete Pecados Capitales***, una suerte de policial negro con dosis de morbo y desesperanza que reconvirtió la carrera de su protagonista **Brad Pitt** para siempre.\n\nLa película sorprende al día de hoy por lo adelantada a su época. La figura del asesino mesiánico y una sociedad apática frente al dolor ajeno, parecía -hace 30 años- una distopía. Hoy es otro martes cualquiera.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/seven-03-1-1024x576.jpg)\n\nA nivel fotografía y dirección la película es una obra de arte. Cada plano, tiempo, profundidad, elementos dentro de la puesta en escena, etc., están pensados milimétricamente. Hasta una puerta semiabierta al costado izquierdo de un cuadro con poca profundidad de campo puede funcionar como elemento de hondura.\n\n**Howard Shore** con la banda sonora hace que -junto a la estética oscura, monocromática y húmeda- todo sea nerviosismo e incomodidad. Seven: Los Siete Pecados Capitales no es una película pasatista, es una experiencia inmersiva angustiante.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/seven-02-1-1024x576.jpg)\n\nAl trabajo de Brad Pitt se suma la sapiencia de **Morgan Freeman**, con un personaje complejo pero querible; **Gwyneth Paltrow** como la voz sensata de un mundo enloquecido y la aparición en el tercer acto del hoy cancelado **Kevin Spacey**, con una nueva lectura de su personaje a la luz de su vida personal.\n\nLa cantidad de locaciones, el esmerado trabajo de arte y fotografía en cada una de ellas, los rincones exteriores (similares al cine noir, o a la *Gotham* de **Batman**) y un final en un espacio totalmente diferente al conocido, colocan a la película en una amplitud de alcance imposible de recrear en el mundo de pantallas verdes de hoy día.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/seven-04-1-1024x576.jpg)\n\nVolver a vivir Seven: Los Siete Pecados Capitales en cines es el recordatorio de cuán rápido se modificó la manera de realizar las producciones audiovisuales actuales. La pacatería intelectual y moral, el apuro en los días de rodaje y post-producción de efectos visuales, y el poco compromiso de los actores se vuelven más claros al contraponer lo nuevo con lo de hace 30 años.\n\nDavid Fincher en su segundo trabajo como director de largometrajes consiguió articular una obra imperecedera, incómoda, visualmente ostentosa y morbosamente precisa. Un policial donde no hay buenos o malos, solo un eterno transitar por el infierno de Dante."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Hello darkness, my old friend\n\nUna ciudad oscura, violenta y lluviosa alberga lo peor de la sociedad. En este lugar dos detectives enfrentan atrocidades casi bíblicas cuando un asesino serial decide poner un intrincado plan en marcha. ***Seven: Los Siete Pecados Capitales***, la segunda película de **David Fincher**, vuelve a los cines.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Gula, avaricia, pereza, envidia, ira, orgullo, lujuria: todos tienen un pecado. Para los detectives William Somerset y David Mills, vivir entre estos pecados es una realidad diaria en una ciudad en ruinas y plagada de crímenes. Lo que empieza como un crimen extraño se convierte en una serie de asesinatos cuando un depredador llamado John Doe comienza a ejecutar a sus víctimas, rindiendo homenaje al «pecado mortal» que representan."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**David Fincher** es hoy uno de los directores más importantes de la escena, pero para 1997 había intentado entrar al mainstream con *Alien3* y todo había sido decepción. Su segunda película debía ser su pasaje al reconocimiento, o quizás todo quedaría en la nada.\n\n![]({{INLINE_IMAGE:seven-01-1-1024x576.jpg}})\n\nCon una estética sucia y derruida -una constante bandera del director en varias de sus obras- apareció en 1997 ***Seven: Los Siete Pecados Capitales***, una suerte de policial negro con dosis de morbo y desesperanza que reconvirtió la carrera de su protagonista **Brad Pitt** para siempre.\n\nLa película sorprende al día de hoy por lo adelantada a su época. La figura del asesino mesiánico y una sociedad apática frente al dolor ajeno, parecía -hace 30 años- una distopía. Hoy es otro martes cualquiera.\n\n![]({{INLINE_IMAGE:seven-03-1-1024x576.jpg}})\n\nA nivel fotografía y dirección la película es una obra de arte. Cada plano, tiempo, profundidad, elementos dentro de la puesta en escena, etc., están pensados milimétricamente. Hasta una puerta semiabierta al costado izquierdo de un cuadro con poca profundidad de campo puede funcionar como elemento de hondura.\n\n**Howard Shore** con la banda sonora hace que -junto a la estética oscura, monocromática y húmeda- todo sea nerviosismo e incomodidad. Seven: Los Siete Pecados Capitales no es una película pasatista, es una experiencia inmersiva angustiante.\n\n![]({{INLINE_IMAGE:seven-02-1-1024x576.jpg}})\n\nAl trabajo de Brad Pitt se suma la sapiencia de **Morgan Freeman**, con un personaje complejo pero querible; **Gwyneth Paltrow** como la voz sensata de un mundo enloquecido y la aparición en el tercer acto del hoy cancelado **Kevin Spacey**, con una nueva lectura de su personaje a la luz de su vida personal.\n\nLa cantidad de locaciones, el esmerado trabajo de arte y fotografía en cada una de ellas, los rincones exteriores (similares al cine noir, o a la *Gotham* de **Batman**) y un final en un espacio totalmente diferente al conocido, colocan a la película en una amplitud de alcance imposible de recrear en el mundo de pantallas verdes de hoy día.\n\n![]({{INLINE_IMAGE:seven-04-1-1024x576.jpg}})\n\nVolver a vivir Seven: Los Siete Pecados Capitales en cines es el recordatorio de cuán rápido se modificó la manera de realizar las producciones audiovisuales actuales. La pacatería intelectual y moral, el apuro en los días de rodaje y post-producción de efectos visuales, y el poco compromiso de los actores se vuelven más claros al contraponer lo nuevo con lo de hace 30 años.\n\nDavid Fincher en su segundo trabajo como director de largometrajes consiguió articular una obra imperecedera, incómoda, visualmente ostentosa y morbosamente precisa. Un policial donde no hay buenos o malos, solo un eterno transitar por el infierno de Dante."
+        }
+      ]
+    },
+    {
+      "wp_id": 14281,
+      "title": "Médium: el material de las pesadillas",
+      "slug": "medium-el-material-de-las-pesadillas",
+      "originalUrl": "https://elian.neftis.tv/cine/medium-el-material-de-las-pesadillas/",
+      "publishedAt": "2025-01-17T13:00:00.000Z",
+      "createdAt": "2025-01-17T13:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Carolyn Bracken",
+          "slug": "carolyn-bracken"
+        },
+        {
+          "name": "Damian Mc Carthy",
+          "slug": "damian-mc-carthy"
+        },
+        {
+          "name": "Médium",
+          "slug": "medium"
+        },
+        {
+          "name": "Oddity",
+          "slug": "oddity"
+        }
+      ],
+      "description": "Médium (Oddity) es una extrañeza que tuvo su paso por festivales de género -como Sitges o el Buenos Aires Rojo Sangre- con muy buenas críticas. Un asesinato, un culpable potencial, una hermana psíquica y un Golem capaz de desentrañar el crimen son algunos de los elementos de este sano experimento audiovisual.",
+      "cover": {
+        "filename": "medium-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-09/medium-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/medium-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/medium-thumbnail.jpg",
+        "alt": "",
+        "bytes": 82740
+      },
+      "inlineImages": [
+        {
+          "filename": "medium-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/medium-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/medium-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/medium-04-1024x576.jpg",
+          "bytes": 65550
+        },
+        {
+          "filename": "medium-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/medium-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/medium-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/medium-01-1024x576.jpg",
+          "bytes": 68133
+        },
+        {
+          "filename": "medium-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/medium-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/medium-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/medium-03-1024x576.jpg",
+          "bytes": 45438
+        },
+        {
+          "filename": "medium-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/medium-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/medium-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/medium-02-1024x576.jpg",
+          "bytes": 38884
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Narrativas fantasiosas para soportar el duelo\n\n***Médium*** (***Oddity***) es una extrañeza que tuvo su paso por festivales de género -como *Sitges* o el *Buenos Aires Rojo Sangre*– con muy buenas críticas. Un asesinato, un culpable potencial, una hermana psíquica y un Golem capaz de desentrañar el crimen son algunos de los elementos de este sano experimento audiovisual.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Dani (Carolyn Bracken) llega a una remota casa de campo donde vivirá con su marido, quien trabaja como médico en un hospital psiquiátrico. La aparición de un extraño durante la noche, vaticinando que alguien está dentro de la casa, finaliza con Dani brutalmente asesinada. Poco después del asesinato, el sospechoso aparece muerto. Un año después Darcy (interpretada también por Carolyn Bracken), la hermana ciega de Dani, comienza a sospechar que hay más en el asesinato de su hermana de lo que la gente cree."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El universo tiene maneras extrañas de obrar. El mismo día que fallecía **David Lynch** se estrenaba en cines argentinos ***Médium***, una obra que tiene muchos puntos de contacto con el director de *Twin Peaks*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/medium-04-1024x576.jpg)\n\n**Damian Mc Carthy** con su segundo largometraje logra conectar con algo primitivo, con el material del que están hechas las pesadillas. Cómo si fuese *Lost Highway*, la película arranca con un desquiciado en una puerta intentando convencer a una mujer sola que lo deje entrar.\n\n«Hay alguien con vos adentro de la casa» le dice. Y desde ese momento el gancho es definitivo. Médium es una conexión que trasciende lo puramente observacional, es una experiencia performática donde somos parte de una danza sensorial.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/medium-01-1024x576.jpg)\n\nLa mujer fallece, pero no lo vemos y avanzamos a un año después; la hermana de la fallecida -ciega y con una presencia casi espectral- aparece en el caserón para utilizar sus poderes con el más allá, y así entender qué le sucedió a su familiar.\n\nUn Golem de barro, erguido y sin facciones es la herramienta, una masa amorfa sentada en el centro de una casa que esconde un secreto. El concuñado ya tiene una nueva relación, y la presencia de la psíquica lo incomoda por demás, sobre todo porque pasa tiempo a solas con su reciente pareja.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/medium-03-1024x576.jpg)\n\nMédium no busca espantar a través de *jumpscares* o imágenes sorpresivamente morbosas. Va configurando a través de la extrañeza un rompecabezas que resignifica todo lo que creemos conocer. Las pausas en las conversaciones, lo no dicho o las incomodidades son las capas que van deshojando la respuesta a lo que sucedió.\n\nLa fotografía con una imagen opaca. sin mucho contraste ni color, se vuelve otro integrante de la casona. Nos encierra y nos quita el aliento. Las actuaciones, sobre todo la de **Carolyn Bracken** -que hace de ambas hermanas- suman a la visión del director, que logra estabilizar a favor todos los elementos de la puesta en escena.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/medium-02-1024x576.jpg)\n\nEs cierto que podría durar algunos minutos menos, pero la cadencia repetitiva y monótona nos lleva a un estadío casi hipnótico, que -de haber conectado con la obra- no nos apesadumbra el recorrido. Lo mismo con la pereza escritural con ciertos personajes, que desde el inicio parecen tener el cartel de «culpable» sobre sus cabezas.\n\nMédium es una obra exacta y precisa en su búsqueda, una experiencia que -de conectar con ella- logra introducirse en nuestras cabezas por días. Un involuntario homenaje a David Lynch, y una alegría cinéfila en épocas de malaria autoral."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Narrativas fantasiosas para soportar el duelo\n\n***Médium*** (***Oddity***) es una extrañeza que tuvo su paso por festivales de género -como *Sitges* o el *Buenos Aires Rojo Sangre*– con muy buenas críticas. Un asesinato, un culpable potencial, una hermana psíquica y un Golem capaz de desentrañar el crimen son algunos de los elementos de este sano experimento audiovisual.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Dani (Carolyn Bracken) llega a una remota casa de campo donde vivirá con su marido, quien trabaja como médico en un hospital psiquiátrico. La aparición de un extraño durante la noche, vaticinando que alguien está dentro de la casa, finaliza con Dani brutalmente asesinada. Poco después del asesinato, el sospechoso aparece muerto. Un año después Darcy (interpretada también por Carolyn Bracken), la hermana ciega de Dani, comienza a sospechar que hay más en el asesinato de su hermana de lo que la gente cree."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El universo tiene maneras extrañas de obrar. El mismo día que fallecía **David Lynch** se estrenaba en cines argentinos ***Médium***, una obra que tiene muchos puntos de contacto con el director de *Twin Peaks*.\n\n![]({{INLINE_IMAGE:medium-04-1024x576.jpg}})\n\n**Damian Mc Carthy** con su segundo largometraje logra conectar con algo primitivo, con el material del que están hechas las pesadillas. Cómo si fuese *Lost Highway*, la película arranca con un desquiciado en una puerta intentando convencer a una mujer sola que lo deje entrar.\n\n«Hay alguien con vos adentro de la casa» le dice. Y desde ese momento el gancho es definitivo. Médium es una conexión que trasciende lo puramente observacional, es una experiencia performática donde somos parte de una danza sensorial.\n\n![]({{INLINE_IMAGE:medium-01-1024x576.jpg}})\n\nLa mujer fallece, pero no lo vemos y avanzamos a un año después; la hermana de la fallecida -ciega y con una presencia casi espectral- aparece en el caserón para utilizar sus poderes con el más allá, y así entender qué le sucedió a su familiar.\n\nUn Golem de barro, erguido y sin facciones es la herramienta, una masa amorfa sentada en el centro de una casa que esconde un secreto. El concuñado ya tiene una nueva relación, y la presencia de la psíquica lo incomoda por demás, sobre todo porque pasa tiempo a solas con su reciente pareja.\n\n![]({{INLINE_IMAGE:medium-03-1024x576.jpg}})\n\nMédium no busca espantar a través de *jumpscares* o imágenes sorpresivamente morbosas. Va configurando a través de la extrañeza un rompecabezas que resignifica todo lo que creemos conocer. Las pausas en las conversaciones, lo no dicho o las incomodidades son las capas que van deshojando la respuesta a lo que sucedió.\n\nLa fotografía con una imagen opaca. sin mucho contraste ni color, se vuelve otro integrante de la casona. Nos encierra y nos quita el aliento. Las actuaciones, sobre todo la de **Carolyn Bracken** -que hace de ambas hermanas- suman a la visión del director, que logra estabilizar a favor todos los elementos de la puesta en escena.\n\n![]({{INLINE_IMAGE:medium-02-1024x576.jpg}})\n\nEs cierto que podría durar algunos minutos menos, pero la cadencia repetitiva y monótona nos lleva a un estadío casi hipnótico, que -de haber conectado con la obra- no nos apesadumbra el recorrido. Lo mismo con la pereza escritural con ciertos personajes, que desde el inicio parecen tener el cartel de «culpable» sobre sus cabezas.\n\nMédium es una obra exacta y precisa en su búsqueda, una experiencia que -de conectar con ella- logra introducirse en nuestras cabezas por días. Un involuntario homenaje a David Lynch, y una alegría cinéfila en épocas de malaria autoral."
+        }
+      ]
+    },
+    {
+      "wp_id": 14264,
+      "title": "Anora: cuento de hadas postmoderno",
+      "slug": "anora-cuento-de-hadas-postmoderno",
+      "originalUrl": "https://elian.neftis.tv/cine/anora-cuento-de-hadas-postmoderno/",
+      "publishedAt": "2025-01-16T16:00:00.000Z",
+      "createdAt": "2025-01-16T16:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Anora",
+          "slug": "anora"
+        },
+        {
+          "name": "Mark Eidelstein",
+          "slug": "mark-eidelstein"
+        },
+        {
+          "name": "Mikey Madison",
+          "slug": "mikey-madison"
+        },
+        {
+          "name": "Sean Baker",
+          "slug": "sean-baker"
+        }
+      ],
+      "description": "El amor se puede encontrar en cualquier lugar. La facción unificadora de dos almas conflictuadas es más potente que cualquier mafia rusa, y el director Sean Baker lo sabe y regresa a la pantalla grande con una fábula sobre el sentimiento más contradictorio, fascinante y aterrador del mundo en Anora.",
+      "cover": {
+        "filename": "anora-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-09/anora-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/anora-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/anora-thumbnail.jpg",
+        "alt": "",
+        "bytes": 238690
+      },
+      "inlineImages": [
+        {
+          "filename": "anora-05-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/anora-05-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/anora-05-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/anora-05-1024x576.jpg",
+          "bytes": 102419
+        },
+        {
+          "filename": "anora-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/anora-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/anora-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/anora-02-1024x576.jpg",
+          "bytes": 110155
+        },
+        {
+          "filename": "anora-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/anora-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/anora-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/anora-01-1024x576.jpg",
+          "bytes": 119317
+        },
+        {
+          "filename": "anora-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/anora-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/anora-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/anora-04-1024x576.jpg",
+          "bytes": 65804
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Lo nuevo de Sean Baker llega al cine\n\nEl amor se puede encontrar en cualquier lugar. La facción unificadora de dos almas conflictuadas es más potente que cualquier mafia rusa, y el director **Sean Baker** lo sabe y regresa a la pantalla grande con una fábula sobre el sentimiento más contradictorio, fascinante y aterrador del mundo en ***Anora***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Anora, una joven trabajadora sexual de Brooklyn, tiene la oportunidad de vivir la historia de la Cenicienta cuando conoce y de manera impulsiva se casa con el hijo de un oligarca. Cuando la noticia llega a Rusia su cuento de hadas se ve amenazado, ya que los padres de él se dirigen hacia Nueva York para anular el matrimonio."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Luego de *Tangerine*, *The Florida Project* y *Red Rocket*, cada estreno de Sean Baker es esperado con expectativa. El director ha logrado convertirse en referente de una visión en tiempos de franquicias y repeticiones.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/anora-05-1024x576.jpg)\n\nEn ***Anora***, acompañamos a dos enamorados que poco saben del amor. Y así es como surgen las mejores historias. Ani (**Mikey Madison**) trabaja en el ámbito sexual pero esconde una evidente necesidad de cumplir su fantasía de Cenicienta.\n\nClaro que esconde eso en una cárcel compuesta de cinismo, violencia, y desparpajo hedonista. Hasta que llega Vanya (**Mark Eidelstein**) a su vida, un jóven desvergonzado, aparentemente millonario y muy cobarde.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/anora-02-1024x576.jpg)\n\n«La cobardía es asunto de los hombres, no de los amantes. Los amores cobardes no llegan ni amores ni a historias, se quedan allí. Ni el recuerdo los puede salvar, ni el mejor orador conjugar» dice **Silvio Rodriguez** en su tema musical *Óleo de mujer con sombrero*. Pero Sean Baker viene a demostrar que algo puede conjugar de todo eso.\n\nLa historia tiene un primer acto más en línea con *Pretty Woman*, dónde el lujo y el placer se regodean en un constante «vivir en el presente». Mikey Madison ofrece un derroche de personalidad y erotismo, creando un personaje tridimensional que nos enamora desde el primer fotograma.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/anora-01-1024x576.jpg)\n\nA partir del segundo acto todo se modifica. El pedido de casamiento, que podría configurarse como una locura adolescente pasada de hormonas, se termina convirtiendo en una cacería humana. Los padres del jóven no ven con buenos ojos la decisión unilateral del primogénito.\n\nEl ligero pero evidente cambio de tono, los momentos de humor en medio del peligro, la violencia explícita, las contradicciones del feminismo, la cobardía machista… todo termina siendo un combo intempestivo que nunca deja claro hacia dónde va.\n\nAunque todos sepamos como termina.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/anora-04-1024x576.jpg)\n\nAnora es otro paso más en la construcción de una identidad audiovisual por parte de su director. En algunos aspectos superior a sus anteriores trabajos, en otros lo contrario. Pero todo alineado en una búsqueda, una palabra que pocas veces encontramos en pantalla grande hoy día.\n\nUna actuación exquisita, una incomodidad graciosa en el terror, y la esperanza de algo que también nos enseñó la música: «El amor sobre toda diferencia social, dentro del calendario cada día se va. A pesar de las dudas y del que dirán, el amor puede más».\n\nO quizás no. Porque así de contradictoria es la vida, aunque amemos los cuentos de hadas."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Lo nuevo de Sean Baker llega al cine\n\nEl amor se puede encontrar en cualquier lugar. La facción unificadora de dos almas conflictuadas es más potente que cualquier mafia rusa, y el director **Sean Baker** lo sabe y regresa a la pantalla grande con una fábula sobre el sentimiento más contradictorio, fascinante y aterrador del mundo en ***Anora***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Anora, una joven trabajadora sexual de Brooklyn, tiene la oportunidad de vivir la historia de la Cenicienta cuando conoce y de manera impulsiva se casa con el hijo de un oligarca. Cuando la noticia llega a Rusia su cuento de hadas se ve amenazado, ya que los padres de él se dirigen hacia Nueva York para anular el matrimonio."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Luego de *Tangerine*, *The Florida Project* y *Red Rocket*, cada estreno de Sean Baker es esperado con expectativa. El director ha logrado convertirse en referente de una visión en tiempos de franquicias y repeticiones.\n\n![]({{INLINE_IMAGE:anora-05-1024x576.jpg}})\n\nEn ***Anora***, acompañamos a dos enamorados que poco saben del amor. Y así es como surgen las mejores historias. Ani (**Mikey Madison**) trabaja en el ámbito sexual pero esconde una evidente necesidad de cumplir su fantasía de Cenicienta.\n\nClaro que esconde eso en una cárcel compuesta de cinismo, violencia, y desparpajo hedonista. Hasta que llega Vanya (**Mark Eidelstein**) a su vida, un jóven desvergonzado, aparentemente millonario y muy cobarde.\n\n![]({{INLINE_IMAGE:anora-02-1024x576.jpg}})\n\n«La cobardía es asunto de los hombres, no de los amantes. Los amores cobardes no llegan ni amores ni a historias, se quedan allí. Ni el recuerdo los puede salvar, ni el mejor orador conjugar» dice **Silvio Rodriguez** en su tema musical *Óleo de mujer con sombrero*. Pero Sean Baker viene a demostrar que algo puede conjugar de todo eso.\n\nLa historia tiene un primer acto más en línea con *Pretty Woman*, dónde el lujo y el placer se regodean en un constante «vivir en el presente». Mikey Madison ofrece un derroche de personalidad y erotismo, creando un personaje tridimensional que nos enamora desde el primer fotograma.\n\n![]({{INLINE_IMAGE:anora-01-1024x576.jpg}})\n\nA partir del segundo acto todo se modifica. El pedido de casamiento, que podría configurarse como una locura adolescente pasada de hormonas, se termina convirtiendo en una cacería humana. Los padres del jóven no ven con buenos ojos la decisión unilateral del primogénito.\n\nEl ligero pero evidente cambio de tono, los momentos de humor en medio del peligro, la violencia explícita, las contradicciones del feminismo, la cobardía machista… todo termina siendo un combo intempestivo que nunca deja claro hacia dónde va.\n\nAunque todos sepamos como termina.\n\n![]({{INLINE_IMAGE:anora-04-1024x576.jpg}})\n\nAnora es otro paso más en la construcción de una identidad audiovisual por parte de su director. En algunos aspectos superior a sus anteriores trabajos, en otros lo contrario. Pero todo alineado en una búsqueda, una palabra que pocas veces encontramos en pantalla grande hoy día.\n\nUna actuación exquisita, una incomodidad graciosa en el terror, y la esperanza de algo que también nos enseñó la música: «El amor sobre toda diferencia social, dentro del calendario cada día se va. A pesar de las dudas y del que dirán, el amor puede más».\n\nO quizás no. Porque así de contradictoria es la vida, aunque amemos los cuentos de hadas."
+        }
+      ]
+    },
+    {
+      "wp_id": 14256,
+      "title": "Crucifijo, la sangre del exorcista – Raíces en el pasado",
+      "slug": "crucifijo-la-sangre-del-exorcista-raices-en-el-pasado",
+      "originalUrl": "https://elian.neftis.tv/cine/crucifijo-la-sangre-del-exorcista-raices-en-el-pasado/",
+      "publishedAt": "2025-01-11T00:00:00.000Z",
+      "createdAt": "2025-01-11T00:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Alex Walton",
+          "slug": "alex-walton"
+        },
+        {
+          "name": "Crucifijo",
+          "slug": "crucifijo"
+        },
+        {
+          "name": "Crucifijo la sangre del exorcista",
+          "slug": "crucifijo-la-sangre-del-exorcista"
+        },
+        {
+          "name": "Hannaj Bang Bendz",
+          "slug": "hannaj-bang-bendz"
+        },
+        {
+          "name": "la sangre del exorcista",
+          "slug": "la-sangre-del-exorcista"
+        },
+        {
+          "name": "posesión",
+          "slug": "posesion"
+        },
+        {
+          "name": "Stephen Roach",
+          "slug": "stephen-roach"
+        }
+      ],
+      "description": "El cine de género tiene la capacidad de abordar temas escabrosos e incómodos, para resolverlos de manera ficcional a través del terror, los monstruos o eventos de caracter mágico. Crucifijo, la sangre del exorcista apunta a eso, a sanar a través de una posesión ¿demoníaca?",
+      "cover": {
+        "filename": "crucifijo-sangre-exorcista-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-09/crucifijo-sangre-exorcista-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/crucifijo-sangre-exorcista-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/crucifijo-sangre-exorcista-thumbnail.jpg",
+        "alt": "",
+        "bytes": 132035
+      },
+      "inlineImages": [
+        {
+          "filename": "crucifijo-sangre-exorcista-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/crucifijo-sangre-exorcista-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/crucifijo-sangre-exorcista-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/crucifijo-sangre-exorcista-03-1024x576.jpg",
+          "bytes": 33046
+        },
+        {
+          "filename": "crucifijo-sangre-exorcista-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/crucifijo-sangre-exorcista-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/crucifijo-sangre-exorcista-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/crucifijo-sangre-exorcista-02-1024x576.jpg",
+          "bytes": 43411
+        },
+        {
+          "filename": "crucifijo-sangre-exorcista-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/crucifijo-sangre-exorcista-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/crucifijo-sangre-exorcista-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/crucifijo-sangre-exorcista-04-1024x576.jpg",
+          "bytes": 57619
+        },
+        {
+          "filename": "crucifijo-sangre-exorcista-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/crucifijo-sangre-exorcista-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/crucifijo-sangre-exorcista-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-09/crucifijo-sangre-exorcista-01-1024x576.jpg",
+          "bytes": 47953
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una de exorcismos, pero no tanto…\n\nEl cine de género tiene la capacidad de abordar temas escabrosos e incómodos, para resolverlos de manera ficcional a través del terror, los monstruos o eventos de caracter mágico. ***Crucifijo, la sangre del exorcista*** apunta a eso, a sanar a través de una posesión ¿demoníaca?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cuando se descubren los restos de una víctima de un antiguo asesinato junto a un crucifijo, se desata la furia de un espíritu vengativo que estuvo encerrado durante siglos. Crucifijo, la sangre del exorcista cuenta la escalofriante historia de un exorcismo que salió terriblemente mal y de una venganza que trasciende la muerte."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Stephen Roach**, director que arranca en su primer abordaje en el terror, decide utilizar los lugares comunes del género para ofrecer una divergencia, una suerte de nueva capa de lectura al concepto de la posesión exógena.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/crucifijo-sangre-exorcista-03-1024x576.jpg)\n\n***Crucifijo, la sangre del exorcista*** es una película independiente y pequeña en su alcance. Desde allí desplega su libertad para innovar sin la presión de los *blockbusters* y sus enormes presupuestos.\n\nTodo empieza con una pareja en crisis, una familia que está atravesando lo peor como padres. **Sara** (**Hannaj Bang Bendz**) se encuentra frustrada y deprimida, mientras que su marido **Fergus** (**Alex Walton**) parece estar en negación.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/crucifijo-sangre-exorcista-02-1024x576.jpg)\n\nUn viaje a las viejas tierras del padre de Alex los lleva a encontrar un extraño cráneo antiguo con una cruz clavada en él. Una suerte de presagio, aviso, destino. Que claramente ellos harán caso omiso, respetando las reglas del subgénero.\n\nDesde allí, los habitantes del pueblo -que ven a Alex como un turista que vuelve sin conocer sus raíces- comenzarán a evidenciar que hay murmullos y secretos compartidos que los unen a la pareja protagonista, más de lo que ellos mismos conocen.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/crucifijo-sangre-exorcista-04-1024x576.jpg)\n\nEl director pone la vida en el relato. Los planos se sienten pensados, trabajados y queridos, al igual que la fotografía. El bajo presupuesto se nota en lo plástico, pero no en las intenciones. Lo genérico se evita al máximo, llevando algunas veces a búquedas algo barrocas.\n\nLa historia es la cenicienta de este relato. El encadenamiento de los elementos (pareja en crisis, muerte familiar, conexión con las raíces, religión, vikingos, secretos del pueblo y fé) ofrece una narrativa fresca que escapa de los convencionalismos, aunque los use a su favor.\n\nLa guerra del pasado, y sus religiones a nivel geopolítico, es el elemento que aglutina y unifica.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/crucifijo-sangre-exorcista-01-1024x576.jpg)\n\nPero el trabajo en lo gráfico no se repite ni en el montaje (con algunos tiempos muertos inentendibles) ni en las actuaciones. El registro de cada uno de los actores -algunos amateurs por demás- nunca llega a armonizar. Entre tanto plano bien construido se filtran interpretaciones que dialogan con lo gracioso.\n\nSin embargo, Crucifijo, la sangre del exorcista consigue mantenerse de pie a pesar de sus peones. A fuerza de una historia original y una búsqueda estética desde los planos, entrega una entretenida fábula de terror que une al pasado con el presente.\n\nUn homenaje al cine de posesiones, que intenta despegarse hacia un nuevo lugar."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una de exorcismos, pero no tanto…\n\nEl cine de género tiene la capacidad de abordar temas escabrosos e incómodos, para resolverlos de manera ficcional a través del terror, los monstruos o eventos de caracter mágico. ***Crucifijo, la sangre del exorcista*** apunta a eso, a sanar a través de una posesión ¿demoníaca?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cuando se descubren los restos de una víctima de un antiguo asesinato junto a un crucifijo, se desata la furia de un espíritu vengativo que estuvo encerrado durante siglos. Crucifijo, la sangre del exorcista cuenta la escalofriante historia de un exorcismo que salió terriblemente mal y de una venganza que trasciende la muerte."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Stephen Roach**, director que arranca en su primer abordaje en el terror, decide utilizar los lugares comunes del género para ofrecer una divergencia, una suerte de nueva capa de lectura al concepto de la posesión exógena.\n\n![]({{INLINE_IMAGE:crucifijo-sangre-exorcista-03-1024x576.jpg}})\n\n***Crucifijo, la sangre del exorcista*** es una película independiente y pequeña en su alcance. Desde allí desplega su libertad para innovar sin la presión de los *blockbusters* y sus enormes presupuestos.\n\nTodo empieza con una pareja en crisis, una familia que está atravesando lo peor como padres. **Sara** (**Hannaj Bang Bendz**) se encuentra frustrada y deprimida, mientras que su marido **Fergus** (**Alex Walton**) parece estar en negación.\n\n![]({{INLINE_IMAGE:crucifijo-sangre-exorcista-02-1024x576.jpg}})\n\nUn viaje a las viejas tierras del padre de Alex los lleva a encontrar un extraño cráneo antiguo con una cruz clavada en él. Una suerte de presagio, aviso, destino. Que claramente ellos harán caso omiso, respetando las reglas del subgénero.\n\nDesde allí, los habitantes del pueblo -que ven a Alex como un turista que vuelve sin conocer sus raíces- comenzarán a evidenciar que hay murmullos y secretos compartidos que los unen a la pareja protagonista, más de lo que ellos mismos conocen.\n\n![]({{INLINE_IMAGE:crucifijo-sangre-exorcista-04-1024x576.jpg}})\n\nEl director pone la vida en el relato. Los planos se sienten pensados, trabajados y queridos, al igual que la fotografía. El bajo presupuesto se nota en lo plástico, pero no en las intenciones. Lo genérico se evita al máximo, llevando algunas veces a búquedas algo barrocas.\n\nLa historia es la cenicienta de este relato. El encadenamiento de los elementos (pareja en crisis, muerte familiar, conexión con las raíces, religión, vikingos, secretos del pueblo y fé) ofrece una narrativa fresca que escapa de los convencionalismos, aunque los use a su favor.\n\nLa guerra del pasado, y sus religiones a nivel geopolítico, es el elemento que aglutina y unifica.\n\n![]({{INLINE_IMAGE:crucifijo-sangre-exorcista-01-1024x576.jpg}})\n\nPero el trabajo en lo gráfico no se repite ni en el montaje (con algunos tiempos muertos inentendibles) ni en las actuaciones. El registro de cada uno de los actores -algunos amateurs por demás- nunca llega a armonizar. Entre tanto plano bien construido se filtran interpretaciones que dialogan con lo gracioso.\n\nSin embargo, Crucifijo, la sangre del exorcista consigue mantenerse de pie a pesar de sus peones. A fuerza de una historia original y una búsqueda estética desde los planos, entrega una entretenida fábula de terror que une al pasado con el presente.\n\nUn homenaje al cine de posesiones, que intenta despegarse hacia un nuevo lugar."
+        }
+      ]
+    }
+  ]
+}
