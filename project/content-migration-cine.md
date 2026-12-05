@@ -11,10 +11,10 @@
 | Metric | Value | Notes |
 | :--- | :--- | :--- |
 | **Total `cine/[slug]` Articles** | **329** | Out of 557 total published WP posts (0 nested `/cine/*/*` URLs) |
-| **Migrated (`DONE`)** | **50** (15.2%) | Batch 0 (Initial), Batch 1, Batch 2, Batch 3, Batch 4 (4 verified, 1 pending build check) |
-| **Unmigrated (`TODO`)** | **279** (84.8%) | Remaining across 28 batches (Batch 5 – Batch 32) |
-| **Total Planned Batches** | **32** (28 remaining) | `Batch 1` – `Batch 32` (plus `Batch 0 (Initial)`) |
-| **Unique WP Tags** | **1,796** unmigrated / **2,004** total | Distinct WordPress tags referenced across unmigrated / all `cine/[slug]` articles |
+| **Migrated (`DONE`)** | **110** (33.4%) | Batch 0 (Initial), Batch 1, Batch 2, Batch 3, Batch 4, Batch 5, Batch 6, Batch 7, Batch 8, Batch 9, Batch 10 (6 verified, 5 pending build check) |
+| **Unmigrated (`TODO`)** | **219** (66.6%) | Remaining across 22 batches (Batch 11 – Batch 32) |
+| **Total Planned Batches** | **32** (22 remaining) | `Batch 1` – `Batch 32` (plus `Batch 0 (Initial)`) |
+| **Unique WP Tags** | **1,419** unmigrated / **2,004** total | Distinct WordPress tags referenced across unmigrated / all `cine/[slug]` articles |
 | **Missing Featured Media** | **0** | Every unmigrated `cine/[slug]` article has a WordPress featured image |
 | **Out-of-Scope `Cine`-Tagged Posts** | **47** | Posts with WP category `Cine` under non-`/cine/` URLs (e.g. `/cultura-pop/`); excluded from this ledger |
 
@@ -23,15 +23,15 @@
 | Year | Total | Migrated (`DONE`) | Unmigrated (`TODO`) | Progress |
 | :--- | ---: | ---: | ---: | ---: |
 | 2026 | 43 | 43 | 0 | 100.0% |
-| 2025 | 58 | 7 | 51 | 12.1% |
-| 2024 | 60 | 0 | 60 | 0.0% |
+| 2025 | 58 | 58 | 0 | 100.0% |
+| 2024 | 60 | 9 | 51 | 15.0% |
 | 2023 | 43 | 0 | 43 | 0.0% |
 | 2022 | 18 | 0 | 18 | 0.0% |
 | 2021 | 35 | 0 | 35 | 0.0% |
 | 2020 | 38 | 0 | 38 | 0.0% |
 | 2019 | 31 | 0 | 31 | 0.0% |
 | 2018 | 3 | 0 | 3 | 0.0% |
-| **Total** | **329** | **50** | **279** | **15.2%** |
+| **Total** | **329** | **110** | **219** | **33.4%** |
 
 ### Category Breakdown
 
@@ -39,8 +39,8 @@
 
 | WP Category | WP ID | Slug | Total Articles | Migrated (`DONE`) | Unmigrated (`TODO`) |
 | :--- | ---: | :--- | ---: | ---: | ---: |
-| Cine | 48 | `cine` | 329 | 50 | 279 |
-| Reseñas | 50 | `resenas` | 320 | 50 | 270 |
+| Cine | 48 | `cine` | 329 | 110 | 219 |
+| Reseñas | 50 | `resenas` | 320 | 110 | 210 |
 | Análisis | 51 | `analisis` | 39 | 0 | 39 |
 | Entrevistas | 325 | `entrevistas` | 9 | 0 | 9 |
 | Animación | 52 | `animacion` | 4 | 0 | 4 |
@@ -55,13 +55,13 @@
 | [Batch 1](#batch-1) | 10 | 2026-05-30 → 2026-08-08 | `DONE` | `VERIFIED` |
 | [Batch 2](#batch-2) | 10 | 2026-04-16 → 2026-05-29 | `DONE` | `VERIFIED` |
 | [Batch 3](#batch-3) | 10 | 2026-02-05 → 2026-04-10 | `DONE` | `VERIFIED` |
-| [Batch 4](#batch-4) | 10 | 2025-10-13 → 2026-01-23 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 5](#batch-5) | 10 | 2025-09-12 → 2025-10-09 | `TODO` | `PENDING` |
-| [Batch 6](#batch-6) | 10 | 2025-07-04 → 2025-09-05 | `TODO` | `PENDING` |
-| [Batch 7](#batch-7) | 10 | 2025-05-02 → 2025-06-20 | `TODO` | `PENDING` |
-| [Batch 8](#batch-8) | 10 | 2025-02-27 → 2025-04-28 | `TODO` | `PENDING` |
-| [Batch 9](#batch-9) | 10 | 2025-01-10 → 2025-02-13 | `TODO` | `PENDING` |
-| [Batch 10](#batch-10) | 10 | 2024-11-01 → 2025-01-09 | `TODO` | `PENDING` |
+| [Batch 4](#batch-4) | 10 | 2025-10-13 → 2026-01-23 | `DONE` | `VERIFIED` |
+| [Batch 5](#batch-5) | 10 | 2025-09-12 → 2025-10-09 | `DONE` | `VERIFIED` |
+| [Batch 6](#batch-6) | 10 | 2025-07-04 → 2025-09-05 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 7](#batch-7) | 10 | 2025-05-02 → 2025-06-20 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 8](#batch-8) | 10 | 2025-02-27 → 2025-04-28 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 9](#batch-9) | 10 | 2025-01-10 → 2025-02-13 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 10](#batch-10) | 10 | 2024-11-01 → 2025-01-09 | `DONE` | `PENDING_BUILD_CHECK` |
 | [Batch 11](#batch-11) | 10 | 2024-08-23 → 2024-10-31 | `TODO` | `PENDING` |
 | [Batch 12](#batch-12) | 10 | 2024-06-14 → 2024-08-17 | `TODO` | `PENDING` |
 | [Batch 13](#batch-13) | 10 | 2024-04-06 → 2024-06-06 | `TODO` | `PENDING` |
@@ -161,7 +161,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 4
 
-- **Articles**: 10 | **Date Range**: 2025-10-13 → 2026-01-23 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2025-10-13 → 2026-01-23 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -178,105 +178,105 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 5
 
-- **Articles**: 10 | **Date Range**: 2025-09-12 → 2025-10-09 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2025-09-12 → 2025-10-09 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 51 | 14866 | 2025-10-09 | Tron: Ares – La virtualidad ya no es lo que era | `tron-ares-la-virtualidad-ciencia-ficcion` | Cine, Reseñas | ciencia ficcion, Evan Peters, Gillian Anderson, Greta Lee, jared leto, Jeff Bridges, Nine Inch Nails, reseña, Tron, Tron: Ares | `TODO` |
-| 52 | 14858 | 2025-10-06 | Animales peligrosos: el peor, es bípedo | `animales-peligrosos-tiburones-asesinos` | Cine, Reseñas | Animales peligrosos, Hassie Harrison, Jai Courtney, Josh Heuston, reseña, Sean Byrne​ | `TODO` |
-| 53 | 14855 | 2025-10-04 | Dibujos imaginarios: el arte como sanación | `dibujos-imaginarios-el-arte-sanacion-sketch` | Cine, Reseñas | Bianca Belle, Dibujos imaginarios, D’Arcy Carden, monstruos, reseña, Seth Worley, Sketch, Tony Hale | `TODO` |
-| 54 | 14849 | 2025-10-03 | Los Extraños: Capítulo 2 – El sufrimiento eterno | `los-extranos-capitulo-2-renny-harlin-terror` | Cine, Reseñas | horror, Los Extraños, Los Extraños: Capítulo 2, Madelaine Petsch, Renny Harlin, reseña, terror, The Strangers | `TODO` |
-| 55 | 14844 | 2025-10-02 | Ne Zha 2: El renacer del alma – Elegía a un mundo perdido | `ne-zha-2-el-renacer-del-alma-animacion-china` | Cine, Reseñas | animación, Jiaozi, Ne Zha, Ne Zha 2, Ne Zha 2: El renacer del alma, Nezha: Mo tong nao hai, reseña, Yu Yang | `TODO` |
-| 56 | 14840 | 2025-10-02 | Nadie va a escuchar tu grito: Slasher Argento | `nadie-va-a-escuchar-tu-grito-slasher-argento` | Cine, Reseñas | Byron Barbieri, Germán Baudino, Mariano Cattaneo, Nadie va a escuchar tu grito, reseña, slasher, Sol Wainer, terror, terror argentino, terror nacional | `TODO` |
-| 57 | 14835 | 2025-09-27 | Una batalla tras otra: Breve repaso por la historia actual | `una-batalla-tras-otra-paul-thomas-anderson` | Cine, Reseñas | Benicio Del Toro, Chase Infiniti, leonardo dicaprio, One Battle After Another, Paul Thomas Anderson, Regina Hall, reseña, Sean Penn, Teyana Taylor, Una batalla tras otra | `TODO` |
-| 58 | 14801 | 2025-09-25 | Camina o Muere: El largo recorrido a la nada | `camina-o-muere-stephen-king` | Cine, Reseñas | Ben Wang, Camina o Muere, Charlie Plummer, Cooper Hoffman, Francis Lawrence, Judy Greer, La larga marcha, Mark Hamill, Roman Griffin Davis, Stephen King, The Long Walk | `TODO` |
-| 59 | 14787 | 2025-09-18 | Noise: Sonidos del más allá – el terror vecinal | `noise-sonidos-del-mas-alla-el-terror-vecinal` | Cine, Reseñas | corea, Jeon Ik-ryeong, Kim Soo-jin, Lee Sun-bin, noise, noise - sonidos del más allá, Ryu Kyung-Soo, terror | `TODO` |
-| 60 | 14776 | 2025-09-12 | Together: Juntos hasta la muerte – Al principio, fueron dos | `together-juntos-hasta-la-muerte-alison-brie` | Cine, Reseñas | Alison Brie, Body Horror, Dave Franco, Michael Shanks, Together, Together: Juntos hasta la muerte | `TODO` |
+| 51 | 14866 | 2025-10-09 | Tron: Ares – La virtualidad ya no es lo que era | `tron-ares-la-virtualidad-ciencia-ficcion` | Cine, Reseñas | ciencia ficcion, Evan Peters, Gillian Anderson, Greta Lee, jared leto, Jeff Bridges, Nine Inch Nails, reseña, Tron, Tron: Ares | `DONE` |
+| 52 | 14858 | 2025-10-06 | Animales peligrosos: el peor, es bípedo | `animales-peligrosos-tiburones-asesinos` | Cine, Reseñas | Animales peligrosos, Hassie Harrison, Jai Courtney, Josh Heuston, reseña, Sean Byrne​ | `DONE` |
+| 53 | 14855 | 2025-10-04 | Dibujos imaginarios: el arte como sanación | `dibujos-imaginarios-el-arte-sanacion-sketch` | Cine, Reseñas | Bianca Belle, Dibujos imaginarios, D’Arcy Carden, monstruos, reseña, Seth Worley, Sketch, Tony Hale | `DONE` |
+| 54 | 14849 | 2025-10-03 | Los Extraños: Capítulo 2 – El sufrimiento eterno | `los-extranos-capitulo-2-renny-harlin-terror` | Cine, Reseñas | horror, Los Extraños, Los Extraños: Capítulo 2, Madelaine Petsch, Renny Harlin, reseña, terror, The Strangers | `DONE` |
+| 55 | 14844 | 2025-10-02 | Ne Zha 2: El renacer del alma – Elegía a un mundo perdido | `ne-zha-2-el-renacer-del-alma-animacion-china` | Cine, Reseñas | animación, Jiaozi, Ne Zha, Ne Zha 2, Ne Zha 2: El renacer del alma, Nezha: Mo tong nao hai, reseña, Yu Yang | `DONE` |
+| 56 | 14840 | 2025-10-02 | Nadie va a escuchar tu grito: Slasher Argento | `nadie-va-a-escuchar-tu-grito-slasher-argento` | Cine, Reseñas | Byron Barbieri, Germán Baudino, Mariano Cattaneo, Nadie va a escuchar tu grito, reseña, slasher, Sol Wainer, terror, terror argentino, terror nacional | `DONE` |
+| 57 | 14835 | 2025-09-27 | Una batalla tras otra: Breve repaso por la historia actual | `una-batalla-tras-otra-paul-thomas-anderson` | Cine, Reseñas | Benicio Del Toro, Chase Infiniti, leonardo dicaprio, One Battle After Another, Paul Thomas Anderson, Regina Hall, reseña, Sean Penn, Teyana Taylor, Una batalla tras otra | `DONE` |
+| 58 | 14801 | 2025-09-25 | Camina o Muere: El largo recorrido a la nada | `camina-o-muere-stephen-king` | Cine, Reseñas | Ben Wang, Camina o Muere, Charlie Plummer, Cooper Hoffman, Francis Lawrence, Judy Greer, La larga marcha, Mark Hamill, Roman Griffin Davis, Stephen King, The Long Walk | `DONE` |
+| 59 | 14787 | 2025-09-18 | Noise: Sonidos del más allá – el terror vecinal | `noise-sonidos-del-mas-alla-el-terror-vecinal` | Cine, Reseñas | corea, Jeon Ik-ryeong, Kim Soo-jin, Lee Sun-bin, noise, noise - sonidos del más allá, Ryu Kyung-Soo, terror | `DONE` |
+| 60 | 14776 | 2025-09-12 | Together: Juntos hasta la muerte – Al principio, fueron dos | `together-juntos-hasta-la-muerte-alison-brie` | Cine, Reseñas | Alison Brie, Body Horror, Dave Franco, Michael Shanks, Together, Together: Juntos hasta la muerte | `DONE` |
 
 ### Batch 6
 
-- **Articles**: 10 | **Date Range**: 2025-07-04 → 2025-09-05 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2025-07-04 → 2025-09-05 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 61 | 14765 | 2025-09-05 | El Conjuro 4: Últimos Ritos – El triángulo de fé | `el-conjuro-4-ultimos-ritos-el-triangulo-de-fe` | Cine, Reseñas | El Conjuro, El Conjuro 4, El Conjuro 4: Últimos Ritos, james wan, Michael Chaves, Patrick Wilson, Peter Safran, The Conjuring, Vera Farmiga | `TODO` |
-| 62 | 14757 | 2025-08-29 | Atrapado Robando: el pasado que regresa | `atrapado-robando-darren-aronofsky` | Cine, Reseñas | Atrapado Robando, Austin Butler, Benito A Martínez Ocasio, Carol Kane, Caught Stealing, Darren Aronofsky, Griffin Dunne, Liev Schreiber, Matt Smith, Regina King, Vincent D'Onofrio, Zoë Kravitz | `TODO` |
-| 63 | 14746 | 2025-08-24 | Haz que regrese: Horror ancestral | `haz-que-regrese-horror-ancestral-philippou` | Cine, Reseñas | Billy Barratt, bring her back, Danny Philippou, Haz que regrese, Jonah Wren Phillips, Michael Philippou, Mischa Heywood, Sally Hawkins, Sally-Anne Upton, Sora Wong, Stephen Phillips, terror | `TODO` |
-| 64 | 14740 | 2025-08-22 | La vida de Chuck: Sólo se trata de vivir | `la-vida-de-chuck-stephen-king-mike-flanagan` | Cine, Reseñas | Chiwetel Ejiofor, Karen Gillan, La vida de Chuck, Life of Chuck, Mark Hamill, mike flanagan, Stephen King, Tom Hiddleston | `TODO` |
-| 65 | 14712 | 2025-08-14 | Drácula: una historia de amor | `dracula-una-historia-de-amor-luc-besson` | Cine, Reseñas | Caleb Landry Jones, Christoph Waltz, Drácula, dracula, Luc Besson, Zoë Bleu | `TODO` |
-| 66 | 14724 | 2025-08-08 | La hora de la desaparición: solo los chicos, solo los chicos | `la-hora-de-la-desaparicion-zach-cregger` | Cine, Reseñas | Alden Ehrenreich, Amy Madigan, Austin Abrams, Benedict Wong, Cary Christopher, Josh Brolin, Julia Garner, La hora de la desaparición, Weapons, Zach Cregger | `TODO` |
-| 67 | 14716 | 2025-08-07 | Otro Viernes de Locos: nuevas lecciones | `otro-viernes-de-locos-nuevas-lecciones` | Cine, Reseñas | Freakier Friday, Freaky Friday, Jamie Lee Curtis, Lindsay Lohan, Otro viernes de locos, Viernes de locos | `TODO` |
-| 68 | 14671 | 2025-07-24 | Los 4 Fantásticos: Primeros Pasos – Tabula Rasa | `los-4-fantasticos-primeros-pasos-kirby-pascal` | Cine, Reseñas | comics, Ebon Moss-Bachrach, Joseph Quinn, Julia Garner, Los 4 Fantásticos, Los 4 Fantásticos: Primeros Pasos, marvel, Matt Shakman, pedro pascal, Ralph Ineson, Vanessa Kirby | `TODO` |
-| 69 | 14624 | 2025-07-11 | Superman: Krypto, la película | `superman-krypto-la-pelicula-james-gunn` | Cine, Reseñas | David Corenswet, dc comics, james gunn, Krypto, Nicholas Hoult, Rachel Brosnahan, superheroes, superman | `TODO` |
-| 70 | 14616 | 2025-07-04 | Jurassic World: Renace – Los dinosaurios van a desaparecer | `jurassic-world-renace-dinosaurios-regresan` | Cine, Reseñas | Audrina Miranda, Bechir Sylvain, David Iacono, David Koepp, Ed Skrein, Gareth Edwards, Jonathan Bailey, jurassic park, Jurassic World, Jurassic World: Renace, Luna Blaise, Mahershala Ali, Manuel García-Rulfo, Philippine Velge, Rupert Friend, Scarlett Johansson | `TODO` |
+| 61 | 14765 | 2025-09-05 | El Conjuro 4: Últimos Ritos – El triángulo de fé | `el-conjuro-4-ultimos-ritos-el-triangulo-de-fe` | Cine, Reseñas | El Conjuro, El Conjuro 4, El Conjuro 4: Últimos Ritos, james wan, Michael Chaves, Patrick Wilson, Peter Safran, The Conjuring, Vera Farmiga | `DONE` |
+| 62 | 14757 | 2025-08-29 | Atrapado Robando: el pasado que regresa | `atrapado-robando-darren-aronofsky` | Cine, Reseñas | Atrapado Robando, Austin Butler, Benito A Martínez Ocasio, Carol Kane, Caught Stealing, Darren Aronofsky, Griffin Dunne, Liev Schreiber, Matt Smith, Regina King, Vincent D'Onofrio, Zoë Kravitz | `DONE` |
+| 63 | 14746 | 2025-08-24 | Haz que regrese: Horror ancestral | `haz-que-regrese-horror-ancestral-philippou` | Cine, Reseñas | Billy Barratt, bring her back, Danny Philippou, Haz que regrese, Jonah Wren Phillips, Michael Philippou, Mischa Heywood, Sally Hawkins, Sally-Anne Upton, Sora Wong, Stephen Phillips, terror | `DONE` |
+| 64 | 14740 | 2025-08-22 | La vida de Chuck: Sólo se trata de vivir | `la-vida-de-chuck-stephen-king-mike-flanagan` | Cine, Reseñas | Chiwetel Ejiofor, Karen Gillan, La vida de Chuck, Life of Chuck, Mark Hamill, mike flanagan, Stephen King, Tom Hiddleston | `DONE` |
+| 65 | 14712 | 2025-08-14 | Drácula: una historia de amor | `dracula-una-historia-de-amor-luc-besson` | Cine, Reseñas | Caleb Landry Jones, Christoph Waltz, Drácula, dracula, Luc Besson, Zoë Bleu | `DONE` |
+| 66 | 14724 | 2025-08-08 | La hora de la desaparición: solo los chicos, solo los chicos | `la-hora-de-la-desaparicion-zach-cregger` | Cine, Reseñas | Alden Ehrenreich, Amy Madigan, Austin Abrams, Benedict Wong, Cary Christopher, Josh Brolin, Julia Garner, La hora de la desaparición, Weapons, Zach Cregger | `DONE` |
+| 67 | 14716 | 2025-08-07 | Otro Viernes de Locos: nuevas lecciones | `otro-viernes-de-locos-nuevas-lecciones` | Cine, Reseñas | Freakier Friday, Freaky Friday, Jamie Lee Curtis, Lindsay Lohan, Otro viernes de locos, Viernes de locos | `DONE` |
+| 68 | 14671 | 2025-07-24 | Los 4 Fantásticos: Primeros Pasos – Tabula Rasa | `los-4-fantasticos-primeros-pasos-kirby-pascal` | Cine, Reseñas | comics, Ebon Moss-Bachrach, Joseph Quinn, Julia Garner, Los 4 Fantásticos, Los 4 Fantásticos: Primeros Pasos, marvel, Matt Shakman, pedro pascal, Ralph Ineson, Vanessa Kirby | `DONE` |
+| 69 | 14624 | 2025-07-11 | Superman: Krypto, la película | `superman-krypto-la-pelicula-james-gunn` | Cine, Reseñas | David Corenswet, dc comics, james gunn, Krypto, Nicholas Hoult, Rachel Brosnahan, superheroes, superman | `DONE` |
+| 70 | 14616 | 2025-07-04 | Jurassic World: Renace – Los dinosaurios van a desaparecer | `jurassic-world-renace-dinosaurios-regresan` | Cine, Reseñas | Audrina Miranda, Bechir Sylvain, David Iacono, David Koepp, Ed Skrein, Gareth Edwards, Jonathan Bailey, jurassic park, Jurassic World, Jurassic World: Renace, Luna Blaise, Mahershala Ali, Manuel García-Rulfo, Philippine Velge, Rupert Friend, Scarlett Johansson | `DONE` |
 
 ### Batch 7
 
-- **Articles**: 10 | **Date Range**: 2025-05-02 → 2025-06-20 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2025-05-02 → 2025-06-20 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 71 | 14604 | 2025-06-20 | Exterminio: La evolución – Podridos e inmortales | `exterminio-la-evolucion-podridos-e-inmortales` | Cine, Reseñas | 28 days later, 28 weeks later, 28 years later, Aaron Taylor-Johnson, Alex Garland, Alfie Williams, Cillian Murphy, danny boyle, Exterminio, Exterminio: La evolución, Jack O’Connell, Jodie Comer, Ralph Fiennes | `TODO` |
-| 72 | 14593 | 2025-06-13 | Cómo entrenar a tu dragón: el regreso alado | `como-entrenar-a-tu-dragon-el-regreso-alado` | Cine, Reseñas | Chimuelo, Cómo entrenar a tu dragón, Cressida Cowell, Dean Deblois, Estoico, Gerard Butler, Hiccup, Hipo, live action, Marc Platt, Mason Thames, Nick Frost, Nico Parker, Toothless | `TODO` |
-| 73 | 14547 | 2025-06-05 | Bailarina: Ella (no) baila sola | `bailarina-ella-no-baila-sola-ana-de-armas` | Cine, Reseñas | Ana de Armas, Anjelica Huston, Bailarina, cine de acción, gabriel byrne, Ian McShane, John Wick, Keanu Reeves, Lance Reddick, Len Wiseman, Norman Reedus | `TODO` |
-| 74 | 14536 | 2025-05-30 | Cuando el demonio llama: ni Lali atendió | `cuando-el-demonio-llama-ni-lali-atendio` | Cine, Reseñas | Carmelo Chimera, Cuando el demonio llama, exorcismo, found footage, Name the Demon, Nicholas Chimera, terror, terror sobrenatural | `TODO` |
-| 75 | 14524 | 2025-05-23 | Lilo y Stitch: Lo viejo funciona | `lilo-y-stitch-lo-viejo-funciona` | Cine, Reseñas | disney, Lilo & Stich, Lilo y Stich | `TODO` |
-| 76 | 14519 | 2025-05-22 | Misión Imposible: La sentencia final – El héroe definitivo, el colectivo | `mision-imposible-la-sentencia-final-el-heroe` | Cine, Reseñas | Angela Bassett, Charles Parnell, Christopher McQuarrie, cine de accion, cine de acción, Esai Morales, Ethan Hunt, Greg Tarzan Davis, Hannah Waddingham, Hayley Atwell, Henry Czerny, Holt McCallany, Janet McTeer, Lucy Tulugarjuk, Mariela Garriga, Mark Gatiss, Misión Imposible: La sentencia final, Nick Offerman, Pom Klementieff, Rolf Saxon, Shea Whigham, Simon Pegg, Tom Cruise, Tramell Tillman, Ving Rhames | `TODO` |
-| 77 | 14500 | 2025-05-16 | Destino Final: Lazos de Sangre – El final es en donde partí | `destino-final-lazos-de-sangre-el-final` | Cine, Reseñas | Adam Stein, Anna Lore, Brec Bassinger, cine de terror, Destino Final, Destino Final Lazos de Sangre, Final Destination, Final Destination Bloodlines, Kaitlyn Santa Juana, Owen Patrick Joyner, Richard Harmon, Teo Briones, terror, Tony Todd, Zach Lipovsky | `TODO` |
-| 78 | 14488 | 2025-05-09 | Encerrado: hay que salir del agujero interior | `encerrado-hay-que-salir-del-agujer-interior` | Cine, Reseñas | 4x4, Anthony Hopkins, Bill Skarsgård, David Yarovesky, Encerrado, Locked | `TODO` |
-| 79 | 14484 | 2025-05-05 | Infierno en el pantano: Pánico y locura selvática | `infierno-en-el-pantano-panico-y-locura-selva` | Cine, Reseñas | Cocodrilos, Cocodrilos asesinos, Infierno en el pantano, The Bayou | `TODO` |
-| 80 | 14470 | 2025-05-02 | Thunderbolts*: …y el viento los amontona. | `thunderbolts-y-el-viento-los-amontona` | Cine, Reseñas | avengers, Chris Bauer, David Harbour, Florence Pugh, Geraldine Viswanathan, Hannah John-Kamen, Julia Louis-Dreyfus, Lewis Pullman, marvel, MCU, Olga Kurylenko, Sebastian Stan, Thunderbolts, Wendell Pierce, Wyatt Russell | `TODO` |
+| 71 | 14604 | 2025-06-20 | Exterminio: La evolución – Podridos e inmortales | `exterminio-la-evolucion-podridos-e-inmortales` | Cine, Reseñas | 28 days later, 28 weeks later, 28 years later, Aaron Taylor-Johnson, Alex Garland, Alfie Williams, Cillian Murphy, danny boyle, Exterminio, Exterminio: La evolución, Jack O’Connell, Jodie Comer, Ralph Fiennes | `DONE` |
+| 72 | 14593 | 2025-06-13 | Cómo entrenar a tu dragón: el regreso alado | `como-entrenar-a-tu-dragon-el-regreso-alado` | Cine, Reseñas | Chimuelo, Cómo entrenar a tu dragón, Cressida Cowell, Dean Deblois, Estoico, Gerard Butler, Hiccup, Hipo, live action, Marc Platt, Mason Thames, Nick Frost, Nico Parker, Toothless | `DONE` |
+| 73 | 14547 | 2025-06-05 | Bailarina: Ella (no) baila sola | `bailarina-ella-no-baila-sola-ana-de-armas` | Cine, Reseñas | Ana de Armas, Anjelica Huston, Bailarina, cine de acción, gabriel byrne, Ian McShane, John Wick, Keanu Reeves, Lance Reddick, Len Wiseman, Norman Reedus | `DONE` |
+| 74 | 14536 | 2025-05-30 | Cuando el demonio llama: ni Lali atendió | `cuando-el-demonio-llama-ni-lali-atendio` | Cine, Reseñas | Carmelo Chimera, Cuando el demonio llama, exorcismo, found footage, Name the Demon, Nicholas Chimera, terror, terror sobrenatural | `DONE` |
+| 75 | 14524 | 2025-05-23 | Lilo y Stitch: Lo viejo funciona | `lilo-y-stitch-lo-viejo-funciona` | Cine, Reseñas | disney, Lilo & Stich, Lilo y Stich | `DONE` |
+| 76 | 14519 | 2025-05-22 | Misión Imposible: La sentencia final – El héroe definitivo, el colectivo | `mision-imposible-la-sentencia-final-el-heroe` | Cine, Reseñas | Angela Bassett, Charles Parnell, Christopher McQuarrie, cine de accion, cine de acción, Esai Morales, Ethan Hunt, Greg Tarzan Davis, Hannah Waddingham, Hayley Atwell, Henry Czerny, Holt McCallany, Janet McTeer, Lucy Tulugarjuk, Mariela Garriga, Mark Gatiss, Misión Imposible: La sentencia final, Nick Offerman, Pom Klementieff, Rolf Saxon, Shea Whigham, Simon Pegg, Tom Cruise, Tramell Tillman, Ving Rhames | `DONE` |
+| 77 | 14500 | 2025-05-16 | Destino Final: Lazos de Sangre – El final es en donde partí | `destino-final-lazos-de-sangre-el-final` | Cine, Reseñas | Adam Stein, Anna Lore, Brec Bassinger, cine de terror, Destino Final, Destino Final Lazos de Sangre, Final Destination, Final Destination Bloodlines, Kaitlyn Santa Juana, Owen Patrick Joyner, Richard Harmon, Teo Briones, terror, Tony Todd, Zach Lipovsky | `DONE` |
+| 78 | 14488 | 2025-05-09 | Encerrado: hay que salir del agujero interior | `encerrado-hay-que-salir-del-agujer-interior` | Cine, Reseñas | 4x4, Anthony Hopkins, Bill Skarsgård, David Yarovesky, Encerrado, Locked | `DONE` |
+| 79 | 14484 | 2025-05-05 | Infierno en el pantano: Pánico y locura selvática | `infierno-en-el-pantano-panico-y-locura-selva` | Cine, Reseñas | Cocodrilos, Cocodrilos asesinos, Infierno en el pantano, The Bayou | `DONE` |
+| 80 | 14470 | 2025-05-02 | Thunderbolts*: …y el viento los amontona. | `thunderbolts-y-el-viento-los-amontona` | Cine, Reseñas | avengers, Chris Bauer, David Harbour, Florence Pugh, Geraldine Viswanathan, Hannah John-Kamen, Julia Louis-Dreyfus, Lewis Pullman, marvel, MCU, Olga Kurylenko, Sebastian Stan, Thunderbolts, Wendell Pierce, Wyatt Russell | `DONE` |
 
 ### Batch 8
 
-- **Articles**: 10 | **Date Range**: 2025-02-27 → 2025-04-28 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2025-02-27 → 2025-04-28 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 81 | 14462 | 2025-04-28 | El Contador 2: lo primero es la familia | `el-contador-2-lo-primero-es-la-familia` | Cine, Reseñas | accion, ben affleck, cine de accion, Cynthia Addai-Robinson, El Contador 2, Gavin O´Connor, Jon Bernthal, The accountant, The accountant 2 | `TODO` |
-| 82 | 14446 | 2025-04-25 | Until Dawn – Noche de terror: el morbo del espectáculo de la muerte | `until-dawn-noche-de-terror-el-morbo-muerte` | Cine, Reseñas | Belmont Cameli, David F. Sandberg, Ella Rubin, Ji-young Yoo, Maia Mitchell, Michael Cimino, Odessa A’zion, Peter Stormare, playstation, terror, Until Dawn, Until Dawn - Noche de terror, videojuegos | `TODO` |
-| 83 | 14437 | 2025-04-22 | Pecadores: canción para mi muerte | `pecadores-cancion-para-mi-muerte` | Cine, Reseñas | Delroy Lindo, Hailee Steinfeld, Jack O’Connell, Jayme Lawson, Michael B Jordan, Miles Caton, Omar Miller, Pecadores, Ryan Coogler, Sinners, Wunmi Mosaku | `TODO` |
-| 84 | 14430 | 2025-04-18 | El día que la tierra explotó. Una película de Looney Tunes: Neo-clásicos | `el-dia-que-la-tierra-exploto-una-pelicula` | Cine, Reseñas | animacion, ciencia ficción, El día que la tierra explotó, looney tunes, Lucas, Porky, Una película de Looney Tunes | `TODO` |
-| 85 | 14414 | 2025-03-28 | Las vidas de Sing Sing: segundo aire | `las-vidas-de-sing-sing-segundo-aire` | Cine, Reseñas | Colman Domingo, Divine G, Greg Kwedar, John Divine G Whitfield, Las vidas de Sing Sing, Sing Sing | `TODO` |
-| 86 | 14406 | 2025-03-14 | Presencia: todas las hojas son del viento | `presencia-todas-las-hojas-son-del-viento` | Cine, Reseñas | David Koepp, Lucy Liu, Presencia, Steven Soderbergh | `TODO` |
-| 87 | 14388 | 2025-03-07 | Mickey 17: el futuro es el otro | `mickey-17-el-futuro-es-el-otro` | Cine, Reseñas | bong joon ho, Mark Ruffalo, Mickey 17, Naomi Ackie, robert pattinson, Steven Yeun, Toni Collette | `TODO` |
-| 88 | 14381 | 2025-03-03 | Better Man: No quiero rock, DJ | `better-man-no-quiero-rock-dj` | Cine, Reseñas | Better Man, Michael Gracey, musical, musicales, Robbie Williams, the greatest showman | `TODO` |
-| 89 | 14373 | 2025-03-01 | Septiembre 5: la urgencia de la necesidad | `septiembre-5-la-urgencia-de-la-necesidad` | Cine, Reseñas | Ben Chaplin, Benjamin Walker, Corey Johnson, Daniel Adeosun, Ferdinand Dörfler, Georgina Rich, John Magaro, Leonie Benesch, Marcus Rutherford, Peter Sarsgaard, Sean Penn, September 5, Septiembre 5, Tim Fehlbaum, Zinedine Soualem | `TODO` |
-| 90 | 14354 | 2025-02-27 | Flow: la unión de las (nuevas) especies | `flow-la-union-de-las-nuevas-especies` | Cine, Reseñas | animacion, Flow, Gints Zilbalodis | `TODO` |
+| 81 | 14462 | 2025-04-28 | El Contador 2: lo primero es la familia | `el-contador-2-lo-primero-es-la-familia` | Cine, Reseñas | accion, ben affleck, cine de accion, Cynthia Addai-Robinson, El Contador 2, Gavin O´Connor, Jon Bernthal, The accountant, The accountant 2 | `DONE` |
+| 82 | 14446 | 2025-04-25 | Until Dawn – Noche de terror: el morbo del espectáculo de la muerte | `until-dawn-noche-de-terror-el-morbo-muerte` | Cine, Reseñas | Belmont Cameli, David F. Sandberg, Ella Rubin, Ji-young Yoo, Maia Mitchell, Michael Cimino, Odessa A’zion, Peter Stormare, playstation, terror, Until Dawn, Until Dawn - Noche de terror, videojuegos | `DONE` |
+| 83 | 14437 | 2025-04-22 | Pecadores: canción para mi muerte | `pecadores-cancion-para-mi-muerte` | Cine, Reseñas | Delroy Lindo, Hailee Steinfeld, Jack O’Connell, Jayme Lawson, Michael B Jordan, Miles Caton, Omar Miller, Pecadores, Ryan Coogler, Sinners, Wunmi Mosaku | `DONE` |
+| 84 | 14430 | 2025-04-18 | El día que la tierra explotó. Una película de Looney Tunes: Neo-clásicos | `el-dia-que-la-tierra-exploto-una-pelicula` | Cine, Reseñas | animacion, ciencia ficción, El día que la tierra explotó, looney tunes, Lucas, Porky, Una película de Looney Tunes | `DONE` |
+| 85 | 14414 | 2025-03-28 | Las vidas de Sing Sing: segundo aire | `las-vidas-de-sing-sing-segundo-aire` | Cine, Reseñas | Colman Domingo, Divine G, Greg Kwedar, John Divine G Whitfield, Las vidas de Sing Sing, Sing Sing | `DONE` |
+| 86 | 14406 | 2025-03-14 | Presencia: todas las hojas son del viento | `presencia-todas-las-hojas-son-del-viento` | Cine, Reseñas | David Koepp, Lucy Liu, Presencia, Steven Soderbergh | `DONE` |
+| 87 | 14388 | 2025-03-07 | Mickey 17: el futuro es el otro | `mickey-17-el-futuro-es-el-otro` | Cine, Reseñas | bong joon ho, Mark Ruffalo, Mickey 17, Naomi Ackie, robert pattinson, Steven Yeun, Toni Collette | `DONE` |
+| 88 | 14381 | 2025-03-03 | Better Man: No quiero rock, DJ | `better-man-no-quiero-rock-dj` | Cine, Reseñas | Better Man, Michael Gracey, musical, musicales, Robbie Williams, the greatest showman | `DONE` |
+| 89 | 14373 | 2025-03-01 | Septiembre 5: la urgencia de la necesidad | `septiembre-5-la-urgencia-de-la-necesidad` | Cine, Reseñas | Ben Chaplin, Benjamin Walker, Corey Johnson, Daniel Adeosun, Ferdinand Dörfler, Georgina Rich, John Magaro, Leonie Benesch, Marcus Rutherford, Peter Sarsgaard, Sean Penn, September 5, Septiembre 5, Tim Fehlbaum, Zinedine Soualem | `DONE` |
+| 90 | 14354 | 2025-02-27 | Flow: la unión de las (nuevas) especies | `flow-la-union-de-las-nuevas-especies` | Cine, Reseñas | animacion, Flow, Gints Zilbalodis | `DONE` |
 
 ### Batch 9
 
-- **Articles**: 10 | **Date Range**: 2025-01-10 → 2025-02-13 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2025-01-10 → 2025-02-13 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 91 | 14346 | 2025-02-13 | Capitán América: Un nuevo mundo – ¿Llega tarde? | `capitan-america-un-nuevo-mundo-llega-tarde` | Cine, Reseñas | Anthony Mackie, Danny Ramirez, Giancarlo Esposito, harrison ford, Liv Tyler, marvel, MCU, Tim Blake Nelson | `TODO` |
-| 92 | 14339 | 2025-02-03 | Un completo desconocido: el acorde eterno | `un-completo-desconocido-el-acorde-eterno` | Cine, Reseñas | Bob Dylan, Edward Norton, Elle Fanning, James Mangold, Monica Barbaro, Timothée Chalamet, Un completo desconocido | `TODO` |
-| 93 | 14331 | 2025-02-01 | Catástrofe Inminente: el final de todo | `catastrofe-inminente-el-final-de-todo` | Cine, Reseñas | Andreas Pietschmann, Catástrofe Inminente, Émilie Dequenne, Frédéric Jardin, Lisa Delamar, Lucas Ebel | `TODO` |
-| 94 | 14329 | 2025-01-31 | Cónclave: Juego de tronos papal | `conclave-juego-de-tronos-papal` | Cine, Reseñas | Conclave, Cónclave, Edward Berger, Isabella Rossellini, John Lithgow, Ralph Fiennes, Stanley Tucci | `TODO` |
-| 95 | 14316 | 2025-01-24 | Un dolor real: las penas son de nosotros, las vaquitas son ajenas | `un-dolor-real-las-penas-son-de-nosotros-las-vaquitas-son-ajenas` | Cine, Reseñas | Jesse Eisenberg, Kieran Culkin, Un dolor real | `TODO` |
-| 96 | 14314 | 2025-01-24 | Emilia Pérez: la falta de cortesía en la tolerancia | `emilia-perez-la-falta-de-cortesia-en-la-tolerancia` | Cine, Reseñas | Emilia Pérez, Jacques Audiard, Karla Sofía Gascón, Selena Gomez, Zoe Saldaña | `TODO` |
-| 97 | 14289 | 2025-01-24 | Seven: Los Siete Pecados Capitales – Retrato de un asesino | `seven-los-siete-pecados-capitales-retrato-de-un-asesino` | Cine, Reseñas | brad pitt, David Fincher, Gwyneth Paltrow, Kevin Spacey, Los Siete Pecados Capitales, Morgan Freeman, Seven, Seven: Los Siete Pecados Capitales | `TODO` |
-| 98 | 14281 | 2025-01-17 | Médium: el material de las pesadillas | `medium-el-material-de-las-pesadillas` | Cine, Reseñas | Carolyn Bracken, Damian Mc Carthy, Médium, Oddity | `TODO` |
-| 99 | 14264 | 2025-01-16 | Anora: cuento de hadas postmoderno | `anora-cuento-de-hadas-postmoderno` | Cine, Reseñas | Anora, Mark Eidelstein, Mikey Madison, Sean Baker | `TODO` |
-| 100 | 14256 | 2025-01-10 | Crucifijo, la sangre del exorcista – Raíces en el pasado | `crucifijo-la-sangre-del-exorcista-raices-en-el-pasado` | Cine, Reseñas | Alex Walton, Crucifijo, Crucifijo la sangre del exorcista, Hannaj Bang Bendz, la sangre del exorcista, posesión, Stephen Roach | `TODO` |
+| 91 | 14346 | 2025-02-13 | Capitán América: Un nuevo mundo – ¿Llega tarde? | `capitan-america-un-nuevo-mundo-llega-tarde` | Cine, Reseñas | Anthony Mackie, Danny Ramirez, Giancarlo Esposito, harrison ford, Liv Tyler, marvel, MCU, Tim Blake Nelson | `DONE` |
+| 92 | 14339 | 2025-02-03 | Un completo desconocido: el acorde eterno | `un-completo-desconocido-el-acorde-eterno` | Cine, Reseñas | Bob Dylan, Edward Norton, Elle Fanning, James Mangold, Monica Barbaro, Timothée Chalamet, Un completo desconocido | `DONE` |
+| 93 | 14331 | 2025-02-01 | Catástrofe Inminente: el final de todo | `catastrofe-inminente-el-final-de-todo` | Cine, Reseñas | Andreas Pietschmann, Catástrofe Inminente, Émilie Dequenne, Frédéric Jardin, Lisa Delamar, Lucas Ebel | `DONE` |
+| 94 | 14329 | 2025-01-31 | Cónclave: Juego de tronos papal | `conclave-juego-de-tronos-papal` | Cine, Reseñas | Conclave, Cónclave, Edward Berger, Isabella Rossellini, John Lithgow, Ralph Fiennes, Stanley Tucci | `DONE` |
+| 95 | 14316 | 2025-01-24 | Un dolor real: las penas son de nosotros, las vaquitas son ajenas | `un-dolor-real-las-penas-son-de-nosotros-las-vaquitas-son-ajenas` | Cine, Reseñas | Jesse Eisenberg, Kieran Culkin, Un dolor real | `DONE` |
+| 96 | 14314 | 2025-01-24 | Emilia Pérez: la falta de cortesía en la tolerancia | `emilia-perez-la-falta-de-cortesia-en-la-tolerancia` | Cine, Reseñas | Emilia Pérez, Jacques Audiard, Karla Sofía Gascón, Selena Gomez, Zoe Saldaña | `DONE` |
+| 97 | 14289 | 2025-01-24 | Seven: Los Siete Pecados Capitales – Retrato de un asesino | `seven-los-siete-pecados-capitales-retrato-de-un-asesino` | Cine, Reseñas | brad pitt, David Fincher, Gwyneth Paltrow, Kevin Spacey, Los Siete Pecados Capitales, Morgan Freeman, Seven, Seven: Los Siete Pecados Capitales | `DONE` |
+| 98 | 14281 | 2025-01-17 | Médium: el material de las pesadillas | `medium-el-material-de-las-pesadillas` | Cine, Reseñas | Carolyn Bracken, Damian Mc Carthy, Médium, Oddity | `DONE` |
+| 99 | 14264 | 2025-01-16 | Anora: cuento de hadas postmoderno | `anora-cuento-de-hadas-postmoderno` | Cine, Reseñas | Anora, Mark Eidelstein, Mikey Madison, Sean Baker | `DONE` |
+| 100 | 14256 | 2025-01-10 | Crucifijo, la sangre del exorcista – Raíces en el pasado | `crucifijo-la-sangre-del-exorcista-raices-en-el-pasado` | Cine, Reseñas | Alex Walton, Crucifijo, Crucifijo la sangre del exorcista, Hannaj Bang Bendz, la sangre del exorcista, posesión, Stephen Roach | `DONE` |
 
 ### Batch 10
 
-- **Articles**: 10 | **Date Range**: 2024-11-01 → 2025-01-09 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2024-11-01 → 2025-01-09 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 101 | 14248 | 2025-01-09 | El Conde de Montecristo – Un plato helado | `el-conde-de-montecristo-un-plato-helado` | Cine, Reseñas | Alejandro Dumas, Alexandre de La Patellière, El Conde de Montecristo, Matthieu Delaporte, Pierre Niney | `TODO` |
-| 102 | 14209 | 2024-12-19 | Mufasa: El rey león | `mufasa-el-rey-leon` | Cine, Reseñas | Barry Jenkins, disney, el rey leon, kiara, Lin-Manuel Miranda, mufasa, mufasa el rey leon, simba | `TODO` |
-| 103 | 14193 | 2024-11-27 | Moana 2: El encanto de conocer el mundo | `moana-2-el-encanto-de-conocer-el-mundo` | Cine, Reseñas | Auli'i Cravalho, Dwayne Johnson, Moana, Moana 2 | `TODO` |
-| 104 | 14191 | 2024-11-27 | Criaturas: Línea de extinción – Este es el fin, mis amigos | `criaturas-linea-de-extincion-este-es-el-fin-mis-amigos` | Cine, Reseñas | Anthony Mackie, Criaturas: Línea de extinción, Elevation, George Nolfi, Maddie Hasson, Morena Baccarin | `TODO` |
-| 105 | 14175 | 2024-11-22 | Wicked – Parte Uno: el eterno retorno de los musicales | `wicked-parte-uno-el-eterno-retorno-de-los-musicales` | Cine, Reseñas | Ariana Grande, Cynthia Erivo, El mago de Oz, Gregory Maguire, Jon M. Chu, musical, musicales, Wicked | `TODO` |
-| 106 | 14155 | 2024-11-15 | Gladiador II: Aquellos que vamos a morir, te saludamos | `gladiador-ii-aquellos-que-vamos-a-morir-te-saludamos` | Cine, Reseñas | Denzel Washington, Gladiador, Gladiador 2, Gladiador II, Paul Mescal, pedro pascal, Peplum, Ridley Scott, Russell Crowe | `TODO` |
-| 107 | 14137 | 2024-11-09 | No te sueltes: Creer para sobrevivir | `no-te-sueltes-creer-para-sobrevivir` | Cine, Reseñas | Alexandre Aja, cine de terror, Halle Berry, No te sueltes, terror | `TODO` |
-| 108 | 14133 | 2024-11-08 | El tiempo que tenemos: Todas las hojas son del viento | `el-tiempo-que-tenemos-todas-las-hojas-son-del-viento` | Cine, Reseñas | Andrew Garfield, El tiempo que tenemos, Florence Pugh, John Crowley | `TODO` |
-| 109 | 14121 | 2024-11-07 | Código: Traje Rojo – La Navidad militarizada | `codigo-traje-rojo-la-navidad-militarizada` | Cine, Reseñas | Chris Evans, Código: Traje Rojo, Dwayne Johnson, J.K. Simmons, Jake Kasdan, Kiernan Shipka, Krampus, Lucy Liu | `TODO` |
-| 110 | 14089 | 2024-11-01 | Cielo Rojo (Gigantes de metal): es mentira la verdad | `cielo-rojo-gigantes-de-metal-es-mentira-la-verdad` | Cine, Reseñas | Cielo Rojo, Cielo Rojo (Gigantes de metal), Marcelo Leguiza | `TODO` |
+| 101 | 14248 | 2025-01-09 | El Conde de Montecristo – Un plato helado | `el-conde-de-montecristo-un-plato-helado` | Cine, Reseñas | Alejandro Dumas, Alexandre de La Patellière, El Conde de Montecristo, Matthieu Delaporte, Pierre Niney | `DONE` |
+| 102 | 14209 | 2024-12-19 | Mufasa: El rey león | `mufasa-el-rey-leon` | Cine, Reseñas | Barry Jenkins, disney, el rey leon, kiara, Lin-Manuel Miranda, mufasa, mufasa el rey leon, simba | `DONE` |
+| 103 | 14193 | 2024-11-27 | Moana 2: El encanto de conocer el mundo | `moana-2-el-encanto-de-conocer-el-mundo` | Cine, Reseñas | Auli'i Cravalho, Dwayne Johnson, Moana, Moana 2 | `DONE` |
+| 104 | 14191 | 2024-11-27 | Criaturas: Línea de extinción – Este es el fin, mis amigos | `criaturas-linea-de-extincion-este-es-el-fin-mis-amigos` | Cine, Reseñas | Anthony Mackie, Criaturas: Línea de extinción, Elevation, George Nolfi, Maddie Hasson, Morena Baccarin | `DONE` |
+| 105 | 14175 | 2024-11-22 | Wicked – Parte Uno: el eterno retorno de los musicales | `wicked-parte-uno-el-eterno-retorno-de-los-musicales` | Cine, Reseñas | Ariana Grande, Cynthia Erivo, El mago de Oz, Gregory Maguire, Jon M. Chu, musical, musicales, Wicked | `DONE` |
+| 106 | 14155 | 2024-11-15 | Gladiador II: Aquellos que vamos a morir, te saludamos | `gladiador-ii-aquellos-que-vamos-a-morir-te-saludamos` | Cine, Reseñas | Denzel Washington, Gladiador, Gladiador 2, Gladiador II, Paul Mescal, pedro pascal, Peplum, Ridley Scott, Russell Crowe | `DONE` |
+| 107 | 14137 | 2024-11-09 | No te sueltes: Creer para sobrevivir | `no-te-sueltes-creer-para-sobrevivir` | Cine, Reseñas | Alexandre Aja, cine de terror, Halle Berry, No te sueltes, terror | `DONE` |
+| 108 | 14133 | 2024-11-08 | El tiempo que tenemos: Todas las hojas son del viento | `el-tiempo-que-tenemos-todas-las-hojas-son-del-viento` | Cine, Reseñas | Andrew Garfield, El tiempo que tenemos, Florence Pugh, John Crowley | `DONE` |
+| 109 | 14121 | 2024-11-07 | Código: Traje Rojo – La Navidad militarizada | `codigo-traje-rojo-la-navidad-militarizada` | Cine, Reseñas | Chris Evans, Código: Traje Rojo, Dwayne Johnson, J.K. Simmons, Jake Kasdan, Kiernan Shipka, Krampus, Lucy Liu | `DONE` |
+| 110 | 14089 | 2024-11-01 | Cielo Rojo (Gigantes de metal): es mentira la verdad | `cielo-rojo-gigantes-de-metal-es-mentira-la-verdad` | Cine, Reseñas | Cielo Rojo, Cielo Rojo (Gigantes de metal), Marcelo Leguiza | `DONE` |
 
 ### Batch 11
 
