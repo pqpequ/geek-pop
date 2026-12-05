@@ -264,9 +264,11 @@ function wrapInlineEmphasis(marker, innerText) {
     return normalized.length > 0 ? ' ' : '';
   }
 
-  // Hoist leading whitespace AND accidental leading separator punctuation (e.g. `, ` inside <strong>, Name</strong>)
-  // outside the opening delimiter so CommonMark left-flanking rules never break (e.g. `poco**, Name**`).
-  const leadMatch = normalized.match(/^(\s*(?:[,;:]+\s*)?)/);
+  // Hoist leading whitespace AND accidental leading separator punctuation (e.g. `, ` inside <strong>, Name</strong>
+  // or `. ` inside <strong><em>. Title</em></strong>) outside the opening delimiter so CommonMark left-flanking
+  // rules never break (e.g. `poco**, Name**` or `Occidente***. No lo abras***`), while preserving ellipses (`...`)
+  // and dot-prefixed tokens (`.NET`).
+  const leadMatch = normalized.match(/^(\s*(?:[,;:]+\s*|\.(?!\.)\s+)?)/);
   const lead = leadMatch ? leadMatch[1] : '';
   const afterLead = normalized.slice(lead.length);
 
