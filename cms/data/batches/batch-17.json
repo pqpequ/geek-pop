@@ -1,0 +1,1356 @@
+{
+  "batch": "Batch 17",
+  "batchNumber": 17,
+  "generatedAt": "2026-12-05T17:33:43.941Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-17",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 13140,
+      "title": "Viernes Negro: el regreso con gloria de Eli Roth al terror, luego de 10 años",
+      "slug": "viernes-negro-el-regreso-con-gloria-de-eli-roth-al-terror-luego-de-10-anos",
+      "originalUrl": "https://elian.neftis.tv/cine/viernes-negro-el-regreso-con-gloria-de-eli-roth-al-terror-luego-de-10-anos/",
+      "publishedAt": "2023-12-07T16:25:00.000Z",
+      "createdAt": "2023-12-07T16:25:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Black Friday",
+          "slug": "black-friday"
+        },
+        {
+          "name": "Eli Roth",
+          "slug": "eli-roth"
+        },
+        {
+          "name": "John Carver",
+          "slug": "john-carver"
+        },
+        {
+          "name": "Thanksgiving",
+          "slug": "thanksgiving"
+        },
+        {
+          "name": "Viernes Negro",
+          "slug": "viernes-negro"
+        }
+      ],
+      "description": "Viernes Negro usa de base el consumismo para crear una fábula slasher con un asesino que busca venganza, con una cruenta manera de llevarlo a cabo, dirigida por el recién regresado al terror, Eli Roth.",
+      "cover": {
+        "filename": "viernes-negro-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-17/viernes-negro-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/viernes-negro-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/viernes-negro-thumb.jpg",
+        "alt": "",
+        "bytes": 406263
+      },
+      "inlineImages": [
+        {
+          "filename": "viernes-negro-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/viernes-negro-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/viernes-negro-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/viernes-negro-01-1024x576.jpg",
+          "bytes": 34630
+        },
+        {
+          "filename": "viernes-negro-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/viernes-negro-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/viernes-negro-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/viernes-negro-02-1024x576.jpg",
+          "bytes": 68426
+        },
+        {
+          "filename": "viernes-negro-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/viernes-negro-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/viernes-negro-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/viernes-negro-04-1024x576.jpg",
+          "bytes": 75376
+        },
+        {
+          "filename": "viernes-negro-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/viernes-negro-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/viernes-negro-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/viernes-negro-03-1024x576.jpg",
+          "bytes": 43268
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un nuevo slasher inunda la pantalla de hemoglobina y muertes llenas de imaginación\n\n***Viernes Negro*** usa de base el consumismo para crear una fábula slasher con un asesino que busca venganza, con una cruenta manera de llevarlo a cabo, dirigida por el recién regresado al terror, **Eli Roth**.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Plymouth, Massachusetts es una pequeña ciudad que se enfrenta a un gran baño de sangre: durante los inicios del Día de Acción de Gracia, en un gran supermercado, se lleva a cabo la jornada de Black Friday (traducido “Viernes Negro”) donde aparecen los descuentos más jugosos. Una turba capitalista decide ingresar como sea al establecimiento y todo acaba en muertes y derramamiento de hemoglobina. Un año después alguien busca venganza por este hecho, eliminando a cada uno de los responsables."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Un maestro del horror\n\nEli Roth tiene una carrera en el cine de terror. Su debut cinematográfico llegó con *La cabaña sangrienta* (*Cabin Fever*, 2002), una película de terror independiente que sigue a un grupo de amigos cuya escapada a una cabaña se convierte en una pesadilla. A eso le siguieron *Hostel* (2005) y *Hostel II* (2007) donde explotó la cruenta veta del subgénero de la tortura y dejó polémicas a su paso. En *Caníbales* (*The Green Inferno*, 2013), Roth llevó el horror a la selva amazónica, inspirado en la obra del director italiano **Ruggero Deodato**, *Holocausto caníbal* (1980) que en un principio iba a llevar el nombre de Green Inferno. Luego de esto, tuvo un hiato de diez años en los que no volvió al género que lo vio nacer.\n\nMientras tanto, Roth se dedicó a producir y actuar, y a dirigir grandes tanques en aras de conseguir prestigio. Pero como él bien dijo en una entrevista exclusiva “estaba esperando el momento para tener el guión perfecto para mí, cuando llegó Viernes Negro nos pusimos a trabajar”.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/viernes-negro-01-1024x576.jpg)\n\nEn su regreso, todo es lo que se espera y más. Eli Roth parece haber estado armando escenarios mentales de cuál era la mejor manera de encarar su regreso al horror, Viernes Negro cumple al ritual toda la eucaristía del subgénero *slasher* (ese donde un asesino enmascarado va dejando un tendal de asesinados a su paso), con personajes interesantes, muertes creativas y mucho oficio para que además se cuelen críticas al mundo capitalista y el uso de las redes sociales.\n\n### Un poco de historia\n\nLo interesante además, de Viernes Negro, es que el asesino serial que lleva adelante todas las matanzas está representado por un hombre con una máscara de un personaje histórico importante de *Plymouth*: **John Carver**, uno de los líderes de los peregrinos de *Mayflower* y el primer gobernador de esa colonia. ¿Quiénes fueron los peregrinos? Un grupo de separatistas que fundaron una de las primeras colonias creadas por los ingleses en Norteamérica y el primer asentamiento permanente en la región de Nueva Inglaterra. De ellos nace el mito del Día de Acción de Gracias, con sus vestimentas y signos religiosos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/viernes-negro-02-1024x576.jpg)\n\nQuiere decir que en este caso el mal está encarnado por el mismo centro de la historia americana, como mirarse en un espejo oscuro todos pueden ser el asesino y a la vez el arquetipo está definido por la misma sociedad y su historia fundacional. Un hallazgo de parte del director.\n\n### Saber mezclar los elementos en la receta\n\nComo siempre comentamos, el cine de terror tiene reglas bastante reconocidas y añejas, lo que lleva a que vaya mutando al adherirse a otros géneros en aras de no agotar(se); sin embargo no todos los directores tienen la capacidad de usar esos elementos y mezclarlos con precisión -incluso en un escenario donde son absolutamente predecibles-, y menos logran sumarle algo disruptivo que levante al terror y le aporte una nueva visión. Eli Roth lo consiguió con Viernes Negro.\n\nLos personajes son arquetípicos, pero a la vez son distinguibles y hasta pueden llegar a preocuparte como espectador; la fotografía potencia las imágenes en todos los estados de ánimo que atraviesa la cinta; las muertes son intensas y extremas, logrando el complejo equilibrio de querer quitar la vista del asco pero a la vez no poder dejar de observarlas. Roth parece haber encontrado el Santo Grial de los grandes directores: conocer los elementos, su potencialidad y su finitud para aprovechar al máximo lo disponible y lograr historias que queden en la memoria.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/viernes-negro-04-1024x576.jpg)\n\nLa historia va avanzando con consistencia, evitando algunos lugares comunes del género y logrando un poco de incomodidad en ese proceso (¿cómo que nadie hace nada?) mostrando al final la razón de que esto no sucediera. Cada información va completando el rompecabezas hacia un final lógico pero que deja un poco de sabor agridulce al pensar en otras posibilidades. Porque *Scream*, *Viernes 13*, *Halloween*, y varios clásicos más están presentes de manera diegética y extradiegética en la narrativa, lo que te lleva a haber imaginado un final similar al de la genialidad de **Wes Craven**.\n\n### La fiesta del regreso\n\nEl aporte que está realizando Roth es la confirmación que el cine también puede ser divertido y sangriento, como nos mostró la última iteración de Scream o de *El juego del miedo*. El terror sofisticado, esa vanguardia subgenérica que mezcla al horror con el drama, había funcionado a nivel taquilla en algunas oportunidades pero había terminado por narcotizar al aporte más duro del terror, que estaba algo confuso este último lustro.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/viernes-negro-03-1024x576.jpg)\n\nViernes Negro ya tiene confirmada su segunda parte y puede ser el bastión de proa del regreso del slasher: de las muertes sin temor a la censura, de la incorrección como manera de divertimento, de los jovenes gritando en conjunto ante una sorpresa o una muerte muy sangrienta, de lo que durante años y años significó el miedo en las salas oscuras del cine.\n\nUn asesino serial imparable, un pueblo lleno de secretos, adolescentes hormonales, muertes sangrientas y creativas, sorpresas y tensión… Viernes Negro es la mejor manera de cerrar el año audiovisual del horror de la mano de un director ya mítico: Eli Roth."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un nuevo slasher inunda la pantalla de hemoglobina y muertes llenas de imaginación\n\n***Viernes Negro*** usa de base el consumismo para crear una fábula slasher con un asesino que busca venganza, con una cruenta manera de llevarlo a cabo, dirigida por el recién regresado al terror, **Eli Roth**.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Plymouth, Massachusetts es una pequeña ciudad que se enfrenta a un gran baño de sangre: durante los inicios del Día de Acción de Gracia, en un gran supermercado, se lleva a cabo la jornada de Black Friday (traducido “Viernes Negro”) donde aparecen los descuentos más jugosos. Una turba capitalista decide ingresar como sea al establecimiento y todo acaba en muertes y derramamiento de hemoglobina. Un año después alguien busca venganza por este hecho, eliminando a cada uno de los responsables."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Un maestro del horror\n\nEli Roth tiene una carrera en el cine de terror. Su debut cinematográfico llegó con *La cabaña sangrienta* (*Cabin Fever*, 2002), una película de terror independiente que sigue a un grupo de amigos cuya escapada a una cabaña se convierte en una pesadilla. A eso le siguieron *Hostel* (2005) y *Hostel II* (2007) donde explotó la cruenta veta del subgénero de la tortura y dejó polémicas a su paso. En *Caníbales* (*The Green Inferno*, 2013), Roth llevó el horror a la selva amazónica, inspirado en la obra del director italiano **Ruggero Deodato**, *Holocausto caníbal* (1980) que en un principio iba a llevar el nombre de Green Inferno. Luego de esto, tuvo un hiato de diez años en los que no volvió al género que lo vio nacer.\n\nMientras tanto, Roth se dedicó a producir y actuar, y a dirigir grandes tanques en aras de conseguir prestigio. Pero como él bien dijo en una entrevista exclusiva “estaba esperando el momento para tener el guión perfecto para mí, cuando llegó Viernes Negro nos pusimos a trabajar”.\n\n![]({{INLINE_IMAGE:viernes-negro-01-1024x576.jpg}})\n\nEn su regreso, todo es lo que se espera y más. Eli Roth parece haber estado armando escenarios mentales de cuál era la mejor manera de encarar su regreso al horror, Viernes Negro cumple al ritual toda la eucaristía del subgénero *slasher* (ese donde un asesino enmascarado va dejando un tendal de asesinados a su paso), con personajes interesantes, muertes creativas y mucho oficio para que además se cuelen críticas al mundo capitalista y el uso de las redes sociales.\n\n### Un poco de historia\n\nLo interesante además, de Viernes Negro, es que el asesino serial que lleva adelante todas las matanzas está representado por un hombre con una máscara de un personaje histórico importante de *Plymouth*: **John Carver**, uno de los líderes de los peregrinos de *Mayflower* y el primer gobernador de esa colonia. ¿Quiénes fueron los peregrinos? Un grupo de separatistas que fundaron una de las primeras colonias creadas por los ingleses en Norteamérica y el primer asentamiento permanente en la región de Nueva Inglaterra. De ellos nace el mito del Día de Acción de Gracias, con sus vestimentas y signos religiosos.\n\n![]({{INLINE_IMAGE:viernes-negro-02-1024x576.jpg}})\n\nQuiere decir que en este caso el mal está encarnado por el mismo centro de la historia americana, como mirarse en un espejo oscuro todos pueden ser el asesino y a la vez el arquetipo está definido por la misma sociedad y su historia fundacional. Un hallazgo de parte del director.\n\n### Saber mezclar los elementos en la receta\n\nComo siempre comentamos, el cine de terror tiene reglas bastante reconocidas y añejas, lo que lleva a que vaya mutando al adherirse a otros géneros en aras de no agotar(se); sin embargo no todos los directores tienen la capacidad de usar esos elementos y mezclarlos con precisión -incluso en un escenario donde son absolutamente predecibles-, y menos logran sumarle algo disruptivo que levante al terror y le aporte una nueva visión. Eli Roth lo consiguió con Viernes Negro.\n\nLos personajes son arquetípicos, pero a la vez son distinguibles y hasta pueden llegar a preocuparte como espectador; la fotografía potencia las imágenes en todos los estados de ánimo que atraviesa la cinta; las muertes son intensas y extremas, logrando el complejo equilibrio de querer quitar la vista del asco pero a la vez no poder dejar de observarlas. Roth parece haber encontrado el Santo Grial de los grandes directores: conocer los elementos, su potencialidad y su finitud para aprovechar al máximo lo disponible y lograr historias que queden en la memoria.\n\n![]({{INLINE_IMAGE:viernes-negro-04-1024x576.jpg}})\n\nLa historia va avanzando con consistencia, evitando algunos lugares comunes del género y logrando un poco de incomodidad en ese proceso (¿cómo que nadie hace nada?) mostrando al final la razón de que esto no sucediera. Cada información va completando el rompecabezas hacia un final lógico pero que deja un poco de sabor agridulce al pensar en otras posibilidades. Porque *Scream*, *Viernes 13*, *Halloween*, y varios clásicos más están presentes de manera diegética y extradiegética en la narrativa, lo que te lleva a haber imaginado un final similar al de la genialidad de **Wes Craven**.\n\n### La fiesta del regreso\n\nEl aporte que está realizando Roth es la confirmación que el cine también puede ser divertido y sangriento, como nos mostró la última iteración de Scream o de *El juego del miedo*. El terror sofisticado, esa vanguardia subgenérica que mezcla al horror con el drama, había funcionado a nivel taquilla en algunas oportunidades pero había terminado por narcotizar al aporte más duro del terror, que estaba algo confuso este último lustro.\n\n![]({{INLINE_IMAGE:viernes-negro-03-1024x576.jpg}})\n\nViernes Negro ya tiene confirmada su segunda parte y puede ser el bastión de proa del regreso del slasher: de las muertes sin temor a la censura, de la incorrección como manera de divertimento, de los jovenes gritando en conjunto ante una sorpresa o una muerte muy sangrienta, de lo que durante años y años significó el miedo en las salas oscuras del cine.\n\nUn asesino serial imparable, un pueblo lleno de secretos, adolescentes hormonales, muertes sangrientas y creativas, sorpresas y tensión… Viernes Negro es la mejor manera de cerrar el año audiovisual del horror de la mano de un director ya mítico: Eli Roth."
+        }
+      ]
+    },
+    {
+      "wp_id": 13133,
+      "title": "Juega o muere: terror con dos caras conocidas de Netflix y muy poco conocimiento del género",
+      "slug": "juega-o-muere-terror-con-dos-caras-conocidas-de-netflix-y-muy-poco-conocimiento-del-genero",
+      "originalUrl": "https://elian.neftis.tv/cine/juega-o-muere-terror-con-dos-caras-conocidas-de-netflix-y-muy-poco-conocimiento-del-genero/",
+      "publishedAt": "2023-11-30T15:34:00.000Z",
+      "createdAt": "2023-11-30T15:34:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "All Fun and Games",
+          "slug": "all-fun-and-games"
+        },
+        {
+          "name": "Annabeth Gish",
+          "slug": "annabeth-gish"
+        },
+        {
+          "name": "Ari Costa",
+          "slug": "ari-costa"
+        },
+        {
+          "name": "Asa Butterfield",
+          "slug": "asa-butterfield"
+        },
+        {
+          "name": "Benjamin Evan Ainsworth",
+          "slug": "benjamin-evan-ainsworth"
+        },
+        {
+          "name": "Billie Fletcher",
+          "slug": "billie-fletcher"
+        },
+        {
+          "name": "Eren Celeboglu",
+          "slug": "eren-celeboglu"
+        },
+        {
+          "name": "Jonah Fletcher",
+          "slug": "jonah-fletcher"
+        },
+        {
+          "name": "Juega o muere",
+          "slug": "juega-o-muere"
+        },
+        {
+          "name": "Kathy Fletcher",
+          "slug": "kathy-fletcher"
+        },
+        {
+          "name": "Marcus Fletcher",
+          "slug": "marcus-fletcher"
+        },
+        {
+          "name": "Natalia Dyer",
+          "slug": "natalia-dyer"
+        }
+      ],
+      "description": "Hay un elemento extraño de crueldad en los juegos de niños (las traes o la mancha, el ahorcado, Simón dice) y, a veces, se lleva demasiado lejos. Juega o muere sigue a un grupo de hermanos que juegan a un juego que tiene un giro diabólico. Con un actor y una actriz de las grandes producciones de Netflix hoy.",
+      "cover": {
+        "filename": "juega-o-muere-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-17/juega-o-muere-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/juega-o-muere-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/juega-o-muere-thumb.jpg",
+        "alt": "",
+        "bytes": 88076
+      },
+      "inlineImages": [
+        {
+          "filename": "juega-o-muere-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/juega-o-muere-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/juega-o-muere-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/juega-o-muere-01-1024x576.jpg",
+          "bytes": 57672
+        },
+        {
+          "filename": "juega-o-muere-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/juega-o-muere-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/juega-o-muere-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/juega-o-muere-04-1024x576.jpg",
+          "bytes": 53822
+        },
+        {
+          "filename": "juega-o-muere-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/juega-o-muere-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/juega-o-muere-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/juega-o-muere-02-1024x576.jpg",
+          "bytes": 36683
+        },
+        {
+          "filename": "juega-o-muere-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/juega-o-muere-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/juega-o-muere-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/juega-o-muere-03-1024x576.jpg",
+          "bytes": 49952
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una película sin terror demasiado oscura\n\nHay un elemento extraño de crueldad en los juegos de niños (las traes o la mancha, el ahorcado, Simón\ndice) y, a veces, se lleva demasiado lejos. ***Juega o muere*** sigue a un grupo de hermanos que juegan a un juego que tiene un giro diabólico. Con un actor y una actriz de las grandes producciones de Netflix hoy.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Marcus Fletcher (Asa Butterfield), Billie Fletcher (Natalia Dyer) y Jonah Fletcher (Benjamin Evan Ainsworth) son tres hermanos que viven sobreviviendo en un tranquilo barrio con una madre soltera (Kathy Fletcher, interpretada por Annabeth Gish) que además de cuidarlos debe hacer lo propio con un hermano desempleado. Jonah, el menor, encuentra en una cabaña abandonada un cuchillo que comienza a hablarle y que tiene una frase que -al exteriorizarla- pondrá en movimiento un juego sangriento en el que nadie va a sobrevivir."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Desconocimiento del género\n\n***Juega o Muere*** (*All Fun and Games*, 2023) tiene todos los elementos que podrían hacer que una película funcione dentro del mundo del horror: algunas caras conocidas entre las que aparecen los dos protagonistas -Butterfield de *Sex Education*, y Dyer de *Stranger Things*-, una maldición cargada de brujería y un pueblo tranquilo con posibilidades de convertirse en un baño de sangre.\n\nPero la cinta de **Eren Celeboglu** y **Ari Costa** (sin ninguna experiencia en largometrajes) comienza a caer en errores groseros de realización, fotografía y manejo de actores desde el inicio de los títulos. Extrañamente la película inicia con una frase a medio completar y entender, para dar paso al título de la misma. Podría ser un error de traducción o simplemente una muestra del poco tino del binomio en dirección.\n\nA partir de ese momento, todo es un show de malas decisiones, poca visión y aburrimiento extremo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/juega-o-muere-01-1024x576.jpg)\n\n### No saber jugar con los elementos\n\nEn Juega o Muere todo podría ser simple, incluso caer fuertemente en el lugar común y seguir funcionando. Una familia algo disfuncional, personajes que responden a arquetipos de víctimas, un lugar cargado de mística como es Salem…\n\nYa sólo el espacio en donde ocurre la acción es semillero para contar las mejores historias. La historia de Salem, tan cargada de leyendas y mitos sobre brujería, es el entorno ideal para florecer desde el horror. Pero ni eso, a pesar que con una voz sobre-explicativa al inicio ponen a Salem como fuente de poder oscuro y juegan con el concepto de lo que se conoce o no sobre su historia, se olvida al final de los primeros minutos y nunca se regresa.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/juega-o-muere-04-1024x576.jpg)\n\nTanto Asa como Natalia están absolutamente desaprovechados en papeles que podrían haber sido divertidos de abordar con un conocimiento sobre dirección de actores. Mientras la actriz de Stranger Things encarna a su personaje con cierto agotamiento y casi en piloto automático, se nota que Asa, el hijo de la sexóloga en Sex Education, quería algo distinto y divertirse. Pero es tan fuera de tono la búsqueda, que queda desubicado y mal actuado. Si siguen en su carrera como estrellas, seguramente se arrepientan de este traspié.\n\n### Que el último en salir prenda la luz\n\nEn términos técnicos una de las cosas más irritantes de Juega o Muere es que está tan mal iluminada que se pierde todo lo que se cuenta. No es que buscaban sub-exponer la fotografía de manera que, quitando brillo y contraste, ayude a esconder elementos y a potenciar otros, ayudando al clima de terror. Literalmente parece haber sido iluminado por un estudiante de universidad del cine de primer año que está haciendo sus primeros pasos en la industria. Nada se entiende, no se focalizan ciertos momentos o elementos en detrimento de otros, es tan oscura que la sangre parece negra y pierde potencia. Uno imagina al equipo de arte preguntándose porqué se dedicó a cargar de elementos la puesta en escena, si luego nada se iba a entender.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/juega-o-muere-02-1024x576.jpg)\n\nY por último la historia… el guión de esta película convierte a cosas como la saga de *Rápidos y Furiosos* como una masterclass de **Charlie Kaufman**. De alguna manera se siente como que quien escribió el guión (o los directores) dan por hecho que quienes vemos conocemos todas las reglas del cine de terror de todo el mundo, y por ello no es necesario construir el verosímil en esta cinta. Y no lo realizan escondiendo información, que uno podría entenderlo como una suerte de truco de magia, sino que lo llevan a cabo cayendo en los recursos más vulgares y estereotipadamente vetustos del mundo del terror.\n\nEfectos de material antiguo sobre el fotograma, pasajes al pasado en donde la imagen se vuelve amarillenta, niños vestidos de la década del 1600 mirando fijo sin decir nada, una mecedora que se mueve sola, fantasmas que a veces hablan y a veces no, que a veces los ven todos y a veces no, personajes que están quietos y de repente se mueven rápido para tirar un *jumpscare* frente a la cámara intentando generar así terror. Repito el término: ni siquiera un estudiante de primer año realizaría algo tan burdo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/juega-o-muere-03-1024x576.jpg)\n\nEl final parece sacarse de la galera, sin construcción y -sobre todo- sin sentido. Ni la resolución ni la explicación se construyen, y antes de dar lugar a los créditos muestran un plano (típico nuevamente) como para dar a entender que esto podría continuar. Lo que sería raro, teniendo en cuenta el mal desempeño, sin embargo sabemos que la fábrica de hacer sueños (o lavar dinero) de Hollywood siempre da segundas oportunidades. ¿Lo mejor de Juega o Muere? Que a la hora y diez minutos aparecen los créditos y uno puede salir corriendo de la sala a insultar y sacarse la frustración del cuerpo."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una película sin terror demasiado oscura\n\nHay un elemento extraño de crueldad en los juegos de niños (las traes o la mancha, el ahorcado, Simón\ndice) y, a veces, se lleva demasiado lejos. ***Juega o muere*** sigue a un grupo de hermanos que juegan a un juego que tiene un giro diabólico. Con un actor y una actriz de las grandes producciones de Netflix hoy.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Marcus Fletcher (Asa Butterfield), Billie Fletcher (Natalia Dyer) y Jonah Fletcher (Benjamin Evan Ainsworth) son tres hermanos que viven sobreviviendo en un tranquilo barrio con una madre soltera (Kathy Fletcher, interpretada por Annabeth Gish) que además de cuidarlos debe hacer lo propio con un hermano desempleado. Jonah, el menor, encuentra en una cabaña abandonada un cuchillo que comienza a hablarle y que tiene una frase que -al exteriorizarla- pondrá en movimiento un juego sangriento en el que nadie va a sobrevivir."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Desconocimiento del género\n\n***Juega o Muere*** (*All Fun and Games*, 2023) tiene todos los elementos que podrían hacer que una película funcione dentro del mundo del horror: algunas caras conocidas entre las que aparecen los dos protagonistas -Butterfield de *Sex Education*, y Dyer de *Stranger Things*-, una maldición cargada de brujería y un pueblo tranquilo con posibilidades de convertirse en un baño de sangre.\n\nPero la cinta de **Eren Celeboglu** y **Ari Costa** (sin ninguna experiencia en largometrajes) comienza a caer en errores groseros de realización, fotografía y manejo de actores desde el inicio de los títulos. Extrañamente la película inicia con una frase a medio completar y entender, para dar paso al título de la misma. Podría ser un error de traducción o simplemente una muestra del poco tino del binomio en dirección.\n\nA partir de ese momento, todo es un show de malas decisiones, poca visión y aburrimiento extremo.\n\n![]({{INLINE_IMAGE:juega-o-muere-01-1024x576.jpg}})\n\n### No saber jugar con los elementos\n\nEn Juega o Muere todo podría ser simple, incluso caer fuertemente en el lugar común y seguir funcionando. Una familia algo disfuncional, personajes que responden a arquetipos de víctimas, un lugar cargado de mística como es Salem…\n\nYa sólo el espacio en donde ocurre la acción es semillero para contar las mejores historias. La historia de Salem, tan cargada de leyendas y mitos sobre brujería, es el entorno ideal para florecer desde el horror. Pero ni eso, a pesar que con una voz sobre-explicativa al inicio ponen a Salem como fuente de poder oscuro y juegan con el concepto de lo que se conoce o no sobre su historia, se olvida al final de los primeros minutos y nunca se regresa.\n\n![]({{INLINE_IMAGE:juega-o-muere-04-1024x576.jpg}})\n\nTanto Asa como Natalia están absolutamente desaprovechados en papeles que podrían haber sido divertidos de abordar con un conocimiento sobre dirección de actores. Mientras la actriz de Stranger Things encarna a su personaje con cierto agotamiento y casi en piloto automático, se nota que Asa, el hijo de la sexóloga en Sex Education, quería algo distinto y divertirse. Pero es tan fuera de tono la búsqueda, que queda desubicado y mal actuado. Si siguen en su carrera como estrellas, seguramente se arrepientan de este traspié.\n\n### Que el último en salir prenda la luz\n\nEn términos técnicos una de las cosas más irritantes de Juega o Muere es que está tan mal iluminada que se pierde todo lo que se cuenta. No es que buscaban sub-exponer la fotografía de manera que, quitando brillo y contraste, ayude a esconder elementos y a potenciar otros, ayudando al clima de terror. Literalmente parece haber sido iluminado por un estudiante de universidad del cine de primer año que está haciendo sus primeros pasos en la industria. Nada se entiende, no se focalizan ciertos momentos o elementos en detrimento de otros, es tan oscura que la sangre parece negra y pierde potencia. Uno imagina al equipo de arte preguntándose porqué se dedicó a cargar de elementos la puesta en escena, si luego nada se iba a entender.\n\n![]({{INLINE_IMAGE:juega-o-muere-02-1024x576.jpg}})\n\nY por último la historia… el guión de esta película convierte a cosas como la saga de *Rápidos y Furiosos* como una masterclass de **Charlie Kaufman**. De alguna manera se siente como que quien escribió el guión (o los directores) dan por hecho que quienes vemos conocemos todas las reglas del cine de terror de todo el mundo, y por ello no es necesario construir el verosímil en esta cinta. Y no lo realizan escondiendo información, que uno podría entenderlo como una suerte de truco de magia, sino que lo llevan a cabo cayendo en los recursos más vulgares y estereotipadamente vetustos del mundo del terror.\n\nEfectos de material antiguo sobre el fotograma, pasajes al pasado en donde la imagen se vuelve amarillenta, niños vestidos de la década del 1600 mirando fijo sin decir nada, una mecedora que se mueve sola, fantasmas que a veces hablan y a veces no, que a veces los ven todos y a veces no, personajes que están quietos y de repente se mueven rápido para tirar un *jumpscare* frente a la cámara intentando generar así terror. Repito el término: ni siquiera un estudiante de primer año realizaría algo tan burdo.\n\n![]({{INLINE_IMAGE:juega-o-muere-03-1024x576.jpg}})\n\nEl final parece sacarse de la galera, sin construcción y -sobre todo- sin sentido. Ni la resolución ni la explicación se construyen, y antes de dar lugar a los créditos muestran un plano (típico nuevamente) como para dar a entender que esto podría continuar. Lo que sería raro, teniendo en cuenta el mal desempeño, sin embargo sabemos que la fábrica de hacer sueños (o lavar dinero) de Hollywood siempre da segundas oportunidades. ¿Lo mejor de Juega o Muere? Que a la hora y diez minutos aparecen los créditos y uno puede salir corriendo de la sala a insultar y sacarse la frustración del cuerpo."
+        }
+      ]
+    },
+    {
+      "wp_id": 13125,
+      "title": "Nefarious: Conversatorio con el diablo",
+      "slug": "nefarious-conversatorio-con-el-diablo",
+      "originalUrl": "https://elian.neftis.tv/cine/nefarious-conversatorio-con-el-diablo/",
+      "publishedAt": "2023-11-30T03:43:00.000Z",
+      "createdAt": "2023-11-30T03:43:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "A Nefarious Plot",
+          "slug": "a-nefarious-plot"
+        },
+        {
+          "name": "Cary Solomon",
+          "slug": "cary-solomon"
+        },
+        {
+          "name": "Chuck Konzelman",
+          "slug": "chuck-konzelman"
+        },
+        {
+          "name": "Jordan Belfi",
+          "slug": "jordan-belfi"
+        },
+        {
+          "name": "Nefariamous",
+          "slug": "nefariamous"
+        },
+        {
+          "name": "Nefarious",
+          "slug": "nefarious"
+        },
+        {
+          "name": "Sean Patrick Flanery",
+          "slug": "sean-patrick-flanery"
+        },
+        {
+          "name": "Steve Deace",
+          "slug": "steve-deace"
+        }
+      ],
+      "description": "Se estrena una nueva película de encarnaciones diabólicas, pero sin efectos visuales ni vómitos verdes. Nefarious es una película basada en diálogos, filosóficamente centrada en la existencia del mal como demonios y en su constante lucha contra el bien representado en “el carpintero”. Basado en un libro que alega estar tomando hechos reales, se termina configurando desde allí para explotar sus cualidades a pesar de ser independiente.",
+      "cover": {
+        "filename": "Nefarious_thumb.jpg",
+        "localPath": "cms/data/uploads/batch-17/Nefarious_thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Nefarious_thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Nefarious_thumb.jpg",
+        "alt": "",
+        "bytes": 79565
+      },
+      "inlineImages": [
+        {
+          "filename": "Nefarious_01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Nefarious_01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Nefarious_01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/Nefarious_01-1024x576.jpg",
+          "bytes": 61131
+        },
+        {
+          "filename": "Nefarious_03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Nefarious_03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Nefarious_03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/Nefarious_03-1024x576.jpg",
+          "bytes": 53219
+        },
+        {
+          "filename": "Nefarious_02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Nefarious_02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Nefarious_02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/Nefarious_02-1024x576.jpg",
+          "bytes": 53929
+        },
+        {
+          "filename": "Nefarious_04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Nefarious_04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Nefarious_04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/Nefarious_04-1024x576.jpg",
+          "bytes": 50896
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Dios y el Diablo en la esquina de una prisión\n\nSe estrena una nueva película de encarnaciones diabólicas, pero sin efectos visuales ni vómitos verdes. ***Nefarious*** es una película basada en diálogos, filosóficamente centrada en la existencia del mal como demonios y en su constante lucha contra el bien representado en “el carpintero”. Basado en un libro que alega estar tomando hechos reales, se termina configurando desde allí para explotar sus cualidades a pesar de ser independiente.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En una cárcel de Estados Unidos, el psicólogo James Martin llega para interrogar a un asesino serial condenado a muerte en la silla eléctrica llamado Edward. Su función es deducir si Edward está cuerdo o lo declara no mentalmente apto para recibir su sentencia basado en un trastorno de personalidad múltiple. En la prueba psiquiátrica Edward se confiesa: es en realidad un demonio que tomó posesión del cuerpo para cometer los asesinatos y conocer finalmente a quién hará conocido su caso al mundo entero: James Martin. Así comienza Nefarious."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Adaptando al demonio\n\nBasada en un libro llamado “*A Nefarious Plot*”, editado en 2016 y escrito por **Steve Deace**, la película que cuenta esta historia del profesional de la salud y el demonio no comprobable decide jugar con la ruptura de la cuarta pared todo el tiempo. El libro alega estar basado en hechos reales, la película al estar basada en el libro alega lo mismo, mientras que dentro de la película se presentan los elementos que van a llevar a que se escriba el libro que coronará el final del film. Estamos frente a una doble verificación de “realidad” que intenta justificar desde ese lado el valor menos espectacular del producto.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Nefarious_01-1024x576.jpg)\n\nEl libro indaga sobre una suerte de complot que se viene cocinando a fuego lento desde las entrañas de la sociedad para pervertir a las nuevas generaciones mientras se le entretiene con discusiones político / sociales que dividen aguas y ayudan a permear el vector de contagio oscuro que las va convirtiendo hacia lo malvado. ¿La discusión por lo *woke*? ¿La división entre izquierda y derecha? Según el texto, es el corso que hace bailar a las comparsas al ritmo de discusiones vanas para ir manipulando a las masas y hacer implosionar el sistema desde adentro. La batalla definitiva por las almas de los humanos.\n\nLa película, co-dirigida y co-guionada por **Chuck Konzelman** y **Cary Solomon**, utiliza el texto del libro para contar su génesis. ¿Fue James Martin el artífice de esa narrativa? ¿O hubo otras manos oscuras haciendo el trabajo sucio?\n\n### Enfrentando la propia oscuridad\n\nNefarious es una película independiente. De presupuesto acotado y eso se nota en las decisiones que toma: pocas locaciones, fotografía más de video que “cinematográfica”, pocos personajes… pero es consciente de eso y desde allí lo explota.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Nefarious_03-1024x576.jpg)\n\nEs básicamente una suerte de obra conceptual más cercana a lo teatral que a lo cinemático. Todo se centra en los personajes y sus diálogos, todo se construye desde allí y la cámara sólo oficia de motor para que lo que se está contando se vea completo y bien. No hay una búsqueda de darle una personalidad a la puesta, lo importante es registrar correctamente la química que se desprende de la lucha de poder discursiva entre ambos personajes.\n\nY allí se encuentra uno de los primeros problemas de la cinta: el duelo interpretativo es bastante desigual. **Sean Patrick Flanery** es un actor de renombre, dentro de un nicho es muy reconocido por haber formado parte de esa película de culto llamada *El quinto infierno* (*The Boondock Saints*, 1999) junto a otra gran figura de hoy día como es **Norman Reedus** (el **Daryl Dixon** de *The Walking Dead*); pero además es conocido mundialmente por su participación como **Indiana Jones** en *El joven Indiana Jones* (*The Young Indiana Jones Chronicles*, 1992). En Nefarious debe interpretar a dos personajes: Edward y su demonio, pero al no tener un partenaire sólido enfrente queda naufragando en una suerte de sobreactuación neurótica.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Nefarious_02-1024x576.jpg)\n\n**Jordan Belfi**, que interpreta a **James Martin**, viene de un lugar diferente: muchas participaciones pequeñas en series televisivas y películas muy independientes. Salvo su tiempo en la serie *Entourage*, no tuvo oportunidades de profesionalizarse en las grandes ligas. Y eso se nota, su papel no tiene matices y se nota exagerado. Flanery por otro lado lo invita a lo lúdico todo el tiempo, pero al no tener una pared donde rebotar queda desarticulada la dinámica y desafina en los armónicos.\n\nSin embargo, lo de Sean Patrick Flanery es loable. Porque a pesar que a veces tiene tics, que otras veces desaparecen mágicamente, o que habla con acento y luego se le olvida, hay algo hipnótico en su presencia, algo magnético, algo malvado. No podes dejar de notar cada uno de los detalles que trata de imponer frente a la cámara, «*Nefariamous*» (el nombre completo del demonio que habita en Edward) parece tener muchas ganas de jugar y divertirse, y nos invita a ser testigos.\n\n### Los grandes temas\n\nNo estamos ante una típica película de terror, es un thriller policial en clave tensionante que utiliza la situación para hablar de otros grandes temas de la humanidad: la religión, la política, la eutanasia, el aborto. En algunos aspectos, es una película muy conservadora. Quizás porque su orígen mismo nace de la teoría creacionista y eso derrama en el resto. Es interesante el constante regreso a la figura de “El carpintero” (**Jesús**) como quiebre en esa lucha de poder.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Nefarious_04-1024x576.jpg)\n\nSin embargo, no deja de ser interesante como manifiesto filosófico para repensar ciertos temas que van inundando la pantalla en una búsqueda similar a las conversaciones entre **Hannibal Lecter** y **Clarice Starling** en *El silencio de los inocentes* (*The Silence of the Lambs*, 1991) salvando, claro, las distancias actorales. Ahora bien, a diferencia de este clásico, todo el relato se da alrededor de esas charlas así que requieren que estemos conectados con esa experiencia, es una película que te requiere activo y disfrutando de una narrativa basada en diálogos. En algún aspecto se puede llegar a conectar con *The Man from Earth* (2007), que podría considerarse la versión negativa de esta cinta.\n\nNefarious tiene un buen cierre con un tercer acto en el que cambia el salón para ir preparando todo para el gran final, uno que va a colocar al personaje del Dr. James Martin en un lugar que nunca se imaginó estar. Y es posible que cuando todo termine nosotros mismos terminemos preguntándonos sobre la existencia del mal."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Dios y el Diablo en la esquina de una prisión\n\nSe estrena una nueva película de encarnaciones diabólicas, pero sin efectos visuales ni vómitos verdes. ***Nefarious*** es una película basada en diálogos, filosóficamente centrada en la existencia del mal como demonios y en su constante lucha contra el bien representado en “el carpintero”. Basado en un libro que alega estar tomando hechos reales, se termina configurando desde allí para explotar sus cualidades a pesar de ser independiente.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En una cárcel de Estados Unidos, el psicólogo James Martin llega para interrogar a un asesino serial condenado a muerte en la silla eléctrica llamado Edward. Su función es deducir si Edward está cuerdo o lo declara no mentalmente apto para recibir su sentencia basado en un trastorno de personalidad múltiple. En la prueba psiquiátrica Edward se confiesa: es en realidad un demonio que tomó posesión del cuerpo para cometer los asesinatos y conocer finalmente a quién hará conocido su caso al mundo entero: James Martin. Así comienza Nefarious."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Adaptando al demonio\n\nBasada en un libro llamado “*A Nefarious Plot*”, editado en 2016 y escrito por **Steve Deace**, la película que cuenta esta historia del profesional de la salud y el demonio no comprobable decide jugar con la ruptura de la cuarta pared todo el tiempo. El libro alega estar basado en hechos reales, la película al estar basada en el libro alega lo mismo, mientras que dentro de la película se presentan los elementos que van a llevar a que se escriba el libro que coronará el final del film. Estamos frente a una doble verificación de “realidad” que intenta justificar desde ese lado el valor menos espectacular del producto.\n\n![]({{INLINE_IMAGE:Nefarious_01-1024x576.jpg}})\n\nEl libro indaga sobre una suerte de complot que se viene cocinando a fuego lento desde las entrañas de la sociedad para pervertir a las nuevas generaciones mientras se le entretiene con discusiones político / sociales que dividen aguas y ayudan a permear el vector de contagio oscuro que las va convirtiendo hacia lo malvado. ¿La discusión por lo *woke*? ¿La división entre izquierda y derecha? Según el texto, es el corso que hace bailar a las comparsas al ritmo de discusiones vanas para ir manipulando a las masas y hacer implosionar el sistema desde adentro. La batalla definitiva por las almas de los humanos.\n\nLa película, co-dirigida y co-guionada por **Chuck Konzelman** y **Cary Solomon**, utiliza el texto del libro para contar su génesis. ¿Fue James Martin el artífice de esa narrativa? ¿O hubo otras manos oscuras haciendo el trabajo sucio?\n\n### Enfrentando la propia oscuridad\n\nNefarious es una película independiente. De presupuesto acotado y eso se nota en las decisiones que toma: pocas locaciones, fotografía más de video que “cinematográfica”, pocos personajes… pero es consciente de eso y desde allí lo explota.\n\n![]({{INLINE_IMAGE:Nefarious_03-1024x576.jpg}})\n\nEs básicamente una suerte de obra conceptual más cercana a lo teatral que a lo cinemático. Todo se centra en los personajes y sus diálogos, todo se construye desde allí y la cámara sólo oficia de motor para que lo que se está contando se vea completo y bien. No hay una búsqueda de darle una personalidad a la puesta, lo importante es registrar correctamente la química que se desprende de la lucha de poder discursiva entre ambos personajes.\n\nY allí se encuentra uno de los primeros problemas de la cinta: el duelo interpretativo es bastante desigual. **Sean Patrick Flanery** es un actor de renombre, dentro de un nicho es muy reconocido por haber formado parte de esa película de culto llamada *El quinto infierno* (*The Boondock Saints*, 1999) junto a otra gran figura de hoy día como es **Norman Reedus** (el **Daryl Dixon** de *The Walking Dead*); pero además es conocido mundialmente por su participación como **Indiana Jones** en *El joven Indiana Jones* (*The Young Indiana Jones Chronicles*, 1992). En Nefarious debe interpretar a dos personajes: Edward y su demonio, pero al no tener un partenaire sólido enfrente queda naufragando en una suerte de sobreactuación neurótica.\n\n![]({{INLINE_IMAGE:Nefarious_02-1024x576.jpg}})\n\n**Jordan Belfi**, que interpreta a **James Martin**, viene de un lugar diferente: muchas participaciones pequeñas en series televisivas y películas muy independientes. Salvo su tiempo en la serie *Entourage*, no tuvo oportunidades de profesionalizarse en las grandes ligas. Y eso se nota, su papel no tiene matices y se nota exagerado. Flanery por otro lado lo invita a lo lúdico todo el tiempo, pero al no tener una pared donde rebotar queda desarticulada la dinámica y desafina en los armónicos.\n\nSin embargo, lo de Sean Patrick Flanery es loable. Porque a pesar que a veces tiene tics, que otras veces desaparecen mágicamente, o que habla con acento y luego se le olvida, hay algo hipnótico en su presencia, algo magnético, algo malvado. No podes dejar de notar cada uno de los detalles que trata de imponer frente a la cámara, «*Nefariamous*» (el nombre completo del demonio que habita en Edward) parece tener muchas ganas de jugar y divertirse, y nos invita a ser testigos.\n\n### Los grandes temas\n\nNo estamos ante una típica película de terror, es un thriller policial en clave tensionante que utiliza la situación para hablar de otros grandes temas de la humanidad: la religión, la política, la eutanasia, el aborto. En algunos aspectos, es una película muy conservadora. Quizás porque su orígen mismo nace de la teoría creacionista y eso derrama en el resto. Es interesante el constante regreso a la figura de “El carpintero” (**Jesús**) como quiebre en esa lucha de poder.\n\n![]({{INLINE_IMAGE:Nefarious_04-1024x576.jpg}})\n\nSin embargo, no deja de ser interesante como manifiesto filosófico para repensar ciertos temas que van inundando la pantalla en una búsqueda similar a las conversaciones entre **Hannibal Lecter** y **Clarice Starling** en *El silencio de los inocentes* (*The Silence of the Lambs*, 1991) salvando, claro, las distancias actorales. Ahora bien, a diferencia de este clásico, todo el relato se da alrededor de esas charlas así que requieren que estemos conectados con esa experiencia, es una película que te requiere activo y disfrutando de una narrativa basada en diálogos. En algún aspecto se puede llegar a conectar con *The Man from Earth* (2007), que podría considerarse la versión negativa de esta cinta.\n\nNefarious tiene un buen cierre con un tercer acto en el que cambia el salón para ir preparando todo para el gran final, uno que va a colocar al personaje del Dr. James Martin en un lugar que nunca se imaginó estar. Y es posible que cuando todo termine nosotros mismos terminemos preguntándonos sobre la existencia del mal."
+        }
+      ]
+    },
+    {
+      "wp_id": 13120,
+      "title": "Napoleón: el emperador del mundo libre bajo la lupa de Ridley Scott",
+      "slug": "napoleon-el-emperador-del-mundo-libre-bajo-la-lupa-de-ridley-scott",
+      "originalUrl": "https://elian.neftis.tv/cine/napoleon-el-emperador-del-mundo-libre-bajo-la-lupa-de-ridley-scott/",
+      "publishedAt": "2023-11-23T03:20:00.000Z",
+      "createdAt": "2023-11-23T03:20:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Joaquin Phoenix",
+          "slug": "joaquin-phoenix"
+        },
+        {
+          "name": "Napoleón",
+          "slug": "napoleon"
+        },
+        {
+          "name": "Ridley Scott",
+          "slug": "ridley-scott"
+        },
+        {
+          "name": "Vanessa Kirby",
+          "slug": "vanessa-kirby"
+        }
+      ],
+      "description": "Joaquin Phoenix y Vanessa Kirby dominan todo Europa en la nueva épica del director de Alien, Ridley Scott, que está tan planificadamente contado y tan atado al rigor histórico, que no permite explotar la capacidad artística que tiene el cine para contar las cosas de un modo distinto y que deje una marca en el tiempo. Esto es Napoleón.",
+      "cover": {
+        "filename": "Napoleon_thumb.jpg",
+        "localPath": "cms/data/uploads/batch-17/Napoleon_thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Napoleon_thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Napoleon_thumb.jpg",
+        "alt": "",
+        "bytes": 98973
+      },
+      "inlineImages": [
+        {
+          "filename": "Napoleon_04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Napoleon_04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Napoleon_04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/Napoleon_04-1024x576.jpg",
+          "bytes": 83143
+        },
+        {
+          "filename": "Napoleon_02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Napoleon_02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Napoleon_02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/Napoleon_02-1024x576.jpg",
+          "bytes": 84266
+        },
+        {
+          "filename": "Napoleon_01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Napoleon_01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Napoleon_01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/Napoleon_01-1024x576.jpg",
+          "bytes": 104155
+        },
+        {
+          "filename": "Napoleon_03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Napoleon_03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Napoleon_03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/Napoleon_03-1024x576.jpg",
+          "bytes": 66627
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Uno de los grandes reyes del mundo, en la piel de Joaquin Phoenix\n\n**Joaquin Phoenix** y **Vanessa Kirby** dominan todo Europa en la nueva épica del director de *Alien*, **Ridley Scott**, que está tan planificadamente contado y tan atado al rigor histórico, que no permite explotar la capacidad artística que tiene el cine para contar las cosas de un modo distinto y que deje una marca en el tiempo. Esto es ***Napoleón***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Napoleón Bonaparte escala posiciones de poder en una Europa devastada y en una Francia agobiada por las repercusiones de la Revolución Francesa. A fuerza de tácticas bélicas nunca vistas y un hambre de control absoluto, logra posicionarse hasta convertirse en Emperador. Pero un gran hombre lo es tanto como la mujer que lo acompaña, así que conocerá a Josefina, una viuda que lo enamorará hasta el límite de la obsesión. El auge y caída de un ícono histórico."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### El padre de la criatura histórica\n\nExisten pocas figuras míticas hoy en el mundo del cine. En ese panteón, donde están **Steven Spielberg** o **Clint Eastwood,** se encuentra Ridley Scott. Scott, director británico nacido el 30 de noviembre de 1937, con más de cinco décadas de carrera ha demostrado ser un cineasta versátil y, por sobre todas las cosas, visionario.\n\nSu debut en la dirección fue con la película *Los duelistas* (*The Duellists*, 1977), una epopeya histórica que sentó las bases de su enfoque visual distintivo con las actuaciones de **Harvey Keitel** y **Keith Carradine**. Sin embargo, fue con *Alien, el octavo pasajero* (*Alien*, 1979) y *Blade Runner* (1982) donde Scott consolidó su estatus como uno de los grandes directores de ciencia ficción de la historia. Estas películas no solo redefinieron el género, sino que también establecieron el estándar para la estética futurista y atmosférica en el cine.\n\nScott continuó sorprendiendo al público con éxitos como *Gladiador* (*Gladiator*, 2000), que le valió el premio de la Academia al Mejor Director -y que pronto tendrá secuela dirigida nuevamente por él-, *Misión Rescate* (*The Martian*, 2015), una epopeya espacial que combinó la ciencia ficción con la narrativa humana, que lo regresó a sus fuentes junto a un reguero de figuras encabezadas por **Matt Damon** y *El último duelo* (*The Last Duel*, 2021), otra película histórica en el medioevo con una vuelta de tuerca en su narrativa siguiendo tres puntos de vista diferentes al estilo *Rashomon*. Su habilidad para fusionar lo visualmente impactante con historias emocionantes sigue siendo su sello distintivo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Napoleon_04-1024x576.jpg)\n\nCon una carrera potente, logra manejarse siempre entre dos grandes fetiches: la ciencia ficción y el drama histórico. Era momento de encarar a uno de los personajes más atractivos de la historia.\n\n### Un loco que le ganó a la historia\n\n**Napoleón Bonaparte**, el estratega militar y líder francés, nació en Córcega el 15 de agosto de 1769. Su ascenso meteórico comenzó durante la Revolución Francesa, donde sus habilidades tácticas lo llevaron a destacarse. En 1799, dio un golpe de Estado y se autoproclamó Primer Cónsul, consolidando así su poder. Posteriormente, en 1804, se coronó Emperador de los franceses, marcando el inicio de la era napoleónica.\n\nConocido por sus geniales tácticas militares, Napoleón lideró campañas bélicas que abarcaron gran parte de Europa, intentando emular a **Alejandro Magno**. Su famosa batalla de **Austerlitz** en 1805 y la conquista de gran parte de Europa central lo consolidaron como una figura formidable. Sin embargo, su ambición llevó a su caída. La desastrosa invasión a Rusia en 1812 y la derrota en la **Batalla de Leipzig** en 1813 debilitaron su posición. Finalmente, en 1814, fue exiliado a la isla de **Elba**, aunque regresaría brevemente en 1815 en el episodio conocido como los «Cien Días».\n\nEl declive de Napoleón culminó en la batalla de **Waterloo** en 1815, donde fue derrotado por las fuerzas británicas y prusianas. Fue desterrado a la isla de **Santa Elena**, donde pasaría sus últimos días. Su legado es complejo: mientras algunos lo ven como un genio militar y reformador, otros lo consideran un tirano. Con todo este bagaje, no parece raro que Ridley Scott haya elegido contar su historia en la pantalla grande.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Napoleon_02-1024x576.jpg)\n\n### Un documental a gran escala\n\nRidley Scott decidió tomar la historia y plasmarla casi a un nivel documental, pero tomando como eje central, como columna vertebral, la relación entre **Napoleón** (interpretado por **Joaquin Phoenix**) y **Josefina** (interpretada por **Vanessa Kirby**). Ambos personajes atraviesan las consecuencias de la revolución y la lucha contra los realistas de manera diferente, pero se encuentran en un punto en común, una suerte de evento canónico que va a guiar todo el destino de Europa. Cuando sus caminos se bifurcan, comienza el fin.\n\nLa película se siente gigantesca, con planos filmados con lentes brillantes y angulares que permiten, como si fuese un gran partido de fútbol, disfrutar de todo el espectáculo sin perdernos nada. Scott nunca nos oculta lo que pasa, coloca la cámara en todos los lugares en donde ocurren cosas trascendentes para mostrarnoslas. Eso genera un sentimiento de estar ante las puertas de un documental que muchas veces se detiene para mostrarnos una relación tóxica entre los protagonistas.\n\nY allí radica uno de los problemas: la falta de conflicto. Al elegir un camino más “histórico / contemplativo”, se pierde la capacidad de narrar lo que sucede con un prisma particular, y al atenerse todo a lo rigurosamente histórico no existen sorpresas. Ni siquiera la relación entre ellos reviste algún tipo de conflicto narrativo: ella lo engaña, él se enoja; la echa, ella le dice que no, vuelven; ella no puede tener hijos, se separan, él tiene hijos… no existe una tensión que genere un choque entre fuerzas con objetivos disímiles o una búsqueda complicada en conjunto.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Napoleon_01-1024x576.jpg)\n\n### Rigor histórico y base en la actuación\n\nLa capacidad de recrear históricamente hechos de un pasado lejano es una de las características del cine de Ridley Scott (a pesar que en internet se dedican a observar hasta el mínimo detalle para desacreditarlo), y Napoleón no es la excepción.\n\nTodo está tan bellamente engalanado que permite meternos en la historia desde el primer fotograma: los edificios, los elementos en pantalla, los vestuarios, los peinados… todo está armado para que podamos introducirnos rápidamente en este universo y que saltemos presurosamente a la historia en cuestión.\n\nJoaquin Phoenix vuelve a ser el centro de la escena. Pero eso reviste varios problemas: uno es lo que llamo el “virus de **Daniel Day-Lewis** / **Jared Leto**”, una condición donde ciertos actores y actrices (en su minoría) se vuelven tan centrales en la industria por su capacidad camaleónica e interpretativa a través del “método” que terminan cayendo en una sobreactuación producto de no manejar el propio ego. Olvidan que son un elemento más en todo el entramado que hace a una película. Lo que ofrece Phoenix es bueno, pero son cosas que ya vimos en sus propias actuaciones, pero también para el público que no lo recuerde en una cinta de hace muchos años *Desirée, la amante de Napoleón* (*Desiree*, 1954) donde **Marlon Brando** (otro actor con la misma condición) personifica a Napoleón Bonaparte en una historia de amor. Los gestos y el tono general que ofrece el actor se asemeja a lo que hace casi setenta años ofrecía Brando.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Napoleon_03-1024x576.jpg)\n\nAhora, lo de Vanessa Kirby sí es un poco más parejo. Cada uno de sus momentos, sus vaivenes y su desarrollo se asemejan a los de una persona que atraviesa situaciones extraordinarias. Su personaje nunca se mantiene igual, muta y evoluciona haciendo que empaticemos con lo que le ocurre. Su fuerza actoral permite no ser arrastrada por eje gravitatorio de Phoenix.\n\nNapoleón es una correcta biopic, logra captar a través del rigor histórico y planos bellamente desarrollados la historia conocida de uno de los personajes más controversiales de la historia, sin caer en excesos (que ante esta figura hubiese sido algo más deseado) y contando de manera ordenada su propio devenir que se encuentra plenamente aferrado al de toda Europa. Esa falta de “elección” le quita potencia y hace que sus casi tres horas de duración se sientan algo excesivas. El arte queda escondido bajo las capas de rigor histórico."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Uno de los grandes reyes del mundo, en la piel de Joaquin Phoenix\n\n**Joaquin Phoenix** y **Vanessa Kirby** dominan todo Europa en la nueva épica del director de *Alien*, **Ridley Scott**, que está tan planificadamente contado y tan atado al rigor histórico, que no permite explotar la capacidad artística que tiene el cine para contar las cosas de un modo distinto y que deje una marca en el tiempo. Esto es ***Napoleón***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Napoleón Bonaparte escala posiciones de poder en una Europa devastada y en una Francia agobiada por las repercusiones de la Revolución Francesa. A fuerza de tácticas bélicas nunca vistas y un hambre de control absoluto, logra posicionarse hasta convertirse en Emperador. Pero un gran hombre lo es tanto como la mujer que lo acompaña, así que conocerá a Josefina, una viuda que lo enamorará hasta el límite de la obsesión. El auge y caída de un ícono histórico."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### El padre de la criatura histórica\n\nExisten pocas figuras míticas hoy en el mundo del cine. En ese panteón, donde están **Steven Spielberg** o **Clint Eastwood,** se encuentra Ridley Scott. Scott, director británico nacido el 30 de noviembre de 1937, con más de cinco décadas de carrera ha demostrado ser un cineasta versátil y, por sobre todas las cosas, visionario.\n\nSu debut en la dirección fue con la película *Los duelistas* (*The Duellists*, 1977), una epopeya histórica que sentó las bases de su enfoque visual distintivo con las actuaciones de **Harvey Keitel** y **Keith Carradine**. Sin embargo, fue con *Alien, el octavo pasajero* (*Alien*, 1979) y *Blade Runner* (1982) donde Scott consolidó su estatus como uno de los grandes directores de ciencia ficción de la historia. Estas películas no solo redefinieron el género, sino que también establecieron el estándar para la estética futurista y atmosférica en el cine.\n\nScott continuó sorprendiendo al público con éxitos como *Gladiador* (*Gladiator*, 2000), que le valió el premio de la Academia al Mejor Director -y que pronto tendrá secuela dirigida nuevamente por él-, *Misión Rescate* (*The Martian*, 2015), una epopeya espacial que combinó la ciencia ficción con la narrativa humana, que lo regresó a sus fuentes junto a un reguero de figuras encabezadas por **Matt Damon** y *El último duelo* (*The Last Duel*, 2021), otra película histórica en el medioevo con una vuelta de tuerca en su narrativa siguiendo tres puntos de vista diferentes al estilo *Rashomon*. Su habilidad para fusionar lo visualmente impactante con historias emocionantes sigue siendo su sello distintivo.\n\n![]({{INLINE_IMAGE:Napoleon_04-1024x576.jpg}})\n\nCon una carrera potente, logra manejarse siempre entre dos grandes fetiches: la ciencia ficción y el drama histórico. Era momento de encarar a uno de los personajes más atractivos de la historia.\n\n### Un loco que le ganó a la historia\n\n**Napoleón Bonaparte**, el estratega militar y líder francés, nació en Córcega el 15 de agosto de 1769. Su ascenso meteórico comenzó durante la Revolución Francesa, donde sus habilidades tácticas lo llevaron a destacarse. En 1799, dio un golpe de Estado y se autoproclamó Primer Cónsul, consolidando así su poder. Posteriormente, en 1804, se coronó Emperador de los franceses, marcando el inicio de la era napoleónica.\n\nConocido por sus geniales tácticas militares, Napoleón lideró campañas bélicas que abarcaron gran parte de Europa, intentando emular a **Alejandro Magno**. Su famosa batalla de **Austerlitz** en 1805 y la conquista de gran parte de Europa central lo consolidaron como una figura formidable. Sin embargo, su ambición llevó a su caída. La desastrosa invasión a Rusia en 1812 y la derrota en la **Batalla de Leipzig** en 1813 debilitaron su posición. Finalmente, en 1814, fue exiliado a la isla de **Elba**, aunque regresaría brevemente en 1815 en el episodio conocido como los «Cien Días».\n\nEl declive de Napoleón culminó en la batalla de **Waterloo** en 1815, donde fue derrotado por las fuerzas británicas y prusianas. Fue desterrado a la isla de **Santa Elena**, donde pasaría sus últimos días. Su legado es complejo: mientras algunos lo ven como un genio militar y reformador, otros lo consideran un tirano. Con todo este bagaje, no parece raro que Ridley Scott haya elegido contar su historia en la pantalla grande.\n\n![]({{INLINE_IMAGE:Napoleon_02-1024x576.jpg}})\n\n### Un documental a gran escala\n\nRidley Scott decidió tomar la historia y plasmarla casi a un nivel documental, pero tomando como eje central, como columna vertebral, la relación entre **Napoleón** (interpretado por **Joaquin Phoenix**) y **Josefina** (interpretada por **Vanessa Kirby**). Ambos personajes atraviesan las consecuencias de la revolución y la lucha contra los realistas de manera diferente, pero se encuentran en un punto en común, una suerte de evento canónico que va a guiar todo el destino de Europa. Cuando sus caminos se bifurcan, comienza el fin.\n\nLa película se siente gigantesca, con planos filmados con lentes brillantes y angulares que permiten, como si fuese un gran partido de fútbol, disfrutar de todo el espectáculo sin perdernos nada. Scott nunca nos oculta lo que pasa, coloca la cámara en todos los lugares en donde ocurren cosas trascendentes para mostrarnoslas. Eso genera un sentimiento de estar ante las puertas de un documental que muchas veces se detiene para mostrarnos una relación tóxica entre los protagonistas.\n\nY allí radica uno de los problemas: la falta de conflicto. Al elegir un camino más “histórico / contemplativo”, se pierde la capacidad de narrar lo que sucede con un prisma particular, y al atenerse todo a lo rigurosamente histórico no existen sorpresas. Ni siquiera la relación entre ellos reviste algún tipo de conflicto narrativo: ella lo engaña, él se enoja; la echa, ella le dice que no, vuelven; ella no puede tener hijos, se separan, él tiene hijos… no existe una tensión que genere un choque entre fuerzas con objetivos disímiles o una búsqueda complicada en conjunto.\n\n![]({{INLINE_IMAGE:Napoleon_01-1024x576.jpg}})\n\n### Rigor histórico y base en la actuación\n\nLa capacidad de recrear históricamente hechos de un pasado lejano es una de las características del cine de Ridley Scott (a pesar que en internet se dedican a observar hasta el mínimo detalle para desacreditarlo), y Napoleón no es la excepción.\n\nTodo está tan bellamente engalanado que permite meternos en la historia desde el primer fotograma: los edificios, los elementos en pantalla, los vestuarios, los peinados… todo está armado para que podamos introducirnos rápidamente en este universo y que saltemos presurosamente a la historia en cuestión.\n\nJoaquin Phoenix vuelve a ser el centro de la escena. Pero eso reviste varios problemas: uno es lo que llamo el “virus de **Daniel Day-Lewis** / **Jared Leto**”, una condición donde ciertos actores y actrices (en su minoría) se vuelven tan centrales en la industria por su capacidad camaleónica e interpretativa a través del “método” que terminan cayendo en una sobreactuación producto de no manejar el propio ego. Olvidan que son un elemento más en todo el entramado que hace a una película. Lo que ofrece Phoenix es bueno, pero son cosas que ya vimos en sus propias actuaciones, pero también para el público que no lo recuerde en una cinta de hace muchos años *Desirée, la amante de Napoleón* (*Desiree*, 1954) donde **Marlon Brando** (otro actor con la misma condición) personifica a Napoleón Bonaparte en una historia de amor. Los gestos y el tono general que ofrece el actor se asemeja a lo que hace casi setenta años ofrecía Brando.\n\n![]({{INLINE_IMAGE:Napoleon_03-1024x576.jpg}})\n\nAhora, lo de Vanessa Kirby sí es un poco más parejo. Cada uno de sus momentos, sus vaivenes y su desarrollo se asemejan a los de una persona que atraviesa situaciones extraordinarias. Su personaje nunca se mantiene igual, muta y evoluciona haciendo que empaticemos con lo que le ocurre. Su fuerza actoral permite no ser arrastrada por eje gravitatorio de Phoenix.\n\nNapoleón es una correcta biopic, logra captar a través del rigor histórico y planos bellamente desarrollados la historia conocida de uno de los personajes más controversiales de la historia, sin caer en excesos (que ante esta figura hubiese sido algo más deseado) y contando de manera ordenada su propio devenir que se encuentra plenamente aferrado al de toda Europa. Esa falta de “elección” le quita potencia y hace que sus casi tres horas de duración se sientan algo excesivas. El arte queda escondido bajo las capas de rigor histórico."
+        }
+      ]
+    },
+    {
+      "wp_id": 13123,
+      "title": "Jules: extraterrestres amistosos y tercera edad en la nueva comedia de Netflix",
+      "slug": "jules-extraterrestres-amistosos-y-tercera-edad-en-la-nueva-comedia-de-netflix",
+      "originalUrl": "https://elian.neftis.tv/cine/jules-extraterrestres-amistosos-y-tercera-edad-en-la-nueva-comedia-de-netflix/",
+      "publishedAt": "2023-11-21T03:37:00.000Z",
+      "createdAt": "2023-11-21T03:37:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Ben Kingsley",
+          "slug": "ben-kingsley"
+        },
+        {
+          "name": "Cocoon",
+          "slug": "cocoon"
+        },
+        {
+          "name": "Harriet Sansom",
+          "slug": "harriet-sansom"
+        },
+        {
+          "name": "Jade Quo",
+          "slug": "jade-quo"
+        },
+        {
+          "name": "Jane Curtin",
+          "slug": "jane-curtin"
+        },
+        {
+          "name": "Jules",
+          "slug": "jules"
+        },
+        {
+          "name": "Marc Turtletaub",
+          "slug": "marc-turtletaub"
+        },
+        {
+          "name": "netflix",
+          "slug": "netflix"
+        }
+      ],
+      "description": "Los actores Ben Kingsley, Jane Curtin y Harriet Sansom demuestran que nunca es tarde para conocer a un alienígena del espacio exterior. Jules aprovecha un encuentro cercano ufológico para contar la soledad y la tristeza que viven la mayoría de las personas en la tercera edad, y como todo puede cambiar sólo con un poco de atención.",
+      "cover": {
+        "filename": "jules_poster_1.jpg",
+        "localPath": "cms/data/uploads/batch-17/jules_poster_1.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/jules_poster_1.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/jules_poster_1.jpg",
+        "alt": "",
+        "bytes": 118476
+      },
+      "inlineImages": [
+        {
+          "filename": "Jules_02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Jules_02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Jules_02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/Jules_02-1024x576.jpg",
+          "bytes": 107097
+        },
+        {
+          "filename": "Jules_03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Jules_03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Jules_03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/Jules_03-1024x576.jpg",
+          "bytes": 64042
+        },
+        {
+          "filename": "Jules_01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Jules_01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Jules_01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/Jules_01-1024x576.jpg",
+          "bytes": 73139
+        },
+        {
+          "filename": "Jules_04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Jules_04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Jules_04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/Jules_04-1024x576.jpg",
+          "bytes": 69097
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Ancianidad y un extraterrestre como fábula de la vida\n\nLos actores **Ben Kingsley, Jane Curtin y Harriet Sansom** demuestran que nunca es tarde para conocer a un alienígena del espacio exterior. ***Jules*** aprovecha un encuentro cercano ufológico para contar la soledad y la tristeza que viven la mayoría de las personas en la tercera edad, y como todo puede cambiar sólo con un poco de atención.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Milton es un señor mayor de edad que está viendo su futuro resquebrajarse a través de pequeños olvidos y confusiones. Se vive quejando de los mismos temas en las discusiones barriales, tiene un hijo con el que no habla y una hija que lo visita regularmente. Pero la soledad en la que se encuentra en su casa de dos pisos se resquebraja con la caída de un ovni en su jardín, del que sale un malherido alien al que comienza a cuidar. Así comienza Jules, una comedia estrenada en Netflix que demuestra que nunca es tarde para cambiar de vida."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Un día en la vida de…\n\nLa nueva película de **Marc Turtletaub** (que como director tiene algunos títulos, pero es reconocido por ser uno de los productores de *Pequeña Miss Sunshine* –*Little Miss Sunshine*, 2006-) es una carta de amor a la tercera edad. Explota la capacidad del cine de contar de manera extraordinaria, historias comunes que no tienen nada de ordinarias.\n\nAquí, la excusa de un encuentro cercano del cuarto tipo es la puerta de entrada a conocer el maravilloso mundo de **Milton** (**Ben Kingsley**), **Sandy** (**Harriet Harris**) y **Joyce** (**Jane Curtin**). Porque sin dudas Kingsley es el protagonista, ya que lo que sucede toca en su hogar, pero el triángulo entre los tres es lo que convierte la trama y a ellos mismos en el camino.\n\nLa vida de Milton es monótona, aburrida, gris… se va degradando a medida que pasan los minutos y lo hace en soledad. Y ese mismo miedo a perderse a sí mismo por la senilidad hace que quiera alejarse de todo lo que lo rodea. También lo vuelve cínico y permeable a aceptar el hecho que un Objeto Volador No Identificado cayó sobre el patio de su casa, continuando con su vida negando ese hecho de la realidad. Al día siguiente descubre que de allí salió un alien, y él continúa su vida negando nuevamente ese hecho. Ya al tercer día decide tomar cartas en el asunto y dejarle agua al nuevo inquilino.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Jules_02-1024x576.jpg)\n\n### El simbolismo como forma de narrar\n\nEl cine de género, y sobre todo la ciencia ficción, siempre fue el motor capaz de dialogar con la coyuntura siendo más digerible para el gran público. Así, en la década del cincuenta el cine lograba colar en agenda el tema de las listas negras y el macartismo a través de las películas de extraterrestres como *La invasión de los ladrones de cuerpos* (*The Body Snatchers*, 1955) sin que se note que iba por ese lado, saltando la censura.\n\nJules podría entrar en la misma categoría que otro clásico de ciencia ficción: *Cocoon* (1985), dirigida por **Ron Howard** (el mismo de *Willow, Apolo 13, El código Da Vinci* y *Trece vidas*, entre otras) que utilizaba el valor extraterrestre para conversar sobre la segunda adolescencia de la tercera edad. Jules navega por los mismos mares.\n\nEl trío protagonista vive separado uno del otro hasta la llegada de este ser. Se los ve apáticos, algo enojados o separados de la realidad, pero el secreto en común de esta presencia alienígena los une como una suerte de estudiantina revitalizante. El alien en cuestión no habla nunca, no tiene gestos, pero sin embargo la resignificación y sobrevida que les dan estos tres personajes completa el simbolismo\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Jules_03-1024x576.jpg)\n\nQue la situación del alien mudo sea el motor para que personas que no están acostumbradas a que nadie las escuche no paren de hablar y descubran cosas profundas en su existir, es de una belleza inmensa.\n\n### El humor y el verosímil\n\nJules es ante todo una comedia, aunque tiene una situación super turbia que se resuelve en su mayoría fuera de cámara pero al pensar sus implicancias puede ser devastadora. Pero no una de chistes y risotadas, sino de esas que te permiten tener una media sonrisa constante, la nueva normalidad que inunda de esperanzas y nuevos horizontes a estos personajes.\n\nLo que come el alien, lo que necesita, la figura de los gatos, la tercera en discordia, todo se vuelve un panorama lúdico que inyecta buenas vibras a un relato que juega inteligentemente con el verosímil dentro de los límites que da el presupuesto. Jules es una película barata: pocas locaciones, pocos personajes y casi nulos efectos visuales. La mayoría se gastó en el maquillaje de **Jules** (interpretado por **Jade Quo**n) que permite convencernos que es algo que podría existir, y en los efectos visuales del final que igualmente se notan baratos y resueltos como si de una película cutre de hace algunas décadas hablásemos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Jules_01-1024x576.jpg)\n\nPero eso permite meternos más en la historia. Al conocer sus limitaciones, el director Marc Turtletaub explota al máximo los elementos con los que cuenta. Incluso en los momentos más oscuros (que incluyen muertes de humanos y animales) todo se mantiene en el mismo tono. Hay un uso inteligente de los recursos para no desviarse nunca del centro de lo que se quiere contar\n\nJules es una propuesta para toda la familia, para desmitificar que “viejos son los trapos” y que existe una vida después de los setenta años. Está bellamente actuada y tiene mucho corazón. El final viene a reforzar eso que se mantuvo durante todo el metraje: terminamos con una media sonrisa y la certeza de que el cine y el arte son capaces de generarnos las endorfinas necesarias a través de bellas historias para creer siempre que el mundo es un lugar hermoso.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Jules_04-1024x576.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Ancianidad y un extraterrestre como fábula de la vida\n\nLos actores **Ben Kingsley, Jane Curtin y Harriet Sansom** demuestran que nunca es tarde para conocer a un alienígena del espacio exterior. ***Jules*** aprovecha un encuentro cercano ufológico para contar la soledad y la tristeza que viven la mayoría de las personas en la tercera edad, y como todo puede cambiar sólo con un poco de atención.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Milton es un señor mayor de edad que está viendo su futuro resquebrajarse a través de pequeños olvidos y confusiones. Se vive quejando de los mismos temas en las discusiones barriales, tiene un hijo con el que no habla y una hija que lo visita regularmente. Pero la soledad en la que se encuentra en su casa de dos pisos se resquebraja con la caída de un ovni en su jardín, del que sale un malherido alien al que comienza a cuidar. Así comienza Jules, una comedia estrenada en Netflix que demuestra que nunca es tarde para cambiar de vida."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Un día en la vida de…\n\nLa nueva película de **Marc Turtletaub** (que como director tiene algunos títulos, pero es reconocido por ser uno de los productores de *Pequeña Miss Sunshine* –*Little Miss Sunshine*, 2006-) es una carta de amor a la tercera edad. Explota la capacidad del cine de contar de manera extraordinaria, historias comunes que no tienen nada de ordinarias.\n\nAquí, la excusa de un encuentro cercano del cuarto tipo es la puerta de entrada a conocer el maravilloso mundo de **Milton** (**Ben Kingsley**), **Sandy** (**Harriet Harris**) y **Joyce** (**Jane Curtin**). Porque sin dudas Kingsley es el protagonista, ya que lo que sucede toca en su hogar, pero el triángulo entre los tres es lo que convierte la trama y a ellos mismos en el camino.\n\nLa vida de Milton es monótona, aburrida, gris… se va degradando a medida que pasan los minutos y lo hace en soledad. Y ese mismo miedo a perderse a sí mismo por la senilidad hace que quiera alejarse de todo lo que lo rodea. También lo vuelve cínico y permeable a aceptar el hecho que un Objeto Volador No Identificado cayó sobre el patio de su casa, continuando con su vida negando ese hecho de la realidad. Al día siguiente descubre que de allí salió un alien, y él continúa su vida negando nuevamente ese hecho. Ya al tercer día decide tomar cartas en el asunto y dejarle agua al nuevo inquilino.\n\n![]({{INLINE_IMAGE:Jules_02-1024x576.jpg}})\n\n### El simbolismo como forma de narrar\n\nEl cine de género, y sobre todo la ciencia ficción, siempre fue el motor capaz de dialogar con la coyuntura siendo más digerible para el gran público. Así, en la década del cincuenta el cine lograba colar en agenda el tema de las listas negras y el macartismo a través de las películas de extraterrestres como *La invasión de los ladrones de cuerpos* (*The Body Snatchers*, 1955) sin que se note que iba por ese lado, saltando la censura.\n\nJules podría entrar en la misma categoría que otro clásico de ciencia ficción: *Cocoon* (1985), dirigida por **Ron Howard** (el mismo de *Willow, Apolo 13, El código Da Vinci* y *Trece vidas*, entre otras) que utilizaba el valor extraterrestre para conversar sobre la segunda adolescencia de la tercera edad. Jules navega por los mismos mares.\n\nEl trío protagonista vive separado uno del otro hasta la llegada de este ser. Se los ve apáticos, algo enojados o separados de la realidad, pero el secreto en común de esta presencia alienígena los une como una suerte de estudiantina revitalizante. El alien en cuestión no habla nunca, no tiene gestos, pero sin embargo la resignificación y sobrevida que les dan estos tres personajes completa el simbolismo\n\n![]({{INLINE_IMAGE:Jules_03-1024x576.jpg}})\n\nQue la situación del alien mudo sea el motor para que personas que no están acostumbradas a que nadie las escuche no paren de hablar y descubran cosas profundas en su existir, es de una belleza inmensa.\n\n### El humor y el verosímil\n\nJules es ante todo una comedia, aunque tiene una situación super turbia que se resuelve en su mayoría fuera de cámara pero al pensar sus implicancias puede ser devastadora. Pero no una de chistes y risotadas, sino de esas que te permiten tener una media sonrisa constante, la nueva normalidad que inunda de esperanzas y nuevos horizontes a estos personajes.\n\nLo que come el alien, lo que necesita, la figura de los gatos, la tercera en discordia, todo se vuelve un panorama lúdico que inyecta buenas vibras a un relato que juega inteligentemente con el verosímil dentro de los límites que da el presupuesto. Jules es una película barata: pocas locaciones, pocos personajes y casi nulos efectos visuales. La mayoría se gastó en el maquillaje de **Jules** (interpretado por **Jade Quo**n) que permite convencernos que es algo que podría existir, y en los efectos visuales del final que igualmente se notan baratos y resueltos como si de una película cutre de hace algunas décadas hablásemos.\n\n![]({{INLINE_IMAGE:Jules_01-1024x576.jpg}})\n\nPero eso permite meternos más en la historia. Al conocer sus limitaciones, el director Marc Turtletaub explota al máximo los elementos con los que cuenta. Incluso en los momentos más oscuros (que incluyen muertes de humanos y animales) todo se mantiene en el mismo tono. Hay un uso inteligente de los recursos para no desviarse nunca del centro de lo que se quiere contar\n\nJules es una propuesta para toda la familia, para desmitificar que “viejos son los trapos” y que existe una vida después de los setenta años. Está bellamente actuada y tiene mucho corazón. El final viene a reforzar eso que se mantuvo durante todo el metraje: terminamos con una media sonrisa y la certeza de que el cine y el arte son capaces de generarnos las endorfinas necesarias a través de bellas historias para creer siempre que el mundo es un lugar hermoso.\n\n![]({{INLINE_IMAGE:Jules_04-1024x576.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 13094,
+      "title": "El Demonio entre Nosotros: un investigación y un viaje de autodescubrimiento en una casa embrujada",
+      "slug": "el-demonio-entre-nosotros-un-investigacion-y-un-viaje-de-autodescubrimiento-en-una-casa-embrujada",
+      "originalUrl": "https://elian.neftis.tv/cine/el-demonio-entre-nosotros-un-investigacion-y-un-viaje-de-autodescubrimiento-en-una-casa-embrujada/",
+      "publishedAt": "2023-11-17T00:21:00.000Z",
+      "createdAt": "2023-11-17T00:21:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Barton Bailey",
+          "slug": "barton-bailey"
+        },
+        {
+          "name": "Charlie Bailey",
+          "slug": "charlie-bailey"
+        },
+        {
+          "name": "El Demonio entre Nosotros",
+          "slug": "el-demonio-entre-nosotros"
+        },
+        {
+          "name": "Evie Knightly",
+          "slug": "evie-knightly"
+        },
+        {
+          "name": "Jack en la caja siniestra",
+          "slug": "jack-en-la-caja-siniestra"
+        },
+        {
+          "name": "Lawrence Fowler",
+          "slug": "lawrence-fowler"
+        },
+        {
+          "name": "Margot Richardson",
+          "slug": "margot-richardson"
+        },
+        {
+          "name": "Max Easton",
+          "slug": "max-easton"
+        },
+        {
+          "name": "Michaela Longden",
+          "slug": "michaela-longden"
+        },
+        {
+          "name": "Rebecca Phillipson",
+          "slug": "rebecca-phillipson"
+        },
+        {
+          "name": "Simon Davies",
+          "slug": "simon-davies"
+        },
+        {
+          "name": "The Ghost Within",
+          "slug": "the-ghost-within"
+        }
+      ],
+      "description": "El director de Jack en la caja siniestra vuelve al ruedo del horror en una película genérica y algo fallida sobre dos hermanas y una relación algo… espectral. Con una casona gigantesca que esconde un secreto, una mujer va a enfrentar algo que la carcome desde que es pequeña. Ese viaje puede ser mortal. Esto es El Demonio entre Nosotros.",
+      "cover": {
+        "filename": "El_demonio_entre_nosotros_thumb.jpg",
+        "localPath": "cms/data/uploads/batch-17/El_demonio_entre_nosotros_thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El_demonio_entre_nosotros_thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El_demonio_entre_nosotros_thumb.jpg",
+        "alt": "",
+        "bytes": 114762
+      },
+      "inlineImages": [
+        {
+          "filename": "El_demonio_entre_nosotros_01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El_demonio_entre_nosotros_01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El_demonio_entre_nosotros_01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/El_demonio_entre_nosotros_01-1024x576.jpg",
+          "bytes": 80134
+        },
+        {
+          "filename": "El_demonio_entre_nosotros_02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El_demonio_entre_nosotros_02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El_demonio_entre_nosotros_02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/El_demonio_entre_nosotros_02-1024x576.jpg",
+          "bytes": 39414
+        },
+        {
+          "filename": "El_demonio_entre_nosotros_04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El_demonio_entre_nosotros_04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El_demonio_entre_nosotros_04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/El_demonio_entre_nosotros_04-1024x576.jpg",
+          "bytes": 84890
+        },
+        {
+          "filename": "El_demonio_entre_nosotros_03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El_demonio_entre_nosotros_03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El_demonio_entre_nosotros_03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/El_demonio_entre_nosotros_03-1024x576.jpg",
+          "bytes": 59655
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un fantasma, un secreto familiar y un asesino\n\nEl director de *Jack en la caja siniestra* vuelve al ruedo del horror en una película genérica y algo fallida sobre dos hermanas y una relación algo… espectral. Con una casona gigantesca que esconde un secreto, una mujer va a enfrentar algo que la carcome desde que es pequeña. Ese viaje puede ser mortal. Esto es ***El Demonio entre Nosotros***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Margot Richardson vuelve a su casa familiar con la desesperación de descubrir al autor del asesinato de su hermana, Evie, 20 años antes. Las consecuencias de ese atroz acto le trastocaron la psiquis por lo que estuvo mucho tiempo en psiquiátricos. Para enfrentar ese pasado y resolver su vida decide pasar la noche en el lugar donde todo ocurrió. Tras una serie de aterradores encuentros con el fantasma de Evie a las 09:09 de la noche, Margot sabe que debe luchar para conocer la verdad de una vez por todas."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Terror genérico\n\nEl cine de terror es un bálsamo. Lo ha sido desde sus comienzos, sumando voluntades ante una pantalla para de manera catártica externalizar las tensiones por medio de gritos y risas. Es un evento social, entre amigos o parejas y es un clásico que nunca pasa de moda.\n\nPero eso también determina que se estanque. Los géneros son fluidos y necesitan transmutar y mezclarse con otros géneros para estirar los límites de sus propias reglas, todo en aras de no aburrir a un público ávido de consumir pero reticente a la repetición. Pero eso no es tan simple: para llegar a un estadío de nuevo piso es necesario una visión clara y disruptiva, mientras que la fórmula y los grandes estudios prefieren ir a lo seguro.\n\nY aunque suene extraño, las películas más genéricas de terror de Hollywood pueden no funcionar tan bien en su país, pero generar grandes dividendos en los países de Latinoamérica. Y El Demonio entre Nosotros es una muestra de ello.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/El_demonio_entre_nosotros_01-1024x576.jpg)\n\n### El director que logró un hit\n\nEl director **Lawrence Fowler**, con sólo 33 años es un ejemplo de este tipo de fórmulas, realizó tres largometrajes hasta el momento: *Curse of the Witch’s Doll* (2018), *Jack en la caja siniestra* (*The Jack in the Box*, 2019), *The Jack in the Box: El despertar* (*The Jack in the Box: Awakening*, 2022); y fue con su segundo opus que logró configurar un nombre propio. Pero menos en su región.\n\nJack en la caja siniestra tuvo estreno en Argentina y varios países de la región, pero en Estados Unidos pasó sin pena ni gloria directamente a los servicios de streaming. En esta franquicia, tenemos a un muñeco desagradable y vistosamente horroroso, unas personas que serán carne de cañón y un trato que involucra muertes. El problema es que aunque el cuento funciona, no tiene nada que lo diferencie a cientos de películas de este tipo que ya vimos. Y sin embargo las puertas del cine se abrieron para su exhibición.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/El_demonio_entre_nosotros_02-1024x576.jpg)\n\n### Una casa y un secreto\n\nEl Demonio entre Nosotros (*The Ghost Within*) presenta una estructura fragmentada que va en detrimento de lo que se quiere contar. Primero parece ser la historia de una persona con problemas mentales afrontando sus miedos (haciendo un paralelismo a título simplemente narrativo, *El Resplandor* -1980-), luego muta a una película de casa embrujada más en línea con el J-Horror (las películas de terror japonesas con niñas de cabello largo y negro que tapan su cara) para terminar en una narrativa de expertos paranormales que buscan pruebas de la existencia de fantasmas (más en línea con *El Conjuro* -2013- o los personajes secundarios y **Elise Reiner** en *La noche del demonio* -2010-).\n\nPero para que todo eso tenga sentido, se abroquela a través del personaje principal **Margot Richardson** (**Michaela Longden**) que lamentablemente carece de carisma y pone empinado el camino a empatizar con lo que sucede. En el medio hay un novio que engaña y manipula absolutamente acartonado (con una escena de “erotismo” con su amante que produce mucha vergüenza ajena) y luego el antagonista: **Evie Knightly** (**Rebecca Phillipson**).\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/El_demonio_entre_nosotros_04-1024x576.jpg)\n\nEvie es una niña que nació con una deformidad y por eso lleva una máscara siempre consigo. La novia de su padre y las amigas de su hermana no quieren saber nada más con ella. Pero en un momento fallece y el padre se hace responsable, terminando en prisión y muriendo en ella. Pero el fantasma le dice a su hermana que el padre no lo hizo.\n\n### Climas y propuestas\n\nEl problema con este estreno es que es fallido. Durante la primera mitad las apariciones del fantasma de Evie están sobre iluminadas, perdiendo la posibilidad de crear tensión y generar horror a goteo para un final electrizante. Todo lo que realiza el personaje cae en el lugar común, uno puede adelantarse constantemente a lo que va a suceder… todo el tiempo. Y si a eso le sumamos el incesante uso del jumpscare (un sonido estridente y algo que aparece de sorpresa frente a cámara para asustar) en cada momento, tenemos un producto que conoce sus reglas pero las utiliza incorrectamente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/El_demonio_entre_nosotros_03-1024x576.jpg)\n\nEl Demonio entre Nosotros tiene la potencialidad de ser un mejor producto, pero navega en convencionalismos y mal manejo de recursos audiovisuales. Se apoya en los lugares conocidos: fantasma, casa antigua y gigante, reflejos en los espejos, personas que al dar la vuelta no están más, pero no aporta nada nuevo.\n\nY todo es tan simplista que la respuesta que sostiene todo el conflicto se adivina desde el primer acto, es absolutamente predecible. ¿Cómo sorprenderse entonces? La aparición de los personajes de **Barton Bailey** (**Simon Davies**) y de **Charlie Bailey** (Max Easton) llega tarde y naufraga en unos cambios arbitrarios que restan en lugar de sumar. Nuevamente, había algo ahí para explotar en términos de “fenómeno real o no”, pero se tomaron todas las decisiones incorrectas.\n\nLa nueva película de Lawrence Fowler tenía todos los elementos para ser una genérica pero correcta película de terror. Pero las malas decisiones la convierten en una experiencia a saltearse en tiempos de tanta oferta."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un fantasma, un secreto familiar y un asesino\n\nEl director de *Jack en la caja siniestra* vuelve al ruedo del horror en una película genérica y algo fallida sobre dos hermanas y una relación algo… espectral. Con una casona gigantesca que esconde un secreto, una mujer va a enfrentar algo que la carcome desde que es pequeña. Ese viaje puede ser mortal. Esto es ***El Demonio entre Nosotros***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Margot Richardson vuelve a su casa familiar con la desesperación de descubrir al autor del asesinato de su hermana, Evie, 20 años antes. Las consecuencias de ese atroz acto le trastocaron la psiquis por lo que estuvo mucho tiempo en psiquiátricos. Para enfrentar ese pasado y resolver su vida decide pasar la noche en el lugar donde todo ocurrió. Tras una serie de aterradores encuentros con el fantasma de Evie a las 09:09 de la noche, Margot sabe que debe luchar para conocer la verdad de una vez por todas."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Terror genérico\n\nEl cine de terror es un bálsamo. Lo ha sido desde sus comienzos, sumando voluntades ante una pantalla para de manera catártica externalizar las tensiones por medio de gritos y risas. Es un evento social, entre amigos o parejas y es un clásico que nunca pasa de moda.\n\nPero eso también determina que se estanque. Los géneros son fluidos y necesitan transmutar y mezclarse con otros géneros para estirar los límites de sus propias reglas, todo en aras de no aburrir a un público ávido de consumir pero reticente a la repetición. Pero eso no es tan simple: para llegar a un estadío de nuevo piso es necesario una visión clara y disruptiva, mientras que la fórmula y los grandes estudios prefieren ir a lo seguro.\n\nY aunque suene extraño, las películas más genéricas de terror de Hollywood pueden no funcionar tan bien en su país, pero generar grandes dividendos en los países de Latinoamérica. Y El Demonio entre Nosotros es una muestra de ello.\n\n![]({{INLINE_IMAGE:El_demonio_entre_nosotros_01-1024x576.jpg}})\n\n### El director que logró un hit\n\nEl director **Lawrence Fowler**, con sólo 33 años es un ejemplo de este tipo de fórmulas, realizó tres largometrajes hasta el momento: *Curse of the Witch’s Doll* (2018), *Jack en la caja siniestra* (*The Jack in the Box*, 2019), *The Jack in the Box: El despertar* (*The Jack in the Box: Awakening*, 2022); y fue con su segundo opus que logró configurar un nombre propio. Pero menos en su región.\n\nJack en la caja siniestra tuvo estreno en Argentina y varios países de la región, pero en Estados Unidos pasó sin pena ni gloria directamente a los servicios de streaming. En esta franquicia, tenemos a un muñeco desagradable y vistosamente horroroso, unas personas que serán carne de cañón y un trato que involucra muertes. El problema es que aunque el cuento funciona, no tiene nada que lo diferencie a cientos de películas de este tipo que ya vimos. Y sin embargo las puertas del cine se abrieron para su exhibición.\n\n![]({{INLINE_IMAGE:El_demonio_entre_nosotros_02-1024x576.jpg}})\n\n### Una casa y un secreto\n\nEl Demonio entre Nosotros (*The Ghost Within*) presenta una estructura fragmentada que va en detrimento de lo que se quiere contar. Primero parece ser la historia de una persona con problemas mentales afrontando sus miedos (haciendo un paralelismo a título simplemente narrativo, *El Resplandor* -1980-), luego muta a una película de casa embrujada más en línea con el J-Horror (las películas de terror japonesas con niñas de cabello largo y negro que tapan su cara) para terminar en una narrativa de expertos paranormales que buscan pruebas de la existencia de fantasmas (más en línea con *El Conjuro* -2013- o los personajes secundarios y **Elise Reiner** en *La noche del demonio* -2010-).\n\nPero para que todo eso tenga sentido, se abroquela a través del personaje principal **Margot Richardson** (**Michaela Longden**) que lamentablemente carece de carisma y pone empinado el camino a empatizar con lo que sucede. En el medio hay un novio que engaña y manipula absolutamente acartonado (con una escena de “erotismo” con su amante que produce mucha vergüenza ajena) y luego el antagonista: **Evie Knightly** (**Rebecca Phillipson**).\n\n![]({{INLINE_IMAGE:El_demonio_entre_nosotros_04-1024x576.jpg}})\n\nEvie es una niña que nació con una deformidad y por eso lleva una máscara siempre consigo. La novia de su padre y las amigas de su hermana no quieren saber nada más con ella. Pero en un momento fallece y el padre se hace responsable, terminando en prisión y muriendo en ella. Pero el fantasma le dice a su hermana que el padre no lo hizo.\n\n### Climas y propuestas\n\nEl problema con este estreno es que es fallido. Durante la primera mitad las apariciones del fantasma de Evie están sobre iluminadas, perdiendo la posibilidad de crear tensión y generar horror a goteo para un final electrizante. Todo lo que realiza el personaje cae en el lugar común, uno puede adelantarse constantemente a lo que va a suceder… todo el tiempo. Y si a eso le sumamos el incesante uso del jumpscare (un sonido estridente y algo que aparece de sorpresa frente a cámara para asustar) en cada momento, tenemos un producto que conoce sus reglas pero las utiliza incorrectamente.\n\n![]({{INLINE_IMAGE:El_demonio_entre_nosotros_03-1024x576.jpg}})\n\nEl Demonio entre Nosotros tiene la potencialidad de ser un mejor producto, pero navega en convencionalismos y mal manejo de recursos audiovisuales. Se apoya en los lugares conocidos: fantasma, casa antigua y gigante, reflejos en los espejos, personas que al dar la vuelta no están más, pero no aporta nada nuevo.\n\nY todo es tan simplista que la respuesta que sostiene todo el conflicto se adivina desde el primer acto, es absolutamente predecible. ¿Cómo sorprenderse entonces? La aparición de los personajes de **Barton Bailey** (**Simon Davies**) y de **Charlie Bailey** (Max Easton) llega tarde y naufraga en unos cambios arbitrarios que restan en lugar de sumar. Nuevamente, había algo ahí para explotar en términos de “fenómeno real o no”, pero se tomaron todas las decisiones incorrectas.\n\nLa nueva película de Lawrence Fowler tenía todos los elementos para ser una genérica pero correcta película de terror. Pero las malas decisiones la convierten en una experiencia a saltearse en tiempos de tanta oferta."
+        }
+      ]
+    },
+    {
+      "wp_id": 13086,
+      "title": "El asesino: la obsesión como medida de autopreservación en tiempos de venganza",
+      "slug": "el-asesino-la-obsesion-como-medida-de-autopreservacion-en-tiempos-de-venganza",
+      "originalUrl": "https://elian.neftis.tv/cine/el-asesino-la-obsesion-como-medida-de-autopreservacion-en-tiempos-de-venganza/",
+      "publishedAt": "2023-11-14T23:46:00.000Z",
+      "createdAt": "2023-11-14T23:46:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "David Fincher",
+          "slug": "david-fincher"
+        },
+        {
+          "name": "El asesino",
+          "slug": "el-asesino"
+        },
+        {
+          "name": "Luc Jacamon",
+          "slug": "luc-jacamon"
+        },
+        {
+          "name": "Matz",
+          "slug": "matz"
+        },
+        {
+          "name": "Michael Fassbender",
+          "slug": "michael-fassbender"
+        },
+        {
+          "name": "netflix",
+          "slug": "netflix"
+        },
+        {
+          "name": "The killer",
+          "slug": "the-killer"
+        },
+        {
+          "name": "Tilda Swinton",
+          "slug": "tilda-swinton"
+        }
+      ],
+      "description": "El asesino, es el regreso de David Fincher al cine oscuro en una experiencia creada para los amantes del director, con un personaje metódico y obsesivo. Puede ser algo críptica para quienes buscan una película regular de acción, pero no deja de ser el resultado de una visión particular de un mundo. El mundo del creador de El Club de la Pelea, Pecados Capitales y La Red Social.",
+      "cover": {
+        "filename": "El_asesino_thumb.jpg",
+        "localPath": "cms/data/uploads/batch-17/El_asesino_thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El_asesino_thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El_asesino_thumb.jpg",
+        "alt": "",
+        "bytes": 64497
+      },
+      "inlineImages": [
+        {
+          "filename": "El_asesino_01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El_asesino_01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El_asesino_01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/El_asesino_01-1024x576.jpg",
+          "bytes": 53439
+        },
+        {
+          "filename": "El_asesino_02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El_asesino_02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El_asesino_02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/El_asesino_02-1024x576.jpg",
+          "bytes": 36089
+        },
+        {
+          "filename": "El_asesino_03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El_asesino_03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El_asesino_03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/El_asesino_03-1024x576.jpg",
+          "bytes": 52586
+        },
+        {
+          "filename": "El_asesino_04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El_asesino_04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El_asesino_04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/El_asesino_04-1024x576.jpg",
+          "bytes": 39895
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## David Fincher + Michael Fassbender + un personaje oscuro = algo parecido al cine\n\n***El asesino***, es el regreso de **David Fincher** al cine oscuro en una experiencia creada para los amantes del director, con un personaje metódico y obsesivo. Puede ser algo críptica para quienes buscan una película regular de acción, pero no deja de ser el resultado de una visión particular de un mundo. El mundo del creador de *El Club de la Pelea, Pecados Capitales* y *La Red Social*.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El asesino (Michael Fassbender) comete un error al cumplir un trabajo, y el cliente que lo contrató decide tomar represalias lastimando a un ser querido. Desde ese momento, el metódico asesino recorre el globo buscando a los responsables: el cliente insatisfecho, la persona que le dio el trabajo y quienes se metieron con su pareja. Y ninguno de ellos tendrá ni una chance de sobrevivir."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### El hacedor de clásicos\n\nEn tiempos de fórmulas e historias anodinas, pocos realizadores y realizadoras logran atravesar el cerco y sortear el factor sedativo de películas que -como si de un encantamiento mágico se tratara- serán olvidadas una vez terminada su visualización. Uno de estos artistas es David Fincher.\n\nCon una carrera constante, el director estadounidense de 61 años se encuentra hoy en el reducido podio de las personas a las que se le presta atención cuando estrenan una cinta. Ya sea en cines o en plataformas, como es este caso. Con una carrera iniciada en los videoclips y una ópera prima absolutamente caótica (*Alien 3*, 1992) Fincher logró atravesar ese primer desencanto a fuerza de clásicos y una visión coherente y constante.\n\n*Pecados Capitales* (*Seven*, 1995), *El club de la pelea* (*Fight Club*, 1999), *Zodiaco* (*Zodiac*, 2007), *La red social* (*The Social Network*, 2010), *Perdida* (*Gone Girl*, 2014) son algunas de las gemas que pergeñó para la pantalla grande. Hizo lo propio en el mundo catódico con *House of Cards* (2013), *Mindhunter* (2017) y *Love, Death & Robots* (2019).\n\nCon una propuesta estética clara y precisa, con la oscuridad como aliado y la composición milimétrica como bandera, la obsesión de David Fincher a la hora de imaginar sus universos es mayor aún que la del protagonista de su nueva obra.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/El_asesino_01-1024x576.jpg)\n\n### De las viñetas fijas a las viñetas animadas\n\n***El asesino*** (*The Killer*) nació como un cómic de orígen francés publicado por *Casterman* -en Europa- y *Archaia Studios Press* -en Estados Unidos- creado por el escritor **Matz** (**Alexis Nolent**) y el artista **Luc Jacamon**. Matz también escribe para videojuegos, por lo que la novela gráfica tiene mucho del lenguaje cinematográfico.\n\nEn esta historia, que se desarrolló de 1998 a 2014 y luego tuvo una secuela que se sigue publicando al día de hoy, tenemos elementos propios del séptimo arte: flashbacks de antiguos asesinatos, backstory del personaje, y mientras que en el cómic la historia se desarrolla a través de ocho años, en la película se resuelve en una semana.\n\nPero las características base están ahí: un asesino metódico y obsesivo, capaz de asesinar a sangre fría con características del pulp y ciertos elementos del cine noir (en el cómic la figura de la femme fatale está mucho más presente).\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/El_asesino_02-1024x576.jpg)\n\n### Un camaleónico Fassbender\n\nPor las características del personaje del cómic, **Michael Fassbender** no parecía la primera opción. Su porte lo empareja más con **James Bond** que con un asesino camaleónico que debe pasar desapercibido. Pero el buen hacer interpretativo del actor permite dejarnos creer por un rato que es una buena elección. ¿O no recuerdan cómo lloraban los más conservadores cuando eligieron a **Michael Keaton** de *Batman* y a **Heath Ledger** de *Joker*?\n\nEl factor noir se da por el uso de la voz en off constante del Asesino. Como si fuesen los cuadros de texto de un cómic, nos vamos metiendo en su cabeza a través de lo que piensa, que muchas veces se conecta con sus acciones y otras va totalmente al revés. Su voz interna parece ser una suerte de mantra que muchas veces obliga al personaje a cumplir lo que debe hacer aunque su cuerpo y expresión parezcan irse hacia otro lado. El uso de alias diferentes cada vez, con personajes de sitcoms de los setenta, le agregan una capa de ingenuidad y empatía que ayuda a realzar el valor amoral del personaje.\n\nLo metódico de cada accionar, y su explicación por medio de la voz en off le dan una cadencia rítmica al relato muy cercana al *ASMR* (una experiencia de euforia de baja intensidad que se desencadena por estímulos auditivos o visuales) o a la meditación, algo que escapa de lo visto últimamente en el género de asesinos o de acción. Si se busca algo similar a *Misión Imposible* o *Rápidos y Furiosos*, no va a ser el caso.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/El_asesino_03-1024x576.jpg)\n\nSin embargo las escenas de acción existen y en el caso de una de ellas (la que se enfrenta con “El bruto”) excede la barrera de lo verosímil en el “mundo real”, logrando un efecto de espectacularidad desencajado de la normalidad tranquila que ofrece el resto de la narrativa. Allí puede volar Fassbender de una habitación hacia la otra, o atravesar una pared y todo se sentirá como plausible.\n\n### Marca de autor\n\nDavid Fincher es un autor, capaz de tener una visión constante que logra unir cada una de sus piezas a pesar de sus especificidades. Y El asesino no es la excepción. El ritmo lento, la construcción ladrillo a ladrillo y la perfección en la composición crean un estadío extraño en el que creemos que todo se desarrolla a poca velocidad y cuando miramos el reloj ya pasaron cuarenta minutos.\n\nComo si fuese una meditación, nos sumergimos y quedamos atrapados en el torbellino de perfección que propone el director. No existe una frase, un plano o un frame de más en el cine de Fincher.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/El_asesino_04-1024x576.jpg)\n\nEl asesino no tiene la espectacularidad de otras obras, incluso se siente contenida a pesar de atravesar diferentes países. Sin embargo, consigue enganchar al espectador sin soltarlo hasta el final, algo anticlimático porque no existe antagonista capaz de vencerlo. Como sucede en *Kill Bill Vol. 2* (2004) de Quentin Tarantino, estamos seguros que va a llegar a cumplir su destino y lo interesante de ver es cómo se llevará a cabo esa acción. Y la referencia no es gratuita, la conversación con **La Experta** (**Tilda Swinton**) tiene muchas conexiones con la charla entre Beatrix y Bill.\n\nEl asesino nunca explota, porque no es la búsqueda. David Fincher nos ofrece una visión particular de un asesino, menos performática y exagerada. Es un ser humano que tiene como trabajo terminar con la vida de objetivos que sus jefes le ponen, no le imprime un valor de moralidad o de discusión a eso. Y ese tipo de universos requieren correrse de lo pochoclero para llevarlo a un hábito de regularidad que se parece mucho a nuestro día a día. Y el director sabe cómo lograr ese equilibrio.\n\nCon una actuación moderada y conservadora de Fassbender, unos climas tensos y que requieren total atención, unos títulos que gritan “década de los setentas” que nos ponen enseguida a tiro de la búsqueda estética, y la perfección técnica de David Fincher, El Asesino es una película para no dejar escapar, aunque sea en una pantalla chica al abrir *Netflix*."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## David Fincher + Michael Fassbender + un personaje oscuro = algo parecido al cine\n\n***El asesino***, es el regreso de **David Fincher** al cine oscuro en una experiencia creada para los amantes del director, con un personaje metódico y obsesivo. Puede ser algo críptica para quienes buscan una película regular de acción, pero no deja de ser el resultado de una visión particular de un mundo. El mundo del creador de *El Club de la Pelea, Pecados Capitales* y *La Red Social*.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El asesino (Michael Fassbender) comete un error al cumplir un trabajo, y el cliente que lo contrató decide tomar represalias lastimando a un ser querido. Desde ese momento, el metódico asesino recorre el globo buscando a los responsables: el cliente insatisfecho, la persona que le dio el trabajo y quienes se metieron con su pareja. Y ninguno de ellos tendrá ni una chance de sobrevivir."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### El hacedor de clásicos\n\nEn tiempos de fórmulas e historias anodinas, pocos realizadores y realizadoras logran atravesar el cerco y sortear el factor sedativo de películas que -como si de un encantamiento mágico se tratara- serán olvidadas una vez terminada su visualización. Uno de estos artistas es David Fincher.\n\nCon una carrera constante, el director estadounidense de 61 años se encuentra hoy en el reducido podio de las personas a las que se le presta atención cuando estrenan una cinta. Ya sea en cines o en plataformas, como es este caso. Con una carrera iniciada en los videoclips y una ópera prima absolutamente caótica (*Alien 3*, 1992) Fincher logró atravesar ese primer desencanto a fuerza de clásicos y una visión coherente y constante.\n\n*Pecados Capitales* (*Seven*, 1995), *El club de la pelea* (*Fight Club*, 1999), *Zodiaco* (*Zodiac*, 2007), *La red social* (*The Social Network*, 2010), *Perdida* (*Gone Girl*, 2014) son algunas de las gemas que pergeñó para la pantalla grande. Hizo lo propio en el mundo catódico con *House of Cards* (2013), *Mindhunter* (2017) y *Love, Death & Robots* (2019).\n\nCon una propuesta estética clara y precisa, con la oscuridad como aliado y la composición milimétrica como bandera, la obsesión de David Fincher a la hora de imaginar sus universos es mayor aún que la del protagonista de su nueva obra.\n\n![]({{INLINE_IMAGE:El_asesino_01-1024x576.jpg}})\n\n### De las viñetas fijas a las viñetas animadas\n\n***El asesino*** (*The Killer*) nació como un cómic de orígen francés publicado por *Casterman* -en Europa- y *Archaia Studios Press* -en Estados Unidos- creado por el escritor **Matz** (**Alexis Nolent**) y el artista **Luc Jacamon**. Matz también escribe para videojuegos, por lo que la novela gráfica tiene mucho del lenguaje cinematográfico.\n\nEn esta historia, que se desarrolló de 1998 a 2014 y luego tuvo una secuela que se sigue publicando al día de hoy, tenemos elementos propios del séptimo arte: flashbacks de antiguos asesinatos, backstory del personaje, y mientras que en el cómic la historia se desarrolla a través de ocho años, en la película se resuelve en una semana.\n\nPero las características base están ahí: un asesino metódico y obsesivo, capaz de asesinar a sangre fría con características del pulp y ciertos elementos del cine noir (en el cómic la figura de la femme fatale está mucho más presente).\n\n![]({{INLINE_IMAGE:El_asesino_02-1024x576.jpg}})\n\n### Un camaleónico Fassbender\n\nPor las características del personaje del cómic, **Michael Fassbender** no parecía la primera opción. Su porte lo empareja más con **James Bond** que con un asesino camaleónico que debe pasar desapercibido. Pero el buen hacer interpretativo del actor permite dejarnos creer por un rato que es una buena elección. ¿O no recuerdan cómo lloraban los más conservadores cuando eligieron a **Michael Keaton** de *Batman* y a **Heath Ledger** de *Joker*?\n\nEl factor noir se da por el uso de la voz en off constante del Asesino. Como si fuesen los cuadros de texto de un cómic, nos vamos metiendo en su cabeza a través de lo que piensa, que muchas veces se conecta con sus acciones y otras va totalmente al revés. Su voz interna parece ser una suerte de mantra que muchas veces obliga al personaje a cumplir lo que debe hacer aunque su cuerpo y expresión parezcan irse hacia otro lado. El uso de alias diferentes cada vez, con personajes de sitcoms de los setenta, le agregan una capa de ingenuidad y empatía que ayuda a realzar el valor amoral del personaje.\n\nLo metódico de cada accionar, y su explicación por medio de la voz en off le dan una cadencia rítmica al relato muy cercana al *ASMR* (una experiencia de euforia de baja intensidad que se desencadena por estímulos auditivos o visuales) o a la meditación, algo que escapa de lo visto últimamente en el género de asesinos o de acción. Si se busca algo similar a *Misión Imposible* o *Rápidos y Furiosos*, no va a ser el caso.\n\n![]({{INLINE_IMAGE:El_asesino_03-1024x576.jpg}})\n\nSin embargo las escenas de acción existen y en el caso de una de ellas (la que se enfrenta con “El bruto”) excede la barrera de lo verosímil en el “mundo real”, logrando un efecto de espectacularidad desencajado de la normalidad tranquila que ofrece el resto de la narrativa. Allí puede volar Fassbender de una habitación hacia la otra, o atravesar una pared y todo se sentirá como plausible.\n\n### Marca de autor\n\nDavid Fincher es un autor, capaz de tener una visión constante que logra unir cada una de sus piezas a pesar de sus especificidades. Y El asesino no es la excepción. El ritmo lento, la construcción ladrillo a ladrillo y la perfección en la composición crean un estadío extraño en el que creemos que todo se desarrolla a poca velocidad y cuando miramos el reloj ya pasaron cuarenta minutos.\n\nComo si fuese una meditación, nos sumergimos y quedamos atrapados en el torbellino de perfección que propone el director. No existe una frase, un plano o un frame de más en el cine de Fincher.\n\n![]({{INLINE_IMAGE:El_asesino_04-1024x576.jpg}})\n\nEl asesino no tiene la espectacularidad de otras obras, incluso se siente contenida a pesar de atravesar diferentes países. Sin embargo, consigue enganchar al espectador sin soltarlo hasta el final, algo anticlimático porque no existe antagonista capaz de vencerlo. Como sucede en *Kill Bill Vol. 2* (2004) de Quentin Tarantino, estamos seguros que va a llegar a cumplir su destino y lo interesante de ver es cómo se llevará a cabo esa acción. Y la referencia no es gratuita, la conversación con **La Experta** (**Tilda Swinton**) tiene muchas conexiones con la charla entre Beatrix y Bill.\n\nEl asesino nunca explota, porque no es la búsqueda. David Fincher nos ofrece una visión particular de un asesino, menos performática y exagerada. Es un ser humano que tiene como trabajo terminar con la vida de objetivos que sus jefes le ponen, no le imprime un valor de moralidad o de discusión a eso. Y ese tipo de universos requieren correrse de lo pochoclero para llevarlo a un hábito de regularidad que se parece mucho a nuestro día a día. Y el director sabe cómo lograr ese equilibrio.\n\nCon una actuación moderada y conservadora de Fassbender, unos climas tensos y que requieren total atención, unos títulos que gritan “década de los setentas” que nos ponen enseguida a tiro de la búsqueda estética, y la perfección técnica de David Fincher, El Asesino es una película para no dejar escapar, aunque sea en una pantalla chica al abrir *Netflix*."
+        }
+      ]
+    },
+    {
+      "wp_id": 13065,
+      "title": "Cuando acecha la maldad: Terror rural de exportación",
+      "slug": "cuando-acecha-la-maldad-terror-rural-de-exportacion",
+      "originalUrl": "https://elian.neftis.tv/cine/cuando-acecha-la-maldad-terror-rural-de-exportacion/",
+      "publishedAt": "2023-11-09T22:43:00.000Z",
+      "createdAt": "2023-11-09T22:43:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Aterrados",
+          "slug": "aterrados"
+        },
+        {
+          "name": "Cuando acecha la maldad",
+          "slug": "cuando-acecha-la-maldad"
+        },
+        {
+          "name": "daniel de la vega",
+          "slug": "daniel-de-la-vega"
+        },
+        {
+          "name": "Demian Rugna",
+          "slug": "demian-rugna"
+        },
+        {
+          "name": "Demián Salomón",
+          "slug": "demian-salomon"
+        },
+        {
+          "name": "Ezequiel Rodríguez",
+          "slug": "ezequiel-rodriguez"
+        },
+        {
+          "name": "Fabián Forte",
+          "slug": "fabian-forte"
+        },
+        {
+          "name": "Gabriel Grieco",
+          "slug": "gabriel-grieco"
+        },
+        {
+          "name": "gonzalo calzada",
+          "slug": "gonzalo-calzada"
+        },
+        {
+          "name": "Hernán Findling",
+          "slug": "hernan-findling"
+        },
+        {
+          "name": "Pablo Parés",
+          "slug": "pablo-pares"
+        },
+        {
+          "name": "Paula Rubinsztein",
+          "slug": "paula-rubinsztein"
+        },
+        {
+          "name": "pelicula de terror argentina",
+          "slug": "pelicula-de-terror-argentina"
+        },
+        {
+          "name": "Silvina Sabater",
+          "slug": "silvina-sabater"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "terror argentino",
+          "slug": "terror-argentino"
+        }
+      ],
+      "description": "Una fábula de terror del director Demian Rugna -que supo revolucionar el cine de terror argentino con Aterrados-, un espiral de muertes y desesperación ante la llegada de un demonio a la Tierra, un universo alternativo con reglas muy específicas y un éxito internacional absoluto. Esto es Cuando acecha la maldad.",
+      "cover": {
+        "filename": "CALM_thumb.jpg",
+        "localPath": "cms/data/uploads/batch-17/CALM_thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/CALM_thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/CALM_thumb.jpg",
+        "alt": "",
+        "bytes": 107639
+      },
+      "inlineImages": [
+        {
+          "filename": "CALM_04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/CALM_04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/CALM_04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/CALM_04-1024x576.jpg",
+          "bytes": 113373
+        },
+        {
+          "filename": "CALM_02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/CALM_02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/CALM_02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/CALM_02-1024x576.jpg",
+          "bytes": 49091
+        },
+        {
+          "filename": "CALM_01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/CALM_01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/CALM_01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/CALM_01-1024x576.jpg",
+          "bytes": 64639
+        },
+        {
+          "filename": "CALM_03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/CALM_03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/CALM_03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/CALM_03-1024x576.jpg",
+          "bytes": 77977
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Embichados, sangre, horror y buenas actuaciones en un producto 100% argentino\n\nUna fábula de terror del director **Demian Rugna** -que supo revolucionar el cine de terror argentino con *Aterrados*-, un espiral de muertes y desesperación ante la llegada de un demonio a la Tierra, un universo alternativo con reglas muy específicas y un éxito internacional absoluto. Esto es ***Cuando acecha la maldad***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Dos hermanos en un pueblo rural escuchan disparos por la noche, cuando salen a recorrer durante la mañana siguiente encuentran a un hombre cortado por la mitad y elementos que parecen servir para un ritual extraño. Las señales son contundentes: un hombre fue encarnado por un demonio en ese lugar y ahora todo será caos y destrucción. Las reglas son claras, no pueden matar a un encarnado con armas de fuego así que deciden deshacerse del cuerpo acelerando todo el proceso. Algo oscuro se viene, Cuando acecha la maldad."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Demian Rugna, de profesión asustador\n\nEl cine argentino de terror existe desde siempre. Ya sea desde *Una Luz en la Ventana* (1942) u *Obras Maestras del Terror* (1960) -ambas protagonizadas por **Narciso Ibañez Menta**-, o la lisergia de *Alguien te está mirando* (1988) -con música de **Soda Stereo**– hasta al día de hoy, donde encontramos siempre alguna muestra del momento histórico de este género.\n\nClaramente no es la primera elección de las grandes distribuidoras, pero existe.\n\nEso fue cambiando con la inclusión de lo digital en el cine, que ayudó a que una camada de realizadores pudieran comenzar a estrenar en cines comerciales como el caso de **Pablo Parés** (de *Farsa Producciones*), **Daniel de la Vega, Gonzalo Calzada, Fabián Forte, Hernán Findling, Gabriel Grieco** o quien hoy nos convoca: Demian Rugna.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/CALM_04-1024x576.jpg)\n\nVenido desde el oeste de la provincia de Buenos Aires, más precisamente Haedo, Rugna fue haciendo carrera acomodándose a las tendencias coyunturales e intentando marcar su impronta. Su primer largometraje se llamó *La última entrada* (*The Last Gateway*, 2007) y fue realizado en inglés para el mercado directo a vídeo de Estados Unidos. El director usó de base un cortometraje que había realizado. Luego continuó con el largometraje *¡Malditos Sean!* (2011) co-dirigido con **Fabián Forte** y que contaba con algunos cortometrajes hilvanados por una historia principal. Mientras buscaba distribución para su largometraje de humor negro *No sabés con quien estás hablando* (2016) dio a luz su nueva historia de terror audiovisual: *Aterrados* (2017).\n\nAterrados fue un éxito monumental para el género de terror argentino, fue adquirido por Netflix y estuvo varias semanas en cartel en cines comerciales (un espacio algo beligerante con las películas de este tipo). Compraron los derechos para realizar una remake en Estados Unidos, y fue invitado a ese país para comenzar su crecimiento internacional.\n\n### El terror propio que se vuelve extranjero\n\nAterrados maneja la misma visión que Cuando acecha la maldad, en lugar de posicionarse en copiar tropos extranjeros genera verosímiles propios pero pensados para internacionalizar. Mientras que en Aterrados el barrio en donde la maldición ocurre se siente tanto conurbano bonaerense argentino como barrio de las afueras de las grandes ciudades estadounidenses, en Cuando acecha la maldad se apela a lo rural para obtener el mismo resultado.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/CALM_02-1024x576.jpg)\n\nEn Aterrados todo está hablado en español, pero los “expertos” que vienen a ayudar no son nativos parlantes y eso se potencia en palabras similares a cuando en las películas yanquis quieren hablar mal en español. Una elección inteligente y algo cínica de un director que conoce tanto la industria como sus propias búsquedas. En Cuando acecha la maldad, la gente es del campo pero se evita usar terminología demasiado establecida pueblo adentro permitiendo ser simple para la traducción ya que la película se estrenó en más de 600 salas de Estados Unidos con nuestro idioma como insignia.\n\nDemian Rugna en lugar de buscar en lo foráneo para contar lo propio, escarba en lo vernáculo para ser reconocido en el extranjero.\n\n### Horror sin piedad\n\nCuando alguien conoce a la persona detrás del director se sorprende que alguien tan humilde y tranquilo pueda generar relatos tan perniciosos. Como una suerte de **Dr. Jekyll / Mr. Hyde**, Rugna sorprende con una cantidad escandalosa de mala leche fílmica, sin permitirnos tomar un tiempo para caer en cuenta de lo que acaba de suceder a nuestros sentidos.\n\nSi en Aterrados atropellaba a un menor con un colectivo y la cámara nos convertía en desesperados espectadores, en su nueva película eso se multiplica exponencialmente. Es un terror sin medias tintas, sin colocarle rueditas a la bicicleta, sin cuidar entre algodones a quien va a vivir la experiencia: a la hora de elegir entrar a ver esta película se cumple el contrato que va a ser el mejor / peor momento terrorífico que puedas a llegar a vivir. La cantidad de situaciones extremas, descarnadas, poderosas y traumáticas es muy alta en relación al tiempo real que dura la película. Se siente como esas pesadillas en las que no nos podemos despertar, y aunque duran segundos nuestro cerebro las interpreta como eternas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/CALM_01-1024x576.jpg)\n\nEscapando de la nueva tendencia a un “terror sofisticado” que muchas veces peca de no hacerse cargo de su esencia terrorífica, Cuando acecha la maldad es terror puro y duro, realizada directamente con el material del que se crean las pesadillas.\n\n### Lo que se muestra y lo que se oculta\n\nEl cine de terror puede elegir dos vertientes: mostrar para generar un susto u ocultar para generar tensión y clima. Si el primer camino se repite durante todo el relato, se vuelve una excusa para el jumpscare (esos momentos donde algo salta hacia la cámara con un sonido estridente), y si sucede lo mismo con lo segundo todo se vuelve tedioso y solemne. Es necesario equilibrar ambos elementos para ir generando en la platea el efecto buscado.\n\nUna suerte de alquimia incontrolable en donde 2+2 no siempre da 4.\n\nCuando acecha la maldad busca mostrar mucho, pero no siempre desde el susto sorpresivo sino también para generar asco o repulsión, en línea con el cine de David Cronenberg (director por ejemplo de La mosca). ¿Y lo que se oculta? Más en lo que todos damos por hecho: a pesar de que se repiten muchas veces las reglas que conforman este universo -sobre todo en qué hacer y qué no ante la presencia de un Encarnado-, hay una cierta connivencia con el espectador en el que ambas partes saben cómo se conforman las películas de terror y cuáles son sus reglas, así que ciertas cosas no se dicen ni se muestran.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/CALM_03-1024x576.jpg)\n\nY luego está el hecho de lo que se genera en uno como espectador ante lo no dicho. Vamos entrelazando los datos que va goteando la película para armar un gran rompecabezas sobre lo que este ataque representa, cómo y cuándo ocurrió antes y lo que puede pasar para el resto de la ciudad, el país y el mundo. Un lindo ejercicio de no tomar por zonzo a quien apuesta por esta cinta, y que termina siendo virtuoso al permitir contener preguntas que quedarán en la cabeza junto con la película, en una suerte de síndrome de Estocolmo fílmico en que no queremos pensar más en ella porque nos recuerda el horror pero no podemos dejar de hacerlo.\n\nLa nueva película de Demian Rugna además tiene una calidad técnica e interpretativa altísima, con grandes momentos de terror pero también planos contemplativos con buen tino. **Ezequiel Rodríguez** se pone al hombro la historia con un personaje tosco, violento y obstinado, que se sirve del acompañamiento de **Demián Salomón** que tiene mucha experiencia en películas de este tipo. **Paula Rubinsztein** y **Silvina Sabater** brillan una desde su faceta más mística y la otra más infantil, en otra muestra de las decisiones del director de traer personas con experiencia y que sus personajes no sean accesorios.\n\nCuando acecha la maldad es una experiencia cautivadora y a la vez chocante, para nada indulgente y por demás cruel. Como si fuese un accidente, nos da repulsión pero no podemos quitar los ojos de lo que estamos presenciando. Es una carta de amor al cine de terror, pero también al cine argentino de parte de un director que ha sabido construir sin perder sus orígenes. Una película imperdible en tiempos caóticos."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Embichados, sangre, horror y buenas actuaciones en un producto 100% argentino\n\nUna fábula de terror del director **Demian Rugna** -que supo revolucionar el cine de terror argentino con *Aterrados*-, un espiral de muertes y desesperación ante la llegada de un demonio a la Tierra, un universo alternativo con reglas muy específicas y un éxito internacional absoluto. Esto es ***Cuando acecha la maldad***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Dos hermanos en un pueblo rural escuchan disparos por la noche, cuando salen a recorrer durante la mañana siguiente encuentran a un hombre cortado por la mitad y elementos que parecen servir para un ritual extraño. Las señales son contundentes: un hombre fue encarnado por un demonio en ese lugar y ahora todo será caos y destrucción. Las reglas son claras, no pueden matar a un encarnado con armas de fuego así que deciden deshacerse del cuerpo acelerando todo el proceso. Algo oscuro se viene, Cuando acecha la maldad."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Demian Rugna, de profesión asustador\n\nEl cine argentino de terror existe desde siempre. Ya sea desde *Una Luz en la Ventana* (1942) u *Obras Maestras del Terror* (1960) -ambas protagonizadas por **Narciso Ibañez Menta**-, o la lisergia de *Alguien te está mirando* (1988) -con música de **Soda Stereo**– hasta al día de hoy, donde encontramos siempre alguna muestra del momento histórico de este género.\n\nClaramente no es la primera elección de las grandes distribuidoras, pero existe.\n\nEso fue cambiando con la inclusión de lo digital en el cine, que ayudó a que una camada de realizadores pudieran comenzar a estrenar en cines comerciales como el caso de **Pablo Parés** (de *Farsa Producciones*), **Daniel de la Vega, Gonzalo Calzada, Fabián Forte, Hernán Findling, Gabriel Grieco** o quien hoy nos convoca: Demian Rugna.\n\n![]({{INLINE_IMAGE:CALM_04-1024x576.jpg}})\n\nVenido desde el oeste de la provincia de Buenos Aires, más precisamente Haedo, Rugna fue haciendo carrera acomodándose a las tendencias coyunturales e intentando marcar su impronta. Su primer largometraje se llamó *La última entrada* (*The Last Gateway*, 2007) y fue realizado en inglés para el mercado directo a vídeo de Estados Unidos. El director usó de base un cortometraje que había realizado. Luego continuó con el largometraje *¡Malditos Sean!* (2011) co-dirigido con **Fabián Forte** y que contaba con algunos cortometrajes hilvanados por una historia principal. Mientras buscaba distribución para su largometraje de humor negro *No sabés con quien estás hablando* (2016) dio a luz su nueva historia de terror audiovisual: *Aterrados* (2017).\n\nAterrados fue un éxito monumental para el género de terror argentino, fue adquirido por Netflix y estuvo varias semanas en cartel en cines comerciales (un espacio algo beligerante con las películas de este tipo). Compraron los derechos para realizar una remake en Estados Unidos, y fue invitado a ese país para comenzar su crecimiento internacional.\n\n### El terror propio que se vuelve extranjero\n\nAterrados maneja la misma visión que Cuando acecha la maldad, en lugar de posicionarse en copiar tropos extranjeros genera verosímiles propios pero pensados para internacionalizar. Mientras que en Aterrados el barrio en donde la maldición ocurre se siente tanto conurbano bonaerense argentino como barrio de las afueras de las grandes ciudades estadounidenses, en Cuando acecha la maldad se apela a lo rural para obtener el mismo resultado.\n\n![]({{INLINE_IMAGE:CALM_02-1024x576.jpg}})\n\nEn Aterrados todo está hablado en español, pero los “expertos” que vienen a ayudar no son nativos parlantes y eso se potencia en palabras similares a cuando en las películas yanquis quieren hablar mal en español. Una elección inteligente y algo cínica de un director que conoce tanto la industria como sus propias búsquedas. En Cuando acecha la maldad, la gente es del campo pero se evita usar terminología demasiado establecida pueblo adentro permitiendo ser simple para la traducción ya que la película se estrenó en más de 600 salas de Estados Unidos con nuestro idioma como insignia.\n\nDemian Rugna en lugar de buscar en lo foráneo para contar lo propio, escarba en lo vernáculo para ser reconocido en el extranjero.\n\n### Horror sin piedad\n\nCuando alguien conoce a la persona detrás del director se sorprende que alguien tan humilde y tranquilo pueda generar relatos tan perniciosos. Como una suerte de **Dr. Jekyll / Mr. Hyde**, Rugna sorprende con una cantidad escandalosa de mala leche fílmica, sin permitirnos tomar un tiempo para caer en cuenta de lo que acaba de suceder a nuestros sentidos.\n\nSi en Aterrados atropellaba a un menor con un colectivo y la cámara nos convertía en desesperados espectadores, en su nueva película eso se multiplica exponencialmente. Es un terror sin medias tintas, sin colocarle rueditas a la bicicleta, sin cuidar entre algodones a quien va a vivir la experiencia: a la hora de elegir entrar a ver esta película se cumple el contrato que va a ser el mejor / peor momento terrorífico que puedas a llegar a vivir. La cantidad de situaciones extremas, descarnadas, poderosas y traumáticas es muy alta en relación al tiempo real que dura la película. Se siente como esas pesadillas en las que no nos podemos despertar, y aunque duran segundos nuestro cerebro las interpreta como eternas.\n\n![]({{INLINE_IMAGE:CALM_01-1024x576.jpg}})\n\nEscapando de la nueva tendencia a un “terror sofisticado” que muchas veces peca de no hacerse cargo de su esencia terrorífica, Cuando acecha la maldad es terror puro y duro, realizada directamente con el material del que se crean las pesadillas.\n\n### Lo que se muestra y lo que se oculta\n\nEl cine de terror puede elegir dos vertientes: mostrar para generar un susto u ocultar para generar tensión y clima. Si el primer camino se repite durante todo el relato, se vuelve una excusa para el jumpscare (esos momentos donde algo salta hacia la cámara con un sonido estridente), y si sucede lo mismo con lo segundo todo se vuelve tedioso y solemne. Es necesario equilibrar ambos elementos para ir generando en la platea el efecto buscado.\n\nUna suerte de alquimia incontrolable en donde 2+2 no siempre da 4.\n\nCuando acecha la maldad busca mostrar mucho, pero no siempre desde el susto sorpresivo sino también para generar asco o repulsión, en línea con el cine de David Cronenberg (director por ejemplo de La mosca). ¿Y lo que se oculta? Más en lo que todos damos por hecho: a pesar de que se repiten muchas veces las reglas que conforman este universo -sobre todo en qué hacer y qué no ante la presencia de un Encarnado-, hay una cierta connivencia con el espectador en el que ambas partes saben cómo se conforman las películas de terror y cuáles son sus reglas, así que ciertas cosas no se dicen ni se muestran.\n\n![]({{INLINE_IMAGE:CALM_03-1024x576.jpg}})\n\nY luego está el hecho de lo que se genera en uno como espectador ante lo no dicho. Vamos entrelazando los datos que va goteando la película para armar un gran rompecabezas sobre lo que este ataque representa, cómo y cuándo ocurrió antes y lo que puede pasar para el resto de la ciudad, el país y el mundo. Un lindo ejercicio de no tomar por zonzo a quien apuesta por esta cinta, y que termina siendo virtuoso al permitir contener preguntas que quedarán en la cabeza junto con la película, en una suerte de síndrome de Estocolmo fílmico en que no queremos pensar más en ella porque nos recuerda el horror pero no podemos dejar de hacerlo.\n\nLa nueva película de Demian Rugna además tiene una calidad técnica e interpretativa altísima, con grandes momentos de terror pero también planos contemplativos con buen tino. **Ezequiel Rodríguez** se pone al hombro la historia con un personaje tosco, violento y obstinado, que se sirve del acompañamiento de **Demián Salomón** que tiene mucha experiencia en películas de este tipo. **Paula Rubinsztein** y **Silvina Sabater** brillan una desde su faceta más mística y la otra más infantil, en otra muestra de las decisiones del director de traer personas con experiencia y que sus personajes no sean accesorios.\n\nCuando acecha la maldad es una experiencia cautivadora y a la vez chocante, para nada indulgente y por demás cruel. Como si fuese un accidente, nos da repulsión pero no podemos quitar los ojos de lo que estamos presenciando. Es una carta de amor al cine de terror, pero también al cine argentino de parte de un director que ha sabido construir sin perder sus orígenes. Una película imperdible en tiempos caóticos."
+        }
+      ]
+    },
+    {
+      "wp_id": 13062,
+      "title": "Hipnosis: Arma Invisible – Nada es verdad, solo la realidad",
+      "slug": "hipnosis-arma-invisible-nada-es-verdad-solo-la-realidad",
+      "originalUrl": "https://elian.neftis.tv/cine/hipnosis-arma-invisible-nada-es-verdad-solo-la-realidad/",
+      "publishedAt": "2023-11-02T22:19:00.000Z",
+      "createdAt": "2023-11-02T22:19:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Alice Braga",
+          "slug": "alice-braga"
+        },
+        {
+          "name": "ben affleck",
+          "slug": "ben-affleck"
+        },
+        {
+          "name": "Hipnosis: Arma Invisible",
+          "slug": "hipnosis-arma-invisible"
+        },
+        {
+          "name": "quentin tarantino",
+          "slug": "quentin-tarantino"
+        },
+        {
+          "name": "robert rodriguez",
+          "slug": "robert-rodriguez"
+        }
+      ],
+      "description": "Un policía que perdió a su hija en un parque a la vista de todo el mundo, un ladrón de bancos que tiene un secreto y un grupo de personas capaces de controlar con la voz tus acciones y recuerdos. El regreso de Robert Rodriguez a la esfera comercial en un thriller policial superheroico, Hipnosis: Arma Invisible.",
+      "cover": {
+        "filename": "Hipnosis_thumb.jpg",
+        "localPath": "cms/data/uploads/batch-17/Hipnosis_thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Hipnosis_thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Hipnosis_thumb.jpg",
+        "alt": "",
+        "bytes": 191860
+      },
+      "inlineImages": [
+        {
+          "filename": "Hipnosis_01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Hipnosis_01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Hipnosis_01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/Hipnosis_01-1024x576.jpg",
+          "bytes": 57302
+        },
+        {
+          "filename": "Hipnosis_03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Hipnosis_03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Hipnosis_03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/Hipnosis_03-1024x576.jpg",
+          "bytes": 83077
+        },
+        {
+          "filename": "Hipnosis_04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Hipnosis_04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Hipnosis_04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/Hipnosis_04-1024x576.jpg",
+          "bytes": 87485
+        },
+        {
+          "filename": "Hipnosis_02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Hipnosis_02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Hipnosis_02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/Hipnosis_02-1024x576.jpg",
+          "bytes": 98482
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Ben Affleck enfrenta a una banda de personas con poderes\n\nUn policía que perdió a su hija en un parque a la vista de todo el mundo, un ladrón de bancos que tiene un secreto y un grupo de personas capaces de controlar con la voz tus acciones y recuerdos. El regreso de Robert Rodriguez a la esfera comercial en un thriller policial superheroico, ***Hipnosis: Arma Invisible***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El detective Danny Rourke (Ben Affleck) se ve inmerso en un laberinto de especulaciones y control mental, mientras investiga una serie de asaltos a diferentes bancos en donde nadie roba dinero. Con un pasado doloroso por el secuestro de su hija, recurrirá a la ayuda de Diana Cruz (Alice Braga), una psíquica superdotada, para entender a quien persigue… ¿o es perseguido?"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Rebelde con causa -fílmica-\n\n**Robert Rodriguez** siempre fue un rebelde, se dio a conocer en el sistema de estudios a través de la mejor manera: realizando la película que -hasta ese momento- era la más barata de la que se tenía registro: *El Mariachi* (1992), que luego reformuló al “estilo Hollywood” en lo que fue *Pistolero* (1995) con **Antonio Banderas**.\n\nEn su carrera probó varios géneros y logró un estatus poco común: se lo considera un autor a pesar de trabajar siempre dentro de los límites más conocidos y con propuestas comerciales. Pero su “registro de autor” se da en el modelo de producción: es tanto director, como guionista, como editor, como músico y como coordinador de dobles de riesgo. Robert Rodriguez es un todo terreno que aglutina varias funciones técnicas y define mejor su visión, con altos y bajos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Hipnosis_01-1024x576.jpg)\n\nSu unión y amistad con **Quentin Tarantino** (con quien realizó *Grindhouse* y *Cuatro Habitaciones*) y su tendencia a innovar en universos de fantasía sin el presupuesto necesario, lo vuelven un encantador de serpientes para el público y sus repartos, Robert tiene actores y actrices fetiches que siempre están dispuestos a volver a trabajar con él.\n\n### El hombre detrás de la máscara, sin máscara\n\nPara Hipnosis: Arma Invisible el elegido para tener todo el peso narrativo es **Ben Affleck**, un actor más que reconocido y que ha sabido ejercer correctamente el trabajo detrás de cámaras como director y guionista, un maridaje de personalidad con Robert Rodriguez que los convierten en pareja ideal.\n\nLuego de varios traspiés a propósito de algunos consumos problemáticos, su separación marital sobre expuesta en los medios, y todo el affaire con su versión de Batman y lo sucedido entre **Zack Snyder** y *Warner* podría haber desestabilizado a cualquiera, pero Affleck logró sortear la tormenta con diferentes propuestas como el thriller erótico *Aguas Profundas* (donde vivió un amorío con **Ana de Armas**), el regreso al universo de **Kevin Smith** con *Clerks III*, la historia de Jordan en las zapatillas con *Air, la historia detrás del logo* y su ¿despedida? como el Murciélago en *Flash*. Cosas diferentes que le permitieron mostrar cierto carácter camaleónico.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Hipnosis_03-1024x576.jpg)\n\nPara esta película era necesario un actor como Affleck: algo adusto, que impone respeto y distancia, pero que a la vez contenga sentimientos que puede hacer aflorar a gotas ante situaciones específicas. Y saber manejar poderes psicokinéticos.\n\n### Una de mutantes, pero no tanto\n\nPorque Hipnosis: Arma Invisible es básicamente una película de gente con poderes. A través de la palabra, ciertos personajes pueden alterar la realidad de quien escucha y controlarlo a consciencia. Pueden hacerte ver cosas que no existen, o hacerte tomar decisiones que no querías tomar.\n\nPero todo enmarcado en un thriller policial, porque Robert Rodriguez va instalando el elemento de fantasía de a poco; al principio hace pensar que estamos ante un villano capaz de controlar a la gente a voluntad, luego descubrimos que hay una guerra oculta entre dos facciones, pero en el medio estamos ante la historia de un padre que busca a su hija. Y el director logra ese equilibrio.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Hipnosis_04-1024x576.jpg)\n\nY eso se debe a que hace 20 años que está con este proyecto a cuestas. En un proyecto que buscaba evocar gemas Hitchcokianas como *Vértigo* (1958), en las palabras de su director: “Hipnosis: arma invisible siempre ha sido mi historia original favorita desde que empecé a escribir. Simplemente capturó mi imaginación y alimentó muchísimas ideas, porque hace lo que intentamos hacer como cineastas. Metes al público en una habitación oscura y tratas de hacerle creer que lo que está viendo es absolutamente real, al menos lo suficientemente real como para que se implique emocionalmente. Creas una construcción hipnótica con imágenes, sonido y música, para hacerles creer y sentir de una determinada manera. Y de eso se trata esta película. Eso es lo que les pasa a los personajes, que no saben distinguir lo que es real de lo que no lo es. Ese juego constante con los personajes es lo que hacemos los cineastas con el público… Ésta toma eso, pisa el acelerador y llega hasta el final”.\n\n### De más a menos…\n\nLo común al contar historias es ir de menos a más, construyendo las reglas que irán delimitando el camino hacia la resolución del conflicto, que para que se sienta grandioso tiene que ser explosivo y gigante. Robert Rodriguez toma decisiones bastante disruptivas, ya que al llegar al tercer acto cambia completamente el eje de lo que se cuenta, y se muestran los hilos. Algunos hilos que hacen recordar mucho a su amor por el cine y los estudios de grabación.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Hipnosis_02-1024x576.jpg)\n\nEl universo que propone Hipnosis: Arma Invisible es gigante, pero lo que vemos es solo un recorte, las implicancias de vivir en un mundo con gente capaz de controlarnos solo con la voz pueden ser aterradoras y fascinantes para contar relatos; pero la decisión es volver al centro y nudo de la cuestión: el amor de un padre por su hija, su deseo a cuidarla y la entrega ante la adversidad.\n\nY allí radica el punto más problemático: una vez que se resuelve el misterio, durante el final del segundo acto, el tercer acto se nota cansino y falto de motivación. Como si todas las energías hubiesen sido puestas en la primera parte y una vez que se ve al mago detrás de la cortina, nada vuelve a sorprender. Sin embargo, no deja de ser un entretenido thriller policial con poderes… algo poco común en la industria, algo que sólo personas como Robert Rodriguez pueden vender."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Ben Affleck enfrenta a una banda de personas con poderes\n\nUn policía que perdió a su hija en un parque a la vista de todo el mundo, un ladrón de bancos que tiene un secreto y un grupo de personas capaces de controlar con la voz tus acciones y recuerdos. El regreso de Robert Rodriguez a la esfera comercial en un thriller policial superheroico, ***Hipnosis: Arma Invisible***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El detective Danny Rourke (Ben Affleck) se ve inmerso en un laberinto de especulaciones y control mental, mientras investiga una serie de asaltos a diferentes bancos en donde nadie roba dinero. Con un pasado doloroso por el secuestro de su hija, recurrirá a la ayuda de Diana Cruz (Alice Braga), una psíquica superdotada, para entender a quien persigue… ¿o es perseguido?"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Rebelde con causa -fílmica-\n\n**Robert Rodriguez** siempre fue un rebelde, se dio a conocer en el sistema de estudios a través de la mejor manera: realizando la película que -hasta ese momento- era la más barata de la que se tenía registro: *El Mariachi* (1992), que luego reformuló al “estilo Hollywood” en lo que fue *Pistolero* (1995) con **Antonio Banderas**.\n\nEn su carrera probó varios géneros y logró un estatus poco común: se lo considera un autor a pesar de trabajar siempre dentro de los límites más conocidos y con propuestas comerciales. Pero su “registro de autor” se da en el modelo de producción: es tanto director, como guionista, como editor, como músico y como coordinador de dobles de riesgo. Robert Rodriguez es un todo terreno que aglutina varias funciones técnicas y define mejor su visión, con altos y bajos.\n\n![]({{INLINE_IMAGE:Hipnosis_01-1024x576.jpg}})\n\nSu unión y amistad con **Quentin Tarantino** (con quien realizó *Grindhouse* y *Cuatro Habitaciones*) y su tendencia a innovar en universos de fantasía sin el presupuesto necesario, lo vuelven un encantador de serpientes para el público y sus repartos, Robert tiene actores y actrices fetiches que siempre están dispuestos a volver a trabajar con él.\n\n### El hombre detrás de la máscara, sin máscara\n\nPara Hipnosis: Arma Invisible el elegido para tener todo el peso narrativo es **Ben Affleck**, un actor más que reconocido y que ha sabido ejercer correctamente el trabajo detrás de cámaras como director y guionista, un maridaje de personalidad con Robert Rodriguez que los convierten en pareja ideal.\n\nLuego de varios traspiés a propósito de algunos consumos problemáticos, su separación marital sobre expuesta en los medios, y todo el affaire con su versión de Batman y lo sucedido entre **Zack Snyder** y *Warner* podría haber desestabilizado a cualquiera, pero Affleck logró sortear la tormenta con diferentes propuestas como el thriller erótico *Aguas Profundas* (donde vivió un amorío con **Ana de Armas**), el regreso al universo de **Kevin Smith** con *Clerks III*, la historia de Jordan en las zapatillas con *Air, la historia detrás del logo* y su ¿despedida? como el Murciélago en *Flash*. Cosas diferentes que le permitieron mostrar cierto carácter camaleónico.\n\n![]({{INLINE_IMAGE:Hipnosis_03-1024x576.jpg}})\n\nPara esta película era necesario un actor como Affleck: algo adusto, que impone respeto y distancia, pero que a la vez contenga sentimientos que puede hacer aflorar a gotas ante situaciones específicas. Y saber manejar poderes psicokinéticos.\n\n### Una de mutantes, pero no tanto\n\nPorque Hipnosis: Arma Invisible es básicamente una película de gente con poderes. A través de la palabra, ciertos personajes pueden alterar la realidad de quien escucha y controlarlo a consciencia. Pueden hacerte ver cosas que no existen, o hacerte tomar decisiones que no querías tomar.\n\nPero todo enmarcado en un thriller policial, porque Robert Rodriguez va instalando el elemento de fantasía de a poco; al principio hace pensar que estamos ante un villano capaz de controlar a la gente a voluntad, luego descubrimos que hay una guerra oculta entre dos facciones, pero en el medio estamos ante la historia de un padre que busca a su hija. Y el director logra ese equilibrio.\n\n![]({{INLINE_IMAGE:Hipnosis_04-1024x576.jpg}})\n\nY eso se debe a que hace 20 años que está con este proyecto a cuestas. En un proyecto que buscaba evocar gemas Hitchcokianas como *Vértigo* (1958), en las palabras de su director: “Hipnosis: arma invisible siempre ha sido mi historia original favorita desde que empecé a escribir. Simplemente capturó mi imaginación y alimentó muchísimas ideas, porque hace lo que intentamos hacer como cineastas. Metes al público en una habitación oscura y tratas de hacerle creer que lo que está viendo es absolutamente real, al menos lo suficientemente real como para que se implique emocionalmente. Creas una construcción hipnótica con imágenes, sonido y música, para hacerles creer y sentir de una determinada manera. Y de eso se trata esta película. Eso es lo que les pasa a los personajes, que no saben distinguir lo que es real de lo que no lo es. Ese juego constante con los personajes es lo que hacemos los cineastas con el público… Ésta toma eso, pisa el acelerador y llega hasta el final”.\n\n### De más a menos…\n\nLo común al contar historias es ir de menos a más, construyendo las reglas que irán delimitando el camino hacia la resolución del conflicto, que para que se sienta grandioso tiene que ser explosivo y gigante. Robert Rodriguez toma decisiones bastante disruptivas, ya que al llegar al tercer acto cambia completamente el eje de lo que se cuenta, y se muestran los hilos. Algunos hilos que hacen recordar mucho a su amor por el cine y los estudios de grabación.\n\n![]({{INLINE_IMAGE:Hipnosis_02-1024x576.jpg}})\n\nEl universo que propone Hipnosis: Arma Invisible es gigante, pero lo que vemos es solo un recorte, las implicancias de vivir en un mundo con gente capaz de controlarnos solo con la voz pueden ser aterradoras y fascinantes para contar relatos; pero la decisión es volver al centro y nudo de la cuestión: el amor de un padre por su hija, su deseo a cuidarla y la entrega ante la adversidad.\n\nY allí radica el punto más problemático: una vez que se resuelve el misterio, durante el final del segundo acto, el tercer acto se nota cansino y falto de motivación. Como si todas las energías hubiesen sido puestas en la primera parte y una vez que se ve al mago detrás de la cortina, nada vuelve a sorprender. Sin embargo, no deja de ser un entretenido thriller policial con poderes… algo poco común en la industria, algo que sólo personas como Robert Rodriguez pueden vender."
+        }
+      ]
+    },
+    {
+      "wp_id": 13055,
+      "title": "El sacramento del diablo: la verdad escondida en el dogma",
+      "slug": "el-sacramento-del-diablo-la-verdad-escondida-en-el-dogma",
+      "originalUrl": "https://elian.neftis.tv/cine/el-sacramento-del-diablo-la-verdad-escondida-en-el-dogma/",
+      "publishedAt": "2023-11-02T21:27:00.000Z",
+      "createdAt": "2023-11-02T21:27:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Christopher Smith",
+          "slug": "christopher-smith"
+        },
+        {
+          "name": "Consecration",
+          "slug": "consecration"
+        },
+        {
+          "name": "El sacramento del diablo",
+          "slug": "el-sacramento-del-diablo"
+        },
+        {
+          "name": "Jena Malone",
+          "slug": "jena-malone"
+        },
+        {
+          "name": "pelicula de terror",
+          "slug": "pelicula-de-terror"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        }
+      ],
+      "description": "Grace debe averiguar por qué su hermano falleció en un convento donde todas las monjas y un cura callan. El asesinato de su hermano va a abrir una puerta a un secreto familiar que muchos conocen y deciden no contar. Esto es El sacramento del diablo.",
+      "cover": {
+        "filename": "El_sacramento_del_diablo_thumb.jpg",
+        "localPath": "cms/data/uploads/batch-17/El_sacramento_del_diablo_thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El_sacramento_del_diablo_thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El_sacramento_del_diablo_thumb.jpg",
+        "alt": "",
+        "bytes": 96683
+      },
+      "inlineImages": [
+        {
+          "filename": "El_sacramento_del_diablo_04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El_sacramento_del_diablo_04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El_sacramento_del_diablo_04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/El_sacramento_del_diablo_04-1024x576.jpg",
+          "bytes": 101256
+        },
+        {
+          "filename": "El_sacramento_del_diablo_01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El_sacramento_del_diablo_01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El_sacramento_del_diablo_01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/El_sacramento_del_diablo_01-1024x576.jpg",
+          "bytes": 68237
+        },
+        {
+          "filename": "El_sacramento_del_diablo_03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El_sacramento_del_diablo_03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El_sacramento_del_diablo_03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/El_sacramento_del_diablo_03-1024x576.jpg",
+          "bytes": 67164
+        },
+        {
+          "filename": "El_sacramento_del_diablo_02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/El_sacramento_del_diablo_02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/El_sacramento_del_diablo_02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-17/El_sacramento_del_diablo_02-1024x576.jpg",
+          "bytes": 58727
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Delirios místicos, un misterio y un asesinato\n\nGrace debe averiguar por qué su hermano falleció en un convento donde todas las monjas y un cura callan. El asesinato de su hermano va a abrir una puerta a un secreto familiar que muchos conocen y deciden no contar. Esto es ***El sacramento del diablo***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Grace es una brillante doctora que recibe la noticia que su hermano se suicidó en un convento en Escocia, pero no solo eso: se lo acusa de haber matado a un cura antes de terminar con su propia vida. Ella viaja por respuestas, pero se encuentra con el secretismo de un grupo de monjas con actitudes sospechosas que no solo mienten sobre su hermano sino sobre ella misma."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### En el principio\n\n***El Sacramento del Diablo*** (*Consecration*) es la nueva película de **Christopher Smith**, un director inglés con algunas buenas películas en su haber en su mayoría encauzadas hacia el terror, la acción o el misterio. *La criatura* (*Creep*, 2004) desarrollada dentro de los subtes de Londres con un hombre persiguiendo a una mujer; *Triangle* (2009), sobre un grupo de jóvenes que tienen un accidente en alta mar y abordan un crucero algo… extraño; y también se encargó de dirigir varios episodios de la serie de espías y acción *Alex Rider* (2020).\n\nPero para que estos relatos funcionen es necesario que quien protagonice pueda llevar adelante la tarea con solvencia, en El Sacramento del Diablo eso lo atraviesa **Jena Malone** quien interpreta a la protagonista Grace. Quizás la conozcan por ser la joven Ellie en *Contacto* (*Contact*, 1997), o por sus participaciones en *Donnie Darko* (2001), *Orgullo y prejuicio* (*Pride & Prejudice*, 2005), *Las ruinas* (*The Ruins*, 2008), *Sucker Punch* (2011) o *Batman v Superman: El origen de la justicia* (*Batman v Superman: Dawn of Justice*, 2016). Su consagración para el gran público se dio con su aporte como **Johanna Mason** en la saga de *Los Juegos del Hambre*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/El_sacramento_del_diablo_04-1024x576.jpg)\n\n### La búsqueda de la verdad\n\nTodo el relato da vueltas sobre el mismo concepto: la búsqueda de la verdad. Grace sabe que hay algo no dicho entre tantas miradas cómplices en el convento escoces donde falleció su hermano. Su relación se entiende tensa desde que pisa suelo sagrado, producto de un pasado que se irá descubriendo a medida que todo avanza; mientras, la policía intenta entender lo sucedido sin indagar demasiado, ¿quién querría meterse en el medio de un lugar absolutamente dogmático?.\n\nEl dogma es el otro gran pilar, mientras que eso motiva el conflicto ante la falta de respuestas por parte de las monjas también empezamos a entender que esa misma actitud dogmática lleva al director a tomar las decisiones más simples y de fórmula que podemos concebir, ¿el resultado? una película que ya vimos muchas veces, carente de sorpresa.\n\nA nivel fotografía, El Sacramento del Diablo aprovecha los paisajes escoceses y sus colores, al igual que la estructura edilicia del convento. Esto choca con el principio en la ciudad, donde una estética extraña prima/hermana del *giallo* italiano mezcla las sombras algo rotas con colores rojos y azules, generando una extrañeza que no suma a lo que se cuenta sino que marea y expulsa de lo que se cuenta. Pensando la película en retrospectiva, el inicio no tiene mucho sentido.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/El_sacramento_del_diablo_01-1024x576.jpg)\n\nPorque ese inicio también es dogmático para presentar a Grace: en una secuencia tenemos que entender que ella es buena, amable, compañera, empática… todo junto porque después ya la ponemos a hacer cosas en el convento y no podemos construirla apropiadamente. Lo que se dice pereza estructural.\n\n### La era del sortilegio\n\nEl Sacramento del Diablo comparte elementos con *La Monja II*, también estrenada este año. En ambas películas tenemos un convento con personajes que se manejan sospechosamente, mientras que uno o varios de esos motores tienen una misión: encontrar una reliquia de índole religioso. La religión más cercana a la magia e Indiana Jones, que a la fé o a la beneficencia, estamos en la era del sortilegio donde todo tiene que responder a hechicería y espectacularidad.\n\nAquí la aparición de la reliquia se da luego de la mitad del relato, recordando dogmáticamente que tiene que haber una modificación en la estructura para hacer avanzar la historia hacia su final. Con una construcción casi nula de ello, en aras de sorprender a través de flashbacks, detonan cualquier atisbo de sorpresa o sensación de satisfacción ante un descubrimiento.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/El_sacramento_del_diablo_03-1024x576.jpg)\n\nY mientras que al principio todo parece responder a una cuestión religiosa, descubrimos que la verdad es algo más imaginativa con elementos fantásticos propios de otro género que no comento para no adelantarles elementos de la trama.\n\nEl Sacramento del Diablo busca aprovechar el viento de cola que tienen las producciones de terror religiosas, intentando darle una vuelta de tuerca que ante una construcción encasillada en lo ya conocido entra en contradicción consigo misma y no genera ninguna sorpresa. Forzar una sorpresa sin construirla en el tiempo es como cosechar algo sin probarlo antes sólo porque el tiempo de realizarlo ya se cumplió, es el problema con ser dogmático.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/El_sacramento_del_diablo_02-1024x576.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Delirios místicos, un misterio y un asesinato\n\nGrace debe averiguar por qué su hermano falleció en un convento donde todas las monjas y un cura callan. El asesinato de su hermano va a abrir una puerta a un secreto familiar que muchos conocen y deciden no contar. Esto es ***El sacramento del diablo***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Grace es una brillante doctora que recibe la noticia que su hermano se suicidó en un convento en Escocia, pero no solo eso: se lo acusa de haber matado a un cura antes de terminar con su propia vida. Ella viaja por respuestas, pero se encuentra con el secretismo de un grupo de monjas con actitudes sospechosas que no solo mienten sobre su hermano sino sobre ella misma."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### En el principio\n\n***El Sacramento del Diablo*** (*Consecration*) es la nueva película de **Christopher Smith**, un director inglés con algunas buenas películas en su haber en su mayoría encauzadas hacia el terror, la acción o el misterio. *La criatura* (*Creep*, 2004) desarrollada dentro de los subtes de Londres con un hombre persiguiendo a una mujer; *Triangle* (2009), sobre un grupo de jóvenes que tienen un accidente en alta mar y abordan un crucero algo… extraño; y también se encargó de dirigir varios episodios de la serie de espías y acción *Alex Rider* (2020).\n\nPero para que estos relatos funcionen es necesario que quien protagonice pueda llevar adelante la tarea con solvencia, en El Sacramento del Diablo eso lo atraviesa **Jena Malone** quien interpreta a la protagonista Grace. Quizás la conozcan por ser la joven Ellie en *Contacto* (*Contact*, 1997), o por sus participaciones en *Donnie Darko* (2001), *Orgullo y prejuicio* (*Pride & Prejudice*, 2005), *Las ruinas* (*The Ruins*, 2008), *Sucker Punch* (2011) o *Batman v Superman: El origen de la justicia* (*Batman v Superman: Dawn of Justice*, 2016). Su consagración para el gran público se dio con su aporte como **Johanna Mason** en la saga de *Los Juegos del Hambre*.\n\n![]({{INLINE_IMAGE:El_sacramento_del_diablo_04-1024x576.jpg}})\n\n### La búsqueda de la verdad\n\nTodo el relato da vueltas sobre el mismo concepto: la búsqueda de la verdad. Grace sabe que hay algo no dicho entre tantas miradas cómplices en el convento escoces donde falleció su hermano. Su relación se entiende tensa desde que pisa suelo sagrado, producto de un pasado que se irá descubriendo a medida que todo avanza; mientras, la policía intenta entender lo sucedido sin indagar demasiado, ¿quién querría meterse en el medio de un lugar absolutamente dogmático?.\n\nEl dogma es el otro gran pilar, mientras que eso motiva el conflicto ante la falta de respuestas por parte de las monjas también empezamos a entender que esa misma actitud dogmática lleva al director a tomar las decisiones más simples y de fórmula que podemos concebir, ¿el resultado? una película que ya vimos muchas veces, carente de sorpresa.\n\nA nivel fotografía, El Sacramento del Diablo aprovecha los paisajes escoceses y sus colores, al igual que la estructura edilicia del convento. Esto choca con el principio en la ciudad, donde una estética extraña prima/hermana del *giallo* italiano mezcla las sombras algo rotas con colores rojos y azules, generando una extrañeza que no suma a lo que se cuenta sino que marea y expulsa de lo que se cuenta. Pensando la película en retrospectiva, el inicio no tiene mucho sentido.\n\n![]({{INLINE_IMAGE:El_sacramento_del_diablo_01-1024x576.jpg}})\n\nPorque ese inicio también es dogmático para presentar a Grace: en una secuencia tenemos que entender que ella es buena, amable, compañera, empática… todo junto porque después ya la ponemos a hacer cosas en el convento y no podemos construirla apropiadamente. Lo que se dice pereza estructural.\n\n### La era del sortilegio\n\nEl Sacramento del Diablo comparte elementos con *La Monja II*, también estrenada este año. En ambas películas tenemos un convento con personajes que se manejan sospechosamente, mientras que uno o varios de esos motores tienen una misión: encontrar una reliquia de índole religioso. La religión más cercana a la magia e Indiana Jones, que a la fé o a la beneficencia, estamos en la era del sortilegio donde todo tiene que responder a hechicería y espectacularidad.\n\nAquí la aparición de la reliquia se da luego de la mitad del relato, recordando dogmáticamente que tiene que haber una modificación en la estructura para hacer avanzar la historia hacia su final. Con una construcción casi nula de ello, en aras de sorprender a través de flashbacks, detonan cualquier atisbo de sorpresa o sensación de satisfacción ante un descubrimiento.\n\n![]({{INLINE_IMAGE:El_sacramento_del_diablo_03-1024x576.jpg}})\n\nY mientras que al principio todo parece responder a una cuestión religiosa, descubrimos que la verdad es algo más imaginativa con elementos fantásticos propios de otro género que no comento para no adelantarles elementos de la trama.\n\nEl Sacramento del Diablo busca aprovechar el viento de cola que tienen las producciones de terror religiosas, intentando darle una vuelta de tuerca que ante una construcción encasillada en lo ya conocido entra en contradicción consigo misma y no genera ninguna sorpresa. Forzar una sorpresa sin construirla en el tiempo es como cosechar algo sin probarlo antes sólo porque el tiempo de realizarlo ya se cumplió, es el problema con ser dogmático.\n\n![]({{INLINE_IMAGE:El_sacramento_del_diablo_02-1024x576.jpg}})"
+        }
+      ]
+    }
+  ]
+}

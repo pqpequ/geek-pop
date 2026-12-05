@@ -1,0 +1,1382 @@
+{
+  "batch": "Batch 16",
+  "batchNumber": 16,
+  "generatedAt": "2026-12-05T17:33:18.628Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-16",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 13222,
+      "title": "El juego de la muerte: el horror de los retos virales en redes sociales",
+      "slug": "el-juego-de-la-muerte-el-horror-de-los-retos-virales-en-redes-sociales",
+      "originalUrl": "https://elian.neftis.tv/cine/el-juego-de-la-muerte-el-horror-de-los-retos-virales-en-redes-sociales/",
+      "publishedAt": "2024-01-04T21:21:00.000Z",
+      "createdAt": "2024-01-04T21:21:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Anna Potebnya",
+          "slug": "anna-potebnya"
+        },
+        {
+          "name": "Anna Zaytseva",
+          "slug": "anna-zaytseva"
+        },
+        {
+          "name": "Ballena Azul",
+          "slug": "ballena-azul"
+        },
+        {
+          "name": "Dana",
+          "slug": "dana"
+        },
+        {
+          "name": "El juego de la muerte",
+          "slug": "el-juego-de-la-muerte"
+        },
+        {
+          "name": "Philipp Budeikin",
+          "slug": "philipp-budeikin"
+        },
+        {
+          "name": "Polina Vataga",
+          "slug": "polina-vataga"
+        },
+        {
+          "name": "Timur Bekmambetov",
+          "slug": "timur-bekmambetov"
+        },
+        {
+          "name": "Yulya",
+          "slug": "yulya"
+        }
+      ],
+      "description": "Un thriller de terror directo desde Rusia, que se sube a lo que fue el reto de la Ballena Azul para contar una historia de pérdida y reconversión. El juego de la muerte es un intento desde Rusia por contar una historia real a través de los dispositivos desde donde se aloja. Lo que al comienzo es un buen ejercicio estilístico se termina convirtiendo en un ancla que no permite que la narrativa avance con los elementos propios de su género.",
+      "cover": {
+        "filename": "el-juego-de-la-muerte-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-16/el-juego-de-la-muerte-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-juego-de-la-muerte-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-juego-de-la-muerte-thumbnail.jpg",
+        "alt": "",
+        "bytes": 105236
+      },
+      "inlineImages": [
+        {
+          "filename": "el-juego-de-la-muerte-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-juego-de-la-muerte-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-juego-de-la-muerte-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/el-juego-de-la-muerte-01-1024x576.jpg",
+          "bytes": 67921
+        },
+        {
+          "filename": "el-juego-de-la-muerte-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-juego-de-la-muerte-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-juego-de-la-muerte-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/el-juego-de-la-muerte-04-1024x576.jpg",
+          "bytes": 171898
+        },
+        {
+          "filename": "el-juego-de-la-muerte-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-juego-de-la-muerte-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-juego-de-la-muerte-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/el-juego-de-la-muerte-03-1024x576.jpg",
+          "bytes": 61626
+        },
+        {
+          "filename": "el-juego-de-la-muerte-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-juego-de-la-muerte-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-juego-de-la-muerte-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/el-juego-de-la-muerte-02-1024x576.jpg",
+          "bytes": 55228
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Creepypasta virtual lava-cerebros\n\nUn thriller de terror directo desde Rusia, que se sube a lo que fue el reto de la *Ballena Azul* para contar una historia de pérdida y reconversión. ***El juego de la muerte*** es un intento desde Rusia por contar una historia real a través de los dispositivos desde donde se aloja. Lo que al comienzo es un buen ejercicio estilístico se termina convirtiendo en un ancla que no permite que la narrativa avance con los elementos propios de su género.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Dana (Anna Potebnya) sufre un vuelco en su vida cuando pierde a su hermana menor Yulya (Polina Vataga) en un extraño incidente en las vías de un tren. Para todo el mundo la pequeña decidió quitarse la vida, pero su hermana piensa que existe algo más. Al lograr conectarse en sus redes sociales, descubre que Yulya estaba formando parte de un reto viral llamado “La ballena azul”, así que se infiltra en el grupo para descubrir lo que sucedió realmente."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### El reto de la ballena azul\n\nNacido en Rusia, fue un fenómeno online que constaba de varios retos que iban subiendo en intensidad y que (según algunos registros) finalizaba con el suicidio como reto final. Se dice que fue creado por un estudiante de filosofía de 21 años llamado **Philipp Budeikin** en 2013, y se volvió viral durante 2016 en la red social rusa Vkontakte. Se le conoce como ballena azul porque alude al fenómeno de cetáceos varados, algo que se compara con el suicidio.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-juego-de-la-muerte-01-1024x576.jpg)\n\nLo que parecía algo local se terminó expandiendo globalmente, con casos comprobados desde Arabia Saudita a Chile, pasando por India, España y otros países. A pesar de haber contado con varios suicidios de menores, y que el caso no se pueda relacionar fehacientemente con el reto, ayudó a que ciertos países armen campañas de concientización sobre los menores y el uso de redes sociales.\n\n### La narrativa rusa\n\nEl cine ruso ha comenzado a permear (muy a cuentagotas) en el mundo Occidental y Latinoamericano, con estrenos en salas comerciales de éxitos desde ese distante país casi siempre de género fantástico o ciencia ficción. *Guardianes (Zashchitniki, 2017), Attraction: la guerra ha comenzado (Pritiazhenie, 2017), Invasión: El fin de los tiempos (Vtorzhenie, 2020), o Sputnik (Спутник, 2020)* son muestras de esto.\n\nEn El juego de la muerte vemos una apuesta, ya que está dirigida por **Anna Zaytseva** que no tiene experiencia dirigiendo largometrajes. Eso sí, dirigió “*You’re a Fool*” que se convirtió en el cortometraje en ruso más visto de YouTube con más de 30 millones de visitas. Pero detrás hay un productor con una visión y ese es **Timur Bekmambetov**, que previamente produjo dos largometrajes que tienen mucho en común con esta película: *Buscando (Searching, 2018)* y *Desconectada (Missing, 2023)*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-juego-de-la-muerte-04-1024x576.jpg)\n\n### Las formas por sobre el discurso\n\nAl igual que los dos largometrajes mencionados, todo lo que se cuenta en El juego de la muerte se hace a través de dispositivos electrónicos: celulares, televisores… todo lo que tenga una conexión a internet y la capacidad de comunicarse con otros usuarios o mostrar una imagen es carne de cañón para contar la historia.\n\nMuy bien aprovechado en el primer caso, en esta oportunidad muchas veces termina siendo arbitrario y le quita potencia a lo que estamos viendo. ¿Por qué? En las dos películas de Estados Unidos el género es un thriller que no da respiro, y el uso de los elementos electrónicos permiten sumar a la tensión y al conflicto. Si estás a punto de morir y se te desconecta el wifi, todo termina. En cambio, en esta cinta rusa la labor de la protagonista es más de investigación por lo que el factor de los dispositivos no sólo no suman al factor conflictivo, sino que incluso meten ruido a lo que se quiere contar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-juego-de-la-muerte-03-1024x576.jpg)\n\nCuando la historia se construye sobre las imposibilidades de los dispositivos a utilizar, y no sobre lo que se produce a través de su uso, nada termina teniendo sentido en la decisión narrativa o estética.\n\n### Los menores y los adultos en el mundo online\n\nEl trabajo de los personajes se construye inteligentemente, Dana decide “infiltrarse” en el grupo que lleva a cabo el reto pensando que es más inteligente que una banda organizada para lavar cerebros y arrastrar a adolescentes a que hagan lo que ellos desean, lo que la muestra como la persona en desarrollo que es. Y su madre, luego de la pérdida de su otra hija sólo se dedica a la autocompasión y a negar todo lo que su hija viva le plantea.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-juego-de-la-muerte-02-1024x576.jpg)\n\nEl problema es que a medida que se acelera la llegada al tercer acto, todo se desvirtúa cayendo en algunos lugares comunes que hacen pensar que en lugar de ver como esos personajes construyen el camino hacia allí, ese camino ya estaba trazado y sólo “los obligaron” a ello. Todo se vuelve burdo, más teniendo en cuenta que el giro sorpresivo del final no lo es tanto si uno conoce el género.\n\nPero lo realmente importante es lo que deja desnudo: todo es mentira en las redes sociales. La falsedad, las poses, la necesidad de atención, el grooming, todo eso se encuentra presente en El juego de la muerte, permitiendo tener conversaciones con los adolescentes sobre los peligros de creer todo lo que le dicen.\n\nHacia el final la atención ya es casi nula, y poco nos importa lo que le sucede a los personajes por el agotamiento que produce el recurso de contar todo a través de dispositivos. Una buena idea que dura poco y termina perjudicando el producto final."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Creepypasta virtual lava-cerebros\n\nUn thriller de terror directo desde Rusia, que se sube a lo que fue el reto de la *Ballena Azul* para contar una historia de pérdida y reconversión. ***El juego de la muerte*** es un intento desde Rusia por contar una historia real a través de los dispositivos desde donde se aloja. Lo que al comienzo es un buen ejercicio estilístico se termina convirtiendo en un ancla que no permite que la narrativa avance con los elementos propios de su género.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Dana (Anna Potebnya) sufre un vuelco en su vida cuando pierde a su hermana menor Yulya (Polina Vataga) en un extraño incidente en las vías de un tren. Para todo el mundo la pequeña decidió quitarse la vida, pero su hermana piensa que existe algo más. Al lograr conectarse en sus redes sociales, descubre que Yulya estaba formando parte de un reto viral llamado “La ballena azul”, así que se infiltra en el grupo para descubrir lo que sucedió realmente."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### El reto de la ballena azul\n\nNacido en Rusia, fue un fenómeno online que constaba de varios retos que iban subiendo en intensidad y que (según algunos registros) finalizaba con el suicidio como reto final. Se dice que fue creado por un estudiante de filosofía de 21 años llamado **Philipp Budeikin** en 2013, y se volvió viral durante 2016 en la red social rusa Vkontakte. Se le conoce como ballena azul porque alude al fenómeno de cetáceos varados, algo que se compara con el suicidio.\n\n![]({{INLINE_IMAGE:el-juego-de-la-muerte-01-1024x576.jpg}})\n\nLo que parecía algo local se terminó expandiendo globalmente, con casos comprobados desde Arabia Saudita a Chile, pasando por India, España y otros países. A pesar de haber contado con varios suicidios de menores, y que el caso no se pueda relacionar fehacientemente con el reto, ayudó a que ciertos países armen campañas de concientización sobre los menores y el uso de redes sociales.\n\n### La narrativa rusa\n\nEl cine ruso ha comenzado a permear (muy a cuentagotas) en el mundo Occidental y Latinoamericano, con estrenos en salas comerciales de éxitos desde ese distante país casi siempre de género fantástico o ciencia ficción. *Guardianes (Zashchitniki, 2017), Attraction: la guerra ha comenzado (Pritiazhenie, 2017), Invasión: El fin de los tiempos (Vtorzhenie, 2020), o Sputnik (Спутник, 2020)* son muestras de esto.\n\nEn El juego de la muerte vemos una apuesta, ya que está dirigida por **Anna Zaytseva** que no tiene experiencia dirigiendo largometrajes. Eso sí, dirigió “*You’re a Fool*” que se convirtió en el cortometraje en ruso más visto de YouTube con más de 30 millones de visitas. Pero detrás hay un productor con una visión y ese es **Timur Bekmambetov**, que previamente produjo dos largometrajes que tienen mucho en común con esta película: *Buscando (Searching, 2018)* y *Desconectada (Missing, 2023)*.\n\n![]({{INLINE_IMAGE:el-juego-de-la-muerte-04-1024x576.jpg}})\n\n### Las formas por sobre el discurso\n\nAl igual que los dos largometrajes mencionados, todo lo que se cuenta en El juego de la muerte se hace a través de dispositivos electrónicos: celulares, televisores… todo lo que tenga una conexión a internet y la capacidad de comunicarse con otros usuarios o mostrar una imagen es carne de cañón para contar la historia.\n\nMuy bien aprovechado en el primer caso, en esta oportunidad muchas veces termina siendo arbitrario y le quita potencia a lo que estamos viendo. ¿Por qué? En las dos películas de Estados Unidos el género es un thriller que no da respiro, y el uso de los elementos electrónicos permiten sumar a la tensión y al conflicto. Si estás a punto de morir y se te desconecta el wifi, todo termina. En cambio, en esta cinta rusa la labor de la protagonista es más de investigación por lo que el factor de los dispositivos no sólo no suman al factor conflictivo, sino que incluso meten ruido a lo que se quiere contar.\n\n![]({{INLINE_IMAGE:el-juego-de-la-muerte-03-1024x576.jpg}})\n\nCuando la historia se construye sobre las imposibilidades de los dispositivos a utilizar, y no sobre lo que se produce a través de su uso, nada termina teniendo sentido en la decisión narrativa o estética.\n\n### Los menores y los adultos en el mundo online\n\nEl trabajo de los personajes se construye inteligentemente, Dana decide “infiltrarse” en el grupo que lleva a cabo el reto pensando que es más inteligente que una banda organizada para lavar cerebros y arrastrar a adolescentes a que hagan lo que ellos desean, lo que la muestra como la persona en desarrollo que es. Y su madre, luego de la pérdida de su otra hija sólo se dedica a la autocompasión y a negar todo lo que su hija viva le plantea.\n\n![]({{INLINE_IMAGE:el-juego-de-la-muerte-02-1024x576.jpg}})\n\nEl problema es que a medida que se acelera la llegada al tercer acto, todo se desvirtúa cayendo en algunos lugares comunes que hacen pensar que en lugar de ver como esos personajes construyen el camino hacia allí, ese camino ya estaba trazado y sólo “los obligaron” a ello. Todo se vuelve burdo, más teniendo en cuenta que el giro sorpresivo del final no lo es tanto si uno conoce el género.\n\nPero lo realmente importante es lo que deja desnudo: todo es mentira en las redes sociales. La falsedad, las poses, la necesidad de atención, el grooming, todo eso se encuentra presente en El juego de la muerte, permitiendo tener conversaciones con los adolescentes sobre los peligros de creer todo lo que le dicen.\n\nHacia el final la atención ya es casi nula, y poco nos importa lo que le sucede a los personajes por el agotamiento que produce el recurso de contar todo a través de dispositivos. Una buena idea que dura poco y termina perjudicando el producto final."
+        }
+      ]
+    },
+    {
+      "wp_id": 13209,
+      "title": "Priscilla: la historia de la princesa en la torre",
+      "slug": "priscilla-la-historia-de-la-princesa-en-la-torre",
+      "originalUrl": "https://elian.neftis.tv/cine/priscilla-la-historia-de-la-princesa-en-la-torre/",
+      "publishedAt": "2023-12-28T21:05:00.000Z",
+      "createdAt": "2023-12-28T21:05:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Cailee Spaeny",
+          "slug": "cailee-spaeny"
+        },
+        {
+          "name": "Elvis and Me",
+          "slug": "elvis-and-me"
+        },
+        {
+          "name": "Elvis Presley",
+          "slug": "elvis-presley"
+        },
+        {
+          "name": "Elvis y yo",
+          "slug": "elvis-y-yo"
+        },
+        {
+          "name": "Jacob Elordi",
+          "slug": "jacob-elordi"
+        },
+        {
+          "name": "Priscilla",
+          "slug": "priscilla"
+        },
+        {
+          "name": "Priscilla Presley",
+          "slug": "priscilla-presley"
+        },
+        {
+          "name": "Sofia Coppola",
+          "slug": "sofia-coppola"
+        }
+      ],
+      "description": "La Elvis-manía no se detiene y ahora nos cuentan el lado b de la historia del ídolo a través de la madre de su hija. Priscilla, de Sofia Coppola, es estéticamente bella pero confusa en su estructura narrativa. Se van sucediendo hechos de 1959 a 1973 sin explicación ni relación de continuidad, haciendo que no se llegue a dimensionar ni a entender el panorama completo.",
+      "cover": {
+        "filename": "priscilla-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-16/priscilla-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/priscilla-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/priscilla-thumbnail.jpg",
+        "alt": "",
+        "bytes": 100090
+      },
+      "inlineImages": [
+        {
+          "filename": "priscilla-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/priscilla-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/priscilla-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/priscilla-03-1024x576.jpg",
+          "bytes": 52055
+        },
+        {
+          "filename": "priscilla-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/priscilla-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/priscilla-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/priscilla-01-1024x576.jpg",
+          "bytes": 56859
+        },
+        {
+          "filename": "priscilla-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/priscilla-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/priscilla-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/priscilla-02-1024x576.jpg",
+          "bytes": 109188
+        },
+        {
+          "filename": "priscilla-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/priscilla-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/priscilla-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/priscilla-04-1024x576.jpg",
+          "bytes": 62562
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Elvis y Priscilla bajo la mirada de Sofia Coppola\n\nLa Elvis-manía no se detiene y ahora nos cuentan el lado b de la historia del ídolo a través de la madre de su hija. ***Priscilla***, de **Sofia Coppola**, es estéticamente bella pero confusa en su estructura narrativa. Se van sucediendo hechos de 1959 a 1973 sin explicación ni relación de continuidad, haciendo que no se llegue a dimensionar ni a entender el panorama completo.\n\n¿De qué?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Priscilla (o Cilla) es una adolescente de quince años que conoce a la mega-estrella Elvis Presley cuando éste se encontraba en el ejército. Él se obnubila con su tierna belleza y ella cae completamente enamorada de su figura y lo que representa; a pesar de la duda de sus padres ella va a vivir a la casa del ídolo y lo acompañará en su meteórica carrera luego de su regreso a las tablas."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### La hija de la lágrima\n\n**Sofia Coppola** es parte de la casta de *Hollywood*, hija de **Francis Ford** logró romper el techo de cristal con una mirada propia y una sensibilidad alejada del estándar de su padre. El mundo popular la conoció por su participación actoral en *El Padrino 3 (The Godfather Part III, 1990)*, y desde allí fue labrando su experiencia en videos musicales y cortometrajes detrás de cámara hasta un momento determinante.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/priscilla-03-1024x576.jpg)\n\nLa directora tuvo un inicio de carrera soñado en las grandes ligas con un tríptico imbatible. *Vírgenes suicidas The Virgin Suicides, 1999)* fue un hipnótico cuento sobre cinco hermanas y su extraño mundo, con un elenco que contaba con estrellas como **Kirsten Dunst, Josh Hartnett, James Woods y Danny DeVito**.\n\nSu mirada, algo virada hacia lo independiente y de nicho, se hizo absolutamente popular con el estreno de *Perdidos en Tokio (Lost in Translation, 2003)* una historia de amor y compañía protagonizada por **Bill Murray y Scarlett Johansson**, con uno de los finales más comentados de la historia del cine (¿qué le habrá dicho al oído?). Y finalmente *Marie Antoinette (2006)*, un recuento histórico de este personaje femenino y su corta pero potente vida, donde volvía a brillar **Kirsten Dunst.**\n\nLuego siguieron más videoclips y largometrajes, llevando a Sofia Coppola a un lugar de “directores de renombre”, una categoría que muy pocos pueden ostentar. Y cómo sucedía con Maria Antonieta, la directora decidió contar la historia de otra mujer de corta edad que debe hacerse lugar en un mundo que no le da el espacio que le corresponde.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/priscilla-01-1024x576.jpg)\n\n### Una niña en un mundo de hombres\n\n**Priscilla** cuenta la historia de la esposa de **Elvis Presley**, en una estructura lineal y bastante confusa. Todo lo que acontece va de 1959 a 1973, donde finalmente ella se divorcia del artista. La vemos ser una pequeña de 14 / 15 años que se obnubila por el hombre más deseado vivo, es correspondida y luego descubre que su elección no viene sin un costo.\n\nEl guión adapta «*Elvis and Me*» (Elvis y yo) el libro de memorias escrito por **Priscilla Presley** en 1985, que también tuvo una adaptación en 1988 en una película para televisión. La historia arranca a los 24 años de Elvis y desde allí se va desarrollando la figura de su pareja, novia y esposa de ser una niña ingenua a una mujer que sabe decir basta. *Elvis Presley Enterprises* (los que tienen los derechos de la figura) no aprobaron la película y por esta razón no hay música directa del artista, sin embargo la directora encontró otros caminos.\n\nEs un poco chocante si no se observa con el prisma de esos años ´60s, ya que la figura de Cilla es una mujer objeto hecha y derecha que ni siquiera había cumplido la mayoría de edad.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/priscilla-02-1024x576.jpg)\n\n### El problema de la focalización\n\nEl conflicto se basa en el camino que hace la protagonista hasta descubrirse quien es, sin embargo durante todo el metraje eso está íntimamente enlazado a la figura de su pareja. La película se llama Priscilla, pero tendría que haber sido “Elvis y Priscilla”. El cantante está presente todo el tiempo, y pocas veces podemos disfrutar los momentos de soledad de Cilla para verla evolucionar y entender sus decisiones.\n\nEn una estructura narrativa donde la protagonista es ella, el conflicto se define por Elvis que ni siquiera tiene una coherencia en su desarrollo. Sin ver la versión de **Baz Luhrman** de hace más de un año, protagonizada por **Austin Butler** y **Tom Hanks**, se hace complicado seguir el ritmo de lo que está sucediendo. Vamos saltando a momentos de él sin relación de continuidad, para ver la situación con los anteojos de ella, pero para que un conflicto se active y una película (dentro de los cánones occidentales del cine clásico) funciones debe actuar el protagonista, y esto no es algo que ocurra.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/priscilla-04-1024x576.jpg)\n\nPriscilla es una suerte de muñeca de trapo que la historia va trayendo y llevando. Haciendo que para que tenga más sentido, Elvis sea cada vez más y más villanesco llegando a cotas insoportables y hasta paródicas.\n\nSe entiende que, aún hoy, el poder patriarcal hace que las mujeres no tengan decisión ni económica ni estratégica cuando tienen un hombre potente enfrente, pero al ir tan al extremo termina convirtiendo todo en una suerte de novela turca exagerada que no llega a ningún lugar. Cilla nunca reacciona, Cilla nunca activa. Y mientras el Coronel (el personaje villanesco que encarnó Tom Hanks en la otra adaptación) sigue haciendo de las suyas en las sombras.\n\nPriscilla tiene planos hermosos, y las actuaciones de **Cailee Spaeny** (*Mare of Easttown*) y **Jacob Elordi** (*Euphoria*) atraviesan varios estados, a pesar de dos problemas: ella se mantiene bastante estable en su visión del mundo -siempre observando, midiendo, callada-, con leves cambios pero bastante estanco, mientras que él muchas veces exagera las situaciones mostrándolo aniñado y caprichoso, que es parte de la búsqueda aunque se pase de energía.\n\nEstamos ante un complemento de la película musical de Luhrman mostrando que no todo era color de rosas, centrándonos en la pareja desde el punto de vista de ella, un recorrido por el lado B del éxito."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Elvis y Priscilla bajo la mirada de Sofia Coppola\n\nLa Elvis-manía no se detiene y ahora nos cuentan el lado b de la historia del ídolo a través de la madre de su hija. ***Priscilla***, de **Sofia Coppola**, es estéticamente bella pero confusa en su estructura narrativa. Se van sucediendo hechos de 1959 a 1973 sin explicación ni relación de continuidad, haciendo que no se llegue a dimensionar ni a entender el panorama completo.\n\n¿De qué?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Priscilla (o Cilla) es una adolescente de quince años que conoce a la mega-estrella Elvis Presley cuando éste se encontraba en el ejército. Él se obnubila con su tierna belleza y ella cae completamente enamorada de su figura y lo que representa; a pesar de la duda de sus padres ella va a vivir a la casa del ídolo y lo acompañará en su meteórica carrera luego de su regreso a las tablas."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### La hija de la lágrima\n\n**Sofia Coppola** es parte de la casta de *Hollywood*, hija de **Francis Ford** logró romper el techo de cristal con una mirada propia y una sensibilidad alejada del estándar de su padre. El mundo popular la conoció por su participación actoral en *El Padrino 3 (The Godfather Part III, 1990)*, y desde allí fue labrando su experiencia en videos musicales y cortometrajes detrás de cámara hasta un momento determinante.\n\n![]({{INLINE_IMAGE:priscilla-03-1024x576.jpg}})\n\nLa directora tuvo un inicio de carrera soñado en las grandes ligas con un tríptico imbatible. *Vírgenes suicidas The Virgin Suicides, 1999)* fue un hipnótico cuento sobre cinco hermanas y su extraño mundo, con un elenco que contaba con estrellas como **Kirsten Dunst, Josh Hartnett, James Woods y Danny DeVito**.\n\nSu mirada, algo virada hacia lo independiente y de nicho, se hizo absolutamente popular con el estreno de *Perdidos en Tokio (Lost in Translation, 2003)* una historia de amor y compañía protagonizada por **Bill Murray y Scarlett Johansson**, con uno de los finales más comentados de la historia del cine (¿qué le habrá dicho al oído?). Y finalmente *Marie Antoinette (2006)*, un recuento histórico de este personaje femenino y su corta pero potente vida, donde volvía a brillar **Kirsten Dunst.**\n\nLuego siguieron más videoclips y largometrajes, llevando a Sofia Coppola a un lugar de “directores de renombre”, una categoría que muy pocos pueden ostentar. Y cómo sucedía con Maria Antonieta, la directora decidió contar la historia de otra mujer de corta edad que debe hacerse lugar en un mundo que no le da el espacio que le corresponde.\n\n![]({{INLINE_IMAGE:priscilla-01-1024x576.jpg}})\n\n### Una niña en un mundo de hombres\n\n**Priscilla** cuenta la historia de la esposa de **Elvis Presley**, en una estructura lineal y bastante confusa. Todo lo que acontece va de 1959 a 1973, donde finalmente ella se divorcia del artista. La vemos ser una pequeña de 14 / 15 años que se obnubila por el hombre más deseado vivo, es correspondida y luego descubre que su elección no viene sin un costo.\n\nEl guión adapta «*Elvis and Me*» (Elvis y yo) el libro de memorias escrito por **Priscilla Presley** en 1985, que también tuvo una adaptación en 1988 en una película para televisión. La historia arranca a los 24 años de Elvis y desde allí se va desarrollando la figura de su pareja, novia y esposa de ser una niña ingenua a una mujer que sabe decir basta. *Elvis Presley Enterprises* (los que tienen los derechos de la figura) no aprobaron la película y por esta razón no hay música directa del artista, sin embargo la directora encontró otros caminos.\n\nEs un poco chocante si no se observa con el prisma de esos años ´60s, ya que la figura de Cilla es una mujer objeto hecha y derecha que ni siquiera había cumplido la mayoría de edad.\n\n![]({{INLINE_IMAGE:priscilla-02-1024x576.jpg}})\n\n### El problema de la focalización\n\nEl conflicto se basa en el camino que hace la protagonista hasta descubrirse quien es, sin embargo durante todo el metraje eso está íntimamente enlazado a la figura de su pareja. La película se llama Priscilla, pero tendría que haber sido “Elvis y Priscilla”. El cantante está presente todo el tiempo, y pocas veces podemos disfrutar los momentos de soledad de Cilla para verla evolucionar y entender sus decisiones.\n\nEn una estructura narrativa donde la protagonista es ella, el conflicto se define por Elvis que ni siquiera tiene una coherencia en su desarrollo. Sin ver la versión de **Baz Luhrman** de hace más de un año, protagonizada por **Austin Butler** y **Tom Hanks**, se hace complicado seguir el ritmo de lo que está sucediendo. Vamos saltando a momentos de él sin relación de continuidad, para ver la situación con los anteojos de ella, pero para que un conflicto se active y una película (dentro de los cánones occidentales del cine clásico) funciones debe actuar el protagonista, y esto no es algo que ocurra.\n\n![]({{INLINE_IMAGE:priscilla-04-1024x576.jpg}})\n\nPriscilla es una suerte de muñeca de trapo que la historia va trayendo y llevando. Haciendo que para que tenga más sentido, Elvis sea cada vez más y más villanesco llegando a cotas insoportables y hasta paródicas.\n\nSe entiende que, aún hoy, el poder patriarcal hace que las mujeres no tengan decisión ni económica ni estratégica cuando tienen un hombre potente enfrente, pero al ir tan al extremo termina convirtiendo todo en una suerte de novela turca exagerada que no llega a ningún lugar. Cilla nunca reacciona, Cilla nunca activa. Y mientras el Coronel (el personaje villanesco que encarnó Tom Hanks en la otra adaptación) sigue haciendo de las suyas en las sombras.\n\nPriscilla tiene planos hermosos, y las actuaciones de **Cailee Spaeny** (*Mare of Easttown*) y **Jacob Elordi** (*Euphoria*) atraviesan varios estados, a pesar de dos problemas: ella se mantiene bastante estable en su visión del mundo -siempre observando, midiendo, callada-, con leves cambios pero bastante estanco, mientras que él muchas veces exagera las situaciones mostrándolo aniñado y caprichoso, que es parte de la búsqueda aunque se pase de energía.\n\nEstamos ante un complemento de la película musical de Luhrman mostrando que no todo era color de rosas, centrándonos en la pareja desde el punto de vista de ella, un recorrido por el lado B del éxito."
+        }
+      ]
+    },
+    {
+      "wp_id": 13201,
+      "title": "Un siniestro cuento de navidad: un Grinch asesino para asustarlos a todos",
+      "slug": "un-siniestro-cuento-de-navidad-un-grinch-asesino-para-asustarlos-a-todos",
+      "originalUrl": "https://elian.neftis.tv/cine/un-siniestro-cuento-de-navidad-un-grinch-asesino-para-asustarlos-a-todos/",
+      "publishedAt": "2023-12-21T18:53:00.000Z",
+      "createdAt": "2023-12-21T18:53:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Cindy",
+          "slug": "cindy"
+        },
+        {
+          "name": "David Howard Thornton",
+          "slug": "david-howard-thornton"
+        },
+        {
+          "name": "Dr. Seuss",
+          "slug": "dr-seuss"
+        },
+        {
+          "name": "Grinch",
+          "slug": "grinch"
+        },
+        {
+          "name": "Krampus",
+          "slug": "krampus"
+        },
+        {
+          "name": "Krystle Martin",
+          "slug": "krystle-martin"
+        },
+        {
+          "name": "Navidad",
+          "slug": "navidad"
+        },
+        {
+          "name": "Papá Noel",
+          "slug": "papa-noel"
+        },
+        {
+          "name": "San Nicolás",
+          "slug": "san-nicolas"
+        },
+        {
+          "name": "Santa Claus",
+          "slug": "santa-claus"
+        },
+        {
+          "name": "Steven LaMorte",
+          "slug": "steven-lamorte"
+        },
+        {
+          "name": "The Mean One",
+          "slug": "the-mean-one"
+        },
+        {
+          "name": "Un siniestro cuento de navidad",
+          "slug": "un-siniestro-cuento-de-navidad"
+        }
+      ],
+      "description": "En épocas navideñas aparecen las historias de regalos y esperanza, bueno… ésta no es ese tipo de historia. Un siniestro cuento de navidad es una película independiente y efectiva de terror, que permite divertirse a fuerza de gritos y hemoglobina con el adicional del valor navideño.",
+      "cover": {
+        "filename": "Un-siniestro-cuento-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-16/Un-siniestro-cuento-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Un-siniestro-cuento-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Un-siniestro-cuento-thumbnail.jpg",
+        "alt": "",
+        "bytes": 107502
+      },
+      "inlineImages": [
+        {
+          "filename": "Un-siniestro-cuento-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Un-siniestro-cuento-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Un-siniestro-cuento-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/Un-siniestro-cuento-01-1024x576.jpg",
+          "bytes": 79856
+        },
+        {
+          "filename": "Un-siniestro-cuento-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Un-siniestro-cuento-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Un-siniestro-cuento-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/Un-siniestro-cuento-02-1024x576.jpg",
+          "bytes": 46106
+        },
+        {
+          "filename": "Un-siniestro-cuento-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Un-siniestro-cuento-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Un-siniestro-cuento-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/Un-siniestro-cuento-03-1024x576.jpg",
+          "bytes": 34971
+        },
+        {
+          "filename": "Un-siniestro-cuento-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Un-siniestro-cuento-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Un-siniestro-cuento-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/Un-siniestro-cuento-04-1024x576.jpg",
+          "bytes": 58661
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Sangre, un monstruo clásico y navidad\n\nEn épocas navideñas aparecen las historias de regalos y esperanza, bueno… ésta no es ese tipo de historia. ***Un siniestro cuento de navidad*** es una película independiente y efectiva de terror, que permite divertirse a fuerza de gritos y hemoglobina con el adicional del valor navideño.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En Villa Nueva, un tranquilo pueblo en la montaña, una muchacha de nombre Cindy fue testigo del asesinato de su madre por “El malvado”, una criatura sedienta de sangre de piel verde vestida con un traje rojo de Santa Claus. Veinte años después, Cindy y su padre regresan al pueblo por sugerencia del terapeuta de ésta. El monstruo regresa con ellos y comienza a aterrorizar a la ciudad amenazando con arruinar sus vacaciones, lo que pone en movimiento una resistencia contra este ser oscuro."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Navidad, amarga y sangrienta navidad\n\nLa celebración de la Navidad tiene profundas raíces históricas y su origen se entrelaza con diversas tradiciones y culturas. Todos saben, la Navidad no es exclusivamente una festividad cristiana, sino que su rica historia se remonta a épocas anteriores. Una de las influencias más significativas proviene de las celebraciones paganas del solsticio de invierno, que honraban el renacer del sol y la promesa de días más luminosos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Un-siniestro-cuento-01-1024x576.jpg)\n\nEn la antigua Roma, las festividades de Saturnalia, que se llevaban a cabo alrededor del 25 de diciembre, sumaban el intercambio de regalos y banquetes. También, el nacimiento del dios persa Mitra, celebrado en esa misma fecha, influyó en la configuración de la fiesta. A medida que el cristianismo se expandió, la Iglesia adoptó estas celebraciones paganas, incorporando elementos de diversas culturas para crear la festividad que conocemos hoy. El árbol de Navidad, las luces y las coronas, por ejemplo, tienen sus raíces en rituales y símbolos que preceden a la era cristiana. Y la figura de **Papá Noel / Santa Claus** responde a cánones más capitalistas, que configuraron los colores rojo, verde y blanco como simbología propia.\n\nPero como hay luz hay oscuridad, y existen versiones alternativas malvadas al ícono de Papá Noel. Uno es el **Krampus**, un ser originario de la mitología alpina, conocido por castigar a los niños malos durante la temporada navideña, llevándolos consigo en su saco. Este ser demoníaco, mitad cabra y mitad demonio, se remonta a la tradición folclórica de Europa Central, donde, durante la víspera de **San Nicolás**, se creía que este ser aterrador castigaba a los niños desobedientes, en contraste con las recompensas de regalos que ofrecía San Nicolás a los niños buenos. Con cuernos retorcidos, lenguas largas y garras afiladas, Krampus personifica el lado oscuro de la Navidad.\n\nPor otro lado tenemos al **Grinch**, el icónico personaje verde con un corazón dos tallas más pequeño, creado por el **Dr. Seuss** en su libro «*Cómo el Grinch robó la Navidad*» en 1957, este habitante de la **Montaña Crumpit** detesta la festividad navideña y decide robar todos los regalos de los habitantes de Villa Quién. Su historia se convirtió en un clásico instantáneo, marcando el inicio de la leyenda del Grinch.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Un-siniestro-cuento-02-1024x576.jpg)\n\nEl Grinch dio el salto a la pantalla en 1966 con una adaptación animada para la televisión dirigida por **Chuck Jones** (fuente de diversos memes). Sin embargo, fue en el año 2000 que **Jim Carrey** inmortalizó al Grinch en una versión cinematográfica dirigida por **Ron Howard**.\n\n¿Qué sucede si mezclamos a Krampus con el Grinch? Bueno, Un siniestro cuento de navidad.\n\n### Una mujer traumada y un presente con gusto a pasado\n\n**Cindy** (**Krystle Martin**) perdió todo. No sólo a su madre en una noche de navidad, sino su pasión por la fecha navideña y la cordura… cuando le contó a los policías quien había asesinado a su familiar ella les dibujó a un bicho verde vestido de Papá Noel, lo que llevó a que la consideraran una paria de la sociedad. Ella se reinventó, se fue del pueblo y volvió para terminarse de emparchar.\n\n***Un siniestro cuento de navidad (The Mean One)*** es una historia de redención, pero con muchas muertes y diversión. Parte de su encanto fútil radica en que tiene fuerza su conflicto: el personaje no es una víctima y no quiere volver a serlo. El director **Steven LaMorte** (con una carrera amplia en el bajo presupuesto) es inteligente en poner primero un motor narrativo claro y conciso, que permite luego divertirse con el sinsentido que tiene una película de terror con asesinatos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Un-siniestro-cuento-03-1024x576.jpg)\n\nEl regreso de Cindy al pueblo llevará a una suerte de reverdecer del miedo al “asesino de la navidad”, que hace que sus máximas autoridades conspiren en contra de la joven en aras de cuidar sus propios intereses, algo similar a lo que sucede en *Tiburón* (*Jaws*, 1975) de **Steven Spielberg**. Porque lo que sabemos es que luego que ella sufrió la pérdida, se dejó de festejar la navidad en Villa Nueva y el asesino desapareció.\n\n### Hemoglobina, Mi Pobre Angelito y malos conocidos\n\nPero nuestra protagonista no estará sola, ya que se sumará un rejunte de personajes secundarios (el conspiranoico, el policía bueno) que irán descubriendo la verdad detrás de “El malvado” a regañadientes, ya que no creen en lo que cuenta Cindy. Cuando la verdad se expone, la película -que ya mostraba indicios- decide virar al cien por ciento a lo lúdico y comienza a divertirse a lo grande, armando una estrategia con elementos navideños y caseros para exterminar al asesino.\n\nLas situaciones, similares a las de *Mi Pobre Angelito*, resuenan con tonalidades navideñas y ofrecen un regusto nostálgico. Obviamente, no esperen la pericia absoluta y el slapstick (subgénero con grandes golpes físicos como **Buster Keaton** o **Chaplin**) de ese clásico navideño, pero algunas muertes son divertidas y por sobre todas las cosas, sangrientas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Un-siniestro-cuento-04-1024x576.jpg)\n\nFinalmente, la frutilla del postre: quien interpreta al asesino es **David Howard Thornton**, y si el nombre no te suena es porque el terror no te dejo ver con claridad los títulos de cierre de *Terrifier*, una de las apuestas de terror más extremas de los últimos años. Thornton es el payaso protagonista de esa franquicia, que aquí vuelve a ocultar su rostro con un maquillaje tan ridículo como aterrador.\n\nUn siniestro cuento de navidad es una película de bajo presupuesto, independiente, con una idea algo trillada pero que desde allí expande a un divertido reguero de sangre y asesinatos, con una protagonista fuerte y empoderada y un antagonista a la altura. En Argentina tuvo su preestreno en el festival de cine Buenos Aires Rojo Sangre (el más longevo festival de cine fantástico de Latinoamérica) y fue ovacionada por los fanáticos más acérrimos, veremos que sucede en las salas comerciales…"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Sangre, un monstruo clásico y navidad\n\nEn épocas navideñas aparecen las historias de regalos y esperanza, bueno… ésta no es ese tipo de historia. ***Un siniestro cuento de navidad*** es una película independiente y efectiva de terror, que permite divertirse a fuerza de gritos y hemoglobina con el adicional del valor navideño.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En Villa Nueva, un tranquilo pueblo en la montaña, una muchacha de nombre Cindy fue testigo del asesinato de su madre por “El malvado”, una criatura sedienta de sangre de piel verde vestida con un traje rojo de Santa Claus. Veinte años después, Cindy y su padre regresan al pueblo por sugerencia del terapeuta de ésta. El monstruo regresa con ellos y comienza a aterrorizar a la ciudad amenazando con arruinar sus vacaciones, lo que pone en movimiento una resistencia contra este ser oscuro."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Navidad, amarga y sangrienta navidad\n\nLa celebración de la Navidad tiene profundas raíces históricas y su origen se entrelaza con diversas tradiciones y culturas. Todos saben, la Navidad no es exclusivamente una festividad cristiana, sino que su rica historia se remonta a épocas anteriores. Una de las influencias más significativas proviene de las celebraciones paganas del solsticio de invierno, que honraban el renacer del sol y la promesa de días más luminosos.\n\n![]({{INLINE_IMAGE:Un-siniestro-cuento-01-1024x576.jpg}})\n\nEn la antigua Roma, las festividades de Saturnalia, que se llevaban a cabo alrededor del 25 de diciembre, sumaban el intercambio de regalos y banquetes. También, el nacimiento del dios persa Mitra, celebrado en esa misma fecha, influyó en la configuración de la fiesta. A medida que el cristianismo se expandió, la Iglesia adoptó estas celebraciones paganas, incorporando elementos de diversas culturas para crear la festividad que conocemos hoy. El árbol de Navidad, las luces y las coronas, por ejemplo, tienen sus raíces en rituales y símbolos que preceden a la era cristiana. Y la figura de **Papá Noel / Santa Claus** responde a cánones más capitalistas, que configuraron los colores rojo, verde y blanco como simbología propia.\n\nPero como hay luz hay oscuridad, y existen versiones alternativas malvadas al ícono de Papá Noel. Uno es el **Krampus**, un ser originario de la mitología alpina, conocido por castigar a los niños malos durante la temporada navideña, llevándolos consigo en su saco. Este ser demoníaco, mitad cabra y mitad demonio, se remonta a la tradición folclórica de Europa Central, donde, durante la víspera de **San Nicolás**, se creía que este ser aterrador castigaba a los niños desobedientes, en contraste con las recompensas de regalos que ofrecía San Nicolás a los niños buenos. Con cuernos retorcidos, lenguas largas y garras afiladas, Krampus personifica el lado oscuro de la Navidad.\n\nPor otro lado tenemos al **Grinch**, el icónico personaje verde con un corazón dos tallas más pequeño, creado por el **Dr. Seuss** en su libro «*Cómo el Grinch robó la Navidad*» en 1957, este habitante de la **Montaña Crumpit** detesta la festividad navideña y decide robar todos los regalos de los habitantes de Villa Quién. Su historia se convirtió en un clásico instantáneo, marcando el inicio de la leyenda del Grinch.\n\n![]({{INLINE_IMAGE:Un-siniestro-cuento-02-1024x576.jpg}})\n\nEl Grinch dio el salto a la pantalla en 1966 con una adaptación animada para la televisión dirigida por **Chuck Jones** (fuente de diversos memes). Sin embargo, fue en el año 2000 que **Jim Carrey** inmortalizó al Grinch en una versión cinematográfica dirigida por **Ron Howard**.\n\n¿Qué sucede si mezclamos a Krampus con el Grinch? Bueno, Un siniestro cuento de navidad.\n\n### Una mujer traumada y un presente con gusto a pasado\n\n**Cindy** (**Krystle Martin**) perdió todo. No sólo a su madre en una noche de navidad, sino su pasión por la fecha navideña y la cordura… cuando le contó a los policías quien había asesinado a su familiar ella les dibujó a un bicho verde vestido de Papá Noel, lo que llevó a que la consideraran una paria de la sociedad. Ella se reinventó, se fue del pueblo y volvió para terminarse de emparchar.\n\n***Un siniestro cuento de navidad (The Mean One)*** es una historia de redención, pero con muchas muertes y diversión. Parte de su encanto fútil radica en que tiene fuerza su conflicto: el personaje no es una víctima y no quiere volver a serlo. El director **Steven LaMorte** (con una carrera amplia en el bajo presupuesto) es inteligente en poner primero un motor narrativo claro y conciso, que permite luego divertirse con el sinsentido que tiene una película de terror con asesinatos.\n\n![]({{INLINE_IMAGE:Un-siniestro-cuento-03-1024x576.jpg}})\n\nEl regreso de Cindy al pueblo llevará a una suerte de reverdecer del miedo al “asesino de la navidad”, que hace que sus máximas autoridades conspiren en contra de la joven en aras de cuidar sus propios intereses, algo similar a lo que sucede en *Tiburón* (*Jaws*, 1975) de **Steven Spielberg**. Porque lo que sabemos es que luego que ella sufrió la pérdida, se dejó de festejar la navidad en Villa Nueva y el asesino desapareció.\n\n### Hemoglobina, Mi Pobre Angelito y malos conocidos\n\nPero nuestra protagonista no estará sola, ya que se sumará un rejunte de personajes secundarios (el conspiranoico, el policía bueno) que irán descubriendo la verdad detrás de “El malvado” a regañadientes, ya que no creen en lo que cuenta Cindy. Cuando la verdad se expone, la película -que ya mostraba indicios- decide virar al cien por ciento a lo lúdico y comienza a divertirse a lo grande, armando una estrategia con elementos navideños y caseros para exterminar al asesino.\n\nLas situaciones, similares a las de *Mi Pobre Angelito*, resuenan con tonalidades navideñas y ofrecen un regusto nostálgico. Obviamente, no esperen la pericia absoluta y el slapstick (subgénero con grandes golpes físicos como **Buster Keaton** o **Chaplin**) de ese clásico navideño, pero algunas muertes son divertidas y por sobre todas las cosas, sangrientas.\n\n![]({{INLINE_IMAGE:Un-siniestro-cuento-04-1024x576.jpg}})\n\nFinalmente, la frutilla del postre: quien interpreta al asesino es **David Howard Thornton**, y si el nombre no te suena es porque el terror no te dejo ver con claridad los títulos de cierre de *Terrifier*, una de las apuestas de terror más extremas de los últimos años. Thornton es el payaso protagonista de esa franquicia, que aquí vuelve a ocultar su rostro con un maquillaje tan ridículo como aterrador.\n\nUn siniestro cuento de navidad es una película de bajo presupuesto, independiente, con una idea algo trillada pero que desde allí expande a un divertido reguero de sangre y asesinatos, con una protagonista fuerte y empoderada y un antagonista a la altura. En Argentina tuvo su preestreno en el festival de cine Buenos Aires Rojo Sangre (el más longevo festival de cine fantástico de Latinoamérica) y fue ovacionada por los fanáticos más acérrimos, veremos que sucede en las salas comerciales…"
+        }
+      ]
+    },
+    {
+      "wp_id": 13193,
+      "title": "No lo abras: demonios de la India en suburbios de Estados Unidos",
+      "slug": "no-lo-abras-demonios-de-la-india-en-suburbios-de-estados-unidos",
+      "originalUrl": "https://elian.neftis.tv/cine/no-lo-abras-demonios-de-la-india-en-suburbios-de-estados-unidos/",
+      "publishedAt": "2023-12-21T17:43:00.000Z",
+      "createdAt": "2023-12-21T17:43:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Bishal Dutta",
+          "slug": "bishal-dutta"
+        },
+        {
+          "name": "It Lives Inside",
+          "slug": "it-lives-inside"
+        },
+        {
+          "name": "Megan Suri",
+          "slug": "megan-suri"
+        },
+        {
+          "name": "Mohana Krishnan",
+          "slug": "mohana-krishnan"
+        },
+        {
+          "name": "No lo abras",
+          "slug": "no-lo-abras"
+        },
+        {
+          "name": "Samidha",
+          "slug": "samidha"
+        },
+        {
+          "name": "Tamira",
+          "slug": "tamira"
+        }
+      ],
+      "description": "Llega a los cines una película de terror que muestra un choque cultural entre Oriente y Occidente. No lo abras funciona como experimento cultural de aprender sobre otras narrativas y mitologías, pero falla en su ejecución realizativa.",
+      "cover": {
+        "filename": "no-lo-abras-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-16/no-lo-abras-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/no-lo-abras-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/no-lo-abras-thumbnail.jpg",
+        "alt": "",
+        "bytes": 63789
+      },
+      "inlineImages": [
+        {
+          "filename": "no-lo-abras-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/no-lo-abras-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/no-lo-abras-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/no-lo-abras-01-1024x576.jpg",
+          "bytes": 51348
+        },
+        {
+          "filename": "no-lo-abras-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/no-lo-abras-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/no-lo-abras-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/no-lo-abras-02-1024x576.jpg",
+          "bytes": 39653
+        },
+        {
+          "filename": "no-lo-abras-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/no-lo-abras-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/no-lo-abras-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/no-lo-abras-03-1024x576.jpg",
+          "bytes": 75284
+        },
+        {
+          "filename": "no-lo-abras-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/no-lo-abras-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/no-lo-abras-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/no-lo-abras-04-1024x576.jpg",
+          "bytes": 34904
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Monstruos hindúes\n\nLlega a los cines una película de terror que muestra un choque cultural entre Oriente y Occidente. ***No lo abras*** funciona como experimento cultural de aprender sobre otras narrativas y mitologías, pero falla en su ejecución realizativa.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "**Samidha (Megan Suri)** hace tiempo que quiere olvidar sus raíces, su ascendencia hindú la hace sentir encorsetada en una sociedad estadounidense que la mira con mala cara. Luego de adoptar el inglés como lengua principal decide alejarse de su mejor amiga de la infancia **Tamira (Mohana Krishnan)**, que se volvió taciturna y extraña. Luego de rechazar el pedido de ayuda de Tamira, Sam libera a un demonio y comienza a ser la nueva presa de esta entidad."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### El terror en otras narrativas\n\n***No lo abras (It Lives Inside)*** es una coproducción entre Estados Unidos y Canadá, pero desde su perspectiva diegética basa su narrativa en el choque cultural entre América del Norte y la India. No es tan común encontrar estos ejemplos, por lo que siempre se vuelven un faro a donde ir a buscar algo diferente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/no-lo-abras-01-1024x576.jpg)\n\nEn este caso, nos encontramos con una película dirigida por **Bishal Dutta** (que también oficia de co-guionista), un director sin demasiados pergaminos más allá de cortometrajes y series televisivas. Y eso es lo que más se resiente en este producto.\n\nA nivel guión, se desprenden ciertas búsquedas concentradas en darle verosimilitud al choque entre culturas, poniendo el acento en cuestiones estéticas y de información, pero sin llegar a ser panfletario. El problema aparece en el aspecto audiovisual: No lo abras es chata, la cámara es aséptica y la falta de conocimiento en la puesta deriva en malos resultados en los sustos.\n\n### Personajes potentes\n\nEl personaje de Samidha (Sam) tiene claras sus intenciones y sus búsquedas. Se la ve resuelta y empoderada, a pesar de tener la presión familiar detrás todo el tiempo. Porque claro, sus padres que tuvieron que emigrar entienden el desarraigo de una manera diferente a la de ella. Desde el guión, la película permite que esa dinámica cambie hacia el final, demostrando a la protagonista que ella y su madre no son tan diferentes.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/no-lo-abras-02-1024x576.jpg)\n\nLo mismo ocurre con el monstruo. Su presencia poderosa yace en su capacidad para esconderse. Como si fuese una suerte de “Depredador”, se vuelve invisible y juega con sus víctimas desde la desesperación que genera sentirse como una presa sin que nadie crea lo que está sucediendo. Cuando ataca es un animal salvaje, no hay raciocinio, no hay estrategia, es todo matar y sobrevivir.\n\nY el séquito de personajes secundarios también juegan un rol relevante, a pesar de sufrir una parte de las maldiciones de esta entidad: quien ayude a la protagonista, será víctima de los peores ataques.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/no-lo-abras-03-1024x576.jpg)\n\n### CSI Paranormal\n\nNo lo abras pasa gran parte de su metraje investigando qué sucedió con la familia asesinada que inició la maldición. Sam entiende que allí deben haber pruebas y elementos que la ayuden a enfrentarse al monstruo, lo que la enfrenta (y la une) a sus raíces hindúes de manera subterránea aunque no lo sepa. Afortunadamente, no hay personajes declamativos que expliquen la trama de manera simplista, los elementos y las pistas van apareciendo a medida que los personajes salen a buscar esas respuestas.\n\nEso lleva a una primera mitad bastante lenta y hasta aburrida, en la que nos cuesta empatizar con la protagonista, a medida que nos vamos introduciendo en el espiral que va enloqueciéndola. La apuesta desde el guión podría ser interesante, pero ante la falta de inventiva y pericia realizativa, se siente estirado y poco efectivo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/no-lo-abras-04-1024x576.jpg)\n\nDe la mitad hacia adelante, cuando todos los personajes están en el campo de juego, No lo abras se vuelve más divertida e interesante. Nuestra atención crece de manera directamente proporcional a la reconexión de Samidha con sus fuentes, lo que parece ser la búsqueda desde el guión. La preparación y el enfrentamiento con la entidad oscura (con un buen efecto prostético) coronan una experiencia correcta.\n\nNo lo abras parece un experimento cultural para contar narrativas foráneas en territorio estadounidense, desde sus raíces puede resultar colorido y entretenido pero ante la falta de sabiduría realizativa todo se siente como con gusto a poco. Sólo queda volver a encerrar al monstruo en una vasija y continuar nuestra vida habiendo olvidado todo esto."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Monstruos hindúes\n\nLlega a los cines una película de terror que muestra un choque cultural entre Oriente y Occidente. ***No lo abras*** funciona como experimento cultural de aprender sobre otras narrativas y mitologías, pero falla en su ejecución realizativa.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "**Samidha (Megan Suri)** hace tiempo que quiere olvidar sus raíces, su ascendencia hindú la hace sentir encorsetada en una sociedad estadounidense que la mira con mala cara. Luego de adoptar el inglés como lengua principal decide alejarse de su mejor amiga de la infancia **Tamira (Mohana Krishnan)**, que se volvió taciturna y extraña. Luego de rechazar el pedido de ayuda de Tamira, Sam libera a un demonio y comienza a ser la nueva presa de esta entidad."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### El terror en otras narrativas\n\n***No lo abras (It Lives Inside)*** es una coproducción entre Estados Unidos y Canadá, pero desde su perspectiva diegética basa su narrativa en el choque cultural entre América del Norte y la India. No es tan común encontrar estos ejemplos, por lo que siempre se vuelven un faro a donde ir a buscar algo diferente.\n\n![]({{INLINE_IMAGE:no-lo-abras-01-1024x576.jpg}})\n\nEn este caso, nos encontramos con una película dirigida por **Bishal Dutta** (que también oficia de co-guionista), un director sin demasiados pergaminos más allá de cortometrajes y series televisivas. Y eso es lo que más se resiente en este producto.\n\nA nivel guión, se desprenden ciertas búsquedas concentradas en darle verosimilitud al choque entre culturas, poniendo el acento en cuestiones estéticas y de información, pero sin llegar a ser panfletario. El problema aparece en el aspecto audiovisual: No lo abras es chata, la cámara es aséptica y la falta de conocimiento en la puesta deriva en malos resultados en los sustos.\n\n### Personajes potentes\n\nEl personaje de Samidha (Sam) tiene claras sus intenciones y sus búsquedas. Se la ve resuelta y empoderada, a pesar de tener la presión familiar detrás todo el tiempo. Porque claro, sus padres que tuvieron que emigrar entienden el desarraigo de una manera diferente a la de ella. Desde el guión, la película permite que esa dinámica cambie hacia el final, demostrando a la protagonista que ella y su madre no son tan diferentes.\n\n![]({{INLINE_IMAGE:no-lo-abras-02-1024x576.jpg}})\n\nLo mismo ocurre con el monstruo. Su presencia poderosa yace en su capacidad para esconderse. Como si fuese una suerte de “Depredador”, se vuelve invisible y juega con sus víctimas desde la desesperación que genera sentirse como una presa sin que nadie crea lo que está sucediendo. Cuando ataca es un animal salvaje, no hay raciocinio, no hay estrategia, es todo matar y sobrevivir.\n\nY el séquito de personajes secundarios también juegan un rol relevante, a pesar de sufrir una parte de las maldiciones de esta entidad: quien ayude a la protagonista, será víctima de los peores ataques.\n\n![]({{INLINE_IMAGE:no-lo-abras-03-1024x576.jpg}})\n\n### CSI Paranormal\n\nNo lo abras pasa gran parte de su metraje investigando qué sucedió con la familia asesinada que inició la maldición. Sam entiende que allí deben haber pruebas y elementos que la ayuden a enfrentarse al monstruo, lo que la enfrenta (y la une) a sus raíces hindúes de manera subterránea aunque no lo sepa. Afortunadamente, no hay personajes declamativos que expliquen la trama de manera simplista, los elementos y las pistas van apareciendo a medida que los personajes salen a buscar esas respuestas.\n\nEso lleva a una primera mitad bastante lenta y hasta aburrida, en la que nos cuesta empatizar con la protagonista, a medida que nos vamos introduciendo en el espiral que va enloqueciéndola. La apuesta desde el guión podría ser interesante, pero ante la falta de inventiva y pericia realizativa, se siente estirado y poco efectivo.\n\n![]({{INLINE_IMAGE:no-lo-abras-04-1024x576.jpg}})\n\nDe la mitad hacia adelante, cuando todos los personajes están en el campo de juego, No lo abras se vuelve más divertida e interesante. Nuestra atención crece de manera directamente proporcional a la reconexión de Samidha con sus fuentes, lo que parece ser la búsqueda desde el guión. La preparación y el enfrentamiento con la entidad oscura (con un buen efecto prostético) coronan una experiencia correcta.\n\nNo lo abras parece un experimento cultural para contar narrativas foráneas en territorio estadounidense, desde sus raíces puede resultar colorido y entretenido pero ante la falta de sabiduría realizativa todo se siente como con gusto a poco. Sólo queda volver a encerrar al monstruo en una vasija y continuar nuestra vida habiendo olvidado todo esto."
+        }
+      ]
+    },
+    {
+      "wp_id": 13185,
+      "title": "Aquaman y el reino perdido: Jason Momoa y Patrick Wilson buscan salvar Atlantis",
+      "slug": "aquaman-y-el-reino-perdido-jason-momoa-y-patrick-wilson-buscan-salvar-atlantis",
+      "originalUrl": "https://elian.neftis.tv/cine/aquaman-y-el-reino-perdido-jason-momoa-y-patrick-wilson-buscan-salvar-atlantis/",
+      "publishedAt": "2023-12-21T16:59:00.000Z",
+      "createdAt": "2023-12-21T16:59:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "aquaman",
+          "slug": "aquaman"
+        },
+        {
+          "name": "Aquaman y el reino perdido",
+          "slug": "aquaman-y-el-reino-perdido"
+        },
+        {
+          "name": "Arthur Curry",
+          "slug": "arthur-curry"
+        },
+        {
+          "name": "james gunn",
+          "slug": "james-gunn"
+        },
+        {
+          "name": "james wan",
+          "slug": "james-wan"
+        },
+        {
+          "name": "jason momoa",
+          "slug": "jason-momoa"
+        },
+        {
+          "name": "Ocean Master",
+          "slug": "ocean-master"
+        },
+        {
+          "name": "Orm",
+          "slug": "orm"
+        }
+      ],
+      "description": "El universo extendido de DC sigue en pleno proceso de restructuración, pero aún quedan historias por contar. Aquaman y el reino perdido es una película familiar y fresca que se apoya en sus protagonistas para ir a lo seguro en una dinámica donde nada se escapa de lo reconocido y genérico con un buen hacer audiovisual.",
+      "cover": {
+        "filename": "aquaman-y-el-reino-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-16/aquaman-y-el-reino-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/aquaman-y-el-reino-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/aquaman-y-el-reino-thumbnail.jpg",
+        "alt": "",
+        "bytes": 146764
+      },
+      "inlineImages": [
+        {
+          "filename": "aquaman-y-el-reino-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/aquaman-y-el-reino-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/aquaman-y-el-reino-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/aquaman-y-el-reino-02-1024x576.jpg",
+          "bytes": 80071
+        },
+        {
+          "filename": "aquaman-y-el-reino-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/aquaman-y-el-reino-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/aquaman-y-el-reino-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/aquaman-y-el-reino-01-1024x576.jpg",
+          "bytes": 68368
+        },
+        {
+          "filename": "aquaman-y-el-reino-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/aquaman-y-el-reino-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/aquaman-y-el-reino-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/aquaman-y-el-reino-03-1024x576.jpg",
+          "bytes": 48560
+        },
+        {
+          "filename": "aquaman-y-el-reino-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/aquaman-y-el-reino-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/aquaman-y-el-reino-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/aquaman-y-el-reino-04-1024x576.jpg",
+          "bytes": 87822
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El fin de una era en DC con Aquaman y Orm en una buddy movie\n\nEl universo extendido de DC sigue en pleno proceso de restructuración, pero aún quedan historias por contar. ***Aquaman y el reino perdido*** es una película familiar y fresca que se apoya en sus protagonistas para ir a lo seguro en una dinámica donde nada se escapa de lo reconocido y genérico con un buen hacer audiovisual.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Aquaman (Jason Momoa) vive una vida idílica luego de varios momentos muy revolucionados: está casado con Mera (Amber Heard) y juntos tienen un hijo, es rey de Atlantis bajo la protección y consejos de su madre Atlanna (Nicole Kidman) y el rey Nereus (Dolph Lundgren) y reparte su atención entre asuntos de estado y ser padre. Pero el regreso de un vengativo Black Manta (Yahya Abdul-Mateen II) pondrá en movimiento una guerra postergada que llevará al protagonista a buscar y pedir ayuda a su medio hermano Orm (Patrick Wilson) que se encuentra en prisión."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Un nuevo mundo\n\nTener mundos conectados, multiversos, varias propiedades intelectuales bajo el mismo paraguas es tanto una bendición como una maldición. Las posibilidades narrativas son inmensas, la cantidad de historias infinitas, pero a la postre termina siendo un corset monopólico que comprime las ideas en aras de “un plan mayor”. Y eso le sucedió al Universo Expandido de DC Comics, y al plan de **Zack Snyder**.\n\nEl director que había llevado a cabo *El hombre de Acero* (Man of Steel, 2013), *Batman vs Superman: el origen de la justicia* (Batman v Superman: Dawn of Justice, 2016) y *Liga de la Justicia de Zack Snyder* (Zack Snyder’s Justice League, 2021) seteó las bases y dispuso los lineamientos de lo que sería este universo, no permitiendo que otros personajes de ese vasto universo puedan salirse de ese esquema. Quizás no haya sido una decisión de él, pero en una visión oscura y “seria”, no había lugar para productos más “livianos”.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/aquaman-y-el-reino-02-1024x576.jpg)\n\nExperimentos como *Shazam!* (2019) o *El escuadrón suicida* (The Suicide Squad, 2021) demostraron que podía haber algo, pero no maridaba bien con lo que planteaba el grupo general. Eso llevó a varios problemas estructurales que derivaron en la salida de la plana mayor de Warner / DC y el inicio de una nueva visión con **James Gunn** a la cabeza creativa. En medio de esa puja entre creativa y financiera es que nace la segunda iteración en solitario del personaje de **Arthur Curry / Aquaman**.\n\n### El mundo de Atlantis\n\nAquaman es un personaje subestimado, lo saben los comiqueros y también sus creadores. En el mundo de los cómics **Geoff Johns,** un escritor de fuste, lo primero que hizo al tomar su serie fue explicitar esos elementos para demostrar lo equivocados que estaban esas suposiciones. Sí, habla con los peces, pero además tiene una fuerza sobrehumana y al aguantar las presiones marinas puede dar saltos muy similares al vuelo, y puede utilizar magia atlanteana también.\n\nPero además, con la base de la mística de la **Atlántida** a su alrededor, se configura como un personaje colorido y con grandes historias y personajes secundarios. Y eso parece ser el caldo de cultivo para la atención que puso **James Wan** (director y creador de las sagas de *El juego del Miedo, Insidious* y *El Conjuro*) en este personaje en particular.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/aquaman-y-el-reino-01-1024x576.jpg)\n\nAquaman y el reino perdido cuenta una historia sin el ruido del universo superheroico que lo circunda, se concentra en Atlantis y sus mitologías para apalancarse en sus especificidades y potencialidades. Si no existiese la **Liga de la Justicia, Superman, Batman** o **Wonder Woman** no importaría, aquí lo que importa son los atlantes y su rey.\n\nY centrarse en contar una buena historia sin necesidad de “vender” un universo conectado es lo que realza esta película que, sin ser una gema, divierte, entretiene y recupera cierto regusto aventurero que esta franquicia había olvidado.\n\n### Una comedia de personajes\n\nBuddy movie (película de amigos o hermanos) es un subgénero nacido en la proto-era de los relatos en Estados Unidos. En estas historias los protagonistas suelen tener personalidades marcadamente diferentes pero, al superar el conflicto que plantea la historia, forjan un lazo y fortalecen su relación creando una sensación de respeto mutuo.\n\nEjemplos como **Abbott y Costello, Laurel & Hardy (El gordo y el flaco), Jerry Lewis y Dean Martin, Jack Lemmon y Walter Matthau, Nick Nolte y Eddie Murphy, Mel Gibson y Danny Glover, Dan Aykroyd y John Belushi, Martin Lawrence y Will Smith, Jackie Chan y Chris Tucker,** entre otros demuestra que esta es una tradición que atraviesa el tiempo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/aquaman-y-el-reino-03-1024x576.jpg)\n\nAquaman y el reino perdido es una buddy movie como tal, el centro está en la relación entre los hermanastros Arthur y **Orm** mientras van recogiendo información sobre una batalla ancestral en Atlantis y un secreto que se escondió de los libros de historia. Con el **Ocean Master** (tal su nombre de villano) en prisión, Aquaman debe romper las reglas y liberarlo -a pesar de haber sido el que lo colocó allí-. Este es el punto en donde ambos deberán dejar el resentimiento de lado y confiar mutuamente para que el mundo no llegue a su fin.\n\nAdemás, esta segunda parte del personaje en solitario recupera algunos conceptos interesantes de la franquicia como el eco-terrorismo y la batalla cultural entre las profundidades del mar y la tierra, en un mundo que es 70% agua ¿por qué la Atlántida debería estar escondida?. Algo que James Wan maneja sin acentuar demasiado, permitiendo dejar algo entre tanta batalla y colores.\n\n### El legado\n\nFrente a todos los pronósticos, Aquaman y el reino perdido es una película familiar y fresca, sin demasiada dificultad narrativa: hay un villano muy malo claramente definido, hay un lugarteniente poderoso que lleva su bandera, hay un héroe dispuesto a salvar al planeta, hay un antihéroe del que nadie confía pero es poderoso, hay un personaje en el bando de villanía con culpa, hay consejeros… parece que el legado a dejar luego de ver esta película es que nada más importa que la familia y los lazos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/aquaman-y-el-reino-04-1024x576.jpg)\n\nEn una tendencia a grandes relatos épicos y muchísimo-más-grandes-que-la-vida, volver a contar una historia de aventuras con una estructura clásica reducida a la dinámica de personajes queribles y con motivaciones claras y coherentes es casi una quimera en los grandes estudios.\n\nRepito, no es que Aquaman y el reino perdido sea una obra maestra del cine de superhéroes, sino que ante un género tan desgastado da gusto ver el buen hacer de un director para contar.\n\nEl resto, como la problemática con el reinicio de James Gunn, los problemas con **Amber Heard**, los cambios en la escena post-crédito, es todo confetti y serán cuestiones olvidadas en unos años. En ese entonces, sólo existirá una divertida película de aventuras que quizás le guste a las siguientes generaciones."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El fin de una era en DC con Aquaman y Orm en una buddy movie\n\nEl universo extendido de DC sigue en pleno proceso de restructuración, pero aún quedan historias por contar. ***Aquaman y el reino perdido*** es una película familiar y fresca que se apoya en sus protagonistas para ir a lo seguro en una dinámica donde nada se escapa de lo reconocido y genérico con un buen hacer audiovisual.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Aquaman (Jason Momoa) vive una vida idílica luego de varios momentos muy revolucionados: está casado con Mera (Amber Heard) y juntos tienen un hijo, es rey de Atlantis bajo la protección y consejos de su madre Atlanna (Nicole Kidman) y el rey Nereus (Dolph Lundgren) y reparte su atención entre asuntos de estado y ser padre. Pero el regreso de un vengativo Black Manta (Yahya Abdul-Mateen II) pondrá en movimiento una guerra postergada que llevará al protagonista a buscar y pedir ayuda a su medio hermano Orm (Patrick Wilson) que se encuentra en prisión."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Un nuevo mundo\n\nTener mundos conectados, multiversos, varias propiedades intelectuales bajo el mismo paraguas es tanto una bendición como una maldición. Las posibilidades narrativas son inmensas, la cantidad de historias infinitas, pero a la postre termina siendo un corset monopólico que comprime las ideas en aras de “un plan mayor”. Y eso le sucedió al Universo Expandido de DC Comics, y al plan de **Zack Snyder**.\n\nEl director que había llevado a cabo *El hombre de Acero* (Man of Steel, 2013), *Batman vs Superman: el origen de la justicia* (Batman v Superman: Dawn of Justice, 2016) y *Liga de la Justicia de Zack Snyder* (Zack Snyder’s Justice League, 2021) seteó las bases y dispuso los lineamientos de lo que sería este universo, no permitiendo que otros personajes de ese vasto universo puedan salirse de ese esquema. Quizás no haya sido una decisión de él, pero en una visión oscura y “seria”, no había lugar para productos más “livianos”.\n\n![]({{INLINE_IMAGE:aquaman-y-el-reino-02-1024x576.jpg}})\n\nExperimentos como *Shazam!* (2019) o *El escuadrón suicida* (The Suicide Squad, 2021) demostraron que podía haber algo, pero no maridaba bien con lo que planteaba el grupo general. Eso llevó a varios problemas estructurales que derivaron en la salida de la plana mayor de Warner / DC y el inicio de una nueva visión con **James Gunn** a la cabeza creativa. En medio de esa puja entre creativa y financiera es que nace la segunda iteración en solitario del personaje de **Arthur Curry / Aquaman**.\n\n### El mundo de Atlantis\n\nAquaman es un personaje subestimado, lo saben los comiqueros y también sus creadores. En el mundo de los cómics **Geoff Johns,** un escritor de fuste, lo primero que hizo al tomar su serie fue explicitar esos elementos para demostrar lo equivocados que estaban esas suposiciones. Sí, habla con los peces, pero además tiene una fuerza sobrehumana y al aguantar las presiones marinas puede dar saltos muy similares al vuelo, y puede utilizar magia atlanteana también.\n\nPero además, con la base de la mística de la **Atlántida** a su alrededor, se configura como un personaje colorido y con grandes historias y personajes secundarios. Y eso parece ser el caldo de cultivo para la atención que puso **James Wan** (director y creador de las sagas de *El juego del Miedo, Insidious* y *El Conjuro*) en este personaje en particular.\n\n![]({{INLINE_IMAGE:aquaman-y-el-reino-01-1024x576.jpg}})\n\nAquaman y el reino perdido cuenta una historia sin el ruido del universo superheroico que lo circunda, se concentra en Atlantis y sus mitologías para apalancarse en sus especificidades y potencialidades. Si no existiese la **Liga de la Justicia, Superman, Batman** o **Wonder Woman** no importaría, aquí lo que importa son los atlantes y su rey.\n\nY centrarse en contar una buena historia sin necesidad de “vender” un universo conectado es lo que realza esta película que, sin ser una gema, divierte, entretiene y recupera cierto regusto aventurero que esta franquicia había olvidado.\n\n### Una comedia de personajes\n\nBuddy movie (película de amigos o hermanos) es un subgénero nacido en la proto-era de los relatos en Estados Unidos. En estas historias los protagonistas suelen tener personalidades marcadamente diferentes pero, al superar el conflicto que plantea la historia, forjan un lazo y fortalecen su relación creando una sensación de respeto mutuo.\n\nEjemplos como **Abbott y Costello, Laurel & Hardy (El gordo y el flaco), Jerry Lewis y Dean Martin, Jack Lemmon y Walter Matthau, Nick Nolte y Eddie Murphy, Mel Gibson y Danny Glover, Dan Aykroyd y John Belushi, Martin Lawrence y Will Smith, Jackie Chan y Chris Tucker,** entre otros demuestra que esta es una tradición que atraviesa el tiempo.\n\n![]({{INLINE_IMAGE:aquaman-y-el-reino-03-1024x576.jpg}})\n\nAquaman y el reino perdido es una buddy movie como tal, el centro está en la relación entre los hermanastros Arthur y **Orm** mientras van recogiendo información sobre una batalla ancestral en Atlantis y un secreto que se escondió de los libros de historia. Con el **Ocean Master** (tal su nombre de villano) en prisión, Aquaman debe romper las reglas y liberarlo -a pesar de haber sido el que lo colocó allí-. Este es el punto en donde ambos deberán dejar el resentimiento de lado y confiar mutuamente para que el mundo no llegue a su fin.\n\nAdemás, esta segunda parte del personaje en solitario recupera algunos conceptos interesantes de la franquicia como el eco-terrorismo y la batalla cultural entre las profundidades del mar y la tierra, en un mundo que es 70% agua ¿por qué la Atlántida debería estar escondida?. Algo que James Wan maneja sin acentuar demasiado, permitiendo dejar algo entre tanta batalla y colores.\n\n### El legado\n\nFrente a todos los pronósticos, Aquaman y el reino perdido es una película familiar y fresca, sin demasiada dificultad narrativa: hay un villano muy malo claramente definido, hay un lugarteniente poderoso que lleva su bandera, hay un héroe dispuesto a salvar al planeta, hay un antihéroe del que nadie confía pero es poderoso, hay un personaje en el bando de villanía con culpa, hay consejeros… parece que el legado a dejar luego de ver esta película es que nada más importa que la familia y los lazos.\n\n![]({{INLINE_IMAGE:aquaman-y-el-reino-04-1024x576.jpg}})\n\nEn una tendencia a grandes relatos épicos y muchísimo-más-grandes-que-la-vida, volver a contar una historia de aventuras con una estructura clásica reducida a la dinámica de personajes queribles y con motivaciones claras y coherentes es casi una quimera en los grandes estudios.\n\nRepito, no es que Aquaman y el reino perdido sea una obra maestra del cine de superhéroes, sino que ante un género tan desgastado da gusto ver el buen hacer de un director para contar.\n\nEl resto, como la problemática con el reinicio de James Gunn, los problemas con **Amber Heard**, los cambios en la escena post-crédito, es todo confetti y serán cuestiones olvidadas en unos años. En ese entonces, sólo existirá una divertida película de aventuras que quizás le guste a las siguientes generaciones."
+        }
+      ]
+    },
+    {
+      "wp_id": 13178,
+      "title": "Los Tres Mosqueteros: Milady – Todos contra Eva Green",
+      "slug": "los-tres-mosqueteros-milady-todos-contra-eva-green",
+      "originalUrl": "https://elian.neftis.tv/cine/los-tres-mosqueteros-milady-todos-contra-eva-green/",
+      "publishedAt": "2023-12-21T16:48:00.000Z",
+      "createdAt": "2023-12-21T16:48:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Alexandre Dumas",
+          "slug": "alexandre-dumas"
+        },
+        {
+          "name": "Aramis",
+          "slug": "aramis"
+        },
+        {
+          "name": "Athos",
+          "slug": "athos"
+        },
+        {
+          "name": "aventuras",
+          "slug": "aventuras"
+        },
+        {
+          "name": "D'Artagnan",
+          "slug": "dartagnan"
+        },
+        {
+          "name": "eva green",
+          "slug": "eva-green"
+        },
+        {
+          "name": "François Civil",
+          "slug": "francois-civil"
+        },
+        {
+          "name": "Los Tres Mosqueteros",
+          "slug": "los-tres-mosqueteros"
+        },
+        {
+          "name": "Los Tres Mosqueteros: D'Artagnan",
+          "slug": "los-tres-mosqueteros-dartagnan"
+        },
+        {
+          "name": "Los Tres Mosqueteros: Milady",
+          "slug": "los-tres-mosqueteros-milady"
+        },
+        {
+          "name": "Martin Bourboulon",
+          "slug": "martin-bourboulon"
+        },
+        {
+          "name": "Milady",
+          "slug": "milady"
+        },
+        {
+          "name": "Pio Marmaï",
+          "slug": "pio-marmai"
+        },
+        {
+          "name": "Porthos",
+          "slug": "porthos"
+        },
+        {
+          "name": "Romain Duris",
+          "slug": "romain-duris"
+        },
+        {
+          "name": "Vincent Cassel",
+          "slug": "vincent-cassel"
+        }
+      ],
+      "description": "Continúa la épica adaptación del folletín de Alexandre Dumas en una segunda parte que tiene muchos condimentos similares a la primera. Los Tres Mosqueteros: Milady es la continuación directa de Los Tres Mosqueteros: D’Artagnan, continuando con las intrigas palaciegas, los duelos con espadas, grandes escenas bélicas y el buen hacer interpretativo de viejos y nuevos talentos.",
+      "cover": {
+        "filename": "los-tres-mosqueteros-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-16/los-tres-mosqueteros-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/los-tres-mosqueteros-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/los-tres-mosqueteros-thumbnail.jpg",
+        "alt": "",
+        "bytes": 134450
+      },
+      "inlineImages": [
+        {
+          "filename": "los-tres-mosqueteros-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/los-tres-mosqueteros-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/los-tres-mosqueteros-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/los-tres-mosqueteros-01-1024x576.jpg",
+          "bytes": 93670
+        },
+        {
+          "filename": "los-tres-mosqueteros-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/los-tres-mosqueteros-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/los-tres-mosqueteros-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/los-tres-mosqueteros-02-1024x576.jpg",
+          "bytes": 73692
+        },
+        {
+          "filename": "los-tres-mosqueteros-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/los-tres-mosqueteros-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/los-tres-mosqueteros-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/los-tres-mosqueteros-03-1024x576.jpg",
+          "bytes": 106192
+        },
+        {
+          "filename": "los-tres-mosqueteros-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/los-tres-mosqueteros-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/los-tres-mosqueteros-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/los-tres-mosqueteros-04-1024x576.jpg",
+          "bytes": 70107
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Cuatro héroes franceses y una femme fatale\n\nContinúa la épica adaptación del folletín de Alexandre Dumas en una segunda parte que tiene muchos condimentos similares a la primera. Los Tres Mosqueteros: Milady es la continuación directa de Los Tres Mosqueteros: D’Artagnan, continuando con las intrigas palaciegas, los duelos con espadas, grandes escenas bélicas y el buen hacer interpretativo de viejos y nuevos talentos.\n\n¿De qué va?\n\nDesde el museo del Louvre al Palacio de Buckingham, pasando por las alcantarillas de París al asedio de La Rochelle, en un reino dividido por guerras religiosas y bajo la amenaza constante de la invasión británica, un grupo de hombres y mujeres empuñarán sus espadas y unirán su destino al de Francia en la continuación de Los Tres Mosqueteros: D’Artagnan que vimos hace algunos meses.\n\n### La historia hasta ahora\n\nLos Tres Mosqueteros: Milady vuelve a ser dirigida por Martin Bourboulon y continúa exactamente donde terminaba la primera parte. Pensada como una gran historia dividida en dos, este nuevo estamento continúa con los mismos elementos sin innovar. No es tanto una secuela, sino una segunda parte de una gran película de casi cuatro horas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/los-tres-mosqueteros-01-1024x576.jpg)\n\nAsí que es necesario tomarse los primeros minutos del metraje para (un poco alargadamente) contar los hechos que antecedieron: la presentación de D’Artagnan (François Civil) al grupo de Mosqueteros; su primer enfrentamiento con Athos (Vincent Cassel), Aramis (Romain Duris) y Porthos (Pio Marmaï), y su consecuente lazo atado en base al honor y la amistad.\n\nA eso se suma la presentación de la mortal Milady (Eva Green); el amor adolescente con Constance Bonacieux (Lyna Khoudri) y todo el enredado conflicto geopolítico entre Inglaterra y Francia con Louis XIII (Louis Garrel), Anne d’Autriche (Vicky Krieps), el Duc de Buckingham (Jacob Fortune-Lloyd) y Le cardinal de Richelieu (Eric Ruf) entre muchos otros.\n\nLa historia es la primera vez que se adapta en Francia, e intenta de alguna manera adaptar de manera “correcta” la novela de Alexandre Dumas. El trabajo que realizaron Matthieu Delaporte y Alexandre de La Patellière permite mantener los centros neurálgicos del texto original pero modificando ciertas situaciones para que sean más “cinematográficas”.\n\nAl terminar la primera parte, Constance era abducida por traidores al rey y cuando D’Artagnan va en su ayuda también es atrapado; con este gancho arranca la segunda parte que le dará más entidad y presencia a Milady de Winter.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/los-tres-mosqueteros-02-1024x576.jpg)\n\n### Un clásico como nunca lo viste\n\nMartin Bourboulon logra algo no tan común en estos tiempos: que una reinterpretación de un clásico sea sorpresiva pero a la vez mantenga un sentimiento de “fidelidad” con el material original. Quizás tenga que ver con el hecho que la historia siempre se contó por fuera del mundo gálico (en narrativas inglesas o estadounidenses) y eso llevaba a una focalización diferente.\n\nLos Tres Mosqueteros: Milady es divertida, tiene un buen trabajo de arte y de maquillaje (da gusto ver que los protagonistas nunca están limpios como la gente se maneja hoy por las calles), los decorados son gigantescos y cautivantes, y las decisiones de cámara remiten a tiempos anteriores cuando no se necesitaba tanto corte de plano para las escenas de acción.\n\nAunque lleva el nombre de Milady, esta segunda parte sigue teniendo el protagonismo de D’Artagnan, y sobre todo de las traiciones y conspiraciones en la guerra entre Gran Bretaña y Francia. Destaca absolutamente la batalla de La Rochelle, que a pesar de no ser tan extensa logra acaparar la atención y sentirse épica al nivel de otras grandes batallas cinematográficas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/los-tres-mosqueteros-03-1024x576.jpg)\n\n### La base en la adaptación\n\nLo dicho, la historia sigue bastante al pie de la letra la estructura de la novela original (la primera de las tres que escribió el autor sobre estos personajes, le siguen Veinte años después y El vizconde de Bragelonne) pero cambiando algunas situaciones: el destino de Constance es similar, pero no sigue el lineamiento de la novela, las motivaciones y acciones de Le cardinal de Richelieu no llegan a ser tan malvadas, todo responde más a una situación gris en donde los malos y los buenos no están tan claramente delineados.\n\nEn esta línea es que gana más carnadura el personaje de Milady de Winter, interpretado por la siempre hipnótica Eva Green. En el libro sus motivaciones son más extremas, aquí juega todo el tiempo entre el mundo del bien y del mal, aunque a la postre las consecuencias por sus actos se materializan en muerte y tristeza. Nobleza obliga, esa constante danza sobre un hilo fino que realiza Milady hace que sea un poco confuso entender la toma de ciertas decisiones de ella y personajes que la rodean, en este aspecto se parece más a una película de contraespionaje que a una película de aventuras.\n\nEl papel del Cardenal pierde puntos al deslucirse tanto, un problema que no se desprende tanto de la narrativa diegética que plantea el material audiovisual, sino de lo que conocemos de la historia y del personaje. El villano es mucho más amplio que una sola persona malvada. Lo mismo ocurre con Louis XIII, un personaje histórico que sufrió ser el hijo de uno de los monarcas mejor puntuados en la escala social como fue Enrique IV, aquí toda la presión y la duda ante un legado demasiado grande que rellenar se hacen carne en una interpretación muy correcta de Louis Garrel.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/los-tres-mosqueteros-04-1024x576.jpg)\n\nCon grandes escenas de acción (la batalla final entre D’Artagnan y Milady en un edificio prendido fuego sin que la cámara corte nunca es una delicia para la vista) y personajes entrañables, Los Tres Mosqueteros: Milady es el complemento necesario para terminar de consumir la fábula de estos cuatro personajes como debe ser consumida.\n\nCon algunos problemas más estructurales (la historia es demasiado grande para menos de cuatro horas de metraje) y personajes que se separan y viven aventuras separadas como si fuese El Señor de los Anillos, mantiene un espíritu de clásico de antaño que ofrece un oasis entre tanta historia realizada frente a una pantalla verde. Saber que sólo costó 70 millones de dólares (estamos hablando de ambas partes) demuestra que no siempre tener más presupuesto significa tener películas más grandes.\n\nSi Eva Green cautiva, lo de Vincent Cassel -en un papel de un atormentado Athos- es la columna vertebral actoral de la película. Sus gestos, su presencia frente a la cámara y sus silencios le imprimen pedigree suficiente para que los otros tres héroes puedan jugar y divertirse. Una maravilla de un actor que siempre quedó fuera del star system estadounidense por sus raíces francesas.\n\nLos Tres Mosqueteros: Milady es una película para disfrutar en cines y pensar en las grandes cintas de antaño."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Cuatro héroes franceses y una femme fatale\n\nContinúa la épica adaptación del folletín de Alexandre Dumas en una segunda parte que tiene muchos condimentos similares a la primera. Los Tres Mosqueteros: Milady es la continuación directa de Los Tres Mosqueteros: D’Artagnan, continuando con las intrigas palaciegas, los duelos con espadas, grandes escenas bélicas y el buen hacer interpretativo de viejos y nuevos talentos.\n\n¿De qué va?\n\nDesde el museo del Louvre al Palacio de Buckingham, pasando por las alcantarillas de París al asedio de La Rochelle, en un reino dividido por guerras religiosas y bajo la amenaza constante de la invasión británica, un grupo de hombres y mujeres empuñarán sus espadas y unirán su destino al de Francia en la continuación de Los Tres Mosqueteros: D’Artagnan que vimos hace algunos meses.\n\n### La historia hasta ahora\n\nLos Tres Mosqueteros: Milady vuelve a ser dirigida por Martin Bourboulon y continúa exactamente donde terminaba la primera parte. Pensada como una gran historia dividida en dos, este nuevo estamento continúa con los mismos elementos sin innovar. No es tanto una secuela, sino una segunda parte de una gran película de casi cuatro horas.\n\n![]({{INLINE_IMAGE:los-tres-mosqueteros-01-1024x576.jpg}})\n\nAsí que es necesario tomarse los primeros minutos del metraje para (un poco alargadamente) contar los hechos que antecedieron: la presentación de D’Artagnan (François Civil) al grupo de Mosqueteros; su primer enfrentamiento con Athos (Vincent Cassel), Aramis (Romain Duris) y Porthos (Pio Marmaï), y su consecuente lazo atado en base al honor y la amistad.\n\nA eso se suma la presentación de la mortal Milady (Eva Green); el amor adolescente con Constance Bonacieux (Lyna Khoudri) y todo el enredado conflicto geopolítico entre Inglaterra y Francia con Louis XIII (Louis Garrel), Anne d’Autriche (Vicky Krieps), el Duc de Buckingham (Jacob Fortune-Lloyd) y Le cardinal de Richelieu (Eric Ruf) entre muchos otros.\n\nLa historia es la primera vez que se adapta en Francia, e intenta de alguna manera adaptar de manera “correcta” la novela de Alexandre Dumas. El trabajo que realizaron Matthieu Delaporte y Alexandre de La Patellière permite mantener los centros neurálgicos del texto original pero modificando ciertas situaciones para que sean más “cinematográficas”.\n\nAl terminar la primera parte, Constance era abducida por traidores al rey y cuando D’Artagnan va en su ayuda también es atrapado; con este gancho arranca la segunda parte que le dará más entidad y presencia a Milady de Winter.\n\n![]({{INLINE_IMAGE:los-tres-mosqueteros-02-1024x576.jpg}})\n\n### Un clásico como nunca lo viste\n\nMartin Bourboulon logra algo no tan común en estos tiempos: que una reinterpretación de un clásico sea sorpresiva pero a la vez mantenga un sentimiento de “fidelidad” con el material original. Quizás tenga que ver con el hecho que la historia siempre se contó por fuera del mundo gálico (en narrativas inglesas o estadounidenses) y eso llevaba a una focalización diferente.\n\nLos Tres Mosqueteros: Milady es divertida, tiene un buen trabajo de arte y de maquillaje (da gusto ver que los protagonistas nunca están limpios como la gente se maneja hoy por las calles), los decorados son gigantescos y cautivantes, y las decisiones de cámara remiten a tiempos anteriores cuando no se necesitaba tanto corte de plano para las escenas de acción.\n\nAunque lleva el nombre de Milady, esta segunda parte sigue teniendo el protagonismo de D’Artagnan, y sobre todo de las traiciones y conspiraciones en la guerra entre Gran Bretaña y Francia. Destaca absolutamente la batalla de La Rochelle, que a pesar de no ser tan extensa logra acaparar la atención y sentirse épica al nivel de otras grandes batallas cinematográficas.\n\n![]({{INLINE_IMAGE:los-tres-mosqueteros-03-1024x576.jpg}})\n\n### La base en la adaptación\n\nLo dicho, la historia sigue bastante al pie de la letra la estructura de la novela original (la primera de las tres que escribió el autor sobre estos personajes, le siguen Veinte años después y El vizconde de Bragelonne) pero cambiando algunas situaciones: el destino de Constance es similar, pero no sigue el lineamiento de la novela, las motivaciones y acciones de Le cardinal de Richelieu no llegan a ser tan malvadas, todo responde más a una situación gris en donde los malos y los buenos no están tan claramente delineados.\n\nEn esta línea es que gana más carnadura el personaje de Milady de Winter, interpretado por la siempre hipnótica Eva Green. En el libro sus motivaciones son más extremas, aquí juega todo el tiempo entre el mundo del bien y del mal, aunque a la postre las consecuencias por sus actos se materializan en muerte y tristeza. Nobleza obliga, esa constante danza sobre un hilo fino que realiza Milady hace que sea un poco confuso entender la toma de ciertas decisiones de ella y personajes que la rodean, en este aspecto se parece más a una película de contraespionaje que a una película de aventuras.\n\nEl papel del Cardenal pierde puntos al deslucirse tanto, un problema que no se desprende tanto de la narrativa diegética que plantea el material audiovisual, sino de lo que conocemos de la historia y del personaje. El villano es mucho más amplio que una sola persona malvada. Lo mismo ocurre con Louis XIII, un personaje histórico que sufrió ser el hijo de uno de los monarcas mejor puntuados en la escala social como fue Enrique IV, aquí toda la presión y la duda ante un legado demasiado grande que rellenar se hacen carne en una interpretación muy correcta de Louis Garrel.\n\n![]({{INLINE_IMAGE:los-tres-mosqueteros-04-1024x576.jpg}})\n\nCon grandes escenas de acción (la batalla final entre D’Artagnan y Milady en un edificio prendido fuego sin que la cámara corte nunca es una delicia para la vista) y personajes entrañables, Los Tres Mosqueteros: Milady es el complemento necesario para terminar de consumir la fábula de estos cuatro personajes como debe ser consumida.\n\nCon algunos problemas más estructurales (la historia es demasiado grande para menos de cuatro horas de metraje) y personajes que se separan y viven aventuras separadas como si fuese El Señor de los Anillos, mantiene un espíritu de clásico de antaño que ofrece un oasis entre tanta historia realizada frente a una pantalla verde. Saber que sólo costó 70 millones de dólares (estamos hablando de ambas partes) demuestra que no siempre tener más presupuesto significa tener películas más grandes.\n\nSi Eva Green cautiva, lo de Vincent Cassel -en un papel de un atormentado Athos- es la columna vertebral actoral de la película. Sus gestos, su presencia frente a la cámara y sus silencios le imprimen pedigree suficiente para que los otros tres héroes puedan jugar y divertirse. Una maravilla de un actor que siempre quedó fuera del star system estadounidense por sus raíces francesas.\n\nLos Tres Mosqueteros: Milady es una película para disfrutar en cines y pensar en las grandes cintas de antaño."
+        }
+      ]
+    },
+    {
+      "wp_id": 13175,
+      "title": "Venganza Silenciosa: John Woo regresa con el productor de John Wick 4 para un shock de acción",
+      "slug": "venganza-silenciosa-john-woo-regresa-con-el-productor-de-john-wick-4-para-un-shock-de-accion",
+      "originalUrl": "https://elian.neftis.tv/cine/venganza-silenciosa-john-woo-regresa-con-el-productor-de-john-wick-4-para-un-shock-de-accion/",
+      "publishedAt": "2023-12-14T23:41:00.000Z",
+      "createdAt": "2023-12-14T23:41:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Brian Godlock",
+          "slug": "brian-godlock"
+        },
+        {
+          "name": "Catalina Sandino Moreno",
+          "slug": "catalina-sandino-moreno"
+        },
+        {
+          "name": "Joel Kinnaman",
+          "slug": "joel-kinnaman"
+        },
+        {
+          "name": "John Woo",
+          "slug": "john-woo"
+        },
+        {
+          "name": "Venganza Silenciosa",
+          "slug": "venganza-silenciosa"
+        }
+      ],
+      "description": "En una película impensada de Navidad, el actor Joel Kinnaman inicia una vendetta por el asesinato de su hijo. El director chino John Woo vuelve a dirigir en occidente, con un personaje mudo que busca venganza. Tiros, golpes, y muertes en un sinsentido que pone el divertimento por encima de cualquier otra cuestión, Venganza Silenciosa.",
+      "cover": {
+        "filename": "Venganza-silenciosa-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-16/Venganza-silenciosa-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Venganza-silenciosa-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Venganza-silenciosa-thumb.jpg",
+        "alt": "",
+        "bytes": 214263
+      },
+      "inlineImages": [
+        {
+          "filename": "Venganza-silenciosa-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Venganza-silenciosa-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Venganza-silenciosa-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/Venganza-silenciosa-01-1024x576.jpg",
+          "bytes": 65610
+        },
+        {
+          "filename": "Venganza-silenciosa-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Venganza-silenciosa-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Venganza-silenciosa-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/Venganza-silenciosa-02-1024x576.jpg",
+          "bytes": 67748
+        },
+        {
+          "filename": "Venganza-silenciosa-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Venganza-silenciosa-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Venganza-silenciosa-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/Venganza-silenciosa-03-1024x576.jpg",
+          "bytes": 39703
+        },
+        {
+          "filename": "Venganza-silenciosa-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Venganza-silenciosa-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Venganza-silenciosa-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/Venganza-silenciosa-04-1024x576.jpg",
+          "bytes": 55849
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## John Woo y Joel Kinnaman en una ráfaga de acción silenciosa\n\nEn una película impensada de Navidad, el actor **Joel Kinnaman** inicia una vendetta por el asesinato de su hijo. El director chino **John Woo** vuelve a dirigir en occidente, con un personaje mudo que busca venganza. Tiros, golpes, y muertes en un sinsentido que pone el divertimento por encima de cualquier otra cuestión, ***Venganza Silenciosa***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Brian Godlock (Joel Kinnaman) ve cómo su vida se deshace en pedazos luego que un tiroteo entre narcotraficantes de su barrio termina con la vida de su único hijo, producto de una bala perdida. Ante la desesperación ataca a los delincuentes, y termina siendo acribillado por ellos, en el proceso uno de los casquetes le rompe las cuerdas vocales. Tiene un año para recuperarse, entrenarse y tomar venganza."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### El regreso de un disruptivo\n\nLa historia de John Woo es algo similar a la de una Cenicienta. Nacido en **Guangzhou**, **China**, en 1946, Woo inició su carrera en Hong Kong, donde dirigió más de 20 películas antes de conquistar la industria estadounidense. Su llegada a Hollywood en la década de 1990 marcó un antes y un después en Estados Unidos, fusionando la estética del cine oriental con la cinematografía occidental.\n\nWoo se destacó con películas emblemáticas que definieron el género de acción, como *El asesino* (*The Killer*, 1989) y *Duro de vencer* (*Hard Boiled*, 1992), reconocidas por sus secuencias de tiroteos coreografiadas con maestría. Su salto a Hollywood incluyó éxitos como *Misión Imposible II* (2000), protagonizada por **Tom Cruise**, donde su estilo visual y marcas de autor llevaron a la franquicia a lugares insospechados. Otras obras destacadas incluyen *Contracara* (*Face/Off*, 1997), con **John Travolta** y **Nicolas Cage** intercambiando identidades en una trama divertida y sinsentido, y *Código: flecha rota* (*Broken Arrow*, 1996).\n\nLuego del cambio de milenio, comenzó a bajar la producción para Occidente, y nos regaló algunas producciones en Oriente. Ahora, después de muchos años volvemos a ver algo de su factoría.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Venganza-silenciosa-01-1024x576.jpg)\n\n### El desgaste de los años\n\nAhora, hay que intentar determinar si su regreso es con gloria o con cierto espíritu cansino, y hay más de la segunda opción que la primera. Pero hasta parece algo consciente, ¿acostumbrados a que aparezcan palomas en sus planos? A comienzos de Venganza Silenciosa, ante un ventanal de un hospital va apareciendo un ave saliendo y entrando de cuadro frente a la cámara, uno conociendo al director sabe a qué atenerse, pero cuando se apoya en la ventana vemos que es un pajarito amarillo, el protagonista lo mira extrañado y allí termina esa situación. Parece un mensaje de rendición más que de cinismo.\n\nLo mismo ocurre con sus recursos extravagantes: en esas primeras escenas en el hospital, vemos a **Saya** (**Catalina Sandino Moreno**), la esposa del protagonista, con las manos manchadas de sangre subiendo desesperadamente unas escaleras. La acción se detiene cada 20 segundos para hacer un zoom digital a la cara con un frame congelado. Uno podría entender que es una marca de autoría, pero no vuelve a usarse el recurso nunca más en la película.\n\nJohn Woo sabe dirigir acción. Y es uno de los referentes máximos, pero en Venganza Silenciosa parece estar contenido, maniatado, y que ciertas situaciones parecen ser su “playroom” personal a donde puede ser él mismo. De mitad en adelante, es una gran y genérica película de tiros y golpes, salvo algunas pinceladas de lugares comunes novelescos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Venganza-silenciosa-02-1024x576.jpg)\n\n### El grito ahogado de la violencia\n\nEl protagonista no puede hablar, así que todo lo que se va construyendo se apalanca en la acción. Básicamente, es un ejercicio de guión que permite explotar al máximo las características del dispositivo audiovisual: que lo que se muestra es lo que guía la historia en detrimento de lo que se dice. Los diálogos son una herramienta para sumar información, pero los guionistas y realizadores más perezosos terminan cayendo ante su poder, dándole más relevancia a lo que se dice que a lo que se muestra.\n\nEste es un punto positivo de Venganza Silenciosa: vamos reconstruyendo lo que ocurre a partir de las actitudes del protagonista. Y lo hacemos conociendo el subgénero al que pertenece, el de la violencia y venganza. Prima / hermana del “*rape & revenge*” (violación y venganza), esta categoría genérica pone a un “hombre normal” como víctima de un hecho de violencia extrema hacia su persona o su familia, que lo lleva en una espiral descendente hacia la locura violenta.\n\nSi vamos al lado del cine clásico, podemos pensar en **Charles Bronson** y su clásico *El vengador anónimo* (*Death Wish*, 1974), que tuvo una remake con **Bruce Willis**, dirigida por **Eli Roth** en 2018. Más cercana a este tiempo, y también hija de un director de renombre, podemos traer a *Sentencia de Muerte* (*Death Sentence*, 2007) protagonizada por **Kevin Bacon** y dirigida por **James Wan**.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Venganza-silenciosa-03-1024x576.jpg)\n\nSi pensamos en los cómics, lo primero que aparece es el personaje de *The Punisher*, que luego de ver a su familia siendo acribillada en un parque por una guerra entre bandas decide tomar justicia por mano propia. Incluso si vamos a la ciencia ficción, lo mismo ocurre con películas como *Upgrade: Máquina Asesina* (*Upgrade*, 2018) donde luego de que su mujer sea asesinada por un grupo de varones, el protagonista decide injertarse un chip que le permite tomar revancha.\n\n### Diversión inconsistente\n\nEn Venganza Silenciosa, el protagonista pierde demasiado tiempo siendo autocompasivo, lo vemos triste por la pérdida de su hijo, por la relación que no puede retomar por su esposa y por un sistema policial que no está a la altura. Pero luego, cuando decide preparar su cuerpo y conocimientos para asesinar, y se pone como fecha la Navidad para crear un baño de sangre un año después de su peor jornada, la película no se detiene.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Venganza-silenciosa-04-1024x576.jpg)\n\nY puede llegar a ser un problema eso, no se detiene porque **Brian Godlock** no encuentra nada que vaya contra su conflicto: a pesar que no trabaja tiene dinero para comprarse de todo, en cinco meses logra tener un cuerpo soñado, logra pagar cursos de tiro, aprende por youtube, entra a un edificio gubernamental y saca fotos de toda la información de los maleantes como si fuese wikipedia, tiene los mejores lentes fotográficos teleobjetivo, y es un as en el manejo de la computación.\n\nY como sucede con Contracara (una experiencia vorazmente divertida pero que si la pensas un segundo no tiene ningún tipo de coherencia), hacia el final todo es súper disfrutable pero arbitrario. Hasta eso lleva a problemas de estructura narrativa, cuando se suma un “protagonista” en el enfrentamiento final que casi no tuvo desarrollo ni minutos en pantalla pero de repente es el héroe más cool del mercado.\n\nVenganza Silenciosa es un no-brainer total, de esas películas que se disfrutan más con popcorn y dejando el cerebro y todas sus conexiones nerviosas en la puerta de la sala del cine. Es el regreso de un director de renombre como John Woo en un estadio muy diluido pero que sabe dónde colocar la cámara. Y es una opción del cine de acción donde el divertimento es la parte esencial, algo que se ha ido perdiendo en detrimento de visiones más sofisticadas, barrocas y -sobre todo- en super slow motion."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## John Woo y Joel Kinnaman en una ráfaga de acción silenciosa\n\nEn una película impensada de Navidad, el actor **Joel Kinnaman** inicia una vendetta por el asesinato de su hijo. El director chino **John Woo** vuelve a dirigir en occidente, con un personaje mudo que busca venganza. Tiros, golpes, y muertes en un sinsentido que pone el divertimento por encima de cualquier otra cuestión, ***Venganza Silenciosa***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Brian Godlock (Joel Kinnaman) ve cómo su vida se deshace en pedazos luego que un tiroteo entre narcotraficantes de su barrio termina con la vida de su único hijo, producto de una bala perdida. Ante la desesperación ataca a los delincuentes, y termina siendo acribillado por ellos, en el proceso uno de los casquetes le rompe las cuerdas vocales. Tiene un año para recuperarse, entrenarse y tomar venganza."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### El regreso de un disruptivo\n\nLa historia de John Woo es algo similar a la de una Cenicienta. Nacido en **Guangzhou**, **China**, en 1946, Woo inició su carrera en Hong Kong, donde dirigió más de 20 películas antes de conquistar la industria estadounidense. Su llegada a Hollywood en la década de 1990 marcó un antes y un después en Estados Unidos, fusionando la estética del cine oriental con la cinematografía occidental.\n\nWoo se destacó con películas emblemáticas que definieron el género de acción, como *El asesino* (*The Killer*, 1989) y *Duro de vencer* (*Hard Boiled*, 1992), reconocidas por sus secuencias de tiroteos coreografiadas con maestría. Su salto a Hollywood incluyó éxitos como *Misión Imposible II* (2000), protagonizada por **Tom Cruise**, donde su estilo visual y marcas de autor llevaron a la franquicia a lugares insospechados. Otras obras destacadas incluyen *Contracara* (*Face/Off*, 1997), con **John Travolta** y **Nicolas Cage** intercambiando identidades en una trama divertida y sinsentido, y *Código: flecha rota* (*Broken Arrow*, 1996).\n\nLuego del cambio de milenio, comenzó a bajar la producción para Occidente, y nos regaló algunas producciones en Oriente. Ahora, después de muchos años volvemos a ver algo de su factoría.\n\n![]({{INLINE_IMAGE:Venganza-silenciosa-01-1024x576.jpg}})\n\n### El desgaste de los años\n\nAhora, hay que intentar determinar si su regreso es con gloria o con cierto espíritu cansino, y hay más de la segunda opción que la primera. Pero hasta parece algo consciente, ¿acostumbrados a que aparezcan palomas en sus planos? A comienzos de Venganza Silenciosa, ante un ventanal de un hospital va apareciendo un ave saliendo y entrando de cuadro frente a la cámara, uno conociendo al director sabe a qué atenerse, pero cuando se apoya en la ventana vemos que es un pajarito amarillo, el protagonista lo mira extrañado y allí termina esa situación. Parece un mensaje de rendición más que de cinismo.\n\nLo mismo ocurre con sus recursos extravagantes: en esas primeras escenas en el hospital, vemos a **Saya** (**Catalina Sandino Moreno**), la esposa del protagonista, con las manos manchadas de sangre subiendo desesperadamente unas escaleras. La acción se detiene cada 20 segundos para hacer un zoom digital a la cara con un frame congelado. Uno podría entender que es una marca de autoría, pero no vuelve a usarse el recurso nunca más en la película.\n\nJohn Woo sabe dirigir acción. Y es uno de los referentes máximos, pero en Venganza Silenciosa parece estar contenido, maniatado, y que ciertas situaciones parecen ser su “playroom” personal a donde puede ser él mismo. De mitad en adelante, es una gran y genérica película de tiros y golpes, salvo algunas pinceladas de lugares comunes novelescos.\n\n![]({{INLINE_IMAGE:Venganza-silenciosa-02-1024x576.jpg}})\n\n### El grito ahogado de la violencia\n\nEl protagonista no puede hablar, así que todo lo que se va construyendo se apalanca en la acción. Básicamente, es un ejercicio de guión que permite explotar al máximo las características del dispositivo audiovisual: que lo que se muestra es lo que guía la historia en detrimento de lo que se dice. Los diálogos son una herramienta para sumar información, pero los guionistas y realizadores más perezosos terminan cayendo ante su poder, dándole más relevancia a lo que se dice que a lo que se muestra.\n\nEste es un punto positivo de Venganza Silenciosa: vamos reconstruyendo lo que ocurre a partir de las actitudes del protagonista. Y lo hacemos conociendo el subgénero al que pertenece, el de la violencia y venganza. Prima / hermana del “*rape & revenge*” (violación y venganza), esta categoría genérica pone a un “hombre normal” como víctima de un hecho de violencia extrema hacia su persona o su familia, que lo lleva en una espiral descendente hacia la locura violenta.\n\nSi vamos al lado del cine clásico, podemos pensar en **Charles Bronson** y su clásico *El vengador anónimo* (*Death Wish*, 1974), que tuvo una remake con **Bruce Willis**, dirigida por **Eli Roth** en 2018. Más cercana a este tiempo, y también hija de un director de renombre, podemos traer a *Sentencia de Muerte* (*Death Sentence*, 2007) protagonizada por **Kevin Bacon** y dirigida por **James Wan**.\n\n![]({{INLINE_IMAGE:Venganza-silenciosa-03-1024x576.jpg}})\n\nSi pensamos en los cómics, lo primero que aparece es el personaje de *The Punisher*, que luego de ver a su familia siendo acribillada en un parque por una guerra entre bandas decide tomar justicia por mano propia. Incluso si vamos a la ciencia ficción, lo mismo ocurre con películas como *Upgrade: Máquina Asesina* (*Upgrade*, 2018) donde luego de que su mujer sea asesinada por un grupo de varones, el protagonista decide injertarse un chip que le permite tomar revancha.\n\n### Diversión inconsistente\n\nEn Venganza Silenciosa, el protagonista pierde demasiado tiempo siendo autocompasivo, lo vemos triste por la pérdida de su hijo, por la relación que no puede retomar por su esposa y por un sistema policial que no está a la altura. Pero luego, cuando decide preparar su cuerpo y conocimientos para asesinar, y se pone como fecha la Navidad para crear un baño de sangre un año después de su peor jornada, la película no se detiene.\n\n![]({{INLINE_IMAGE:Venganza-silenciosa-04-1024x576.jpg}})\n\nY puede llegar a ser un problema eso, no se detiene porque **Brian Godlock** no encuentra nada que vaya contra su conflicto: a pesar que no trabaja tiene dinero para comprarse de todo, en cinco meses logra tener un cuerpo soñado, logra pagar cursos de tiro, aprende por youtube, entra a un edificio gubernamental y saca fotos de toda la información de los maleantes como si fuese wikipedia, tiene los mejores lentes fotográficos teleobjetivo, y es un as en el manejo de la computación.\n\nY como sucede con Contracara (una experiencia vorazmente divertida pero que si la pensas un segundo no tiene ningún tipo de coherencia), hacia el final todo es súper disfrutable pero arbitrario. Hasta eso lleva a problemas de estructura narrativa, cuando se suma un “protagonista” en el enfrentamiento final que casi no tuvo desarrollo ni minutos en pantalla pero de repente es el héroe más cool del mercado.\n\nVenganza Silenciosa es un no-brainer total, de esas películas que se disfrutan más con popcorn y dejando el cerebro y todas sus conexiones nerviosas en la puerta de la sala del cine. Es el regreso de un director de renombre como John Woo en un estadio muy diluido pero que sabe dónde colocar la cámara. Y es una opción del cine de acción donde el divertimento es la parte esencial, algo que se ha ido perdiendo en detrimento de visiones más sofisticadas, barrocas y -sobre todo- en super slow motion."
+        }
+      ]
+    },
+    {
+      "wp_id": 13167,
+      "title": "La maldición del Queen Mary: poco terror para épocas de Tik Tok",
+      "slug": "la-maldicion-del-queen-mary-poco-terror-para-epocas-de-tik-tok",
+      "originalUrl": "https://elian.neftis.tv/cine/la-maldicion-del-queen-mary-poco-terror-para-epocas-de-tik-tok/",
+      "publishedAt": "2023-12-14T23:20:00.000Z",
+      "createdAt": "2023-12-14T23:20:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Alice Eve",
+          "slug": "alice-eve"
+        },
+        {
+          "name": "Fred Astaire",
+          "slug": "fred-astaire"
+        },
+        {
+          "name": "Gary Shore",
+          "slug": "gary-shore"
+        },
+        {
+          "name": "Joel Fry",
+          "slug": "joel-fry"
+        },
+        {
+          "name": "La maldición del Queen Mary",
+          "slug": "la-maldicion-del-queen-mary"
+        },
+        {
+          "name": "Queen Mary",
+          "slug": "queen-mary"
+        },
+        {
+          "name": "Wesley Alfvin",
+          "slug": "wesley-alfvin"
+        },
+        {
+          "name": "Wil Coban",
+          "slug": "wil-coban"
+        }
+      ],
+      "description": "Una maldición, fantasmas de todo tipo y dos momentos históricos diferentes unidos por un asesinato. La maldición del Queen Mary es una sucesión de escenas que parecen no tener relación con lo que vino o está por venir. Gráficamente, utiliza recursos como si fuese un video para redes sociales. Tik Tok para tiempos cinemáticos.",
+      "cover": {
+        "filename": "queen-mary-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-16/queen-mary-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/queen-mary-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/queen-mary-thumb.jpg",
+        "alt": "",
+        "bytes": 128185
+      },
+      "inlineImages": [
+        {
+          "filename": "queen-mary-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/queen-mary-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/queen-mary-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/queen-mary-01-1024x576.jpg",
+          "bytes": 65164
+        },
+        {
+          "filename": "queen-mary-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/queen-mary-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/queen-mary-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/queen-mary-02-1024x576.jpg",
+          "bytes": 43917
+        },
+        {
+          "filename": "queen-mary-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/queen-mary-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/queen-mary-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/queen-mary-03-1024x576.jpg",
+          "bytes": 72673
+        },
+        {
+          "filename": "queen-mary-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/queen-mary-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/queen-mary-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/queen-mary-04-1024x576.jpg",
+          "bytes": 51085
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un barco, fantasmas y una realización inentendible\n\nUna maldición, fantasmas de todo tipo y dos momentos históricos diferentes unidos por un asesinato. ***La maldición del Queen Mary*** es una sucesión de escenas que parecen no tener relación con lo que vino o está por venir. Gráficamente, utiliza recursos como si fuese un video para redes sociales. Tik Tok para tiempos cinemáticos.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La historia del transatlántico Queen Mary, uno de los lugares más embrujados de este planeta, contada a través de una pareja que pierde a su hijo dentro del barco y eso se conecta años antes, con un brutal asesinato que fue lo que puso en movimiento la maldición en sus inicios. Dos generaciones y un secreto que se comprende a medias."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Un acorazado barroco\n\n***La maldición del Queen Mary*** es una rara avis, es una suerte de película de terror que no produce miedo no porque no tenga imágenes potentes sino que la falta de *timing*, clima y sentido vuelven al horror anticlimático e insípido. Y esto se le atribuye a su director, **Gary Shore**, a quien conocimos en esa falta de respeto vampírica que fue *Drácula: la historia jamás contada* (*Dracula Untold*, 2014) protagonizada por **Luke Evans**.\n\nLa película no tiene un propuesta estética o narrativa coherente y constante, al estilo clásico (delimitado por tres actos, con un conflicto claro y una resolución construida hacia un clímax que resuelva o no ese conflicto) se le discute el barroco (tomándolo desde una perspectiva recargada, engañosa, caprichosa, que rompe las reglas clásicas como forma de discutirle a ese estilo). Queen Mary es aún más psicótica: es un juego entre clásico y barroco que no permite entender cuáles son las reglas que conforman el universo de lo que estamos observando.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/queen-mary-01-1024x576.jpg)\n\nLa historia va y viene en el tiempo de manera arbitraria, los personajes son estereotipados y exagerados, sin una motivación construida y zombies actanciales a la hora de su sumisión a los caprichos de la cinta. La fotografía mezcla recursos como si fuera un primer video de una fiesta de quince, en donde el creador quiere mostrar todo lo que puede hacer, eso… nunca sale bien. Y la historia no se termina de entender, hace parecer que uno debería cerrar ese círculo narrativo, a pesar que todo es sobre-explicado.\n\nLa maldición del Queen Mary es una película hecha de *Tik Toks*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/queen-mary-02-1024x576.jpg)\n\n### Puede que vean gente muerta\n\nLa historia se desarrolla entre el presente y 1938. En el presente el Queen Mary es un barco encallado que se usa como museo paranormal, por las conocidas maldiciones que habitan en su interior. Allí va una madre con un hijo con problemas de crecimiento, el crío se pierde y al volver no parece ser él mismo, entonces ella regresa con su ex pareja para pasar la noche en el barco y tomar fotografías para un proyecto multimedial con el barco.\n\nYendo a 1938 conocemos a la familia Ratch, una troupe circense que usa máscaras para ocultar que el patriarca tiene una deformidad en su cara. Mienten para estar en el salón de fiestas y lograr que su hija baile para Fred Astaire y así hacerse famosa, pero parece haber un fantasma en la cantera que toma posesión del cuerpo del padre Ratch y comienza una masacre.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/queen-mary-03-1024x576.jpg)\n\nSi uno lo lee así (primeros 40 minutos de metraje) parecen varias películas en una. Cada una de ellas tiene potencial y extrañeza, pero al mezclarse obligan a la diégesis a permitirse perder el control rompiendo cualquier atisbo de verosímil. ¿Cómo voy a empatizar con los personajes que mueren o matan si no estoy entendiendo que está sucediendo? Es como creer que se está viendo gente muerta, pero no queda tan claro.\n\n### ¿Horror para nuevas generaciones?\n\nQuizás si pasamos a La maldición del Queen Mary por el prisma de los nuevos consumos y consumidores, podríamos entender la película como una suerte de “shorts / tiktoks” que buscan sorprender sin construcción o generar horror / repulsión sin preparar el terreno. Algunos momentos están bien, pero son parte de un Frankenstein que al ver el metraje completo nos damos cuenta que no tiene ningún sentido. En el medio cada corto tiene un filtro diferente, para probar cositas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/queen-mary-04-1024x576.jpg)\n\nHacia el final hablan de una “leyenda real” sobre cómo se construye un barco tan grande que es tan excesivamente precaria y arbitraria que ya comienza a dar risa. Luego, las cosas suceden porque sí: hay gente que se conecta con los vivos, hay gente viva que parece estar muerta, se vomita sangre porque si, a veces los fantasmas pueden salir del barco y otras no, y no continúo para que se sorprendan como yo.\n\nHacia el final, entendiendo que debería verse en partes, mirando el celular mientras tanto, ya se vuelve un divertimento como los juegos de bebida: “ahora va a poner un filtro todo rojo encima de la imagen”, sucede, 2 chupitos. La maldición del Queen Mary es una de las propuestas más psicóticas del último tiempo, quizás dentro de unos años sea el mascarón de proa de otras maneras de hacer cine, pero hoy se vuelve un sinsentido arbitrario que no asusta. Ojo que pensaron hacer una trilogía."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un barco, fantasmas y una realización inentendible\n\nUna maldición, fantasmas de todo tipo y dos momentos históricos diferentes unidos por un asesinato. ***La maldición del Queen Mary*** es una sucesión de escenas que parecen no tener relación con lo que vino o está por venir. Gráficamente, utiliza recursos como si fuese un video para redes sociales. Tik Tok para tiempos cinemáticos.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La historia del transatlántico Queen Mary, uno de los lugares más embrujados de este planeta, contada a través de una pareja que pierde a su hijo dentro del barco y eso se conecta años antes, con un brutal asesinato que fue lo que puso en movimiento la maldición en sus inicios. Dos generaciones y un secreto que se comprende a medias."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Un acorazado barroco\n\n***La maldición del Queen Mary*** es una rara avis, es una suerte de película de terror que no produce miedo no porque no tenga imágenes potentes sino que la falta de *timing*, clima y sentido vuelven al horror anticlimático e insípido. Y esto se le atribuye a su director, **Gary Shore**, a quien conocimos en esa falta de respeto vampírica que fue *Drácula: la historia jamás contada* (*Dracula Untold*, 2014) protagonizada por **Luke Evans**.\n\nLa película no tiene un propuesta estética o narrativa coherente y constante, al estilo clásico (delimitado por tres actos, con un conflicto claro y una resolución construida hacia un clímax que resuelva o no ese conflicto) se le discute el barroco (tomándolo desde una perspectiva recargada, engañosa, caprichosa, que rompe las reglas clásicas como forma de discutirle a ese estilo). Queen Mary es aún más psicótica: es un juego entre clásico y barroco que no permite entender cuáles son las reglas que conforman el universo de lo que estamos observando.\n\n![]({{INLINE_IMAGE:queen-mary-01-1024x576.jpg}})\n\nLa historia va y viene en el tiempo de manera arbitraria, los personajes son estereotipados y exagerados, sin una motivación construida y zombies actanciales a la hora de su sumisión a los caprichos de la cinta. La fotografía mezcla recursos como si fuera un primer video de una fiesta de quince, en donde el creador quiere mostrar todo lo que puede hacer, eso… nunca sale bien. Y la historia no se termina de entender, hace parecer que uno debería cerrar ese círculo narrativo, a pesar que todo es sobre-explicado.\n\nLa maldición del Queen Mary es una película hecha de *Tik Toks*.\n\n![]({{INLINE_IMAGE:queen-mary-02-1024x576.jpg}})\n\n### Puede que vean gente muerta\n\nLa historia se desarrolla entre el presente y 1938. En el presente el Queen Mary es un barco encallado que se usa como museo paranormal, por las conocidas maldiciones que habitan en su interior. Allí va una madre con un hijo con problemas de crecimiento, el crío se pierde y al volver no parece ser él mismo, entonces ella regresa con su ex pareja para pasar la noche en el barco y tomar fotografías para un proyecto multimedial con el barco.\n\nYendo a 1938 conocemos a la familia Ratch, una troupe circense que usa máscaras para ocultar que el patriarca tiene una deformidad en su cara. Mienten para estar en el salón de fiestas y lograr que su hija baile para Fred Astaire y así hacerse famosa, pero parece haber un fantasma en la cantera que toma posesión del cuerpo del padre Ratch y comienza una masacre.\n\n![]({{INLINE_IMAGE:queen-mary-03-1024x576.jpg}})\n\nSi uno lo lee así (primeros 40 minutos de metraje) parecen varias películas en una. Cada una de ellas tiene potencial y extrañeza, pero al mezclarse obligan a la diégesis a permitirse perder el control rompiendo cualquier atisbo de verosímil. ¿Cómo voy a empatizar con los personajes que mueren o matan si no estoy entendiendo que está sucediendo? Es como creer que se está viendo gente muerta, pero no queda tan claro.\n\n### ¿Horror para nuevas generaciones?\n\nQuizás si pasamos a La maldición del Queen Mary por el prisma de los nuevos consumos y consumidores, podríamos entender la película como una suerte de “shorts / tiktoks” que buscan sorprender sin construcción o generar horror / repulsión sin preparar el terreno. Algunos momentos están bien, pero son parte de un Frankenstein que al ver el metraje completo nos damos cuenta que no tiene ningún sentido. En el medio cada corto tiene un filtro diferente, para probar cositas.\n\n![]({{INLINE_IMAGE:queen-mary-04-1024x576.jpg}})\n\nHacia el final hablan de una “leyenda real” sobre cómo se construye un barco tan grande que es tan excesivamente precaria y arbitraria que ya comienza a dar risa. Luego, las cosas suceden porque sí: hay gente que se conecta con los vivos, hay gente viva que parece estar muerta, se vomita sangre porque si, a veces los fantasmas pueden salir del barco y otras no, y no continúo para que se sorprendan como yo.\n\nHacia el final, entendiendo que debería verse en partes, mirando el celular mientras tanto, ya se vuelve un divertimento como los juegos de bebida: “ahora va a poner un filtro todo rojo encima de la imagen”, sucede, 2 chupitos. La maldición del Queen Mary es una de las propuestas más psicóticas del último tiempo, quizás dentro de unos años sea el mascarón de proa de otras maneras de hacer cine, pero hoy se vuelve un sinsentido arbitrario que no asusta. Ojo que pensaron hacer una trilogía."
+        }
+      ]
+    },
+    {
+      "wp_id": 13158,
+      "title": "Gol Gana: el fútbol y la pasión nunca van por separado",
+      "slug": "gol-gana-el-futbol-y-la-pasion-nunca-van-por-separado",
+      "originalUrl": "https://elian.neftis.tv/cine/gol-gana-el-futbol-y-la-pasion-nunca-van-por-separado/",
+      "publishedAt": "2023-12-14T22:53:00.000Z",
+      "createdAt": "2023-12-14T22:53:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Elisabeth Moss",
+          "slug": "elisabeth-moss"
+        },
+        {
+          "name": "Gol Gana",
+          "slug": "gol-gana"
+        },
+        {
+          "name": "Kaimana",
+          "slug": "kaimana"
+        },
+        {
+          "name": "Michael Fassbender",
+          "slug": "michael-fassbender"
+        },
+        {
+          "name": "Next Goal Wins",
+          "slug": "next-goal-wins"
+        },
+        {
+          "name": "Oscar Kightley",
+          "slug": "oscar-kightley"
+        },
+        {
+          "name": "Taika Waititi",
+          "slug": "taika-waititi"
+        },
+        {
+          "name": "Thomas Rongen",
+          "slug": "thomas-rongen"
+        }
+      ],
+      "description": "La nueva película de Taika Waititi, con Michael Fassbender en el protagónico nos lleva a una historia real y extraordinaria. El director repite la fórmula de colocar el humor y la ternura en espacios que le son algo esquivos. El fútbol como motor de pasiones y la comedia como medicina a los malos tragos de la vida, Gol Gana.",
+      "cover": {
+        "filename": "gol-gana-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-16/gol-gana-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/gol-gana-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/gol-gana-thumb.jpg",
+        "alt": "",
+        "bytes": 133044
+      },
+      "inlineImages": [
+        {
+          "filename": "gol-gana-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/gol-gana-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/gol-gana-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/gol-gana-01-1024x576.jpg",
+          "bytes": 85296
+        },
+        {
+          "filename": "gol-gana-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/gol-gana-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/gol-gana-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/gol-gana-02-1024x576.jpg",
+          "bytes": 87904
+        },
+        {
+          "filename": "gol-gana-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/gol-gana-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/gol-gana-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/gol-gana-03-1024x576.jpg",
+          "bytes": 141976
+        },
+        {
+          "filename": "gol-gana-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/gol-gana-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/gol-gana-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/gol-gana-04-1024x576.jpg",
+          "bytes": 98393
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Fútbol, Taika Waititi y paisajes hermosos\n\nLa nueva película de **Taika Waititi**, con **Michael Fassbender** en el protagónico nos lleva a una historia real y extraordinaria. El director repite la fórmula de colocar el humor y la ternura en espacios que le son algo esquivos. El fútbol como motor de pasiones y la comedia como medicina a los malos tragos de la vida, ***Gol Gana***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Samoa Americana, uno de los territorios isleños que forman parte del archipiélago de Samoa es tristemente recordada por sufrir la peor derrota en la historia de los Mundiales al perder por 31-0 ante Australia en 2001. Sin lograr un tanto desde entonces, deciden contratar a un entrenador con experiencia para llegar más fuertes al mundial de 2014. El elegido es Thomas Rongen (Michael Fassbender), un iracundo director técnico que debe aceptar el trabajo o nunca más podrá dirigir otro club."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Taika Waititi, un director de renombre\n\nHoy el nombre de Taika Waititi tiene peso específico, la mayoría lo recuerda por revitalizar la saga de Thor en el *Marvel Cinematic Universe* en *Thor: Ragnarok* (2017) y *Thor: Amor Y Trueno* (*Thor: Love and Thunder*, 2022), pero la realidad es que ya ha logrado encontrar una voz propia apalancada en la comedia pero con visos en otros géneros.\n\nSu primera obra más reconocida fue *Casa Vampiro* (*What we do in the shadows*, 2014), una comedia de horror *mockumentary* (una suerte de falso documental) co-escrita, co-dirigida y protagonizada por Waititi. Logró estatus de culto con *Cazando salvajes* (*Hunt for the Wilderpeople*, 2016) y finalmente se estableció en el mundo de Hollywood con la película de guerra satírica *Jojo Rabbit* (2019).\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/gol-gana-01-1024x576.jpg)\n\nAsí no solo se llevó a su casa el premio al Mejor Guión Adaptado en los Oscars por su trabajo en esta película, sino que también interpretó a una versión cómica de **Adolf Hitler** imaginada por el joven protagonista.\n\nMientras continúa produciendo series y películas llega ***Gol Gana*** (*Next Goal Wins,* 2023), su nuevo largometraje como director dónde logra volver a plasmar esa idea de fusionar la comedia con la ternura, sin olvidarse de contar una historia agradable y efectiva.\n\n### Comenzar de nuevo\n\nGol gana utiliza una historia real sobre un equipo de perdedores para problematizar sobre las trabas psicológicas, sociales y sentimentales que atravesamos cuando no podemos dar por terminada una etapa, en pos de arrancar una nueva. El miedo a lo desconocido, a la incertidumbre y la incómoda situación de salir del lugar de confort son los temas que guían la historia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/gol-gana-02-1024x576.jpg)\n\nTodo en la figura de **Thomas Rongen**, una suerte de negador serial. Con tendencias violentas, aprehensión al alcohol y poco contacto con el humor del espacio que lo rodea, el director técnico llega a un lugar que desconoce, a una nueva cultura y a un nuevo modo de ver el mundo con el espíritu de imponer su propia visión de su universo.\n\nMientras todo el equipo de secundarios se alegran de tener una persona experimentada que los logre sacar de ese lugar de languidez futbolística y cumpla el milagro de marcar un tanto, Thomas no hace más que maltratarlos y seguir enfrascado en sus propios demonios.\n\nPero todo se va acomodando con el tiempo, y la función de ciertos personajes como el caso de **Jaiyah** (**Kaimana**) una persona trans en pleno proceso de transición que aún juega en el equipo de varones y debe atravesar el maltrato de cierto público. O **Tavita** (**Oscar Kightley**) que oficia de Director de la selección de Samoa Americana, camarógrafo de un programa de TV de la isla y dueño de un restaurante. Estos dos, junto a una gran lista de personajes entrañables serán la llave para que Thomas comience a conectar primero con el afuera para luego trabajar lo interno.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/gol-gana-03-1024x576.jpg)\n\n### El humor como medicina\n\nLo interesante de esta película es como esconde las cartas hasta el final. Durante los primeros dos actos estamos frente a una comedia de situaciones que pone de manifiesto una situación extraordinaria dentro de un mundo que todos conocemos: un equipo de fútbol imposible, que no tiene los conocimientos básicos y que sin embargo está en un circuito que le permitiría formar parte del Mundial de Fútbol profesional.\n\nAsí que se van estructurando todos los lugares comunes, con más o menos chistes, con mejores y peores situaciones; pero siempre conformando una dinámica que da vueltas alrededor de lograr lo imposible. Conocemos a quienes forman parte de ese conglomerado al borde del absurdo, absolutamente queribles pero inestimablemente deficientes para el arte del balompié. Nos metemos en sus vidas y en cómo, a fuerzas de malos modos, Thomas comienza a convertirlos en mejores profesionales.\n\nEn el medio de todo esto, sólo entendemos que el entrenador Rongen está enojado con la vida; su mujer **Gail** (**Elisabeth Moss**) -que forma parte de la cúpula dirigencial del fútbol de Estados Unidos- no quiere saber nada más con él a pesar que Thomas lo siga intentando, y somos testigos de sus berrinches y abandonos. Pero algo más se cuece debajo de eso, y lo entendemos llegando al final. Y la resolución de ese conflicto se vuelve una excusa para llevarnos al final del camino de descubrimiento del protagonista, la comedia como cura, como medicina.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/gol-gana-04-1024x576.jpg)\n\n### Color y paisajes\n\nUna de las características más relevantes de Gol Gana es la utilización inteligente de Taika Waititi de todo el espectro turístico de Samoa Americana, con sus paisajes coloridos y que quitan el aliento. Pero no lo hace de manera corporativista, no está usando el turismo como forma de “vender el paisaje”, lo hace llevando al protagonista a un espacio que lo choca contra su propia rabia. ¿Cómo se puede ser objetivamente gruñón con esas vistas?\n\nY también lo realza subiendo la saturación a la imagen, superponiendo la oscuridad y falta de expectativas ante la vida del protagonista, a la esperanza y manera más “hakuna matata” de ver la vida de todos los isleños.\n\nGol gana es una bonita fábula sobre dejar de lado lo que nos oprime el pecho al levantarnos a la mañana, sobre lograr lo imposible a pesar que todo parezca estar en contra, sobre confiar en quienes te rodean y quieren lo mejor para vos, sobre abrirse al mundo de posibilidades que escapan de lo que uno conoce, sobre cómo el humor puede ser una herramienta de curación. Y sobre todo, como el fútbol es el motor pasional que nos permite soñar en que todo puede suceder, la hermosa dinámica de lo impensado."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Fútbol, Taika Waititi y paisajes hermosos\n\nLa nueva película de **Taika Waititi**, con **Michael Fassbender** en el protagónico nos lleva a una historia real y extraordinaria. El director repite la fórmula de colocar el humor y la ternura en espacios que le son algo esquivos. El fútbol como motor de pasiones y la comedia como medicina a los malos tragos de la vida, ***Gol Gana***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Samoa Americana, uno de los territorios isleños que forman parte del archipiélago de Samoa es tristemente recordada por sufrir la peor derrota en la historia de los Mundiales al perder por 31-0 ante Australia en 2001. Sin lograr un tanto desde entonces, deciden contratar a un entrenador con experiencia para llegar más fuertes al mundial de 2014. El elegido es Thomas Rongen (Michael Fassbender), un iracundo director técnico que debe aceptar el trabajo o nunca más podrá dirigir otro club."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### Taika Waititi, un director de renombre\n\nHoy el nombre de Taika Waititi tiene peso específico, la mayoría lo recuerda por revitalizar la saga de Thor en el *Marvel Cinematic Universe* en *Thor: Ragnarok* (2017) y *Thor: Amor Y Trueno* (*Thor: Love and Thunder*, 2022), pero la realidad es que ya ha logrado encontrar una voz propia apalancada en la comedia pero con visos en otros géneros.\n\nSu primera obra más reconocida fue *Casa Vampiro* (*What we do in the shadows*, 2014), una comedia de horror *mockumentary* (una suerte de falso documental) co-escrita, co-dirigida y protagonizada por Waititi. Logró estatus de culto con *Cazando salvajes* (*Hunt for the Wilderpeople*, 2016) y finalmente se estableció en el mundo de Hollywood con la película de guerra satírica *Jojo Rabbit* (2019).\n\n![]({{INLINE_IMAGE:gol-gana-01-1024x576.jpg}})\n\nAsí no solo se llevó a su casa el premio al Mejor Guión Adaptado en los Oscars por su trabajo en esta película, sino que también interpretó a una versión cómica de **Adolf Hitler** imaginada por el joven protagonista.\n\nMientras continúa produciendo series y películas llega ***Gol Gana*** (*Next Goal Wins,* 2023), su nuevo largometraje como director dónde logra volver a plasmar esa idea de fusionar la comedia con la ternura, sin olvidarse de contar una historia agradable y efectiva.\n\n### Comenzar de nuevo\n\nGol gana utiliza una historia real sobre un equipo de perdedores para problematizar sobre las trabas psicológicas, sociales y sentimentales que atravesamos cuando no podemos dar por terminada una etapa, en pos de arrancar una nueva. El miedo a lo desconocido, a la incertidumbre y la incómoda situación de salir del lugar de confort son los temas que guían la historia.\n\n![]({{INLINE_IMAGE:gol-gana-02-1024x576.jpg}})\n\nTodo en la figura de **Thomas Rongen**, una suerte de negador serial. Con tendencias violentas, aprehensión al alcohol y poco contacto con el humor del espacio que lo rodea, el director técnico llega a un lugar que desconoce, a una nueva cultura y a un nuevo modo de ver el mundo con el espíritu de imponer su propia visión de su universo.\n\nMientras todo el equipo de secundarios se alegran de tener una persona experimentada que los logre sacar de ese lugar de languidez futbolística y cumpla el milagro de marcar un tanto, Thomas no hace más que maltratarlos y seguir enfrascado en sus propios demonios.\n\nPero todo se va acomodando con el tiempo, y la función de ciertos personajes como el caso de **Jaiyah** (**Kaimana**) una persona trans en pleno proceso de transición que aún juega en el equipo de varones y debe atravesar el maltrato de cierto público. O **Tavita** (**Oscar Kightley**) que oficia de Director de la selección de Samoa Americana, camarógrafo de un programa de TV de la isla y dueño de un restaurante. Estos dos, junto a una gran lista de personajes entrañables serán la llave para que Thomas comience a conectar primero con el afuera para luego trabajar lo interno.\n\n![]({{INLINE_IMAGE:gol-gana-03-1024x576.jpg}})\n\n### El humor como medicina\n\nLo interesante de esta película es como esconde las cartas hasta el final. Durante los primeros dos actos estamos frente a una comedia de situaciones que pone de manifiesto una situación extraordinaria dentro de un mundo que todos conocemos: un equipo de fútbol imposible, que no tiene los conocimientos básicos y que sin embargo está en un circuito que le permitiría formar parte del Mundial de Fútbol profesional.\n\nAsí que se van estructurando todos los lugares comunes, con más o menos chistes, con mejores y peores situaciones; pero siempre conformando una dinámica que da vueltas alrededor de lograr lo imposible. Conocemos a quienes forman parte de ese conglomerado al borde del absurdo, absolutamente queribles pero inestimablemente deficientes para el arte del balompié. Nos metemos en sus vidas y en cómo, a fuerzas de malos modos, Thomas comienza a convertirlos en mejores profesionales.\n\nEn el medio de todo esto, sólo entendemos que el entrenador Rongen está enojado con la vida; su mujer **Gail** (**Elisabeth Moss**) -que forma parte de la cúpula dirigencial del fútbol de Estados Unidos- no quiere saber nada más con él a pesar que Thomas lo siga intentando, y somos testigos de sus berrinches y abandonos. Pero algo más se cuece debajo de eso, y lo entendemos llegando al final. Y la resolución de ese conflicto se vuelve una excusa para llevarnos al final del camino de descubrimiento del protagonista, la comedia como cura, como medicina.\n\n![]({{INLINE_IMAGE:gol-gana-04-1024x576.jpg}})\n\n### Color y paisajes\n\nUna de las características más relevantes de Gol Gana es la utilización inteligente de Taika Waititi de todo el espectro turístico de Samoa Americana, con sus paisajes coloridos y que quitan el aliento. Pero no lo hace de manera corporativista, no está usando el turismo como forma de “vender el paisaje”, lo hace llevando al protagonista a un espacio que lo choca contra su propia rabia. ¿Cómo se puede ser objetivamente gruñón con esas vistas?\n\nY también lo realza subiendo la saturación a la imagen, superponiendo la oscuridad y falta de expectativas ante la vida del protagonista, a la esperanza y manera más “hakuna matata” de ver la vida de todos los isleños.\n\nGol gana es una bonita fábula sobre dejar de lado lo que nos oprime el pecho al levantarnos a la mañana, sobre lograr lo imposible a pesar que todo parezca estar en contra, sobre confiar en quienes te rodean y quieren lo mejor para vos, sobre abrirse al mundo de posibilidades que escapan de lo que uno conoce, sobre cómo el humor puede ser una herramienta de curación. Y sobre todo, como el fútbol es el motor pasional que nos permite soñar en que todo puede suceder, la hermosa dinámica de lo impensado."
+        }
+      ]
+    },
+    {
+      "wp_id": 13150,
+      "title": "Wonka: el espíritu de Roald Dahl intacto",
+      "slug": "wonka-el-espiritu-de-roald-dahl-intacto",
+      "originalUrl": "https://elian.neftis.tv/cine/wonka-el-espiritu-de-roald-dahl-intacto/",
+      "publishedAt": "2023-12-07T18:05:00.000Z",
+      "createdAt": "2023-12-07T18:05:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Gene Wilder",
+          "slug": "gene-wilder"
+        },
+        {
+          "name": "Hugh Grant",
+          "slug": "hugh-grant"
+        },
+        {
+          "name": "Johnny Depp",
+          "slug": "johnny-depp"
+        },
+        {
+          "name": "Keegan-Michael Key",
+          "slug": "keegan-michael-key"
+        },
+        {
+          "name": "Olivia Colman",
+          "slug": "olivia-colman"
+        },
+        {
+          "name": "Oompa Loompas",
+          "slug": "oompa-loompas"
+        },
+        {
+          "name": "Paul King",
+          "slug": "paul-king"
+        },
+        {
+          "name": "Roald Dahl",
+          "slug": "roald-dahl"
+        },
+        {
+          "name": "Rowan Atkinson",
+          "slug": "rowan-atkinson"
+        },
+        {
+          "name": "tim burton",
+          "slug": "tim-burton"
+        },
+        {
+          "name": "Timothée Chalamet",
+          "slug": "timothee-chalamet"
+        },
+        {
+          "name": "Willy Wonka",
+          "slug": "willy-wonka"
+        },
+        {
+          "name": "Wonka",
+          "slug": "wonka"
+        }
+      ],
+      "description": "Wonka, de Paul King, nos vuelve a introducir en el maravilloso y bizarro mundo de Roald Dahl con la dosis justa de ternura, espectacularidad y color. Un musical que nos recuerda a los tiempos dorados de Hollywood con un protagonista (Timothée Chalamet) deslucido y canciones sin la fuerza necesaria en el final.",
+      "cover": {
+        "filename": "wonka-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-16/wonka-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/wonka-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/wonka-thumb.jpg",
+        "alt": "",
+        "bytes": 145427
+      },
+      "inlineImages": [
+        {
+          "filename": "wonka-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/wonka-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/wonka-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/wonka-01-1024x576.jpg",
+          "bytes": 69431
+        },
+        {
+          "filename": "wonka-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/wonka-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/wonka-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/wonka-04-1024x576.jpg",
+          "bytes": 75628
+        },
+        {
+          "filename": "wonka-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/wonka-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/wonka-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/wonka-02-1024x576.jpg",
+          "bytes": 84855
+        },
+        {
+          "filename": "wonka-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/wonka-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/wonka-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-16/wonka-03-1024x576.jpg",
+          "bytes": 92439
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un musical lleno de color, chocolates, y un Timothée Chalamet sin ganas\n\n***Wonka***, de **Paul King**, nos vuelve a introducir en el maravilloso y bizarro mundo de **Roald Dahl** con la dosis justa de ternura, espectacularidad y color. Un musical que nos recuerda a los tiempos dorados de Hollywood con un protagonista (**Timothée Chalamet**) deslucido y canciones sin la fuerza necesaria en el final.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Wonka llega a un pueblo dispuesto a cumplir el sueño de su niñez: cocinar el mejor chocolate, abrir una chocolatería, hacer feliz a la gente y de esa manera cerrar un ciclo con su fallecida madre. Pero no conoce la red de corrupción de El Cartel de los Chocolates, una tríada de grandes empresarios arreglados con la policía para mantener el monopolio del dulce. Engañado y con todo en su contra, Wonka conocerá a unos extraños personajes y luchará para cumplir con su sueño, a fuerza de canciones y muchos colores."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### El multiverso de Dahl\n\nLa prosa de **Roald Dahl**, siempre cargada de magia y un poco de perversión, ha sabido coronarlo como una figura de mucha controversia por ideas que cruzan lo ya políticamente incorrecto. *James y el melocotón gigante* (*James and the Giant Peach*, 1961), *Charlie y la fábrica de chocolate* (*Charlie and the Chocolate Factory*, 1964), *El gran gigante bonachón* (*The BFG*, 1982), *Las brujas* (*The Witches*, 1983) y *Matilda* (1988) son ejemplos de historias de su autoría que fueron éxitos audiovisuales.\n\nEn Wonka conocemos más sobre el pasado del extravagante personaje de Charlie y la fábrica de chocolate, **Willy Wonka**. Finalmente sabremos cómo llegó a convertirse en el chocolatero que es hoy, por qué consigue esos dulces tan especiales, por qué lo persiguen los enanos llamados **Oompa Loompas**, y su obsesión que lo llevará en el futuro a elegir su sucesor de la manera que lo hace.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/wonka-01-1024x576.jpg)\n\n### Los años dorados del musical\n\nDesde el comienzo del metraje (y sin que quede muy en claro en los trailers) nos confirman que estamos ante un musical. De esos más-grande-que-la-vida. Canciones, bailarines y un mundo mágico y lúdico donde todo es posible configuran el *ADN* de esta vuelta a un sentido de cine más clásico de antaño. Lo que en cierta forma también emparenta más esta versión a la adaptación de 1971 con **Gene Wilder**, aunque la estética parece referirse a ser una precuela directa de la versión de 2005, dirigida por **Tim Burton** y protagonizada por **Johnny Depp**.\n\nY la posibilidad de volver a tocar una fibra sensible que una lo lúdico, con ciertos aromas de humor inglés y una propuesta estética brillante y colorida que no teme conectar con lo más ingenuo que tiene la condición humana es todo producto de una persona: Paul King, un escritor y director británico que se hizo conocido en la escena con *Bunny and the Bull* (2009) -en donde tendría entre sus protagonistas al comediante **Richard Ayoade**-, pero que consiguió notoriedad y pedigree con *Paddington* (2014) y *Paddington 2* (2017), dos obras maestras del cine apto para todo público.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/wonka-04-1024x576.jpg)\n\nKing sabe intermediar entre los números con música (más imaginativos y con un sentido del montaje bastante más complejo y unido a los videos musicales) y los ficcionados, en este universo exagerado y algo remanido donde los malos son muy malvados y los buenos, muy bondadosos.\n\n### El problema Chalamet\n\nLa elección de Timothée Chalamet es un problema y una bendición. El actor se encuentra en la cresta de la ola y eso permite que se acerque una cantidad de público nueva juvenil solo por su figura. Por otro lado, puede dotar al personaje de una dulzura bastante particular y ofrecer una versión diferente a la que conocemos. Eso, de alguna manera, choca con lo más perverso de la versión de Burton, y lo arrastra más en términos de cercanía espiritual a Wilder.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/wonka-02-1024x576.jpg)\n\nTimothée se encuentra muy bien acompañado, con figuras como **Olivia Colman, Hugh Grant, Keegan-Michael Key** y **Rowan Atkinson** entre otros. Todos los secundarios conforman un ser unicelular potente y coherente a nivel actoral, y ofrecen un aditamento superior al tono. Los villanos nos hacen acordar tanto a los de Matilda como a los de Las Brujas, cada una de las piezas conectaron con el espíritu original y son tanto homenaje como nuevas incorporaciones a la mitología de Dahl. Los compañeros del héroe son puro corazón y carisma, permitiendo “soportar” en sus espaldas las constantes subidas y caídas de Chalamet.\n\nPorque el actor realiza una buena performance, pero a la hora de los números musicales se lo nota disperso y desconectado. No parece “sentir el flow” de lo que sucede a su alrededor, no importa si su voz cantando es la suya, si tiene autotune o si no sabe manejarse al 100% en el área del baile, pero duele verlo poner tan poca actitud y fiereza a la hora de cantar y bailar frente a la cámara.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/wonka-03-1024x576.jpg)\n\n### Origen para las nuevas generaciones\n\nWonka se configura como un gran producto de este subgénero, una obra bien delimitada entre buenos y malos, una parábola sobre seguir los propios sueños y la conexión con las personas que amamos y no están más; pero además lo hace a través de grandes momentos de efectos especiales (la secuencia con la jirafa es una muestra de esto) y escenas que conectan fuertemente con los sentimientos de quien observa. Ideal para el público más pequeño que no conoce la obra de Dahl.\n\nY a no olvidar el factor “venta”. Wonka revela orígenes (por ejemplo los Oompa Loompa) pero lo hace para que sirva a la narrativa primero, y para vender futuras secuelas después. Todo lo que vemos responde a construir algo que tranquilamente se puede “franquiciar”. Habrá que ver que sale de ese experimento, ya que como bien aprendimos: no existen cosas “porque sí”, todo se puede mezclar con elementos extraordinarios para dar vida a lo impensado e inimaginable. Como un chocolate salado, o como la visión de Paul King del universo de Roald Dahl."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un musical lleno de color, chocolates, y un Timothée Chalamet sin ganas\n\n***Wonka***, de **Paul King**, nos vuelve a introducir en el maravilloso y bizarro mundo de **Roald Dahl** con la dosis justa de ternura, espectacularidad y color. Un musical que nos recuerda a los tiempos dorados de Hollywood con un protagonista (**Timothée Chalamet**) deslucido y canciones sin la fuerza necesaria en el final.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Wonka llega a un pueblo dispuesto a cumplir el sueño de su niñez: cocinar el mejor chocolate, abrir una chocolatería, hacer feliz a la gente y de esa manera cerrar un ciclo con su fallecida madre. Pero no conoce la red de corrupción de El Cartel de los Chocolates, una tríada de grandes empresarios arreglados con la policía para mantener el monopolio del dulce. Engañado y con todo en su contra, Wonka conocerá a unos extraños personajes y luchará para cumplir con su sueño, a fuerza de canciones y muchos colores."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "### El multiverso de Dahl\n\nLa prosa de **Roald Dahl**, siempre cargada de magia y un poco de perversión, ha sabido coronarlo como una figura de mucha controversia por ideas que cruzan lo ya políticamente incorrecto. *James y el melocotón gigante* (*James and the Giant Peach*, 1961), *Charlie y la fábrica de chocolate* (*Charlie and the Chocolate Factory*, 1964), *El gran gigante bonachón* (*The BFG*, 1982), *Las brujas* (*The Witches*, 1983) y *Matilda* (1988) son ejemplos de historias de su autoría que fueron éxitos audiovisuales.\n\nEn Wonka conocemos más sobre el pasado del extravagante personaje de Charlie y la fábrica de chocolate, **Willy Wonka**. Finalmente sabremos cómo llegó a convertirse en el chocolatero que es hoy, por qué consigue esos dulces tan especiales, por qué lo persiguen los enanos llamados **Oompa Loompas**, y su obsesión que lo llevará en el futuro a elegir su sucesor de la manera que lo hace.\n\n![]({{INLINE_IMAGE:wonka-01-1024x576.jpg}})\n\n### Los años dorados del musical\n\nDesde el comienzo del metraje (y sin que quede muy en claro en los trailers) nos confirman que estamos ante un musical. De esos más-grande-que-la-vida. Canciones, bailarines y un mundo mágico y lúdico donde todo es posible configuran el *ADN* de esta vuelta a un sentido de cine más clásico de antaño. Lo que en cierta forma también emparenta más esta versión a la adaptación de 1971 con **Gene Wilder**, aunque la estética parece referirse a ser una precuela directa de la versión de 2005, dirigida por **Tim Burton** y protagonizada por **Johnny Depp**.\n\nY la posibilidad de volver a tocar una fibra sensible que una lo lúdico, con ciertos aromas de humor inglés y una propuesta estética brillante y colorida que no teme conectar con lo más ingenuo que tiene la condición humana es todo producto de una persona: Paul King, un escritor y director británico que se hizo conocido en la escena con *Bunny and the Bull* (2009) -en donde tendría entre sus protagonistas al comediante **Richard Ayoade**-, pero que consiguió notoriedad y pedigree con *Paddington* (2014) y *Paddington 2* (2017), dos obras maestras del cine apto para todo público.\n\n![]({{INLINE_IMAGE:wonka-04-1024x576.jpg}})\n\nKing sabe intermediar entre los números con música (más imaginativos y con un sentido del montaje bastante más complejo y unido a los videos musicales) y los ficcionados, en este universo exagerado y algo remanido donde los malos son muy malvados y los buenos, muy bondadosos.\n\n### El problema Chalamet\n\nLa elección de Timothée Chalamet es un problema y una bendición. El actor se encuentra en la cresta de la ola y eso permite que se acerque una cantidad de público nueva juvenil solo por su figura. Por otro lado, puede dotar al personaje de una dulzura bastante particular y ofrecer una versión diferente a la que conocemos. Eso, de alguna manera, choca con lo más perverso de la versión de Burton, y lo arrastra más en términos de cercanía espiritual a Wilder.\n\n![]({{INLINE_IMAGE:wonka-02-1024x576.jpg}})\n\nTimothée se encuentra muy bien acompañado, con figuras como **Olivia Colman, Hugh Grant, Keegan-Michael Key** y **Rowan Atkinson** entre otros. Todos los secundarios conforman un ser unicelular potente y coherente a nivel actoral, y ofrecen un aditamento superior al tono. Los villanos nos hacen acordar tanto a los de Matilda como a los de Las Brujas, cada una de las piezas conectaron con el espíritu original y son tanto homenaje como nuevas incorporaciones a la mitología de Dahl. Los compañeros del héroe son puro corazón y carisma, permitiendo “soportar” en sus espaldas las constantes subidas y caídas de Chalamet.\n\nPorque el actor realiza una buena performance, pero a la hora de los números musicales se lo nota disperso y desconectado. No parece “sentir el flow” de lo que sucede a su alrededor, no importa si su voz cantando es la suya, si tiene autotune o si no sabe manejarse al 100% en el área del baile, pero duele verlo poner tan poca actitud y fiereza a la hora de cantar y bailar frente a la cámara.\n\n![]({{INLINE_IMAGE:wonka-03-1024x576.jpg}})\n\n### Origen para las nuevas generaciones\n\nWonka se configura como un gran producto de este subgénero, una obra bien delimitada entre buenos y malos, una parábola sobre seguir los propios sueños y la conexión con las personas que amamos y no están más; pero además lo hace a través de grandes momentos de efectos especiales (la secuencia con la jirafa es una muestra de esto) y escenas que conectan fuertemente con los sentimientos de quien observa. Ideal para el público más pequeño que no conoce la obra de Dahl.\n\nY a no olvidar el factor “venta”. Wonka revela orígenes (por ejemplo los Oompa Loompa) pero lo hace para que sirva a la narrativa primero, y para vender futuras secuelas después. Todo lo que vemos responde a construir algo que tranquilamente se puede “franquiciar”. Habrá que ver que sale de ese experimento, ya que como bien aprendimos: no existen cosas “porque sí”, todo se puede mezclar con elementos extraordinarios para dar vida a lo impensado e inimaginable. Como un chocolate salado, o como la visión de Paul King del universo de Roald Dahl."
+        }
+      ]
+    }
+  ]
+}

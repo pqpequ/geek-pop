@@ -1,0 +1,1571 @@
+{
+  "batch": "Batch 20",
+  "batchNumber": 20,
+  "generatedAt": "2026-12-05T17:35:00.186Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-20",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 12762,
+      "title": "John Wick 4: como los vinos, se pone mejor",
+      "slug": "john-wick-4-como-los-vinos-se-pone-mejor",
+      "originalUrl": "https://elian.neftis.tv/cine/john-wick-4-como-los-vinos-se-pone-mejor/",
+      "publishedAt": "2023-03-23T13:00:00.000Z",
+      "createdAt": "2023-03-23T13:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "accion",
+          "slug": "accion"
+        },
+        {
+          "name": "baba yaga",
+          "slug": "baba-yaga"
+        },
+        {
+          "name": "Bill Skarsgård",
+          "slug": "bill-skarsgard"
+        },
+        {
+          "name": "Chad Stahelski",
+          "slug": "chad-stahelski"
+        },
+        {
+          "name": "Donnie Yen",
+          "slug": "donnie-yen"
+        },
+        {
+          "name": "High Table",
+          "slug": "high-table"
+        },
+        {
+          "name": "John Wick",
+          "slug": "john-wick"
+        },
+        {
+          "name": "John Wick 4",
+          "slug": "john-wick-4"
+        },
+        {
+          "name": "Keanu Reeves",
+          "slug": "keanu-reeves"
+        },
+        {
+          "name": "Lance Reddick",
+          "slug": "lance-reddick"
+        },
+        {
+          "name": "Natalia Tena",
+          "slug": "natalia-tena"
+        }
+      ],
+      "description": "Muchxs dicen que las segundas partes nunca son mejores que las primeras, el rumor se concreta casi completamente en una tercera… ¿pero las cuartas partes? John Wick 4 viene a mostrar cómo manteniendo el equipo sin alterar, se puede seguir innovando y mejorando en un universo a puro tiro y cosha golda.",
+      "cover": {
+        "filename": "john_wick-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-20/john_wick-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/john_wick-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/john_wick-thumb.jpg",
+        "alt": "",
+        "bytes": 100304
+      },
+      "inlineImages": [
+        {
+          "filename": "john_wick-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/john_wick-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/john_wick-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/john_wick-04-1024x576.jpg",
+          "bytes": 53690
+        },
+        {
+          "filename": "john_wick-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/john_wick-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/john_wick-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/john_wick-02-1024x576.jpg",
+          "bytes": 120910
+        },
+        {
+          "filename": "john_wick-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/john_wick-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/john_wick-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/john_wick-03-1024x576.jpg",
+          "bytes": 103606
+        },
+        {
+          "filename": "john_wick-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/john_wick-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/john_wick-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/john_wick-01-1024x576.jpg",
+          "bytes": 112221
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Keanu Reeves modo asesino total\n\nMuchxs dicen que las segundas partes nunca son mejores que las primeras, el rumor se concreta casi completamente en una tercera… ¿pero las cuartas partes? ***John Wick 4*** viene a mostrar cómo manteniendo el equipo sin alterar, se puede seguir innovando y mejorando en un universo a puro tiro y cosha golda.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "John Wick (Keanu Reeves) descubre un camino para derrotar a La Mesa. Pero antes de poder ganar su libertad, Wick deberá enfrentarse a un nuevo enemigo con poderosas alianzas en todo el mundo; y contra las fuerzas que convierten a viejos amigos en enemigos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El mundo del entretenimiento actual ama las sagas, cuantas más películas se puedan realizar con la posibilidad de tener a un público cautivo y de esa manera tener un piso de recaudación asegurado es el sueño húmedo de todos los productores ejecutivos en occidente. Esto termina perjudicando a las obras, porque se repiten y evitan desviarse del camino para poder seguir existiendo. ¿Pero qué pasaría si quienes realizan la película realmente amaran lo que hacen? Bueno, así se siente esta nueva parte del mundo del asesino amante de los cánidos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/john_wick-04-1024x576.jpg)\n\n**Keanu Reeves** está angelado, no le entra una bala como si llevara el mejor kevlar. El mundo del entretenimiento está rendido a sus pies y él sigue entregando todo de sí. Con 58 (CINCUENTA Y OCHO) años sigue trabajando lo físico con rigor y mejorando los *stunts* película a película.\n\nEl director **Chad Stahelski** (que viene del mundo de los dobles de riesgo y luego de la primera John Wick se posicionó como director) lo acompaña con soltura, creciendo cinematográficamente película a película y rodeándolo de un grupo de acompañantes que suben la vara. Como los casos de **Donnie Yen** (leyenda oriental), **Bill Skarsgård** (ex payaso asesino), **Laurence Fishburne**, **Hiroyuki Sanada**, **Shamier Anderson**, **Rina Sawayama, Scott Adkins, Ian McShane, Marko Zaror**, **Natalia Tena** y el recientemente fallecido **Lance Reddick**. Todos y cada uno de los personajes tienen su momento y se destacan.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/john_wick-02-1024x576.jpg)\n\nLa cuarta parte es la resurrección, luego que al final de la película anterior John fue ¿traicionado? por el dueño del *Continental New York* y rescatado por el dueño de las sombras de la gran ciudad… y el *Baba Yaga* se transforma en Fénix y va por todo.\n\n¿Qué esperar? Innovación en el arte de la acción con diferentes elementos, armamento, situaciones, ambientes y climas. En el camino de venganza y redención se recorren países y estéticas diferentes que realzan las escenas de acción que ya de por sí son increíbles. ¿Tenes ganas de ver una secuencia de más de cinco minutos en el Arco del Triunfo con John manejando un auto sin puertas siendo atacado por más de 20 personas? Bueno… tome buen hombre.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/john_wick-03-1024x576.jpg)\n\nEl carisma de Keanu es innegable, pero el acompañamiento… lo de Donnie Yen es maravilloso. Su personaje es complejo, carismático y humano. Es la contraparte perfecta del protagonista, y desarrolla la tragedia al máximo al ser amigos. Pero el que mueve los hilos es el recién ingresado Bill Skarsgård que le impone un halo de capricho de alta alcurnia a su control absoluto sobre las decisiones de la *High Table* y su búsqueda por volver al orden.\n\nAlgunos elementos se sienten un poco de sobra: como el del *Buscador* Shamier Anderson que parece estar para solucionar los problemas cuando es necesario y de tener un perro para nunca olvidar lo importante de estos cuatropatas en el universo de asesinos. Sacarlo de la ecuación o haber traído nuevamente a **Halle Berry** hubiese sido lo mismo a nivel resultados.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/john_wick-01-1024x576.jpg)\n\nJohn Wick 4 consigue dos hitos: consolidarse aún más a pesar de tener un bagaje de películas detrás (similar a lo que sucedió con *Rápidos y Furiosos* en su momento) pero además conseguir la imposible alquimia de mantenerte casi tres horas al borde de la tensión constante con la historia de un hombre buscando su libertad a través de piña-patada-y-armas.\n\nPorque cada elemento está cuidado: la fotografía es barroca pero precisa, imita a los lugares que atraviesa pero le da una vuelta en colores que sorprende y la imprime tridimensionalidad al espacio; las escenas de pelea son espectaculares, manejando varias técnicas y armamentos pero sin cortar demasiado dejando ver el trabajo de los artistas… y algunos chistes físicos al estilo de Buster Keaton que redondean un producto de esos que no se ven tanto: un tanque con corazón y buen hacer audiovisual."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Keanu Reeves modo asesino total\n\nMuchxs dicen que las segundas partes nunca son mejores que las primeras, el rumor se concreta casi completamente en una tercera… ¿pero las cuartas partes? ***John Wick 4*** viene a mostrar cómo manteniendo el equipo sin alterar, se puede seguir innovando y mejorando en un universo a puro tiro y cosha golda.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "John Wick (Keanu Reeves) descubre un camino para derrotar a La Mesa. Pero antes de poder ganar su libertad, Wick deberá enfrentarse a un nuevo enemigo con poderosas alianzas en todo el mundo; y contra las fuerzas que convierten a viejos amigos en enemigos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El mundo del entretenimiento actual ama las sagas, cuantas más películas se puedan realizar con la posibilidad de tener a un público cautivo y de esa manera tener un piso de recaudación asegurado es el sueño húmedo de todos los productores ejecutivos en occidente. Esto termina perjudicando a las obras, porque se repiten y evitan desviarse del camino para poder seguir existiendo. ¿Pero qué pasaría si quienes realizan la película realmente amaran lo que hacen? Bueno, así se siente esta nueva parte del mundo del asesino amante de los cánidos.\n\n![]({{INLINE_IMAGE:john_wick-04-1024x576.jpg}})\n\n**Keanu Reeves** está angelado, no le entra una bala como si llevara el mejor kevlar. El mundo del entretenimiento está rendido a sus pies y él sigue entregando todo de sí. Con 58 (CINCUENTA Y OCHO) años sigue trabajando lo físico con rigor y mejorando los *stunts* película a película.\n\nEl director **Chad Stahelski** (que viene del mundo de los dobles de riesgo y luego de la primera John Wick se posicionó como director) lo acompaña con soltura, creciendo cinematográficamente película a película y rodeándolo de un grupo de acompañantes que suben la vara. Como los casos de **Donnie Yen** (leyenda oriental), **Bill Skarsgård** (ex payaso asesino), **Laurence Fishburne**, **Hiroyuki Sanada**, **Shamier Anderson**, **Rina Sawayama, Scott Adkins, Ian McShane, Marko Zaror**, **Natalia Tena** y el recientemente fallecido **Lance Reddick**. Todos y cada uno de los personajes tienen su momento y se destacan.\n\n![]({{INLINE_IMAGE:john_wick-02-1024x576.jpg}})\n\nLa cuarta parte es la resurrección, luego que al final de la película anterior John fue ¿traicionado? por el dueño del *Continental New York* y rescatado por el dueño de las sombras de la gran ciudad… y el *Baba Yaga* se transforma en Fénix y va por todo.\n\n¿Qué esperar? Innovación en el arte de la acción con diferentes elementos, armamento, situaciones, ambientes y climas. En el camino de venganza y redención se recorren países y estéticas diferentes que realzan las escenas de acción que ya de por sí son increíbles. ¿Tenes ganas de ver una secuencia de más de cinco minutos en el Arco del Triunfo con John manejando un auto sin puertas siendo atacado por más de 20 personas? Bueno… tome buen hombre.\n\n![]({{INLINE_IMAGE:john_wick-03-1024x576.jpg}})\n\nEl carisma de Keanu es innegable, pero el acompañamiento… lo de Donnie Yen es maravilloso. Su personaje es complejo, carismático y humano. Es la contraparte perfecta del protagonista, y desarrolla la tragedia al máximo al ser amigos. Pero el que mueve los hilos es el recién ingresado Bill Skarsgård que le impone un halo de capricho de alta alcurnia a su control absoluto sobre las decisiones de la *High Table* y su búsqueda por volver al orden.\n\nAlgunos elementos se sienten un poco de sobra: como el del *Buscador* Shamier Anderson que parece estar para solucionar los problemas cuando es necesario y de tener un perro para nunca olvidar lo importante de estos cuatropatas en el universo de asesinos. Sacarlo de la ecuación o haber traído nuevamente a **Halle Berry** hubiese sido lo mismo a nivel resultados.\n\n![]({{INLINE_IMAGE:john_wick-01-1024x576.jpg}})\n\nJohn Wick 4 consigue dos hitos: consolidarse aún más a pesar de tener un bagaje de películas detrás (similar a lo que sucedió con *Rápidos y Furiosos* en su momento) pero además conseguir la imposible alquimia de mantenerte casi tres horas al borde de la tensión constante con la historia de un hombre buscando su libertad a través de piña-patada-y-armas.\n\nPorque cada elemento está cuidado: la fotografía es barroca pero precisa, imita a los lugares que atraviesa pero le da una vuelta en colores que sorprende y la imprime tridimensionalidad al espacio; las escenas de pelea son espectaculares, manejando varias técnicas y armamentos pero sin cortar demasiado dejando ver el trabajo de los artistas… y algunos chistes físicos al estilo de Buster Keaton que redondean un producto de esos que no se ven tanto: un tanque con corazón y buen hacer audiovisual."
+        }
+      ]
+    },
+    {
+      "wp_id": 12738,
+      "title": "¡Shazam! La furia de los dioses: lo primero es la familia",
+      "slug": "shazam-la-furia-de-los-dioses-lo-primero-es-la-familia",
+      "originalUrl": "https://elian.neftis.tv/cine/shazam-la-furia-de-los-dioses-lo-primero-es-la-familia/",
+      "publishedAt": "2023-03-17T15:08:00.000Z",
+      "createdAt": "2023-03-17T15:08:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Billy Batson",
+          "slug": "billy-batson"
+        },
+        {
+          "name": "David F. Sandberg",
+          "slug": "david-f-sandberg"
+        },
+        {
+          "name": "dc comics",
+          "slug": "dc-comics"
+        },
+        {
+          "name": "dc universe",
+          "slug": "dc-universe"
+        },
+        {
+          "name": "james gunn",
+          "slug": "james-gunn"
+        },
+        {
+          "name": "La furia de los dioses",
+          "slug": "la-furia-de-los-dioses"
+        },
+        {
+          "name": "Mark Strong",
+          "slug": "mark-strong"
+        },
+        {
+          "name": "Ray Harryhausen",
+          "slug": "ray-harryhausen"
+        },
+        {
+          "name": "Shazam",
+          "slug": "shazam"
+        },
+        {
+          "name": "Zachary Levi",
+          "slug": "zachary-levi"
+        },
+        {
+          "name": "zack snyder",
+          "slug": "zack-snyder"
+        },
+        {
+          "name": "¡Shazam!",
+          "slug": "shazam-2"
+        }
+      ],
+      "description": "Con la espada de Damocles del reseteo a nivel narrativo de la compañía de DC luego de lo que será el Flashpoint de Andy Muschietti en algunos meses, se estrena la segunda parte del(los) superhéroe(s) más conectado con la magia en la actualidad: ¡SHAZAM!",
+      "cover": {
+        "filename": "shazam2-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-20/shazam2-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/shazam2-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/shazam2-thumb.jpg",
+        "alt": "",
+        "bytes": 133622
+      },
+      "inlineImages": [
+        {
+          "filename": "shazam2-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/shazam2-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/shazam2-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/shazam2-01-1024x576.jpg",
+          "bytes": 109012
+        },
+        {
+          "filename": "shazam2-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/shazam2-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/shazam2-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/shazam2-03-1024x576.jpg",
+          "bytes": 66569
+        },
+        {
+          "filename": "shazam2-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/shazam2-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/shazam2-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/shazam2-02-1024x576.jpg",
+          "bytes": 83108
+        },
+        {
+          "filename": "shazam2-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/shazam2-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/shazam2-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/shazam2-04-1024x576.jpg",
+          "bytes": 85493
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un niño en un mundo de hombres\n\nCon la espada de Damocles del reseteo a nivel narrativo de la compañía de DC -luego de lo que será el *Flashpoint* de **Andy Muschietti**– en algunos meses, se estrena la segunda parte del(los) superhéroe(s) más conectado con la magia en la actualidad: ¡SHAZAM!\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Dotados con los poderes de los dioses, Billy Batson y sus hermanos adoptivos aún están aprendiendo cómo hacer malabarismos entre la vida adolescente y sus alter-egos como superhéroes adultos. Pero cuando las Hijas de Atlas, un trío de antiguas diosas vengativas, llegan a la Tierra en busca de la magia que les robaron hace mucho tiempo, Billy, también conocido como Shazam, y su familia se verán envueltos en una batalla por sus superpoderes, sus vidas y el destino de su mundo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El tandem **Zachary Levi** como protagonista y **David F. Sandberg** como director habían logrado crear una cinta divertida y fuera del sentimiento medio oscureli que daba vueltas alrededor del universo DC en la era **Zack Snyder**. La primera parte de Shazam tiñó la pantalla de una ingenuidad y sorpresa, con efectos visuales muy decentes y un villano a la altura (**Mark Strong** como el **Doctor Sivana**). Era un momento de mucho caos a nivel estudio, y fue tan buena la recepción entre tanto ruido que automáticamente habilitaron una segunda parte.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/shazam2-01-1024x576.jpg)\n\nHoy las cosas no están diferentes: la llegada de **James Gunn** y el reinicio que va a tener todo este multiverso cinematográfico vuelve a interponerse en el análisis de la película. Se siente como nacida muerta: todo el tiempo (al ser un ejemplo bastante fresco de rotura de la cuarta pared y bromas al respecto del mismo universo) se hacen chistes con un mundo que a partir de Junio no existe más. Se habla del **Superman** de **Henry Cavill**, del **Aquaman** de **Jason Momoa**, la **Wonder Woman** de **Gal Gadot**… nada del **Black Adam** de **Dwayne Johnson** ni del **Batman** de **Ben Affleck**.\n\n«¿Y por qué no analizás la película en lugar de la coyuntura?» preguntarían con razón. El tema es que toda la narración deja de hablar de sí misma para posicionarse como parte de algo más grande (similar a la Fase 4 de *Marvel*), y eso mas grande ya se sabe al día de hoy terminado… Entonces, no funciona desde ese lugar. Incluso el *Deus Ex Machina* del final -totalmente descolgado- responde a la misma dinámica.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/shazam2-03-1024x576.jpg)\n\nHablando de la película en sí: villanas random, hijas de uno de los Dioses que otorgaron el poder de Shazam deciden destruir la Tierra porque en algún momento el mundo de la magia quedó desterrado del nuestro. Shazam, mientras tanto, intenta crear una fuerza de choque con sus nuevos familiares *boosteados* pero al ser tan distintos todo es complicado. Ahora, a nivel historia nada es sorpresivo, impresionante o disruptivo.\n\nLas antagonistas son tres, e intentan crear un halo de misterio con una de ellas pero es tan burdo y mal ejecutado todo que la ves venir al instante y además:\n\nSPOILER"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Sos una diosa de más de 6000 años, conoces a un nene de 15 años e interactuás con él diez / quince minutos y ¿¿¿te enamorás como si no existiese un mañana???"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "FIN DEL SPOILER\n\nLas explicaciones DE TODO las da un lápiz mágico que parece nacido de las filas de Hogwarts, mientras que el protagonista se toma TODO en joda.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/shazam2-02-1024x576.jpg)\n\nSe entiende que estamos ante un adolescente de 17 años en el cuerpo de un adulto, que además consigue poderes y -con eso- una responsabilidad. Pero ¿por qué actúa como un nene de 7 años con déficit de atención? **Billy Batson** y Shazam parecen personajes totalmente diferentes, y eso queda bastante marcado con **Darla** la hermana más pequeña: ella sí justifica su costado más *naive* y lo mantiene en ambas formas (la de niña y la de adulta).\n\nEl protagonista se pasea como bola sin manija todo el tiempo, sin preguntarse demasiado nada (salvo en «o todos juntos o nada») y no siendo el conductor de la trama, solo un elemento reactivo. Esto quita bastante épica y emoción hacia el tercer acto.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/shazam2-04-1024x576.jpg)\n\nEl tercer acto sin duda levanta la vara, no sólo a nivel de vfxs (que se ven muy trabajados) sino por una estética en los monstruos que hace recordar a **Ray Harryhausen** y funciona. Un *product placement* que da demasiado *cringe* y una situación que pone al protagonista solo frente a la villanía… dejando de lado todo lo que se buscaba comunicar desde el principio.\n\nHay dos escenas post-créditos (una continuación de la escena post-créditos de la 1, y otra que da a entender quien es el jefe hoy) y un final tiradísimo de los pelos con cameo incluido.\n\n¡Shazam! La furia de los Dioses termina siendo difusa en sus búsquedas: habla de un universo a punto de *rebootearse*, busca apuntar a un público infantil (que creo que va a encantarle) pero hacia el final busca por otro lado, y al ser pensada para mas peques, el guion cae en un trabajo que toma medio de tonto al espectador con chistes que no funcionan tanto porque se apuntan a los adultos cuando debería ser a los más chicos. Sin embargo, no pretende más que entretener y lo hace a fuerza de buenos efectos visuales y un muy bien trabajado tercer acto."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un niño en un mundo de hombres\n\nCon la espada de Damocles del reseteo a nivel narrativo de la compañía de DC -luego de lo que será el *Flashpoint* de **Andy Muschietti**– en algunos meses, se estrena la segunda parte del(los) superhéroe(s) más conectado con la magia en la actualidad: ¡SHAZAM!\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Dotados con los poderes de los dioses, Billy Batson y sus hermanos adoptivos aún están aprendiendo cómo hacer malabarismos entre la vida adolescente y sus alter-egos como superhéroes adultos. Pero cuando las Hijas de Atlas, un trío de antiguas diosas vengativas, llegan a la Tierra en busca de la magia que les robaron hace mucho tiempo, Billy, también conocido como Shazam, y su familia se verán envueltos en una batalla por sus superpoderes, sus vidas y el destino de su mundo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El tandem **Zachary Levi** como protagonista y **David F. Sandberg** como director habían logrado crear una cinta divertida y fuera del sentimiento medio oscureli que daba vueltas alrededor del universo DC en la era **Zack Snyder**. La primera parte de Shazam tiñó la pantalla de una ingenuidad y sorpresa, con efectos visuales muy decentes y un villano a la altura (**Mark Strong** como el **Doctor Sivana**). Era un momento de mucho caos a nivel estudio, y fue tan buena la recepción entre tanto ruido que automáticamente habilitaron una segunda parte.\n\n![]({{INLINE_IMAGE:shazam2-01-1024x576.jpg}})\n\nHoy las cosas no están diferentes: la llegada de **James Gunn** y el reinicio que va a tener todo este multiverso cinematográfico vuelve a interponerse en el análisis de la película. Se siente como nacida muerta: todo el tiempo (al ser un ejemplo bastante fresco de rotura de la cuarta pared y bromas al respecto del mismo universo) se hacen chistes con un mundo que a partir de Junio no existe más. Se habla del **Superman** de **Henry Cavill**, del **Aquaman** de **Jason Momoa**, la **Wonder Woman** de **Gal Gadot**… nada del **Black Adam** de **Dwayne Johnson** ni del **Batman** de **Ben Affleck**.\n\n«¿Y por qué no analizás la película en lugar de la coyuntura?» preguntarían con razón. El tema es que toda la narración deja de hablar de sí misma para posicionarse como parte de algo más grande (similar a la Fase 4 de *Marvel*), y eso mas grande ya se sabe al día de hoy terminado… Entonces, no funciona desde ese lugar. Incluso el *Deus Ex Machina* del final -totalmente descolgado- responde a la misma dinámica.\n\n![]({{INLINE_IMAGE:shazam2-03-1024x576.jpg}})\n\nHablando de la película en sí: villanas random, hijas de uno de los Dioses que otorgaron el poder de Shazam deciden destruir la Tierra porque en algún momento el mundo de la magia quedó desterrado del nuestro. Shazam, mientras tanto, intenta crear una fuerza de choque con sus nuevos familiares *boosteados* pero al ser tan distintos todo es complicado. Ahora, a nivel historia nada es sorpresivo, impresionante o disruptivo.\n\nLas antagonistas son tres, e intentan crear un halo de misterio con una de ellas pero es tan burdo y mal ejecutado todo que la ves venir al instante y además:\n\nSPOILER"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Sos una diosa de más de 6000 años, conoces a un nene de 15 años e interactuás con él diez / quince minutos y ¿¿¿te enamorás como si no existiese un mañana???"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "FIN DEL SPOILER\n\nLas explicaciones DE TODO las da un lápiz mágico que parece nacido de las filas de Hogwarts, mientras que el protagonista se toma TODO en joda.\n\n![]({{INLINE_IMAGE:shazam2-02-1024x576.jpg}})\n\nSe entiende que estamos ante un adolescente de 17 años en el cuerpo de un adulto, que además consigue poderes y -con eso- una responsabilidad. Pero ¿por qué actúa como un nene de 7 años con déficit de atención? **Billy Batson** y Shazam parecen personajes totalmente diferentes, y eso queda bastante marcado con **Darla** la hermana más pequeña: ella sí justifica su costado más *naive* y lo mantiene en ambas formas (la de niña y la de adulta).\n\nEl protagonista se pasea como bola sin manija todo el tiempo, sin preguntarse demasiado nada (salvo en «o todos juntos o nada») y no siendo el conductor de la trama, solo un elemento reactivo. Esto quita bastante épica y emoción hacia el tercer acto.\n\n![]({{INLINE_IMAGE:shazam2-04-1024x576.jpg}})\n\nEl tercer acto sin duda levanta la vara, no sólo a nivel de vfxs (que se ven muy trabajados) sino por una estética en los monstruos que hace recordar a **Ray Harryhausen** y funciona. Un *product placement* que da demasiado *cringe* y una situación que pone al protagonista solo frente a la villanía… dejando de lado todo lo que se buscaba comunicar desde el principio.\n\nHay dos escenas post-créditos (una continuación de la escena post-créditos de la 1, y otra que da a entender quien es el jefe hoy) y un final tiradísimo de los pelos con cameo incluido.\n\n¡Shazam! La furia de los Dioses termina siendo difusa en sus búsquedas: habla de un universo a punto de *rebootearse*, busca apuntar a un público infantil (que creo que va a encantarle) pero hacia el final busca por otro lado, y al ser pensada para mas peques, el guion cae en un trabajo que toma medio de tonto al espectador con chistes que no funcionan tanto porque se apuntan a los adultos cuando debería ser a los más chicos. Sin embargo, no pretende más que entretener y lo hace a fuerza de buenos efectos visuales y un muy bien trabajado tercer acto."
+        }
+      ]
+    },
+    {
+      "wp_id": 12722,
+      "title": "65: Al Borde de La Extinción – Aliens vs Dinos",
+      "slug": "65-al-borde-de-la-extincion-aliens-vs-dinos",
+      "originalUrl": "https://elian.neftis.tv/cine/65-al-borde-de-la-extincion-aliens-vs-dinos/",
+      "publishedAt": "2023-03-16T17:16:00.000Z",
+      "createdAt": "2023-03-16T17:16:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "65: Al Borde de La Extinción",
+          "slug": "65-al-borde-de-la-extincion"
+        },
+        {
+          "name": "Adam Driver",
+          "slug": "adam-driver"
+        },
+        {
+          "name": "aliens",
+          "slug": "aliens"
+        },
+        {
+          "name": "Ariana Greenblatt",
+          "slug": "ariana-greenblatt"
+        },
+        {
+          "name": "Bryan Woods",
+          "slug": "bryan-woods"
+        },
+        {
+          "name": "ciencia ficción",
+          "slug": "ciencia-ficcion-2"
+        },
+        {
+          "name": "dinosaurios",
+          "slug": "dinosaurios"
+        },
+        {
+          "name": "jurassic park",
+          "slug": "jurassic-park"
+        },
+        {
+          "name": "Scott Beck",
+          "slug": "scott-beck"
+        }
+      ],
+      "description": "Con el recuerdo de Battlefield Earth -esa película que casi hunde a John Travolta- más presente que nunca, Adam Driver es un alienígena MUUUUUUUUUY parecido a los humanos que cae en un planeta habitado por lagartijas gigantes y que (además) está por enfrentar una extinción por un meteorito. Spoiler: sí, es la Tierra hace 65 millones de años.",
+      "cover": {
+        "filename": "65-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-20/65-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/65-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/65-thumbnail.jpg",
+        "alt": "",
+        "bytes": 84327
+      },
+      "inlineImages": [
+        {
+          "filename": "65-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/65-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/65-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/65-01-1024x576.jpg",
+          "bytes": 114460
+        },
+        {
+          "filename": "65-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/65-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/65-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/65-04-1024x576.jpg",
+          "bytes": 74226
+        },
+        {
+          "filename": "65-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/65-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/65-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/65-03-1024x576.jpg",
+          "bytes": 99799
+        },
+        {
+          "filename": "65-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/65-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/65-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/65-02-1024x576.jpg",
+          "bytes": 129521
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Apurando que se viene el meteorito…\n\nCon el recuerdo de *Battlefield Earth* -esa película que casi hunde a **John Travolta**– más presente que nunca, **Adam Driver** es un alienígena MUUUUUUUUUY parecido a los humanos que cae en un planeta habitado por lagartijas gigantes y que (además) está por enfrentar una extinción por un meteorito. Spoiler: sí, es la Tierra hace 65 millones de años.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Tras una cataclísmica colisión en un planeta desconocido, el piloto Mills (Adam Driver) descubre enseguida que en realidad se encuentra varado en la Tierra… Pero sesenta y cinco millones de años atrás. Ahora, con sólo una oportunidad de ser rescatados, Mills y la única otra superviviente, Koa (Ariana Greenblatt), deben avanzar por un terreno ignoto repleto de peligrosas criaturas prehistóricas, entablando de este modo una lucha épica a fin de sobrevivir."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Es importante realizar un *disclaimer*: *Jurassic Park* es la película que me terminó enamorando del arte de las fotografías en movimiento. Fue esa vez con 10 años que entendí la maravilla de dejarte llevar por una historia en una pantalla gigante, y desde allí CUALQUIER producto con dinosaurios tendría mi cariño inicial inclaudicable. Y ***65: Al borde de la extinción*** es eso: una película de dinosaurios.\n\nA la postre estamos ante una mezcla de Battlefield Earth (esa que fue financiada por la cientología y terminó siendo un fracaso) con *After Earth* (esa del binomio **Will Smith** e hijo que terminó siendo un fracaso): es la historia de alienígenas ancestrales que se parecen muchísimos a los humanos, que viven en el futuro con herramientas muy parecidas a las nuestras actuales, y que deben sobrevivir en un mundo violento con muy pocos recursos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/65-01-1024x576.jpg)\n\nLa película se puede separar en dos facetas: a nivel espectáculo circense es muy efectiva. Los vfxs de los dinosaurios están muy logrados, todo se desarrolla en el exterior y realmente se siente como si fuese algo parecido a nuestro planeta. La acción no se detiene un segundo, y los personajes no dejan de sufrir constantemente ser huéspedes en un espacio que los quiere afuera (o adentro del estómago de alguno de sus dueños).\n\nEl otro es el sinsentido narrativo: el protagonista es un alien, una raza que vivió hace cientos de millones de años. Pero son evolutivamente IGUALES a los humanos, hablan en inglés, conciben el uso de herramientas como nosotros… ¿cuáles son las posibilidades viviendo en ambientes y tiempos tan diferentes?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/65-04-1024x576.jpg)\n\nAhora, si podemos saltar esa dificultad y entregarnos a la historia *65: Al borde de la extinción* es de esos viajes adrenalínicos de fin de semana que hacen que nuestro globo ocular es estire a la pantalla cuando aparece. Las típicas películas que aparecen en *Telefé* después de los *Simpsons*, y que a pesar de que pase el tiempo siempre tiene un cúmulo de fans. Al nivel de *2012, El día después de mañana o Día de la Independencia*… ¿son buenas o malas películas? No lo sabemos, pero no podemos dejar de verlas cuando aparecen.\n\nEl link con After Earth no es gratuito, ya que Driver no es el único protagonista. Lo secunda **Koa**, una extraterrestre que no habla inglés, de tez más oscura y que por lo tanto no conoce de tecnología y confía en brebajes y demases (hay algo de personaje en este cúmulo de xenofobia y lugares comunes). Sin embargo, la relación entre ellos es lo que guía la historia y la convierte en efectiva: realmente nos preocupa lo que pueda pasarles a los personajes, algo escencial para conectar con lo que estamos viendo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/65-03-1024x576.jpg)\n\nEl protagonista le miente a la pequeña para que vaya con él a la punta de una montaña a encontrar la única cápsula de escape disponible, el resto se destruyó con el choque de la nave… además de todas las personas fallecidas. En el medio, una situación que al principio se trata de manera sutil y luego cae en lo obvio sobre el personaje de Adam Driver… un elemento que mejor tratado desde el guion podría haberle sumado mucho a la historia.\n\nUna historia que como dije antes, no para un segundo. Como si se tratase de un videojuego los personajes caen en un espacio físico nuevo (selva, páramo, pantano, cueva, montaña) y se ven perseguidos por diferentes tipos de dinosaurios. Hay muchos *jump scares*, tiro y cosha golda hasta que por azar o suerte logran pasar de nivel… para volver a encontrarse con algo al instante. No pueden ni dormir ni relajarse a tomar líquido sin que los ataque desde una lagartija gigante, a un mosquito gigante o una oruga venenosa.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/65-02-1024x576.jpg)\n\n*65: Al borde de la extinción* no es una excelente película, insulta bastante la inteligencia del espectador y tiene lugares comunes yanquis bastante maleducados. Sin embargo, no busca ser más de lo que es: una película pochoclera, con grandes efectos visuales, y diseño de dinosaurios que escapan levemente de lo que propuso Steven Spielberg con Jurassic Park. Una historia sobre un padre que perdió todo queriendo salvar a una niña que se quedó sola en el mundo. Todo esto, mientras un meteorito gigante se acerca con prisa, y cada uno de los elementos del ambiente busca eliminarlos."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Apurando que se viene el meteorito…\n\nCon el recuerdo de *Battlefield Earth* -esa película que casi hunde a **John Travolta**– más presente que nunca, **Adam Driver** es un alienígena MUUUUUUUUUY parecido a los humanos que cae en un planeta habitado por lagartijas gigantes y que (además) está por enfrentar una extinción por un meteorito. Spoiler: sí, es la Tierra hace 65 millones de años.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Tras una cataclísmica colisión en un planeta desconocido, el piloto Mills (Adam Driver) descubre enseguida que en realidad se encuentra varado en la Tierra… Pero sesenta y cinco millones de años atrás. Ahora, con sólo una oportunidad de ser rescatados, Mills y la única otra superviviente, Koa (Ariana Greenblatt), deben avanzar por un terreno ignoto repleto de peligrosas criaturas prehistóricas, entablando de este modo una lucha épica a fin de sobrevivir."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Es importante realizar un *disclaimer*: *Jurassic Park* es la película que me terminó enamorando del arte de las fotografías en movimiento. Fue esa vez con 10 años que entendí la maravilla de dejarte llevar por una historia en una pantalla gigante, y desde allí CUALQUIER producto con dinosaurios tendría mi cariño inicial inclaudicable. Y ***65: Al borde de la extinción*** es eso: una película de dinosaurios.\n\nA la postre estamos ante una mezcla de Battlefield Earth (esa que fue financiada por la cientología y terminó siendo un fracaso) con *After Earth* (esa del binomio **Will Smith** e hijo que terminó siendo un fracaso): es la historia de alienígenas ancestrales que se parecen muchísimos a los humanos, que viven en el futuro con herramientas muy parecidas a las nuestras actuales, y que deben sobrevivir en un mundo violento con muy pocos recursos.\n\n![]({{INLINE_IMAGE:65-01-1024x576.jpg}})\n\nLa película se puede separar en dos facetas: a nivel espectáculo circense es muy efectiva. Los vfxs de los dinosaurios están muy logrados, todo se desarrolla en el exterior y realmente se siente como si fuese algo parecido a nuestro planeta. La acción no se detiene un segundo, y los personajes no dejan de sufrir constantemente ser huéspedes en un espacio que los quiere afuera (o adentro del estómago de alguno de sus dueños).\n\nEl otro es el sinsentido narrativo: el protagonista es un alien, una raza que vivió hace cientos de millones de años. Pero son evolutivamente IGUALES a los humanos, hablan en inglés, conciben el uso de herramientas como nosotros… ¿cuáles son las posibilidades viviendo en ambientes y tiempos tan diferentes?\n\n![]({{INLINE_IMAGE:65-04-1024x576.jpg}})\n\nAhora, si podemos saltar esa dificultad y entregarnos a la historia *65: Al borde de la extinción* es de esos viajes adrenalínicos de fin de semana que hacen que nuestro globo ocular es estire a la pantalla cuando aparece. Las típicas películas que aparecen en *Telefé* después de los *Simpsons*, y que a pesar de que pase el tiempo siempre tiene un cúmulo de fans. Al nivel de *2012, El día después de mañana o Día de la Independencia*… ¿son buenas o malas películas? No lo sabemos, pero no podemos dejar de verlas cuando aparecen.\n\nEl link con After Earth no es gratuito, ya que Driver no es el único protagonista. Lo secunda **Koa**, una extraterrestre que no habla inglés, de tez más oscura y que por lo tanto no conoce de tecnología y confía en brebajes y demases (hay algo de personaje en este cúmulo de xenofobia y lugares comunes). Sin embargo, la relación entre ellos es lo que guía la historia y la convierte en efectiva: realmente nos preocupa lo que pueda pasarles a los personajes, algo escencial para conectar con lo que estamos viendo.\n\n![]({{INLINE_IMAGE:65-03-1024x576.jpg}})\n\nEl protagonista le miente a la pequeña para que vaya con él a la punta de una montaña a encontrar la única cápsula de escape disponible, el resto se destruyó con el choque de la nave… además de todas las personas fallecidas. En el medio, una situación que al principio se trata de manera sutil y luego cae en lo obvio sobre el personaje de Adam Driver… un elemento que mejor tratado desde el guion podría haberle sumado mucho a la historia.\n\nUna historia que como dije antes, no para un segundo. Como si se tratase de un videojuego los personajes caen en un espacio físico nuevo (selva, páramo, pantano, cueva, montaña) y se ven perseguidos por diferentes tipos de dinosaurios. Hay muchos *jump scares*, tiro y cosha golda hasta que por azar o suerte logran pasar de nivel… para volver a encontrarse con algo al instante. No pueden ni dormir ni relajarse a tomar líquido sin que los ataque desde una lagartija gigante, a un mosquito gigante o una oruga venenosa.\n\n![]({{INLINE_IMAGE:65-02-1024x576.jpg}})\n\n*65: Al borde de la extinción* no es una excelente película, insulta bastante la inteligencia del espectador y tiene lugares comunes yanquis bastante maleducados. Sin embargo, no busca ser más de lo que es: una película pochoclera, con grandes efectos visuales, y diseño de dinosaurios que escapan levemente de lo que propuso Steven Spielberg con Jurassic Park. Una historia sobre un padre que perdió todo queriendo salvar a una niña que se quedó sola en el mundo. Todo esto, mientras un meteorito gigante se acerca con prisa, y cada uno de los elementos del ambiente busca eliminarlos."
+        }
+      ]
+    },
+    {
+      "wp_id": 12719,
+      "title": "Creed III: largando las rueditas de la bicicleta",
+      "slug": "creed-iii-largando-las-rueditas-de-la-bicicleta",
+      "originalUrl": "https://elian.neftis.tv/cine/creed-iii-largando-las-rueditas-de-la-bicicleta/",
+      "publishedAt": "2023-03-02T22:19:00.000Z",
+      "createdAt": "2023-03-02T22:19:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Adonis Creed",
+          "slug": "adonis-creed"
+        },
+        {
+          "name": "Creed III",
+          "slug": "creed-iii"
+        },
+        {
+          "name": "Damian Anderson",
+          "slug": "damian-anderson"
+        },
+        {
+          "name": "Jonathan Majors",
+          "slug": "jonathan-majors"
+        },
+        {
+          "name": "Michael B. Jordan",
+          "slug": "michael-b-jordan"
+        },
+        {
+          "name": "Rocky Balboa",
+          "slug": "rocky-balboa"
+        },
+        {
+          "name": "Sly Stallone",
+          "slug": "sly-stallone"
+        }
+      ],
+      "description": "Parecía algo impensado: tener entre nosotros una tercera parte de un spin-off que buscaba seguir juntando los dólares que dejaba un ya avejentado Rocky Balboa. Y viene cargado de varias novedades: ni un ápice de presencia de Sly Stallone, y la dirección de su protagonista. Hoy nos toca hablar de Creed III.",
+      "cover": {
+        "filename": "creed3_thumb.jpg",
+        "localPath": "cms/data/uploads/batch-20/creed3_thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/creed3_thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/creed3_thumb.jpg",
+        "alt": "",
+        "bytes": 73710
+      },
+      "inlineImages": [
+        {
+          "filename": "creed3_02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/creed3_02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/creed3_02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/creed3_02-1024x576.jpg",
+          "bytes": 46611
+        },
+        {
+          "filename": "creed3_01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/creed3_01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/creed3_01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/creed3_01-1024x576.jpg",
+          "bytes": 57767
+        },
+        {
+          "filename": "creed3_03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/creed3_03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/creed3_03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/creed3_03-1024x576.jpg",
+          "bytes": 55341
+        },
+        {
+          "filename": "creed3_04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/creed3_04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/creed3_04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/creed3_04-1024x576.jpg",
+          "bytes": 44585
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Los caminos de la vida no son lo que yo esperaba…\n\nParecía algo impensado: tener entre nosotros una tercera parte de un *spin-off* que buscaba seguir juntando los dólares que dejaba un ya avejentado **Rocky Balboa**. Y viene cargado de varias novedades: ni un ápice de presencia de **Sly Stallone**, y la dirección de su protagonista. Hoy nos toca hablar de ***Creed III***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después de dominar el mundo del boxeo, Adonis Creed ha progresado tanto en su carrera como en su vida familiar. Cuando Damian (Jonathan Majors), un amigo de la infancia y antiguo prodigio del boxeo, reaparece después de cumplir una larga condena en prisión, Adonis Creed quiere demostrar que merece una oportunidad en el ring. El enfrentamiento entre estos antiguos amigos es algo más que una simple pelea. Para ajustar cuentas, Adonis debe arriesgar su futuro para enfrentarse a Damian, un boxeador que no tiene nada que perder."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay algo en la figura del héroe imposible que ante una situación de vulnerabilidad logra sobreponerse y dar un paso al frente, los yanquis -a los que les gusta ponerle nombre cool a todo- lo llaman el *underdog*. Y uno de los que primero vienen a la mente es el *Italian Stallion* Rocky Balboa, un personaje que tiene mucho de su protagonista (no olvidemos que el guion de la primera lo escribió Stallone y ganó un Oscar), mucho de la historia de protagonistas del deporte (como el caso de **Chuck Wepner**), pero sobre todas las cosas: de lo que generó el público con el personaje que llevaron a más de SEIS secuelas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/creed3_02-1024x576.jpg)\n\nPero llegó *Creed* en 2015 -seis años despues del estreno de *Rocky Balboa*– para intentar seguir coleccionando millones de dólares, apalancándose en la figura del héroe original (un Sly mega querible) e intentando forjar a una nueva generación en la piel de **Adonis Creed**, hijo del gran **Apollo**.\n\nEsto se llevó al paroxismo en *Creed II* (2018) que termina siendo una suerte de secuela directa de *Rocky IV* (por quien suscribe: la mejor de todas) y que enfrenta al nuevo héroe con el hijo de **Iván Drago**. Pero todo tiene un final, y todo termina… y para la tercera parte Stallone no está.\n\nY llegamos hasta este punto sin hablar de **Michael B. Jordan**, protagonista y en este caso director… porque acá es cuando comienzan los golpes.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/creed3_01-1024x576.jpg)\n\nDirigir y actuar no es una tarea sencilla, Stallone la llevo adelante en muchísimas de las secuelas, pero siempre demostrando que el amor que tenía por su historia lo llevaba a conocer al dedillo cómo se puede contar.\n\nJordan se metió en una complicada: no sólo en soltarle las rueditas a la bici, sino en hacerlo sin un Sly que te vaya llevando y te suelte cuando ya tenés envión. Con muchas reminiscencias al anime (del que se declara fanático), el director sumó niveles de dificultad al grabar cosas con cámaras de IMAX. O sea: primera vez como director, siendo también protagonista, sin mentor y con tecnología complicada… hay que subirse al ring así.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/creed3_03-1024x576.jpg)\n\nPero todos y todas sabemos que un héroe está definido por sobre todas las cosas por su antagonista, y en este caso es uno de los puntos álgidos de la película: el **Damian Anderson** (Dame para los amigos) de **Jonathan Majors**. El actor nos tiene acostumbrados y acostumbradas a encontrar tridimensionalidad a través de la mirada, los silencios y su postura corporal; encontrar entonces un personaje oscuro que venga del mundo pugilístico es casi un regalo divino… y lo sabe aprovechar.\n\nEl contrincante es sin duda lo mejor de la película: nos hace odiarlo y amarlo, y nos demuestra cuan grises pueden ser las situaciones cuando se trata de insertar a personas que estuvieron dentro de una cárcel. Las costumbras, las malas amistades, la inserción laboral… aunque todo esté puesto en dosis pequeñas, está ahí en la mirada y los momentos de Major.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/creed3_04-1024x576.jpg)\n\nEl mundo familiar del protagonista es dejado en segundo plano, aunque cuando aparecen su esposa e hija todo se vuelve mucho más humano y «real».\n\nY volvemos al meollo de la cuestión: es posible que a Jordan la tarea le haya quedado muy grande. Con un primer acto muy bien llevado todo hace augurar cosas buenas, pero luego de la presentación de Dame todo se viene abajo con lugares comunes y una repetición de fórmulas sin mucha vida. El director parece haber estudiado la estructura tan conocida de las últimas seis Rocky e intentó imitarlas, sin la experiencia o la pasión de su antecesor. Eso se traduce en una suerte de ánima incorpórea que tira golpes al aire. Es imperdonable que estemos ante la secuencia de montaje de entrenamiento más pobre de la franquicia, y que el tema de fondo del abuso no se haya llevado a donde todos imaginamos que fue.\n\nSin embargo, con buenas escenas de golpes y una historia que nos gusta que nos la cuenten una y otra vez hasta el hartazgo, Creed III es de esas películas que si las enganchas un finde en el televisor, te la quedás mirando hasta el final."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Los caminos de la vida no son lo que yo esperaba…\n\nParecía algo impensado: tener entre nosotros una tercera parte de un *spin-off* que buscaba seguir juntando los dólares que dejaba un ya avejentado **Rocky Balboa**. Y viene cargado de varias novedades: ni un ápice de presencia de **Sly Stallone**, y la dirección de su protagonista. Hoy nos toca hablar de ***Creed III***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después de dominar el mundo del boxeo, Adonis Creed ha progresado tanto en su carrera como en su vida familiar. Cuando Damian (Jonathan Majors), un amigo de la infancia y antiguo prodigio del boxeo, reaparece después de cumplir una larga condena en prisión, Adonis Creed quiere demostrar que merece una oportunidad en el ring. El enfrentamiento entre estos antiguos amigos es algo más que una simple pelea. Para ajustar cuentas, Adonis debe arriesgar su futuro para enfrentarse a Damian, un boxeador que no tiene nada que perder."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay algo en la figura del héroe imposible que ante una situación de vulnerabilidad logra sobreponerse y dar un paso al frente, los yanquis -a los que les gusta ponerle nombre cool a todo- lo llaman el *underdog*. Y uno de los que primero vienen a la mente es el *Italian Stallion* Rocky Balboa, un personaje que tiene mucho de su protagonista (no olvidemos que el guion de la primera lo escribió Stallone y ganó un Oscar), mucho de la historia de protagonistas del deporte (como el caso de **Chuck Wepner**), pero sobre todas las cosas: de lo que generó el público con el personaje que llevaron a más de SEIS secuelas.\n\n![]({{INLINE_IMAGE:creed3_02-1024x576.jpg}})\n\nPero llegó *Creed* en 2015 -seis años despues del estreno de *Rocky Balboa*– para intentar seguir coleccionando millones de dólares, apalancándose en la figura del héroe original (un Sly mega querible) e intentando forjar a una nueva generación en la piel de **Adonis Creed**, hijo del gran **Apollo**.\n\nEsto se llevó al paroxismo en *Creed II* (2018) que termina siendo una suerte de secuela directa de *Rocky IV* (por quien suscribe: la mejor de todas) y que enfrenta al nuevo héroe con el hijo de **Iván Drago**. Pero todo tiene un final, y todo termina… y para la tercera parte Stallone no está.\n\nY llegamos hasta este punto sin hablar de **Michael B. Jordan**, protagonista y en este caso director… porque acá es cuando comienzan los golpes.\n\n![]({{INLINE_IMAGE:creed3_01-1024x576.jpg}})\n\nDirigir y actuar no es una tarea sencilla, Stallone la llevo adelante en muchísimas de las secuelas, pero siempre demostrando que el amor que tenía por su historia lo llevaba a conocer al dedillo cómo se puede contar.\n\nJordan se metió en una complicada: no sólo en soltarle las rueditas a la bici, sino en hacerlo sin un Sly que te vaya llevando y te suelte cuando ya tenés envión. Con muchas reminiscencias al anime (del que se declara fanático), el director sumó niveles de dificultad al grabar cosas con cámaras de IMAX. O sea: primera vez como director, siendo también protagonista, sin mentor y con tecnología complicada… hay que subirse al ring así.\n\n![]({{INLINE_IMAGE:creed3_03-1024x576.jpg}})\n\nPero todos y todas sabemos que un héroe está definido por sobre todas las cosas por su antagonista, y en este caso es uno de los puntos álgidos de la película: el **Damian Anderson** (Dame para los amigos) de **Jonathan Majors**. El actor nos tiene acostumbrados y acostumbradas a encontrar tridimensionalidad a través de la mirada, los silencios y su postura corporal; encontrar entonces un personaje oscuro que venga del mundo pugilístico es casi un regalo divino… y lo sabe aprovechar.\n\nEl contrincante es sin duda lo mejor de la película: nos hace odiarlo y amarlo, y nos demuestra cuan grises pueden ser las situaciones cuando se trata de insertar a personas que estuvieron dentro de una cárcel. Las costumbras, las malas amistades, la inserción laboral… aunque todo esté puesto en dosis pequeñas, está ahí en la mirada y los momentos de Major.\n\n![]({{INLINE_IMAGE:creed3_04-1024x576.jpg}})\n\nEl mundo familiar del protagonista es dejado en segundo plano, aunque cuando aparecen su esposa e hija todo se vuelve mucho más humano y «real».\n\nY volvemos al meollo de la cuestión: es posible que a Jordan la tarea le haya quedado muy grande. Con un primer acto muy bien llevado todo hace augurar cosas buenas, pero luego de la presentación de Dame todo se viene abajo con lugares comunes y una repetición de fórmulas sin mucha vida. El director parece haber estudiado la estructura tan conocida de las últimas seis Rocky e intentó imitarlas, sin la experiencia o la pasión de su antecesor. Eso se traduce en una suerte de ánima incorpórea que tira golpes al aire. Es imperdonable que estemos ante la secuencia de montaje de entrenamiento más pobre de la franquicia, y que el tema de fondo del abuso no se haya llevado a donde todos imaginamos que fue.\n\nSin embargo, con buenas escenas de golpes y una historia que nos gusta que nos la cuenten una y otra vez hasta el hartazgo, Creed III es de esas películas que si las enganchas un finde en el televisor, te la quedás mirando hasta el final."
+        }
+      ]
+    },
+    {
+      "wp_id": 12688,
+      "title": "Avatar – El camino del agua: Pitufos con snorkel",
+      "slug": "avatar-el-camino-del-agua-pitufos-con-snorkel",
+      "originalUrl": "https://elian.neftis.tv/cine/avatar-el-camino-del-agua-pitufos-con-snorkel/",
+      "publishedAt": "2022-12-15T14:36:00.000Z",
+      "createdAt": "2022-12-15T14:36:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Avatar",
+          "slug": "avatar"
+        },
+        {
+          "name": "Avatar - El Camino del Agua",
+          "slug": "avatar-el-camino-del-agua-2"
+        },
+        {
+          "name": "Avatar 2",
+          "slug": "avatar-2"
+        },
+        {
+          "name": "Avatar: El Camino del Agua",
+          "slug": "avatar-el-camino-del-agua"
+        },
+        {
+          "name": "El Camino del Agua",
+          "slug": "el-camino-del-agua"
+        },
+        {
+          "name": "James Cameron",
+          "slug": "james-cameron"
+        }
+      ],
+      "description": "El tiempo todo lo destruye, y lo mismo sucede con el agua. 13 años después volvemos a encontrarnos con los Pitufos sobre hormonados que surgieron de la mente de quien realizó varias de las mejores películas de la historia. ¿Sigue intacta la magia?",
+      "cover": {
+        "filename": "avatar-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-20/avatar-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/avatar-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/avatar-thumb.jpg",
+        "alt": "",
+        "bytes": 172215
+      },
+      "inlineImages": [
+        {
+          "filename": "avatar03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/avatar03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/avatar03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/avatar03-1024x576.jpg",
+          "bytes": 73765
+        },
+        {
+          "filename": "avatar01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/avatar01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/avatar01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/avatar01-1024x576.jpg",
+          "bytes": 110334
+        },
+        {
+          "filename": "avatar02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/avatar02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/avatar02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/avatar02-1024x576.jpg",
+          "bytes": 99200
+        },
+        {
+          "filename": "avatar04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/avatar04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/avatar04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/avatar04-1024x576.jpg",
+          "bytes": 115998
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El abismo de la forma del agua\n\nEl tiempo todo lo destruye… el mismo fenómeno se da con el agua. 13 años después volvemos a encontrarnos con los Pitufos sobre hormonados que surgieron de la mente de quien realizó varias de las mejores películas de la historia. ¿Sigue intacta la magia? Vamos a sumergirnos en ***Avatar: El camino del agua***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Jake y Neytiri han formado una familia y se dedican a la crianza de sus hijos hasta que, para proteger a su familia, se ven obligados a dejar su hogar. Los Sully viajan a través de los vastos confines de Pandora y llegan al territorio del clan Metkayina, que vive en armonía con los océanos que los rodean. Allí, los Sully deben aprender a navegar tanto en el peligroso mundo del agua como en la incomodidad de ganarse la aceptación de su nueva comunidad."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**James Cameron** revolucionó el cine y la cultura pop en 2009 con la que fue la película más recaudadora de la historia hasta que llegaron los superhéroes. Pasaron 84 años, pero llegó su secuela que nos lleva de *Pandora* a un nuevo elemento: el agua.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/avatar03-1024x576.jpg)\n\nExpectativas. Esa parece ser la palabra clave en este caso. Cómo sucedió hace exactamente un año con *Spiderman: No Way Home*, estamos ante el evento cinematográfico del año; incluso por sus implicancias podríamos decir de los últimos diez años.\n\nEso nos posiciona desde otro lugar como espectadores. Nos pasó lo mismo cuando fuimos a ver la segunda de *Matrix*, o *Avengers: Endgame*, una vez que una película rompe el paradigma establecido su continuación reviste una responsabilidad inherente a ella misma al estar navegando en las intrincadas mareas de la cultura popular. Y eso pocas veces da resultados positivos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/avatar01-1024x576.jpg)\n\nLa continuación de Avatar es visualmente magnífica. Un espectáculo en sí mismo, más si tienen la posibilidad de verla en IMAX; no encontré más de 3 efectos que por la complejidad parecían más cercano a gráficos de PS5… ¿el resto? Una maravilla técnica incomparable.\n\n¿Pero eso es lo que importa? En tiempos de desafíos técnicos constantes, donde todo parece posible en términos de vfxs, las diferencias radican en lo que se cuenta y como el público empatiza con los personajes. Esta continuación nace con el diagnóstico de nuevas secuelas ya realizadas, haciéndola en su ADN más cercana al multiverso superheroico que a su primera parte. No estamos contando una historia, sino un capítulo en algo más grande. Y eso hace perder el foco de lo que se narra.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/avatar02-1024x576.jpg)\n\nAvatar: El camino del agua arranca varios años después de la primera, con reencarnaciones, gente que vuelve de la muerte y una nueva familia a la que conocer. Todo esto, se condensa en una voz en off e imágenes que recuerdan al inicio de *T2: Judgement Day*, luego de eso los personajes principales arrancan en otro lugar.\n\nY cómo *Dorothy*, ya no estamos en *Kansas*. Pero nos gustaba Kansas, y queríamos conocer más. Bueno, todo lo que conocías ya no existe. Ni siquiera las características de sus protagonistas. Mientras **Neytiri** (**Zoe Saldaña**) mantiene su personalidad, la paternidad de **Jake** (**Sam Worthington**) le juega una mala pasada reconvirtiendo al personaje y haciéndolo navegar en la incertidumbre hasta el último plano de la película.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/avatar04-1024x576.jpg)\n\nLa nueva generación lleva y trae la acción (encarnados en personajes arquetípicos sacados de las *Tortugas Ninjas*) pero nunca terminan de asentarse. Incluso, es todo medio predecible llevando a imaginar el futuro de cada uno de ellos y adivinándolo.\n\nLas preocupaciones de Cameron siguen intactas: el océano y el agua como lugar de misterio y amor (*Abbys*), la secuencia larguísima de acción en un barco en destrucción hundiéndose (*Titanic*), el destino en las nuevas generaciones (la ya nombrada T2) más su preocupación por el ecocidio y la agenda progre de Disney. En algunos casos, este punto que debería ser de vital importancia, se vuelve tan obvio y acentuado que hasta da *mersa*.\n\nAvatar: El camino del agua es un show, un espectáculo, un evento cinematográfico que forma parte de una Hidra que va agregando narrativas (ahora parece que va a haber un comic sobre lo que sucede entre la primera y la segunda parte) y que pone a James Cameron en la responsabilidad de contar historias o querer seguir siendo el director más taquillero de la historia. Esperemos que una ola de soberbia no arrastre todos sus logros alcanzados."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El abismo de la forma del agua\n\nEl tiempo todo lo destruye… el mismo fenómeno se da con el agua. 13 años después volvemos a encontrarnos con los Pitufos sobre hormonados que surgieron de la mente de quien realizó varias de las mejores películas de la historia. ¿Sigue intacta la magia? Vamos a sumergirnos en ***Avatar: El camino del agua***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Jake y Neytiri han formado una familia y se dedican a la crianza de sus hijos hasta que, para proteger a su familia, se ven obligados a dejar su hogar. Los Sully viajan a través de los vastos confines de Pandora y llegan al territorio del clan Metkayina, que vive en armonía con los océanos que los rodean. Allí, los Sully deben aprender a navegar tanto en el peligroso mundo del agua como en la incomodidad de ganarse la aceptación de su nueva comunidad."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**James Cameron** revolucionó el cine y la cultura pop en 2009 con la que fue la película más recaudadora de la historia hasta que llegaron los superhéroes. Pasaron 84 años, pero llegó su secuela que nos lleva de *Pandora* a un nuevo elemento: el agua.\n\n![]({{INLINE_IMAGE:avatar03-1024x576.jpg}})\n\nExpectativas. Esa parece ser la palabra clave en este caso. Cómo sucedió hace exactamente un año con *Spiderman: No Way Home*, estamos ante el evento cinematográfico del año; incluso por sus implicancias podríamos decir de los últimos diez años.\n\nEso nos posiciona desde otro lugar como espectadores. Nos pasó lo mismo cuando fuimos a ver la segunda de *Matrix*, o *Avengers: Endgame*, una vez que una película rompe el paradigma establecido su continuación reviste una responsabilidad inherente a ella misma al estar navegando en las intrincadas mareas de la cultura popular. Y eso pocas veces da resultados positivos.\n\n![]({{INLINE_IMAGE:avatar01-1024x576.jpg}})\n\nLa continuación de Avatar es visualmente magnífica. Un espectáculo en sí mismo, más si tienen la posibilidad de verla en IMAX; no encontré más de 3 efectos que por la complejidad parecían más cercano a gráficos de PS5… ¿el resto? Una maravilla técnica incomparable.\n\n¿Pero eso es lo que importa? En tiempos de desafíos técnicos constantes, donde todo parece posible en términos de vfxs, las diferencias radican en lo que se cuenta y como el público empatiza con los personajes. Esta continuación nace con el diagnóstico de nuevas secuelas ya realizadas, haciéndola en su ADN más cercana al multiverso superheroico que a su primera parte. No estamos contando una historia, sino un capítulo en algo más grande. Y eso hace perder el foco de lo que se narra.\n\n![]({{INLINE_IMAGE:avatar02-1024x576.jpg}})\n\nAvatar: El camino del agua arranca varios años después de la primera, con reencarnaciones, gente que vuelve de la muerte y una nueva familia a la que conocer. Todo esto, se condensa en una voz en off e imágenes que recuerdan al inicio de *T2: Judgement Day*, luego de eso los personajes principales arrancan en otro lugar.\n\nY cómo *Dorothy*, ya no estamos en *Kansas*. Pero nos gustaba Kansas, y queríamos conocer más. Bueno, todo lo que conocías ya no existe. Ni siquiera las características de sus protagonistas. Mientras **Neytiri** (**Zoe Saldaña**) mantiene su personalidad, la paternidad de **Jake** (**Sam Worthington**) le juega una mala pasada reconvirtiendo al personaje y haciéndolo navegar en la incertidumbre hasta el último plano de la película.\n\n![]({{INLINE_IMAGE:avatar04-1024x576.jpg}})\n\nLa nueva generación lleva y trae la acción (encarnados en personajes arquetípicos sacados de las *Tortugas Ninjas*) pero nunca terminan de asentarse. Incluso, es todo medio predecible llevando a imaginar el futuro de cada uno de ellos y adivinándolo.\n\nLas preocupaciones de Cameron siguen intactas: el océano y el agua como lugar de misterio y amor (*Abbys*), la secuencia larguísima de acción en un barco en destrucción hundiéndose (*Titanic*), el destino en las nuevas generaciones (la ya nombrada T2) más su preocupación por el ecocidio y la agenda progre de Disney. En algunos casos, este punto que debería ser de vital importancia, se vuelve tan obvio y acentuado que hasta da *mersa*.\n\nAvatar: El camino del agua es un show, un espectáculo, un evento cinematográfico que forma parte de una Hidra que va agregando narrativas (ahora parece que va a haber un comic sobre lo que sucede entre la primera y la segunda parte) y que pone a James Cameron en la responsabilidad de contar historias o querer seguir siendo el director más taquillero de la historia. Esperemos que una ola de soberbia no arrastre todos sus logros alcanzados."
+        }
+      ]
+    },
+    {
+      "wp_id": 12611,
+      "title": "37º Festival de cine de Mar del Plata – Crónica",
+      "slug": "37-festival-de-cine-de-mar-del-plata-cronica",
+      "originalUrl": "https://elian.neftis.tv/cine/37-festival-de-cine-de-mar-del-plata-cronica/",
+      "publishedAt": "2022-11-14T22:39:00.000Z",
+      "createdAt": "2022-11-14T22:39:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "37º festival de cine de mar del plata",
+          "slug": "37o-festival-de-cine-de-mar-del-plata"
+        },
+        {
+          "name": "Algo que pasó en Año Nuevo",
+          "slug": "algo-que-paso-en-ano-nuevo"
+        },
+        {
+          "name": "As bestas",
+          "slug": "as-bestas"
+        },
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "El último hereje",
+          "slug": "el-ultimo-hereje"
+        },
+        {
+          "name": "festival",
+          "slug": "festival"
+        },
+        {
+          "name": "festival de cine",
+          "slug": "festival-de-cine"
+        },
+        {
+          "name": "Festival de cine de Mar del Plata",
+          "slug": "festival-de-cine-de-mar-del-plata"
+        },
+        {
+          "name": "guillermo del toro",
+          "slug": "guillermo-del-toro"
+        },
+        {
+          "name": "Häxan",
+          "slug": "haxan"
+        },
+        {
+          "name": "Huesera",
+          "slug": "huesera"
+        },
+        {
+          "name": "La hora de los brujos",
+          "slug": "la-hora-de-los-brujos"
+        },
+        {
+          "name": "Legiones",
+          "slug": "legiones"
+        },
+        {
+          "name": "Mar del Plata",
+          "slug": "mar-del-plata"
+        },
+        {
+          "name": "Me encontrarás en lo profundo del abismo",
+          "slug": "me-encontraras-en-lo-profundo-del-abismo"
+        },
+        {
+          "name": "Pinocho",
+          "slug": "pinocho"
+        },
+        {
+          "name": "Pinocho de Guillermo del Toro",
+          "slug": "pinocho-de-guillermo-del-toro"
+        },
+        {
+          "name": "Plaga zombie",
+          "slug": "plaga-zombie"
+        },
+        {
+          "name": "Project Wolf Hunting",
+          "slug": "project-wolf-hunting"
+        },
+        {
+          "name": "The five devils",
+          "slug": "the-five-devils"
+        },
+        {
+          "name": "Un millón de zombies",
+          "slug": "un-millon-de-zombies"
+        }
+      ],
+      "description": "El Festival de Mar del Plata siempre es el lugar en donde encontrarse con esas películas que son tendencia en otros festivales del mundo, además de algunas sorpresas nacionales. Este año fuimos de visita, y disfrutamos de esta fiesta del cine.",
+      "cover": {
+        "filename": "MDP-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-20/MDP-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/MDP-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/MDP-thumb.jpg",
+        "alt": "",
+        "bytes": 224829
+      },
+      "inlineImages": [
+        {
+          "filename": "algo-que-paso01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/algo-que-paso01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/algo-que-paso01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/algo-que-paso01-1024x576.jpg",
+          "bytes": 69452
+        },
+        {
+          "filename": "as-bestas01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/as-bestas01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/as-bestas01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/as-bestas01-1024x576.jpg",
+          "bytes": 106776
+        },
+        {
+          "filename": "el-ultimo-hereje-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el-ultimo-hereje-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-ultimo-hereje-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/el-ultimo-hereje-1024x576.jpg",
+          "bytes": 77951
+        },
+        {
+          "filename": "haxan01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/haxan01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/haxan01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/haxan01-1024x576.jpg",
+          "bytes": 103623
+        },
+        {
+          "filename": "huesera01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/huesera01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/huesera01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/huesera01-1024x576.jpg",
+          "bytes": 38842
+        },
+        {
+          "filename": "la-hora-de-los-brujos01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/la-hora-de-los-brujos01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/la-hora-de-los-brujos01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/la-hora-de-los-brujos01-1024x576.jpg",
+          "bytes": 30318
+        },
+        {
+          "filename": "legiones01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/legiones01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/legiones01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/legiones01-1024x576.jpg",
+          "bytes": 46515
+        },
+        {
+          "filename": "abismo01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/abismo01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/abismo01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/abismo01-1024x576.jpg",
+          "bytes": 44638
+        },
+        {
+          "filename": "pinocho01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/pinocho01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/pinocho01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/pinocho01-1024x576.jpg",
+          "bytes": 89873
+        },
+        {
+          "filename": "project-wolf-hunting01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/project-wolf-hunting01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/project-wolf-hunting01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/project-wolf-hunting01-1024x576.jpg",
+          "bytes": 120432
+        },
+        {
+          "filename": "the-five-devils-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/the-five-devils-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/the-five-devils-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/the-five-devils-1024x576.jpg",
+          "bytes": 56518
+        },
+        {
+          "filename": "un-millon-de-zombies01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/un-millon-de-zombies01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/un-millon-de-zombies01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/un-millon-de-zombies01-1024x576.jpg",
+          "bytes": 30365
+        },
+        {
+          "filename": "plaga-zombie01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/plaga-zombie01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/plaga-zombie01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/plaga-zombie01-1024x576.jpg",
+          "bytes": 119945
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Del 3 al 13 de Noviembre se disfrutó del séptimo arte en todas sus expresiones en las costas balnearias\n\nEl Festival de Mar del Plata siempre es el lugar en donde encontrarse con esas películas que son tendencia en otros festivales del mundo, además de algunas sorpresas nacionales. Este año fuimos de visita, y disfrutamos de esta fiesta del cine.\n\nAdemás de la charla con el director **John McTiernan** (que dirigió *Depredador, Duro de matar, La caza del Octubre Rojo, El último gran héroe* y *El caso Thomas Crown* entre otros), dónde pudimos aprender un poco sobre el sistema de Hollywood y cuanto lo odia vimos varias películas, todas recomendables.\n\n#### **Algo que pasó en Año Nuevo**\n\nMaría y Manuel, una pareja frustrada por la imposibilidad de tener un hijo, pasan la noche de Año Nuevo con dos coaches ontológicos que creen que la mente puede hacer realidad cualquier sueño, aunque para eso haya que cruzar los límites morales.\n\n**Jorge Pinarello** (el responsable del canal de Youtube *Te lo resumo así nomás*) hace un thriller psicológico de sectas con tufillo a *Esperando la Carroza* y un tono con una búsqueda coherente y precisa. Las actuaciones, el arte, las locaciones y los diálogos configuran un universo propio que no pasará de manera indiferente a quien la vea.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/algo-que-paso01-1024x576.jpg)\n\n#### **As bestas**\n\nAntoine (Denis Ménochet) y Olga (Marina Foïs) son una pareja francesa que se instaló, hace algún tiempo, en un pequeño pueblo del interior de Galicia. Allí llevan una vida tranquila, aunque la convivencia con la gente del lugar no es tan idílica como les gustaría. Cuando se desata un conflicto con sus vecinos, los hermanos Anta (Luis Zahera y Diego Anido), la tensión crecerá por todo el caserío hasta llegar a un punto de no retorno.\n\nBellamente filmada, incómoda, violenta, y necesaria. Pone de manifiesto la constante xenofobia en Europa -en este caso no del lado de los neonazis, sino de la parte menos formada del continente- haciéndonos empatizar con la pareja protagonista. Pero en un momento, todo cambia y comenzamos a entender el punto de vista de los violentos hermanos y todo se vuelve muy confuso. Lo único a criticar es la longitud y el cambio en el tercer acto, que parece muy estirado. Está basado en una historia real.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/as-bestas01-1024x576.jpg)\n\n#### **El último hereje**\n\nJuan Conte es un divulgador del ateísmo de reconocimiento mundial. Luego de sufrir un infarto recibe un trasplante de corazón, y comenzará un cambio en su vida personal abriéndose a la posibilidad por primera vez de formar una pareja. Juan se verá envuelto en una espiral infernal de horror y dolor, en la que su visión de la realidad será puesta a prueba.\n\nEl director **Daniel de la Vega** siempre estuvo asociado a la muerte: *La muerte conoce tu nombre* (2007), *Necrofobia* (2014), *Ataúd Blanco* (2016), *Punto Muerto* (2018)… y con su anterior película *Al tercer día* (2021) comenzó a indagar que podría haber más allá de ese mandato final. «El último hereje» parece un paso natural en esa búsqueda, combinando el horror, el fanatismo y la teología. La película está grabada en 48fps, lo que resalta el buen hacer a nivel fotografía con imágenes impactantes.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el-ultimo-hereje-1024x576.jpg)\n\n#### **Häxan**\n\nUna historia de la magia negra y brujas suecas que también describe la Inquisición y otros horrores medievales.\n\nLa película, que cumplió 100 años, tuvo su paso en el festival con una función con banda en vivo en el Teatro Colón. Restaurada y con sus imágenes a puro full HD, Häxan sigue demostrando porqué estuvo adelantada a su tiempo. Desde lo pictórico, con cuadros que parecen salidos de las pesadillas y temáticas que bordean lo permitido (con críticas a la religión y a la sexualidad). Además, visto con el prisma de los tiempos de hoy, se puede discutir fuertemente el papel de las mujeres en la sociedad. La música en vivo terminó por coronar una experiencia exquisita.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/haxan01-1024x576.jpg)\n\n#### **Huesera**\n\nCuando Valeria se entera de que está embarazada, una entidad siniestra pondrá en peligro su vida y, después de dar a luz, la de su bebé. Para salvarse, tendrá que adentrarse en su pasado punk y en un mundo de brujas urbanas que la guiarán para enfrentar a La Huesera.\n\nEl terror sofisticado de A24 en versión Latinoamerica. Una experiencia sensorial que pone de manifiesto los miedos ante el rol de maternar, y que además realza los mitos propios de nuestra tierra. Una película que pasó por diversos festivales sorprendiendo y poniendo a su directora **Michelle Garza Cervera** en el centro de las miradas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/huesera01-1024x576.jpg)\n\n#### **La hora de los brujos**\n\nUn grupo de ladrones irrumpe en un banco provincial simulando un atraco típico. Pero su verdadero objetivo se encuentra en las cajas de seguridad: una herramienta sobrenatural que le permite a su portador escapar de la realidad.\n\n**Cristian Ponce** sigue creando luego de *La Frecuencia Kirlian* e *Historia de lo Oculto*, y en este caso presentó en la sección de WIP un adelanto de lo que será su segundo largometraje, continuación de su ópera prima que tuvo mucha repercusión luego de su estreno en Netflix. En esta oportunidad (con lo poco que se vio) se genera un salto estilístico de década mostrando una situación más cercana al cine de los 80s. De la trama se vislumbra poco (críptico, como es su manera de contar), pero se potencia el tema de los poderes y otra realidad existente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/la-hora-de-los-brujos01-1024x576.jpg)\n\n#### **Legiones**\n\nUn chamán está encerrado contra su voluntad en un manicomio. Después de una revelación, se entera que su hija está siendo amenazada por un demonio. Para salvarla, debe escapar del lugar y lograr que ella vuelva a creer en los poderes de su padre.\n\n**Fabian Forte**, con sendos largometrajes en su haber como director y asistente de dirección, esta vez apunta al horror chamánico y de demonios. La lucha del bien y del mal, se encuentra con ese miedo a perder la propia historia generacional. Con bellos paisajes selváticos y un universo de encierro azulado en un manicomio -con personajes muy queribles-, *Legiones* demuestra una vez más que el cine de terror argentino está en un gran nivel.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/legiones01-1024x576.jpg)\n\n#### **Me encontrarás en lo profundo del abismo**\n\n«Llegaron desde el cielo, instalando la noche perpetua. Luego, el diluvio, que cambiaría a la humanidad para siempre.” Bannon está atrapado en medio de una ciudad aislada y cubierta por un cielo negro y lluvioso, que resume el final y la decadencia del viejo mundo. Buscando salir del área condenada, se dará cuenta que su existencia misma arrastra los vestigios de aquel mundo y deberán ser puestos a prueba o perecer en el Abismo.\n\n**Matías Rispau** ya tiene carrera como director de largometrajes con *El turno nocturno* y *Blanco o negro*. En esta oportunidad, con una estética noventera -que busca asemejarse al material fílmico del que estaban hechas las pesadillas- nos sumerge en una historia de supervivencia que recuerda al videojuego *The last of Us* con sentencias bíblicas y personajes que escapan del binomio buenos / malos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/abismo01-1024x576.jpg)\n\n#### **Pinocho de Guillermo del Toro**\n\nBasado en el cuento clásico de Carlo Collodi, Pinocho de Guillermo del Toro es un musical que sigue el viaje de un niño de madera que es traído a la vida mágicamente gracias al deseo de un padre. La historia está ambientada durante el ascenso del fascismo de Mussolini en Italia. Es una historia de amor y desobediencia, mientras Pinocho lucha por estar a la altura de las expectativas de su padre.\n\nOtra película que pudimos ver anticipadamente y en pantalla grande, a pesar que dentro de poco estará en Netflix. Visualmente deslumbrante, graciosa y triste a la vez, con una bajada de línea política expresa y una maravillosa selección de voces (el grillo de **Ewan McGregor** se roba todo), Pinocho nunca fue retratado de la manera que lo hicimos gracias al matiz del gigante del Toro.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/pinocho01-1024x576.jpg)\n\n#### **Project Wolf Hunting**\n\nLa historia comienza en la Terminal Internacional de Contenedores de Manila, donde abordan a un grupo de delincuentes coreanos en el Frontier Titan, un buque de carga de 58.000 toneladas. Una fuga pondrá a todos en peligro. Mientras tanto, en una habitación oculta debajo, algo siniestro también se libera de sus grilletes y surge de la oscuridad…\n\nUna locura total, nacida de las entrañas de esa sección bellísima llamada Hora Cero. Un reguero de violencia y sangre, con vfxs y efectos prácticos que no se entienden como fueron logrados. Un subibaja de emociones y sorpresas que demuestran que el cine de oriente está en otro nivel, mostrando una narrativa que occidente aún ni está imaginando. Si sos amante del gore y la fiesta de la hemoglobina… esta es tu película.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/project-wolf-hunting01-1024x576.jpg)\n\n#### **The Five Devils**\n\nVicky está aprendiendo a controlar su don: puede sentir y coleccionar cualquier olor, como el de su madre, por quien profesa un amor incondicional. Su incipiente poder se pondrá a prueba con la llegada de su tía, que hará despertar en la pequeña los recuerdos de su familia. Léa Mysius crea un singular universo fantástico y un poderoso discurso crítico en torno a la diferencia.\n\nLéa Mysius está obsesionada con los sentidos, si en su primer largometraje *Ava* (2017) seguía la historia de una chica que comienza a perder el sentido de la vista, en The Five Devils descubrimos qué ocurriría con una niña que tiene la capacidad de ver el mundo a través de sus aromas, almacenarlos como recuerdos… y poder viajar entre ellos. Una caja china que va descubriendo secretos a medida que avanza el relato acompañada por una fotografía precisa y hermosa.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/the-five-devils-1024x576.jpg)\n\n#### **Un millón de zombies**\n\nEn 1997, un grupo de amigos adolescentes realizó el primer largometraje de muertos vivos de la Argentina. Filmado y editado de manera artesanal con una cámara de VHS bastante golpeada y un presupuesto prácticamente nulo, “Plaga Zombie” fue un hito que derivaría en una saga de culto conocida alrededor del mundo. “Un Millón de Zombies” cuenta la épica y sangrienta historia de estas películas y de los talentosos cineastas que crecieron a la par de ellas.\n\nEl logro de **Nicanor Loreti** y **Camilo de Cabo** es haber llegado al corazón mismo de la construcción de esta saga mitológica de nuestra cultura. No hay pose, no hay caretas: se retrata la historia de un grupo de inconscientes adolescentes que se construyeron a través del cine con todas sus luces y -sobre todo-, sus sombras. Una pieza de colección en formato documental sobre un hito histórico.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/un-millon-de-zombies01-1024x576.jpg)\n\n#### **Plaga zombie**\n\nMike Taylor es secuestrado por un ovni en la azotea de la casa de su amigo Bill Johnson. Horas después Mike regresa, pero algo en él ha cambiado. Poco a poco su cuerpo comienza a mutar convirtiéndose en un zombie sediento de sangre. Ahora Bill tendrá que enfrentarse con su mejor amigo… ¡¡¡y con otros cientos de zombies infectados sedientos de sangre!!!\n\nLa película seminal del cine de género en Argentina tuvo su espacio para ser vista en el festival a veinticinco años de su creación. Con un público nuevo que solo había escuchado sobre ella -y descubrió una sorpresa a fuerza de frescura, desparpajo y mucha tempera de color- tuvo varias pasadas en Mar del Plata. Una gesta que fue el aleteo de mariposa que movilizó a toda una generación propia a ponerse a grabar con lo que tenía a mano.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/plaga-zombie01-1024x576.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Del 3 al 13 de Noviembre se disfrutó del séptimo arte en todas sus expresiones en las costas balnearias\n\nEl Festival de Mar del Plata siempre es el lugar en donde encontrarse con esas películas que son tendencia en otros festivales del mundo, además de algunas sorpresas nacionales. Este año fuimos de visita, y disfrutamos de esta fiesta del cine.\n\nAdemás de la charla con el director **John McTiernan** (que dirigió *Depredador, Duro de matar, La caza del Octubre Rojo, El último gran héroe* y *El caso Thomas Crown* entre otros), dónde pudimos aprender un poco sobre el sistema de Hollywood y cuanto lo odia vimos varias películas, todas recomendables.\n\n#### **Algo que pasó en Año Nuevo**\n\nMaría y Manuel, una pareja frustrada por la imposibilidad de tener un hijo, pasan la noche de Año Nuevo con dos coaches ontológicos que creen que la mente puede hacer realidad cualquier sueño, aunque para eso haya que cruzar los límites morales.\n\n**Jorge Pinarello** (el responsable del canal de Youtube *Te lo resumo así nomás*) hace un thriller psicológico de sectas con tufillo a *Esperando la Carroza* y un tono con una búsqueda coherente y precisa. Las actuaciones, el arte, las locaciones y los diálogos configuran un universo propio que no pasará de manera indiferente a quien la vea.\n\n![]({{INLINE_IMAGE:algo-que-paso01-1024x576.jpg}})\n\n#### **As bestas**\n\nAntoine (Denis Ménochet) y Olga (Marina Foïs) son una pareja francesa que se instaló, hace algún tiempo, en un pequeño pueblo del interior de Galicia. Allí llevan una vida tranquila, aunque la convivencia con la gente del lugar no es tan idílica como les gustaría. Cuando se desata un conflicto con sus vecinos, los hermanos Anta (Luis Zahera y Diego Anido), la tensión crecerá por todo el caserío hasta llegar a un punto de no retorno.\n\nBellamente filmada, incómoda, violenta, y necesaria. Pone de manifiesto la constante xenofobia en Europa -en este caso no del lado de los neonazis, sino de la parte menos formada del continente- haciéndonos empatizar con la pareja protagonista. Pero en un momento, todo cambia y comenzamos a entender el punto de vista de los violentos hermanos y todo se vuelve muy confuso. Lo único a criticar es la longitud y el cambio en el tercer acto, que parece muy estirado. Está basado en una historia real.\n\n![]({{INLINE_IMAGE:as-bestas01-1024x576.jpg}})\n\n#### **El último hereje**\n\nJuan Conte es un divulgador del ateísmo de reconocimiento mundial. Luego de sufrir un infarto recibe un trasplante de corazón, y comenzará un cambio en su vida personal abriéndose a la posibilidad por primera vez de formar una pareja. Juan se verá envuelto en una espiral infernal de horror y dolor, en la que su visión de la realidad será puesta a prueba.\n\nEl director **Daniel de la Vega** siempre estuvo asociado a la muerte: *La muerte conoce tu nombre* (2007), *Necrofobia* (2014), *Ataúd Blanco* (2016), *Punto Muerto* (2018)… y con su anterior película *Al tercer día* (2021) comenzó a indagar que podría haber más allá de ese mandato final. «El último hereje» parece un paso natural en esa búsqueda, combinando el horror, el fanatismo y la teología. La película está grabada en 48fps, lo que resalta el buen hacer a nivel fotografía con imágenes impactantes.\n\n![]({{INLINE_IMAGE:el-ultimo-hereje-1024x576.jpg}})\n\n#### **Häxan**\n\nUna historia de la magia negra y brujas suecas que también describe la Inquisición y otros horrores medievales.\n\nLa película, que cumplió 100 años, tuvo su paso en el festival con una función con banda en vivo en el Teatro Colón. Restaurada y con sus imágenes a puro full HD, Häxan sigue demostrando porqué estuvo adelantada a su tiempo. Desde lo pictórico, con cuadros que parecen salidos de las pesadillas y temáticas que bordean lo permitido (con críticas a la religión y a la sexualidad). Además, visto con el prisma de los tiempos de hoy, se puede discutir fuertemente el papel de las mujeres en la sociedad. La música en vivo terminó por coronar una experiencia exquisita.\n\n![]({{INLINE_IMAGE:haxan01-1024x576.jpg}})\n\n#### **Huesera**\n\nCuando Valeria se entera de que está embarazada, una entidad siniestra pondrá en peligro su vida y, después de dar a luz, la de su bebé. Para salvarse, tendrá que adentrarse en su pasado punk y en un mundo de brujas urbanas que la guiarán para enfrentar a La Huesera.\n\nEl terror sofisticado de A24 en versión Latinoamerica. Una experiencia sensorial que pone de manifiesto los miedos ante el rol de maternar, y que además realza los mitos propios de nuestra tierra. Una película que pasó por diversos festivales sorprendiendo y poniendo a su directora **Michelle Garza Cervera** en el centro de las miradas.\n\n![]({{INLINE_IMAGE:huesera01-1024x576.jpg}})\n\n#### **La hora de los brujos**\n\nUn grupo de ladrones irrumpe en un banco provincial simulando un atraco típico. Pero su verdadero objetivo se encuentra en las cajas de seguridad: una herramienta sobrenatural que le permite a su portador escapar de la realidad.\n\n**Cristian Ponce** sigue creando luego de *La Frecuencia Kirlian* e *Historia de lo Oculto*, y en este caso presentó en la sección de WIP un adelanto de lo que será su segundo largometraje, continuación de su ópera prima que tuvo mucha repercusión luego de su estreno en Netflix. En esta oportunidad (con lo poco que se vio) se genera un salto estilístico de década mostrando una situación más cercana al cine de los 80s. De la trama se vislumbra poco (críptico, como es su manera de contar), pero se potencia el tema de los poderes y otra realidad existente.\n\n![]({{INLINE_IMAGE:la-hora-de-los-brujos01-1024x576.jpg}})\n\n#### **Legiones**\n\nUn chamán está encerrado contra su voluntad en un manicomio. Después de una revelación, se entera que su hija está siendo amenazada por un demonio. Para salvarla, debe escapar del lugar y lograr que ella vuelva a creer en los poderes de su padre.\n\n**Fabian Forte**, con sendos largometrajes en su haber como director y asistente de dirección, esta vez apunta al horror chamánico y de demonios. La lucha del bien y del mal, se encuentra con ese miedo a perder la propia historia generacional. Con bellos paisajes selváticos y un universo de encierro azulado en un manicomio -con personajes muy queribles-, *Legiones* demuestra una vez más que el cine de terror argentino está en un gran nivel.\n\n![]({{INLINE_IMAGE:legiones01-1024x576.jpg}})\n\n#### **Me encontrarás en lo profundo del abismo**\n\n«Llegaron desde el cielo, instalando la noche perpetua. Luego, el diluvio, que cambiaría a la humanidad para siempre.” Bannon está atrapado en medio de una ciudad aislada y cubierta por un cielo negro y lluvioso, que resume el final y la decadencia del viejo mundo. Buscando salir del área condenada, se dará cuenta que su existencia misma arrastra los vestigios de aquel mundo y deberán ser puestos a prueba o perecer en el Abismo.\n\n**Matías Rispau** ya tiene carrera como director de largometrajes con *El turno nocturno* y *Blanco o negro*. En esta oportunidad, con una estética noventera -que busca asemejarse al material fílmico del que estaban hechas las pesadillas- nos sumerge en una historia de supervivencia que recuerda al videojuego *The last of Us* con sentencias bíblicas y personajes que escapan del binomio buenos / malos.\n\n![]({{INLINE_IMAGE:abismo01-1024x576.jpg}})\n\n#### **Pinocho de Guillermo del Toro**\n\nBasado en el cuento clásico de Carlo Collodi, Pinocho de Guillermo del Toro es un musical que sigue el viaje de un niño de madera que es traído a la vida mágicamente gracias al deseo de un padre. La historia está ambientada durante el ascenso del fascismo de Mussolini en Italia. Es una historia de amor y desobediencia, mientras Pinocho lucha por estar a la altura de las expectativas de su padre.\n\nOtra película que pudimos ver anticipadamente y en pantalla grande, a pesar que dentro de poco estará en Netflix. Visualmente deslumbrante, graciosa y triste a la vez, con una bajada de línea política expresa y una maravillosa selección de voces (el grillo de **Ewan McGregor** se roba todo), Pinocho nunca fue retratado de la manera que lo hicimos gracias al matiz del gigante del Toro.\n\n![]({{INLINE_IMAGE:pinocho01-1024x576.jpg}})\n\n#### **Project Wolf Hunting**\n\nLa historia comienza en la Terminal Internacional de Contenedores de Manila, donde abordan a un grupo de delincuentes coreanos en el Frontier Titan, un buque de carga de 58.000 toneladas. Una fuga pondrá a todos en peligro. Mientras tanto, en una habitación oculta debajo, algo siniestro también se libera de sus grilletes y surge de la oscuridad…\n\nUna locura total, nacida de las entrañas de esa sección bellísima llamada Hora Cero. Un reguero de violencia y sangre, con vfxs y efectos prácticos que no se entienden como fueron logrados. Un subibaja de emociones y sorpresas que demuestran que el cine de oriente está en otro nivel, mostrando una narrativa que occidente aún ni está imaginando. Si sos amante del gore y la fiesta de la hemoglobina… esta es tu película.\n\n![]({{INLINE_IMAGE:project-wolf-hunting01-1024x576.jpg}})\n\n#### **The Five Devils**\n\nVicky está aprendiendo a controlar su don: puede sentir y coleccionar cualquier olor, como el de su madre, por quien profesa un amor incondicional. Su incipiente poder se pondrá a prueba con la llegada de su tía, que hará despertar en la pequeña los recuerdos de su familia. Léa Mysius crea un singular universo fantástico y un poderoso discurso crítico en torno a la diferencia.\n\nLéa Mysius está obsesionada con los sentidos, si en su primer largometraje *Ava* (2017) seguía la historia de una chica que comienza a perder el sentido de la vista, en The Five Devils descubrimos qué ocurriría con una niña que tiene la capacidad de ver el mundo a través de sus aromas, almacenarlos como recuerdos… y poder viajar entre ellos. Una caja china que va descubriendo secretos a medida que avanza el relato acompañada por una fotografía precisa y hermosa.\n\n![]({{INLINE_IMAGE:the-five-devils-1024x576.jpg}})\n\n#### **Un millón de zombies**\n\nEn 1997, un grupo de amigos adolescentes realizó el primer largometraje de muertos vivos de la Argentina. Filmado y editado de manera artesanal con una cámara de VHS bastante golpeada y un presupuesto prácticamente nulo, “Plaga Zombie” fue un hito que derivaría en una saga de culto conocida alrededor del mundo. “Un Millón de Zombies” cuenta la épica y sangrienta historia de estas películas y de los talentosos cineastas que crecieron a la par de ellas.\n\nEl logro de **Nicanor Loreti** y **Camilo de Cabo** es haber llegado al corazón mismo de la construcción de esta saga mitológica de nuestra cultura. No hay pose, no hay caretas: se retrata la historia de un grupo de inconscientes adolescentes que se construyeron a través del cine con todas sus luces y -sobre todo-, sus sombras. Una pieza de colección en formato documental sobre un hito histórico.\n\n![]({{INLINE_IMAGE:un-millon-de-zombies01-1024x576.jpg}})\n\n#### **Plaga zombie**\n\nMike Taylor es secuestrado por un ovni en la azotea de la casa de su amigo Bill Johnson. Horas después Mike regresa, pero algo en él ha cambiado. Poco a poco su cuerpo comienza a mutar convirtiéndose en un zombie sediento de sangre. Ahora Bill tendrá que enfrentarse con su mejor amigo… ¡¡¡y con otros cientos de zombies infectados sedientos de sangre!!!\n\nLa película seminal del cine de género en Argentina tuvo su espacio para ser vista en el festival a veinticinco años de su creación. Con un público nuevo que solo había escuchado sobre ella -y descubrió una sorpresa a fuerza de frescura, desparpajo y mucha tempera de color- tuvo varias pasadas en Mar del Plata. Una gesta que fue el aleteo de mariposa que movilizó a toda una generación propia a ponerse a grabar con lo que tenía a mano.\n\n![]({{INLINE_IMAGE:plaga-zombie01-1024x576.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 12591,
+      "title": "No te preocupes cariño: Living la vida loca",
+      "slug": "no-te-preocupes-carino-living-la-vida-loca",
+      "originalUrl": "https://elian.neftis.tv/cine/no-te-preocupes-carino-living-la-vida-loca/",
+      "publishedAt": "2022-09-22T17:48:00.000Z",
+      "createdAt": "2022-09-22T17:48:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Aldous Huxley",
+          "slug": "aldous-huxley"
+        },
+        {
+          "name": "Brave New World",
+          "slug": "brave-new-world"
+        },
+        {
+          "name": "Chris Pine",
+          "slug": "chris-pine"
+        },
+        {
+          "name": "ciencia ficcion",
+          "slug": "ciencia-ficcion"
+        },
+        {
+          "name": "ciencia ficción",
+          "slug": "ciencia-ficcion-2"
+        },
+        {
+          "name": "distopía",
+          "slug": "distopia"
+        },
+        {
+          "name": "Dont worry darling",
+          "slug": "dont-worry-darling"
+        },
+        {
+          "name": "Florence Pugh",
+          "slug": "florence-pugh"
+        },
+        {
+          "name": "Harry Styles",
+          "slug": "harry-styles"
+        },
+        {
+          "name": "No te preocupes cariño",
+          "slug": "no-te-preocupes-carino"
+        },
+        {
+          "name": "Olivia Wilde",
+          "slug": "olivia-wilde"
+        }
+      ],
+      "description": "Sin dudas, la película del escándalo en este 2022… ¿por sus actuaciones? ¿su historia? ¿reivindicaciones políticas o sociales? No, sólo porque fue dirigida por una mujer y eso habilita que se haga todo un Intrusos en el espectáculo detrás, que poco habla de la película en sí. Entonces, detrás del humo: ¿está bien No te preocupes cariño?",
+      "cover": {
+        "filename": "no-te-preocupes-poster.jpg",
+        "localPath": "cms/data/uploads/batch-20/no-te-preocupes-poster.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/no-te-preocupes-poster.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/no-te-preocupes-poster.jpg",
+        "alt": "",
+        "bytes": 145268
+      },
+      "inlineImages": [
+        {
+          "filename": "no-te-preocupes01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/no-te-preocupes01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/no-te-preocupes01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/no-te-preocupes01-1024x576.jpg",
+          "bytes": 77268
+        },
+        {
+          "filename": "no-te-preocupes02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/no-te-preocupes02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/no-te-preocupes02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/no-te-preocupes02-1024x576.jpg",
+          "bytes": 66984
+        },
+        {
+          "filename": "no-te-preocupes03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/no-te-preocupes03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/no-te-preocupes03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/no-te-preocupes03-1024x576.jpg",
+          "bytes": 64395
+        },
+        {
+          "filename": "no-te-preocupes04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/no-te-preocupes04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/no-te-preocupes04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/no-te-preocupes04-1024x576.jpg",
+          "bytes": 89665
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Solo se trata de vivir\n\nSin dudas, la película del escándalo en este 2022… ¿por sus actuaciones? ¿su historia? ¿reivindicaciones políticas o sociales? No, sólo porque fue dirigida por una mujer y eso habilita que se haga todo un *Intrusos en el espectáculo* detrás, que poco habla de la película en sí. Entonces, detrás del humo: ¿está bien ***No te preocupes cariño***?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Alice (Pugh) y Jack (Styles) son una pareja afortunada de vivir en la comunidad idealizada de Victory, una población experimental de una compañía en donde habitan los hombres, con sus familias, que trabajan en un proyecto ultrasecreto. El optimismo social de los años 50 fomentado por su CEO, Frank (Pine) —un empresario visionario y coach de vida motivacional— es el ancla de cada aspecto de la cotidianidad en la utopía en el desierto, formada por una comunidad estrechamente unida. La vida es perfecta y la compañía cubre con todas y cada una de las necesidades de los residentes. Lo único que pide a cambio es discreción y compromiso incuestionable a la causa Victory."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "No te preocupes cariño terminó siendo reconocida no tanto como la segunda película como directora de **Olivia Wilde** (que venía de esa maravilla llamada *Booksmart* en 2019), ni otro protagónico de la estrella ascendente **Florence Pugh**, o por el asentamiento en las grandes ligas del multifacético **Harry Styles**… no, se volvió viral por amoríos, peleas, y un escupitajo que quedará para siempre como ejemplo del efecto Mandela.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/no-te-preocupes01-1024x576.jpg)\n\nPero detrás de todo eso (que repito, no importaría nada si fuese un hombre el que dirigía) es otro gran peldaño en la escalera de Wilde como directora, logrando una extrañeza y atención basada en un gran trabajo de arte (de lo mejor de la película), actuaciones efectivas y el mantenimiento de un misterio que se cae bastante para el tercer acto, pero que durante más de la mitad de la cinta funciona de maravillas.\n\nEstamos frente a una suerte de episodio doble de *La dimensión desconocida*, en donde desde el principio hay algo que no está bien. Sí, Alice y Jack se re aman y tienen sexo a lo loco a cada rato. Parecen no preocuparse por nada, salvo no preguntar que pasa más allá de los límites marcados.\n\nComo si viviesen en una suerte de casa de muñecas, la realidad comienza a resquebrajar lo que daban por hecho y las preguntas y las dudas florecen hasta volverse fatales.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/no-te-preocupes02-1024x576.jpg)\n\nPugh lleva el protagonismo con el brillo que la caracteriza. Cuando juega a la sensualidad es un fuego, cuando tiene miedo da ganas de abrazarla, y cuando se enfrenta a lo imposible parece llevarse el mundo por delante. Sus modos y maneras para adaptarse a esta distopía de los 50´s yanquis le quedan pintados.\n\nPero en ese barrio de silencios cómplices e ignorancias necesarias viven varias familias que demuestran lo frágil y entregada que es la humanidad ante un poder que los puede controlar dándoles lo que necesitan. Estamos frente al esquema de contención que tan bien explicitó el escritor británico **Aldous Huxley** en *Brave New World*, ese libro distópico pero cada vez más real. Con drogas, comida y sexo no es necesario nada más.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/no-te-preocupes03-1024x576.jpg)\n\nEn el medio de todo esto, un jefe que es más un controlador de estas nuevas religiones *new age*, interpretado por *Chris Pine*, que a través de las promesas con las palabras justas, y el control farmacológico de un doctor a su disposición (con muchas reminiscencias a **Mengele**), mantiene activa a la comunidad a base de discursos motivacionales que harían acabarse encima a Durán Barba.\n\nY en el medio lo más importante, lo único que nos queda: la verdad. ¿Se puede sostener algo a través de mucho tiempo si sus cimientos son la mentira? ¿Se le puede mentir a todos todo el tiempo? ¿Cuál es el secreto de Victory?\n\nMientras el enfrentamiento entre el líder motivacional y la esposa cansada crece, las capas de cebolla que encierran lo no dicho comienzan a mostrar su verdadero rostro.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/no-te-preocupes04-1024x576.jpg)\n\nNo te preocupes cariño tiene varios niveles de lectura, y se posiciona fuertemente en conversaciones que se mantienen más frescas que nunca; lo que también explica lo que sucedió alrededor de la película.\n\nSin olvidar volver a mencionar que su tercer acto se siente desinflado producto de toda la expectativa generada en sus dos actos anteriores, el segundo opus de Olivia Wilde tiene elementos y secuencias que auguran una gran carrera como directora. Aunque no le perdonamos que haya abandona a Ted Lasso.\n\nSi te gustan las distopías, el misterio, la ciencia ficción, los cultos y la cultura yanqui de los 50´s, ésta sin dudas es la película para vos."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Solo se trata de vivir\n\nSin dudas, la película del escándalo en este 2022… ¿por sus actuaciones? ¿su historia? ¿reivindicaciones políticas o sociales? No, sólo porque fue dirigida por una mujer y eso habilita que se haga todo un *Intrusos en el espectáculo* detrás, que poco habla de la película en sí. Entonces, detrás del humo: ¿está bien ***No te preocupes cariño***?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Alice (Pugh) y Jack (Styles) son una pareja afortunada de vivir en la comunidad idealizada de Victory, una población experimental de una compañía en donde habitan los hombres, con sus familias, que trabajan en un proyecto ultrasecreto. El optimismo social de los años 50 fomentado por su CEO, Frank (Pine) —un empresario visionario y coach de vida motivacional— es el ancla de cada aspecto de la cotidianidad en la utopía en el desierto, formada por una comunidad estrechamente unida. La vida es perfecta y la compañía cubre con todas y cada una de las necesidades de los residentes. Lo único que pide a cambio es discreción y compromiso incuestionable a la causa Victory."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "No te preocupes cariño terminó siendo reconocida no tanto como la segunda película como directora de **Olivia Wilde** (que venía de esa maravilla llamada *Booksmart* en 2019), ni otro protagónico de la estrella ascendente **Florence Pugh**, o por el asentamiento en las grandes ligas del multifacético **Harry Styles**… no, se volvió viral por amoríos, peleas, y un escupitajo que quedará para siempre como ejemplo del efecto Mandela.\n\n![]({{INLINE_IMAGE:no-te-preocupes01-1024x576.jpg}})\n\nPero detrás de todo eso (que repito, no importaría nada si fuese un hombre el que dirigía) es otro gran peldaño en la escalera de Wilde como directora, logrando una extrañeza y atención basada en un gran trabajo de arte (de lo mejor de la película), actuaciones efectivas y el mantenimiento de un misterio que se cae bastante para el tercer acto, pero que durante más de la mitad de la cinta funciona de maravillas.\n\nEstamos frente a una suerte de episodio doble de *La dimensión desconocida*, en donde desde el principio hay algo que no está bien. Sí, Alice y Jack se re aman y tienen sexo a lo loco a cada rato. Parecen no preocuparse por nada, salvo no preguntar que pasa más allá de los límites marcados.\n\nComo si viviesen en una suerte de casa de muñecas, la realidad comienza a resquebrajar lo que daban por hecho y las preguntas y las dudas florecen hasta volverse fatales.\n\n![]({{INLINE_IMAGE:no-te-preocupes02-1024x576.jpg}})\n\nPugh lleva el protagonismo con el brillo que la caracteriza. Cuando juega a la sensualidad es un fuego, cuando tiene miedo da ganas de abrazarla, y cuando se enfrenta a lo imposible parece llevarse el mundo por delante. Sus modos y maneras para adaptarse a esta distopía de los 50´s yanquis le quedan pintados.\n\nPero en ese barrio de silencios cómplices e ignorancias necesarias viven varias familias que demuestran lo frágil y entregada que es la humanidad ante un poder que los puede controlar dándoles lo que necesitan. Estamos frente al esquema de contención que tan bien explicitó el escritor británico **Aldous Huxley** en *Brave New World*, ese libro distópico pero cada vez más real. Con drogas, comida y sexo no es necesario nada más.\n\n![]({{INLINE_IMAGE:no-te-preocupes03-1024x576.jpg}})\n\nEn el medio de todo esto, un jefe que es más un controlador de estas nuevas religiones *new age*, interpretado por *Chris Pine*, que a través de las promesas con las palabras justas, y el control farmacológico de un doctor a su disposición (con muchas reminiscencias a **Mengele**), mantiene activa a la comunidad a base de discursos motivacionales que harían acabarse encima a Durán Barba.\n\nY en el medio lo más importante, lo único que nos queda: la verdad. ¿Se puede sostener algo a través de mucho tiempo si sus cimientos son la mentira? ¿Se le puede mentir a todos todo el tiempo? ¿Cuál es el secreto de Victory?\n\nMientras el enfrentamiento entre el líder motivacional y la esposa cansada crece, las capas de cebolla que encierran lo no dicho comienzan a mostrar su verdadero rostro.\n\n![]({{INLINE_IMAGE:no-te-preocupes04-1024x576.jpg}})\n\nNo te preocupes cariño tiene varios niveles de lectura, y se posiciona fuertemente en conversaciones que se mantienen más frescas que nunca; lo que también explica lo que sucedió alrededor de la película.\n\nSin olvidar volver a mencionar que su tercer acto se siente desinflado producto de toda la expectativa generada en sus dos actos anteriores, el segundo opus de Olivia Wilde tiene elementos y secuencias que auguran una gran carrera como directora. Aunque no le perdonamos que haya abandona a Ted Lasso.\n\nSi te gustan las distopías, el misterio, la ciencia ficción, los cultos y la cultura yanqui de los 50´s, ésta sin dudas es la película para vos."
+        }
+      ]
+    },
+    {
+      "wp_id": 12581,
+      "title": "Bárbaro: el terror a lo desconocido",
+      "slug": "barbaro-el-terror-a-lo-desconocido",
+      "originalUrl": "https://elian.neftis.tv/cine/barbaro-el-terror-a-lo-desconocido/",
+      "publishedAt": "2022-09-15T17:03:00.000Z",
+      "createdAt": "2022-09-15T17:03:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Barbarian",
+          "slug": "barbarian"
+        },
+        {
+          "name": "Bárbaro",
+          "slug": "barbaro"
+        },
+        {
+          "name": "Bill Skarsgård",
+          "slug": "bill-skarsgard"
+        },
+        {
+          "name": "cine de terror",
+          "slug": "cine-de-terror"
+        },
+        {
+          "name": "Detroit",
+          "slug": "detroit"
+        },
+        {
+          "name": "Georgina Campbell",
+          "slug": "georgina-campbell"
+        },
+        {
+          "name": "Justin Long",
+          "slug": "justin-long"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "Zach Cregger",
+          "slug": "zach-cregger"
+        }
+      ],
+      "description": "Una mujer conviviendo a la fuerza en una noche oscura con un hombre algo extraño… si creen que Bárbaro es la película de terror que vieron mil veces, les diría que le den una oportunidad. Les ofrecemos un tour por una casa y un barrio un tanto particulares.",
+      "cover": {
+        "filename": "barbarian_poster.jpg",
+        "localPath": "cms/data/uploads/batch-20/barbarian_poster.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/barbarian_poster.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/barbarian_poster.jpg",
+        "alt": "",
+        "bytes": 117712
+      },
+      "inlineImages": [
+        {
+          "filename": "barbarian01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/barbarian01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/barbarian01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/barbarian01-1024x576.jpg",
+          "bytes": 38320
+        },
+        {
+          "filename": "barbarian02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/barbarian02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/barbarian02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/barbarian02-1024x576.jpg",
+          "bytes": 31432
+        },
+        {
+          "filename": "barbarian03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/barbarian03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/barbarian03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/barbarian03-1024x576.jpg",
+          "bytes": 27655
+        },
+        {
+          "filename": "barbarian04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/barbarian04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/barbarian04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/barbarian04-1024x576.jpg",
+          "bytes": 33043
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La pobreza genera muerte\n\nUna mujer conviviendo a la fuerza en una noche oscura con un hombre algo extraño… si creen que ***Bárbaro*** es la película de terror que vieron mil veces, les diría que le den una oportunidad. Les ofrecemos un tour por una casa y un barrio un tanto particulares.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Una joven que viaja a Detroit para una entrevista de trabajo reserva alojamiento en la ciudad, pero cuando llega de noche tarde, descubre que la casa fue reservada a dos personas simultáneamente y hay un extraño parando en la vivienda. En contra de lo que le aconseja su propio sentido común, decide pasar allí la noche, y pronto descubre que hay mucho más que temer que la presencia de un huésped inesperado."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Detroit es una ciudad conocida por los cinéfilos amantes del género fantástico. Cuna de una pobreza extrema, fue la casa de **Robocop** durante mucho tiempo (¿alguien recuerda que hubo una remake?) y un recordatorio de como el capitalismo nunca fue bueno… Pero ¿qué tiene que ver todo esto con lo que sucede en esta película?.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/barbarian01-1024x576.jpg)\n\nEsta es la primera película como director del actor **Zach Cregger** (*The Whitest Kids U’Know* y *The Civil War on Drugs*), que tuvo siempre experiencias como escritor en la comedia. ¿Pero en qué se parecen o diferencian?\n\nEn sus palabras:"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "“Mi primer trabajo en el mundo del espectáculo fue como guionista y director en un programa de sketches que tuvo cinco temporadas. Así que allí puse a trabajar mis músculos de comedia, por así decir. Y creo que en el género de terror, se usan los mismos músculos, ya que tanto en la comedia como en el terror, se trata de estar un paso más adelante del público y hacer una cosa cuando se espera otra, y la anatomía de un chiste no es muy diferente a la anatomía de un susto. Las dos tienen que ver con el timing y el tono, de modo que me vino bien haber tenido esa gimnasia cuando incurrí en el género de terror”."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Ahora bien, todo parece arrancar como el típico thriller donde dos personajes (uno más sospechoso que el otro) quedan encadenados a una situación que no pueden manejar. Cuando la protagonista llega al *Airbnb* que alquiló, descubre que ya fue alquilado a otra persona también. Y al ser ella una mujer joven y él un hombre que ya tenía el lugar, todo se vuelve tenso.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/barbarian02-1024x576.jpg)\n\nPara el papel de **Tess**, la desafortunada pero decidida protagonista, eligieron a **Georgina Campbell**, una actriz muy conocida por sus papeles en series tales como *Broadchurch*, *Krypton*, *Black Mirror* y *La sospecha*; mientras que para el papel de **Keith**, que es quien está parando en la vivienda de alquiler que Tess reservó, eligieron a **Bill Skarsgård**, el actor nacido en Suecia que creó el personaje de Pennywise en las películas *It* e *It: Capítulo dos*, basadas en la novela de **Stephen King**, y que protagonizó películas y series tales como *Hemlock Grove*, *Divergente la serie: Leal*, y *Castle Rock*.\n\nCon unos 20 minutos de mucho ritmo pesado, miradas, silencios y por sobre todo incomodidad todo cambia… pero cambia de verdad. No sólo el subgénero, sino también los protagonistas.\n\nHacia el *mid-point* (elemento importante en la construcción narrativa, que no se usa tanto en occidente) se desvela el verdadero villano de la historia, el tono y el verosímil final.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/barbarian03-1024x576.jpg)\n\nDifícil hablar de Bárbaro sin entrar en spoilers y arruinar la experiencia. Sólo vamos a decir que la casa y lo que hay debajo de ella se convierten en personajes protagonistas de la historia. Una suerte de laberinto con un Minotauro producto de la desidia y pobreza de una sociedad que fue dejada de lado.\n\nEn el medio, aparece el personaje de **AJ**, interpretado por **Justin Long** (el de *Jeepers Creepers*) que resulta ser el dueño de la casa mal alquilada y que enfrenta algunos problemillas legales producto de una denuncia de violación dentro del ámbito del cine. Total normalidad.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/barbarian04-1024x576.jpg)\n\nLa tensión y el ritmo son cuestiones muy bien trabajadas en Bárbaro, que no busca parecerse a otras películas de género. A nivel personal, el verosímil y la justificación se sintieron algo clasistas, victimizando siempre al mismo lado de la escala social, haciendo una suerte de limpieza a la policía (a pesar de tratarla como una banda de incompetentes) y banalizando ciertas cuestiones.\n\nA pesar de todo eso, estamos frente a una de las grandes sorpresas del año. De esas películas que no se parecen a nada, y que genera tanto fanatismo como odio. Como la polarización de la vida misma."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La pobreza genera muerte\n\nUna mujer conviviendo a la fuerza en una noche oscura con un hombre algo extraño… si creen que ***Bárbaro*** es la película de terror que vieron mil veces, les diría que le den una oportunidad. Les ofrecemos un tour por una casa y un barrio un tanto particulares.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Una joven que viaja a Detroit para una entrevista de trabajo reserva alojamiento en la ciudad, pero cuando llega de noche tarde, descubre que la casa fue reservada a dos personas simultáneamente y hay un extraño parando en la vivienda. En contra de lo que le aconseja su propio sentido común, decide pasar allí la noche, y pronto descubre que hay mucho más que temer que la presencia de un huésped inesperado."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Detroit es una ciudad conocida por los cinéfilos amantes del género fantástico. Cuna de una pobreza extrema, fue la casa de **Robocop** durante mucho tiempo (¿alguien recuerda que hubo una remake?) y un recordatorio de como el capitalismo nunca fue bueno… Pero ¿qué tiene que ver todo esto con lo que sucede en esta película?.\n\n![]({{INLINE_IMAGE:barbarian01-1024x576.jpg}})\n\nEsta es la primera película como director del actor **Zach Cregger** (*The Whitest Kids U’Know* y *The Civil War on Drugs*), que tuvo siempre experiencias como escritor en la comedia. ¿Pero en qué se parecen o diferencian?\n\nEn sus palabras:"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "“Mi primer trabajo en el mundo del espectáculo fue como guionista y director en un programa de sketches que tuvo cinco temporadas. Así que allí puse a trabajar mis músculos de comedia, por así decir. Y creo que en el género de terror, se usan los mismos músculos, ya que tanto en la comedia como en el terror, se trata de estar un paso más adelante del público y hacer una cosa cuando se espera otra, y la anatomía de un chiste no es muy diferente a la anatomía de un susto. Las dos tienen que ver con el timing y el tono, de modo que me vino bien haber tenido esa gimnasia cuando incurrí en el género de terror”."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Ahora bien, todo parece arrancar como el típico thriller donde dos personajes (uno más sospechoso que el otro) quedan encadenados a una situación que no pueden manejar. Cuando la protagonista llega al *Airbnb* que alquiló, descubre que ya fue alquilado a otra persona también. Y al ser ella una mujer joven y él un hombre que ya tenía el lugar, todo se vuelve tenso.\n\n![]({{INLINE_IMAGE:barbarian02-1024x576.jpg}})\n\nPara el papel de **Tess**, la desafortunada pero decidida protagonista, eligieron a **Georgina Campbell**, una actriz muy conocida por sus papeles en series tales como *Broadchurch*, *Krypton*, *Black Mirror* y *La sospecha*; mientras que para el papel de **Keith**, que es quien está parando en la vivienda de alquiler que Tess reservó, eligieron a **Bill Skarsgård**, el actor nacido en Suecia que creó el personaje de Pennywise en las películas *It* e *It: Capítulo dos*, basadas en la novela de **Stephen King**, y que protagonizó películas y series tales como *Hemlock Grove*, *Divergente la serie: Leal*, y *Castle Rock*.\n\nCon unos 20 minutos de mucho ritmo pesado, miradas, silencios y por sobre todo incomodidad todo cambia… pero cambia de verdad. No sólo el subgénero, sino también los protagonistas.\n\nHacia el *mid-point* (elemento importante en la construcción narrativa, que no se usa tanto en occidente) se desvela el verdadero villano de la historia, el tono y el verosímil final.\n\n![]({{INLINE_IMAGE:barbarian03-1024x576.jpg}})\n\nDifícil hablar de Bárbaro sin entrar en spoilers y arruinar la experiencia. Sólo vamos a decir que la casa y lo que hay debajo de ella se convierten en personajes protagonistas de la historia. Una suerte de laberinto con un Minotauro producto de la desidia y pobreza de una sociedad que fue dejada de lado.\n\nEn el medio, aparece el personaje de **AJ**, interpretado por **Justin Long** (el de *Jeepers Creepers*) que resulta ser el dueño de la casa mal alquilada y que enfrenta algunos problemillas legales producto de una denuncia de violación dentro del ámbito del cine. Total normalidad.\n\n![]({{INLINE_IMAGE:barbarian04-1024x576.jpg}})\n\nLa tensión y el ritmo son cuestiones muy bien trabajadas en Bárbaro, que no busca parecerse a otras películas de género. A nivel personal, el verosímil y la justificación se sintieron algo clasistas, victimizando siempre al mismo lado de la escala social, haciendo una suerte de limpieza a la policía (a pesar de tratarla como una banda de incompetentes) y banalizando ciertas cuestiones.\n\nA pesar de todo eso, estamos frente a una de las grandes sorpresas del año. De esas películas que no se parecen a nada, y que genera tanto fanatismo como odio. Como la polarización de la vida misma."
+        }
+      ]
+    },
+    {
+      "wp_id": 12569,
+      "title": "Dragon Ball Super: Super Hero – Un clásico que siempre vuelve",
+      "slug": "dragon-ball-super-super-hero-un-clasico-que-siempre-vuelve",
+      "originalUrl": "https://elian.neftis.tv/cine/dragon-ball-super-super-hero-un-clasico-que-siempre-vuelve/",
+      "publishedAt": "2022-08-19T18:45:00.000Z",
+      "createdAt": "2022-08-19T18:45:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "akira toriyama",
+          "slug": "akira-toriyama"
+        },
+        {
+          "name": "dragon ball",
+          "slug": "dragon-ball"
+        },
+        {
+          "name": "dragon ball super",
+          "slug": "dragon-ball-super"
+        },
+        {
+          "name": "Dragon Ball Super: Super Hero",
+          "slug": "dragon-ball-super-super-hero"
+        },
+        {
+          "name": "gohan",
+          "slug": "gohan"
+        },
+        {
+          "name": "goku",
+          "slug": "goku"
+        },
+        {
+          "name": "piccolo",
+          "slug": "piccolo"
+        },
+        {
+          "name": "piccoro",
+          "slug": "piccoro"
+        },
+        {
+          "name": "son gohan",
+          "slug": "son-gohan"
+        },
+        {
+          "name": "son goku",
+          "slug": "son-goku"
+        },
+        {
+          "name": "super hero",
+          "slug": "super-hero"
+        }
+      ],
+      "description": "Pasan las guerras, los gobiernos, las crisis, las derechas, las izquierdas… quedan los artistas. Y Dragon Ball. Vuelve a la pantalla grande la banda de Goku y Vegeta, pero sin los GOATs principales de la saga. Es el momento de que Piccoro y Gohan tomen el protagonismo, llega Dragon Ball Super: Super Hero.",
+      "cover": {
+        "filename": "db-super-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-20/db-super-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/db-super-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/db-super-thumb.jpg",
+        "alt": "",
+        "bytes": 119362
+      },
+      "inlineImages": [
+        {
+          "filename": "db-super04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/db-super04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/db-super04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/db-super04-1024x576.jpg",
+          "bytes": 79474
+        },
+        {
+          "filename": "db-super01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/db-super01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/db-super01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/db-super01-1024x576.jpg",
+          "bytes": 67742
+        },
+        {
+          "filename": "db-super02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/db-super02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/db-super02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/db-super02-1024x576.jpg",
+          "bytes": 89663
+        },
+        {
+          "filename": "db-super03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/db-super03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/db-super03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/db-super03-1024x576.jpg",
+          "bytes": 70757
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El renacer de Son Gohan\n\nPasan las guerras, los gobiernos, las crisis, las derechas, las izquierdas… quedan los artistas. Y Dragon Ball. Vuelve a la pantalla grande la banda de **Goku** y **Vegeta**, pero sin los GOATs principales de la saga. Es el momento de que **Piccoro** y **Gohan** tomen el protagonismo, llega ***Dragon Ball Super: Super Hero***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Son Goku destruyó en su momento a la Patrulla Roja. Ahora, ciertos individuos han decidido continuar con su legado y han creado a los androides definitivos: Gamma 1 y Gamma 2. Estos dos androides se autoproclaman «superhéroes» y deciden atacar a Piccolo y a Gohan. ¿Cuál es el objetivo de la nueva Patrulla Roja? Ante un peligro inminente, ¡llega el momento del despertar del Superhéroe!"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En 1984 (hace casi 40 años) nacía en las páginas de *Shōnen Jump* (de la editorial japonesa *Shūeisha*) el manga de *Dragon Ball* firmado por **Akira Toriyama.** Luego fue adaptado al anime, en donde dividió todo el manga en dos grandes series (*Dragon Ball* y *Dragon Ball Z*), tuvo sendos largometrajes (algunos estrenados en nuestro país), algunas series no-canónicas (*Dragon Ball GT*, ese fan made que fue *AF* y *Dragon Ball Heroes* -de promoción-) y hace poco un revival con *Dragon Ball Super.* Estamos frente a un fenómeno que lejos de morir, está de parranda.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/db-super04-1024x576.jpg)\n\nCon la salida de Dragon Ball Super en formato manga, apareció un nuevo anime que ya lleva más de 80 episodios en su haber. Esto, sirvió además para convertir a toda una nueva caterva de fanáticos y fanáticas ávidas de adivinar con qué nuevo color aparecerá el pelo de nuestros protagonistas ante un imposible enfrentamiento.\n\nAdemás, permitió la salida de tres largometrajes que lograron distribución mundial y que comparten una suerte de narrativa canónica que los une y permite entender las películas por separado sin ver la serie animada o leer el manga. Así, luego de los eventos de lo que fue la película de *Dragon Ball Super: Broly* (2018) estamos frente a una nueva aventura que rompe los paradigmas de lo que se venía contando.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/db-super01-1024x576.jpg)\n\nDragon Ball Super: Super Hero es una carta de amor a los fanáticos y fanáticas de la franquicia. Remite todo el tiempo al pasado, con situaciones reconocidas para el más acérrimo creyente o para quien vio de refilón algún que otro episodio.\n\nTodo realizado en CGI (y no compuesto como fueron las anteriores), arranca con una secuencia que remite a los inicios de Dragon Ball, con el enfrentamiento de Goku con la *Red Ribbon*, para pasar de allí a **Cell** y luego a la acción.\n\nY si decimos Cell estamos hablando de Gohan, el primer hijo del protagonista que ganó chapa en los eventos de la saga del androide definitivo, y que luego se fue pinchando por la fuerza y el carisma de su padre Kakarotto. Durante los eventos de Super, tanto Gohan como Piccoro se mantuvieron al costado, con algunos atisbos de querer controlar y distribuir el balón pero siempre a la sombra de los dos saiyajins principales.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/db-super02-1024x576.jpg)\n\nEn este nuevo relato todo es de ellos: el protagonismo, la acción, el humor, el desarrollo de sus poderes y las nuevas transformaciones. Piccoro vuelve a las andadas en su rol de maestro, guiando los destinos de una **Pan** de tres años (hija de Gohan y **Videl**). Por otro lado, Goku y Vegeta entrenan junto a **Broly** en los páramos de **Berus**. Ellos no tendrán injerencia en la historia principal, más tendrán un momento seminal en los post-créditos que contesta la pregunta que todos y todas alguna vez nos hicimos.\n\nDragon Ball Super: Super Hero es también una crítica socarrona al momento occidental de los relatos. El antagonista entiende el mundo entre superhéroes y villanos, un binomio que reporta a un momento histórico de la sociedad pero también de los consumos culturales. La película es una respuesta al MCU en clave oriental / Toriyama, con todos sus códigos propios y algunas situaciones al borde de la cancelación.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/db-super03-1024x576.jpg)\n\nA pesar que al principio choca la diferencia entre el CGI con lo que era la estética en las películas iniciales, llegando hacia la mitad ya todo se siente muy natural y los movimientos de cámara suman a una sensación renovada y fresca. El uso de personajes relegados, alcanzando cotas de poder similares a los protagonistas también hacen pensar en un futuro prometedor para la saga. Además, nos hacen amar a los nuevos personajes con una velocidad espasmosa (**Gamma 2** *MVP*).\n\nLa ternura de los personajes, esa sensación (y realidad) de haber vivido con ellos toda la vida y las dosis de acción, poderes, colores nuevos y gritos desgarradores convierten a Dragon Ball Super: Super Hero en una visita indispensable para cualquier amante de esta saga."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El renacer de Son Gohan\n\nPasan las guerras, los gobiernos, las crisis, las derechas, las izquierdas… quedan los artistas. Y Dragon Ball. Vuelve a la pantalla grande la banda de **Goku** y **Vegeta**, pero sin los GOATs principales de la saga. Es el momento de que **Piccoro** y **Gohan** tomen el protagonismo, llega ***Dragon Ball Super: Super Hero***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Son Goku destruyó en su momento a la Patrulla Roja. Ahora, ciertos individuos han decidido continuar con su legado y han creado a los androides definitivos: Gamma 1 y Gamma 2. Estos dos androides se autoproclaman «superhéroes» y deciden atacar a Piccolo y a Gohan. ¿Cuál es el objetivo de la nueva Patrulla Roja? Ante un peligro inminente, ¡llega el momento del despertar del Superhéroe!"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En 1984 (hace casi 40 años) nacía en las páginas de *Shōnen Jump* (de la editorial japonesa *Shūeisha*) el manga de *Dragon Ball* firmado por **Akira Toriyama.** Luego fue adaptado al anime, en donde dividió todo el manga en dos grandes series (*Dragon Ball* y *Dragon Ball Z*), tuvo sendos largometrajes (algunos estrenados en nuestro país), algunas series no-canónicas (*Dragon Ball GT*, ese fan made que fue *AF* y *Dragon Ball Heroes* -de promoción-) y hace poco un revival con *Dragon Ball Super.* Estamos frente a un fenómeno que lejos de morir, está de parranda.\n\n![]({{INLINE_IMAGE:db-super04-1024x576.jpg}})\n\nCon la salida de Dragon Ball Super en formato manga, apareció un nuevo anime que ya lleva más de 80 episodios en su haber. Esto, sirvió además para convertir a toda una nueva caterva de fanáticos y fanáticas ávidas de adivinar con qué nuevo color aparecerá el pelo de nuestros protagonistas ante un imposible enfrentamiento.\n\nAdemás, permitió la salida de tres largometrajes que lograron distribución mundial y que comparten una suerte de narrativa canónica que los une y permite entender las películas por separado sin ver la serie animada o leer el manga. Así, luego de los eventos de lo que fue la película de *Dragon Ball Super: Broly* (2018) estamos frente a una nueva aventura que rompe los paradigmas de lo que se venía contando.\n\n![]({{INLINE_IMAGE:db-super01-1024x576.jpg}})\n\nDragon Ball Super: Super Hero es una carta de amor a los fanáticos y fanáticas de la franquicia. Remite todo el tiempo al pasado, con situaciones reconocidas para el más acérrimo creyente o para quien vio de refilón algún que otro episodio.\n\nTodo realizado en CGI (y no compuesto como fueron las anteriores), arranca con una secuencia que remite a los inicios de Dragon Ball, con el enfrentamiento de Goku con la *Red Ribbon*, para pasar de allí a **Cell** y luego a la acción.\n\nY si decimos Cell estamos hablando de Gohan, el primer hijo del protagonista que ganó chapa en los eventos de la saga del androide definitivo, y que luego se fue pinchando por la fuerza y el carisma de su padre Kakarotto. Durante los eventos de Super, tanto Gohan como Piccoro se mantuvieron al costado, con algunos atisbos de querer controlar y distribuir el balón pero siempre a la sombra de los dos saiyajins principales.\n\n![]({{INLINE_IMAGE:db-super02-1024x576.jpg}})\n\nEn este nuevo relato todo es de ellos: el protagonismo, la acción, el humor, el desarrollo de sus poderes y las nuevas transformaciones. Piccoro vuelve a las andadas en su rol de maestro, guiando los destinos de una **Pan** de tres años (hija de Gohan y **Videl**). Por otro lado, Goku y Vegeta entrenan junto a **Broly** en los páramos de **Berus**. Ellos no tendrán injerencia en la historia principal, más tendrán un momento seminal en los post-créditos que contesta la pregunta que todos y todas alguna vez nos hicimos.\n\nDragon Ball Super: Super Hero es también una crítica socarrona al momento occidental de los relatos. El antagonista entiende el mundo entre superhéroes y villanos, un binomio que reporta a un momento histórico de la sociedad pero también de los consumos culturales. La película es una respuesta al MCU en clave oriental / Toriyama, con todos sus códigos propios y algunas situaciones al borde de la cancelación.\n\n![]({{INLINE_IMAGE:db-super03-1024x576.jpg}})\n\nA pesar que al principio choca la diferencia entre el CGI con lo que era la estética en las películas iniciales, llegando hacia la mitad ya todo se siente muy natural y los movimientos de cámara suman a una sensación renovada y fresca. El uso de personajes relegados, alcanzando cotas de poder similares a los protagonistas también hacen pensar en un futuro prometedor para la saga. Además, nos hacen amar a los nuevos personajes con una velocidad espasmosa (**Gamma 2** *MVP*).\n\nLa ternura de los personajes, esa sensación (y realidad) de haber vivido con ellos toda la vida y las dosis de acción, poderes, colores nuevos y gritos desgarradores convierten a Dragon Ball Super: Super Hero en una visita indispensable para cualquier amante de esta saga."
+        }
+      ]
+    },
+    {
+      "wp_id": 12557,
+      "title": "DC Liga de Supermascotas: el mundo superheroíco para los y las más peques",
+      "slug": "dc-liga-de-supermascotas-el-mundo-superheroico-para-los-y-las-mas-peques",
+      "originalUrl": "https://elian.neftis.tv/cine/dc-liga-de-supermascotas-el-mundo-superheroico-para-los-y-las-mas-peques/",
+      "publishedAt": "2022-07-28T22:03:55.000Z",
+      "createdAt": "2022-07-28T22:03:55.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Ace",
+          "slug": "ace"
+        },
+        {
+          "name": "batman",
+          "slug": "batman"
+        },
+        {
+          "name": "DC League of Super-Pets",
+          "slug": "dc-league-of-super-pets"
+        },
+        {
+          "name": "DC Liga de Supermascotas",
+          "slug": "dc-liga-de-supermascotas"
+        },
+        {
+          "name": "Dwayne Johnson",
+          "slug": "dwayne-johnson"
+        },
+        {
+          "name": "flash",
+          "slug": "flash"
+        },
+        {
+          "name": "John Krasinski",
+          "slug": "john-krasinski"
+        },
+        {
+          "name": "Kate McKinnon",
+          "slug": "kate-mckinnon"
+        },
+        {
+          "name": "Kevin Hart",
+          "slug": "kevin-hart"
+        },
+        {
+          "name": "Krypto",
+          "slug": "krypto"
+        },
+        {
+          "name": "Lois Lane",
+          "slug": "lois-lane"
+        },
+        {
+          "name": "Lulu",
+          "slug": "lulu"
+        },
+        {
+          "name": "Mascotas",
+          "slug": "mascotas"
+        },
+        {
+          "name": "superman",
+          "slug": "superman"
+        },
+        {
+          "name": "Supermascotas",
+          "slug": "supermascotas"
+        }
+      ],
+      "description": "El universo de los comics es vasto, donde lo más conocido (¡y redituable!) es lo superheroico. Dentro de esta categoría hay incluso sub-categorías, como es el caso de las Supermascotas: animales (algunas veces parlantes, otras no) que funcionan como sidekicks del héroe en cuestión. Esta es la historia de Krypto, el super perro de Superman.",
+      "cover": {
+        "filename": "thumbnail-supermascotas.jpg",
+        "localPath": "cms/data/uploads/batch-20/thumbnail-supermascotas.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thumbnail-supermascotas.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail-supermascotas.jpg",
+        "alt": "",
+        "bytes": 95635
+      },
+      "inlineImages": [
+        {
+          "filename": "supermascotas01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/supermascotas01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/supermascotas01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/supermascotas01-1024x576.jpg",
+          "bytes": 69626
+        },
+        {
+          "filename": "supermascotas04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/supermascotas04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/supermascotas04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/supermascotas04-1024x576.jpg",
+          "bytes": 61647
+        },
+        {
+          "filename": "supermascotas02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/supermascotas02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/supermascotas02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/supermascotas02-1024x576.jpg",
+          "bytes": 61400
+        },
+        {
+          "filename": "supermascotas03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/supermascotas03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/supermascotas03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-20/supermascotas03-1024x576.jpg",
+          "bytes": 52317
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Es un pájaro, es un avión… no, ¡Es un perro!\n\nEl universo de los comics es vasto, donde lo más conocido (¡y redituable!) es lo superheroico. Dentro de esta categoría hay incluso sub-categorías, como es el caso de las Supermascotas: animales (algunas veces parlantes, otras no) que funcionan como sidekicks del héroe en cuestión. Esta es la historia de **Krypto**, el super perro de **Superman**.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Krypto el superperro y Superman son mejores amigos inseparables que comparten los mismos superpoderes y luchan juntos contra el crimen en Metropolis. Cuando Superman y el resto de la Liga de la Justicia son secuestrados, Krypto debe convencer a una banda de animales (Ace el sabueso, PB el minicerdo, Merton la tortuga y Chip la ardilla) a dominar sus propios poderes recién descubiertos y ayudarlo a rescatar a los superhéroes."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "***DC Liga de Supermascotas*** es una propuesta CLARAMENTE apuntada al público infantil. Hay algunos indicios al conocimiento sobre el universo de DC Comics, muy pocos «chistes para adultos», y mucho amor a las mascotas, a su razón de ser.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/supermascotas01-1024x576.jpg)\n\nEn nuestras tierras la vamos a consumir casi en su totalidad doblada al español, pero en su idioma original las voces de **Dwayne Johnson** (**Krypto**), **Kevin Hart** (**Ace**) y **John Krasinski** (**Superman**) engalan una película que apela más al amor por los cuadrúpedos y a la idea de compañeros para siempre, que hacia algo apuntado a la acción.\n\nObvio, La Liga de Supermascotas tiene acción, mucha. Porque cada uno de los personajes adquiere un poder (muy similares a sus contrapartes humanas) y lo van a usar para rescatar *Metropolis* de una villana más tóxica que tu ex.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/supermascotas04-1024x576.jpg)\n\nLa dinámica entre Krypto y Ace es la base del relato, además del miedo del protagonista ante el descubrimiento que su adoptante **Clark Kent** va a pedirle matrimonio a **Lois Lane**. El miedo a perder su lugar hace sus motivaciones muy similares a **Woody** en *Toy Story*.\n\nAsí, entre descubrimiento y descubrimiento de poderes, vamos entrando en el plan maquiavelico de la villana **Lulu**, una suerte de hamster despechado salido de la usina de *Lexcorp* (la empresa de **Lex Luthor**), interpretada en su versión original por la comediante **Kate McKinnon**. Ella obtendrá poderes telequinéticos y pondrá a toda la ciudad bajo su yugo. Incluso a sus héroes,\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/supermascotas02-1024x576.jpg)\n\nLa animación es fresca y limpia, muy a tono de las producciones pre-*Into the SpiderVerse*, no hay mezcla de estéticas. Todo es muy CGI 3D limpio, lo que refuerza su búsqueda a un público muy infantil, más cercano a *Paw Patrol* que a *What If*. Es una lástima que se haya estrenado terminando las vacaciones de invierno en nuestro país.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/supermascotas03-1024x576.jpg)\n\nHacia el final todo se pone un poco más épico cuando la Liga de la Justicia se suma al relato, para un cierre que emocionará a los proteccionistas y amantes de las mascotas. Así que tenes un perro que adoptaste al que le pusiste Krypto y te emocionaste un poco al final… estás perdonado."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Es un pájaro, es un avión… no, ¡Es un perro!\n\nEl universo de los comics es vasto, donde lo más conocido (¡y redituable!) es lo superheroico. Dentro de esta categoría hay incluso sub-categorías, como es el caso de las Supermascotas: animales (algunas veces parlantes, otras no) que funcionan como sidekicks del héroe en cuestión. Esta es la historia de **Krypto**, el super perro de **Superman**.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Krypto el superperro y Superman son mejores amigos inseparables que comparten los mismos superpoderes y luchan juntos contra el crimen en Metropolis. Cuando Superman y el resto de la Liga de la Justicia son secuestrados, Krypto debe convencer a una banda de animales (Ace el sabueso, PB el minicerdo, Merton la tortuga y Chip la ardilla) a dominar sus propios poderes recién descubiertos y ayudarlo a rescatar a los superhéroes."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "***DC Liga de Supermascotas*** es una propuesta CLARAMENTE apuntada al público infantil. Hay algunos indicios al conocimiento sobre el universo de DC Comics, muy pocos «chistes para adultos», y mucho amor a las mascotas, a su razón de ser.\n\n![]({{INLINE_IMAGE:supermascotas01-1024x576.jpg}})\n\nEn nuestras tierras la vamos a consumir casi en su totalidad doblada al español, pero en su idioma original las voces de **Dwayne Johnson** (**Krypto**), **Kevin Hart** (**Ace**) y **John Krasinski** (**Superman**) engalan una película que apela más al amor por los cuadrúpedos y a la idea de compañeros para siempre, que hacia algo apuntado a la acción.\n\nObvio, La Liga de Supermascotas tiene acción, mucha. Porque cada uno de los personajes adquiere un poder (muy similares a sus contrapartes humanas) y lo van a usar para rescatar *Metropolis* de una villana más tóxica que tu ex.\n\n![]({{INLINE_IMAGE:supermascotas04-1024x576.jpg}})\n\nLa dinámica entre Krypto y Ace es la base del relato, además del miedo del protagonista ante el descubrimiento que su adoptante **Clark Kent** va a pedirle matrimonio a **Lois Lane**. El miedo a perder su lugar hace sus motivaciones muy similares a **Woody** en *Toy Story*.\n\nAsí, entre descubrimiento y descubrimiento de poderes, vamos entrando en el plan maquiavelico de la villana **Lulu**, una suerte de hamster despechado salido de la usina de *Lexcorp* (la empresa de **Lex Luthor**), interpretada en su versión original por la comediante **Kate McKinnon**. Ella obtendrá poderes telequinéticos y pondrá a toda la ciudad bajo su yugo. Incluso a sus héroes,\n\n![]({{INLINE_IMAGE:supermascotas02-1024x576.jpg}})\n\nLa animación es fresca y limpia, muy a tono de las producciones pre-*Into the SpiderVerse*, no hay mezcla de estéticas. Todo es muy CGI 3D limpio, lo que refuerza su búsqueda a un público muy infantil, más cercano a *Paw Patrol* que a *What If*. Es una lástima que se haya estrenado terminando las vacaciones de invierno en nuestro país.\n\n![]({{INLINE_IMAGE:supermascotas03-1024x576.jpg}})\n\nHacia el final todo se pone un poco más épico cuando la Liga de la Justicia se suma al relato, para un cierre que emocionará a los proteccionistas y amantes de las mascotas. Así que tenes un perro que adoptaste al que le pusiste Krypto y te emocionaste un poco al final… estás perdonado."
+        }
+      ]
+    }
+  ]
+}

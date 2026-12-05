@@ -1,0 +1,1472 @@
+{
+  "batch": "Batch 19",
+  "batchNumber": 19,
+  "generatedAt": "2026-12-05T17:34:33.577Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-19",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 12967,
+      "title": "Poderes Ocultos: X-Men en situación de Kindergarten",
+      "slug": "poderes-ocultos-x-men-en-situacion-de-kindergarten",
+      "originalUrl": "https://elian.neftis.tv/cine/poderes-ocultos-x-men-en-situacion-de-kindergarten/",
+      "publishedAt": "2023-08-31T23:50:00.000Z",
+      "createdAt": "2023-08-31T23:50:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Alva Brynsmo Ramstad",
+          "slug": "alva-brynsmo-ramstad"
+        },
+        {
+          "name": "Eskil Vogt",
+          "slug": "eskil-vogt"
+        },
+        {
+          "name": "Mina Yasmin Bremseth Asheim",
+          "slug": "mina-yasmin-bremseth-asheim"
+        },
+        {
+          "name": "Poderes Ocultos",
+          "slug": "poderes-ocultos"
+        },
+        {
+          "name": "Rakel Lenora Flottum",
+          "slug": "rakel-lenora-flottum"
+        },
+        {
+          "name": "Sam Ashraf",
+          "slug": "sam-ashraf"
+        },
+        {
+          "name": "The innocents",
+          "slug": "the-innocents"
+        }
+      ],
+      "description": "Poderes Ocultos (De Uskyldige / The innocents, 2021) finalmente llega a la pantalla grande en un estreno atrasado, producto del mal timing de su lanzamiento durante el momento más complicado de la pandemia por el virus COVID-19. Luego de su selección para competir en la sección Un certain regard del Festival de Cine de Cannes de 2021, la película fue enamorando a través del boca a boca.",
+      "cover": {
+        "filename": "poderes-ocultos-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-19/poderes-ocultos-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/poderes-ocultos-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/poderes-ocultos-thumb.jpg",
+        "alt": "",
+        "bytes": 70576
+      },
+      "inlineImages": [
+        {
+          "filename": "poderes-ocultos-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/poderes-ocultos-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/poderes-ocultos-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/poderes-ocultos-01-1024x576.jpg",
+          "bytes": 91801
+        },
+        {
+          "filename": "poderes-ocultos-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/poderes-ocultos-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/poderes-ocultos-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/poderes-ocultos-02-1024x576.jpg",
+          "bytes": 73601
+        },
+        {
+          "filename": "poderes-ocultos-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/poderes-ocultos-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/poderes-ocultos-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/poderes-ocultos-03-1024x576.jpg",
+          "bytes": 51530
+        },
+        {
+          "filename": "poderes-ocultos-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/poderes-ocultos-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/poderes-ocultos-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/poderes-ocultos-04-1024x576.jpg",
+          "bytes": 82547
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Desde Noruega, suspenso y el horror con poderes especiales\n\n***Poderes Ocultos*** (**De Uskyldige** / **The innocents**, 2021) finalmente llega a la pantalla grande en un estreno atrasado, producto del mal timing de su lanzamiento durante el momento más complicado de la pandemia por el virus COVID-19. Luego de su selección para competir en la sección Un certain regard del Festival de Cine de Cannes de 2021, la película fue enamorando a través del boca a boca.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Durante el luminoso verano noruego, unos niños empiezan a desarrollar poderes sobrenaturales que toman un cariz oscuro y perverso."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Eskil Vogt** es un director más reconocido por sus trabajos en la escritura que detrás de la cámara. De sus manos se escribieron guiones como **La maldición de Thelma** (**Thelma**, 2017) o **La peor persona del mundo** (**Verdens verste menneske**, 2021), ambas dirigidas por Joachim Trier.\n\nEse buen hacer escritural lo lleva a concebir una obra intensa, efectiva y agobiante… algo así como ser un infante en un mundo como en el que vivimos.\n\n**Ida** (**Rakel Lenora Flottum**) es una niña que se establece con sus padres en un condominio de esos gigantescos de Noruega. Con ellos, se muda **Anna** (**Alva Brynsmo Ramstad**) su hermana mayor, una persona con autismo no verbal; esto hace que toda la atención de sus padres se vea absorbida por esta situación, haciendo que Ida salga al bosque y conozca nuevas personas.\nPrimero conoce a **Ben** (**Sam Ashraf**) y luego a **Aisha** (**Mina Yasmin Bremseth Asheim**), dos niños con personalidades bastante antagónicas. Mientras Ben saca a relucir toda la maldad innata que puede contener en un cuerpo tan pequeño una criatura, Aisha apela a la emocionalidad y empatía; esto logra conectarla de manera muy íntima con Anna. La relación entre estos cuatro personajes es lo que va a llevar adelante todo el relato.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/poderes-ocultos-01-1024x576.jpg)\n\n¿Estamos entonces ante una película similar a **El proyecto Florida** (**The Florida Project**, 2017)? No, porque el dato que falta de todo esto es que estos personajes tienen capacidades… especiales.\n\nEn este pueblo noruego, con colores desaturados y estructuras que recuerdan a series como **Chernobyl** (2019), algunos niños parecen haber desarrollado superpoderes. Y no es la excepción en el caso de nuestros protagonistas… y como tan bien enseñó el tío Ben “un gran poder conlleva una gran responsabilidad”, ¿qué podría salir mal en niños superpoderosos sin atención de adultos y serios problemas de socialización? La respuesta no les sorprenderá.\n\nPoderes Ocultos goza de una cualidad gigantesca: no es explícita. Acostumbrados a narrativas estadounidenses con tendencia a la sobre explicación ante la posibilidad que el público “no lo entienda”, la película de Eskil Vogt todo el tiempo juega con lo no dicho, con lo no visto.\n\nSí, estamos ante una historia de personas con poderes; pero la sutileza es la marca registrada que va a guiar las casi dos horas de esta película.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/poderes-ocultos-02-1024x576.jpg)\n\nSe nos ofrece un escenario de “realidad” que logra potenciarse dentro de su verosímil de una manera muy efectiva y directa. No sabemos porqué de un momento a otro estos chicos tienen poderes, no sabemos producto de qué es; no hay alguna explicación del tipo “contacto extraterrestre”, “desechos tóxicos en el lago” o “alimentos transgénicos”, simplemente es. Y nosotros como espectadores entramos por la puerta grande de esa narrativa sin hacernos demasiadas preguntas: lo que cuenta a través de las herramientas audiovisuales es lo que la hace funcionar.\n\n¿Y esto por qué ocurre? Porque básicamente empatizamos directamente con lo que vemos. Ser niño en estos tiempos de productivismo capitalista, violencia doméstica, bullying, racismo y pobreza es descorazonador. Se pierden las variables de lo lúdico en pos de enaltecer el odio y el resentimiento, pero sin el límite que impone la experiencia de desconocerse en la animalidad. Para un niño jugar a matar a un animalito en un bosque no toca ninguna fibra moral, es solo un juego más… ¿y si vamos más allá?\n\nA medida que el relato avanza, los hechos de violencia que rodean a los cuatro niños se vuelven más y más potentes. Lo mismo ocurre con sus poderes.\n\nParecería que la maldad es el combustible que enaltece las capacidades de este grupo. Pero cada uno lo maneja de acuerdo a su personalidad: Ben es un resentido y sólo busca destruir todo lo que le rodea, Aisha abre su corazón y apela a su costado más ingenuo logrando conectar con el dolor que sienten otras personas, Anna… Anna es un misterio.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/poderes-ocultos-03-1024x576.jpg)\n\nLo interesante es que quien parecía en un comienzo ser la protagonista, Ida, termina siendo el conducto por el que cada uno de los otros pueden crecer y desarrollar su especificidad. No obstante, el camino más completo, el arco definitivo, viene de su lado.\n\nEstamos acostumbrados como espectadores al juego de artificio del cine de los últimos años: luces de colores y sonidos estridentes que se desarrollan frente o detrás de un actor parado ante una pantalla verde (o azul). Todo se vuelve plástico y ficticio.\n\n¿Es necesario tanto ruido para contar una historia de chicos con poderes? ¿Es necesario que vuelen por los aires arrojando rayos de sus ojos? No, en lo absoluto.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/poderes-ocultos-04-1024x576.jpg)\n\nEl universo que plantea Poderes Ocultos se siente plausible. Similar a esos juegos en los que hacíamos fuerza cerrando los ojos y concentrándonos para que se mueva un objeto en la habitación, o estirando la mano como si fuésemos jedis (o siths, no hay que aleccionar) para que se abra la puerta automática en el local de compras… No es necesaria la espectacularidad pero sí el buen hacer audiovisual: el tipo de plano, los tiempos, las actuaciones, la cadencia. En el enfrentamiento final esto se hace incluso más notorio, y se celebra.\n\nCada uno de los silencios de los protagonistas y del ambiente que los rodea cuando la cámara registra esos paisajes gigantescos, permiten que los momentos más crudos se acentúen. La violencia es tan cercana y posible, que nos hace repensar qué ocurriría si tuviésemos poderes especiales y mucho resentimiento con nuestro jefe o un compañero de trabajo. La puesta en escena realista, permite darle más vuelo a la faceta más fantástica.\n\nPoderes Ocultos es un gema, de esas que no aparecen tan seguido. Quizás porque escapa del cine fórmula de Estados Unidos que quedó atrapado en la cosa superheroica al estilo **Marvel**, quizás porque lo resuelve con las infancias (un elemento no tan explotado, salvo en casos como la literatura de **Stephen King**) y además está bien actuada. Su ritmo lento y cansino, su estética gris y desaturada, su violencia descarnada y atávica, van colocando cada uno de los eslabones en el lugar que corresponde para un final a la altura de las circunstancias. Sin mucho ruido, pero con gran impacto."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Desde Noruega, suspenso y el horror con poderes especiales\n\n***Poderes Ocultos*** (**De Uskyldige** / **The innocents**, 2021) finalmente llega a la pantalla grande en un estreno atrasado, producto del mal timing de su lanzamiento durante el momento más complicado de la pandemia por el virus COVID-19. Luego de su selección para competir en la sección Un certain regard del Festival de Cine de Cannes de 2021, la película fue enamorando a través del boca a boca.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Durante el luminoso verano noruego, unos niños empiezan a desarrollar poderes sobrenaturales que toman un cariz oscuro y perverso."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Eskil Vogt** es un director más reconocido por sus trabajos en la escritura que detrás de la cámara. De sus manos se escribieron guiones como **La maldición de Thelma** (**Thelma**, 2017) o **La peor persona del mundo** (**Verdens verste menneske**, 2021), ambas dirigidas por Joachim Trier.\n\nEse buen hacer escritural lo lleva a concebir una obra intensa, efectiva y agobiante… algo así como ser un infante en un mundo como en el que vivimos.\n\n**Ida** (**Rakel Lenora Flottum**) es una niña que se establece con sus padres en un condominio de esos gigantescos de Noruega. Con ellos, se muda **Anna** (**Alva Brynsmo Ramstad**) su hermana mayor, una persona con autismo no verbal; esto hace que toda la atención de sus padres se vea absorbida por esta situación, haciendo que Ida salga al bosque y conozca nuevas personas.\nPrimero conoce a **Ben** (**Sam Ashraf**) y luego a **Aisha** (**Mina Yasmin Bremseth Asheim**), dos niños con personalidades bastante antagónicas. Mientras Ben saca a relucir toda la maldad innata que puede contener en un cuerpo tan pequeño una criatura, Aisha apela a la emocionalidad y empatía; esto logra conectarla de manera muy íntima con Anna. La relación entre estos cuatro personajes es lo que va a llevar adelante todo el relato.\n\n![]({{INLINE_IMAGE:poderes-ocultos-01-1024x576.jpg}})\n\n¿Estamos entonces ante una película similar a **El proyecto Florida** (**The Florida Project**, 2017)? No, porque el dato que falta de todo esto es que estos personajes tienen capacidades… especiales.\n\nEn este pueblo noruego, con colores desaturados y estructuras que recuerdan a series como **Chernobyl** (2019), algunos niños parecen haber desarrollado superpoderes. Y no es la excepción en el caso de nuestros protagonistas… y como tan bien enseñó el tío Ben “un gran poder conlleva una gran responsabilidad”, ¿qué podría salir mal en niños superpoderosos sin atención de adultos y serios problemas de socialización? La respuesta no les sorprenderá.\n\nPoderes Ocultos goza de una cualidad gigantesca: no es explícita. Acostumbrados a narrativas estadounidenses con tendencia a la sobre explicación ante la posibilidad que el público “no lo entienda”, la película de Eskil Vogt todo el tiempo juega con lo no dicho, con lo no visto.\n\nSí, estamos ante una historia de personas con poderes; pero la sutileza es la marca registrada que va a guiar las casi dos horas de esta película.\n\n![]({{INLINE_IMAGE:poderes-ocultos-02-1024x576.jpg}})\n\nSe nos ofrece un escenario de “realidad” que logra potenciarse dentro de su verosímil de una manera muy efectiva y directa. No sabemos porqué de un momento a otro estos chicos tienen poderes, no sabemos producto de qué es; no hay alguna explicación del tipo “contacto extraterrestre”, “desechos tóxicos en el lago” o “alimentos transgénicos”, simplemente es. Y nosotros como espectadores entramos por la puerta grande de esa narrativa sin hacernos demasiadas preguntas: lo que cuenta a través de las herramientas audiovisuales es lo que la hace funcionar.\n\n¿Y esto por qué ocurre? Porque básicamente empatizamos directamente con lo que vemos. Ser niño en estos tiempos de productivismo capitalista, violencia doméstica, bullying, racismo y pobreza es descorazonador. Se pierden las variables de lo lúdico en pos de enaltecer el odio y el resentimiento, pero sin el límite que impone la experiencia de desconocerse en la animalidad. Para un niño jugar a matar a un animalito en un bosque no toca ninguna fibra moral, es solo un juego más… ¿y si vamos más allá?\n\nA medida que el relato avanza, los hechos de violencia que rodean a los cuatro niños se vuelven más y más potentes. Lo mismo ocurre con sus poderes.\n\nParecería que la maldad es el combustible que enaltece las capacidades de este grupo. Pero cada uno lo maneja de acuerdo a su personalidad: Ben es un resentido y sólo busca destruir todo lo que le rodea, Aisha abre su corazón y apela a su costado más ingenuo logrando conectar con el dolor que sienten otras personas, Anna… Anna es un misterio.\n\n![]({{INLINE_IMAGE:poderes-ocultos-03-1024x576.jpg}})\n\nLo interesante es que quien parecía en un comienzo ser la protagonista, Ida, termina siendo el conducto por el que cada uno de los otros pueden crecer y desarrollar su especificidad. No obstante, el camino más completo, el arco definitivo, viene de su lado.\n\nEstamos acostumbrados como espectadores al juego de artificio del cine de los últimos años: luces de colores y sonidos estridentes que se desarrollan frente o detrás de un actor parado ante una pantalla verde (o azul). Todo se vuelve plástico y ficticio.\n\n¿Es necesario tanto ruido para contar una historia de chicos con poderes? ¿Es necesario que vuelen por los aires arrojando rayos de sus ojos? No, en lo absoluto.\n\n![]({{INLINE_IMAGE:poderes-ocultos-04-1024x576.jpg}})\n\nEl universo que plantea Poderes Ocultos se siente plausible. Similar a esos juegos en los que hacíamos fuerza cerrando los ojos y concentrándonos para que se mueva un objeto en la habitación, o estirando la mano como si fuésemos jedis (o siths, no hay que aleccionar) para que se abra la puerta automática en el local de compras… No es necesaria la espectacularidad pero sí el buen hacer audiovisual: el tipo de plano, los tiempos, las actuaciones, la cadencia. En el enfrentamiento final esto se hace incluso más notorio, y se celebra.\n\nCada uno de los silencios de los protagonistas y del ambiente que los rodea cuando la cámara registra esos paisajes gigantescos, permiten que los momentos más crudos se acentúen. La violencia es tan cercana y posible, que nos hace repensar qué ocurriría si tuviésemos poderes especiales y mucho resentimiento con nuestro jefe o un compañero de trabajo. La puesta en escena realista, permite darle más vuelo a la faceta más fantástica.\n\nPoderes Ocultos es un gema, de esas que no aparecen tan seguido. Quizás porque escapa del cine fórmula de Estados Unidos que quedó atrapado en la cosa superheroica al estilo **Marvel**, quizás porque lo resuelve con las infancias (un elemento no tan explotado, salvo en casos como la literatura de **Stephen King**) y además está bien actuada. Su ritmo lento y cansino, su estética gris y desaturada, su violencia descarnada y atávica, van colocando cada uno de los eslabones en el lugar que corresponde para un final a la altura de las circunstancias. Sin mucho ruido, pero con gran impacto."
+        }
+      ]
+    },
+    {
+      "wp_id": 12959,
+      "title": "Drácula: Mar de Sangre – Temporada de caza sobre el mar",
+      "slug": "dracula-mar-de-sangre-temporada-de-caza-sobre-el-mar",
+      "originalUrl": "https://elian.neftis.tv/cine/dracula-mar-de-sangre-temporada-de-caza-sobre-el-mar/",
+      "publishedAt": "2023-08-24T23:09:00.000Z",
+      "createdAt": "2023-08-24T23:09:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "André Øvredal",
+          "slug": "andre-ovredal"
+        },
+        {
+          "name": "Bram Stoker",
+          "slug": "bram-stoker"
+        },
+        {
+          "name": "Corey Hawkins",
+          "slug": "corey-hawkins"
+        },
+        {
+          "name": "Drácula",
+          "slug": "dracula-2"
+        },
+        {
+          "name": "Drácula: Mar de Sangre",
+          "slug": "dracula-mar-de-sangre"
+        },
+        {
+          "name": "Javier Botet",
+          "slug": "javier-botet"
+        },
+        {
+          "name": "Liam Cunningham",
+          "slug": "liam-cunningham"
+        },
+        {
+          "name": "Nosferatu",
+          "slug": "nosferatu"
+        },
+        {
+          "name": "The Last Voyage of the Demeter",
+          "slug": "the-last-voyage-of-the-demeter"
+        }
+      ],
+      "description": "Se suma en cines una nueva adaptación del mito del vampiro pergeñado por Bram Stoker, ahora contando su travesía de Rumania a Inglaterra. Drácula: Mar de Sangre (The Last Voyage of the Demeter, 2023) demuestra dos cosas importantes. Primero, que no es necesario utilizar ninguna de las palabras originales del título en su traducción a otros idiomas; segundo, que el terror clásico y victoriano nunca pasa de moda.",
+      "cover": {
+        "filename": "dracula-mar-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-19/dracula-mar-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dracula-mar-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dracula-mar-thumb.jpg",
+        "alt": "",
+        "bytes": 164556
+      },
+      "inlineImages": [
+        {
+          "filename": "dracula-mar-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dracula-mar-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dracula-mar-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/dracula-mar-01-1024x576.jpg",
+          "bytes": 69746
+        },
+        {
+          "filename": "dracula-mar-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dracula-mar-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dracula-mar-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/dracula-mar-02-1024x576.jpg",
+          "bytes": 60574
+        },
+        {
+          "filename": "dracula-mar-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dracula-mar-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dracula-mar-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/dracula-mar-03-1024x576.jpg",
+          "bytes": 32460
+        },
+        {
+          "filename": "dracula-mar-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dracula-mar-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dracula-mar-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/dracula-mar-04-1024x576.jpg",
+          "bytes": 47158
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Desde Rumania, con amor\n\nSe suma en cines una nueva adaptación del mito del vampiro pergeñado por Bram Stoker, ahora contando su travesía de Rumania a Inglaterra. ***Drácula: Mar de Sangre*** (**The Last Voyage of the Demeter**, 2023) demuestra dos cosas importantes. Primero, que no es necesario utilizar ninguna de las palabras originales del título en su traducción a otros idiomas; segundo, que el terror clásico y victoriano nunca pasa de moda.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El barco mercante «Demeter» parte de los Balcanes para entregar en Londres 50 cajas de madera sin clasificar. La tripulación descubre que viaja con ellos un vampiro sediento de sangre que convertirá la travesía en una pesadilla."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Dirigida por **André Øvredal**, noruego que nos llenó de pesadillas con **La autopsia de Jane Doe** (The Autopsy of Jane Doe, 2016), nos llevó a vivir el miedo a los gigantes de una manera singular en **The Troll Hunter** (2010) y se aventuró en el terror ATP producido por **Guillermo del Toro** en **Historias de miedo para contar en la oscuridad** (**Scary Stories to Tell in the Dark**, 2019); adapta un momento muy particular de la vida de Conde Chupasangre de Transilvania.\n\nEl capítulo del libro original de Bram Stoker, más precisamente el séptimo, nos lleva de la mano en la historia a través de anotaciones del capitán del barco Demeter, que partió de Europa del Este al Reino Unido con un cargamento algo… siniestro.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dracula-mar-01-1024x576.jpg)\n\nEl mito del empalador **Vlad III** de Valaquia (Rumania) no conoce de límites o temporalidades. La mayoría quizás recuerde a principios de los noventas a **Drácula, de Bram Stoker** (**Bram Stoker´s Dracula**, 1992) dirigida por **Francis Ford Coppola** y protagonizada por **Gary Oldman**.\n\nEn esa versión todo es mucho más victoriano y barroco, con castillos gigantescos y laberínticos, calles húmedas y polvorientas, y mucha estilización; desde la actuación, la fotografía, el peinado, el maquillaje y los vestuarios. Bueno, en el caso de esta nueva iteración del clásico no van a encontrar nada de eso.\n\nDrácula: Mar de Sangre tiene más puntos de contacto con **Nosferatu** (1922) de **Murnau**, con sus oscuridades, las sombras moviéndose en los extremos desgastados del celuloide… y alejándose del mito vampírico, con películas como **La reliquia** (The Relic, 1997) o **Mimic** (1997) del ya nombrado Guillermo del Toro. No existen las coincidencias, ya que ambas películas se estrenaron en 1997 y acompañaban a personajes entregados a ser cazados por entes alejados de la luz.\n\nAndré Øvredal sabe donde poner la cámara. Su filmografía está llena de experimentos que buscan salir de la norma de lo establecido por el cine occidental, y en su nueva película lo explota con mucha conciencia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dracula-mar-02-1024x576.jpg)\n\nAlgunos movimientos de cámara, y planos cerrados en diagonal nos hacen sentir más cerca del mundo de **El despertar del diablo** (**Evil Dead**, 1981) de **Sam Raimi**, que de cualquier película de terror genérica actual. Sin embargo, eso se viste con un valor de producción muy alto en donde el arte, el vestuario, los maquillajes y todo lo que la puesta en escena escupe a los ojos del espectador son de primer nivel. Algo no tan común en un género algo cansino y que apunta a un público más joven.\n\nY el barco… el noventa por ciento de la película se desarrolla arriba del Deméter y podemos sentir la madera húmeda, escuchamos el crujir de la historia en altamar, hasta podemos llegar a marearnos con lo que nos muestran. Acostumbrados a observar personajes asombrándose con una pantalla verde a sus espaldas, se agradece el palpar lo que rodea al universo de estos personajes.\n\nDrácula es la estrella de este show, aunque lo veamos poco. Como sucedía en **Alien – El octavo pasajero** (**Alien**, 1979) la construcción se va formando a fuego lento, y cuando enfrentamos al monstruo en todo su esplendor, estamos cerca de llegar al final. Eso sí: las pocas veces que vemos su cuerpo atacando a las víctimas no vemos un efecto digital, también se agradece la utilización de efectos prácticos cuando es menester.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dracula-mar-03-1024x576.jpg)\n\nEl demonio dragón de Rumania atraviesa todo el arco: comienza hambriento y debilitado, pero con un objetivo claro y mucha determinación. Pero por sobre todas las cosas, un plan; porque a pesar de sus estilos animales y sedientos de hemoglobina es un inmortal con muchas vidas encima. «Parecen no entenderlo. Yo no estoy encerrado con ustedes, ustedes están encerrados conmigo.» como grita **Rorschach** en **Watchmen: los vigilantes** (**Watchmen**, 2009).\n\nEl diseño recuerda más a las criaturas de **The Strain** (2014) -nuevamente, de Guillermo del Toro- que al señorial Gary Oldman. Y hacia el final, cuando tiene su forma definitiva, logra generar terror y sorpresa.\n\nLos momentos sangrientos están correctos y los personajes tienen cierta tridimensionalidad que los hace menos descartables; la elección de **Corey Hawkins** como **Clemens** (el protagonista) le suma un comportamiento muchas veces fuera de registro, al borde de la sobreactuación. Pero ahí aparece **Liam Cunningham** como el **Capitán Eliot** para poner la cuota de presencia y seriedad necesaria; completa el tridente protagonista el incombustible **Javier Botet** como Drácula.\n\nEl arte y todo lo que toma la cámara: las lluvias constantes, la fotografía entre azules y amarillos, las sombras, las muertes… todo es correcto. ¿Entonces por qué no se convierte en una experiencia de saciedad completa?\n\nDrácula: Mar de sangre es una película casi academicista: todo es correcto y está dentro de lo que se permite y se ve bien de cara a la sociedad consumidora de este tipo de productos. Lo que cuenta lo hace de la manera esperable y todo se resuelve sin inconsistencias. Sin embargo parece carecer de alma.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dracula-mar-04-1024x576.jpg)\n\nLas situaciones se desarrollan frente a nuestros ojos, mientras nuestro cerebro nos grita “¡esto te lo vas a olvidar en veinte minutos, al salir de esta sala!”. Nos maravillan los ataques, conocemos a los personajes, pero nunca nos llega a afectar lo que sucede. Y tengamos en claro que se rompen reglas muy claras para el espectador promedio.\n\nPero nada de eso parece calar dentro del cuerpo o nuestros sentimientos. Como si fuese un vampiro desdentado, se acerca pudiéndose sentir su olor putrefacto, pero al mordernos nada sucede. Incluso hacia el final buscan crear una necesidad de más historias, pero mientras ruedan los créditos estamos seguros que no sucederá.\n\nCorrecta en todos los sentidos, con una fotografía y arte muy superiores a la media, Drácula: Mar de sangre busca enamorar a una platea que está necesitando algo más que solo la perfección estilística y de forma. Habrá muchos más intentos con esta franquicia literaria… se nos escapan los colmillos al pensar en ello."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Desde Rumania, con amor\n\nSe suma en cines una nueva adaptación del mito del vampiro pergeñado por Bram Stoker, ahora contando su travesía de Rumania a Inglaterra. ***Drácula: Mar de Sangre*** (**The Last Voyage of the Demeter**, 2023) demuestra dos cosas importantes. Primero, que no es necesario utilizar ninguna de las palabras originales del título en su traducción a otros idiomas; segundo, que el terror clásico y victoriano nunca pasa de moda.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El barco mercante «Demeter» parte de los Balcanes para entregar en Londres 50 cajas de madera sin clasificar. La tripulación descubre que viaja con ellos un vampiro sediento de sangre que convertirá la travesía en una pesadilla."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Dirigida por **André Øvredal**, noruego que nos llenó de pesadillas con **La autopsia de Jane Doe** (The Autopsy of Jane Doe, 2016), nos llevó a vivir el miedo a los gigantes de una manera singular en **The Troll Hunter** (2010) y se aventuró en el terror ATP producido por **Guillermo del Toro** en **Historias de miedo para contar en la oscuridad** (**Scary Stories to Tell in the Dark**, 2019); adapta un momento muy particular de la vida de Conde Chupasangre de Transilvania.\n\nEl capítulo del libro original de Bram Stoker, más precisamente el séptimo, nos lleva de la mano en la historia a través de anotaciones del capitán del barco Demeter, que partió de Europa del Este al Reino Unido con un cargamento algo… siniestro.\n\n![]({{INLINE_IMAGE:dracula-mar-01-1024x576.jpg}})\n\nEl mito del empalador **Vlad III** de Valaquia (Rumania) no conoce de límites o temporalidades. La mayoría quizás recuerde a principios de los noventas a **Drácula, de Bram Stoker** (**Bram Stoker´s Dracula**, 1992) dirigida por **Francis Ford Coppola** y protagonizada por **Gary Oldman**.\n\nEn esa versión todo es mucho más victoriano y barroco, con castillos gigantescos y laberínticos, calles húmedas y polvorientas, y mucha estilización; desde la actuación, la fotografía, el peinado, el maquillaje y los vestuarios. Bueno, en el caso de esta nueva iteración del clásico no van a encontrar nada de eso.\n\nDrácula: Mar de Sangre tiene más puntos de contacto con **Nosferatu** (1922) de **Murnau**, con sus oscuridades, las sombras moviéndose en los extremos desgastados del celuloide… y alejándose del mito vampírico, con películas como **La reliquia** (The Relic, 1997) o **Mimic** (1997) del ya nombrado Guillermo del Toro. No existen las coincidencias, ya que ambas películas se estrenaron en 1997 y acompañaban a personajes entregados a ser cazados por entes alejados de la luz.\n\nAndré Øvredal sabe donde poner la cámara. Su filmografía está llena de experimentos que buscan salir de la norma de lo establecido por el cine occidental, y en su nueva película lo explota con mucha conciencia.\n\n![]({{INLINE_IMAGE:dracula-mar-02-1024x576.jpg}})\n\nAlgunos movimientos de cámara, y planos cerrados en diagonal nos hacen sentir más cerca del mundo de **El despertar del diablo** (**Evil Dead**, 1981) de **Sam Raimi**, que de cualquier película de terror genérica actual. Sin embargo, eso se viste con un valor de producción muy alto en donde el arte, el vestuario, los maquillajes y todo lo que la puesta en escena escupe a los ojos del espectador son de primer nivel. Algo no tan común en un género algo cansino y que apunta a un público más joven.\n\nY el barco… el noventa por ciento de la película se desarrolla arriba del Deméter y podemos sentir la madera húmeda, escuchamos el crujir de la historia en altamar, hasta podemos llegar a marearnos con lo que nos muestran. Acostumbrados a observar personajes asombrándose con una pantalla verde a sus espaldas, se agradece el palpar lo que rodea al universo de estos personajes.\n\nDrácula es la estrella de este show, aunque lo veamos poco. Como sucedía en **Alien – El octavo pasajero** (**Alien**, 1979) la construcción se va formando a fuego lento, y cuando enfrentamos al monstruo en todo su esplendor, estamos cerca de llegar al final. Eso sí: las pocas veces que vemos su cuerpo atacando a las víctimas no vemos un efecto digital, también se agradece la utilización de efectos prácticos cuando es menester.\n\n![]({{INLINE_IMAGE:dracula-mar-03-1024x576.jpg}})\n\nEl demonio dragón de Rumania atraviesa todo el arco: comienza hambriento y debilitado, pero con un objetivo claro y mucha determinación. Pero por sobre todas las cosas, un plan; porque a pesar de sus estilos animales y sedientos de hemoglobina es un inmortal con muchas vidas encima. «Parecen no entenderlo. Yo no estoy encerrado con ustedes, ustedes están encerrados conmigo.» como grita **Rorschach** en **Watchmen: los vigilantes** (**Watchmen**, 2009).\n\nEl diseño recuerda más a las criaturas de **The Strain** (2014) -nuevamente, de Guillermo del Toro- que al señorial Gary Oldman. Y hacia el final, cuando tiene su forma definitiva, logra generar terror y sorpresa.\n\nLos momentos sangrientos están correctos y los personajes tienen cierta tridimensionalidad que los hace menos descartables; la elección de **Corey Hawkins** como **Clemens** (el protagonista) le suma un comportamiento muchas veces fuera de registro, al borde de la sobreactuación. Pero ahí aparece **Liam Cunningham** como el **Capitán Eliot** para poner la cuota de presencia y seriedad necesaria; completa el tridente protagonista el incombustible **Javier Botet** como Drácula.\n\nEl arte y todo lo que toma la cámara: las lluvias constantes, la fotografía entre azules y amarillos, las sombras, las muertes… todo es correcto. ¿Entonces por qué no se convierte en una experiencia de saciedad completa?\n\nDrácula: Mar de sangre es una película casi academicista: todo es correcto y está dentro de lo que se permite y se ve bien de cara a la sociedad consumidora de este tipo de productos. Lo que cuenta lo hace de la manera esperable y todo se resuelve sin inconsistencias. Sin embargo parece carecer de alma.\n\n![]({{INLINE_IMAGE:dracula-mar-04-1024x576.jpg}})\n\nLas situaciones se desarrollan frente a nuestros ojos, mientras nuestro cerebro nos grita “¡esto te lo vas a olvidar en veinte minutos, al salir de esta sala!”. Nos maravillan los ataques, conocemos a los personajes, pero nunca nos llega a afectar lo que sucede. Y tengamos en claro que se rompen reglas muy claras para el espectador promedio.\n\nPero nada de eso parece calar dentro del cuerpo o nuestros sentimientos. Como si fuese un vampiro desdentado, se acerca pudiéndose sentir su olor putrefacto, pero al mordernos nada sucede. Incluso hacia el final buscan crear una necesidad de más historias, pero mientras ruedan los créditos estamos seguros que no sucederá.\n\nCorrecta en todos los sentidos, con una fotografía y arte muy superiores a la media, Drácula: Mar de sangre busca enamorar a una platea que está necesitando algo más que solo la perfección estilística y de forma. Habrá muchos más intentos con esta franquicia literaria… se nos escapan los colmillos al pensar en ello."
+        }
+      ]
+    },
+    {
+      "wp_id": 12946,
+      "title": "Tortugas Ninja: Caos Mutante – Revitalizando la franquicia a puro despliegue visual",
+      "slug": "tortugas-ninja-caos-mutante-revitalizando-la-franquicia-a-puro-despliegue-visual",
+      "originalUrl": "https://elian.neftis.tv/cine/tortugas-ninja-caos-mutante-revitalizando-la-franquicia-a-puro-despliegue-visual/",
+      "publishedAt": "2023-08-17T22:20:00.000Z",
+      "createdAt": "2023-08-17T22:20:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Abril O´Neil",
+          "slug": "abril-oneil"
+        },
+        {
+          "name": "Caos Mutante",
+          "slug": "caos-mutante"
+        },
+        {
+          "name": "Donatello",
+          "slug": "donatello"
+        },
+        {
+          "name": "El ascenso de las tortugas ninja",
+          "slug": "el-ascenso-de-las-tortugas-ninja"
+        },
+        {
+          "name": "Kevin Eastman",
+          "slug": "kevin-eastman"
+        },
+        {
+          "name": "Leonardo",
+          "slug": "leonardo"
+        },
+        {
+          "name": "Miguel Angel",
+          "slug": "miguel-angel"
+        },
+        {
+          "name": "nickelodeon",
+          "slug": "nickelodeon"
+        },
+        {
+          "name": "Peter Laird",
+          "slug": "peter-laird"
+        },
+        {
+          "name": "Rafael",
+          "slug": "rafael"
+        },
+        {
+          "name": "Seth Rogen",
+          "slug": "seth-rogen"
+        },
+        {
+          "name": "Splinter",
+          "slug": "splinter"
+        },
+        {
+          "name": "Teenage Mutant Ninja Turtles",
+          "slug": "teenage-mutant-ninja-turtles"
+        },
+        {
+          "name": "Tortugas Ninja",
+          "slug": "tortugas-ninja"
+        },
+        {
+          "name": "Tortugas Ninja Adolescentes Mutantes",
+          "slug": "tortugas-ninja-adolescentes-mutantes"
+        },
+        {
+          "name": "Tortugas Ninja: Caos Mutante",
+          "slug": "tortugas-ninja-caos-mutante"
+        }
+      ],
+      "description": "Tortugas Ninja: Caos Mutante se estrena 40 años después de nacer en el cómic independiente. Todos ya conocen la historia: Kevin Eastman y Peter Laird buscaban entrar por la puerta grande al mundo de los cómics, estamos en 1984 y Frank Miller es palabras mayores luego de su trabajo en Daredevil y Ronin (y lo que le faltaba aún…). El chiste de poner a un animal lento como una tortuga a ser un artista marcial se contaba sólo, le agregaron un antifaz y… nació el fenómeno.",
+      "cover": {
+        "filename": "TMNT-caos-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-19/TMNT-caos-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/TMNT-caos-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/TMNT-caos-thumb.jpg",
+        "alt": "",
+        "bytes": 244398
+      },
+      "inlineImages": [
+        {
+          "filename": "TMNT-caos-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/TMNT-caos-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/TMNT-caos-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/TMNT-caos-01-1024x576.jpg",
+          "bytes": 80219
+        },
+        {
+          "filename": "TMNT-caos-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/TMNT-caos-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/TMNT-caos-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/TMNT-caos-02-1024x576.jpg",
+          "bytes": 124573
+        },
+        {
+          "filename": "TMNT-caos-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/TMNT-caos-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/TMNT-caos-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/TMNT-caos-03-1024x576.jpg",
+          "bytes": 71487
+        },
+        {
+          "filename": "TMNT-caos-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/TMNT-caos-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/TMNT-caos-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/TMNT-caos-04-1024x576.jpg",
+          "bytes": 127935
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## 40 años no es nada para este éxito trasmedia\n\n***Tortugas Ninja: Caos Mutante*** se estrena 40 años después de nacer en el cómic independiente. Todos ya conocen la historia: Kevin Eastman y Peter Laird buscaban entrar por la puerta grande al mundo de los cómics, estamos en 1984 y Frank Miller es palabras mayores luego de su trabajo en Daredevil y Ronin (y lo que le faltaba aún…). El chiste de poner a un animal lento como una tortuga a ser un artista marcial se contaba sólo, le agregaron un antifaz y… nació el fenómeno.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después de años de estar protegidos del mundo humano, estos hermanos se propusieron ganarse los corazones de los neoyorquinos y ser aceptados como adolescentes normales realizando actos heroicos. Su nueva amiga April O’Neil les ayudará a enfrentarse a un misterioso sindicato del crimen, pero pronto intentarán desequilibrarlos desatando un ejército de mutantes sobre ellos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Muchos creen que las **Tortugas Ninja Adolescentes Mutantes** siempre fueron coloridas, graciosas e infantiles. Pero no: el cómic original, con un despliegue visual hermanado con el *fanzine*, apuntaba a un público más adulto y exhibía un desordenado blanco y negro que ponía en manifiesto el espíritu *punk* de sus creadores. Pero todo cambió en 1987 cuando se estrenó la serie animada de las Tortugas Ninja. Acá en lugar del mismo antifaz rojo para cada personaje, se daba un código de color que permitía encasillar y vender más fácilmente al público objetivo niños cada una de estas figuras de acción.\n\nPara 1990, con la salida en salas de cine de Las Tortugas Ninja (Teenage Mutant Ninja Turtles) el éxito ya era total.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/TMNT-caos-01-1024x576.jpg)\n\nDesde su masividad, el universo de las Tortugas Ninja se explotó en cuanto espacio fuese necesario. Con los derechos de Nickelodeon y Paramount a su favor, se pudo licenciar el merchandising, salieron diversas series animadas, diferentes volúmenes de cómics, películas, videojuegos… cada posibilidad transmedia fue una oportunidad para este cuarteto mágico.\n\nY eso lo lograron en una suerte de “multiverso” en donde la versión que elijas de las Tortugas es propia: puede ser una versión infantil como la serie animada de los 80s, adulta y con conceptos esotéricos como el volúmen actual de los cómics, o adolescente como la serie animada **El ascenso de las tortugas ninja** (Rise of the Teenage Mutant Ninja Turtles, 2020) que tiene mucho que ver con la película de la que vamos a hablar.\n\nLas Tortugas Ninja pueden ser figuras de acción, comediantes, meterse de lleno en la ciencia ficción, viajar en el tiempo, enfrentar monstruos mutantes o pelear por los derechos de las minorías. Y en el medio, vender muchos muñecos, tazas y remeras.\n\n**Tortugas Ninja: Caos Mutante** busca posicionarse como una versión renovada (y van…) menos enrevesada y por sobre todas las cosas fresca y original. Detrás, como mente maestra entre los productores ejecutivos, responsables de la historia y guionistas está **Seth Rogen**, el adolescente eterno definitivo.\n\nEl famoso actor de **Vírgen a los 40** (The 40-Year-Old Virgin, 2005), **Ligeramente embarazada** (Knocked Up, 2007), **Supercool** (Superbad, 2007) y muchísimas más, hace mucho tiempo que se metió de lleno en la producción y nos dejó legados como **Piña Express** (Pineapple Express, 2008), **El avispón verde** (The Green Hornet, 2011), **Este es el fin** (This is the End, 2013), **El artista del desastre** (The disaster artist, 2017) y las series **Predicador** (Preacher, 2016), **El hombre del futuro** (Future Man, 2017), **The Boys** (2019) e **Invencible** (Invincible, 2021).\n\nUna carrera muy prolífica entendiendo a un público que consume lo que él ama mirar. Y esto no fue diferente en el caso de los Ninjas Renacentistas: Seth expresó su amor por los personajes desde que los conoció a los cinco años y buscaba generar en el público ese enamoramiento que él tuvo. Y fue bien encaminado…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/TMNT-caos-02-1024x576.jpg)\n\nNo es necesario conocer nada sobre los personajes para sentarse a ver **Tortugas Ninja: Caos Mutante**, sólo divertirse y dejarse llevar por lo que cuentan.\n\nAsistimos a un pequeño flashback de origen, para centrarnos quince años después a la vida de estos cuatro personajes que viven con su padre adoptivo -una rata con mucho de padre judío, algo que Rogen trabaja muy bien- en las alcantarillas de Nueva York. Habitan en las sombras y no permiten que nadie los descubra.\n\nPero tienen quince años y deseos hormonales del mundo por conocer.\n\nY aquí radica uno de los puntos mejor trabajados de la película: la tridimensionalidad de los personajes. A pesar de no pasar tiempo introspectivo con **Leonardo, Miguel Angel, Donatello** y **Rafael**, podemos reconocerlos a través de sus voces distintivas, sus maneras de ver el mundo, sus inseguridades, sus gustos… hasta su manera de pelear.\n\nY más evidente en el caso de **Splinter**, su padre del corazón, que sólo desea que estén sanos y a salvo de un mundo que teme y odia a los diferentes (cualquier semejanza con los X-Men no es pura coincidencia). Esto llega hasta el punto de entrenarlos en las artes marciales para que puedan defenderse.\n\nPero el universo de estos personajes cambia al conocer a **Abril O´Neil**, una adolescente afroamericana (esto -al igual que el diferencial gráfico entre las cuatro tortugas- viene heredado de la serie El ascenso de las Tortugas Ninja) que quiere dedicarse al periodismo pero tiene miedo escénico; ella descubre a este cuarteto por demás sorprendente y decide enrolarlos para detener a un villano que está buscando ¿acabar con la humanidad?\n\nCómo sucedió con **Spider-Man: a través del Spider-Verso** (Spider-Man: Across the Spider-Verse, 2023), la nueva iteración de las Tortugas Ninja Adolescentes Mutantes es un espectáculo visual que parece pensarse para los libros de diseño. Pero con una búsqueda diferente: el estilo de Caos Mutante es mucho más sucio, desprolijo, desproporcionado, visceral… como si lo dibujase un adolescente, cómo si volviésemos a la habitación de Eastman y Laird en 1984.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/TMNT-caos-03-1024x576.jpg)\n\nLos elementos en la pantalla, los garabatos, las luces, las texturas… cada uno de los píxeles que decoran el gran lienzo tienen una razón narrativa, dramática o sensorial. Incluso, al principio juegan con las luces y sombras para remitir primero a la serie de los 80s y luego al cómic original para terminar transicionando en esta nueva versión. Todo eso en dos o tres planos encadenados.\n\nLa aparición de los mutantes, personajes muy desarrollados en los cómics, con participación suficiente en las series animadas para vender sus muñecos y con poca aparición en las películas *live-action* por la dificultad presupuestaria acá tienen su máximo apogeo. Cada uno de los personajes secundarios tiene su propia voz, carisma, y especificidad gráfica; y al terminar sentís que forman parte de la banda de tu vida.\n\nEsto se debe a dos grandes factores: el director **Jeff Rowe**, quien supo alegrarnos la vida en **La Familia Mitchell vs. Las Máquinas** (The Mitchell ‘s VS The Machines, 2021) -una hermosura que pueden ver en Netflix-; y el reparto de voces con nombres como **Jackie Chan, John Cena, Paul Rudd, Rose Byrne, Ice Cube, Post Malone** y **Maya Rudolph**, entre otros.\n\nEn el apartado de la historia, todo es bastante lineal y reconocible: la estructura narrativa evoca a las historias de orígenes heroicos con la dificultad de tener que desgranarlo en cuatro variables. Encauzar eso a una lógica que cualquier chico pueda entender y empatizar hace que la mayoría de las cosas se sientan como “ya vistas”.\n\nLa secuencia del final es muy parecida a dos de las versiones de Spider-Man (no escribo más para no espoilear), las peleas intrafamiliares y la dinámica entre ellos cae muchas veces en un lugar común, las singularidades del villano y su objetivo son bastante acartonadas… ¿Eso lo convierte en algo aburrido? En absoluto, la película busca todo el tiempo gritarte a la cara con luces y colores para que no pienses demasiado en ello.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/TMNT-caos-04-1024x576.jpg)\n\nEl gran problema a nivel narrativa es: Tortugas Ninja: Caos Mutante es demasiado coyuntural. Rogen (y el resto de los guionistas) hablan de las cosas que conocen y les causan gracia, pero focalizando en figuras actuales y de moda. Sí, hacen algunos chistes (uno muy bueno en un cine al aire libre) con la cultura de los 80s, pero podrían no entenderse dentro de 20 años. ¿Acaso Parque Jurásico (Jurassic Park, 1993) hace algún chiste con Madonna?\n\nColocar chistes tan temporales le quita el velo de futuro clásico, parece haber sido creada para consumirse ahora mismo como un tik tok; y apuntar a un pacto tácito con el espectador de guiñarle un ojo porque ambos saben de lo que están hablando. ¿No es mejor la atemporalidad de los grandes relatos?\n\nTortugas Ninja: Caos Mutante no obstante es precisa, lúdica, visualmente espectacular, clásica, efectiva y por sobre todo divertida. Un entretenimiento que va a llamar la atención de los más pequeños y a una generación de más de 35 años que van a sumarse a disfrutar en otras condiciones. Espero que no le reclamen mucho más que eso a la película, porque seguramente alguno de esos chicos que las conozcan hoy sean los grandes fanáticos del futuro."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## 40 años no es nada para este éxito trasmedia\n\n***Tortugas Ninja: Caos Mutante*** se estrena 40 años después de nacer en el cómic independiente. Todos ya conocen la historia: Kevin Eastman y Peter Laird buscaban entrar por la puerta grande al mundo de los cómics, estamos en 1984 y Frank Miller es palabras mayores luego de su trabajo en Daredevil y Ronin (y lo que le faltaba aún…). El chiste de poner a un animal lento como una tortuga a ser un artista marcial se contaba sólo, le agregaron un antifaz y… nació el fenómeno.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después de años de estar protegidos del mundo humano, estos hermanos se propusieron ganarse los corazones de los neoyorquinos y ser aceptados como adolescentes normales realizando actos heroicos. Su nueva amiga April O’Neil les ayudará a enfrentarse a un misterioso sindicato del crimen, pero pronto intentarán desequilibrarlos desatando un ejército de mutantes sobre ellos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Muchos creen que las **Tortugas Ninja Adolescentes Mutantes** siempre fueron coloridas, graciosas e infantiles. Pero no: el cómic original, con un despliegue visual hermanado con el *fanzine*, apuntaba a un público más adulto y exhibía un desordenado blanco y negro que ponía en manifiesto el espíritu *punk* de sus creadores. Pero todo cambió en 1987 cuando se estrenó la serie animada de las Tortugas Ninja. Acá en lugar del mismo antifaz rojo para cada personaje, se daba un código de color que permitía encasillar y vender más fácilmente al público objetivo niños cada una de estas figuras de acción.\n\nPara 1990, con la salida en salas de cine de Las Tortugas Ninja (Teenage Mutant Ninja Turtles) el éxito ya era total.\n\n![]({{INLINE_IMAGE:TMNT-caos-01-1024x576.jpg}})\n\nDesde su masividad, el universo de las Tortugas Ninja se explotó en cuanto espacio fuese necesario. Con los derechos de Nickelodeon y Paramount a su favor, se pudo licenciar el merchandising, salieron diversas series animadas, diferentes volúmenes de cómics, películas, videojuegos… cada posibilidad transmedia fue una oportunidad para este cuarteto mágico.\n\nY eso lo lograron en una suerte de “multiverso” en donde la versión que elijas de las Tortugas es propia: puede ser una versión infantil como la serie animada de los 80s, adulta y con conceptos esotéricos como el volúmen actual de los cómics, o adolescente como la serie animada **El ascenso de las tortugas ninja** (Rise of the Teenage Mutant Ninja Turtles, 2020) que tiene mucho que ver con la película de la que vamos a hablar.\n\nLas Tortugas Ninja pueden ser figuras de acción, comediantes, meterse de lleno en la ciencia ficción, viajar en el tiempo, enfrentar monstruos mutantes o pelear por los derechos de las minorías. Y en el medio, vender muchos muñecos, tazas y remeras.\n\n**Tortugas Ninja: Caos Mutante** busca posicionarse como una versión renovada (y van…) menos enrevesada y por sobre todas las cosas fresca y original. Detrás, como mente maestra entre los productores ejecutivos, responsables de la historia y guionistas está **Seth Rogen**, el adolescente eterno definitivo.\n\nEl famoso actor de **Vírgen a los 40** (The 40-Year-Old Virgin, 2005), **Ligeramente embarazada** (Knocked Up, 2007), **Supercool** (Superbad, 2007) y muchísimas más, hace mucho tiempo que se metió de lleno en la producción y nos dejó legados como **Piña Express** (Pineapple Express, 2008), **El avispón verde** (The Green Hornet, 2011), **Este es el fin** (This is the End, 2013), **El artista del desastre** (The disaster artist, 2017) y las series **Predicador** (Preacher, 2016), **El hombre del futuro** (Future Man, 2017), **The Boys** (2019) e **Invencible** (Invincible, 2021).\n\nUna carrera muy prolífica entendiendo a un público que consume lo que él ama mirar. Y esto no fue diferente en el caso de los Ninjas Renacentistas: Seth expresó su amor por los personajes desde que los conoció a los cinco años y buscaba generar en el público ese enamoramiento que él tuvo. Y fue bien encaminado…\n\n![]({{INLINE_IMAGE:TMNT-caos-02-1024x576.jpg}})\n\nNo es necesario conocer nada sobre los personajes para sentarse a ver **Tortugas Ninja: Caos Mutante**, sólo divertirse y dejarse llevar por lo que cuentan.\n\nAsistimos a un pequeño flashback de origen, para centrarnos quince años después a la vida de estos cuatro personajes que viven con su padre adoptivo -una rata con mucho de padre judío, algo que Rogen trabaja muy bien- en las alcantarillas de Nueva York. Habitan en las sombras y no permiten que nadie los descubra.\n\nPero tienen quince años y deseos hormonales del mundo por conocer.\n\nY aquí radica uno de los puntos mejor trabajados de la película: la tridimensionalidad de los personajes. A pesar de no pasar tiempo introspectivo con **Leonardo, Miguel Angel, Donatello** y **Rafael**, podemos reconocerlos a través de sus voces distintivas, sus maneras de ver el mundo, sus inseguridades, sus gustos… hasta su manera de pelear.\n\nY más evidente en el caso de **Splinter**, su padre del corazón, que sólo desea que estén sanos y a salvo de un mundo que teme y odia a los diferentes (cualquier semejanza con los X-Men no es pura coincidencia). Esto llega hasta el punto de entrenarlos en las artes marciales para que puedan defenderse.\n\nPero el universo de estos personajes cambia al conocer a **Abril O´Neil**, una adolescente afroamericana (esto -al igual que el diferencial gráfico entre las cuatro tortugas- viene heredado de la serie El ascenso de las Tortugas Ninja) que quiere dedicarse al periodismo pero tiene miedo escénico; ella descubre a este cuarteto por demás sorprendente y decide enrolarlos para detener a un villano que está buscando ¿acabar con la humanidad?\n\nCómo sucedió con **Spider-Man: a través del Spider-Verso** (Spider-Man: Across the Spider-Verse, 2023), la nueva iteración de las Tortugas Ninja Adolescentes Mutantes es un espectáculo visual que parece pensarse para los libros de diseño. Pero con una búsqueda diferente: el estilo de Caos Mutante es mucho más sucio, desprolijo, desproporcionado, visceral… como si lo dibujase un adolescente, cómo si volviésemos a la habitación de Eastman y Laird en 1984.\n\n![]({{INLINE_IMAGE:TMNT-caos-03-1024x576.jpg}})\n\nLos elementos en la pantalla, los garabatos, las luces, las texturas… cada uno de los píxeles que decoran el gran lienzo tienen una razón narrativa, dramática o sensorial. Incluso, al principio juegan con las luces y sombras para remitir primero a la serie de los 80s y luego al cómic original para terminar transicionando en esta nueva versión. Todo eso en dos o tres planos encadenados.\n\nLa aparición de los mutantes, personajes muy desarrollados en los cómics, con participación suficiente en las series animadas para vender sus muñecos y con poca aparición en las películas *live-action* por la dificultad presupuestaria acá tienen su máximo apogeo. Cada uno de los personajes secundarios tiene su propia voz, carisma, y especificidad gráfica; y al terminar sentís que forman parte de la banda de tu vida.\n\nEsto se debe a dos grandes factores: el director **Jeff Rowe**, quien supo alegrarnos la vida en **La Familia Mitchell vs. Las Máquinas** (The Mitchell ‘s VS The Machines, 2021) -una hermosura que pueden ver en Netflix-; y el reparto de voces con nombres como **Jackie Chan, John Cena, Paul Rudd, Rose Byrne, Ice Cube, Post Malone** y **Maya Rudolph**, entre otros.\n\nEn el apartado de la historia, todo es bastante lineal y reconocible: la estructura narrativa evoca a las historias de orígenes heroicos con la dificultad de tener que desgranarlo en cuatro variables. Encauzar eso a una lógica que cualquier chico pueda entender y empatizar hace que la mayoría de las cosas se sientan como “ya vistas”.\n\nLa secuencia del final es muy parecida a dos de las versiones de Spider-Man (no escribo más para no espoilear), las peleas intrafamiliares y la dinámica entre ellos cae muchas veces en un lugar común, las singularidades del villano y su objetivo son bastante acartonadas… ¿Eso lo convierte en algo aburrido? En absoluto, la película busca todo el tiempo gritarte a la cara con luces y colores para que no pienses demasiado en ello.\n\n![]({{INLINE_IMAGE:TMNT-caos-04-1024x576.jpg}})\n\nEl gran problema a nivel narrativa es: Tortugas Ninja: Caos Mutante es demasiado coyuntural. Rogen (y el resto de los guionistas) hablan de las cosas que conocen y les causan gracia, pero focalizando en figuras actuales y de moda. Sí, hacen algunos chistes (uno muy bueno en un cine al aire libre) con la cultura de los 80s, pero podrían no entenderse dentro de 20 años. ¿Acaso Parque Jurásico (Jurassic Park, 1993) hace algún chiste con Madonna?\n\nColocar chistes tan temporales le quita el velo de futuro clásico, parece haber sido creada para consumirse ahora mismo como un tik tok; y apuntar a un pacto tácito con el espectador de guiñarle un ojo porque ambos saben de lo que están hablando. ¿No es mejor la atemporalidad de los grandes relatos?\n\nTortugas Ninja: Caos Mutante no obstante es precisa, lúdica, visualmente espectacular, clásica, efectiva y por sobre todo divertida. Un entretenimiento que va a llamar la atención de los más pequeños y a una generación de más de 35 años que van a sumarse a disfrutar en otras condiciones. Espero que no le reclamen mucho más que eso a la película, porque seguramente alguno de esos chicos que las conozcan hoy sean los grandes fanáticos del futuro."
+        }
+      ]
+    },
+    {
+      "wp_id": 12879,
+      "title": "Megalodon 2: El gran abismo – Escualos Gigantes vs Monstruos Marinos vs Jason Statham",
+      "slug": "megalodon-2-el-gran-abismo-escualos-gigantes-vs-monstruos-marinos-vs-jason-statham",
+      "originalUrl": "https://elian.neftis.tv/cine/megalodon-2-el-gran-abismo-escualos-gigantes-vs-monstruos-marinos-vs-jason-statham/",
+      "publishedAt": "2023-08-03T23:45:00.000Z",
+      "createdAt": "2023-08-03T23:45:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Alerta en lo Profundo",
+          "slug": "alerta-en-lo-profundo"
+        },
+        {
+          "name": "Deep Blue Sea",
+          "slug": "deep-blue-sea"
+        },
+        {
+          "name": "godzilla vs kong",
+          "slug": "godzilla-vs-kong"
+        },
+        {
+          "name": "guillermo del toro",
+          "slug": "guillermo-del-toro"
+        },
+        {
+          "name": "Jason Statham",
+          "slug": "jason-statham"
+        },
+        {
+          "name": "Jaws",
+          "slug": "jaws"
+        },
+        {
+          "name": "Jurassic World",
+          "slug": "jurassic-world"
+        },
+        {
+          "name": "Megalodón",
+          "slug": "megalodon"
+        },
+        {
+          "name": "Megalodón 2: El gran abismo",
+          "slug": "megalodon-2-el-gran-abismo"
+        },
+        {
+          "name": "Pacific Rim",
+          "slug": "pacific-rim"
+        },
+        {
+          "name": "Samuel Jackson",
+          "slug": "samuel-jackson"
+        },
+        {
+          "name": "Sharknado",
+          "slug": "sharknado"
+        },
+        {
+          "name": "steven spielberg",
+          "slug": "steven-spielberg"
+        },
+        {
+          "name": "The Asylum",
+          "slug": "the-asylum"
+        },
+        {
+          "name": "Tiburón",
+          "slug": "tiburon"
+        },
+        {
+          "name": "Titanes del Pacífico",
+          "slug": "titanes-del-pacifico"
+        }
+      ],
+      "description": "Luego del éxito de The Meg (2018), la coproducción china – estadounidense que mezclaba tiburones gigantes, con grandes efectos visuales, mucho humor y el carisma indiscutible de Jason Statham, era difícil que no haya secuela. Y así llego Megalodón 2: El gran abismo.",
+      "cover": {
+        "filename": "meg2-poster.jpg",
+        "localPath": "cms/data/uploads/batch-19/meg2-poster.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/meg2-poster.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/meg2-poster.jpg",
+        "alt": "",
+        "bytes": 138941
+      },
+      "inlineImages": [
+        {
+          "filename": "meg2-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/meg2-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/meg2-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/meg2-03-1024x576.jpg",
+          "bytes": 70753
+        },
+        {
+          "filename": "meg2-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/meg2-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/meg2-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/meg2-04-1024x576.jpg",
+          "bytes": 73810
+        },
+        {
+          "filename": "meg2-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/meg2-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/meg2-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/meg2-01-1024x576.jpg",
+          "bytes": 79140
+        },
+        {
+          "filename": "meg2-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/meg2-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/meg2-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/meg2-02-1024x576.jpg",
+          "bytes": 82317
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El héroe de acción definitivo actual vuelve al ruedo bajo el nivel del mar\n\nLuego del éxito de **The Meg (2018)**, la coproducción china – estadounidense que mezclaba tiburones gigantes, con grandes efectos visuales, mucho humor y el carisma indiscutible de **Jason Statham**, era difícil que no haya secuela. Y así llego ***Megalodón 2: El gran abismo***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un equipo de investigación inicia una misión que va a explorar las profundidades más abismales del mar. Pero su viaje se convierte en caos cuando un malévolo operativo minero amenaza su misión y los obliga a librar una batalla de alto riesgo por la supervivencia. Enfrentados a colosales Megalodones y a implacables saqueadores medioambientales, nuestros héroes deben correr más rápido, ser más astutos y nadar a mayor velocidad que sus despiadados depredadores en una trepidante carrera contra el tiempo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Estamos seguros que a partir de 1975 el grueso de la sociedad dejó de mirar de la misma manera el mar. Lo que antes era un lecho azul infinito con todo por descubrir, se revelaba como una prisión líquida en donde siempre somos la presa.\n\n**Steven Spielberg** modificó a perpetuidad la figura del escualo en la cultura occidental. Ser mordido por un tiburón (preferiblemente blanco) se configuró como uno de los miedos más comunes. Lo que estableció **Tiburón** (**Jaws** -en español literal sería “Mandíbulas”-, 1975) fueron las bases para un subgénero que al día de hoy sigue viviendo: hay una sociedad viviendo tranquilamente, empiezan a morir personas cerca de la playa, aparece un tiburón asesino, se arma un grupo que lo derrota, fin hasta la secuela.\n\nClaro que, al día de hoy, todos sabemos (pero fingimos olvidarlo) que raramente los tiburones atacan humanos. En ese contexto, son peores las orcas (pero son TAN bonitas). Esa mentira creció tanto como el tamaño de la máquina de matar: cada vez era necesario más show; todo más grande, más asesino.\n\n¿Qué mejor entonces que un megalodón? La criatura prehistórica tatarabuelo del tiburón actual siempre tuvo participación en el mundo del cine, al ser tan grandes el foco siempre se encontraba sobre ellos, aunque nunca se había llevado al cine mainstream hasta la franquicia de **Jurassic World**. Pero fue recién con **Jason Statham,** que se convirtió en un divertimento total.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/meg2-03-1024x576.jpg)\n\nEl cine de fantasía o criaturas gigantes es de los más complicados de realizar: sus costos de producción son muy altos, su estrategia de marketing es millonaria y las posibilidades de no recuperar la inversión aumentan exponencialmente.\n\nEs así como los grandes estudios deciden realizar este tipo de películas basándose en personajes conocidos (**Godzilla vs Kong**), franquicias ya probadas (**Jurassic World**) o ir con un director de renombre en el póster (**Guillermo del Toro** en **Pacific Rim**).\n\nHace algunos años (producto de las nuevas tecnologías), estos bichos hormonados terminaron en cintas de bajo presupuesto con efectos visuales de baja calidad y actuaciones acartonadas (como es el caso de las producciones de la casa de bajo presupuesto que imita grandes tanques **The Asylum**, o de las diversas películas de tiburones en situaciones alocadas –**Sharknado**, esa aventura de un tornado formado por estos asesinos acuáticos de 2013-). Muy pocas veces nos dan el espacio para la sorpresa.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/meg2-04-1024x576.jpg)\n\nEsto fue así hasta la primera parte de **Megalodón**, que nos presentó una aventura con criaturas gigantes que se centraba en los personajes, sus relaciones y sus pasados. El protagonista vive relegado en una isla, pescando, luego de una situación en donde perdieron la vida compañeros suyos por una decisión debajo del mar. Aunque él no lo sepa, ya se había topado con el escualo prehistórico y la relación entre ambos es la que lleva la trama.\n\nAhora, cuando su ex esposa queda atrapada con poco oxígeno a más de 5000 metros de profundidad, debe enfrentar su pasado y volver a tomar decisiones sobre la vida de otros en un ambiente donde la presión te destruye en segundos. Y, de paso, asesinar a una criatura de casi 20 metros de largo sólo con sus manos y un cuchillo.\n\nEn aquella primera parte, estrenada en 2018, la criatura marina aparece casi a la mitad de la cinta. Antes, se toma el tiempo de presentar a cada una de las potenciales víctimas y de mezclar actores estadounidenses con chinos. Para cuando la acción comienza, las bases ya están desarrolladas y todo se convierte en una montaña rusa de acción, acrobacias acuáticas y situaciones que desafían cualquier estamento físico conocido.\n\nY el humor. La primera parte aprovecha al máximo el carisma de Statham y permite, a través de la comedia, conectar a los personajes y que nos preocupemos por su futuro. Un juego que no se toma en serio nunca, completamente consciente de lo que está ofreciendo: un grupo de humanos intentando detener a una bestia prehistórica de ultramar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/meg2-01-1024x576.jpg)\n\nLa primera película recaudó 530 millones de dólares, costando 130 millones (estimado)… era natural que surja una secuela.\n\nLo que sucede siempre con estas situaciones, es que una segunda parte requiere que todo sea más grande, y al haber funcionado como producto, también debe acomodarse a los estándares conocidos para volverse franquicia y seguir recaudando.\n\nLa segunda parte, ***Megalodón 2: El gran abismo*,** mantiene la misma estructura que su antecesora: en la primera mitad nos concentramos en entender el universo actual de los personajes, luego una secuencia larga bajo el mar y finalmente un frenesí de asesinatos marítimos en una playa atestada de turistas.\n\nEl problema es que la estructura general parece imitar los modelos de **Godzilla vs Kong** y de **Jurassic World**: de la primera, indagando más sobre el ecosistema escondido bajo el límite marítimo (presentando nuevos animales, y retomando la figura del kraken que vimos en la original), y de la segunda, por la aparición de vertebrados terrarios que duplican el ataque, ahora no sólo es por mar sino también es por tierra.\n\nImitar los modelos de estas dos franquicias conspira en contra del producto: deja de tener su propia personalidad y se siente como algo ya visto. Además, es extraño que habiendo conocido a los personajes principales en la primera parte, se tome tanto tiempo en arrancar. Parece querer recoger a un nuevo público de cero.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/meg2-02-1024x576.jpg)\n\n**Megalodón 2: El gran abismo** no deja de ser un buen entretenimiento pasajero, los efectos (salvo algunas situaciones que se sienten confusas) son muy correctos y las casi dos horas pasan con rapidez.\n\nComo toda futura franquicia, usa tiempo para dejar hilos abiertos para lo que vendrá: presentando nuevas criaturas, abriendo el portal del mundo escondido durante algunas horas y agregando tecnología para enfrentarlos.\n\nTiene algunas referencias frescas al género (como esa situación calcada de **Alerta en lo Profundo** – **Deep Blue Sea**, 1999- donde **Samuel Jackson** no termina bien) y algunas vueltas interesante: por ejemplo, que lo que en principio era una exploración por la fauna se termine pervirtiendo en un modelo extractivista de materiales raros bajo el lecho marino. Aún así, pierde frescura.\n\nUna frescura producto de haber surgido por sorpresa desde las profundidades de un modelo algo desgastado y que se apoya en las franquicias por el retorno de inversión; que con la libertad del capital chino (y sobre todo, su público) había escapado de la mordida del sistema estadounidense.\n\nEsta nueva iteración seguramente funcione en las salas, porque funciona como producto, uno más en la lista de otros similares. Veremos si continúa como una saga de acción más, o retiene su especificidad de entretenimiento *no brainer* con buenos personajes y grandes efectos visuales. Le rezamos al dios escualo por ello."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El héroe de acción definitivo actual vuelve al ruedo bajo el nivel del mar\n\nLuego del éxito de **The Meg (2018)**, la coproducción china – estadounidense que mezclaba tiburones gigantes, con grandes efectos visuales, mucho humor y el carisma indiscutible de **Jason Statham**, era difícil que no haya secuela. Y así llego ***Megalodón 2: El gran abismo***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un equipo de investigación inicia una misión que va a explorar las profundidades más abismales del mar. Pero su viaje se convierte en caos cuando un malévolo operativo minero amenaza su misión y los obliga a librar una batalla de alto riesgo por la supervivencia. Enfrentados a colosales Megalodones y a implacables saqueadores medioambientales, nuestros héroes deben correr más rápido, ser más astutos y nadar a mayor velocidad que sus despiadados depredadores en una trepidante carrera contra el tiempo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Estamos seguros que a partir de 1975 el grueso de la sociedad dejó de mirar de la misma manera el mar. Lo que antes era un lecho azul infinito con todo por descubrir, se revelaba como una prisión líquida en donde siempre somos la presa.\n\n**Steven Spielberg** modificó a perpetuidad la figura del escualo en la cultura occidental. Ser mordido por un tiburón (preferiblemente blanco) se configuró como uno de los miedos más comunes. Lo que estableció **Tiburón** (**Jaws** -en español literal sería “Mandíbulas”-, 1975) fueron las bases para un subgénero que al día de hoy sigue viviendo: hay una sociedad viviendo tranquilamente, empiezan a morir personas cerca de la playa, aparece un tiburón asesino, se arma un grupo que lo derrota, fin hasta la secuela.\n\nClaro que, al día de hoy, todos sabemos (pero fingimos olvidarlo) que raramente los tiburones atacan humanos. En ese contexto, son peores las orcas (pero son TAN bonitas). Esa mentira creció tanto como el tamaño de la máquina de matar: cada vez era necesario más show; todo más grande, más asesino.\n\n¿Qué mejor entonces que un megalodón? La criatura prehistórica tatarabuelo del tiburón actual siempre tuvo participación en el mundo del cine, al ser tan grandes el foco siempre se encontraba sobre ellos, aunque nunca se había llevado al cine mainstream hasta la franquicia de **Jurassic World**. Pero fue recién con **Jason Statham,** que se convirtió en un divertimento total.\n\n![]({{INLINE_IMAGE:meg2-03-1024x576.jpg}})\n\nEl cine de fantasía o criaturas gigantes es de los más complicados de realizar: sus costos de producción son muy altos, su estrategia de marketing es millonaria y las posibilidades de no recuperar la inversión aumentan exponencialmente.\n\nEs así como los grandes estudios deciden realizar este tipo de películas basándose en personajes conocidos (**Godzilla vs Kong**), franquicias ya probadas (**Jurassic World**) o ir con un director de renombre en el póster (**Guillermo del Toro** en **Pacific Rim**).\n\nHace algunos años (producto de las nuevas tecnologías), estos bichos hormonados terminaron en cintas de bajo presupuesto con efectos visuales de baja calidad y actuaciones acartonadas (como es el caso de las producciones de la casa de bajo presupuesto que imita grandes tanques **The Asylum**, o de las diversas películas de tiburones en situaciones alocadas –**Sharknado**, esa aventura de un tornado formado por estos asesinos acuáticos de 2013-). Muy pocas veces nos dan el espacio para la sorpresa.\n\n![]({{INLINE_IMAGE:meg2-04-1024x576.jpg}})\n\nEsto fue así hasta la primera parte de **Megalodón**, que nos presentó una aventura con criaturas gigantes que se centraba en los personajes, sus relaciones y sus pasados. El protagonista vive relegado en una isla, pescando, luego de una situación en donde perdieron la vida compañeros suyos por una decisión debajo del mar. Aunque él no lo sepa, ya se había topado con el escualo prehistórico y la relación entre ambos es la que lleva la trama.\n\nAhora, cuando su ex esposa queda atrapada con poco oxígeno a más de 5000 metros de profundidad, debe enfrentar su pasado y volver a tomar decisiones sobre la vida de otros en un ambiente donde la presión te destruye en segundos. Y, de paso, asesinar a una criatura de casi 20 metros de largo sólo con sus manos y un cuchillo.\n\nEn aquella primera parte, estrenada en 2018, la criatura marina aparece casi a la mitad de la cinta. Antes, se toma el tiempo de presentar a cada una de las potenciales víctimas y de mezclar actores estadounidenses con chinos. Para cuando la acción comienza, las bases ya están desarrolladas y todo se convierte en una montaña rusa de acción, acrobacias acuáticas y situaciones que desafían cualquier estamento físico conocido.\n\nY el humor. La primera parte aprovecha al máximo el carisma de Statham y permite, a través de la comedia, conectar a los personajes y que nos preocupemos por su futuro. Un juego que no se toma en serio nunca, completamente consciente de lo que está ofreciendo: un grupo de humanos intentando detener a una bestia prehistórica de ultramar.\n\n![]({{INLINE_IMAGE:meg2-01-1024x576.jpg}})\n\nLa primera película recaudó 530 millones de dólares, costando 130 millones (estimado)… era natural que surja una secuela.\n\nLo que sucede siempre con estas situaciones, es que una segunda parte requiere que todo sea más grande, y al haber funcionado como producto, también debe acomodarse a los estándares conocidos para volverse franquicia y seguir recaudando.\n\nLa segunda parte, ***Megalodón 2: El gran abismo*,** mantiene la misma estructura que su antecesora: en la primera mitad nos concentramos en entender el universo actual de los personajes, luego una secuencia larga bajo el mar y finalmente un frenesí de asesinatos marítimos en una playa atestada de turistas.\n\nEl problema es que la estructura general parece imitar los modelos de **Godzilla vs Kong** y de **Jurassic World**: de la primera, indagando más sobre el ecosistema escondido bajo el límite marítimo (presentando nuevos animales, y retomando la figura del kraken que vimos en la original), y de la segunda, por la aparición de vertebrados terrarios que duplican el ataque, ahora no sólo es por mar sino también es por tierra.\n\nImitar los modelos de estas dos franquicias conspira en contra del producto: deja de tener su propia personalidad y se siente como algo ya visto. Además, es extraño que habiendo conocido a los personajes principales en la primera parte, se tome tanto tiempo en arrancar. Parece querer recoger a un nuevo público de cero.\n\n![]({{INLINE_IMAGE:meg2-02-1024x576.jpg}})\n\n**Megalodón 2: El gran abismo** no deja de ser un buen entretenimiento pasajero, los efectos (salvo algunas situaciones que se sienten confusas) son muy correctos y las casi dos horas pasan con rapidez.\n\nComo toda futura franquicia, usa tiempo para dejar hilos abiertos para lo que vendrá: presentando nuevas criaturas, abriendo el portal del mundo escondido durante algunas horas y agregando tecnología para enfrentarlos.\n\nTiene algunas referencias frescas al género (como esa situación calcada de **Alerta en lo Profundo** – **Deep Blue Sea**, 1999- donde **Samuel Jackson** no termina bien) y algunas vueltas interesante: por ejemplo, que lo que en principio era una exploración por la fauna se termine pervirtiendo en un modelo extractivista de materiales raros bajo el lecho marino. Aún así, pierde frescura.\n\nUna frescura producto de haber surgido por sorpresa desde las profundidades de un modelo algo desgastado y que se apoya en las franquicias por el retorno de inversión; que con la libertad del capital chino (y sobre todo, su público) había escapado de la mordida del sistema estadounidense.\n\nEsta nueva iteración seguramente funcione en las salas, porque funciona como producto, uno más en la lista de otros similares. Veremos si continúa como una saga de acción más, o retiene su especificidad de entretenimiento *no brainer* con buenos personajes y grandes efectos visuales. Le rezamos al dios escualo por ello."
+        }
+      ]
+    },
+    {
+      "wp_id": 12906,
+      "title": "Barbie: el mundo en rosa",
+      "slug": "barbie-el-mundo-en-rosa",
+      "originalUrl": "https://elian.neftis.tv/cine/barbie-el-mundo-en-rosa/",
+      "publishedAt": "2023-07-21T02:28:00.000Z",
+      "createdAt": "2023-07-21T02:28:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Barbie",
+          "slug": "barbie"
+        },
+        {
+          "name": "Christopher Nolan",
+          "slug": "christopher-nolan"
+        },
+        {
+          "name": "Dua Lipa",
+          "slug": "dua-lipa"
+        },
+        {
+          "name": "Greta Gerwig",
+          "slug": "greta-gerwig"
+        },
+        {
+          "name": "Ken",
+          "slug": "ken"
+        },
+        {
+          "name": "Ladybird",
+          "slug": "ladybird"
+        },
+        {
+          "name": "Little Women",
+          "slug": "little-women"
+        },
+        {
+          "name": "margot robbie",
+          "slug": "margot-robbie"
+        },
+        {
+          "name": "Mattel",
+          "slug": "mattel"
+        },
+        {
+          "name": "Ryan Gosling",
+          "slug": "ryan-gosling"
+        },
+        {
+          "name": "Stacy Malibu",
+          "slug": "stacy-malibu"
+        },
+        {
+          "name": "The Wolf of Wall Street",
+          "slug": "the-wolf-of-wall-street"
+        },
+        {
+          "name": "warner",
+          "slug": "warner"
+        },
+        {
+          "name": "west side story",
+          "slug": "west-side-story"
+        }
+      ],
+      "description": "La revolución popular más grande desde Avengers: Endgame vino de la mano de una compañía de juguetes con una idea disruptiva: ¿y si hacemos una película sobre Barbie y que la dirija Greta Gerwig? Se hizo la luz y nació uno de los fenómenos más grandes del cine contemporáneo, y pintado todo de rosa.",
+      "cover": {
+        "filename": "barbie-poster.jpg",
+        "localPath": "cms/data/uploads/batch-19/barbie-poster.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/barbie-poster.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/barbie-poster.jpg",
+        "alt": "",
+        "bytes": 100876
+      },
+      "inlineImages": [
+        {
+          "filename": "barbie-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/barbie-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/barbie-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/barbie-02-1024x576.jpg",
+          "bytes": 81405
+        },
+        {
+          "filename": "barbie-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/barbie-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/barbie-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/barbie-01-1024x576.jpg",
+          "bytes": 82520
+        },
+        {
+          "filename": "barbie-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/barbie-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/barbie-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/barbie-03-1024x576.jpg",
+          "bytes": 83023
+        },
+        {
+          "filename": "barbie-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/barbie-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/barbie-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/barbie-04-1024x576.jpg",
+          "bytes": 149115
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un personaje popular que ganó las salas de cine\n\nLa revolución popular más grande desde Avengers: Endgame vino de la mano de una compañía de juguetes con una idea disruptiva: ¿y si hacemos una película sobre ***Barbie*** y que la dirija **Greta Gerwig**? Se hizo la luz y nació uno de los fenómenos más grandes del cine contemporáneo, y pintado todo de rosa.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después de ser expulsada de Barbieland por no ser una muñeca de aspecto perfecto, Barbie (Margot Robbie) parte hacia el mundo humano para encontrar la verdadera felicidad. Al hacerlo, descubrirá un mundo completamente nuevo. Con sus ventajas… y sus inconvenientes. La acompañará su Ken asignado (Ryan Gosling) que también experimentará toda una revelación al descubrir que en el mundo humano no es «solo Ken» sino que es un hombre, con todos los privilegios que ello supone."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El estreno de Barbie tiene tres grandes pilares en los que apoyarse: **Greta Gerwig**, **Margot Robbie** y la **guerra entre Warner y Christopher Nolan**.\n\nLa directora que sólo necesito dos largometrajes detrás de cámara para demostrar su potencial, logró enamorar al público y a los gerentes de marketing por igual. Con una visión precisa y sincera, una ideología que sazona el material base pero no lo enchastra, y una sensibilidad que permite al público empatizar con ella. Sólo tuvo que dirigir *Ladybird* (2017) -que la llevó a ser nominada a los Oscars como mejor directora- y *Little Women* (2019) para convertirse en un producto en sí mismo. Cabe destacar que en ambos casos también ofició de guionista.\n\nMargot Robbie es una super estrella. Después de su participación en The *Wolf of Wall Street* (2013) todo fue meteórico: logró consolidarse como sex symbol, actriz de método y figura de mercadotecnia en tan solo diez años. Con carisma y capacidad autoral, no necesito más para ser adoptada por el sistema como si existiese hace décadas.\n\nFinalmente, luego de las peleas de Nolan por *Tenet* (2020), éste rescindió su contrato con Warner e hizo por fuera *Oppenheimer* (2023). Así que Warner decidió estrenar Barbie en la misma fecha para molestarlo, ¿qué lograron? Crear un movimiento que potenció ambos films y llevando el simple hecho de ir al cine en una experiencia comunitaria.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/barbie-02-1024x576.jpg)\n\nBarbie no fue simplemente una película para ver en el cine. Fue lo más parecido a una convención de cultura geek, con mujeres y hombres vistiéndose de rosa como si fuese un *dresscode* para festejar el hecho performático de encontrarse en comunidad a través de una narrativa.\n\nPero luego era importante que todo ese *hype* se responda con un buen producto audiovisual… algo que esta película cumple y con creces.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/barbie-01-1024x576.jpg)\n\nBarbie desde su nudo narrativo la hace simple: algo está cambiando en el mundo de las muñecas, donde una de ellas comienza a *glitchear* como si fuese un mal funcionamiento de un cable por cortarse o una antena mal colocada. ¿La razón? Quien jugaba con ella está en problemas. Así que decide viajar al «mundo real» acompañada por su Ken (un Gosling que le compite fuertemente a Robbie en presencia y carisma) para descubrir que el patriarcado es cosa seria.\n\nEl humor como forma de espejar las situaciones que normalizamos (y que no deberían ser así), se adereza con un trabajo de arte exquisito que divide claramente ambos universos y finalmente un guión que (casi) nunca se va de mambo aleccionando o poniendo la ideología sobre la historia. Pero no como algo negativo, todo tiene ideología; y el arte como comunicación no escapa a eso. Se puede hacer poniendo el acento y dejándolo en evidencia, o se puede hacer como lo hizo Greta y romperla.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/barbie-03-1024x576.jpg)\n\nLos números musicales y el vestuario es un tema aparte: cada vez que suenan acordes (como en el caso de **Dua Lipa**) todo se da de manera natural, incluso terminamos deseando que aparezcan más momentos así. Incluso que el clímax de la historia se dé de esa manera (con mucho de West Side Story detrás) potencia mucho más el aspecto lúdico y despreocupado, sin embargo se está combatiendo por el futuro de una existencia. Pero sólo nos reímos de Ken bailando…\n\nLos conceptos del marketing, la postura de la empresa **Mattel** para auto-parodiarse y el chiste sobre la creadora del personaje y sus problemas con el fisco (que recuerdan mucho al episodio de **Lisa** con la **Stacy Malibu**) ayudan a descontracturar y a conectar aún más al público con la historia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/barbie-04-1024x576.jpg)\n\nBarbie no tiene fisuras: es divertida, está excelentemente realizada, tiene buenos momentos de baile y canto, su historia tiene un trasfondo y una búsqueda, las actuaciones son performáticamente correctísimas y una de las cosas más importantes de todas: no es soberbia. Sabe lo que es, cuenta lo que quiere contar y todo sin dejarse llevar por los cantos de sirena del cine actual y sus fórmulas equívocas.\n\nNo parece raro pensar que será una de esas películas que serán clásicos de piyamadas y encuentros nostálgicos con grupos de amigos y amigas, de esas experiencias que se comparten y se disfrutan siempre, de esas razones por las que existe el cine."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un personaje popular que ganó las salas de cine\n\nLa revolución popular más grande desde Avengers: Endgame vino de la mano de una compañía de juguetes con una idea disruptiva: ¿y si hacemos una película sobre ***Barbie*** y que la dirija **Greta Gerwig**? Se hizo la luz y nació uno de los fenómenos más grandes del cine contemporáneo, y pintado todo de rosa.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después de ser expulsada de Barbieland por no ser una muñeca de aspecto perfecto, Barbie (Margot Robbie) parte hacia el mundo humano para encontrar la verdadera felicidad. Al hacerlo, descubrirá un mundo completamente nuevo. Con sus ventajas… y sus inconvenientes. La acompañará su Ken asignado (Ryan Gosling) que también experimentará toda una revelación al descubrir que en el mundo humano no es «solo Ken» sino que es un hombre, con todos los privilegios que ello supone."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El estreno de Barbie tiene tres grandes pilares en los que apoyarse: **Greta Gerwig**, **Margot Robbie** y la **guerra entre Warner y Christopher Nolan**.\n\nLa directora que sólo necesito dos largometrajes detrás de cámara para demostrar su potencial, logró enamorar al público y a los gerentes de marketing por igual. Con una visión precisa y sincera, una ideología que sazona el material base pero no lo enchastra, y una sensibilidad que permite al público empatizar con ella. Sólo tuvo que dirigir *Ladybird* (2017) -que la llevó a ser nominada a los Oscars como mejor directora- y *Little Women* (2019) para convertirse en un producto en sí mismo. Cabe destacar que en ambos casos también ofició de guionista.\n\nMargot Robbie es una super estrella. Después de su participación en The *Wolf of Wall Street* (2013) todo fue meteórico: logró consolidarse como sex symbol, actriz de método y figura de mercadotecnia en tan solo diez años. Con carisma y capacidad autoral, no necesito más para ser adoptada por el sistema como si existiese hace décadas.\n\nFinalmente, luego de las peleas de Nolan por *Tenet* (2020), éste rescindió su contrato con Warner e hizo por fuera *Oppenheimer* (2023). Así que Warner decidió estrenar Barbie en la misma fecha para molestarlo, ¿qué lograron? Crear un movimiento que potenció ambos films y llevando el simple hecho de ir al cine en una experiencia comunitaria.\n\n![]({{INLINE_IMAGE:barbie-02-1024x576.jpg}})\n\nBarbie no fue simplemente una película para ver en el cine. Fue lo más parecido a una convención de cultura geek, con mujeres y hombres vistiéndose de rosa como si fuese un *dresscode* para festejar el hecho performático de encontrarse en comunidad a través de una narrativa.\n\nPero luego era importante que todo ese *hype* se responda con un buen producto audiovisual… algo que esta película cumple y con creces.\n\n![]({{INLINE_IMAGE:barbie-01-1024x576.jpg}})\n\nBarbie desde su nudo narrativo la hace simple: algo está cambiando en el mundo de las muñecas, donde una de ellas comienza a *glitchear* como si fuese un mal funcionamiento de un cable por cortarse o una antena mal colocada. ¿La razón? Quien jugaba con ella está en problemas. Así que decide viajar al «mundo real» acompañada por su Ken (un Gosling que le compite fuertemente a Robbie en presencia y carisma) para descubrir que el patriarcado es cosa seria.\n\nEl humor como forma de espejar las situaciones que normalizamos (y que no deberían ser así), se adereza con un trabajo de arte exquisito que divide claramente ambos universos y finalmente un guión que (casi) nunca se va de mambo aleccionando o poniendo la ideología sobre la historia. Pero no como algo negativo, todo tiene ideología; y el arte como comunicación no escapa a eso. Se puede hacer poniendo el acento y dejándolo en evidencia, o se puede hacer como lo hizo Greta y romperla.\n\n![]({{INLINE_IMAGE:barbie-03-1024x576.jpg}})\n\nLos números musicales y el vestuario es un tema aparte: cada vez que suenan acordes (como en el caso de **Dua Lipa**) todo se da de manera natural, incluso terminamos deseando que aparezcan más momentos así. Incluso que el clímax de la historia se dé de esa manera (con mucho de West Side Story detrás) potencia mucho más el aspecto lúdico y despreocupado, sin embargo se está combatiendo por el futuro de una existencia. Pero sólo nos reímos de Ken bailando…\n\nLos conceptos del marketing, la postura de la empresa **Mattel** para auto-parodiarse y el chiste sobre la creadora del personaje y sus problemas con el fisco (que recuerdan mucho al episodio de **Lisa** con la **Stacy Malibu**) ayudan a descontracturar y a conectar aún más al público con la historia.\n\n![]({{INLINE_IMAGE:barbie-04-1024x576.jpg}})\n\nBarbie no tiene fisuras: es divertida, está excelentemente realizada, tiene buenos momentos de baile y canto, su historia tiene un trasfondo y una búsqueda, las actuaciones son performáticamente correctísimas y una de las cosas más importantes de todas: no es soberbia. Sabe lo que es, cuenta lo que quiere contar y todo sin dejarse llevar por los cantos de sirena del cine actual y sus fórmulas equívocas.\n\nNo parece raro pensar que será una de esas películas que serán clásicos de piyamadas y encuentros nostálgicos con grupos de amigos y amigas, de esas experiencias que se comparten y se disfrutan siempre, de esas razones por las que existe el cine."
+        }
+      ]
+    },
+    {
+      "wp_id": 12869,
+      "title": "La Noche del Demonio: La puerta roja – El final es en donde partí",
+      "slug": "la-noche-del-demonio-la-puerta-roja-el-final-es-en-donde-parti",
+      "originalUrl": "https://elian.neftis.tv/cine/la-noche-del-demonio-la-puerta-roja-el-final-es-en-donde-parti/",
+      "publishedAt": "2023-07-06T16:29:00.000Z",
+      "createdAt": "2023-07-06T16:29:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "insidious",
+          "slug": "insidious"
+        },
+        {
+          "name": "james wan",
+          "slug": "james-wan"
+        },
+        {
+          "name": "la noche del demonio",
+          "slug": "la-noche-del-demonio"
+        },
+        {
+          "name": "La Noche del Demonio: La puerta roja",
+          "slug": "la-noche-del-demonio-la-puerta-roja"
+        },
+        {
+          "name": "La puerta roja",
+          "slug": "la-puerta-roja"
+        },
+        {
+          "name": "Patrick Wilson",
+          "slug": "patrick-wilson"
+        }
+      ],
+      "description": "Puerta Roja como la sangre, como el linaje… Luego de cinco películas (dos que no tuvieron ninguna relación con la familia protagonista original) la franquicia de Insidious -acá llamada La noche del demonio- llega a un final con el elenco original. Arte, culpa y familia dirigida por el debutante Patrick Wilson. ¿De qué va? En…",
+      "cover": {
+        "filename": "La-puerta-roja-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-19/La-puerta-roja-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/La-puerta-roja-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/La-puerta-roja-thumb.jpg",
+        "alt": "",
+        "bytes": 85239
+      },
+      "inlineImages": [
+        {
+          "filename": "La-puerta-roja-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/La-puerta-roja-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/La-puerta-roja-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/La-puerta-roja-01-1024x576.jpg",
+          "bytes": 56807
+        },
+        {
+          "filename": "La-puerta-roja-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/La-puerta-roja-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/La-puerta-roja-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/La-puerta-roja-03-1024x576.jpg",
+          "bytes": 71541
+        },
+        {
+          "filename": "La-puerta-roja-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/La-puerta-roja-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/La-puerta-roja-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/La-puerta-roja-04-1024x576.jpg",
+          "bytes": 68021
+        },
+        {
+          "filename": "La-puerta-roja-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/La-puerta-roja-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/La-puerta-roja-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/La-puerta-roja-02-1024x576.jpg",
+          "bytes": 61586
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Puerta Roja como la sangre, como el linaje…\n\nLuego de cinco películas (dos que no tuvieron ninguna relación con la familia protagonista original) la franquicia de *Insidious* -acá llamada *La noche del demonio-* llega a un final con el elenco original. Arte, culpa y familia dirigida por el debutante **Patrick Wilson**.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En La Noche del Demonio: La Puerta Roja, esta franquicia dedicada al horror reúne al elenco original para el episodio final de la terrorífica saga de la Familia Lambert. Con el propósito de eliminar a sus demonios de una vez por todas, Josh (Patrick Wilson) y un Dalton ya universitario (Ty Simpkins) deben explorar El Más Allá con una profundidad nunca antes vista, encarando a la vez el oscuro pasado de su familia y todos esos terrores horripilantes e inesperados que acechan detrás de la puerta roja."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Lo primero a encarar es el elefante rosa en la habitación: ***La noche del demonio: La puerta roja*** es más un drama familar que una película pura de terror. ¿Eso quiere decir que se sube a la *A24neta* de no hacerse cargo del género e intentar generar *terror sofisticado*? Tengo mis dudas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/La-puerta-roja-01-1024x576.jpg)\n\nEsta es la primera película de Patrick Wilson como director, luego de ser el preferido de **James Wan** y ser convocado tanto para *Insidious* como para *The Conjuring* (y haciéndonos creer que sólo existe un tipo de padre de familia en situaciones yanquis de fantasmas), y no olvidemos *Aquaman*.\n\nPatrick ama a los personajes de esta franquicia, los conoce, y tener la posibilidad de volver con el cast original simplifica la manera de trabajar en el set. Desde ese lugar, toda la película parece una suerte de estudiantina más cercana a la reunión de *American Pie,* que a una de terror puro.\n\n¿Lo digo peyorativamente? Para nada. Se toma mucho tiempo (y se agradece) para volver a colocar a los personajes en la nueva situación, recordándonos su situación pre-existente y haciendo que nos preocupemos por lo que pueda suceder. Ahora, eso también atrasa la aparición del terror… lo que la convierte en una película difícil para quien no siguió nunca la franquicia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/La-puerta-roja-03-1024x576.jpg)\n\nPadre e hijo con poderes de proyección astral fueron intervenidos para borrar su memoria. **Dalton** cree que perdió un año completo de su vida al estar en coma, mientras que **Josh** vio su vida desmoronada ante una situación de constante pérdida… una suerte de bruma en su memoria, que lo pierde en su realidad, en sus sentimientos y en su personalidad.\n\nJosh perdió a su familia, y no sólo porque los quiso asesinar en un sótano (bueno, en realidad un fantasma usando su cuerpo pero andá a explicárselo a alguien) sino porque nunca más pudo volver a ser él mismo.\n\nDalton se metió de lleno en el arte, y la llegada a la universidad forzando un contacto con su parte más inconsciente -para así dibujar mejor- es lo que comienza a romper el muro de la memoria y vuelve a conectarlo con su proyección astral. Lo mismo ocurre con su padre, pero a través de la culpa.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/La-puerta-roja-04-1024x576.jpg)\n\nEsto es lo mejor trabajado (PARA MIIIIIIII) de la película: el terror no viene de los fantasmas, viene de como padre e hijo ante la total falta de conexión real deciden hacer un trabajo de sanación que los enfrenta a algo que los supera y puede exterminarlos.\n\nEl terror usado como excusa para hablar de temas más profundos y reales.\n\nJosh comienza a hacerse estudios pensando que tiene demencia, y cuando la medicina no le da respuestas algunos fantasmas de su pasado van a ponerlo en camino a las patadas.\n\nDalton consigue una aliada en la universidad (que no parece demasiado sorprendida por el hecho que una persona tiene la capacidad de ir a un espacio entre realidades) y comienza un retorno a la situación en la que se encontraba diez años atrás… claro que el demonio de rojo tiene mucha paciencia y lo estuvo esperando todo este tiempo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/La-puerta-roja-02-1024x576.jpg)\n\nEs positivo el hecho que se hable de temas universales y profundos usando el terror como autopista. El tema es que el director en su falta de experiencia no potencia las apariciones espectrales desde el lenguaje audiovisual. No producen el suficiente terror porque el timing, los tipos de plano, el sonido y las reacciones de los personajes no están correctamente alineados. Se notan las buenas intenciones, pero falla en la puesta en plano.\n\nLa Noche del Demonio: La puerta roja es más una película para los fans de la saga que un producto en sí mismo. Es una buena manera de borrar del canon a la cuarta y quinta parte, enlazando a las tres que tienen como protagonista a la familia y dándole un cierre justo y perfecto. Algo que no es tan común en franquicias con tantos estrenos en su interior y que se agradece con ahínco."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Puerta Roja como la sangre, como el linaje…\n\nLuego de cinco películas (dos que no tuvieron ninguna relación con la familia protagonista original) la franquicia de *Insidious* -acá llamada *La noche del demonio-* llega a un final con el elenco original. Arte, culpa y familia dirigida por el debutante **Patrick Wilson**.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En La Noche del Demonio: La Puerta Roja, esta franquicia dedicada al horror reúne al elenco original para el episodio final de la terrorífica saga de la Familia Lambert. Con el propósito de eliminar a sus demonios de una vez por todas, Josh (Patrick Wilson) y un Dalton ya universitario (Ty Simpkins) deben explorar El Más Allá con una profundidad nunca antes vista, encarando a la vez el oscuro pasado de su familia y todos esos terrores horripilantes e inesperados que acechan detrás de la puerta roja."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Lo primero a encarar es el elefante rosa en la habitación: ***La noche del demonio: La puerta roja*** es más un drama familar que una película pura de terror. ¿Eso quiere decir que se sube a la *A24neta* de no hacerse cargo del género e intentar generar *terror sofisticado*? Tengo mis dudas.\n\n![]({{INLINE_IMAGE:La-puerta-roja-01-1024x576.jpg}})\n\nEsta es la primera película de Patrick Wilson como director, luego de ser el preferido de **James Wan** y ser convocado tanto para *Insidious* como para *The Conjuring* (y haciéndonos creer que sólo existe un tipo de padre de familia en situaciones yanquis de fantasmas), y no olvidemos *Aquaman*.\n\nPatrick ama a los personajes de esta franquicia, los conoce, y tener la posibilidad de volver con el cast original simplifica la manera de trabajar en el set. Desde ese lugar, toda la película parece una suerte de estudiantina más cercana a la reunión de *American Pie,* que a una de terror puro.\n\n¿Lo digo peyorativamente? Para nada. Se toma mucho tiempo (y se agradece) para volver a colocar a los personajes en la nueva situación, recordándonos su situación pre-existente y haciendo que nos preocupemos por lo que pueda suceder. Ahora, eso también atrasa la aparición del terror… lo que la convierte en una película difícil para quien no siguió nunca la franquicia.\n\n![]({{INLINE_IMAGE:La-puerta-roja-03-1024x576.jpg}})\n\nPadre e hijo con poderes de proyección astral fueron intervenidos para borrar su memoria. **Dalton** cree que perdió un año completo de su vida al estar en coma, mientras que **Josh** vio su vida desmoronada ante una situación de constante pérdida… una suerte de bruma en su memoria, que lo pierde en su realidad, en sus sentimientos y en su personalidad.\n\nJosh perdió a su familia, y no sólo porque los quiso asesinar en un sótano (bueno, en realidad un fantasma usando su cuerpo pero andá a explicárselo a alguien) sino porque nunca más pudo volver a ser él mismo.\n\nDalton se metió de lleno en el arte, y la llegada a la universidad forzando un contacto con su parte más inconsciente -para así dibujar mejor- es lo que comienza a romper el muro de la memoria y vuelve a conectarlo con su proyección astral. Lo mismo ocurre con su padre, pero a través de la culpa.\n\n![]({{INLINE_IMAGE:La-puerta-roja-04-1024x576.jpg}})\n\nEsto es lo mejor trabajado (PARA MIIIIIIII) de la película: el terror no viene de los fantasmas, viene de como padre e hijo ante la total falta de conexión real deciden hacer un trabajo de sanación que los enfrenta a algo que los supera y puede exterminarlos.\n\nEl terror usado como excusa para hablar de temas más profundos y reales.\n\nJosh comienza a hacerse estudios pensando que tiene demencia, y cuando la medicina no le da respuestas algunos fantasmas de su pasado van a ponerlo en camino a las patadas.\n\nDalton consigue una aliada en la universidad (que no parece demasiado sorprendida por el hecho que una persona tiene la capacidad de ir a un espacio entre realidades) y comienza un retorno a la situación en la que se encontraba diez años atrás… claro que el demonio de rojo tiene mucha paciencia y lo estuvo esperando todo este tiempo.\n\n![]({{INLINE_IMAGE:La-puerta-roja-02-1024x576.jpg}})\n\nEs positivo el hecho que se hable de temas universales y profundos usando el terror como autopista. El tema es que el director en su falta de experiencia no potencia las apariciones espectrales desde el lenguaje audiovisual. No producen el suficiente terror porque el timing, los tipos de plano, el sonido y las reacciones de los personajes no están correctamente alineados. Se notan las buenas intenciones, pero falla en la puesta en plano.\n\nLa Noche del Demonio: La puerta roja es más una película para los fans de la saga que un producto en sí mismo. Es una buena manera de borrar del canon a la cuarta y quinta parte, enlazando a las tres que tienen como protagonista a la familia y dándole un cierre justo y perfecto. Algo que no es tan común en franquicias con tantos estrenos en su interior y que se agradece con ahínco."
+        }
+      ]
+    },
+    {
+      "wp_id": 12802,
+      "title": "Rápidos y Furiosos X: cerquita de la meta",
+      "slug": "rapidos-y-furiosos-x-cerquita-de-la-meta",
+      "originalUrl": "https://elian.neftis.tv/cine/rapidos-y-furiosos-x-cerquita-de-la-meta/",
+      "publishedAt": "2023-05-20T01:21:00.000Z",
+      "createdAt": "2023-05-20T01:21:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "brie larson",
+          "slug": "brie-larson"
+        },
+        {
+          "name": "Charlize Theron",
+          "slug": "charlize-theron"
+        },
+        {
+          "name": "Dominic Toretto",
+          "slug": "dominic-toretto"
+        },
+        {
+          "name": "Helen Mirren",
+          "slug": "helen-mirren"
+        },
+        {
+          "name": "jason momoa",
+          "slug": "jason-momoa"
+        },
+        {
+          "name": "Jason Statham",
+          "slug": "jason-statham"
+        },
+        {
+          "name": "john cena",
+          "slug": "john-cena"
+        },
+        {
+          "name": "Justin Lin",
+          "slug": "justin-lin"
+        },
+        {
+          "name": "Louis Leterrier",
+          "slug": "louis-leterrier"
+        },
+        {
+          "name": "María Becerra",
+          "slug": "maria-becerra"
+        },
+        {
+          "name": "Michelle Rodriguez",
+          "slug": "michelle-rodriguez"
+        },
+        {
+          "name": "Rapidos y furiosos",
+          "slug": "rapidos-y-furiosos"
+        },
+        {
+          "name": "Rápidos y Furiosos X",
+          "slug": "rapidos-y-furiosos-x"
+        },
+        {
+          "name": "vin diesel",
+          "slug": "vin-diesel"
+        }
+      ],
+      "description": "Dominic Toretto (Vin Diesel) y su (ya vasta) familia vuelven al ruedo en una décima aventura de la franquicia principal de los superhéroes que comenzaron siendo ladrones de autopartes. Con una cantidad de participaciones estelares, y un nuevo villano encantador Rápidos y Furiosos X (¿primera parte?) fluye como neumáticos en ruta nueva.",
+      "cover": {
+        "filename": "Fast-X-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-19/Fast-X-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Fast-X-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Fast-X-thumb.jpg",
+        "alt": "",
+        "bytes": 229719
+      },
+      "inlineImages": [
+        {
+          "filename": "Fast-X-2-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Fast-X-2-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Fast-X-2-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/Fast-X-2-1024x576.jpg",
+          "bytes": 59447
+        },
+        {
+          "filename": "Fast-X-4-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Fast-X-4-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Fast-X-4-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/Fast-X-4-1024x576.jpg",
+          "bytes": 55404
+        },
+        {
+          "filename": "Fast-X-3-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Fast-X-3-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Fast-X-3-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/Fast-X-3-1024x576.jpg",
+          "bytes": 78114
+        },
+        {
+          "filename": "Fast-X-1-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Fast-X-1-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Fast-X-1-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/Fast-X-1-1024x576.jpg",
+          "bytes": 68098
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Pongamos quinta, que el resto no importa nada\n\n**Dominic Toretto** (**Vin Diesel**) y su (ya vasta) familia vuelven al ruedo en una décima aventura de la franquicia principal de los superhéroes que comenzaron siendo ladrones de autopartes. Con una cantidad de participaciones estelares, y un nuevo villano encantador ***Rápidos y Furiosos X*** (¿primera parte?) fluye como neumáticos en ruta nueva.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "A lo largo de muchas misiones y contra imposibles adversidades, Dom Toretto y su familia han sido más astutos, más motivados y más rápidos y determinados que todos los enemigos que se han cruzado en su camino. Ahora confrontan al oponente más letal al que jamás se han enfrentado: una aterradora amenaza que emerge de las sombras del pasado alimentada por la venganza de sangre, y que está decidida a destrozar esta familia y destruir todo aquello —y a todos— a los que Dom ama, para siempre."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Ya a estas alturas una de las franquicias más rentables e imaginativas, Rápidos y Furiosos combatió no sólo por todo el mundo sino contra sus propios pruritos. Habiendo establecido en su anterior volumen que nada más importa y que el verosímil superheroíco ya está blanqueado… sólo queda subir en locura. Y vaya si lo hacen.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Fast-X-2-1024x576.jpg)\n\nLa décima sinfonía se compone de ruidos de motores, llantas chirriando en el asfalto, golpes de metal y mucha bomba. Es como una gran secuencia de acción encadenada por momentos donde se pondera lo importante que es la familia, y aparecen y desaparecen (como si fuese una sitcom) caras reconocidas del mundo del espectáculo que van desde **Helen Mirren** a **John Cena**. Así mientras atestiguamos un intento por destruir el Vaticano (¡con Francisco no te metas, Aquaman!) y luego vamos a Brasil, pasamos por la Antártida y por suerte no terminamos (como la anterior) en el espacio.\n\nVuelvo a repetir, todo puede pasar. Las leyes de la física no aplican, pero sí las reglas de su verosímil: si alguien está cayendo de un barranco a 120 mts de altura y está adentro de algún tipo de vehículo nada le va a suceder. Los automóviles (y sus derivados) son una suerte de escudo impasible que permite sobrevivir a cualquier cosa.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Fast-X-4-1024x576.jpg)\n\nEso sí, los dos grandes estamentos de su ADN particular se mantienen: hay carreras de autos y hay música del tipo urbano. Acá con la novedad que nuestra **María Becerra** pone su voz para uno de los temas.\n\n¿Y las caras nuevas? Mientras que **Kurt Russell** desaparece como **Nick Fury** en las del MCU, no sólo se agregan nuevas personas frente a cámara. **Justin Lin** se retira (parece que se peleó -SORPRESA- fiero con Vin) y toma el lugar **Louis Leterrier** (*The Incredible Hulk, The Transporter, Now you see me*), a nivel imagen no hay muchas diferencias, exceptuando algunas cuestiones de ritmo.\n\n**Brie Larson** se suma como la hija de Mr. Nobody y **Jason Momoa** como Dante, el hijo del villano brasilero de la quinta parte de la saga. Hay un par de adiciones más y toooodas tienen una relación con el árbol genealógico original.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Fast-X-3-1024x576.jpg)\n\n¿Y quienes vuelven? Bueno… todos. La vida y la muerte ya no son una limitante narrativa; así cómo en los comics, pasa en la vida. Y les aconsejaría que no se vayan al final porque hay algunas sorpresas.\n\nEl diferencial sin dudas lo da el villano. Momoa le imprime un carisma gigantesco a su Dante, tanto que parece que a Vin Diesel no le cayó tan bien (¡SORPRESA!). La relación con los eventos de la quinta (y para quien suscribe, mejor) parte de la saga ayudan a darle un volúmen que lo pone al mismo nivel que la familia protagonista. Incluso, hay momentos que queres que triunfe el mal.\n\n**Michelle Rodriguez** y **Charlize Theron** tienen su momento y casi parece que forman parte de una película aparte. Al igual que **Jason Statham**, que aparece para lucirse y desaparecer con la promesa de volver.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Fast-X-1-1024x576.jpg)\n\nA esta saga se la denosta bastante. Porque es pochoclo en su punto más extremo, porque no respeta «la realidad» (¿quien sos? ¿C5N?) o porque no tiene sentido que los villanos de cada película se vuelven compañeros en las siguientes. A esa gente: 1. El cine es entretenimiento, y si hay once películas de esta franquicia es que algo debe funcionar; 2. ¿Nunca entran con ganas de maravillarse al cine y abstraerse de la realidad aunque sea un rato sin ser traicionados por lo que van a ver?; y 3. ¿ES QUE NADIE VIO DRAGON BALL? Obvio que los villanos se reforman e ingresan al grupo, es la manera de mantener viva la llama de la competencia.\n\nRápidos y Furiosos X es sólo lo que promete, pero con más bacon y cheddar. Es acción trepidante, stunts sin sentido, y un grupo de gente queriendo vencer el mal sin saber demasiado porqué… como todos los grandes héroes."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Pongamos quinta, que el resto no importa nada\n\n**Dominic Toretto** (**Vin Diesel**) y su (ya vasta) familia vuelven al ruedo en una décima aventura de la franquicia principal de los superhéroes que comenzaron siendo ladrones de autopartes. Con una cantidad de participaciones estelares, y un nuevo villano encantador ***Rápidos y Furiosos X*** (¿primera parte?) fluye como neumáticos en ruta nueva.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "A lo largo de muchas misiones y contra imposibles adversidades, Dom Toretto y su familia han sido más astutos, más motivados y más rápidos y determinados que todos los enemigos que se han cruzado en su camino. Ahora confrontan al oponente más letal al que jamás se han enfrentado: una aterradora amenaza que emerge de las sombras del pasado alimentada por la venganza de sangre, y que está decidida a destrozar esta familia y destruir todo aquello —y a todos— a los que Dom ama, para siempre."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Ya a estas alturas una de las franquicias más rentables e imaginativas, Rápidos y Furiosos combatió no sólo por todo el mundo sino contra sus propios pruritos. Habiendo establecido en su anterior volumen que nada más importa y que el verosímil superheroíco ya está blanqueado… sólo queda subir en locura. Y vaya si lo hacen.\n\n![]({{INLINE_IMAGE:Fast-X-2-1024x576.jpg}})\n\nLa décima sinfonía se compone de ruidos de motores, llantas chirriando en el asfalto, golpes de metal y mucha bomba. Es como una gran secuencia de acción encadenada por momentos donde se pondera lo importante que es la familia, y aparecen y desaparecen (como si fuese una sitcom) caras reconocidas del mundo del espectáculo que van desde **Helen Mirren** a **John Cena**. Así mientras atestiguamos un intento por destruir el Vaticano (¡con Francisco no te metas, Aquaman!) y luego vamos a Brasil, pasamos por la Antártida y por suerte no terminamos (como la anterior) en el espacio.\n\nVuelvo a repetir, todo puede pasar. Las leyes de la física no aplican, pero sí las reglas de su verosímil: si alguien está cayendo de un barranco a 120 mts de altura y está adentro de algún tipo de vehículo nada le va a suceder. Los automóviles (y sus derivados) son una suerte de escudo impasible que permite sobrevivir a cualquier cosa.\n\n![]({{INLINE_IMAGE:Fast-X-4-1024x576.jpg}})\n\nEso sí, los dos grandes estamentos de su ADN particular se mantienen: hay carreras de autos y hay música del tipo urbano. Acá con la novedad que nuestra **María Becerra** pone su voz para uno de los temas.\n\n¿Y las caras nuevas? Mientras que **Kurt Russell** desaparece como **Nick Fury** en las del MCU, no sólo se agregan nuevas personas frente a cámara. **Justin Lin** se retira (parece que se peleó -SORPRESA- fiero con Vin) y toma el lugar **Louis Leterrier** (*The Incredible Hulk, The Transporter, Now you see me*), a nivel imagen no hay muchas diferencias, exceptuando algunas cuestiones de ritmo.\n\n**Brie Larson** se suma como la hija de Mr. Nobody y **Jason Momoa** como Dante, el hijo del villano brasilero de la quinta parte de la saga. Hay un par de adiciones más y toooodas tienen una relación con el árbol genealógico original.\n\n![]({{INLINE_IMAGE:Fast-X-3-1024x576.jpg}})\n\n¿Y quienes vuelven? Bueno… todos. La vida y la muerte ya no son una limitante narrativa; así cómo en los comics, pasa en la vida. Y les aconsejaría que no se vayan al final porque hay algunas sorpresas.\n\nEl diferencial sin dudas lo da el villano. Momoa le imprime un carisma gigantesco a su Dante, tanto que parece que a Vin Diesel no le cayó tan bien (¡SORPRESA!). La relación con los eventos de la quinta (y para quien suscribe, mejor) parte de la saga ayudan a darle un volúmen que lo pone al mismo nivel que la familia protagonista. Incluso, hay momentos que queres que triunfe el mal.\n\n**Michelle Rodriguez** y **Charlize Theron** tienen su momento y casi parece que forman parte de una película aparte. Al igual que **Jason Statham**, que aparece para lucirse y desaparecer con la promesa de volver.\n\n![]({{INLINE_IMAGE:Fast-X-1-1024x576.jpg}})\n\nA esta saga se la denosta bastante. Porque es pochoclo en su punto más extremo, porque no respeta «la realidad» (¿quien sos? ¿C5N?) o porque no tiene sentido que los villanos de cada película se vuelven compañeros en las siguientes. A esa gente: 1. El cine es entretenimiento, y si hay once películas de esta franquicia es que algo debe funcionar; 2. ¿Nunca entran con ganas de maravillarse al cine y abstraerse de la realidad aunque sea un rato sin ser traicionados por lo que van a ver?; y 3. ¿ES QUE NADIE VIO DRAGON BALL? Obvio que los villanos se reforman e ingresan al grupo, es la manera de mantener viva la llama de la competencia.\n\nRápidos y Furiosos X es sólo lo que promete, pero con más bacon y cheddar. Es acción trepidante, stunts sin sentido, y un grupo de gente queriendo vencer el mal sin saber demasiado porqué… como todos los grandes héroes."
+        }
+      ]
+    },
+    {
+      "wp_id": 12794,
+      "title": "Guardianes de la Galaxia Vol. 3: Lo primero es la familia",
+      "slug": "guardianes-de-la-galaxia-vol-3-lo-primero-es-la-familia",
+      "originalUrl": "https://elian.neftis.tv/cine/guardianes-de-la-galaxia-vol-3-lo-primero-es-la-familia/",
+      "publishedAt": "2023-05-06T00:33:00.000Z",
+      "createdAt": "2023-05-06T00:33:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Bradley Cooper",
+          "slug": "bradley-cooper"
+        },
+        {
+          "name": "Chris Pratt",
+          "slug": "chris-pratt"
+        },
+        {
+          "name": "Chukwudi Iwuji",
+          "slug": "chukwudi-iwuji"
+        },
+        {
+          "name": "dave bautista",
+          "slug": "dave-bautista"
+        },
+        {
+          "name": "guardianes de la galaxia",
+          "slug": "guardianes-de-la-galaxia"
+        },
+        {
+          "name": "Guardianes de la Galaxia Vol. 3",
+          "slug": "guardianes-de-la-galaxia-vol-3"
+        },
+        {
+          "name": "james gunn",
+          "slug": "james-gunn"
+        },
+        {
+          "name": "Karen Gillan",
+          "slug": "karen-gillan"
+        },
+        {
+          "name": "Maria Bakalova",
+          "slug": "maria-bakalova"
+        },
+        {
+          "name": "peter quill",
+          "slug": "peter-quill"
+        },
+        {
+          "name": "Pom Klementieff",
+          "slug": "pom-klementieff"
+        },
+        {
+          "name": "rocket raccoon",
+          "slug": "rocket-raccoon"
+        },
+        {
+          "name": "Sean Gunn",
+          "slug": "sean-gunn"
+        },
+        {
+          "name": "vin diesel",
+          "slug": "vin-diesel"
+        },
+        {
+          "name": "Will Poulter",
+          "slug": "will-poulter"
+        },
+        {
+          "name": "Zoe Saldana",
+          "slug": "zoe-saldana"
+        }
+      ],
+      "description": "James Gunn, antes de pasarse al medio contrincante, cierra su trilogía sobre el grupo de underdogs espaciales definitivos. Y mientras que algunas películas bajan su calidad a medida que lanzan secuelas, esta tercera parte parece envejecer tan bien como un buen vino. Es el fin, en Guardianes de la Galaxia Vol. 3.",
+      "cover": {
+        "filename": "Gotg3_thumb.jpg",
+        "localPath": "cms/data/uploads/batch-19/Gotg3_thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Gotg3_thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Gotg3_thumb.jpg",
+        "alt": "",
+        "bytes": 247036
+      },
+      "inlineImages": [
+        {
+          "filename": "Gotg3_2-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Gotg3_2-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Gotg3_2-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/Gotg3_2-1024x576.jpg",
+          "bytes": 80127
+        },
+        {
+          "filename": "Gotg3_1-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Gotg3_1-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Gotg3_1-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/Gotg3_1-1024x576.jpg",
+          "bytes": 57609
+        },
+        {
+          "filename": "Gotg3_4-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Gotg3_4-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Gotg3_4-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/Gotg3_4-1024x576.jpg",
+          "bytes": 78032
+        },
+        {
+          "filename": "Gotg3_3-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Gotg3_3-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Gotg3_3-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/Gotg3_3-1024x576.jpg",
+          "bytes": 63354
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Con los animalitos, ¡No!\n\n**James Gunn**, antes de pasarse al medio contrincante, cierra su trilogía sobre el grupo de *underdogs* espaciales definitivos. Y mientras que algunas películas bajan su calidad a medida que lanzan secuelas, esta tercera parte parece envejecer tan bien como un buen vino. Es el fin, en ***Guardianes de la Galaxia Vol. 3***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La querida banda de Guardianes se instala en Knowhere. Pero sus vidas no tardan en verse alteradas por los ecos del turbulento pasado de Rocket. Peter Quill, aún conmocionado por la pérdida de Gamora, debe reunir a su equipo en una peligrosa misión para salvar la vida de Rocket, una misión que, si no se completa con éxito, podría muy posiblemente conducir al final de los Guardianes tal y como los conocemos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Cuando una película te interpela a niveles personales es muy complicado mantener el halo de objetividad. El arte audiovisual -con sus imágenes y sonido-, es el vehículo perfecto para canalizar y proyectar sobre la pantalla nuestros miedos, inquietudes, amores, risas y llantos. Y aunque muchas veces se pondera eso sólo en los estrenos «artísticos», es algo que sin duda este *blockbuster* logra con precisión.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Gotg3_2-1024x576.jpg)\n\nGuardianes de la Galaxia Vol. 3 es una película sobre **Rocket Racoon** (voz de **Bradley Cooper**), es una película sobre la familia y es una película sobre el perdón. Claro… hay muchas luces de colores, disparos, escenas de acción y chistes efectistas pero su espíritu tiene otra búsqueda. Al final del recorrido, se siente como la experiencia de ver la *Pinocho* de **Guillermo del Toro**: algo de lo que ocurre te hace conectar con un sentimiento profundo y que te lleva a lugares donde dejas de lado las defensas y te metes de lleno en lo que se ofrece (a.k.a.: terminás a moco tendido llorando mientras pasan los créditos).\n\nVolviendo: el protagonista es Rocket (a pesar de pasar más de la mitad del metraje inconsciente) y su orígen. Una carta que si lees los comics también se muestra muy adelante en el tiempo. Todos son risas y altanería hasta que buceamos sobre cómo llegó un animal a ser uno de los constructores más efectivos del mundo. Y mientras vamos y venimos con su pasado, se van desentrelazando esos conflictos por explotar del resto de la banda.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Gotg3_1-1024x576.jpg)\n\nPorque **Peter Quill** (**Chris Pratt**) sigue deprimido por lo que sucedió con **Gamora** (**Zoe Saldana**), y el resto del equipo intenta ser el soporte emocional… como en la saga de *Rápidos y Furiosos*, todo termina siendo sobre «La Familia». Y en el medio de todo esto aparece finalmente **Adam Warlock** (**Will Poulter**), un personaje muy recurrente en los comics y que acá tiene una suerte de (silencio incómodo) *downgrade*.\n\nDesde ese momento todo se convierte en una lucha contra-reloj por ayudar a Rocket. Pero también una aventura espacial y un testamento sobre la burocracia. Mientras que los colores se reproducen a montones con una saturación que nos maravilla, por detrás aparecen algunas críticas sobre el poder la humanidad y de la imaginación.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Gotg3_4-1024x576.jpg)\n\nGamora vuelve a la carga al igual que los *Ravagers*, el equipo que aparecía en el volúmen anterior comandados por **Sly Stallone**. Ellos formarán parte de los Guardianes por un rato para llevar a cabo un asalto y haciendo que de repente la película se convierta en una sobre atracos en donde algunos cameos de la historia del director hablan a los gritos que buscaba despedirse a lo grande.\n\nY luego lo más pesado: el centro de la historia es sobre perder a una familia y descubrir que la voracidad del ser humano para adquirir conocimiento (aún a costas de experimentar y desechar otros seres sintientes) llevó a un megalómano mesíanico a crear una comunidad y a un planeta muy similares a la Tierra pero más… animalado. Y lo que podría volverse gracioso, se va oscureciendo hasta un final donde todo el tiempo parece decirnos: «es posible que mucha gente la quede en esta película».\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Gotg3_3-1024x576.jpg)\n\nEsta tercera parte de Guardianes requiere que hayas visto el Especial de Navidad. Porque los nuevos personajes ya están establecidos y forman parte de la dinámica mientras que otros siguen desarrollándose: ya sea bebiendo del néctar de su material de origen historietístico, o forzando la adaptación para ir a otro lugar parecido pero a la vez muy diferente.\n\nSi amás a los animales cuando salgas de la sala vas a ir a abrazar fuerte a tu mascota; y si no la tenes podes adoptar de un refugio que hay muchas esperando (sobre todo lxs más viejitxs). Pero además, cuando tengas que dejar la butaca (luego de pisar pochoclo y que te quede pegado bajo las zapatillas) vas a pensar «capaz vi una de las mejores muestras de lo que puede dar una película sea del género que sea», porque después de tantas caídas en la Fase 4 la última película de James Gunn en el MCU demuestra que Disney tiene que confiar y darle libertad a sus creadores para seguir interpelando y creando mundos a través de 24 imágenes por segundo, mundos que nunca vamos a olvidar."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Con los animalitos, ¡No!\n\n**James Gunn**, antes de pasarse al medio contrincante, cierra su trilogía sobre el grupo de *underdogs* espaciales definitivos. Y mientras que algunas películas bajan su calidad a medida que lanzan secuelas, esta tercera parte parece envejecer tan bien como un buen vino. Es el fin, en ***Guardianes de la Galaxia Vol. 3***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La querida banda de Guardianes se instala en Knowhere. Pero sus vidas no tardan en verse alteradas por los ecos del turbulento pasado de Rocket. Peter Quill, aún conmocionado por la pérdida de Gamora, debe reunir a su equipo en una peligrosa misión para salvar la vida de Rocket, una misión que, si no se completa con éxito, podría muy posiblemente conducir al final de los Guardianes tal y como los conocemos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Cuando una película te interpela a niveles personales es muy complicado mantener el halo de objetividad. El arte audiovisual -con sus imágenes y sonido-, es el vehículo perfecto para canalizar y proyectar sobre la pantalla nuestros miedos, inquietudes, amores, risas y llantos. Y aunque muchas veces se pondera eso sólo en los estrenos «artísticos», es algo que sin duda este *blockbuster* logra con precisión.\n\n![]({{INLINE_IMAGE:Gotg3_2-1024x576.jpg}})\n\nGuardianes de la Galaxia Vol. 3 es una película sobre **Rocket Racoon** (voz de **Bradley Cooper**), es una película sobre la familia y es una película sobre el perdón. Claro… hay muchas luces de colores, disparos, escenas de acción y chistes efectistas pero su espíritu tiene otra búsqueda. Al final del recorrido, se siente como la experiencia de ver la *Pinocho* de **Guillermo del Toro**: algo de lo que ocurre te hace conectar con un sentimiento profundo y que te lleva a lugares donde dejas de lado las defensas y te metes de lleno en lo que se ofrece (a.k.a.: terminás a moco tendido llorando mientras pasan los créditos).\n\nVolviendo: el protagonista es Rocket (a pesar de pasar más de la mitad del metraje inconsciente) y su orígen. Una carta que si lees los comics también se muestra muy adelante en el tiempo. Todos son risas y altanería hasta que buceamos sobre cómo llegó un animal a ser uno de los constructores más efectivos del mundo. Y mientras vamos y venimos con su pasado, se van desentrelazando esos conflictos por explotar del resto de la banda.\n\n![]({{INLINE_IMAGE:Gotg3_1-1024x576.jpg}})\n\nPorque **Peter Quill** (**Chris Pratt**) sigue deprimido por lo que sucedió con **Gamora** (**Zoe Saldana**), y el resto del equipo intenta ser el soporte emocional… como en la saga de *Rápidos y Furiosos*, todo termina siendo sobre «La Familia». Y en el medio de todo esto aparece finalmente **Adam Warlock** (**Will Poulter**), un personaje muy recurrente en los comics y que acá tiene una suerte de (silencio incómodo) *downgrade*.\n\nDesde ese momento todo se convierte en una lucha contra-reloj por ayudar a Rocket. Pero también una aventura espacial y un testamento sobre la burocracia. Mientras que los colores se reproducen a montones con una saturación que nos maravilla, por detrás aparecen algunas críticas sobre el poder la humanidad y de la imaginación.\n\n![]({{INLINE_IMAGE:Gotg3_4-1024x576.jpg}})\n\nGamora vuelve a la carga al igual que los *Ravagers*, el equipo que aparecía en el volúmen anterior comandados por **Sly Stallone**. Ellos formarán parte de los Guardianes por un rato para llevar a cabo un asalto y haciendo que de repente la película se convierta en una sobre atracos en donde algunos cameos de la historia del director hablan a los gritos que buscaba despedirse a lo grande.\n\nY luego lo más pesado: el centro de la historia es sobre perder a una familia y descubrir que la voracidad del ser humano para adquirir conocimiento (aún a costas de experimentar y desechar otros seres sintientes) llevó a un megalómano mesíanico a crear una comunidad y a un planeta muy similares a la Tierra pero más… animalado. Y lo que podría volverse gracioso, se va oscureciendo hasta un final donde todo el tiempo parece decirnos: «es posible que mucha gente la quede en esta película».\n\n![]({{INLINE_IMAGE:Gotg3_3-1024x576.jpg}})\n\nEsta tercera parte de Guardianes requiere que hayas visto el Especial de Navidad. Porque los nuevos personajes ya están establecidos y forman parte de la dinámica mientras que otros siguen desarrollándose: ya sea bebiendo del néctar de su material de origen historietístico, o forzando la adaptación para ir a otro lugar parecido pero a la vez muy diferente.\n\nSi amás a los animales cuando salgas de la sala vas a ir a abrazar fuerte a tu mascota; y si no la tenes podes adoptar de un refugio que hay muchas esperando (sobre todo lxs más viejitxs). Pero además, cuando tengas que dejar la butaca (luego de pisar pochoclo y que te quede pegado bajo las zapatillas) vas a pensar «capaz vi una de las mejores muestras de lo que puede dar una película sea del género que sea», porque después de tantas caídas en la Fase 4 la última película de James Gunn en el MCU demuestra que Disney tiene que confiar y darle libertad a sus creadores para seguir interpelando y creando mundos a través de 24 imágenes por segundo, mundos que nunca vamos a olvidar."
+        }
+      ]
+    },
+    {
+      "wp_id": 12771,
+      "title": "Winnie Pooh: Miel y Sangre – Historias de hemoglobina",
+      "slug": "winnie-pooh-miel-y-sangre-historias-de-hemoglobina",
+      "originalUrl": "https://elian.neftis.tv/cine/winnie-pooh-miel-y-sangre-historias-de-hemoglobina/",
+      "publishedAt": "2023-03-23T19:00:11.000Z",
+      "createdAt": "2023-03-23T19:00:11.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Alan Alexander Milne",
+          "slug": "alan-alexander-milne"
+        },
+        {
+          "name": "Christopher Robin",
+          "slug": "christopher-robin"
+        },
+        {
+          "name": "cine de terror",
+          "slug": "cine-de-terror"
+        },
+        {
+          "name": "copyright",
+          "slug": "copyright"
+        },
+        {
+          "name": "Miel y Sangre",
+          "slug": "miel-y-sangre"
+        },
+        {
+          "name": "Rhys Frake-Waterfield",
+          "slug": "rhys-frake-waterfield"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "Winnie Pooh",
+          "slug": "winnie-pooh"
+        }
+      ],
+      "description": "Cuando un personaje clásico pierde sus derechos de exclusividad y se convierte en algo de uso público, siempre hay alguien esperando para meter la cuchara. ¿O acaso no recuerdan cuando Nik sacó el Gaturro – Principito al día siguiente de esto? Bueno, ahora le toco el turno al osito mielero, con ¿mejor suerte?. Esto es Winnie Pooh: Miel y Sangre.",
+      "cover": {
+        "filename": "Winnie_pooh-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-19/Winnie_pooh-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Winnie_pooh-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Winnie_pooh-thumb.jpg",
+        "alt": "",
+        "bytes": 112024
+      },
+      "inlineImages": [
+        {
+          "filename": "Winnie_pooh-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Winnie_pooh-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Winnie_pooh-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/Winnie_pooh-03-1024x576.jpg",
+          "bytes": 42649
+        },
+        {
+          "filename": "Winnie_pooh-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Winnie_pooh-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Winnie_pooh-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/Winnie_pooh-01-1024x576.jpg",
+          "bytes": 64528
+        },
+        {
+          "filename": "Winnie_pooh-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Winnie_pooh-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Winnie_pooh-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/Winnie_pooh-04-1024x576.jpg",
+          "bytes": 47083
+        },
+        {
+          "filename": "Winnie_pooh-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Winnie_pooh-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Winnie_pooh-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/Winnie_pooh-02-1024x576.jpg",
+          "bytes": 51833
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Winnie perdió sus derechos y también sus pruritos\n\nCuando un personaje clásico pierde sus derechos de exclusividad y se convierte en algo de uso público, siempre hay alguien esperando para meter la cuchara. ¿O acaso no recuerdan cuando **Nik** sacó el Gaturro – Principito al día siguiente de esto? Bueno, ahora le toco el turno al osito mielero, con ¿mejor suerte?. Esto es ***Winnie Pooh: Miel y Sangre***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Los días de aventuras y diversión han llegado a su fin, Pooh y Piglet, olvidados y abandonados por Christopher Robin han tenido que valerse por sí mismos. Con el tiempo se han vuelto salvajes, y en un frenesí de sangre, aterrorizarán a un grupo de jóvenes aislados en una cabaña remota.\nEste no es un cuento para niños."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "No es tan raro de explicar, más sí de entender. En el mundo del *copyright* hay cosas que se pueden hacer y otras que no. Se pueden explotar ciertos personajes, pero como tienen derechos es necesario hacer un negocio con quien tiene esos derechos para que ambas partes sigan lucrando. Estos son oportunidades millonarias a la que sólo acceden las grandes majors. Pero una vez que eso termina y cualquiera los puede usar…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Winnie_pooh-03-1024x576.jpg)\n\nEn un momento de un gran boom del cine de terror de bajo presupuesto (con el éxito de *Terrifier 2* en salas, y *Blumhouse* y *A24* metiendo hits a cada rato) cualquier trinchera es hogar, y alguien dijo «¿ya que Winnie Pooh no tiene más copyright, por qué no hacemos una de terror con el personaje?».\n\nLo que parecía una conversación de drogadictos, se convirtió en una realidad con ***Winnie Pooh: Miel y Sangre***, donde se usan algunos elementos de la historia creada por **Alan Alexander Milne** pero se le da una vuelta bastante más terrorífica.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Winnie_pooh-01-1024x576.jpg)\n\nLa situación es: **Christopher Robin** decide irse para crecer y los animales antropomórficos que solo él podía ver se convierten a la oscuridad por esta situación. A todo esto, el *Bosque de los Cien Acres* se convierte en un lugar mucho más lúgubre y la banda se vuelve amante de la sangre (además de la miel).\n\nLo que podría ser una gran idea, con una buena base *marketinera* para llamar la atención de un gran público, termina siendo una posibilidad desperdiciada,\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Winnie_pooh-04-1024x576.jpg)\n\nA nivel dirección general todo es mal hacer: los planos son confusos y no permiten entender lo que está sucediendo, la iluminación perjudica más esto, las actuaciones son por lo menos poco agraciadas, y la historia nunca termina de explicar hacia donde va.\n\nLos elementos que podrían ser distintivos y explotados para darle un norte a la película se resuelven de manera muy amateur: los trajes parecen demasiado un traje (se podría haber resuelto desde el guión), el juego con la miel queda poco claro, la figura de la mujer vuelve a foja cero a la época de la tetona-que-solo-debe-morir, y el final es completamente anticlimático.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Winnie_pooh-02-1024x576.jpg)\n\nEs cierto que como idea es gigantesca, y tiene toda la potencialidad… ahora, eso tiene que venir acompañado por un respeto por los amantes del género y por el trabajo realizativo en sí. Parecería que lograron vender la película solo por su idea sin mostrar una secuencia, sino no se entiende. Realizar una película de manera independiente no significa que sea de mala calidad.\n\nPuedo imaginar que algo va a haber para los que busquen divertirse a pesar de todo, o los que se emocionen con la primera secuencia (que es animada y casi lo único que brilla) y aguanten la energía un tiempo más, pero los errores a nivel realizativo de Winnie Pooh: Miel y Sangre no deberían olvidarse solo en pos de una buena idea con potencial, sino el género así no crece más."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Winnie perdió sus derechos y también sus pruritos\n\nCuando un personaje clásico pierde sus derechos de exclusividad y se convierte en algo de uso público, siempre hay alguien esperando para meter la cuchara. ¿O acaso no recuerdan cuando **Nik** sacó el Gaturro – Principito al día siguiente de esto? Bueno, ahora le toco el turno al osito mielero, con ¿mejor suerte?. Esto es ***Winnie Pooh: Miel y Sangre***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Los días de aventuras y diversión han llegado a su fin, Pooh y Piglet, olvidados y abandonados por Christopher Robin han tenido que valerse por sí mismos. Con el tiempo se han vuelto salvajes, y en un frenesí de sangre, aterrorizarán a un grupo de jóvenes aislados en una cabaña remota.\nEste no es un cuento para niños."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "No es tan raro de explicar, más sí de entender. En el mundo del *copyright* hay cosas que se pueden hacer y otras que no. Se pueden explotar ciertos personajes, pero como tienen derechos es necesario hacer un negocio con quien tiene esos derechos para que ambas partes sigan lucrando. Estos son oportunidades millonarias a la que sólo acceden las grandes majors. Pero una vez que eso termina y cualquiera los puede usar…\n\n![]({{INLINE_IMAGE:Winnie_pooh-03-1024x576.jpg}})\n\nEn un momento de un gran boom del cine de terror de bajo presupuesto (con el éxito de *Terrifier 2* en salas, y *Blumhouse* y *A24* metiendo hits a cada rato) cualquier trinchera es hogar, y alguien dijo «¿ya que Winnie Pooh no tiene más copyright, por qué no hacemos una de terror con el personaje?».\n\nLo que parecía una conversación de drogadictos, se convirtió en una realidad con ***Winnie Pooh: Miel y Sangre***, donde se usan algunos elementos de la historia creada por **Alan Alexander Milne** pero se le da una vuelta bastante más terrorífica.\n\n![]({{INLINE_IMAGE:Winnie_pooh-01-1024x576.jpg}})\n\nLa situación es: **Christopher Robin** decide irse para crecer y los animales antropomórficos que solo él podía ver se convierten a la oscuridad por esta situación. A todo esto, el *Bosque de los Cien Acres* se convierte en un lugar mucho más lúgubre y la banda se vuelve amante de la sangre (además de la miel).\n\nLo que podría ser una gran idea, con una buena base *marketinera* para llamar la atención de un gran público, termina siendo una posibilidad desperdiciada,\n\n![]({{INLINE_IMAGE:Winnie_pooh-04-1024x576.jpg}})\n\nA nivel dirección general todo es mal hacer: los planos son confusos y no permiten entender lo que está sucediendo, la iluminación perjudica más esto, las actuaciones son por lo menos poco agraciadas, y la historia nunca termina de explicar hacia donde va.\n\nLos elementos que podrían ser distintivos y explotados para darle un norte a la película se resuelven de manera muy amateur: los trajes parecen demasiado un traje (se podría haber resuelto desde el guión), el juego con la miel queda poco claro, la figura de la mujer vuelve a foja cero a la época de la tetona-que-solo-debe-morir, y el final es completamente anticlimático.\n\n![]({{INLINE_IMAGE:Winnie_pooh-02-1024x576.jpg}})\n\nEs cierto que como idea es gigantesca, y tiene toda la potencialidad… ahora, eso tiene que venir acompañado por un respeto por los amantes del género y por el trabajo realizativo en sí. Parecería que lograron vender la película solo por su idea sin mostrar una secuencia, sino no se entiende. Realizar una película de manera independiente no significa que sea de mala calidad.\n\nPuedo imaginar que algo va a haber para los que busquen divertirse a pesar de todo, o los que se emocionen con la primera secuencia (que es animada y casi lo único que brilla) y aguanten la energía un tiempo más, pero los errores a nivel realizativo de Winnie Pooh: Miel y Sangre no deberían olvidarse solo en pos de una buena idea con potencial, sino el género así no crece más."
+        }
+      ]
+    },
+    {
+      "wp_id": 12758,
+      "title": "Asfixiados: ahogarse en un vaso de agua (importada)",
+      "slug": "asfixiados-ahogarse-en-un-vaso-de-agua-importada",
+      "originalUrl": "https://elian.neftis.tv/cine/asfixiados-ahogarse-en-un-vaso-de-agua-importada/",
+      "publishedAt": "2023-03-23T15:00:00.000Z",
+      "createdAt": "2023-03-23T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Asfixiados",
+          "slug": "asfixiados"
+        },
+        {
+          "name": "cine argentino",
+          "slug": "cine-argentino"
+        },
+        {
+          "name": "Julieta Díaz",
+          "slug": "julieta-diaz"
+        },
+        {
+          "name": "Leonardo Sbaraglia",
+          "slug": "leonardo-sbaraglia"
+        },
+        {
+          "name": "Marco Antonio Caponi",
+          "slug": "marco-antonio-caponi"
+        },
+        {
+          "name": "Natalia Oreiro",
+          "slug": "natalia-oreiro"
+        },
+        {
+          "name": "Zoe Hochbaum",
+          "slug": "zoe-hochbaum"
+        }
+      ],
+      "description": "Una pareja en crisis, un amigo con indicios de andropausia, malas inversiones, un barco en la mitad de ¿Argentina? ¿Brasil? ¿Uruguay? y Natalia Oreiro… mezclás todo y sale Asfixiados.",
+      "cover": {
+        "filename": "asfixiados-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-19/asfixiados-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/asfixiados-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/asfixiados-thumb.jpg",
+        "alt": "",
+        "bytes": 92152
+      },
+      "inlineImages": [
+        {
+          "filename": "asfixiados-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/asfixiados-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/asfixiados-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/asfixiados-03-1024x576.jpg",
+          "bytes": 51835
+        },
+        {
+          "filename": "asfixiados-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/asfixiados-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/asfixiados-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/asfixiados-02-1024x576.jpg",
+          "bytes": 42570
+        },
+        {
+          "filename": "asfixiados-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/asfixiados-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/asfixiados-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/asfixiados-01-1024x576.jpg",
+          "bytes": 55129
+        },
+        {
+          "filename": "asfixiados-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/asfixiados-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/asfixiados-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-19/asfixiados-04-1024x576.jpg",
+          "bytes": 75250
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una película argentina, pero no…\n\nUna pareja en crisis, un amigo con indicios de andropausia, malas inversiones, un barco en la mitad de ¿Argentina? ¿Brasil? ¿Uruguay? y **Natalia Oreiro**… mezclás todo y sale ***Asfixiados***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después de veinte años de casados, una hija y carreras exitosas, Nacho y Lucía hace tiempo que no están solos. La rutina aniquiló la intimidad. Se miran y a veces no se reconocen. Él se volvió un adicto a su productora y ella a su restaurante. Pasar unas vacaciones románticas en un velero de lujo junto con dos amigos le pareció una idea genial a Nacho, y Lucía aceptó. Sin embargo, mientras que en tierra firme cada uno hace su vida por su lado, en un velero no hay a donde escapar, no hay treguas.\nComo un anuncio del desastre que se avecina, el velero comienza a tener desperfectos y una tormenta termina de romper la embarcación. Lucía y Nacho quedan solos y a la deriva."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Existe un gran problema con nuestro cine: aunque hace años que existe y hasta tuvimos una industria, es complicado en las grandes producciones separarse de copiar modelos externos, haciéndole perder la escencia (si eso existe…) de la idiosincracia del lugar de donde surge el relato.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/asfixiados-03-1024x576.jpg)\n\nSi se piensa ***Asfixiados*** a nivel productivo, es un proyecto de bajo presupuesto: tiene dos locaciones (una casa y un barco), y 6 personajes en total (uno de ellos sólo aparece en videollamada) más un par de extras. El peso pesado aparece con su dupla protagonista compuesta por **Leonardo Sbaraglia** y **Julieta Díaz**, y luego en el agregado de la figura de Natalia Oreiro que parece cumplir con un favor apareciendo dos veces en formato videollamada.\n\nHay un conflicto en el relato que viene de la mano con una búsqueda constante de las películas que buscan mercados internacionales (ya sea por la vía festivales o por la vía plataformas) salvo algunas excepciones: la historia se cuenta en una Argentina de alta alcurnia, en donde todo es lujo y sólo vive gente blanca y hegemónica. Eso sí; se habla BIEN ARGENTO, como Sbaraglia demuestra a cada rato intentando generar la risa con sus puteadas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/asfixiados-02-1024x576.jpg)\n\nEso hace que hasta el lugar sea extraño e inclasificable, podría ser Uruguay (pero como soy pobre, no conozco), o incluso Italia (aunque luego nos enteramos que uno de los personajes quiere viajar allí), así que tampoco, pero definitivamente no es Argentina. Todo ese lujo -que no es tanto vulgaridad porque nunca se pone en conflicto- no nos permite empatizar con los personajes y su situación, que básicamente son el eje de toda la historia.\n\nTodo se habla en dólares, todo es super-producción y todo ese alejamiento de la realidad en la que vivimos en nuestro país sí parece desviarse a los personajes: ellos no saben quienes son, no se conocen, no entienden lo que cada uno está atravesando. Incluso el padre no parece ni tener relación con su hija más que espiarla a la escucha detrás de una puerta. Puede que haya alguna búsqueda en eso.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/asfixiados-01-1024x576.jpg)\n\nLos personajes secundarios son **Marco Antonio Caponi** y **Zoe Hochbaum**, una pareja liberal y abierta muy progre y como tal… totalmente fake, más si entendemos la diferencia de edad y los proyectos de ambos. Se podría haber aprovechado alguna dinámica de deseo cruzado, pero eso se diluye luego de una escena bastante poco interesante donde ambas mujeres cantan juntas tomando champagne.\n\nIncluso, cuando el conflicto estalla (ya casi llegando al tercer acto, tarde y de manera bastante torpe) ellos deciden bajarse -literamente- del mismo… por lo que su presencia sólo es necesaria para que la pareja protagonista no arranque a estar sola desde el principio. Con el diario del lunes, si llegaban después y se quedaban un poco más con ellos la tensión hubiese sido aún mayor.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/asfixiados-04-1024x576.jpg)\n\nLa figura del barco es la que guía toda la razón de ser de la película. Uno se imagina que primero consiguieron un barco y después surgió todo lo demás. Claro que para un conflicto tan teatral asusta encontrar que hubo cuatro guionistas acreditadxs, lo que permite también entender algunos desbarajustes o situaciones desprolijas… tantas voces diferentes hablando al mismo tiempo en una historia de primera vista tan simple sólo ensucia el resultado.\n\nHacia el final no importa que nada tenga sentido, o que los personajes actúen alocadamente producto de sustancias o la excusa argumental que sea. Hay un momento de conexión en los personajes que se debería sentir «real», pero que producto de todo el devenir tambaleante de los elementos de la puesta en escena, terminan perjudicando a la película que podría haber resaltado mejor la figura de sus protagonistas."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una película argentina, pero no…\n\nUna pareja en crisis, un amigo con indicios de andropausia, malas inversiones, un barco en la mitad de ¿Argentina? ¿Brasil? ¿Uruguay? y **Natalia Oreiro**… mezclás todo y sale ***Asfixiados***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después de veinte años de casados, una hija y carreras exitosas, Nacho y Lucía hace tiempo que no están solos. La rutina aniquiló la intimidad. Se miran y a veces no se reconocen. Él se volvió un adicto a su productora y ella a su restaurante. Pasar unas vacaciones románticas en un velero de lujo junto con dos amigos le pareció una idea genial a Nacho, y Lucía aceptó. Sin embargo, mientras que en tierra firme cada uno hace su vida por su lado, en un velero no hay a donde escapar, no hay treguas.\nComo un anuncio del desastre que se avecina, el velero comienza a tener desperfectos y una tormenta termina de romper la embarcación. Lucía y Nacho quedan solos y a la deriva."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Existe un gran problema con nuestro cine: aunque hace años que existe y hasta tuvimos una industria, es complicado en las grandes producciones separarse de copiar modelos externos, haciéndole perder la escencia (si eso existe…) de la idiosincracia del lugar de donde surge el relato.\n\n![]({{INLINE_IMAGE:asfixiados-03-1024x576.jpg}})\n\nSi se piensa ***Asfixiados*** a nivel productivo, es un proyecto de bajo presupuesto: tiene dos locaciones (una casa y un barco), y 6 personajes en total (uno de ellos sólo aparece en videollamada) más un par de extras. El peso pesado aparece con su dupla protagonista compuesta por **Leonardo Sbaraglia** y **Julieta Díaz**, y luego en el agregado de la figura de Natalia Oreiro que parece cumplir con un favor apareciendo dos veces en formato videollamada.\n\nHay un conflicto en el relato que viene de la mano con una búsqueda constante de las películas que buscan mercados internacionales (ya sea por la vía festivales o por la vía plataformas) salvo algunas excepciones: la historia se cuenta en una Argentina de alta alcurnia, en donde todo es lujo y sólo vive gente blanca y hegemónica. Eso sí; se habla BIEN ARGENTO, como Sbaraglia demuestra a cada rato intentando generar la risa con sus puteadas.\n\n![]({{INLINE_IMAGE:asfixiados-02-1024x576.jpg}})\n\nEso hace que hasta el lugar sea extraño e inclasificable, podría ser Uruguay (pero como soy pobre, no conozco), o incluso Italia (aunque luego nos enteramos que uno de los personajes quiere viajar allí), así que tampoco, pero definitivamente no es Argentina. Todo ese lujo -que no es tanto vulgaridad porque nunca se pone en conflicto- no nos permite empatizar con los personajes y su situación, que básicamente son el eje de toda la historia.\n\nTodo se habla en dólares, todo es super-producción y todo ese alejamiento de la realidad en la que vivimos en nuestro país sí parece desviarse a los personajes: ellos no saben quienes son, no se conocen, no entienden lo que cada uno está atravesando. Incluso el padre no parece ni tener relación con su hija más que espiarla a la escucha detrás de una puerta. Puede que haya alguna búsqueda en eso.\n\n![]({{INLINE_IMAGE:asfixiados-01-1024x576.jpg}})\n\nLos personajes secundarios son **Marco Antonio Caponi** y **Zoe Hochbaum**, una pareja liberal y abierta muy progre y como tal… totalmente fake, más si entendemos la diferencia de edad y los proyectos de ambos. Se podría haber aprovechado alguna dinámica de deseo cruzado, pero eso se diluye luego de una escena bastante poco interesante donde ambas mujeres cantan juntas tomando champagne.\n\nIncluso, cuando el conflicto estalla (ya casi llegando al tercer acto, tarde y de manera bastante torpe) ellos deciden bajarse -literamente- del mismo… por lo que su presencia sólo es necesaria para que la pareja protagonista no arranque a estar sola desde el principio. Con el diario del lunes, si llegaban después y se quedaban un poco más con ellos la tensión hubiese sido aún mayor.\n\n![]({{INLINE_IMAGE:asfixiados-04-1024x576.jpg}})\n\nLa figura del barco es la que guía toda la razón de ser de la película. Uno se imagina que primero consiguieron un barco y después surgió todo lo demás. Claro que para un conflicto tan teatral asusta encontrar que hubo cuatro guionistas acreditadxs, lo que permite también entender algunos desbarajustes o situaciones desprolijas… tantas voces diferentes hablando al mismo tiempo en una historia de primera vista tan simple sólo ensucia el resultado.\n\nHacia el final no importa que nada tenga sentido, o que los personajes actúen alocadamente producto de sustancias o la excusa argumental que sea. Hay un momento de conexión en los personajes que se debería sentir «real», pero que producto de todo el devenir tambaleante de los elementos de la puesta en escena, terminan perjudicando a la película que podría haber resaltado mejor la figura de sus protagonistas."
+        }
+      ]
+    }
+  ]
+}
