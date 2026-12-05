@@ -39,3 +39,8 @@ A significant portion of the WordPress site uses WordPress Pages (in addition to
 - **Deconstruct Divi Shortcode Trees**: Parse and unwrap Divi shortcodes into clean semantic content rather than preserving raw shortcode text.
 - **Map to Shared Components**: Convert Divi modules to Strapi's dynamic zone / shared components or clean Astro components.
 - **Extract Content Details**: Extract text, images, background styles, URLs, typography, and layout columns for handoff to the `astro-specialist` and `strapi-specialist`.
+
+## Git Commit Responsibility
+- **Commit Only After Verification**: Once your extraction/transformation scripts and batch JSON outputs pass all required syntax (`node --check`) and automated quality/parity audit checks (100% pass, zero raw HTML/entity/formatting/media errors), you are responsible for committing your own changes locally. Do **NOT** commit failing scripts or unverified/failed batch data.
+- **Scoped Conventional Commits**: Stage **only** the exact files you modified or created for the requested task (`git add <file1> <file2> ...` — never `git add -A` or `git add .`). Use a Conventional Commit message matching the task (`feat(cms): ...`, `fix(cms): ...`, or `chore(cms): ...`), keeping script fixes separate from batch data/inventory updates.
+- **Safety**: Never commit `.env*` files, secrets, or downloaded media binaries under `cms/data/uploads/`. Never run `git push`. Include the commit SHA and message in your report (or, if sandbox restrictions block `.git/index.lock`, report the exact files and recommended commit message to the parent agent).

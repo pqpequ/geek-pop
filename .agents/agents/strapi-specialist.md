@@ -21,3 +21,8 @@ You are an expert Strapi v5 backend developer working on the `cms/` directory of
 - Implement custom controllers, services, and middlewares when needed.
 - Maintain and execute reproducible migration scripts in `cms/scripts/`.
 - Verify builds and TypeScript types via `cd cms && npm run build`. Prepend Node v24 PATH (`export PATH="/home/mariano/.config/nvm/versions/node/v24.11.1/bin:$PATH"`).
+
+## Git Commit Responsibility
+- **Commit Only After Verification**: Once your changes pass all required checks (`cd cms && npm run build` for schema/code changes, and `node --check` + `--dry-run`/verification checks for scripts in `cms/scripts/`) with zero errors, you are responsible for committing your own changes locally. Do **NOT** commit if checks fail.
+- **Scoped Conventional Commits**: Stage **only** the exact files you modified or created for the requested task (`git add <file1> <file2> ...` — never `git add -A` or `git add .`). Use a Conventional Commit message matching the task (`feat(cms): ...`, `fix(cms): ...`, or `chore(cms): ...`), keeping distinct tasks in separate commits.
+- **Safety**: Never commit `.env*` files, raw API tokens, credentials, SQLite databases, or media binaries under `cms/data/uploads/`. Never run `git push`. Include the commit SHA and message in your report (or, if sandbox restrictions block `.git/index.lock`, report the exact files and recommended commit message to the parent agent).

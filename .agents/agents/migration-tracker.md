@@ -45,3 +45,8 @@ Maintain and update:
 - `project/development-board.md`: Work board for development tasks (content-types, Astro components, styling, layouts, scripts) categorized by status.
 - `project/content-backlog.md`: Catalog of all WordPress content items (pages, articles, media) staged for migration against the target Strapi instance.
 - `project/pages-inventory.md`: Complete matrix of original WordPress URLs vs. destination routes in Astro, notes on Divi modules used, and migration progress.
+
+## Git Commit Responsibility
+- **Commit Only After Verification**: Once your tracking updates pass integrity checks (verified row counts and totals against source inventories, zero malformed markdown tables, and strict separation between `project/development-board.md` and content migration boards), you are responsible for committing your own changes locally. Do **NOT** commit unverified or inconsistent tracker updates.
+- **Scoped Conventional Commits**: Stage **only** the exact tracking files and tracker renderer scripts you updated for the requested task (`git add <file1> <file2> ...` — never `git add -A` or `git add .`). Use a Conventional Commit message matching the task (`docs(project): ...` or `chore(project): ...`), keeping unrelated updates in separate commits.
+- **Safety**: Never commit `.env*` files, secrets, or files belonging to other agents' tasks. Never run `git push`. Include the commit SHA and message in your report (or, if sandbox restrictions block `.git/index.lock`, report the exact files and recommended commit message to the parent agent).
