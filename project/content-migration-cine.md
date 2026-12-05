@@ -11,10 +11,10 @@
 | Metric | Value | Notes |
 | :--- | :--- | :--- |
 | **Total `cine/[slug]` Articles** | **329** | Out of 557 total published WP posts (0 nested `/cine/*/*` URLs) |
-| **Migrated (`DONE`)** | **160** (48.6%) | Batch 0 (Initial), Batch 1, Batch 2, Batch 3, Batch 4, Batch 5, Batch 6, Batch 7, Batch 8, Batch 9, Batch 10, Batch 11, Batch 12, Batch 13, Batch 14, Batch 15 (11 verified, 5 pending build check) |
-| **Unmigrated (`TODO`)** | **169** (51.4%) | Remaining across 17 batches (Batch 16 – Batch 32) |
-| **Total Planned Batches** | **32** (17 remaining) | `Batch 1` – `Batch 32` (plus `Batch 0 (Initial)`) |
-| **Unique WP Tags** | **1,106** unmigrated / **2,004** total | Distinct WordPress tags referenced across unmigrated / all `cine/[slug]` articles |
+| **Migrated (`DONE`)** | **210** (63.8%) | Batch 0 (Initial), Batch 1, Batch 2, Batch 3, Batch 4, Batch 5, Batch 6, Batch 7, Batch 8, Batch 9, Batch 10, Batch 11, Batch 12, Batch 13, Batch 14, Batch 15, Batch 16, Batch 17, Batch 18, Batch 19, Batch 20 (16 verified, 5 pending build check) |
+| **Unmigrated (`TODO`)** | **119** (36.2%) | Remaining across 12 batches (Batch 21 – Batch 32) |
+| **Total Planned Batches** | **32** (12 remaining) | `Batch 1` – `Batch 32` (plus `Batch 0 (Initial)`) |
+| **Unique WP Tags** | **682** unmigrated / **2,004** total | Distinct WordPress tags referenced across unmigrated / all `cine/[slug]` articles |
 | **Missing Featured Media** | **0** | Every unmigrated `cine/[slug]` article has a WordPress featured image |
 | **Out-of-Scope `Cine`-Tagged Posts** | **47** | Posts with WP category `Cine` under non-`/cine/` URLs (e.g. `/cultura-pop/`); excluded from this ledger |
 
@@ -24,14 +24,14 @@
 | :--- | ---: | ---: | ---: | ---: |
 | 2026 | 43 | 43 | 0 | 100.0% |
 | 2025 | 58 | 58 | 0 | 100.0% |
-| 2024 | 60 | 59 | 1 | 98.3% |
-| 2023 | 43 | 0 | 43 | 0.0% |
-| 2022 | 18 | 0 | 18 | 0.0% |
+| 2024 | 60 | 60 | 0 | 100.0% |
+| 2023 | 43 | 43 | 0 | 100.0% |
+| 2022 | 18 | 6 | 12 | 33.3% |
 | 2021 | 35 | 0 | 35 | 0.0% |
 | 2020 | 38 | 0 | 38 | 0.0% |
 | 2019 | 31 | 0 | 31 | 0.0% |
 | 2018 | 3 | 0 | 3 | 0.0% |
-| **Total** | **329** | **160** | **169** | **48.6%** |
+| **Total** | **329** | **210** | **119** | **63.8%** |
 
 ### Category Breakdown
 
@@ -39,9 +39,9 @@
 
 | WP Category | WP ID | Slug | Total Articles | Migrated (`DONE`) | Unmigrated (`TODO`) |
 | :--- | ---: | :--- | ---: | ---: | ---: |
-| Cine | 48 | `cine` | 329 | 160 | 169 |
-| Reseñas | 50 | `resenas` | 320 | 160 | 160 |
-| Análisis | 51 | `analisis` | 39 | 0 | 39 |
+| Cine | 48 | `cine` | 329 | 210 | 119 |
+| Reseñas | 50 | `resenas` | 320 | 210 | 110 |
+| Análisis | 51 | `analisis` | 39 | 1 | 38 |
 | Entrevistas | 325 | `entrevistas` | 9 | 0 | 9 |
 | Animación | 52 | `animacion` | 4 | 0 | 4 |
 
@@ -62,16 +62,16 @@
 | [Batch 8](#batch-8) | 10 | 2025-02-27 → 2025-04-28 | `DONE` | `VERIFIED` |
 | [Batch 9](#batch-9) | 10 | 2025-01-10 → 2025-02-13 | `DONE` | `VERIFIED` |
 | [Batch 10](#batch-10) | 10 | 2024-11-01 → 2025-01-09 | `DONE` | `VERIFIED` |
-| [Batch 11](#batch-11) | 10 | 2024-08-23 → 2024-10-31 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 12](#batch-12) | 10 | 2024-06-14 → 2024-08-17 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 13](#batch-13) | 10 | 2024-04-06 → 2024-06-06 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 14](#batch-14) | 10 | 2024-02-01 → 2024-03-29 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 15](#batch-15) | 10 | 2024-01-05 → 2024-01-27 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 16](#batch-16) | 10 | 2023-12-07 → 2024-01-04 | `TODO` | `PENDING` |
-| [Batch 17](#batch-17) | 10 | 2023-11-02 → 2023-12-07 | `TODO` | `PENDING` |
-| [Batch 18](#batch-18) | 10 | 2023-09-07 → 2023-10-26 | `TODO` | `PENDING` |
-| [Batch 19](#batch-19) | 10 | 2023-03-23 → 2023-08-31 | `TODO` | `PENDING` |
-| [Batch 20](#batch-20) | 10 | 2022-07-28 → 2023-03-23 | `TODO` | `PENDING` |
+| [Batch 11](#batch-11) | 10 | 2024-08-23 → 2024-10-31 | `DONE` | `VERIFIED` |
+| [Batch 12](#batch-12) | 10 | 2024-06-14 → 2024-08-17 | `DONE` | `VERIFIED` |
+| [Batch 13](#batch-13) | 10 | 2024-04-06 → 2024-06-06 | `DONE` | `VERIFIED` |
+| [Batch 14](#batch-14) | 10 | 2024-02-01 → 2024-03-29 | `DONE` | `VERIFIED` |
+| [Batch 15](#batch-15) | 10 | 2024-01-05 → 2024-01-27 | `DONE` | `VERIFIED` |
+| [Batch 16](#batch-16) | 10 | 2023-12-07 → 2024-01-04 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 17](#batch-17) | 10 | 2023-11-02 → 2023-12-07 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 18](#batch-18) | 10 | 2023-09-07 → 2023-10-26 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 19](#batch-19) | 10 | 2023-03-23 → 2023-08-31 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 20](#batch-20) | 10 | 2022-07-28 → 2023-03-23 | `DONE` | `PENDING_BUILD_CHECK` |
 | [Batch 21](#batch-21) | 10 | 2022-02-10 → 2022-07-07 | `TODO` | `PENDING` |
 | [Batch 22](#batch-22) | 10 | 2021-10-28 → 2022-02-03 | `TODO` | `PENDING` |
 | [Batch 23](#batch-23) | 10 | 2021-08-05 → 2021-10-21 | `TODO` | `PENDING` |
@@ -280,7 +280,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 11
 
-- **Articles**: 10 | **Date Range**: 2024-08-23 → 2024-10-31 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2024-08-23 → 2024-10-31 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -297,7 +297,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 12
 
-- **Articles**: 10 | **Date Range**: 2024-06-14 → 2024-08-17 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2024-06-14 → 2024-08-17 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -314,7 +314,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 13
 
-- **Articles**: 10 | **Date Range**: 2024-04-06 → 2024-06-06 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2024-04-06 → 2024-06-06 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -331,7 +331,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 14
 
-- **Articles**: 10 | **Date Range**: 2024-02-01 → 2024-03-29 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2024-02-01 → 2024-03-29 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -348,7 +348,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 15
 
-- **Articles**: 10 | **Date Range**: 2024-01-05 → 2024-01-27 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2024-01-05 → 2024-01-27 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -365,88 +365,88 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 16
 
-- **Articles**: 10 | **Date Range**: 2023-12-07 → 2024-01-04 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2023-12-07 → 2024-01-04 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 161 | 13222 | 2024-01-04 | El juego de la muerte: el horror de los retos virales en redes sociales | `el-juego-de-la-muerte-el-horror-de-los-retos-virales-en-redes-sociales` | Cine, Reseñas | Anna Potebnya, Anna Zaytseva, Ballena Azul, Dana, El juego de la muerte, Philipp Budeikin, Polina Vataga, Timur Bekmambetov, Yulya | `TODO` |
-| 162 | 13209 | 2023-12-28 | Priscilla: la historia de la princesa en la torre | `priscilla-la-historia-de-la-princesa-en-la-torre` | Cine, Reseñas | Cailee Spaeny, Elvis and Me, Elvis Presley, Elvis y yo, Jacob Elordi, Priscilla, Priscilla Presley, Sofia Coppola | `TODO` |
-| 163 | 13201 | 2023-12-21 | Un siniestro cuento de navidad: un Grinch asesino para asustarlos a todos | `un-siniestro-cuento-de-navidad-un-grinch-asesino-para-asustarlos-a-todos` | Cine, Reseñas | Cindy, David Howard Thornton, Dr. Seuss, Grinch, Krampus, Krystle Martin, Navidad, Papá Noel, San Nicolás, Santa Claus, Steven LaMorte, The Mean One, Un siniestro cuento de navidad | `TODO` |
-| 164 | 13193 | 2023-12-21 | No lo abras: demonios de la India en suburbios de Estados Unidos | `no-lo-abras-demonios-de-la-india-en-suburbios-de-estados-unidos` | Cine, Reseñas | Bishal Dutta, It Lives Inside, Megan Suri, Mohana Krishnan, No lo abras, Samidha, Tamira | `TODO` |
-| 165 | 13185 | 2023-12-21 | Aquaman y el reino perdido: Jason Momoa y Patrick Wilson buscan salvar Atlantis | `aquaman-y-el-reino-perdido-jason-momoa-y-patrick-wilson-buscan-salvar-atlantis` | Cine, Reseñas | aquaman, Aquaman y el reino perdido, Arthur Curry, james gunn, james wan, jason momoa, Ocean Master, Orm | `TODO` |
-| 166 | 13178 | 2023-12-21 | Los Tres Mosqueteros: Milady – Todos contra Eva Green | `los-tres-mosqueteros-milady-todos-contra-eva-green` | Cine, Reseñas | Alexandre Dumas, Aramis, Athos, aventuras, D'Artagnan, eva green, François Civil, Los Tres Mosqueteros, Los Tres Mosqueteros: D'Artagnan, Los Tres Mosqueteros: Milady, Martin Bourboulon, Milady, Pio Marmaï, Porthos, Romain Duris, Vincent Cassel | `TODO` |
-| 167 | 13175 | 2023-12-14 | Venganza Silenciosa: John Woo regresa con el productor de John Wick 4 para un shock de acción | `venganza-silenciosa-john-woo-regresa-con-el-productor-de-john-wick-4-para-un-shock-de-accion` | Cine, Reseñas | Brian Godlock, Catalina Sandino Moreno, Joel Kinnaman, John Woo, Venganza Silenciosa | `TODO` |
-| 168 | 13167 | 2023-12-14 | La maldición del Queen Mary: poco terror para épocas de Tik Tok | `la-maldicion-del-queen-mary-poco-terror-para-epocas-de-tik-tok` | Cine, Reseñas | Alice Eve, Fred Astaire, Gary Shore, Joel Fry, La maldición del Queen Mary, Queen Mary, Wesley Alfvin, Wil Coban | `TODO` |
-| 169 | 13158 | 2023-12-14 | Gol Gana: el fútbol y la pasión nunca van por separado | `gol-gana-el-futbol-y-la-pasion-nunca-van-por-separado` | Cine, Reseñas | Elisabeth Moss, Gol Gana, Kaimana, Michael Fassbender, Next Goal Wins, Oscar Kightley, Taika Waititi, Thomas Rongen | `TODO` |
-| 170 | 13150 | 2023-12-07 | Wonka: el espíritu de Roald Dahl intacto | `wonka-el-espiritu-de-roald-dahl-intacto` | Cine, Reseñas | Gene Wilder, Hugh Grant, Johnny Depp, Keegan-Michael Key, Olivia Colman, Oompa Loompas, Paul King, Roald Dahl, Rowan Atkinson, tim burton, Timothée Chalamet, Willy Wonka, Wonka | `TODO` |
+| 161 | 13222 | 2024-01-04 | El juego de la muerte: el horror de los retos virales en redes sociales | `el-juego-de-la-muerte-el-horror-de-los-retos-virales-en-redes-sociales` | Cine, Reseñas | Anna Potebnya, Anna Zaytseva, Ballena Azul, Dana, El juego de la muerte, Philipp Budeikin, Polina Vataga, Timur Bekmambetov, Yulya | `DONE` |
+| 162 | 13209 | 2023-12-28 | Priscilla: la historia de la princesa en la torre | `priscilla-la-historia-de-la-princesa-en-la-torre` | Cine, Reseñas | Cailee Spaeny, Elvis and Me, Elvis Presley, Elvis y yo, Jacob Elordi, Priscilla, Priscilla Presley, Sofia Coppola | `DONE` |
+| 163 | 13201 | 2023-12-21 | Un siniestro cuento de navidad: un Grinch asesino para asustarlos a todos | `un-siniestro-cuento-de-navidad-un-grinch-asesino-para-asustarlos-a-todos` | Cine, Reseñas | Cindy, David Howard Thornton, Dr. Seuss, Grinch, Krampus, Krystle Martin, Navidad, Papá Noel, San Nicolás, Santa Claus, Steven LaMorte, The Mean One, Un siniestro cuento de navidad | `DONE` |
+| 164 | 13193 | 2023-12-21 | No lo abras: demonios de la India en suburbios de Estados Unidos | `no-lo-abras-demonios-de-la-india-en-suburbios-de-estados-unidos` | Cine, Reseñas | Bishal Dutta, It Lives Inside, Megan Suri, Mohana Krishnan, No lo abras, Samidha, Tamira | `DONE` |
+| 165 | 13185 | 2023-12-21 | Aquaman y el reino perdido: Jason Momoa y Patrick Wilson buscan salvar Atlantis | `aquaman-y-el-reino-perdido-jason-momoa-y-patrick-wilson-buscan-salvar-atlantis` | Cine, Reseñas | aquaman, Aquaman y el reino perdido, Arthur Curry, james gunn, james wan, jason momoa, Ocean Master, Orm | `DONE` |
+| 166 | 13178 | 2023-12-21 | Los Tres Mosqueteros: Milady – Todos contra Eva Green | `los-tres-mosqueteros-milady-todos-contra-eva-green` | Cine, Reseñas | Alexandre Dumas, Aramis, Athos, aventuras, D'Artagnan, eva green, François Civil, Los Tres Mosqueteros, Los Tres Mosqueteros: D'Artagnan, Los Tres Mosqueteros: Milady, Martin Bourboulon, Milady, Pio Marmaï, Porthos, Romain Duris, Vincent Cassel | `DONE` |
+| 167 | 13175 | 2023-12-14 | Venganza Silenciosa: John Woo regresa con el productor de John Wick 4 para un shock de acción | `venganza-silenciosa-john-woo-regresa-con-el-productor-de-john-wick-4-para-un-shock-de-accion` | Cine, Reseñas | Brian Godlock, Catalina Sandino Moreno, Joel Kinnaman, John Woo, Venganza Silenciosa | `DONE` |
+| 168 | 13167 | 2023-12-14 | La maldición del Queen Mary: poco terror para épocas de Tik Tok | `la-maldicion-del-queen-mary-poco-terror-para-epocas-de-tik-tok` | Cine, Reseñas | Alice Eve, Fred Astaire, Gary Shore, Joel Fry, La maldición del Queen Mary, Queen Mary, Wesley Alfvin, Wil Coban | `DONE` |
+| 169 | 13158 | 2023-12-14 | Gol Gana: el fútbol y la pasión nunca van por separado | `gol-gana-el-futbol-y-la-pasion-nunca-van-por-separado` | Cine, Reseñas | Elisabeth Moss, Gol Gana, Kaimana, Michael Fassbender, Next Goal Wins, Oscar Kightley, Taika Waititi, Thomas Rongen | `DONE` |
+| 170 | 13150 | 2023-12-07 | Wonka: el espíritu de Roald Dahl intacto | `wonka-el-espiritu-de-roald-dahl-intacto` | Cine, Reseñas | Gene Wilder, Hugh Grant, Johnny Depp, Keegan-Michael Key, Olivia Colman, Oompa Loompas, Paul King, Roald Dahl, Rowan Atkinson, tim burton, Timothée Chalamet, Willy Wonka, Wonka | `DONE` |
 
 ### Batch 17
 
-- **Articles**: 10 | **Date Range**: 2023-11-02 → 2023-12-07 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2023-11-02 → 2023-12-07 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 171 | 13140 | 2023-12-07 | Viernes Negro: el regreso con gloria de Eli Roth al terror, luego de 10 años | `viernes-negro-el-regreso-con-gloria-de-eli-roth-al-terror-luego-de-10-anos` | Cine, Reseñas | Black Friday, Eli Roth, John Carver, Thanksgiving, Viernes Negro | `TODO` |
-| 172 | 13133 | 2023-11-30 | Juega o muere: terror con dos caras conocidas de Netflix y muy poco conocimiento del género | `juega-o-muere-terror-con-dos-caras-conocidas-de-netflix-y-muy-poco-conocimiento-del-genero` | Cine, Reseñas | All Fun and Games, Annabeth Gish, Ari Costa, Asa Butterfield, Benjamin Evan Ainsworth, Billie Fletcher, Eren Celeboglu, Jonah Fletcher, Juega o muere, Kathy Fletcher, Marcus Fletcher, Natalia Dyer | `TODO` |
-| 173 | 13125 | 2023-11-30 | Nefarious: Conversatorio con el diablo | `nefarious-conversatorio-con-el-diablo` | Cine, Reseñas | A Nefarious Plot, Cary Solomon, Chuck Konzelman, Jordan Belfi, Nefariamous, Nefarious, Sean Patrick Flanery, Steve Deace | `TODO` |
-| 174 | 13120 | 2023-11-23 | Napoleón: el emperador del mundo libre bajo la lupa de Ridley Scott | `napoleon-el-emperador-del-mundo-libre-bajo-la-lupa-de-ridley-scott` | Cine, Reseñas | Joaquin Phoenix, Napoleón, Ridley Scott, Vanessa Kirby | `TODO` |
-| 175 | 13123 | 2023-11-21 | Jules: extraterrestres amistosos y tercera edad en la nueva comedia de Netflix | `jules-extraterrestres-amistosos-y-tercera-edad-en-la-nueva-comedia-de-netflix` | Cine, Reseñas | Ben Kingsley, Cocoon, Harriet Sansom, Jade Quo, Jane Curtin, Jules, Marc Turtletaub, netflix | `TODO` |
-| 176 | 13094 | 2023-11-16 | El Demonio entre Nosotros: un investigación y un viaje de autodescubrimiento en una casa embrujada | `el-demonio-entre-nosotros-un-investigacion-y-un-viaje-de-autodescubrimiento-en-una-casa-embrujada` | Cine, Reseñas | Barton Bailey, Charlie Bailey, El Demonio entre Nosotros, Evie Knightly, Jack en la caja siniestra, Lawrence Fowler, Margot Richardson, Max Easton, Michaela Longden, Rebecca Phillipson, Simon Davies, The Ghost Within | `TODO` |
-| 177 | 13086 | 2023-11-14 | El asesino: la obsesión como medida de autopreservación en tiempos de venganza | `el-asesino-la-obsesion-como-medida-de-autopreservacion-en-tiempos-de-venganza` | Cine, Reseñas | David Fincher, El asesino, Luc Jacamon, Matz, Michael Fassbender, netflix, The killer, Tilda Swinton | `TODO` |
-| 178 | 13065 | 2023-11-09 | Cuando acecha la maldad: Terror rural de exportación | `cuando-acecha-la-maldad-terror-rural-de-exportacion` | Cine, Reseñas | Aterrados, Cuando acecha la maldad, daniel de la vega, Demian Rugna, Demián Salomón, Ezequiel Rodríguez, Fabián Forte, Gabriel Grieco, gonzalo calzada, Hernán Findling, Pablo Parés, Paula Rubinsztein, pelicula de terror argentina, Silvina Sabater, terror, terror argentino | `TODO` |
-| 179 | 13062 | 2023-11-02 | Hipnosis: Arma Invisible – Nada es verdad, solo la realidad | `hipnosis-arma-invisible-nada-es-verdad-solo-la-realidad` | Cine, Reseñas | Alice Braga, ben affleck, Hipnosis: Arma Invisible, quentin tarantino, robert rodriguez | `TODO` |
-| 180 | 13055 | 2023-11-02 | El sacramento del diablo: la verdad escondida en el dogma | `el-sacramento-del-diablo-la-verdad-escondida-en-el-dogma` | Cine, Reseñas | Christopher Smith, Consecration, El sacramento del diablo, Jena Malone, pelicula de terror, terror | `TODO` |
+| 171 | 13140 | 2023-12-07 | Viernes Negro: el regreso con gloria de Eli Roth al terror, luego de 10 años | `viernes-negro-el-regreso-con-gloria-de-eli-roth-al-terror-luego-de-10-anos` | Cine, Reseñas | Black Friday, Eli Roth, John Carver, Thanksgiving, Viernes Negro | `DONE` |
+| 172 | 13133 | 2023-11-30 | Juega o muere: terror con dos caras conocidas de Netflix y muy poco conocimiento del género | `juega-o-muere-terror-con-dos-caras-conocidas-de-netflix-y-muy-poco-conocimiento-del-genero` | Cine, Reseñas | All Fun and Games, Annabeth Gish, Ari Costa, Asa Butterfield, Benjamin Evan Ainsworth, Billie Fletcher, Eren Celeboglu, Jonah Fletcher, Juega o muere, Kathy Fletcher, Marcus Fletcher, Natalia Dyer | `DONE` |
+| 173 | 13125 | 2023-11-30 | Nefarious: Conversatorio con el diablo | `nefarious-conversatorio-con-el-diablo` | Cine, Reseñas | A Nefarious Plot, Cary Solomon, Chuck Konzelman, Jordan Belfi, Nefariamous, Nefarious, Sean Patrick Flanery, Steve Deace | `DONE` |
+| 174 | 13120 | 2023-11-23 | Napoleón: el emperador del mundo libre bajo la lupa de Ridley Scott | `napoleon-el-emperador-del-mundo-libre-bajo-la-lupa-de-ridley-scott` | Cine, Reseñas | Joaquin Phoenix, Napoleón, Ridley Scott, Vanessa Kirby | `DONE` |
+| 175 | 13123 | 2023-11-21 | Jules: extraterrestres amistosos y tercera edad en la nueva comedia de Netflix | `jules-extraterrestres-amistosos-y-tercera-edad-en-la-nueva-comedia-de-netflix` | Cine, Reseñas | Ben Kingsley, Cocoon, Harriet Sansom, Jade Quo, Jane Curtin, Jules, Marc Turtletaub, netflix | `DONE` |
+| 176 | 13094 | 2023-11-16 | El Demonio entre Nosotros: un investigación y un viaje de autodescubrimiento en una casa embrujada | `el-demonio-entre-nosotros-un-investigacion-y-un-viaje-de-autodescubrimiento-en-una-casa-embrujada` | Cine, Reseñas | Barton Bailey, Charlie Bailey, El Demonio entre Nosotros, Evie Knightly, Jack en la caja siniestra, Lawrence Fowler, Margot Richardson, Max Easton, Michaela Longden, Rebecca Phillipson, Simon Davies, The Ghost Within | `DONE` |
+| 177 | 13086 | 2023-11-14 | El asesino: la obsesión como medida de autopreservación en tiempos de venganza | `el-asesino-la-obsesion-como-medida-de-autopreservacion-en-tiempos-de-venganza` | Cine, Reseñas | David Fincher, El asesino, Luc Jacamon, Matz, Michael Fassbender, netflix, The killer, Tilda Swinton | `DONE` |
+| 178 | 13065 | 2023-11-09 | Cuando acecha la maldad: Terror rural de exportación | `cuando-acecha-la-maldad-terror-rural-de-exportacion` | Cine, Reseñas | Aterrados, Cuando acecha la maldad, daniel de la vega, Demian Rugna, Demián Salomón, Ezequiel Rodríguez, Fabián Forte, Gabriel Grieco, gonzalo calzada, Hernán Findling, Pablo Parés, Paula Rubinsztein, pelicula de terror argentina, Silvina Sabater, terror, terror argentino | `DONE` |
+| 179 | 13062 | 2023-11-02 | Hipnosis: Arma Invisible – Nada es verdad, solo la realidad | `hipnosis-arma-invisible-nada-es-verdad-solo-la-realidad` | Cine, Reseñas | Alice Braga, ben affleck, Hipnosis: Arma Invisible, quentin tarantino, robert rodriguez | `DONE` |
+| 180 | 13055 | 2023-11-02 | El sacramento del diablo: la verdad escondida en el dogma | `el-sacramento-del-diablo-la-verdad-escondida-en-el-dogma` | Cine, Reseñas | Christopher Smith, Consecration, El sacramento del diablo, Jena Malone, pelicula de terror, terror | `DONE` |
 
 ### Batch 18
 
-- **Articles**: 10 | **Date Range**: 2023-09-07 → 2023-10-26 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2023-09-07 → 2023-10-26 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 181 | 13040 | 2023-10-26 | Trolls 3: Se armó la banda – Música, familia y verdad | `trolls-3-se-armo-la-banda-musica-familia-y-verdad` | Cine, Reseñas | Amy Schumer, Andrew Rannells, Anna Kendrick, Christopher Mintz-Plasse, Justin Timberlake, NSYNC, Trolls, Trolls 3, Trolls 3: Se armó la banda, Troye Sivan, Zooey Deschanel | `TODO` |
-| 182 | 13048 | 2023-10-26 | Five Nights at Freddy’s: terror soft animatrónico y ánimas vengadoras | `five-nights-at-freddys-terror-soft-animatronico-y-animas-vengadoras` | Cine, Reseñas | Blumhouse, Bonnie, Chica, Emma Tammi, Five Nights at Freddy's, Foxy, Freddy, Golden Freddy, Jason Blum, Josh Hutcherson, Nicolas Cage, Piper Rubio, Steve Raglan, Willy's Wonderland | `TODO` |
-| 183 | 13033 | 2023-10-19 | Los asesinos de la luna: poder blanco, petróleo y tez carmesí | `los-asesinos-de-la-luna-poder-blanco-petroleo-y-tez-carmesi` | Cine, Reseñas | Killers of the Flower Moon, leonardo dicaprio, Lily Gladstone, Los asesinos de la luna, Martin Scorsese vuelve, Robert De Niro | `TODO` |
-| 184 | 13023 | 2023-10-12 | Kandisha: Mujer Demonio – Una leyenda urbana con sed de venganza | `kandisha-mujer-demonio-una-leyenda-urbana-con-sed-de-venganza` | Cine, Reseñas | Alexandre Bustillo, Julien Maury, Kandisha, Kandisha: Mujer Demonio, Mathilde Lamusse, Samarcande Saadi, Suzy Bemba | `TODO` |
-| 185 | 13011 | 2023-10-12 | El justiciero: Capítulo final – El retiro del campeón | `el-justiciero-capitulo-final-el-retiro-del-campeon` | Cine, Reseñas | Antoine Fuqua, Dakota Fanning, Denzel Washington, El justiciero, El justiciero: Capítulo final, Robert McCall, The equalizer | `TODO` |
-| 186 | 13009 | 2023-10-05 | As Bestas: El odio es limítrofe | `as-bestas-el-odio-es-limitrofe` | Cine, Reseñas | As bestas, Denis Ménochet, Diego Anido, Luis Zahera, Margo Pool, Marina Foïs, Martin Verfondern, Rodrigo Sorogoyen | `TODO` |
-| 187 | 13001 | 2023-10-05 | El Exorcista: Creyentes – El mal encarnado en todos nosotros | `el-exorcista-creyentes-el-mal-encarnado-en-todos-nosotros` | Cine, Reseñas | Danny McCarthy, David Gordon Green, El Exorcista, El Exorcista: Creyentes, Ellen Burstyn, Jennifer Nettles, Lankester Merrin, Leslie Odom Jr., Lidya Jewett, Linda Blair, Max Von Sydow, Olivia O'Neill, Pazuzu, Regan, William Friedkin, William Peter Blatty | `TODO` |
-| 188 | 12988 | 2023-09-28 | Saw X: El juego del miedo – Aquí vamos de nuevo con sangre y tripas | `saw-x-el-juego-del-miedo-aqui-vamos-de-nuevo-con-sangre-y-tripas` | Cine, Reseñas | El juego del miedo, james wan, Jigsaw, John Kramer, Leigh Whannell, saw, Saw X, Saw X: El juego del miedo, Tobin Bell | `TODO` |
-| 189 | 12983 | 2023-09-28 | Resistencia: guerra de guerrillas en clave ciencia ficción contra la I.A. | `resistencia-guerra-de-guerrillas-en-clave-ciencia-ficcion-contra-la-i-a` | Cine, Reseñas | Gareth Edwards, Gemma Chan, John David Washington, Resistencia | `TODO` |
-| 190 | 12975 | 2023-09-07 | La Monja 2: Terror en Universos compartidos | `la-monja-2-terror-en-universos-compartidos` | Cine, Reseñas | Ed y Lorraine Warren, El Conjuro, james wan, Jonas Bloquet, La Monja, La Monja 2, Michael Chaves, Storm Reid, Taissa Farmiga, The Conjuring, The Nun, Valak, Warren | `TODO` |
+| 181 | 13040 | 2023-10-26 | Trolls 3: Se armó la banda – Música, familia y verdad | `trolls-3-se-armo-la-banda-musica-familia-y-verdad` | Cine, Reseñas | Amy Schumer, Andrew Rannells, Anna Kendrick, Christopher Mintz-Plasse, Justin Timberlake, NSYNC, Trolls, Trolls 3, Trolls 3: Se armó la banda, Troye Sivan, Zooey Deschanel | `DONE` |
+| 182 | 13048 | 2023-10-26 | Five Nights at Freddy’s: terror soft animatrónico y ánimas vengadoras | `five-nights-at-freddys-terror-soft-animatronico-y-animas-vengadoras` | Cine, Reseñas | Blumhouse, Bonnie, Chica, Emma Tammi, Five Nights at Freddy's, Foxy, Freddy, Golden Freddy, Jason Blum, Josh Hutcherson, Nicolas Cage, Piper Rubio, Steve Raglan, Willy's Wonderland | `DONE` |
+| 183 | 13033 | 2023-10-19 | Los asesinos de la luna: poder blanco, petróleo y tez carmesí | `los-asesinos-de-la-luna-poder-blanco-petroleo-y-tez-carmesi` | Cine, Reseñas | Killers of the Flower Moon, leonardo dicaprio, Lily Gladstone, Los asesinos de la luna, Martin Scorsese vuelve, Robert De Niro | `DONE` |
+| 184 | 13023 | 2023-10-12 | Kandisha: Mujer Demonio – Una leyenda urbana con sed de venganza | `kandisha-mujer-demonio-una-leyenda-urbana-con-sed-de-venganza` | Cine, Reseñas | Alexandre Bustillo, Julien Maury, Kandisha, Kandisha: Mujer Demonio, Mathilde Lamusse, Samarcande Saadi, Suzy Bemba | `DONE` |
+| 185 | 13011 | 2023-10-12 | El justiciero: Capítulo final – El retiro del campeón | `el-justiciero-capitulo-final-el-retiro-del-campeon` | Cine, Reseñas | Antoine Fuqua, Dakota Fanning, Denzel Washington, El justiciero, El justiciero: Capítulo final, Robert McCall, The equalizer | `DONE` |
+| 186 | 13009 | 2023-10-05 | As Bestas: El odio es limítrofe | `as-bestas-el-odio-es-limitrofe` | Cine, Reseñas | As bestas, Denis Ménochet, Diego Anido, Luis Zahera, Margo Pool, Marina Foïs, Martin Verfondern, Rodrigo Sorogoyen | `DONE` |
+| 187 | 13001 | 2023-10-05 | El Exorcista: Creyentes – El mal encarnado en todos nosotros | `el-exorcista-creyentes-el-mal-encarnado-en-todos-nosotros` | Cine, Reseñas | Danny McCarthy, David Gordon Green, El Exorcista, El Exorcista: Creyentes, Ellen Burstyn, Jennifer Nettles, Lankester Merrin, Leslie Odom Jr., Lidya Jewett, Linda Blair, Max Von Sydow, Olivia O'Neill, Pazuzu, Regan, William Friedkin, William Peter Blatty | `DONE` |
+| 188 | 12988 | 2023-09-28 | Saw X: El juego del miedo – Aquí vamos de nuevo con sangre y tripas | `saw-x-el-juego-del-miedo-aqui-vamos-de-nuevo-con-sangre-y-tripas` | Cine, Reseñas | El juego del miedo, james wan, Jigsaw, John Kramer, Leigh Whannell, saw, Saw X, Saw X: El juego del miedo, Tobin Bell | `DONE` |
+| 189 | 12983 | 2023-09-28 | Resistencia: guerra de guerrillas en clave ciencia ficción contra la I.A. | `resistencia-guerra-de-guerrillas-en-clave-ciencia-ficcion-contra-la-i-a` | Cine, Reseñas | Gareth Edwards, Gemma Chan, John David Washington, Resistencia | `DONE` |
+| 190 | 12975 | 2023-09-07 | La Monja 2: Terror en Universos compartidos | `la-monja-2-terror-en-universos-compartidos` | Cine, Reseñas | Ed y Lorraine Warren, El Conjuro, james wan, Jonas Bloquet, La Monja, La Monja 2, Michael Chaves, Storm Reid, Taissa Farmiga, The Conjuring, The Nun, Valak, Warren | `DONE` |
 
 ### Batch 19
 
-- **Articles**: 10 | **Date Range**: 2023-03-23 → 2023-08-31 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2023-03-23 → 2023-08-31 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 191 | 12967 | 2023-08-31 | Poderes Ocultos: X-Men en situación de Kindergarten | `poderes-ocultos-x-men-en-situacion-de-kindergarten` | Cine, Reseñas | Alva Brynsmo Ramstad, Eskil Vogt, Mina Yasmin Bremseth Asheim, Poderes Ocultos, Rakel Lenora Flottum, Sam Ashraf, The innocents | `TODO` |
-| 192 | 12959 | 2023-08-24 | Drácula: Mar de Sangre – Temporada de caza sobre el mar | `dracula-mar-de-sangre-temporada-de-caza-sobre-el-mar` | Cine, Reseñas | André Øvredal, Bram Stoker, Corey Hawkins, Drácula, Drácula: Mar de Sangre, Javier Botet, Liam Cunningham, Nosferatu, The Last Voyage of the Demeter | `TODO` |
-| 193 | 12946 | 2023-08-17 | Tortugas Ninja: Caos Mutante – Revitalizando la franquicia a puro despliegue visual | `tortugas-ninja-caos-mutante-revitalizando-la-franquicia-a-puro-despliegue-visual` | Cine, Reseñas | Abril O´Neil, Caos Mutante, Donatello, El ascenso de las tortugas ninja, Kevin Eastman, Leonardo, Miguel Angel, nickelodeon, Peter Laird, Rafael, Seth Rogen, Splinter, Teenage Mutant Ninja Turtles, Tortugas Ninja, Tortugas Ninja Adolescentes Mutantes, Tortugas Ninja: Caos Mutante | `TODO` |
-| 194 | 12879 | 2023-08-03 | Megalodon 2: El gran abismo – Escualos Gigantes vs Monstruos Marinos vs Jason Statham | `megalodon-2-el-gran-abismo-escualos-gigantes-vs-monstruos-marinos-vs-jason-statham` | Cine, Reseñas | Alerta en lo Profundo, Deep Blue Sea, godzilla vs kong, guillermo del toro, Jason Statham, Jaws, Jurassic World, Megalodón, Megalodón 2: El gran abismo, Pacific Rim, Samuel Jackson, Sharknado, steven spielberg, The Asylum, Tiburón, Titanes del Pacífico | `TODO` |
-| 195 | 12906 | 2023-07-20 | Barbie: el mundo en rosa | `barbie-el-mundo-en-rosa` | Cine, Reseñas | Barbie, Christopher Nolan, Dua Lipa, Greta Gerwig, Ken, Ladybird, Little Women, margot robbie, Mattel, Ryan Gosling, Stacy Malibu, The Wolf of Wall Street, warner, west side story | `TODO` |
-| 196 | 12869 | 2023-07-06 | La Noche del Demonio: La puerta roja – El final es en donde partí | `la-noche-del-demonio-la-puerta-roja-el-final-es-en-donde-parti` | Cine, Reseñas | insidious, james wan, la noche del demonio, La Noche del Demonio: La puerta roja, La puerta roja, Patrick Wilson | `TODO` |
-| 197 | 12802 | 2023-05-19 | Rápidos y Furiosos X: cerquita de la meta | `rapidos-y-furiosos-x-cerquita-de-la-meta` | Cine, Reseñas | brie larson, Charlize Theron, Dominic Toretto, Helen Mirren, jason momoa, Jason Statham, john cena, Justin Lin, Louis Leterrier, María Becerra, Michelle Rodriguez, Rapidos y furiosos, Rápidos y Furiosos X, vin diesel | `TODO` |
-| 198 | 12794 | 2023-05-05 | Guardianes de la Galaxia Vol. 3: Lo primero es la familia | `guardianes-de-la-galaxia-vol-3-lo-primero-es-la-familia` | Cine, Reseñas | Bradley Cooper, Chris Pratt, Chukwudi Iwuji, dave bautista, guardianes de la galaxia, Guardianes de la Galaxia Vol. 3, james gunn, Karen Gillan, Maria Bakalova, peter quill, Pom Klementieff, rocket raccoon, Sean Gunn, vin diesel, Will Poulter, Zoe Saldana | `TODO` |
-| 199 | 12771 | 2023-03-23 | Winnie Pooh: Miel y Sangre – Historias de hemoglobina | `winnie-pooh-miel-y-sangre-historias-de-hemoglobina` | Cine, Reseñas | Alan Alexander Milne, Christopher Robin, cine de terror, copyright, Miel y Sangre, Rhys Frake-Waterfield, terror, Winnie Pooh | `TODO` |
-| 200 | 12758 | 2023-03-23 | Asfixiados: ahogarse en un vaso de agua (importada) | `asfixiados-ahogarse-en-un-vaso-de-agua-importada` | Cine, Reseñas | Asfixiados, cine argentino, Julieta Díaz, Leonardo Sbaraglia, Marco Antonio Caponi, Natalia Oreiro, Zoe Hochbaum | `TODO` |
+| 191 | 12967 | 2023-08-31 | Poderes Ocultos: X-Men en situación de Kindergarten | `poderes-ocultos-x-men-en-situacion-de-kindergarten` | Cine, Reseñas | Alva Brynsmo Ramstad, Eskil Vogt, Mina Yasmin Bremseth Asheim, Poderes Ocultos, Rakel Lenora Flottum, Sam Ashraf, The innocents | `DONE` |
+| 192 | 12959 | 2023-08-24 | Drácula: Mar de Sangre – Temporada de caza sobre el mar | `dracula-mar-de-sangre-temporada-de-caza-sobre-el-mar` | Cine, Reseñas | André Øvredal, Bram Stoker, Corey Hawkins, Drácula, Drácula: Mar de Sangre, Javier Botet, Liam Cunningham, Nosferatu, The Last Voyage of the Demeter | `DONE` |
+| 193 | 12946 | 2023-08-17 | Tortugas Ninja: Caos Mutante – Revitalizando la franquicia a puro despliegue visual | `tortugas-ninja-caos-mutante-revitalizando-la-franquicia-a-puro-despliegue-visual` | Cine, Reseñas | Abril O´Neil, Caos Mutante, Donatello, El ascenso de las tortugas ninja, Kevin Eastman, Leonardo, Miguel Angel, nickelodeon, Peter Laird, Rafael, Seth Rogen, Splinter, Teenage Mutant Ninja Turtles, Tortugas Ninja, Tortugas Ninja Adolescentes Mutantes, Tortugas Ninja: Caos Mutante | `DONE` |
+| 194 | 12879 | 2023-08-03 | Megalodon 2: El gran abismo – Escualos Gigantes vs Monstruos Marinos vs Jason Statham | `megalodon-2-el-gran-abismo-escualos-gigantes-vs-monstruos-marinos-vs-jason-statham` | Cine, Reseñas | Alerta en lo Profundo, Deep Blue Sea, godzilla vs kong, guillermo del toro, Jason Statham, Jaws, Jurassic World, Megalodón, Megalodón 2: El gran abismo, Pacific Rim, Samuel Jackson, Sharknado, steven spielberg, The Asylum, Tiburón, Titanes del Pacífico | `DONE` |
+| 195 | 12906 | 2023-07-20 | Barbie: el mundo en rosa | `barbie-el-mundo-en-rosa` | Cine, Reseñas | Barbie, Christopher Nolan, Dua Lipa, Greta Gerwig, Ken, Ladybird, Little Women, margot robbie, Mattel, Ryan Gosling, Stacy Malibu, The Wolf of Wall Street, warner, west side story | `DONE` |
+| 196 | 12869 | 2023-07-06 | La Noche del Demonio: La puerta roja – El final es en donde partí | `la-noche-del-demonio-la-puerta-roja-el-final-es-en-donde-parti` | Cine, Reseñas | insidious, james wan, la noche del demonio, La Noche del Demonio: La puerta roja, La puerta roja, Patrick Wilson | `DONE` |
+| 197 | 12802 | 2023-05-19 | Rápidos y Furiosos X: cerquita de la meta | `rapidos-y-furiosos-x-cerquita-de-la-meta` | Cine, Reseñas | brie larson, Charlize Theron, Dominic Toretto, Helen Mirren, jason momoa, Jason Statham, john cena, Justin Lin, Louis Leterrier, María Becerra, Michelle Rodriguez, Rapidos y furiosos, Rápidos y Furiosos X, vin diesel | `DONE` |
+| 198 | 12794 | 2023-05-05 | Guardianes de la Galaxia Vol. 3: Lo primero es la familia | `guardianes-de-la-galaxia-vol-3-lo-primero-es-la-familia` | Cine, Reseñas | Bradley Cooper, Chris Pratt, Chukwudi Iwuji, dave bautista, guardianes de la galaxia, Guardianes de la Galaxia Vol. 3, james gunn, Karen Gillan, Maria Bakalova, peter quill, Pom Klementieff, rocket raccoon, Sean Gunn, vin diesel, Will Poulter, Zoe Saldana | `DONE` |
+| 199 | 12771 | 2023-03-23 | Winnie Pooh: Miel y Sangre – Historias de hemoglobina | `winnie-pooh-miel-y-sangre-historias-de-hemoglobina` | Cine, Reseñas | Alan Alexander Milne, Christopher Robin, cine de terror, copyright, Miel y Sangre, Rhys Frake-Waterfield, terror, Winnie Pooh | `DONE` |
+| 200 | 12758 | 2023-03-23 | Asfixiados: ahogarse en un vaso de agua (importada) | `asfixiados-ahogarse-en-un-vaso-de-agua-importada` | Cine, Reseñas | Asfixiados, cine argentino, Julieta Díaz, Leonardo Sbaraglia, Marco Antonio Caponi, Natalia Oreiro, Zoe Hochbaum | `DONE` |
 
 ### Batch 20
 
-- **Articles**: 10 | **Date Range**: 2022-07-28 → 2023-03-23 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2022-07-28 → 2023-03-23 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 201 | 12762 | 2023-03-23 | John Wick 4: como los vinos, se pone mejor | `john-wick-4-como-los-vinos-se-pone-mejor` | Cine, Reseñas | accion, baba yaga, Bill Skarsgård, Chad Stahelski, Donnie Yen, High Table, John Wick, John Wick 4, Keanu Reeves, Lance Reddick, Natalia Tena | `TODO` |
-| 202 | 12738 | 2023-03-17 | ¡Shazam! La furia de los dioses: lo primero es la familia | `shazam-la-furia-de-los-dioses-lo-primero-es-la-familia` | Cine, Reseñas | Billy Batson, David F. Sandberg, dc comics, dc universe, james gunn, La furia de los dioses, Mark Strong, Ray Harryhausen, Shazam, Zachary Levi, zack snyder, ¡Shazam! | `TODO` |
-| 203 | 12722 | 2023-03-16 | 65: Al Borde de La Extinción – Aliens vs Dinos | `65-al-borde-de-la-extincion-aliens-vs-dinos` | Cine, Reseñas | 65: Al Borde de La Extinción, Adam Driver, aliens, Ariana Greenblatt, Bryan Woods, ciencia ficción, dinosaurios, jurassic park, Scott Beck | `TODO` |
-| 204 | 12719 | 2023-03-02 | Creed III: largando las rueditas de la bicicleta | `creed-iii-largando-las-rueditas-de-la-bicicleta` | Cine, Reseñas | Adonis Creed, Creed III, Damian Anderson, Jonathan Majors, Michael B. Jordan, Rocky Balboa, Sly Stallone | `TODO` |
-| 205 | 12688 | 2022-12-15 | Avatar – El camino del agua: Pitufos con snorkel | `avatar-el-camino-del-agua-pitufos-con-snorkel` | Cine, Reseñas | Avatar, Avatar - El Camino del Agua, Avatar 2, Avatar: El Camino del Agua, El Camino del Agua, James Cameron | `TODO` |
-| 206 | 12611 | 2022-11-14 | 37º Festival de cine de Mar del Plata – Crónica | `37-festival-de-cine-de-mar-del-plata-cronica` | Cine, Análisis, Reseñas | 37º festival de cine de mar del plata, Algo que pasó en Año Nuevo, As bestas, cine, El último hereje, festival, festival de cine, Festival de cine de Mar del Plata, guillermo del toro, Häxan, Huesera, La hora de los brujos, Legiones, Mar del Plata, Me encontrarás en lo profundo del abismo, Pinocho, Pinocho de Guillermo del Toro, Plaga zombie, Project Wolf Hunting, The five devils, Un millón de zombies | `TODO` |
-| 207 | 12591 | 2022-09-22 | No te preocupes cariño: Living la vida loca | `no-te-preocupes-carino-living-la-vida-loca` | Cine, Reseñas | Aldous Huxley, Brave New World, Chris Pine, ciencia ficcion, ciencia ficción, distopía, Dont worry darling, Florence Pugh, Harry Styles, No te preocupes cariño, Olivia Wilde | `TODO` |
-| 208 | 12581 | 2022-09-15 | Bárbaro: el terror a lo desconocido | `barbaro-el-terror-a-lo-desconocido` | Cine, Reseñas | Barbarian, Bárbaro, Bill Skarsgård, cine de terror, Detroit, Georgina Campbell, Justin Long, terror, Zach Cregger | `TODO` |
-| 209 | 12569 | 2022-08-19 | Dragon Ball Super: Super Hero – Un clásico que siempre vuelve | `dragon-ball-super-super-hero-un-clasico-que-siempre-vuelve` | Cine, Reseñas | akira toriyama, dragon ball, dragon ball super, Dragon Ball Super: Super Hero, gohan, goku, piccolo, piccoro, son gohan, son goku, super hero | `TODO` |
-| 210 | 12557 | 2022-07-28 | DC Liga de Supermascotas: el mundo superheroíco para los y las más peques | `dc-liga-de-supermascotas-el-mundo-superheroico-para-los-y-las-mas-peques` | Cine, Reseñas | Ace, batman, DC League of Super-Pets, DC Liga de Supermascotas, Dwayne Johnson, flash, John Krasinski, Kate McKinnon, Kevin Hart, Krypto, Lois Lane, Lulu, Mascotas, superman, Supermascotas | `TODO` |
+| 201 | 12762 | 2023-03-23 | John Wick 4: como los vinos, se pone mejor | `john-wick-4-como-los-vinos-se-pone-mejor` | Cine, Reseñas | accion, baba yaga, Bill Skarsgård, Chad Stahelski, Donnie Yen, High Table, John Wick, John Wick 4, Keanu Reeves, Lance Reddick, Natalia Tena | `DONE` |
+| 202 | 12738 | 2023-03-17 | ¡Shazam! La furia de los dioses: lo primero es la familia | `shazam-la-furia-de-los-dioses-lo-primero-es-la-familia` | Cine, Reseñas | Billy Batson, David F. Sandberg, dc comics, dc universe, james gunn, La furia de los dioses, Mark Strong, Ray Harryhausen, Shazam, Zachary Levi, zack snyder, ¡Shazam! | `DONE` |
+| 203 | 12722 | 2023-03-16 | 65: Al Borde de La Extinción – Aliens vs Dinos | `65-al-borde-de-la-extincion-aliens-vs-dinos` | Cine, Reseñas | 65: Al Borde de La Extinción, Adam Driver, aliens, Ariana Greenblatt, Bryan Woods, ciencia ficción, dinosaurios, jurassic park, Scott Beck | `DONE` |
+| 204 | 12719 | 2023-03-02 | Creed III: largando las rueditas de la bicicleta | `creed-iii-largando-las-rueditas-de-la-bicicleta` | Cine, Reseñas | Adonis Creed, Creed III, Damian Anderson, Jonathan Majors, Michael B. Jordan, Rocky Balboa, Sly Stallone | `DONE` |
+| 205 | 12688 | 2022-12-15 | Avatar – El camino del agua: Pitufos con snorkel | `avatar-el-camino-del-agua-pitufos-con-snorkel` | Cine, Reseñas | Avatar, Avatar - El Camino del Agua, Avatar 2, Avatar: El Camino del Agua, El Camino del Agua, James Cameron | `DONE` |
+| 206 | 12611 | 2022-11-14 | 37º Festival de cine de Mar del Plata – Crónica | `37-festival-de-cine-de-mar-del-plata-cronica` | Cine, Análisis, Reseñas | 37º festival de cine de mar del plata, Algo que pasó en Año Nuevo, As bestas, cine, El último hereje, festival, festival de cine, Festival de cine de Mar del Plata, guillermo del toro, Häxan, Huesera, La hora de los brujos, Legiones, Mar del Plata, Me encontrarás en lo profundo del abismo, Pinocho, Pinocho de Guillermo del Toro, Plaga zombie, Project Wolf Hunting, The five devils, Un millón de zombies | `DONE` |
+| 207 | 12591 | 2022-09-22 | No te preocupes cariño: Living la vida loca | `no-te-preocupes-carino-living-la-vida-loca` | Cine, Reseñas | Aldous Huxley, Brave New World, Chris Pine, ciencia ficcion, ciencia ficción, distopía, Dont worry darling, Florence Pugh, Harry Styles, No te preocupes cariño, Olivia Wilde | `DONE` |
+| 208 | 12581 | 2022-09-15 | Bárbaro: el terror a lo desconocido | `barbaro-el-terror-a-lo-desconocido` | Cine, Reseñas | Barbarian, Bárbaro, Bill Skarsgård, cine de terror, Detroit, Georgina Campbell, Justin Long, terror, Zach Cregger | `DONE` |
+| 209 | 12569 | 2022-08-19 | Dragon Ball Super: Super Hero – Un clásico que siempre vuelve | `dragon-ball-super-super-hero-un-clasico-que-siempre-vuelve` | Cine, Reseñas | akira toriyama, dragon ball, dragon ball super, Dragon Ball Super: Super Hero, gohan, goku, piccolo, piccoro, son gohan, son goku, super hero | `DONE` |
+| 210 | 12557 | 2022-07-28 | DC Liga de Supermascotas: el mundo superheroíco para los y las más peques | `dc-liga-de-supermascotas-el-mundo-superheroico-para-los-y-las-mas-peques` | Cine, Reseñas | Ace, batman, DC League of Super-Pets, DC Liga de Supermascotas, Dwayne Johnson, flash, John Krasinski, Kate McKinnon, Kevin Hart, Krypto, Lois Lane, Lulu, Mascotas, superman, Supermascotas | `DONE` |
 
 ### Batch 21
 
