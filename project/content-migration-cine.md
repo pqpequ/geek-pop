@@ -11,10 +11,10 @@
 | Metric | Value | Notes |
 | :--- | :--- | :--- |
 | **Total `cine/[slug]` Articles** | **329** | Out of 557 total published WP posts (0 nested `/cine/*/*` URLs) |
-| **Migrated (`DONE`)** | **110** (33.4%) | Batch 0 (Initial), Batch 1, Batch 2, Batch 3, Batch 4, Batch 5, Batch 6, Batch 7, Batch 8, Batch 9, Batch 10 (6 verified, 5 pending build check) |
-| **Unmigrated (`TODO`)** | **219** (66.6%) | Remaining across 22 batches (Batch 11 – Batch 32) |
-| **Total Planned Batches** | **32** (22 remaining) | `Batch 1` – `Batch 32` (plus `Batch 0 (Initial)`) |
-| **Unique WP Tags** | **1,419** unmigrated / **2,004** total | Distinct WordPress tags referenced across unmigrated / all `cine/[slug]` articles |
+| **Migrated (`DONE`)** | **160** (48.6%) | Batch 0 (Initial), Batch 1, Batch 2, Batch 3, Batch 4, Batch 5, Batch 6, Batch 7, Batch 8, Batch 9, Batch 10, Batch 11, Batch 12, Batch 13, Batch 14, Batch 15 (11 verified, 5 pending build check) |
+| **Unmigrated (`TODO`)** | **169** (51.4%) | Remaining across 17 batches (Batch 16 – Batch 32) |
+| **Total Planned Batches** | **32** (17 remaining) | `Batch 1` – `Batch 32` (plus `Batch 0 (Initial)`) |
+| **Unique WP Tags** | **1,106** unmigrated / **2,004** total | Distinct WordPress tags referenced across unmigrated / all `cine/[slug]` articles |
 | **Missing Featured Media** | **0** | Every unmigrated `cine/[slug]` article has a WordPress featured image |
 | **Out-of-Scope `Cine`-Tagged Posts** | **47** | Posts with WP category `Cine` under non-`/cine/` URLs (e.g. `/cultura-pop/`); excluded from this ledger |
 
@@ -24,14 +24,14 @@
 | :--- | ---: | ---: | ---: | ---: |
 | 2026 | 43 | 43 | 0 | 100.0% |
 | 2025 | 58 | 58 | 0 | 100.0% |
-| 2024 | 60 | 9 | 51 | 15.0% |
+| 2024 | 60 | 59 | 1 | 98.3% |
 | 2023 | 43 | 0 | 43 | 0.0% |
 | 2022 | 18 | 0 | 18 | 0.0% |
 | 2021 | 35 | 0 | 35 | 0.0% |
 | 2020 | 38 | 0 | 38 | 0.0% |
 | 2019 | 31 | 0 | 31 | 0.0% |
 | 2018 | 3 | 0 | 3 | 0.0% |
-| **Total** | **329** | **110** | **219** | **33.4%** |
+| **Total** | **329** | **160** | **169** | **48.6%** |
 
 ### Category Breakdown
 
@@ -39,8 +39,8 @@
 
 | WP Category | WP ID | Slug | Total Articles | Migrated (`DONE`) | Unmigrated (`TODO`) |
 | :--- | ---: | :--- | ---: | ---: | ---: |
-| Cine | 48 | `cine` | 329 | 110 | 219 |
-| Reseñas | 50 | `resenas` | 320 | 110 | 210 |
+| Cine | 48 | `cine` | 329 | 160 | 169 |
+| Reseñas | 50 | `resenas` | 320 | 160 | 160 |
 | Análisis | 51 | `analisis` | 39 | 0 | 39 |
 | Entrevistas | 325 | `entrevistas` | 9 | 0 | 9 |
 | Animación | 52 | `animacion` | 4 | 0 | 4 |
@@ -57,16 +57,16 @@
 | [Batch 3](#batch-3) | 10 | 2026-02-05 → 2026-04-10 | `DONE` | `VERIFIED` |
 | [Batch 4](#batch-4) | 10 | 2025-10-13 → 2026-01-23 | `DONE` | `VERIFIED` |
 | [Batch 5](#batch-5) | 10 | 2025-09-12 → 2025-10-09 | `DONE` | `VERIFIED` |
-| [Batch 6](#batch-6) | 10 | 2025-07-04 → 2025-09-05 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 7](#batch-7) | 10 | 2025-05-02 → 2025-06-20 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 8](#batch-8) | 10 | 2025-02-27 → 2025-04-28 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 9](#batch-9) | 10 | 2025-01-10 → 2025-02-13 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 10](#batch-10) | 10 | 2024-11-01 → 2025-01-09 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 11](#batch-11) | 10 | 2024-08-23 → 2024-10-31 | `TODO` | `PENDING` |
-| [Batch 12](#batch-12) | 10 | 2024-06-14 → 2024-08-17 | `TODO` | `PENDING` |
-| [Batch 13](#batch-13) | 10 | 2024-04-06 → 2024-06-06 | `TODO` | `PENDING` |
-| [Batch 14](#batch-14) | 10 | 2024-02-01 → 2024-03-29 | `TODO` | `PENDING` |
-| [Batch 15](#batch-15) | 10 | 2024-01-05 → 2024-01-27 | `TODO` | `PENDING` |
+| [Batch 6](#batch-6) | 10 | 2025-07-04 → 2025-09-05 | `DONE` | `VERIFIED` |
+| [Batch 7](#batch-7) | 10 | 2025-05-02 → 2025-06-20 | `DONE` | `VERIFIED` |
+| [Batch 8](#batch-8) | 10 | 2025-02-27 → 2025-04-28 | `DONE` | `VERIFIED` |
+| [Batch 9](#batch-9) | 10 | 2025-01-10 → 2025-02-13 | `DONE` | `VERIFIED` |
+| [Batch 10](#batch-10) | 10 | 2024-11-01 → 2025-01-09 | `DONE` | `VERIFIED` |
+| [Batch 11](#batch-11) | 10 | 2024-08-23 → 2024-10-31 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 12](#batch-12) | 10 | 2024-06-14 → 2024-08-17 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 13](#batch-13) | 10 | 2024-04-06 → 2024-06-06 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 14](#batch-14) | 10 | 2024-02-01 → 2024-03-29 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 15](#batch-15) | 10 | 2024-01-05 → 2024-01-27 | `DONE` | `PENDING_BUILD_CHECK` |
 | [Batch 16](#batch-16) | 10 | 2023-12-07 → 2024-01-04 | `TODO` | `PENDING` |
 | [Batch 17](#batch-17) | 10 | 2023-11-02 → 2023-12-07 | `TODO` | `PENDING` |
 | [Batch 18](#batch-18) | 10 | 2023-09-07 → 2023-10-26 | `TODO` | `PENDING` |
@@ -195,7 +195,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 6
 
-- **Articles**: 10 | **Date Range**: 2025-07-04 → 2025-09-05 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2025-07-04 → 2025-09-05 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -212,7 +212,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 7
 
-- **Articles**: 10 | **Date Range**: 2025-05-02 → 2025-06-20 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2025-05-02 → 2025-06-20 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -229,7 +229,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 8
 
-- **Articles**: 10 | **Date Range**: 2025-02-27 → 2025-04-28 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2025-02-27 → 2025-04-28 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -246,7 +246,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 9
 
-- **Articles**: 10 | **Date Range**: 2025-01-10 → 2025-02-13 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2025-01-10 → 2025-02-13 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -263,7 +263,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 10
 
-- **Articles**: 10 | **Date Range**: 2024-11-01 → 2025-01-09 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2024-11-01 → 2025-01-09 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -280,88 +280,88 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 11
 
-- **Articles**: 10 | **Date Range**: 2024-08-23 → 2024-10-31 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2024-08-23 → 2024-10-31 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 111 | 14057 | 2024-10-31 | La habitación de al lado: saber decir adiós es crecer | `la-habitacion-de-al-lado-saber-decir-adios-es-crecer` | Cine, Reseñas | John Turturro, Julianne Moore, La habitación de al lado, Pedro Almodóvar, Tilda Swinton | `TODO` |
-| 112 | 14053 | 2024-10-31 | Terrifier 3: Payaso Siniestro – Ya ves, es solo hemoglobina… y me gusta | `terrifier-3-payaso-siniestro-ya-ves-es-solo-hemoglobina-y-me-gusta` | Cine, Reseñas | Art the Clown, cine de terror, Damien Leone, gore, slasher, Terrifier, Terrifier 3, Terrifier 3: Payaso Siniestro, terror | `TODO` |
-| 113 | 14032 | 2024-10-24 | Venom: El último baile – Disfrutando en un pelotero | `venom-el-ultimo-baile-disfrutando-en-un-pelotero` | Cine, Reseñas | eddie brock, Knull, spiderman, tom hardy, venom, venom el ultimo baile, Venom: El último baile | `TODO` |
-| 114 | 14014 | 2024-10-11 | My Hero Academia: Ahora Es Tu Turno – El peso de la herencia | `my-hero-academia-ahora-es-tu-turno-el-peso-de-la-herencia` | Cine, Reseñas | All Might, Bakugo, Boku No Hero Academia, Deku, My Hero Academia, My Hero Academia: Ahora Es Tu Turno, Todoroki | `TODO` |
-| 115 | 14006 | 2024-10-04 | Guasón 2: Folie à Deux – La anti secuela | `guason-2-folie-a-deux-la-anti-secuela` | Cine, Reseñas | Arthur Fleck, batman, Guasón 2: Folie à Deux, Harley Quinzel, Joaquin Phoenix, joker, Lady Gaga, Todd Phillips | `TODO` |
-| 116 | 13993 | 2024-09-08 | Beetlejuice, Beetlejuice: el retorno lúdico | `beetlejuice-beetlejuice-el-retorno-ludico` | Cine, Reseñas | Beetlejuice, Beetlejuice Beetlejuice, Catherine O'Hara, Jenna Ortega, Justin Theroux, michael keaton, Monica Bellucci, terror, tim burton, Willem Dafoe, Winona Ryder | `TODO` |
-| 117 | 13989 | 2024-09-06 | Kill:  Bienvenidos al tren | `kill-bienvenidos-al-tren` | Cine, Reseñas | Kill, Lakshya, Nikhi Bhat, Raghav Juyal, Tanya Maniktala | `TODO` |
-| 118 | 13969 | 2024-08-29 | Longlegs: Coleccionista De Almas – El diablo juega a las muñecas | `longlegs-coleccionista-de-almas-el-diablo-juega-a-las-munecas` | Cine, Reseñas | Longlegs, Longlegs: Coleccionista De Almas, Maika Monroe, Nicolas Cage, Osgood Perkins, Oz Perkins | `TODO` |
-| 119 | 13964 | 2024-08-27 | Parpadea dos veces: todo está guardado en la memoria | `parpadea-dos-veces-todo-esta-guardado-en-la-memoria` | Cine, Reseñas | Adria Arjona, Channing Tatum, Christian Slater, Geena Davis, Naomi Ackie, Parpadea dos veces, suspenso, thriller, Zoë Kravitz | `TODO` |
-| 120 | 13951 | 2024-08-23 | La maldición de Cenicienta: Carrie con zapatitos de cristal | `la-maldicion-de-cenicienta-carrie-con-zapatitos-de-cristal` | Cine, Reseñas | Cenicienta, Cinderella, Cinderella´s curse, Kelly Rian Sanson, La maldición de Cenicienta, Louisa Warren, terror | `TODO` |
+| 111 | 14057 | 2024-10-31 | La habitación de al lado: saber decir adiós es crecer | `la-habitacion-de-al-lado-saber-decir-adios-es-crecer` | Cine, Reseñas | John Turturro, Julianne Moore, La habitación de al lado, Pedro Almodóvar, Tilda Swinton | `DONE` |
+| 112 | 14053 | 2024-10-31 | Terrifier 3: Payaso Siniestro – Ya ves, es solo hemoglobina… y me gusta | `terrifier-3-payaso-siniestro-ya-ves-es-solo-hemoglobina-y-me-gusta` | Cine, Reseñas | Art the Clown, cine de terror, Damien Leone, gore, slasher, Terrifier, Terrifier 3, Terrifier 3: Payaso Siniestro, terror | `DONE` |
+| 113 | 14032 | 2024-10-24 | Venom: El último baile – Disfrutando en un pelotero | `venom-el-ultimo-baile-disfrutando-en-un-pelotero` | Cine, Reseñas | eddie brock, Knull, spiderman, tom hardy, venom, venom el ultimo baile, Venom: El último baile | `DONE` |
+| 114 | 14014 | 2024-10-11 | My Hero Academia: Ahora Es Tu Turno – El peso de la herencia | `my-hero-academia-ahora-es-tu-turno-el-peso-de-la-herencia` | Cine, Reseñas | All Might, Bakugo, Boku No Hero Academia, Deku, My Hero Academia, My Hero Academia: Ahora Es Tu Turno, Todoroki | `DONE` |
+| 115 | 14006 | 2024-10-04 | Guasón 2: Folie à Deux – La anti secuela | `guason-2-folie-a-deux-la-anti-secuela` | Cine, Reseñas | Arthur Fleck, batman, Guasón 2: Folie à Deux, Harley Quinzel, Joaquin Phoenix, joker, Lady Gaga, Todd Phillips | `DONE` |
+| 116 | 13993 | 2024-09-08 | Beetlejuice, Beetlejuice: el retorno lúdico | `beetlejuice-beetlejuice-el-retorno-ludico` | Cine, Reseñas | Beetlejuice, Beetlejuice Beetlejuice, Catherine O'Hara, Jenna Ortega, Justin Theroux, michael keaton, Monica Bellucci, terror, tim burton, Willem Dafoe, Winona Ryder | `DONE` |
+| 117 | 13989 | 2024-09-06 | Kill:  Bienvenidos al tren | `kill-bienvenidos-al-tren` | Cine, Reseñas | Kill, Lakshya, Nikhi Bhat, Raghav Juyal, Tanya Maniktala | `DONE` |
+| 118 | 13969 | 2024-08-29 | Longlegs: Coleccionista De Almas – El diablo juega a las muñecas | `longlegs-coleccionista-de-almas-el-diablo-juega-a-las-munecas` | Cine, Reseñas | Longlegs, Longlegs: Coleccionista De Almas, Maika Monroe, Nicolas Cage, Osgood Perkins, Oz Perkins | `DONE` |
+| 119 | 13964 | 2024-08-27 | Parpadea dos veces: todo está guardado en la memoria | `parpadea-dos-veces-todo-esta-guardado-en-la-memoria` | Cine, Reseñas | Adria Arjona, Channing Tatum, Christian Slater, Geena Davis, Naomi Ackie, Parpadea dos veces, suspenso, thriller, Zoë Kravitz | `DONE` |
+| 120 | 13951 | 2024-08-23 | La maldición de Cenicienta: Carrie con zapatitos de cristal | `la-maldicion-de-cenicienta-carrie-con-zapatitos-de-cristal` | Cine, Reseñas | Cenicienta, Cinderella, Cinderella´s curse, Kelly Rian Sanson, La maldición de Cenicienta, Louisa Warren, terror | `DONE` |
 
 ### Batch 12
 
-- **Articles**: 10 | **Date Range**: 2024-06-14 → 2024-08-17 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2024-06-14 → 2024-08-17 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 121 | 13936 | 2024-08-17 | Alien: Romulus – Nostalgia al terror | `alien-romulus-nostalgia-al-terror` | Cine, Reseñas | Alien, Alien: Romulus, Cailee Spaeny, David Jonsson, Fede Alvarez, Xenomorfos | `TODO` |
-| 122 | 13920 | 2024-08-10 | La Trampa: el pop salvará a la humanidad | `la-trampa-el-pop-salvara-a-la-humanidad` | Cine, Reseñas | Ariel Donoghue, Hayley Mills, Josh Harnett, La Trampa, M. Night Shyamalan, Saleka Night Shyamalan | `TODO` |
-| 123 | 13891 | 2024-08-02 | Maxxxine: asesinatos kitsch en tiempos de neón | `maxxxine-asesinatos-kitsch-en-tiempos-de-neon` | Cine, Reseñas | Maxxxine, Mia Goth, Pearl, Ti West, vhs, X | `TODO` |
-| 124 | 13872 | 2024-07-26 | Deadpool & Wolverine: (no es) el último baile | `deadpool-wolverine-no-es-el-ultimo-baile` | Cine, Reseñas | Cassandra Nova, Deadpool, Deadpool & Wolverine, disney, Emma Corrin, Fox, Hugh Jackman, James Howlett, Logan, Loki, Ryan Reynolds, Wade Wilson, Wolverine | `TODO` |
-| 125 | 13864 | 2024-07-20 | De noche con el diablo: el horror del filtro de tik tok | `de-noche-con-el-diablo-el-horror-del-filtro-de-tik-tok` | Cine, Reseñas | Cameron Cairnes, Colin Cairnes, David Dastmalchian, De noche con el diablo, Late Night With The Devil | `TODO` |
-| 126 | 13833 | 2024-07-12 | Tornados: el regreso del cine catástrofe | `tornados-el-regreso-del-cine-catastrofe` | Cine, Reseñas | catástrofe, cine catástrofe, Daisy Edgar-Jones, Glen Powell, steven spielberg, Tornado, Tornados, Twister, Twisters | `TODO` |
-| 127 | 13805 | 2024-06-28 | Exorcismo: demonios rompiendo la cuarta pared | `exorcismo-demonios-rompiendo-la-cuarta-pared` | Cine, Reseñas | demonios, exorcismo, Joshua John Miller, Kevin Williamson, Russell Crowe, Ryan Simpkins, terror, terror religioso | `TODO` |
-| 128 | 13791 | 2024-06-27 | Cómplices del engaño: el amor en tiempos de posturas | `complices-del-engano-el-amor-en-tiempos-de-posturas` | Cine, Reseñas | Adria Arjona, Cómplices del engaño, Glen Powell, Hit-Man, Richard Linklater | `TODO` |
-| 129 | 13785 | 2024-06-14 | Winnie  Pooh: Miel y Sangre 2 – regreso a las (buenas) fuentes | `winnie-pooh-miel-y-sangre-2-regreso-a-las-buenas-fuentes` | Cine, Reseñas | Bosque de los Cien Acres, Búho, Christopher Robin, Piglet, sangre, slasher, terror, Tigger, Winnie Pooh, Winnie Pooh: Miel y Sangre, Winnie Pooh: Miel y Sangre 2 | `TODO` |
-| 130 | 13782 | 2024-06-14 | Intensa-Mente 2: el difícil camino de la pre-adolescencia | `intensa-mente-2-el-dificil-camino-de-la-pre-adolescencia` | Cine, Reseñas | inside out, intensa-mente, intensa-mente 2, intensamente, pixar | `TODO` |
+| 121 | 13936 | 2024-08-17 | Alien: Romulus – Nostalgia al terror | `alien-romulus-nostalgia-al-terror` | Cine, Reseñas | Alien, Alien: Romulus, Cailee Spaeny, David Jonsson, Fede Alvarez, Xenomorfos | `DONE` |
+| 122 | 13920 | 2024-08-10 | La Trampa: el pop salvará a la humanidad | `la-trampa-el-pop-salvara-a-la-humanidad` | Cine, Reseñas | Ariel Donoghue, Hayley Mills, Josh Harnett, La Trampa, M. Night Shyamalan, Saleka Night Shyamalan | `DONE` |
+| 123 | 13891 | 2024-08-02 | Maxxxine: asesinatos kitsch en tiempos de neón | `maxxxine-asesinatos-kitsch-en-tiempos-de-neon` | Cine, Reseñas | Maxxxine, Mia Goth, Pearl, Ti West, vhs, X | `DONE` |
+| 124 | 13872 | 2024-07-26 | Deadpool & Wolverine: (no es) el último baile | `deadpool-wolverine-no-es-el-ultimo-baile` | Cine, Reseñas | Cassandra Nova, Deadpool, Deadpool & Wolverine, disney, Emma Corrin, Fox, Hugh Jackman, James Howlett, Logan, Loki, Ryan Reynolds, Wade Wilson, Wolverine | `DONE` |
+| 125 | 13864 | 2024-07-20 | De noche con el diablo: el horror del filtro de tik tok | `de-noche-con-el-diablo-el-horror-del-filtro-de-tik-tok` | Cine, Reseñas | Cameron Cairnes, Colin Cairnes, David Dastmalchian, De noche con el diablo, Late Night With The Devil | `DONE` |
+| 126 | 13833 | 2024-07-12 | Tornados: el regreso del cine catástrofe | `tornados-el-regreso-del-cine-catastrofe` | Cine, Reseñas | catástrofe, cine catástrofe, Daisy Edgar-Jones, Glen Powell, steven spielberg, Tornado, Tornados, Twister, Twisters | `DONE` |
+| 127 | 13805 | 2024-06-28 | Exorcismo: demonios rompiendo la cuarta pared | `exorcismo-demonios-rompiendo-la-cuarta-pared` | Cine, Reseñas | demonios, exorcismo, Joshua John Miller, Kevin Williamson, Russell Crowe, Ryan Simpkins, terror, terror religioso | `DONE` |
+| 128 | 13791 | 2024-06-27 | Cómplices del engaño: el amor en tiempos de posturas | `complices-del-engano-el-amor-en-tiempos-de-posturas` | Cine, Reseñas | Adria Arjona, Cómplices del engaño, Glen Powell, Hit-Man, Richard Linklater | `DONE` |
+| 129 | 13785 | 2024-06-14 | Winnie  Pooh: Miel y Sangre 2 – regreso a las (buenas) fuentes | `winnie-pooh-miel-y-sangre-2-regreso-a-las-buenas-fuentes` | Cine, Reseñas | Bosque de los Cien Acres, Búho, Christopher Robin, Piglet, sangre, slasher, terror, Tigger, Winnie Pooh, Winnie Pooh: Miel y Sangre, Winnie Pooh: Miel y Sangre 2 | `DONE` |
+| 130 | 13782 | 2024-06-14 | Intensa-Mente 2: el difícil camino de la pre-adolescencia | `intensa-mente-2-el-dificil-camino-de-la-pre-adolescencia` | Cine, Reseñas | inside out, intensa-mente, intensa-mente 2, intensamente, pixar | `DONE` |
 
 ### Batch 13
 
-- **Articles**: 10 | **Date Range**: 2024-04-06 → 2024-06-06 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2024-04-06 → 2024-06-06 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 131 | 13742 | 2024-06-06 | Bad Boys – Hasta la muerte : ¿El último baile? | `bad-boys-hasta-la-muerte-el-ultimo-baile` | Cine, Reseñas | accion, Bad Boys, Bad Boys: Hasta la muerte, Martin Lawrence, Will Smith | `TODO` |
-| 132 | 13728 | 2024-05-30 | Inmaculada: Bendita tu eres | `inmaculada-bendita-tu-eres` | Cine, Reseñas | Álvaro Morte, immaculate, inmaculada, religion, Sydney Sweeney, terror, terror religioso | `TODO` |
-| 133 | 13678 | 2024-05-23 | Furiosa: De la saga Mad Max – Más historias en el páramo final | `furiosa-de-la-saga-mad-max-mas-historias-en-el-paramo-final` | Cine, Reseñas | Anya Taylor-Joy, Charlize Theron, Chris Hemsworth, Furiosa, Furiosa: De la saga Mad Max, George Miller, Immortan Joe, Mad Max, Mad Max: Fury Road, Mel Gibson, Tom Burke, tom hardy | `TODO` |
-| 134 | 13647 | 2024-05-16 | Monkey Man: El despertar de la bestia – De ambos mundos | `monkey-man-el-despertar-de-la-bestia-de-ambos-mundos` | Cine, Reseñas | Dev Patel, Jordan Peele, Monkey Man, Monkey Man: El despertar de la bestia | `TODO` |
-| 135 | 13630 | 2024-05-09 | El Planeta de los Simios: Nuevo Reino – El nuevo testamento | `el-planeta-de-los-simios-nuevo-reino-el-nuevo-testamento` | Cine, Reseñas | Charles Heston, El Planeta de los Simios, El Planeta de los Simios: Nuevo Reino, Freya Allan, Kevin Durand, Matt Reeves, Owen Teague, Rupert Wyatt, tim burton, Wes Ball | `TODO` |
-| 136 | 13599 | 2024-05-02 | Profesión Peligro (The Fall Guy) : Una carta de amor al cine de acción | `profesion-peligro-the-fall-guy-una-carta-de-amor-al-cine-de-accion` | Cine, Reseñas | Aaron Taylor-Johnson, David Leitch, Emily Blunt, Profesión Peligro, Profesión Peligro (The Fall Guy), Ryan Gosling, The Fall Guy | `TODO` |
-| 137 | 13620 | 2024-04-27 | Desafiantes: el hilo rojo y la competencia eterna | `desafiantes-el-hilo-rojo-y-la-competencia-eterna` | Cine, Reseñas | Challengers, Desafiantes, Josh O'Connor, Luca Guadagnino, Mike Faist, Zendaya | `TODO` |
-| 138 | 13575 | 2024-04-26 | Vermin – La Plaga: no apta para aracnofóbicos | `vermin-la-plaga-no-apta-para-aracnofobicos` | Cine, Reseñas | cine de terror, infected, Sébastien Vaniček, terror, vermin, vermin: la plaga | `TODO` |
-| 139 | 13583 | 2024-04-19 | Guerra Civil: este es el fin, amigos, es el final | `guerra-civil-este-es-el-fin-amigos-es-el-final` | Cine, Reseñas | Alex Garland, Cailee Spaeny, civil war, Guerra Civil, Kirsten Dunst, Stephen McKinley Henderson, Wagner Moura | `TODO` |
-| 140 | 13541 | 2024-04-06 | La primera profecía: precuela en clave pesadillesca | `la-primera-profecia-precuela-en-clave-pesadillesca` | Cine, Reseñas | Arkasha Stevenson, Bill Nighy, Charles Dance, cine de terror, El Exorcista, la primera profecia, la profecia, Nell Tiger Free, richard donner, Sonia Braga, terror, the first omen, the omen | `TODO` |
+| 131 | 13742 | 2024-06-06 | Bad Boys – Hasta la muerte : ¿El último baile? | `bad-boys-hasta-la-muerte-el-ultimo-baile` | Cine, Reseñas | accion, Bad Boys, Bad Boys: Hasta la muerte, Martin Lawrence, Will Smith | `DONE` |
+| 132 | 13728 | 2024-05-30 | Inmaculada: Bendita tu eres | `inmaculada-bendita-tu-eres` | Cine, Reseñas | Álvaro Morte, immaculate, inmaculada, religion, Sydney Sweeney, terror, terror religioso | `DONE` |
+| 133 | 13678 | 2024-05-23 | Furiosa: De la saga Mad Max – Más historias en el páramo final | `furiosa-de-la-saga-mad-max-mas-historias-en-el-paramo-final` | Cine, Reseñas | Anya Taylor-Joy, Charlize Theron, Chris Hemsworth, Furiosa, Furiosa: De la saga Mad Max, George Miller, Immortan Joe, Mad Max, Mad Max: Fury Road, Mel Gibson, Tom Burke, tom hardy | `DONE` |
+| 134 | 13647 | 2024-05-16 | Monkey Man: El despertar de la bestia – De ambos mundos | `monkey-man-el-despertar-de-la-bestia-de-ambos-mundos` | Cine, Reseñas | Dev Patel, Jordan Peele, Monkey Man, Monkey Man: El despertar de la bestia | `DONE` |
+| 135 | 13630 | 2024-05-09 | El Planeta de los Simios: Nuevo Reino – El nuevo testamento | `el-planeta-de-los-simios-nuevo-reino-el-nuevo-testamento` | Cine, Reseñas | Charles Heston, El Planeta de los Simios, El Planeta de los Simios: Nuevo Reino, Freya Allan, Kevin Durand, Matt Reeves, Owen Teague, Rupert Wyatt, tim burton, Wes Ball | `DONE` |
+| 136 | 13599 | 2024-05-02 | Profesión Peligro (The Fall Guy) : Una carta de amor al cine de acción | `profesion-peligro-the-fall-guy-una-carta-de-amor-al-cine-de-accion` | Cine, Reseñas | Aaron Taylor-Johnson, David Leitch, Emily Blunt, Profesión Peligro, Profesión Peligro (The Fall Guy), Ryan Gosling, The Fall Guy | `DONE` |
+| 137 | 13620 | 2024-04-27 | Desafiantes: el hilo rojo y la competencia eterna | `desafiantes-el-hilo-rojo-y-la-competencia-eterna` | Cine, Reseñas | Challengers, Desafiantes, Josh O'Connor, Luca Guadagnino, Mike Faist, Zendaya | `DONE` |
+| 138 | 13575 | 2024-04-26 | Vermin – La Plaga: no apta para aracnofóbicos | `vermin-la-plaga-no-apta-para-aracnofobicos` | Cine, Reseñas | cine de terror, infected, Sébastien Vaniček, terror, vermin, vermin: la plaga | `DONE` |
+| 139 | 13583 | 2024-04-19 | Guerra Civil: este es el fin, amigos, es el final | `guerra-civil-este-es-el-fin-amigos-es-el-final` | Cine, Reseñas | Alex Garland, Cailee Spaeny, civil war, Guerra Civil, Kirsten Dunst, Stephen McKinley Henderson, Wagner Moura | `DONE` |
+| 140 | 13541 | 2024-04-06 | La primera profecía: precuela en clave pesadillesca | `la-primera-profecia-precuela-en-clave-pesadillesca` | Cine, Reseñas | Arkasha Stevenson, Bill Nighy, Charles Dance, cine de terror, El Exorcista, la primera profecia, la profecia, Nell Tiger Free, richard donner, Sonia Braga, terror, the first omen, the omen | `DONE` |
 
 ### Batch 14
 
-- **Articles**: 10 | **Date Range**: 2024-02-01 → 2024-03-29 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2024-02-01 → 2024-03-29 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 141 | 13503 | 2024-03-29 | Godzilla y Kong: El nuevo imperio – Monstruos al poder | `godzilla-y-kong-el-nuevo-imperio-monstruos-al-poder` | Cine, Reseñas | Adam Wingard, Brian Tyree Henry, Dan Stevens, godzilla, godzilla vs kong, Godzilla y Kong: El nuevo imperio, Kaylee Hottle, kong, Legendary Pictures, Monarch: Legacy of Monsters, monsterverse, Rebecca Hall, Tierra Hueca | `TODO` |
-| 142 | 13497 | 2024-03-22 | Ghostbusters: Apocalipsis Fantasma – Nostalgia Espectral Recargada | `ghostbusters-apocalipsis-fantasma-nostalgia-espectral-recargada` | Cine, Reseñas | Annie Potts, Bill Murray, Cazafantasmas, Dan Aykroyd, Egon Spengler, Ernie Hudson, Finn Wolfhard, Ghostbusters, Ghostbusters: Apocalipsis Fantasma, Gil Kenan, Jason Reitman, Kumail Nanjiani, Mckenna Grace, Paul Rudd | `TODO` |
-| 143 | 13444 | 2024-03-15 | Atrapados en lo profundo: los tiburones atacan un avión | `atrapados-en-lo-profundo-los-tiburones-atacan-un-avion` | Cine, Reseñas | Atrapados en lo profundo, Aviones, Claudio Fäh, Desastres, Jeremias Amoore, No Way Up, Phyllis Logan, Sophie McIntosh, Tiburones | `TODO` |
-| 144 | 13447 | 2024-03-08 | Imaginario – Juguete diabólico: los niños y los borrachos nunca mienten | `imaginario-juguete-diabolico-los-ninos-y-los-borrachos-nunca-mienten` | Cine, Reseñas | Chauncey, DeWanda Wise, Imaginario, Imaginario: Juguete diabólico, Jeff Wadlow, Pyper Braun | `TODO` |
-| 145 | 13452 | 2024-03-07 | Kung Fu Panda 4: todavía funciona | `kung-fu-panda-4-todavia-funciona` | Cine, Reseñas | Awkwafina, Bryan Cranston, Jack Black, James Hong, Kung Fu Panda, Kung Fu Panda 4, Po | `TODO` |
-| 146 | 13441 | 2024-02-29 | Duna – Parte 2: Guerra de guerrillas en modo espacial | `duna-parte-2-guerra-de-guerrillas-en-modo-espacial` | Cine, Reseñas | Austin Butler, Bene Gesserit, Christopher Walken, dave bautista, Denis Villeneuve, Duna, Duna: Parte 2, Dune, Florence Pugh, Hans Zimmer, Josh Brolin, Léa Seydoux, Óscar Javier Bardem, Rebecca Ferguson, Stellan Skarsgård, Timothée Chalamet, Zendaya | `TODO` |
-| 147 | 13438 | 2024-02-09 | Ferrari: la ordinaria vida de alguien extraordinario | `ferrari-la-ordinaria-vida-de-alguien-extraordinario` | Cine, Reseñas | Adam Driver, Ferrari, Michael Mann, Penélope Cruz, Shailene Woodley | `TODO` |
-| 148 | 13369 | 2024-02-01 | Jack en la Caja Maldita: El Ascenso – La necesidad de nuevos monstruos | `jack-en-la-caja-maldita-el-ascenso-la-necesidad-de-nuevos-monstruos` | Cine, Reseñas | Isabella Colby Browne, Jack en la Caja Maldita: El Ascenso, Lawrence Fowler, The Jack in the Box | `TODO` |
-| 149 | 13367 | 2024-02-01 | Argylle, Agente Secreto: cuanto más grande es el espía, mayor es la mentira | `argylle-agente-secreto-cuanto-mas-grande-es-el-espia-mayor-es-la-mentira` | Cine, Reseñas | Agente Secreto, Argylle, Bryce Dallas Howard, henry cavill, Jason Fuchs, john cena, Matthew Vaughn, Sam Rockwell | `TODO` |
-| 150 | 13365 | 2024-02-01 | El hombre de los sueños: Nicolas Cage y el surrealismo en tiempos de cancelación | `el-hombre-de-los-suenos-nicolas-cage-y-el-surrealismo-en-tiempos-de-cancelacion` | Cine, Reseñas | a24, Ari Aster, El hombre de los sueños, Kristoffer Borgli, Nicolas Cage, Paul Matthews | `TODO` |
+| 141 | 13503 | 2024-03-29 | Godzilla y Kong: El nuevo imperio – Monstruos al poder | `godzilla-y-kong-el-nuevo-imperio-monstruos-al-poder` | Cine, Reseñas | Adam Wingard, Brian Tyree Henry, Dan Stevens, godzilla, godzilla vs kong, Godzilla y Kong: El nuevo imperio, Kaylee Hottle, kong, Legendary Pictures, Monarch: Legacy of Monsters, monsterverse, Rebecca Hall, Tierra Hueca | `DONE` |
+| 142 | 13497 | 2024-03-22 | Ghostbusters: Apocalipsis Fantasma – Nostalgia Espectral Recargada | `ghostbusters-apocalipsis-fantasma-nostalgia-espectral-recargada` | Cine, Reseñas | Annie Potts, Bill Murray, Cazafantasmas, Dan Aykroyd, Egon Spengler, Ernie Hudson, Finn Wolfhard, Ghostbusters, Ghostbusters: Apocalipsis Fantasma, Gil Kenan, Jason Reitman, Kumail Nanjiani, Mckenna Grace, Paul Rudd | `DONE` |
+| 143 | 13444 | 2024-03-15 | Atrapados en lo profundo: los tiburones atacan un avión | `atrapados-en-lo-profundo-los-tiburones-atacan-un-avion` | Cine, Reseñas | Atrapados en lo profundo, Aviones, Claudio Fäh, Desastres, Jeremias Amoore, No Way Up, Phyllis Logan, Sophie McIntosh, Tiburones | `DONE` |
+| 144 | 13447 | 2024-03-08 | Imaginario – Juguete diabólico: los niños y los borrachos nunca mienten | `imaginario-juguete-diabolico-los-ninos-y-los-borrachos-nunca-mienten` | Cine, Reseñas | Chauncey, DeWanda Wise, Imaginario, Imaginario: Juguete diabólico, Jeff Wadlow, Pyper Braun | `DONE` |
+| 145 | 13452 | 2024-03-07 | Kung Fu Panda 4: todavía funciona | `kung-fu-panda-4-todavia-funciona` | Cine, Reseñas | Awkwafina, Bryan Cranston, Jack Black, James Hong, Kung Fu Panda, Kung Fu Panda 4, Po | `DONE` |
+| 146 | 13441 | 2024-02-29 | Duna – Parte 2: Guerra de guerrillas en modo espacial | `duna-parte-2-guerra-de-guerrillas-en-modo-espacial` | Cine, Reseñas | Austin Butler, Bene Gesserit, Christopher Walken, dave bautista, Denis Villeneuve, Duna, Duna: Parte 2, Dune, Florence Pugh, Hans Zimmer, Josh Brolin, Léa Seydoux, Óscar Javier Bardem, Rebecca Ferguson, Stellan Skarsgård, Timothée Chalamet, Zendaya | `DONE` |
+| 147 | 13438 | 2024-02-09 | Ferrari: la ordinaria vida de alguien extraordinario | `ferrari-la-ordinaria-vida-de-alguien-extraordinario` | Cine, Reseñas | Adam Driver, Ferrari, Michael Mann, Penélope Cruz, Shailene Woodley | `DONE` |
+| 148 | 13369 | 2024-02-01 | Jack en la Caja Maldita: El Ascenso – La necesidad de nuevos monstruos | `jack-en-la-caja-maldita-el-ascenso-la-necesidad-de-nuevos-monstruos` | Cine, Reseñas | Isabella Colby Browne, Jack en la Caja Maldita: El Ascenso, Lawrence Fowler, The Jack in the Box | `DONE` |
+| 149 | 13367 | 2024-02-01 | Argylle, Agente Secreto: cuanto más grande es el espía, mayor es la mentira | `argylle-agente-secreto-cuanto-mas-grande-es-el-espia-mayor-es-la-mentira` | Cine, Reseñas | Agente Secreto, Argylle, Bryce Dallas Howard, henry cavill, Jason Fuchs, john cena, Matthew Vaughn, Sam Rockwell | `DONE` |
+| 150 | 13365 | 2024-02-01 | El hombre de los sueños: Nicolas Cage y el surrealismo en tiempos de cancelación | `el-hombre-de-los-suenos-nicolas-cage-y-el-surrealismo-en-tiempos-de-cancelacion` | Cine, Reseñas | a24, Ari Aster, El hombre de los sueños, Kristoffer Borgli, Nicolas Cage, Paul Matthews | `DONE` |
 
 ### Batch 15
 
-- **Articles**: 10 | **Date Range**: 2024-01-05 → 2024-01-27 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2024-01-05 → 2024-01-27 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 151 | 13362 | 2024-01-27 | Cazadores en tierra inhóspita: Don Lee, un futuro distópico y la evolución humana | `cazadores-en-tierra-inhospita-don-lee-un-futuro-distopico-y-la-evolucion-humana` | Cine, Reseñas | An Ji-hye, Badland Hunters, Cazadores en tierra inhóspita, Don Lee, Heo Myeong-haeng, Kim Soong-nyung, Lee Byung-hun, Lee Hee-jun, Lee Jun-young, netflix, Roh Jeong-eui | `TODO` |
-| 152 | 13357 | 2024-01-25 | Anatomía de una caída: la única verdad es la realidad | `anatomia-de-una-caida-la-unica-verdad-es-la-realidad` | Cine, Reseñas | Anatomía de una caída, Anatomie d'une chute, Justine Triet, Milo Machado Graner, Samuel Theis, Sandra Hüller | `TODO` |
-| 153 | 13360 | 2024-01-18 | Aguas Siniestras: Cuando los lugares comunes no asustan | `aguas-siniestras-cuando-los-lugares-comunes-no-asustan` | Cine, Reseñas | Aguas Siniestras, Blumhouse, Bryce McGuire, james wan, Jason Blum, Kerry Condon, Ray Waller, Swim Night, Wyatt Russell | `TODO` |
-| 154 | 13324 | 2024-01-18 | Sobrevivientes: Después del terremoto – Vivir intentando, a cualquier costo | `sobrevivientes-despues-del-terremoto-vivir-intentando-a-cualquier-costo` | Cine, Reseñas | Concrete Utopia, Hwang Gung Apartments, Kim Do-young, Lee Byung-hun, Park Ji-hu, Park Seo-joon, Sobrevivientes: Después del terremoto | `TODO` |
-| 155 | 13322 | 2024-01-12 | El niño y la garza: el regreso de Hayao Miyazaki en una obra muy personal | `el-nino-y-la-garza-el-regreso-de-hayao-miyazaki-en-una-obra-muy-personal` | Cine, Reseñas | El niño y la garza, Estudio Ghibli, Hayao Miyazaki, Isao Takahata, Mahito, Toshio Suzuki | `TODO` |
-| 156 | 13318 | 2024-01-11 | Beekeeper: Sentencia de muerte – Jason Statham solo contra todos | `beekeeper-sentencia-de-muerte-jason-statham-solo-contra-todos` | Cine, Reseñas | Adam Clay, Beekeeper, Beekeeper: Sentencia de muerte, David Ayer, Emmy Raver-Lampman, Jason Statham, Verona Parker | `TODO` |
-| 157 | 13316 | 2024-01-11 | Alicia en el País de las Pesadillas: la difícil tarea de hacer a Lewis Carroll aún más oscuro | `alicia-en-el-pais-de-las-pesadillas-la-dificil-tarea-de-hacer-a-lewis-carroll-aun-mas-oscuro` | Cine, Reseñas | Alice in Terrorland, Alicia Achiman, Alicia en el País de las Pesadillas, Beth Crimisy, Lewis Carroll, Lizzy Willis, Richard John Taylor, Rula Lenska | `TODO` |
-| 158 | 13288 | 2024-01-05 | ¡Patos!: una bonita fábula animada sobre el amor familiar | `patos-una-bonita-fabula-animada-sobre-el-amor-familiar` | Cine, Reseñas | Awkwafina, Benjamin Renner, Danny DeVito, Elizabeth Banks, Illumination, Keegan-Michael Key, Kumail Nanjiani, Migration, Mike White, Patos, ¡Patos! | `TODO` |
-| 159 | 13285 | 2024-01-05 | Wish: El Poder de los Deseos – una celebración descolorida | `wish-el-poder-de-los-deseos-una-celebracion-descolorida` | Cine, Reseñas | Ariana DeBose, Asha, Chris Buck, Chris Pine, disney, Jennifer Lee, Magnífico, Rosas, Wish: El Poder de los Deseos | `TODO` |
-| 160 | 13283 | 2024-01-05 | Dogman:  Joker alternativo, amante del mundo cánido | `dogman-joker-alternativo-amante-del-mundo-canido` | Cine, Reseñas | Caleb Landry Jones, Dogman, Luc Besson | `TODO` |
+| 151 | 13362 | 2024-01-27 | Cazadores en tierra inhóspita: Don Lee, un futuro distópico y la evolución humana | `cazadores-en-tierra-inhospita-don-lee-un-futuro-distopico-y-la-evolucion-humana` | Cine, Reseñas | An Ji-hye, Badland Hunters, Cazadores en tierra inhóspita, Don Lee, Heo Myeong-haeng, Kim Soong-nyung, Lee Byung-hun, Lee Hee-jun, Lee Jun-young, netflix, Roh Jeong-eui | `DONE` |
+| 152 | 13357 | 2024-01-25 | Anatomía de una caída: la única verdad es la realidad | `anatomia-de-una-caida-la-unica-verdad-es-la-realidad` | Cine, Reseñas | Anatomía de una caída, Anatomie d'une chute, Justine Triet, Milo Machado Graner, Samuel Theis, Sandra Hüller | `DONE` |
+| 153 | 13360 | 2024-01-18 | Aguas Siniestras: Cuando los lugares comunes no asustan | `aguas-siniestras-cuando-los-lugares-comunes-no-asustan` | Cine, Reseñas | Aguas Siniestras, Blumhouse, Bryce McGuire, james wan, Jason Blum, Kerry Condon, Ray Waller, Swim Night, Wyatt Russell | `DONE` |
+| 154 | 13324 | 2024-01-18 | Sobrevivientes: Después del terremoto – Vivir intentando, a cualquier costo | `sobrevivientes-despues-del-terremoto-vivir-intentando-a-cualquier-costo` | Cine, Reseñas | Concrete Utopia, Hwang Gung Apartments, Kim Do-young, Lee Byung-hun, Park Ji-hu, Park Seo-joon, Sobrevivientes: Después del terremoto | `DONE` |
+| 155 | 13322 | 2024-01-12 | El niño y la garza: el regreso de Hayao Miyazaki en una obra muy personal | `el-nino-y-la-garza-el-regreso-de-hayao-miyazaki-en-una-obra-muy-personal` | Cine, Reseñas | El niño y la garza, Estudio Ghibli, Hayao Miyazaki, Isao Takahata, Mahito, Toshio Suzuki | `DONE` |
+| 156 | 13318 | 2024-01-11 | Beekeeper: Sentencia de muerte – Jason Statham solo contra todos | `beekeeper-sentencia-de-muerte-jason-statham-solo-contra-todos` | Cine, Reseñas | Adam Clay, Beekeeper, Beekeeper: Sentencia de muerte, David Ayer, Emmy Raver-Lampman, Jason Statham, Verona Parker | `DONE` |
+| 157 | 13316 | 2024-01-11 | Alicia en el País de las Pesadillas: la difícil tarea de hacer a Lewis Carroll aún más oscuro | `alicia-en-el-pais-de-las-pesadillas-la-dificil-tarea-de-hacer-a-lewis-carroll-aun-mas-oscuro` | Cine, Reseñas | Alice in Terrorland, Alicia Achiman, Alicia en el País de las Pesadillas, Beth Crimisy, Lewis Carroll, Lizzy Willis, Richard John Taylor, Rula Lenska | `DONE` |
+| 158 | 13288 | 2024-01-05 | ¡Patos!: una bonita fábula animada sobre el amor familiar | `patos-una-bonita-fabula-animada-sobre-el-amor-familiar` | Cine, Reseñas | Awkwafina, Benjamin Renner, Danny DeVito, Elizabeth Banks, Illumination, Keegan-Michael Key, Kumail Nanjiani, Migration, Mike White, Patos, ¡Patos! | `DONE` |
+| 159 | 13285 | 2024-01-05 | Wish: El Poder de los Deseos – una celebración descolorida | `wish-el-poder-de-los-deseos-una-celebracion-descolorida` | Cine, Reseñas | Ariana DeBose, Asha, Chris Buck, Chris Pine, disney, Jennifer Lee, Magnífico, Rosas, Wish: El Poder de los Deseos | `DONE` |
+| 160 | 13283 | 2024-01-05 | Dogman:  Joker alternativo, amante del mundo cánido | `dogman-joker-alternativo-amante-del-mundo-canido` | Cine, Reseñas | Caleb Landry Jones, Dogman, Luc Besson | `DONE` |
 
 ### Batch 16
 
