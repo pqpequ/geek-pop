@@ -11,10 +11,10 @@
 | Metric | Value | Notes |
 | :--- | :--- | :--- |
 | **Total `cine/[slug]` Articles** | **329** | Out of 557 total published WP posts (0 nested `/cine/*/*` URLs) |
-| **Migrated (`DONE`)** | **210** (63.8%) | Batch 0 (Initial), Batch 1, Batch 2, Batch 3, Batch 4, Batch 5, Batch 6, Batch 7, Batch 8, Batch 9, Batch 10, Batch 11, Batch 12, Batch 13, Batch 14, Batch 15, Batch 16, Batch 17, Batch 18, Batch 19, Batch 20 (16 verified, 5 pending build check) |
-| **Unmigrated (`TODO`)** | **119** (36.2%) | Remaining across 12 batches (Batch 21 – Batch 32) |
-| **Total Planned Batches** | **32** (12 remaining) | `Batch 1` – `Batch 32` (plus `Batch 0 (Initial)`) |
-| **Unique WP Tags** | **682** unmigrated / **2,004** total | Distinct WordPress tags referenced across unmigrated / all `cine/[slug]` articles |
+| **Migrated (`DONE`)** | **260** (79.0%) | Batch 0 (Initial), Batch 1, Batch 2, Batch 3, Batch 4, Batch 5, Batch 6, Batch 7, Batch 8, Batch 9, Batch 10, Batch 11, Batch 12, Batch 13, Batch 14, Batch 15, Batch 16, Batch 17, Batch 18, Batch 19, Batch 20, Batch 21, Batch 22, Batch 23, Batch 24, Batch 25 (21 verified, 5 pending build check) |
+| **Unmigrated (`TODO`)** | **69** (21.0%) | Remaining across 7 batches (Batch 26 – Batch 32) |
+| **Total Planned Batches** | **32** (7 remaining) | `Batch 1` – `Batch 32` (plus `Batch 0 (Initial)`) |
+| **Unique WP Tags** | **262** unmigrated / **2,004** total | Distinct WordPress tags referenced across unmigrated / all `cine/[slug]` articles |
 | **Missing Featured Media** | **0** | Every unmigrated `cine/[slug]` article has a WordPress featured image |
 | **Out-of-Scope `Cine`-Tagged Posts** | **47** | Posts with WP category `Cine` under non-`/cine/` URLs (e.g. `/cultura-pop/`); excluded from this ledger |
 
@@ -26,12 +26,12 @@
 | 2025 | 58 | 58 | 0 | 100.0% |
 | 2024 | 60 | 60 | 0 | 100.0% |
 | 2023 | 43 | 43 | 0 | 100.0% |
-| 2022 | 18 | 6 | 12 | 33.3% |
-| 2021 | 35 | 0 | 35 | 0.0% |
-| 2020 | 38 | 0 | 38 | 0.0% |
+| 2022 | 18 | 18 | 0 | 100.0% |
+| 2021 | 35 | 35 | 0 | 100.0% |
+| 2020 | 38 | 3 | 35 | 7.9% |
 | 2019 | 31 | 0 | 31 | 0.0% |
 | 2018 | 3 | 0 | 3 | 0.0% |
-| **Total** | **329** | **210** | **119** | **63.8%** |
+| **Total** | **329** | **260** | **69** | **79.0%** |
 
 ### Category Breakdown
 
@@ -39,10 +39,10 @@
 
 | WP Category | WP ID | Slug | Total Articles | Migrated (`DONE`) | Unmigrated (`TODO`) |
 | :--- | ---: | :--- | ---: | ---: | ---: |
-| Cine | 48 | `cine` | 329 | 210 | 119 |
-| Reseñas | 50 | `resenas` | 320 | 210 | 110 |
-| Análisis | 51 | `analisis` | 39 | 1 | 38 |
-| Entrevistas | 325 | `entrevistas` | 9 | 0 | 9 |
+| Cine | 48 | `cine` | 329 | 260 | 69 |
+| Reseñas | 50 | `resenas` | 320 | 257 | 63 |
+| Análisis | 51 | `analisis` | 39 | 10 | 29 |
+| Entrevistas | 325 | `entrevistas` | 9 | 3 | 6 |
 | Animación | 52 | `animacion` | 4 | 0 | 4 |
 
 ---
@@ -67,16 +67,16 @@
 | [Batch 13](#batch-13) | 10 | 2024-04-06 → 2024-06-06 | `DONE` | `VERIFIED` |
 | [Batch 14](#batch-14) | 10 | 2024-02-01 → 2024-03-29 | `DONE` | `VERIFIED` |
 | [Batch 15](#batch-15) | 10 | 2024-01-05 → 2024-01-27 | `DONE` | `VERIFIED` |
-| [Batch 16](#batch-16) | 10 | 2023-12-07 → 2024-01-04 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 17](#batch-17) | 10 | 2023-11-02 → 2023-12-07 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 18](#batch-18) | 10 | 2023-09-07 → 2023-10-26 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 19](#batch-19) | 10 | 2023-03-23 → 2023-08-31 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 20](#batch-20) | 10 | 2022-07-28 → 2023-03-23 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 21](#batch-21) | 10 | 2022-02-10 → 2022-07-07 | `TODO` | `PENDING` |
-| [Batch 22](#batch-22) | 10 | 2021-10-28 → 2022-02-03 | `TODO` | `PENDING` |
-| [Batch 23](#batch-23) | 10 | 2021-08-05 → 2021-10-21 | `TODO` | `PENDING` |
-| [Batch 24](#batch-24) | 10 | 2021-03-25 → 2021-08-05 | `TODO` | `PENDING` |
-| [Batch 25](#batch-25) | 10 | 2020-11-27 → 2021-03-18 | `TODO` | `PENDING` |
+| [Batch 16](#batch-16) | 10 | 2023-12-07 → 2024-01-04 | `DONE` | `VERIFIED` |
+| [Batch 17](#batch-17) | 10 | 2023-11-02 → 2023-12-07 | `DONE` | `VERIFIED` |
+| [Batch 18](#batch-18) | 10 | 2023-09-07 → 2023-10-26 | `DONE` | `VERIFIED` |
+| [Batch 19](#batch-19) | 10 | 2023-03-23 → 2023-08-31 | `DONE` | `VERIFIED` |
+| [Batch 20](#batch-20) | 10 | 2022-07-28 → 2023-03-23 | `DONE` | `VERIFIED` |
+| [Batch 21](#batch-21) | 10 | 2022-02-10 → 2022-07-07 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 22](#batch-22) | 10 | 2021-10-28 → 2022-02-03 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 23](#batch-23) | 10 | 2021-08-05 → 2021-10-21 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 24](#batch-24) | 10 | 2021-03-25 → 2021-08-05 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 25](#batch-25) | 10 | 2020-11-27 → 2021-03-18 | `DONE` | `PENDING_BUILD_CHECK` |
 | [Batch 26](#batch-26) | 10 | 2020-06-28 → 2020-11-26 | `TODO` | `PENDING` |
 | [Batch 27](#batch-27) | 10 | 2020-03-07 → 2020-05-06 | `TODO` | `PENDING` |
 | [Batch 28](#batch-28) | 10 | 2020-01-24 → 2020-03-04 | `TODO` | `PENDING` |
@@ -365,7 +365,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 16
 
-- **Articles**: 10 | **Date Range**: 2023-12-07 → 2024-01-04 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2023-12-07 → 2024-01-04 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -382,7 +382,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 17
 
-- **Articles**: 10 | **Date Range**: 2023-11-02 → 2023-12-07 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2023-11-02 → 2023-12-07 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -399,7 +399,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 18
 
-- **Articles**: 10 | **Date Range**: 2023-09-07 → 2023-10-26 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2023-09-07 → 2023-10-26 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -416,7 +416,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 19
 
-- **Articles**: 10 | **Date Range**: 2023-03-23 → 2023-08-31 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2023-03-23 → 2023-08-31 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -433,7 +433,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 20
 
-- **Articles**: 10 | **Date Range**: 2022-07-28 → 2023-03-23 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2022-07-28 → 2023-03-23 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -450,88 +450,88 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 21
 
-- **Articles**: 10 | **Date Range**: 2022-02-10 → 2022-07-07 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2022-02-10 → 2022-07-07 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 211 | 12541 | 2022-07-07 | Thor – Amor y Trueno: el cine de autor en tiempos de franquicias | `thor-amor-y-trueno-el-cine-de-autor-en-tiempos-de-franquicias` | Cine, Reseñas | Chris Hemsworth, Christian Bale, Gorr, Gorr el Carnicero de Dioses, guardianes de la galaxia, Jane Foster, Jason Aaron, Korg, Mighty Thor, Natalie Portman, Poderosa Thor, Taika Waititi, Tessa Thompson, thor, thor amor y trueno, thor love and thunder, thor ragnarok, Valquiria | `TODO` |
-| 212 | 12530 | 2022-06-09 | Todo en todas partes al mismo tiempo: bancando al Multiverso desde Cemento | `todo-en-todas-partes-al-mismo-tiempo-bancando-al-multiverso-desde-cemento` | Cine, Reseñas | Dan Kwan, Daniel Scheinert, Daniels, flash, Jamie Lee Curtis, Ke Huy Quan, Michelle Yeoh, multiverso, multiversos, the flash, Todo en todas partes al mismo tiempo | `TODO` |
-| 213 | 12478 | 2022-05-12 | La Medium: The Blair Witch Asian Project | `la-medium-the-blair-witch-asian-project` | Cine, Reseñas | — | `TODO` |
-| 214 | 12472 | 2022-05-05 | Doctor Strange en el Multiverso de la Locura: magia y locura multiversal | `doctor-strange-en-el-multiverso-de-la-locura-magia-y-locura-multiversal` | Cine, Reseñas | Darkman, Doctor Strange, Doctor Strange en el Multiverso de la Locura, Dr. Stephen Strange, Evil Dead, Kevin Feige, marvel, marvel comics, MCU, Sam Raimi, spider-man, Tobey Maguire, Wanda Maximoff, wandavision, What if... | `TODO` |
-| 215 | 12458 | 2022-04-21 | Virus:32: Una de zombies, en serio | `virus32-una-de-zombies-en-serio` | Cine, Reseñas | argentina, cine argentino, Daniel Hendler, george romero, gustavo hernandez, la casa muda, Paula Silva, Pilar García, terror, terror argentino, uruguay, virus, virus:32, zombies, zombis | `TODO` |
-| 216 | 12443 | 2022-04-14 | Animales Fantásticos – Los secretos de Dumbledore: El final de un nuevo comienzo | `animales-fantasticos-los-secretos-de-dumbledore-el-final-de-un-nuevo-comienzo` | Cine, Reseñas | Albus Dumbledore, Animales Fantásticos, Credence Barebone, Eddie Redmayne, Ezra Miller, Gellert Grindelwald, Harry Potter, J. K. Rowling, Jude Law, Katherine Waterston, Los secretos de Dumbledore, Mads Mikkelsen, Newt Scamander, Tina Goldstein, Wizarding World | `TODO` |
-| 217 | 12437 | 2022-03-31 | Morbius: hincarle los dientes al cringe | `morbius-hincarle-los-dientes-al-cringe` | Cine, Reseñas | blade, daniel espinosa, dracula, jared leto, marvel, marvel comics, MCU, morbius, sony, spider-man, spiderman, Tom Holland, venom | `TODO` |
-| 218 | 12426 | 2022-02-23 | La llamada final: como las pesadillas, por lo soporífera | `la-llamada-final-como-las-pesadillas-por-lo-soporifera` | Cine, Reseñas | La llamada final, Lin Shaye, The Call, Tobin Bell | `TODO` |
-| 219 | 12418 | 2022-02-17 | Uncharted – Fuera del mapa: Indy Jones versión PS | `uncharted-fuera-del-mapa-indy-jones-version-ps` | Cine, Reseñas | Mark Wahlberg, Nathan Drake, Ruben Fleischer, Sullivan, Sully, Tom Holland, Uncharted, Uncharted: Fuera del mapa, Victor "Sully" Sullivan | `TODO` |
-| 220 | 12404 | 2022-02-10 | Muerte en el Nilo: Star System en Croma | `muerte-en-el-nilo-star-system-en-croma` | Cine, Reseñas | Agatha Christie, Hercule Poirot, Hércules Poirot, Jennifer Saunders, Kenneth Branagh, Letitia Wright, muerte en el nilo | `TODO` |
+| 211 | 12541 | 2022-07-07 | Thor – Amor y Trueno: el cine de autor en tiempos de franquicias | `thor-amor-y-trueno-el-cine-de-autor-en-tiempos-de-franquicias` | Cine, Reseñas | Chris Hemsworth, Christian Bale, Gorr, Gorr el Carnicero de Dioses, guardianes de la galaxia, Jane Foster, Jason Aaron, Korg, Mighty Thor, Natalie Portman, Poderosa Thor, Taika Waititi, Tessa Thompson, thor, thor amor y trueno, thor love and thunder, thor ragnarok, Valquiria | `DONE` |
+| 212 | 12530 | 2022-06-09 | Todo en todas partes al mismo tiempo: bancando al Multiverso desde Cemento | `todo-en-todas-partes-al-mismo-tiempo-bancando-al-multiverso-desde-cemento` | Cine, Reseñas | Dan Kwan, Daniel Scheinert, Daniels, flash, Jamie Lee Curtis, Ke Huy Quan, Michelle Yeoh, multiverso, multiversos, the flash, Todo en todas partes al mismo tiempo | `DONE` |
+| 213 | 12478 | 2022-05-12 | La Medium: The Blair Witch Asian Project | `la-medium-the-blair-witch-asian-project` | Cine, Reseñas | — | `DONE` |
+| 214 | 12472 | 2022-05-05 | Doctor Strange en el Multiverso de la Locura: magia y locura multiversal | `doctor-strange-en-el-multiverso-de-la-locura-magia-y-locura-multiversal` | Cine, Reseñas | Darkman, Doctor Strange, Doctor Strange en el Multiverso de la Locura, Dr. Stephen Strange, Evil Dead, Kevin Feige, marvel, marvel comics, MCU, Sam Raimi, spider-man, Tobey Maguire, Wanda Maximoff, wandavision, What if... | `DONE` |
+| 215 | 12458 | 2022-04-21 | Virus:32: Una de zombies, en serio | `virus32-una-de-zombies-en-serio` | Cine, Reseñas | argentina, cine argentino, Daniel Hendler, george romero, gustavo hernandez, la casa muda, Paula Silva, Pilar García, terror, terror argentino, uruguay, virus, virus:32, zombies, zombis | `DONE` |
+| 216 | 12443 | 2022-04-14 | Animales Fantásticos – Los secretos de Dumbledore: El final de un nuevo comienzo | `animales-fantasticos-los-secretos-de-dumbledore-el-final-de-un-nuevo-comienzo` | Cine, Reseñas | Albus Dumbledore, Animales Fantásticos, Credence Barebone, Eddie Redmayne, Ezra Miller, Gellert Grindelwald, Harry Potter, J. K. Rowling, Jude Law, Katherine Waterston, Los secretos de Dumbledore, Mads Mikkelsen, Newt Scamander, Tina Goldstein, Wizarding World | `DONE` |
+| 217 | 12437 | 2022-03-31 | Morbius: hincarle los dientes al cringe | `morbius-hincarle-los-dientes-al-cringe` | Cine, Reseñas | blade, daniel espinosa, dracula, jared leto, marvel, marvel comics, MCU, morbius, sony, spider-man, spiderman, Tom Holland, venom | `DONE` |
+| 218 | 12426 | 2022-02-23 | La llamada final: como las pesadillas, por lo soporífera | `la-llamada-final-como-las-pesadillas-por-lo-soporifera` | Cine, Reseñas | La llamada final, Lin Shaye, The Call, Tobin Bell | `DONE` |
+| 219 | 12418 | 2022-02-17 | Uncharted – Fuera del mapa: Indy Jones versión PS | `uncharted-fuera-del-mapa-indy-jones-version-ps` | Cine, Reseñas | Mark Wahlberg, Nathan Drake, Ruben Fleischer, Sullivan, Sully, Tom Holland, Uncharted, Uncharted: Fuera del mapa, Victor "Sully" Sullivan | `DONE` |
+| 220 | 12404 | 2022-02-10 | Muerte en el Nilo: Star System en Croma | `muerte-en-el-nilo-star-system-en-croma` | Cine, Reseñas | Agatha Christie, Hercule Poirot, Hércules Poirot, Jennifer Saunders, Kenneth Branagh, Letitia Wright, muerte en el nilo | `DONE` |
 
 ### Batch 22
 
-- **Articles**: 10 | **Date Range**: 2021-10-28 → 2022-02-03 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2021-10-28 → 2022-02-03 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 221 | 12401 | 2022-02-03 | Moonfall: la hipérbole lunar | `moonfall-la-hiperbole-lunar` | Cine, Reseñas | 2012, Halle Berry, Independence Day, John Bradley, Moonfall, Patrick Wilson, Roland Emmerich, The Day After Tomorrow | `TODO` |
-| 222 | 12391 | 2022-01-20 | Boda Negra: Agua de tanga rusa | `boda-negra-agua-de-tanga-rusa` | Cine, Reseñas | baba yaga, Boda Negra, cine, cine ruso, la novia, la sirena, rusia, Svyatoslav Podgaevskiy | `TODO` |
-| 223 | 12376 | 2021-12-23 | Matrix Resurrecciones: Deja Vú eterno | `matrix-resurrecciones-deja-vu-eterno` | Cine, Reseñas | Carrie-Anne Moss, John Wick, Jonathan Groff, Keanu Reeves, Lana Wachowski, Matrix Resurrecciones, Morpheus, Neal Patrick Harris, Neo, Thomas Anderson, Trinity, Yahya Abdul-Mateen II | `TODO` |
-| 224 | 12367 | 2021-12-16 | Spider-Man: Sin Camino a Casa – Algo nuevo, algo azul y algo usado | `spider-man-sin-camino-a-casa-algo-nuevo-algo-azul-y-algo-usado` | Cine, Reseñas | Alfred Molina, Andrew Garfield, Benedict Cumberbatch, Dock Ock, Doctor Connors, Doctor Strange, Electro, Jamie Foxx, John Watts, Marc Webb, marvel, marvel comics, MCU, Norman Osborn, peter parker, Rhys Ifans, Sam Raimi, Sandman, Sin Camino a Casa, spider-man, Spider-Man: Sin Camino a Casa, Thomas Haden Church, Tobey Maguire, Tom Holland, William Dafoe | `TODO` |
-| 225 | 12335 | 2021-12-09 | Amor sin barreras: el sentimiento nostálgico del cine | `amor-sin-barreras-el-sentimiento-nostalgico-del-cine` | Cine, Reseñas | amor sin barreras, cine, musical, musicales, steven spielberg, west side story | `TODO` |
-| 226 | 12347 | 2021-11-29 | 36º Festival de cine de Mar del Plata – Recomendaciones | `36-festival-de-cine-de-mar-del-plata-recomendaciones` | Cine, Reseñas | 36º Festival de cine de Mar del Plata, Agustina San Martín, Álex de la Iglesia, Ana Katz, Bad luck banging or loony porn, Camila saldrá esta noche, Chema García Ibarra, El perro que no calla, Espíritu Sagrado, Festival de cine de Mar del Plata, Inés Barrionuevo, Las noches son de los monstruos, Matar a la Bestia, Nic Loreti, Punto Rojo, Radu Jude, recomendaciones, Sebastian Perillo, Veneciafrenia | `TODO` |
-| 227 | 12323 | 2021-11-11 | La Forma del Bosque: Una fábula rural oscura | `la-forma-del-bosque-una-fabula-rural-oscura` | Cine, Reseñas | Chucho Fernandez, cine, cine argentino, Gonzalo Mellid, La Forma del Bosque, Magui Bravi, terror | `TODO` |
-| 228 | 12313 | 2021-11-03 | Eternals: más grande que la vida misma | `eternals-mas-grande-que-la-vida-misma` | Cine, Reseñas | Angelina Jolie, Barry Keoghan, Brian Tyree Henry, Celestiales, Celestials, Chloé Zhao, Desviantes, Eternals, Eternos, Gemma Chan, Jack Kirby, Kit Harington, Kumail Nanjiani, Lauren Ridloff, Lia McHugh, Ma Dong-Seok, marvel, MCU, Richard Madden, Salma Hayek | `TODO` |
-| 229 | 12303 | 2021-10-28 | Rock Dog – Una estrella renace: For Those About To Rock (We Salute You) | `rock-dog-una-estrella-renace-for-those-about-to-rock-we-salute-you` | Cine, Reseñas | animacion, bodi, dibujos animados, musica, rock, rock dog, rock dog una estrella renace, true blue, una estrella renace | `TODO` |
-| 230 | 12290 | 2021-10-28 | Espíritus Oscuros: No quiero asustarte, pero el Coco está en la casa | `espiritus-oscuros-no-quiero-asustarte-pero-el-coco-esta-en-la-casa` | Cine, Reseñas | Espíritus Oscuros, guillermo del toro, Jeremy T. Thomas, Jesse Plemons, Keri Russell, Scott Cooper, Wendigo | `TODO` |
+| 221 | 12401 | 2022-02-03 | Moonfall: la hipérbole lunar | `moonfall-la-hiperbole-lunar` | Cine, Reseñas | 2012, Halle Berry, Independence Day, John Bradley, Moonfall, Patrick Wilson, Roland Emmerich, The Day After Tomorrow | `DONE` |
+| 222 | 12391 | 2022-01-20 | Boda Negra: Agua de tanga rusa | `boda-negra-agua-de-tanga-rusa` | Cine, Reseñas | baba yaga, Boda Negra, cine, cine ruso, la novia, la sirena, rusia, Svyatoslav Podgaevskiy | `DONE` |
+| 223 | 12376 | 2021-12-23 | Matrix Resurrecciones: Deja Vú eterno | `matrix-resurrecciones-deja-vu-eterno` | Cine, Reseñas | Carrie-Anne Moss, John Wick, Jonathan Groff, Keanu Reeves, Lana Wachowski, Matrix Resurrecciones, Morpheus, Neal Patrick Harris, Neo, Thomas Anderson, Trinity, Yahya Abdul-Mateen II | `DONE` |
+| 224 | 12367 | 2021-12-16 | Spider-Man: Sin Camino a Casa – Algo nuevo, algo azul y algo usado | `spider-man-sin-camino-a-casa-algo-nuevo-algo-azul-y-algo-usado` | Cine, Reseñas | Alfred Molina, Andrew Garfield, Benedict Cumberbatch, Dock Ock, Doctor Connors, Doctor Strange, Electro, Jamie Foxx, John Watts, Marc Webb, marvel, marvel comics, MCU, Norman Osborn, peter parker, Rhys Ifans, Sam Raimi, Sandman, Sin Camino a Casa, spider-man, Spider-Man: Sin Camino a Casa, Thomas Haden Church, Tobey Maguire, Tom Holland, William Dafoe | `DONE` |
+| 225 | 12335 | 2021-12-09 | Amor sin barreras: el sentimiento nostálgico del cine | `amor-sin-barreras-el-sentimiento-nostalgico-del-cine` | Cine, Reseñas | amor sin barreras, cine, musical, musicales, steven spielberg, west side story | `DONE` |
+| 226 | 12347 | 2021-11-29 | 36º Festival de cine de Mar del Plata – Recomendaciones | `36-festival-de-cine-de-mar-del-plata-recomendaciones` | Cine, Reseñas | 36º Festival de cine de Mar del Plata, Agustina San Martín, Álex de la Iglesia, Ana Katz, Bad luck banging or loony porn, Camila saldrá esta noche, Chema García Ibarra, El perro que no calla, Espíritu Sagrado, Festival de cine de Mar del Plata, Inés Barrionuevo, Las noches son de los monstruos, Matar a la Bestia, Nic Loreti, Punto Rojo, Radu Jude, recomendaciones, Sebastian Perillo, Veneciafrenia | `DONE` |
+| 227 | 12323 | 2021-11-11 | La Forma del Bosque: Una fábula rural oscura | `la-forma-del-bosque-una-fabula-rural-oscura` | Cine, Reseñas | Chucho Fernandez, cine, cine argentino, Gonzalo Mellid, La Forma del Bosque, Magui Bravi, terror | `DONE` |
+| 228 | 12313 | 2021-11-03 | Eternals: más grande que la vida misma | `eternals-mas-grande-que-la-vida-misma` | Cine, Reseñas | Angelina Jolie, Barry Keoghan, Brian Tyree Henry, Celestiales, Celestials, Chloé Zhao, Desviantes, Eternals, Eternos, Gemma Chan, Jack Kirby, Kit Harington, Kumail Nanjiani, Lauren Ridloff, Lia McHugh, Ma Dong-Seok, marvel, MCU, Richard Madden, Salma Hayek | `DONE` |
+| 229 | 12303 | 2021-10-28 | Rock Dog – Una estrella renace: For Those About To Rock (We Salute You) | `rock-dog-una-estrella-renace-for-those-about-to-rock-we-salute-you` | Cine, Reseñas | animacion, bodi, dibujos animados, musica, rock, rock dog, rock dog una estrella renace, true blue, una estrella renace | `DONE` |
+| 230 | 12290 | 2021-10-28 | Espíritus Oscuros: No quiero asustarte, pero el Coco está en la casa | `espiritus-oscuros-no-quiero-asustarte-pero-el-coco-esta-en-la-casa` | Cine, Reseñas | Espíritus Oscuros, guillermo del toro, Jeremy T. Thomas, Jesse Plemons, Keri Russell, Scott Cooper, Wendigo | `DONE` |
 
 ### Batch 23
 
-- **Articles**: 10 | **Date Range**: 2021-08-05 → 2021-10-21 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2021-08-05 → 2021-10-21 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 231 | 12280 | 2021-10-21 | Duna: Ciencia Ficción en modo especulativo | `duna-ciencia-ficcion-en-modo-especulativo` | Cine, Reseñas | Arrakis, Atreides, Bene Gesserit, Christopher Nolan, ciencia ficcion, ciencia ficción, David Lynch, Denis Villeneuve, Duna, Dune, Especia, Frank Herbert, Hans Zimmer, jason momoa, Javier Bardem, Lady Jessica Atreides, Oscar Isaac, Paul Atreides, Rebecca Ferguson, Spice, Timothée Chalamet, Zendaya | `TODO` |
-| 232 | 12277 | 2021-10-16 | HISTORIA DE LO OCULTO \| Charlamos con Cristian Ponce, director de la nueva película de Netflix | `historia-de-lo-oculto-charlamos-con-cristian-ponce-director-de-la-nueva-pelicula-de-netflix` | Cine, Análisis, Entrevistas | argentina, che netflix, cine, cine argentino, cine de género, cristian jesus ponce, cristian ponce, entrevista, fantástico, h p lovecraft, hdlo, Historia de lo Oculto, kirlian, kirlian frequence, la frecuencia kirlian, lovecraft, mariana enriquez, mariana enríquez, netflix, netflix argentina, netflix latinoamerica, pelicula, pelicula argentina, pelicula completa, pelicula de terror argentina, peliculas, tangram cine, terror | `TODO` |
-| 233 | 12271 | 2021-10-07 | AMOR BANDIDO \| Entrevistas a Daniel Werner, Rafael Ferro, Romina Richi y Renato Quattordio | `amor-bandido-entrevistas-a-daniel-werner-rafael-ferro-romina-richi-y-renato-quattordio` | Cine, Análisis, Entrevistas | Amor bandido, cine, cine argentino, Daniel Werner, entrevista, ferro, pelicula, pelicula completa, quattordio, rafa ferro, Rafael Ferro, Renato Quattordio, ricci, richi, romina ricci, Romina Richi, werner, werner cine, yo adolescente | `TODO` |
-| 234 | 12263 | 2021-10-07 | Venom – Carnage Liberado: la diversión del todo vale | `venom-carnage-liberado-la-diversion-del-todo-vale` | Cine, Reseñas | andy serkis, carnage, carnage liberado, cletus kasady, eddie brock, marvel, MCU, sony, tom hardy, venom, venom carnage liberado, woody harrelson | `TODO` |
-| 235 | 12253 | 2021-10-07 | Amor Bandido: Enamorarse de la persona equivocada puede ser doloroso | `amor-bandido-enamorarse-de-la-persona-equivocada-puede-ser-doloroso` | Cine, Reseñas | Amor bandido, Daniel Werner, erotico, Rafael Ferro, Renato Quattordio, Romina Richi, thriller | `TODO` |
-| 236 | 12237 | 2021-09-30 | Nocturna: El terror a perder la identidad | `nocturna-el-terror-a-perder-la-identidad` | Cine, Análisis, Reseñas | Desirée Salgueiro, entrevista, gonzalo calzada, la plegaria del vidente, luciferina, Marilú Marini, nocturna, pelicula, pelicula de terror argentina, pepe soriano, resurrección, terror, terror argentino | `TODO` |
-| 237 | 12234 | 2021-09-30 | NOCTURNA \| Entrevista a su director Gonzalo Calzada: Masterclass de cine | `nocturna-entrevista-a-su-director-gonzalo-calzada-masterclass-de-cine` | Cine, Análisis, Entrevistas | Desirée Salgueiro, entrevista, gonzalo calzada, la plegaria del vidente, luciferina, Marilú Marini, nocturna, pelicula, pelicula de terror argentina, pepe soriano, resurrección, terror, terror argentino | `TODO` |
-| 238 | 12224 | 2021-09-01 | Shang-Chi y la leyenda de los diez anillos: la orientalidad al poder | `shang-chi-y-la-leyenda-de-los-diez-anillos-la-orientalidad-al-poder` | Cine, Reseñas | Awkwafina, Ben Kingsley, Benedict Wong, Diez Anillos, Iron Fist, iron man, Mandarín, Meng’er Zhang, Michelle Yeoh, Shang-Chi, Shang-Chi y la leyenda de los diez anillos, The Abomination, Tony Leung | `TODO` |
-| 239 | 12195 | 2021-08-19 | Reminiscencia: la secuela profana de The Greatest Showman | `reminiscencia-la-secuela-profana-de-the-greatest-showman` | Cine, Reseñas | Hugh Jackman, Jonathan Nolan, Lisa Joy, Rebecca Ferguson, Reminiscencia, Thandiwe Newton | `TODO` |
-| 240 | 12180 | 2021-08-05 | El Escuadrón Suicida: El reino de los cielos será para los descarriados | `el-escuadron-suicida-el-reino-de-los-cielos-sera-para-los-descarriados` | Cine, Reseñas | Blackguard, Bloodsport, Capitán Bumerang, Cazador de Ratas 2, Daniel Melchior, David Dastmalchian, escuadron suicida, Guardians of the Galaxy, harley quinn, Idris Elba, Jabalina, james gunn, Joel Kinnaman, john cena, margot robbie, Pacificador, Peter Capaldi, Rey Tiburón, Savant, suicide squad, Sylvester Stallone, Viola Davis | `TODO` |
+| 231 | 12280 | 2021-10-21 | Duna: Ciencia Ficción en modo especulativo | `duna-ciencia-ficcion-en-modo-especulativo` | Cine, Reseñas | Arrakis, Atreides, Bene Gesserit, Christopher Nolan, ciencia ficcion, ciencia ficción, David Lynch, Denis Villeneuve, Duna, Dune, Especia, Frank Herbert, Hans Zimmer, jason momoa, Javier Bardem, Lady Jessica Atreides, Oscar Isaac, Paul Atreides, Rebecca Ferguson, Spice, Timothée Chalamet, Zendaya | `DONE` |
+| 232 | 12277 | 2021-10-16 | HISTORIA DE LO OCULTO \| Charlamos con Cristian Ponce, director de la nueva película de Netflix | `historia-de-lo-oculto-charlamos-con-cristian-ponce-director-de-la-nueva-pelicula-de-netflix` | Cine, Análisis, Entrevistas | argentina, che netflix, cine, cine argentino, cine de género, cristian jesus ponce, cristian ponce, entrevista, fantástico, h p lovecraft, hdlo, Historia de lo Oculto, kirlian, kirlian frequence, la frecuencia kirlian, lovecraft, mariana enriquez, mariana enríquez, netflix, netflix argentina, netflix latinoamerica, pelicula, pelicula argentina, pelicula completa, pelicula de terror argentina, peliculas, tangram cine, terror | `DONE` |
+| 233 | 12271 | 2021-10-07 | AMOR BANDIDO \| Entrevistas a Daniel Werner, Rafael Ferro, Romina Richi y Renato Quattordio | `amor-bandido-entrevistas-a-daniel-werner-rafael-ferro-romina-richi-y-renato-quattordio` | Cine, Análisis, Entrevistas | Amor bandido, cine, cine argentino, Daniel Werner, entrevista, ferro, pelicula, pelicula completa, quattordio, rafa ferro, Rafael Ferro, Renato Quattordio, ricci, richi, romina ricci, Romina Richi, werner, werner cine, yo adolescente | `DONE` |
+| 234 | 12263 | 2021-10-07 | Venom – Carnage Liberado: la diversión del todo vale | `venom-carnage-liberado-la-diversion-del-todo-vale` | Cine, Reseñas | andy serkis, carnage, carnage liberado, cletus kasady, eddie brock, marvel, MCU, sony, tom hardy, venom, venom carnage liberado, woody harrelson | `DONE` |
+| 235 | 12253 | 2021-10-07 | Amor Bandido: Enamorarse de la persona equivocada puede ser doloroso | `amor-bandido-enamorarse-de-la-persona-equivocada-puede-ser-doloroso` | Cine, Reseñas | Amor bandido, Daniel Werner, erotico, Rafael Ferro, Renato Quattordio, Romina Richi, thriller | `DONE` |
+| 236 | 12237 | 2021-09-30 | Nocturna: El terror a perder la identidad | `nocturna-el-terror-a-perder-la-identidad` | Cine, Análisis, Reseñas | Desirée Salgueiro, entrevista, gonzalo calzada, la plegaria del vidente, luciferina, Marilú Marini, nocturna, pelicula, pelicula de terror argentina, pepe soriano, resurrección, terror, terror argentino | `DONE` |
+| 237 | 12234 | 2021-09-30 | NOCTURNA \| Entrevista a su director Gonzalo Calzada: Masterclass de cine | `nocturna-entrevista-a-su-director-gonzalo-calzada-masterclass-de-cine` | Cine, Análisis, Entrevistas | Desirée Salgueiro, entrevista, gonzalo calzada, la plegaria del vidente, luciferina, Marilú Marini, nocturna, pelicula, pelicula de terror argentina, pepe soriano, resurrección, terror, terror argentino | `DONE` |
+| 238 | 12224 | 2021-09-01 | Shang-Chi y la leyenda de los diez anillos: la orientalidad al poder | `shang-chi-y-la-leyenda-de-los-diez-anillos-la-orientalidad-al-poder` | Cine, Reseñas | Awkwafina, Ben Kingsley, Benedict Wong, Diez Anillos, Iron Fist, iron man, Mandarín, Meng’er Zhang, Michelle Yeoh, Shang-Chi, Shang-Chi y la leyenda de los diez anillos, The Abomination, Tony Leung | `DONE` |
+| 239 | 12195 | 2021-08-19 | Reminiscencia: la secuela profana de The Greatest Showman | `reminiscencia-la-secuela-profana-de-the-greatest-showman` | Cine, Reseñas | Hugh Jackman, Jonathan Nolan, Lisa Joy, Rebecca Ferguson, Reminiscencia, Thandiwe Newton | `DONE` |
+| 240 | 12180 | 2021-08-05 | El Escuadrón Suicida: El reino de los cielos será para los descarriados | `el-escuadron-suicida-el-reino-de-los-cielos-sera-para-los-descarriados` | Cine, Reseñas | Blackguard, Bloodsport, Capitán Bumerang, Cazador de Ratas 2, Daniel Melchior, David Dastmalchian, escuadron suicida, Guardians of the Galaxy, harley quinn, Idris Elba, Jabalina, james gunn, Joel Kinnaman, john cena, margot robbie, Pacificador, Peter Capaldi, Rey Tiburón, Savant, suicide squad, Sylvester Stallone, Viola Davis | `DONE` |
 
 ### Batch 24
 
-- **Articles**: 10 | **Date Range**: 2021-03-25 → 2021-08-05 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2021-03-25 → 2021-08-05 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 241 | 12136 | 2021-08-05 | La Funeraria: los fantasmas están de fiesta | `la-funeraria-los-fantasmas-estan-de-fiesta` | Cine, Reseñas | cine argentino, la funeraria, Mauro Iván Ojeda, terror | `TODO` |
-| 242 | 12160 | 2021-07-15 | Space Jam – Una Nueva Era: Midiendo quien la tiene más larga (la lista de propiedades) | `space-jam-una-nueva-era-midiendo-quien-la-tiene-mas-larga-la-lista-de-propiedades` | Cine, Reseñas | bugs bunny, habo max, lebron james, looney tunes, michael jordan, space jam, space jam 2, space jam una nueva era, una nueva era, warner, warner bros | `TODO` |
-| 243 | 12147 | 2021-07-07 | Black Widow: El MCU se encuentra con M:I | `black-widow-el-mcu-se-encuentra-con-mi` | Cine, Reseñas | black widow, Cate Shortland, David Harbour, Florence Pugh, marvel, marvel comics, MCU, Natasha Romanoff, Rachel Weisz, Red Guardian, Scarlett Johansson, Taskmaster, Yelena Belova | `TODO` |
-| 244 | 12127 | 2021-06-24 | Rápidos y furiosos 9: Lo primero es la familia | `rapidos-y-furiosos-9-lo-primero-es-la-familia` | Cine, Reseñas | Charlize Theron, Dwayne Johnson, f9, Helen Mirren, john cena, Michelle Rodriguez, Rápidos y furiosos, rapidos y furiosos 9, the fast saga, Tyrese Gibson, vin diesel | `TODO` |
-| 245 | 12106 | 2021-06-10 | El Protector – The Marksman: la deuda saldada | `el-protector-the-marksman-la-deuda-saldada` | Cine, Reseñas | el protector, liam neeson, Robert Lorenz, the marksman | `TODO` |
-| 246 | 11714 | 2021-04-14 | Mortal Kombat: una Fatality para las nuevas generaciones | `mortal-kombat-una-fatality-para-las-nuevas-generaciones` | Cine, Reseñas | Cole Young, Jax, kano, Lord Raiden, Mortal Kombat, Mundo Exterior, Scorpion, Shang Tsung, Simon McQuoid, Sonya Blade, Sub-Zero | `TODO` |
-| 247 | 11665 | 2021-04-14 | Nomadland: la vida en los márgenes | `nomadland-la-vida-en-los-margenes` | Cine, Reseñas | Chloé Zhao, Frances McDormand, Nomadland | `TODO` |
-| 248 | 2578 | 2021-03-31 | Caos: El inicio – El ruido del patriarcado | `caos-el-inicio-el-ruido-del-patriarcado` | Cine, Reseñas | Caos: El inicio, Charlie Kaufman, Daisy Ridley, Doug Liman, Mads Mikkelsen, Patrick Ness, Robert Zemeckis, Tom Holland, Young Adult | `TODO` |
-| 249 | 2561 | 2021-03-25 | Godzilla vs Kong: trae Caladryl, porque se recontra picó… | `godzilla-vs-kong-trae-caladryl-porque-se-recontra-pico` | Cine, Reseñas | Adam Wingard, godzilla, godzilla vs kong, kong, Millie Bobby Brown, monsterverse | `TODO` |
-| 250 | 2552 | 2021-03-25 | Los intrusos: lo primero es la familia | `los-intrusos-lo-primero-es-la-familia` | Cine, Reseñas | doctor who, game of thrones, Julius Berg, los intrusos, Maisie Williams, Radagast, Sylvester McCoy, The Hobbit, the owners | `TODO` |
+| 241 | 12136 | 2021-08-05 | La Funeraria: los fantasmas están de fiesta | `la-funeraria-los-fantasmas-estan-de-fiesta` | Cine, Reseñas | cine argentino, la funeraria, Mauro Iván Ojeda, terror | `DONE` |
+| 242 | 12160 | 2021-07-15 | Space Jam – Una Nueva Era: Midiendo quien la tiene más larga (la lista de propiedades) | `space-jam-una-nueva-era-midiendo-quien-la-tiene-mas-larga-la-lista-de-propiedades` | Cine, Reseñas | bugs bunny, habo max, lebron james, looney tunes, michael jordan, space jam, space jam 2, space jam una nueva era, una nueva era, warner, warner bros | `DONE` |
+| 243 | 12147 | 2021-07-07 | Black Widow: El MCU se encuentra con M:I | `black-widow-el-mcu-se-encuentra-con-mi` | Cine, Reseñas | black widow, Cate Shortland, David Harbour, Florence Pugh, marvel, marvel comics, MCU, Natasha Romanoff, Rachel Weisz, Red Guardian, Scarlett Johansson, Taskmaster, Yelena Belova | `DONE` |
+| 244 | 12127 | 2021-06-24 | Rápidos y furiosos 9: Lo primero es la familia | `rapidos-y-furiosos-9-lo-primero-es-la-familia` | Cine, Reseñas | Charlize Theron, Dwayne Johnson, f9, Helen Mirren, john cena, Michelle Rodriguez, Rápidos y furiosos, rapidos y furiosos 9, the fast saga, Tyrese Gibson, vin diesel | `DONE` |
+| 245 | 12106 | 2021-06-10 | El Protector – The Marksman: la deuda saldada | `el-protector-the-marksman-la-deuda-saldada` | Cine, Reseñas | el protector, liam neeson, Robert Lorenz, the marksman | `DONE` |
+| 246 | 11714 | 2021-04-14 | Mortal Kombat: una Fatality para las nuevas generaciones | `mortal-kombat-una-fatality-para-las-nuevas-generaciones` | Cine, Reseñas | Cole Young, Jax, kano, Lord Raiden, Mortal Kombat, Mundo Exterior, Scorpion, Shang Tsung, Simon McQuoid, Sonya Blade, Sub-Zero | `DONE` |
+| 247 | 11665 | 2021-04-14 | Nomadland: la vida en los márgenes | `nomadland-la-vida-en-los-margenes` | Cine, Reseñas | Chloé Zhao, Frances McDormand, Nomadland | `DONE` |
+| 248 | 2578 | 2021-03-31 | Caos: El inicio – El ruido del patriarcado | `caos-el-inicio-el-ruido-del-patriarcado` | Cine, Reseñas | Caos: El inicio, Charlie Kaufman, Daisy Ridley, Doug Liman, Mads Mikkelsen, Patrick Ness, Robert Zemeckis, Tom Holland, Young Adult | `DONE` |
+| 249 | 2561 | 2021-03-25 | Godzilla vs Kong: trae Caladryl, porque se recontra picó… | `godzilla-vs-kong-trae-caladryl-porque-se-recontra-pico` | Cine, Reseñas | Adam Wingard, godzilla, godzilla vs kong, kong, Millie Bobby Brown, monsterverse | `DONE` |
+| 250 | 2552 | 2021-03-25 | Los intrusos: lo primero es la familia | `los-intrusos-lo-primero-es-la-familia` | Cine, Reseñas | doctor who, game of thrones, Julius Berg, los intrusos, Maisie Williams, Radagast, Sylvester McCoy, The Hobbit, the owners | `DONE` |
 
 ### Batch 25
 
-- **Articles**: 10 | **Date Range**: 2020-11-27 → 2021-03-18 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2020-11-27 → 2021-03-18 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 251 | 2543 | 2021-03-18 | Zack Snyder´s Justice League: SnyderVision | `zack-snyders-justice-league-snydervision` | Cine, Análisis, Reseñas | aquaman, batman, ben affleck, Cyborg, darkseid, desaad, flash, gal gadot, henry cavill, jason momoa, justice league, liga de la justicia, steppenwolf, superman, wonder woman, zack snyder | `TODO` |
-| 252 | 2534 | 2021-03-18 | Mujer Maravilla 1984: Wonder XXL | `mujer-maravilla-1984-wonder-xxl` | Cine, Reseñas | barbara minerva, cheetah, comic, comics, gal gadot, max lord, mujer maravilla, mujer maravilla 194, patty jenkins, superheroes, wonder woman, wonder woman 84 | `TODO` |
-| 253 | 2525 | 2021-03-12 | Tom y Jerry: nostalgia en tiempos de COVID-19 | `tom-y-jerry-nostalgia-en-tiempos-de-covid-19` | Cine, Reseñas | animacion, dibujos animados, nostalgia, tim story, tom y jerry | `TODO` |
-| 254 | 2506 | 2021-03-12 | La Noche Mágica: risa, sangre, asesinatos, baile y Papá Noel | `la-noche-magica-risa-sangre-asesinatos-baile-y-papa-noel` | Cine, Reseñas | cine argentino, gaston portal, la noche magica | `TODO` |
-| 255 | 2515 | 2021-03-11 | Akelarre: toda bruja es política | `akelarre-toda-bruja-es-politica` | Cine, Reseñas | akelarre, Daniel Fanego, españa, Pablo Agüero | `TODO` |
-| 256 | 2497 | 2021-03-11 | La Leyenda de La Viuda: El Proyecto de la Bruja Blair rusa | `la-leyenda-de-la-viuda-el-proyecto-de-la-bruja-blair-rusa` | Cine, Reseñas | Ivan Minin, la leyenda de la viuda, la viuda, rusia, terror, The Blair Witch Project | `TODO` |
-| 257 | 2488 | 2021-01-21 | Invasión: el fin de los tiempos, sci-fi del otro lado del mundo occidental | `invasion-el-fin-de-los-tiempos-sci-fi-del-otro-lado-del-mundo-occidental` | Cine, Análisis, Reseñas | Fedor Bondarchuk, Invasión: el fin de los tiempos, Vtorzhenie | `TODO` |
-| 258 | 2482 | 2020-11-29 | 35º Festival de cine de Mar del Plata – Shiva Baby | `35o-festival-de-cine-de-mar-del-plata-shiva-baby` | Cine, Análisis, Reseñas | Emma Seligman, festival, festival de cine, Festival de cine de Mar del Plata, Mar del Plata, Shiva Baby | `TODO` |
-| 259 | 2474 | 2020-11-28 | 35º Festival de cine de Mar del Plata – Meander | `35o-festival-de-cine-de-mar-del-plata-meander` | Cine, Análisis, Reseñas | festival, festival de cine, Festival de cine de Mar del Plata, Mar del Plata, Mathieu Turi, Meander | `TODO` |
-| 260 | 2467 | 2020-11-27 | 35º Festival de cine de Mar del Plata – Inmortal | `35o-festival-de-cine-de-mar-del-plata-inmortal` | Cine, Análisis, Reseñas | Fernando Spiner, festival, festival de cine, Festival de cine de Mar del Plata, Immortal, Inmortal, Mar del Plata | `TODO` |
+| 251 | 2543 | 2021-03-18 | Zack Snyder´s Justice League: SnyderVision | `zack-snyders-justice-league-snydervision` | Cine, Análisis, Reseñas | aquaman, batman, ben affleck, Cyborg, darkseid, desaad, flash, gal gadot, henry cavill, jason momoa, justice league, liga de la justicia, steppenwolf, superman, wonder woman, zack snyder | `DONE` |
+| 252 | 2534 | 2021-03-18 | Mujer Maravilla 1984: Wonder XXL | `mujer-maravilla-1984-wonder-xxl` | Cine, Reseñas | barbara minerva, cheetah, comic, comics, gal gadot, max lord, mujer maravilla, mujer maravilla 194, patty jenkins, superheroes, wonder woman, wonder woman 84 | `DONE` |
+| 253 | 2525 | 2021-03-12 | Tom y Jerry: nostalgia en tiempos de COVID-19 | `tom-y-jerry-nostalgia-en-tiempos-de-covid-19` | Cine, Reseñas | animacion, dibujos animados, nostalgia, tim story, tom y jerry | `DONE` |
+| 254 | 2506 | 2021-03-12 | La Noche Mágica: risa, sangre, asesinatos, baile y Papá Noel | `la-noche-magica-risa-sangre-asesinatos-baile-y-papa-noel` | Cine, Reseñas | cine argentino, gaston portal, la noche magica | `DONE` |
+| 255 | 2515 | 2021-03-11 | Akelarre: toda bruja es política | `akelarre-toda-bruja-es-politica` | Cine, Reseñas | akelarre, Daniel Fanego, españa, Pablo Agüero | `DONE` |
+| 256 | 2497 | 2021-03-11 | La Leyenda de La Viuda: El Proyecto de la Bruja Blair rusa | `la-leyenda-de-la-viuda-el-proyecto-de-la-bruja-blair-rusa` | Cine, Reseñas | Ivan Minin, la leyenda de la viuda, la viuda, rusia, terror, The Blair Witch Project | `DONE` |
+| 257 | 2488 | 2021-01-21 | Invasión: el fin de los tiempos, sci-fi del otro lado del mundo occidental | `invasion-el-fin-de-los-tiempos-sci-fi-del-otro-lado-del-mundo-occidental` | Cine, Análisis, Reseñas | Fedor Bondarchuk, Invasión: el fin de los tiempos, Vtorzhenie | `DONE` |
+| 258 | 2482 | 2020-11-29 | 35º Festival de cine de Mar del Plata – Shiva Baby | `35o-festival-de-cine-de-mar-del-plata-shiva-baby` | Cine, Análisis, Reseñas | Emma Seligman, festival, festival de cine, Festival de cine de Mar del Plata, Mar del Plata, Shiva Baby | `DONE` |
+| 259 | 2474 | 2020-11-28 | 35º Festival de cine de Mar del Plata – Meander | `35o-festival-de-cine-de-mar-del-plata-meander` | Cine, Análisis, Reseñas | festival, festival de cine, Festival de cine de Mar del Plata, Mar del Plata, Mathieu Turi, Meander | `DONE` |
+| 260 | 2467 | 2020-11-27 | 35º Festival de cine de Mar del Plata – Inmortal | `35o-festival-de-cine-de-mar-del-plata-inmortal` | Cine, Análisis, Reseñas | Fernando Spiner, festival, festival de cine, Festival de cine de Mar del Plata, Immortal, Inmortal, Mar del Plata | `DONE` |
 
 ### Batch 26
 
