@@ -1,0 +1,1380 @@
+{
+  "batch": "Batch 24",
+  "batchNumber": 24,
+  "generatedAt": "2026-12-06T02:04:29.027Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-24",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 12136,
+      "title": "La Funeraria: los fantasmas están de fiesta",
+      "slug": "la-funeraria-los-fantasmas-estan-de-fiesta",
+      "originalUrl": "https://elian.neftis.tv/cine/la-funeraria-los-fantasmas-estan-de-fiesta/",
+      "publishedAt": "2021-08-05T19:01:00.000Z",
+      "createdAt": "2021-08-05T19:01:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "cine argentino",
+          "slug": "cine-argentino"
+        },
+        {
+          "name": "la funeraria",
+          "slug": "la-funeraria"
+        },
+        {
+          "name": "Mauro Iván Ojeda",
+          "slug": "mauro-ivan-ojeda"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        }
+      ],
+      "description": "You shall not pass… Fantasmas, un demonio haciendo de las suyas y un lugar donde reposan los muertos en esta película argentina que estuvo dando vueltas en varios festivales y finalmente se estrenará en nuestro país. ¿De qué va? El negocio de Bernardo, una funeraria, funciona en la parte de adelante de su casa. Su…",
+      "cover": {
+        "filename": "lafu-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-24/lafu-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/lafu-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/lafu-thumb.jpg",
+        "alt": "",
+        "bytes": 59445
+      },
+      "inlineImages": [
+        {
+          "filename": "lafun01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/lafun01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/lafun01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/lafun01-1024x576.jpg",
+          "bytes": 66874
+        },
+        {
+          "filename": "lafun02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/lafun02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/lafun02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/lafun02-1024x576.jpg",
+          "bytes": 58901
+        },
+        {
+          "filename": "lafun04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/lafun04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/lafun04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/lafun04-1024x576.jpg",
+          "bytes": 38638
+        },
+        {
+          "filename": "lafun03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/lafun03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/lafun03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/lafun03-1024x576.jpg",
+          "bytes": 59735
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## You shall not pass…\n\nFantasmas, un demonio haciendo de las suyas y un lugar donde reposan los muertos en esta película argentina que estuvo dando vueltas en varios festivales y finalmente se estrenará en nuestro país.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El negocio de Bernardo, una funeraria, funciona en la parte de adelante de su casa. Su familia disfuncional convive con ataúdes, coronas y padecen a diario extrañas presencias, que atribuyen al negocio mortuorio. Frenar este angustioso tormento será su misión, y una verdad aterradora saldrá a la luz."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine Argentino siempre fue de exportación, tanto que se celebra más afuera que en el propio suelo. ***La Funeraria*** es la Ópera Prima de **Mauro Iván Ojeda**, su premiere mundial fue en el prestigioso *Festival Internacional de Cine Fantasia* en Canadá, y participó en el *Festival Internacional de Cine Fantástico Sitges* en España, *Frightfest* en Reino Unido, y *Fantasporto* en Portugal. Recientemente fue adquirida por la plataforma *Shudder*, pudiéndose ver por streaming en Estados Unidos, Canadá, Reino Unido, Irlanda, Australia y Nueva Zelanda.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/lafun01-1024x576.jpg)\n\nBásicamente, estamos ante una película de terror pura y dura enraizada en el género paranormal de los fantasmas. Lo diferente, además de sentirse muy argenta en su universo por quienes actúan y los lugares que habitan, es que desde el inicio el verosímil se plantea con reglas básicas: «en este espacio habitan espectros, y vivimos con ellos».\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/lafun02-1024x576.jpg)\n\nPero no es algo tácito, los entes habitan cual *Casa Tomada* de **Cortázar** llenando cada uno de los huecos de la funeraria en cuestión, negando a los habitantes de la misma sus propios espacios. La peor regla para quien tenga problemas renales: el baño de la casa no se puede utilizar de noche.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/lafun04-1024x576.jpg)\n\nRealizativamente, desde el inicio con un plano secuencia muy prolijo y los consecuentes climas logrados por una buena iluminación, buenos efectos prácticos de sangre y presencias, más ligeros efectos visuales para darle «peso» a las presencias invisibles, La Funeraria se concibe como otro paso adelante para lograr películas competitivas que inviten al gran público.\n\nPero no todo es color de rosas: las actuaciones se sienten forzadas, sobreactuadas, con un dejo en la pronunciación que remite a ese desesperante movimiento de principios del 2000 llamado «Nuevo Cine Argentino». Además, el guion termina sosteniendo todo el avance narrativo en los diálogos ultra explicativos de cada uno de los personajes. No existen matices, descubrimientos, sorpresas… todo está dicho. A una puesta muy cinematográfica, se le enfrenta actuaciones y un guion muy teatrales.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/lafun03-1024x576.jpg)\n\nLa Funeraria, es otro paso más para lograr establecer el cine de género en Argentina como algo de calidad. Con todos sus problemas, consigue sobrevivir a base de una buena fotografía, cuidados movimientos de cámara y una secuencia final que está sacada de la galera narrativamente pero tiene una extraña belleza."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## You shall not pass…\n\nFantasmas, un demonio haciendo de las suyas y un lugar donde reposan los muertos en esta película argentina que estuvo dando vueltas en varios festivales y finalmente se estrenará en nuestro país.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El negocio de Bernardo, una funeraria, funciona en la parte de adelante de su casa. Su familia disfuncional convive con ataúdes, coronas y padecen a diario extrañas presencias, que atribuyen al negocio mortuorio. Frenar este angustioso tormento será su misión, y una verdad aterradora saldrá a la luz."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine Argentino siempre fue de exportación, tanto que se celebra más afuera que en el propio suelo. ***La Funeraria*** es la Ópera Prima de **Mauro Iván Ojeda**, su premiere mundial fue en el prestigioso *Festival Internacional de Cine Fantasia* en Canadá, y participó en el *Festival Internacional de Cine Fantástico Sitges* en España, *Frightfest* en Reino Unido, y *Fantasporto* en Portugal. Recientemente fue adquirida por la plataforma *Shudder*, pudiéndose ver por streaming en Estados Unidos, Canadá, Reino Unido, Irlanda, Australia y Nueva Zelanda.\n\n![]({{INLINE_IMAGE:lafun01-1024x576.jpg}})\n\nBásicamente, estamos ante una película de terror pura y dura enraizada en el género paranormal de los fantasmas. Lo diferente, además de sentirse muy argenta en su universo por quienes actúan y los lugares que habitan, es que desde el inicio el verosímil se plantea con reglas básicas: «en este espacio habitan espectros, y vivimos con ellos».\n\n![]({{INLINE_IMAGE:lafun02-1024x576.jpg}})\n\nPero no es algo tácito, los entes habitan cual *Casa Tomada* de **Cortázar** llenando cada uno de los huecos de la funeraria en cuestión, negando a los habitantes de la misma sus propios espacios. La peor regla para quien tenga problemas renales: el baño de la casa no se puede utilizar de noche.\n\n![]({{INLINE_IMAGE:lafun04-1024x576.jpg}})\n\nRealizativamente, desde el inicio con un plano secuencia muy prolijo y los consecuentes climas logrados por una buena iluminación, buenos efectos prácticos de sangre y presencias, más ligeros efectos visuales para darle «peso» a las presencias invisibles, La Funeraria se concibe como otro paso adelante para lograr películas competitivas que inviten al gran público.\n\nPero no todo es color de rosas: las actuaciones se sienten forzadas, sobreactuadas, con un dejo en la pronunciación que remite a ese desesperante movimiento de principios del 2000 llamado «Nuevo Cine Argentino». Además, el guion termina sosteniendo todo el avance narrativo en los diálogos ultra explicativos de cada uno de los personajes. No existen matices, descubrimientos, sorpresas… todo está dicho. A una puesta muy cinematográfica, se le enfrenta actuaciones y un guion muy teatrales.\n\n![]({{INLINE_IMAGE:lafun03-1024x576.jpg}})\n\nLa Funeraria, es otro paso más para lograr establecer el cine de género en Argentina como algo de calidad. Con todos sus problemas, consigue sobrevivir a base de una buena fotografía, cuidados movimientos de cámara y una secuencia final que está sacada de la galera narrativamente pero tiene una extraña belleza."
+        }
+      ]
+    },
+    {
+      "wp_id": 12160,
+      "title": "Space Jam – Una Nueva Era: Midiendo quien la tiene más larga (la lista de propiedades)",
+      "slug": "space-jam-una-nueva-era-midiendo-quien-la-tiene-mas-larga-la-lista-de-propiedades",
+      "originalUrl": "https://elian.neftis.tv/cine/space-jam-una-nueva-era-midiendo-quien-la-tiene-mas-larga-la-lista-de-propiedades/",
+      "publishedAt": "2021-07-16T02:00:00.000Z",
+      "createdAt": "2021-07-16T02:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "bugs bunny",
+          "slug": "bugs-bunny"
+        },
+        {
+          "name": "habo max",
+          "slug": "habo-max"
+        },
+        {
+          "name": "lebron james",
+          "slug": "lebron-james"
+        },
+        {
+          "name": "looney tunes",
+          "slug": "looney-tunes"
+        },
+        {
+          "name": "michael jordan",
+          "slug": "michael-jordan"
+        },
+        {
+          "name": "space jam",
+          "slug": "space-jam"
+        },
+        {
+          "name": "space jam 2",
+          "slug": "space-jam-2"
+        },
+        {
+          "name": "space jam una nueva era",
+          "slug": "space-jam-una-nueva-era"
+        },
+        {
+          "name": "una nueva era",
+          "slug": "una-nueva-era"
+        },
+        {
+          "name": "warner",
+          "slug": "warner"
+        },
+        {
+          "name": "warner bros",
+          "slug": "warner-bros"
+        }
+      ],
+      "description": "«Movilizame el algoritmo» En 1996, creímos que era posible que un astro del básquet viajara al mundo de los Looney Tunes y jugase con dibujos animados con el objetivo de salvar el mundo. Bebiendo de las fuentes de Who Framed Roger Rabbit (1988), Space Jam nos hizo saltar de la butaca, bailar el tema musical…",
+      "cover": {
+        "filename": "spacejam-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-24/spacejam-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/spacejam-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/spacejam-thumb.jpg",
+        "alt": "",
+        "bytes": 141436
+      },
+      "inlineImages": [
+        {
+          "filename": "spacejam04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/spacejam04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/spacejam04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/spacejam04-1024x576.jpg",
+          "bytes": 69791
+        },
+        {
+          "filename": "spacejam03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/spacejam03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/spacejam03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/spacejam03-1024x576.jpg",
+          "bytes": 85888
+        },
+        {
+          "filename": "spacejam02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/spacejam02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/spacejam02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/spacejam02-1024x576.jpg",
+          "bytes": 84064
+        },
+        {
+          "filename": "spacejam01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/spacejam01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/spacejam01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/spacejam01-1024x576.jpg",
+          "bytes": 78096
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## «Movilizame el algoritmo»\n\nEn 1996, creímos que era posible que un astro del básquet viajara al mundo de los *Looney Tunes* y jugase con dibujos animados con el objetivo de salvar el mundo. Bebiendo de las fuentes de *Who Framed Roger Rabbit* (1988), *Space Jam* nos hizo saltar de la butaca, bailar el tema musical y conseguir la mayor cantidad de muñecos disponibles. 25 años después llega su continuación…\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "¡Bienvenido al partido del siglo! El campeón de la NBA e ícono mundial LeBron James se embarca en una aventura épica junto al Tune Bugs Bunny en el evento animado / de acción en vivo «Space Jam: Una Nueva Era». Este viaje de transformación es el resultado de una mezcla maníaca entre dos mundos que, al final, revela hasta dónde están dispuestos a llegar algunos padres para conectar con sus hijos. Cuando LeBron y su pequeño hijo Dom quedan atrapados en un espacio digital por una IA (inteligencia artificial) deshonesta, LeBron debe regresarlos a casa sanos y salvos guiado por Bugs, Lola Bunny y a toda la banda de indisciplinados Looney Tunes hacia la victoria sobre los campeones digitalizados de la IA en la cancha: una lista mejorada de estrellas profesionales del basquetbol como nunca antes lo habías visto. Son Tunes versus Goons en el desafío más importante de su vida, que redefinirá el vínculo de LeBron con su hijo y arrojará luz sobre el poder de ser uno mismo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/spacejam04-1024x576.jpg)\n\nMuchos recordamos con cariño los 90´s, el menemismo, el 1 a 1, el inicio del videoclub y el VHS, la llegada del cable, el cambio en el paradigma del cine de entretenimiento con *Jurassic Park*… y la búsqueda de los muñecos de Space Jam para completar toda la colección.\n\nAlgunas décadas después (y en concordancia con el mercado actual) vuelve en forma de fichas, con **LeBron James** a la cabeza y la cartera de propiedades de *Warner Bros*. ***Space Jam: Una Nueva Era*** es una suerte de Frankenstein malnacido que se configura como el anti-cine: no quiere contar nada, no tiene nada que contar tampoco; es el sueño húmedo de los directivos (no lo pongo en inclusivo porque seguramente sean todos varones) de WB que encontraron la manera de vender su plataforma de streaming con la publicidad más cara del mundo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/spacejam03-1024x576.jpg)\n\nEl *branded content* es una técnica de marketing que consiste en crear contenidos vinculados a una marca que permitan conectar a esa marca con el consumidor. En tiempos donde la publicidad en redes es tan específica pero a la vez el público es tan diverso, hay pocos unicornios que sean efectivos en hablarles a un espectro grande… ¿ y qué mejor que utilizar TODA la biblioteca de contenidos de *AT&T* y ponerla porque sí en una cinta de 2 horas para mostrar el poderío del nuevo servicio de streaming *HBO Max*?\n\nEso es Space Jam: Una Nueva Era. No se preocupa por la historia (que es inconsistente, sin sentido, y algo torpe en su desarrollo), ni por las actuaciones (**Sebastián Estevanez** se retiró de la actuación luego de encontrar en LeBron James un sustituto superior) ni en los efectos visuales (la transformación final del villano está al nivel de las películas de *SyFy*).\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/spacejam02-1024x576.jpg)\n\nLa película estuvo en desarrollo durante años, lo que hace más inentendible la situación. Su primera parte era incoherente también (¿o acaso olvidaríamos todo lo que sucede con Bill Murray?), pero era consciente de eso, y no temía exponerse en sus debilidades. En este caso, quienes la «escribieron» se nota que no saben ni de algoritmos, ni de videojuegos, ni de programación… simplemente tiran palabras técnicas al aire para parecer informados de conceptos que en su desarrollo demuestran desconocer completamente.\n\nPorque es una historia sobre la conexión de un padre con su hijo, un vástago que no quiere jugar al básquet como su padre, en realidad quiere ir al campamento de *E3* (hay que hacer publicidad para tener lugar en las próximas ediciones de la feria) y ante la negativa mal actuada del protagonista, termina siendo engatusado por el villano (un **Don Cheadle** que esperamos se haya podido comprar una isla al lado de **Nicolas Cage**) para competir contra su padre en las arenas digitales.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/spacejam01-1024x576.jpg)\n\n¿Si tenes a tantos personajes, por qué no buscar otro acercamiento? Mi generación vivió ese evento multi-marca llamado ***Cartoon All-Stars to the Rescue*** (1990) en donde muchos personajes **(los Looney, ALF, Alvin y las Ardillas, los Muppets, Los Pitufos, Los cazafantasmas, Donald y sus sobrinos**) se unían para algo de bien: discutir sobre el uso de las drogas. ¿Era acaso una buena historia? Absolutamente no, pero en su génesis buscaba un bien superior, no vender nada. Podía no contar con un gran relato, pero era poco «nociva» en sus intenciones. Space Jam: Una Nueva Era merecía otro acercamiento, aprovechar todo para contar algo nuevo, diferente, disruptivo y más cercano a una nueva generación más deconstruida. Pero bueno… no.\n\nAlgunos cruces entre propiedades funcionan muy bien (lo de **Lola** y **Wonder Woman**), algunos cameos son divertidos (y otros dan MUCHO cringe), tiene un chistazo que remite directamente a la primera película y casi es lo único que vale la pena del tercer acto… porque no olvidemos lo principal: Space Jam es una historia para chicos y chicas, que aprovecha las oportunidades creativas de la locura de los dibujos animados. Debería ser despojada, alocada, fresca, imperfecta, divertida… tiene todos los elementos para serlo, pero decidieron ir por la opción más machista de todas: mostrar abiertamente quien la tiene más larga. Y si bien es cierto que la biblioteca de contenidos de Warner es amplia, vasta y heterogénea, en lugar de utilizarla para contar algo, se termina mostrando todo sólo por mostrar, volviendo la situación más burda y expulsando el poco involucramiento que podría lograr.\n\nSeguiremos jugando con nuestros muñecos de 25 años atrás, sufriendo por una oportunidad desperdiciada."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## «Movilizame el algoritmo»\n\nEn 1996, creímos que era posible que un astro del básquet viajara al mundo de los *Looney Tunes* y jugase con dibujos animados con el objetivo de salvar el mundo. Bebiendo de las fuentes de *Who Framed Roger Rabbit* (1988), *Space Jam* nos hizo saltar de la butaca, bailar el tema musical y conseguir la mayor cantidad de muñecos disponibles. 25 años después llega su continuación…\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "¡Bienvenido al partido del siglo! El campeón de la NBA e ícono mundial LeBron James se embarca en una aventura épica junto al Tune Bugs Bunny en el evento animado / de acción en vivo «Space Jam: Una Nueva Era». Este viaje de transformación es el resultado de una mezcla maníaca entre dos mundos que, al final, revela hasta dónde están dispuestos a llegar algunos padres para conectar con sus hijos. Cuando LeBron y su pequeño hijo Dom quedan atrapados en un espacio digital por una IA (inteligencia artificial) deshonesta, LeBron debe regresarlos a casa sanos y salvos guiado por Bugs, Lola Bunny y a toda la banda de indisciplinados Looney Tunes hacia la victoria sobre los campeones digitalizados de la IA en la cancha: una lista mejorada de estrellas profesionales del basquetbol como nunca antes lo habías visto. Son Tunes versus Goons en el desafío más importante de su vida, que redefinirá el vínculo de LeBron con su hijo y arrojará luz sobre el poder de ser uno mismo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:spacejam04-1024x576.jpg}})\n\nMuchos recordamos con cariño los 90´s, el menemismo, el 1 a 1, el inicio del videoclub y el VHS, la llegada del cable, el cambio en el paradigma del cine de entretenimiento con *Jurassic Park*… y la búsqueda de los muñecos de Space Jam para completar toda la colección.\n\nAlgunas décadas después (y en concordancia con el mercado actual) vuelve en forma de fichas, con **LeBron James** a la cabeza y la cartera de propiedades de *Warner Bros*. ***Space Jam: Una Nueva Era*** es una suerte de Frankenstein malnacido que se configura como el anti-cine: no quiere contar nada, no tiene nada que contar tampoco; es el sueño húmedo de los directivos (no lo pongo en inclusivo porque seguramente sean todos varones) de WB que encontraron la manera de vender su plataforma de streaming con la publicidad más cara del mundo.\n\n![]({{INLINE_IMAGE:spacejam03-1024x576.jpg}})\n\nEl *branded content* es una técnica de marketing que consiste en crear contenidos vinculados a una marca que permitan conectar a esa marca con el consumidor. En tiempos donde la publicidad en redes es tan específica pero a la vez el público es tan diverso, hay pocos unicornios que sean efectivos en hablarles a un espectro grande… ¿ y qué mejor que utilizar TODA la biblioteca de contenidos de *AT&T* y ponerla porque sí en una cinta de 2 horas para mostrar el poderío del nuevo servicio de streaming *HBO Max*?\n\nEso es Space Jam: Una Nueva Era. No se preocupa por la historia (que es inconsistente, sin sentido, y algo torpe en su desarrollo), ni por las actuaciones (**Sebastián Estevanez** se retiró de la actuación luego de encontrar en LeBron James un sustituto superior) ni en los efectos visuales (la transformación final del villano está al nivel de las películas de *SyFy*).\n\n![]({{INLINE_IMAGE:spacejam02-1024x576.jpg}})\n\nLa película estuvo en desarrollo durante años, lo que hace más inentendible la situación. Su primera parte era incoherente también (¿o acaso olvidaríamos todo lo que sucede con Bill Murray?), pero era consciente de eso, y no temía exponerse en sus debilidades. En este caso, quienes la «escribieron» se nota que no saben ni de algoritmos, ni de videojuegos, ni de programación… simplemente tiran palabras técnicas al aire para parecer informados de conceptos que en su desarrollo demuestran desconocer completamente.\n\nPorque es una historia sobre la conexión de un padre con su hijo, un vástago que no quiere jugar al básquet como su padre, en realidad quiere ir al campamento de *E3* (hay que hacer publicidad para tener lugar en las próximas ediciones de la feria) y ante la negativa mal actuada del protagonista, termina siendo engatusado por el villano (un **Don Cheadle** que esperamos se haya podido comprar una isla al lado de **Nicolas Cage**) para competir contra su padre en las arenas digitales.\n\n![]({{INLINE_IMAGE:spacejam01-1024x576.jpg}})\n\n¿Si tenes a tantos personajes, por qué no buscar otro acercamiento? Mi generación vivió ese evento multi-marca llamado ***Cartoon All-Stars to the Rescue*** (1990) en donde muchos personajes **(los Looney, ALF, Alvin y las Ardillas, los Muppets, Los Pitufos, Los cazafantasmas, Donald y sus sobrinos**) se unían para algo de bien: discutir sobre el uso de las drogas. ¿Era acaso una buena historia? Absolutamente no, pero en su génesis buscaba un bien superior, no vender nada. Podía no contar con un gran relato, pero era poco «nociva» en sus intenciones. Space Jam: Una Nueva Era merecía otro acercamiento, aprovechar todo para contar algo nuevo, diferente, disruptivo y más cercano a una nueva generación más deconstruida. Pero bueno… no.\n\nAlgunos cruces entre propiedades funcionan muy bien (lo de **Lola** y **Wonder Woman**), algunos cameos son divertidos (y otros dan MUCHO cringe), tiene un chistazo que remite directamente a la primera película y casi es lo único que vale la pena del tercer acto… porque no olvidemos lo principal: Space Jam es una historia para chicos y chicas, que aprovecha las oportunidades creativas de la locura de los dibujos animados. Debería ser despojada, alocada, fresca, imperfecta, divertida… tiene todos los elementos para serlo, pero decidieron ir por la opción más machista de todas: mostrar abiertamente quien la tiene más larga. Y si bien es cierto que la biblioteca de contenidos de Warner es amplia, vasta y heterogénea, en lugar de utilizarla para contar algo, se termina mostrando todo sólo por mostrar, volviendo la situación más burda y expulsando el poco involucramiento que podría lograr.\n\nSeguiremos jugando con nuestros muñecos de 25 años atrás, sufriendo por una oportunidad desperdiciada."
+        }
+      ]
+    },
+    {
+      "wp_id": 12147,
+      "title": "Black Widow: El MCU se encuentra con M:I",
+      "slug": "black-widow-el-mcu-se-encuentra-con-mi",
+      "originalUrl": "https://elian.neftis.tv/cine/black-widow-el-mcu-se-encuentra-con-mi/",
+      "publishedAt": "2021-07-07T23:58:15.000Z",
+      "createdAt": "2021-07-07T23:58:15.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "black widow",
+          "slug": "black-widow"
+        },
+        {
+          "name": "Cate Shortland",
+          "slug": "cate-shortland"
+        },
+        {
+          "name": "David Harbour",
+          "slug": "david-harbour"
+        },
+        {
+          "name": "Florence Pugh",
+          "slug": "florence-pugh"
+        },
+        {
+          "name": "marvel",
+          "slug": "marvel"
+        },
+        {
+          "name": "marvel comics",
+          "slug": "marvel-comics"
+        },
+        {
+          "name": "MCU",
+          "slug": "mcu"
+        },
+        {
+          "name": "Natasha Romanoff",
+          "slug": "natasha-romanoff"
+        },
+        {
+          "name": "Rachel Weisz",
+          "slug": "rachel-weisz"
+        },
+        {
+          "name": "Red Guardian",
+          "slug": "red-guardian"
+        },
+        {
+          "name": "Scarlett Johansson",
+          "slug": "scarlett-johansson"
+        },
+        {
+          "name": "Taskmaster",
+          "slug": "taskmaster"
+        },
+        {
+          "name": "Yelena Belova",
+          "slug": "yelena-belova"
+        }
+      ],
+      "description": "La primera superheroína de todas Natasha Romanoff fue una de las pocas cosas buenas de Iron Man 2 (2010), hubo que esperar más de diez años pero finalmente llegamos a su película en solitario. ¿Tarde? Sí. ¿Valió la pena la espera? Lo leeremos… ¿De qué va? Natasha Romanoff, también conocida como Black Widow, se enfrenta…",
+      "cover": {
+        "filename": "blackw-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-24/blackw-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/blackw-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/blackw-thumb.jpg",
+        "alt": "",
+        "bytes": 42001
+      },
+      "inlineImages": [
+        {
+          "filename": "blackw02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/blackw02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/blackw02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/blackw02-1024x576.jpg",
+          "bytes": 91621
+        },
+        {
+          "filename": "blackw03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/blackw03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/blackw03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/blackw03-1024x576.jpg",
+          "bytes": 66794
+        },
+        {
+          "filename": "blackw01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/blackw01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/blackw01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/blackw01-1024x576.jpg",
+          "bytes": 79882
+        },
+        {
+          "filename": "blackw04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/blackw04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/blackw04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/blackw04-1024x576.jpg",
+          "bytes": 111990
+        },
+        {
+          "filename": "blackw05-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/blackw05-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/blackw05-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/blackw05-1024x576.jpg",
+          "bytes": 58360
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La primera superheroína de todas\n\n**Natasha Romanoff** fue una de las pocas cosas buenas de *Iron Man 2* (2010), hubo que esperar más de diez años pero finalmente llegamos a su película en solitario. ¿Tarde? Sí. ¿Valió la pena la espera? Lo leeremos…\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Natasha Romanoff, también conocida como Black Widow, se enfrenta a lo más oscuro de sus cuentas pendientes, cuando surge una peligrosa conspiración que tiene lazos con su pasado. Perseguida por una fuerza que no se detendrá ante nada para derribarla, Natasha debe lidiar con su historia como espía y con las relaciones rotas que dejó a su paso mucho antes de convertirse en parte de los Vengadores. Scarlett Johansson vuelve como Natasha/Black Widow, Florence Pugh interpreta a Yelena, David Harbour interpreta a Alexei/The Red Guardian y Rachel Weisz es Melina. La película es dirigida por Cate Shortland y producida por Kevin Feige."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "¿Pero Nat no estaba desaparecida después de los eventos de *Avengers Endgame*? Bueno, si… técnicamente ***Black Widow*** se lleva a cabo en tres temporalidades diferentes: en el pasado, a mitades de los 90s, antes de lo sucedido en *Infinity War,* y una escena post-créditos (¡sí! quédense…) que es prima hermana del momento en que se desarrolla *The Falcon and the Winter Soldier.*\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/blackw02-1024x576.jpg)\n\nSin lugar a dudas, el trabajo de **Scarlett Johansson** es una de las razones por las que esta película existe. Una asesina entrenada que decidió cambiar su destino y convertirse en una heroína rodeada por Dioses, Monstruos y genios. La tridimensionalidad del personaje y la empatía que genera son el nexo perfecto con esa versión al borde de las lágrimas que vimos cinco años después que **Thanos** chasqueaba los dedos, y termina de cerrar un círculo que nos deja con un buen regusto de boca.\n\nPero también es una historia de origen. Porque como en los comics, Nat no es la única Viuda Negra, existe también **Yelena** (interpretada acá por **Florence Pugh**) que viene a convertirse en la nueva iteración necesaria para comenzar cual tabula rasa con la nueva generación de héroes y heroínas de Marvel. La frescura y presencia de Florence es otro de los puntos altos de la historia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/blackw03-1024x576.jpg)\n\nLa historia repite los tropos del cine de espías, adobados con la dosis de acción y verosímil que sagas como *Mission: Impossible* han sabido aportar al género en las salas hoy. Hay un villano que vive en las sombras y controla cual marionetas todo a su alrededor, hay un «traidor» que descubre que su lugar en el mundo no sea como se lo imagina, hay un asesino a sueldo implacable, hay vueltas de tuerca, sorpresas y gente volando por los aires.\n\nSi sos del equipo que disfruta cada vez que **Tom Cruise** se pone los anteojos negros de **Ethan Hunt**… ni lo dudes, Black Widow es tu película.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/blackw01-1024x576.jpg)\n\nEl villano es cuestión es **Taskmaster**, una máquina de matar que es conocido en los comics por su capacidad de mímica: puede replicar a la perfección cualquier estilo de pelea que ve. Imaginen alguien que pelea como el **Captain America, Hawkeye, Natasha, Black Panther** y **Bucky Barnes** al mismo tiempo. ¿Hay sorpresas al respecto? Pues claro, se pueden adivinar si sos habitué del género pero se agradecen.\n\n¿Pero la acción se inicia en los 90s porqué? En su pre-adolescencia Nat fue parte de una misión de infiltración que recuerda mucho a la serie *The Americans*, y que la obligó a formar parte de una familia durante años, una familia algo disfuncional.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/blackw04-1024x576.jpg)\n\n**Alexei Shostakov** / **Red Guardian** (interpretado por el actor de *Hellboy* y *Stranger Things,* **David Harbour**) era el patriarca, un boludón gigantesco que tuvo éxito en las pruebas del suero del super-soldado (el mismo de **Steve Rogers**) y que se convirtió en un ícono de Rusia hasta que fue olvidado y tirado en una celda. **Melina Vostokoff** (interpretada por la siempre efectiva **Rachel Weisz**) fue una de las primeras Viudas Negras, y oficiaba de madre coraje a través de su inteligencia, sangre fría y falta de cualquier tipo de empatía. El cuarteto se cerraba con Natasha y Yelena como las hijas y hermanas.\n\nEstos años terminaron siendo muy importantes para los cuatro, aunque no se hagan cargo y hayan tenido que emigrar a las apuradas a Cuba. Y esa relación filial es una de las bases del relato y uno de sus puntos más fuertes.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/blackw05-1024x576.jpg)\n\nBlack Widow es un Canto de Cisne al personaje, tiene un tono diferente al de las películas del MCU recordando que no estamos frente a personas con poderes (salvo Red Guardian), sino a humanos y humanas con grandes capacidades. El hipervínculo con *Captain America: Winter Soldier* es muy fuerte, pero agregando mucho mas tecnología, espionaje detrás del muro ruso, y todo lo que respecta a la Sala Roja… ¿y nos enteramos que pasó en Budapest? Bueno, sí. Así que vayan al cine o pongan unos morlacos más en Disney+ para verla esta semana."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La primera superheroína de todas\n\n**Natasha Romanoff** fue una de las pocas cosas buenas de *Iron Man 2* (2010), hubo que esperar más de diez años pero finalmente llegamos a su película en solitario. ¿Tarde? Sí. ¿Valió la pena la espera? Lo leeremos…\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Natasha Romanoff, también conocida como Black Widow, se enfrenta a lo más oscuro de sus cuentas pendientes, cuando surge una peligrosa conspiración que tiene lazos con su pasado. Perseguida por una fuerza que no se detendrá ante nada para derribarla, Natasha debe lidiar con su historia como espía y con las relaciones rotas que dejó a su paso mucho antes de convertirse en parte de los Vengadores. Scarlett Johansson vuelve como Natasha/Black Widow, Florence Pugh interpreta a Yelena, David Harbour interpreta a Alexei/The Red Guardian y Rachel Weisz es Melina. La película es dirigida por Cate Shortland y producida por Kevin Feige."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "¿Pero Nat no estaba desaparecida después de los eventos de *Avengers Endgame*? Bueno, si… técnicamente ***Black Widow*** se lleva a cabo en tres temporalidades diferentes: en el pasado, a mitades de los 90s, antes de lo sucedido en *Infinity War,* y una escena post-créditos (¡sí! quédense…) que es prima hermana del momento en que se desarrolla *The Falcon and the Winter Soldier.*\n\n![]({{INLINE_IMAGE:blackw02-1024x576.jpg}})\n\nSin lugar a dudas, el trabajo de **Scarlett Johansson** es una de las razones por las que esta película existe. Una asesina entrenada que decidió cambiar su destino y convertirse en una heroína rodeada por Dioses, Monstruos y genios. La tridimensionalidad del personaje y la empatía que genera son el nexo perfecto con esa versión al borde de las lágrimas que vimos cinco años después que **Thanos** chasqueaba los dedos, y termina de cerrar un círculo que nos deja con un buen regusto de boca.\n\nPero también es una historia de origen. Porque como en los comics, Nat no es la única Viuda Negra, existe también **Yelena** (interpretada acá por **Florence Pugh**) que viene a convertirse en la nueva iteración necesaria para comenzar cual tabula rasa con la nueva generación de héroes y heroínas de Marvel. La frescura y presencia de Florence es otro de los puntos altos de la historia.\n\n![]({{INLINE_IMAGE:blackw03-1024x576.jpg}})\n\nLa historia repite los tropos del cine de espías, adobados con la dosis de acción y verosímil que sagas como *Mission: Impossible* han sabido aportar al género en las salas hoy. Hay un villano que vive en las sombras y controla cual marionetas todo a su alrededor, hay un «traidor» que descubre que su lugar en el mundo no sea como se lo imagina, hay un asesino a sueldo implacable, hay vueltas de tuerca, sorpresas y gente volando por los aires.\n\nSi sos del equipo que disfruta cada vez que **Tom Cruise** se pone los anteojos negros de **Ethan Hunt**… ni lo dudes, Black Widow es tu película.\n\n![]({{INLINE_IMAGE:blackw01-1024x576.jpg}})\n\nEl villano es cuestión es **Taskmaster**, una máquina de matar que es conocido en los comics por su capacidad de mímica: puede replicar a la perfección cualquier estilo de pelea que ve. Imaginen alguien que pelea como el **Captain America, Hawkeye, Natasha, Black Panther** y **Bucky Barnes** al mismo tiempo. ¿Hay sorpresas al respecto? Pues claro, se pueden adivinar si sos habitué del género pero se agradecen.\n\n¿Pero la acción se inicia en los 90s porqué? En su pre-adolescencia Nat fue parte de una misión de infiltración que recuerda mucho a la serie *The Americans*, y que la obligó a formar parte de una familia durante años, una familia algo disfuncional.\n\n![]({{INLINE_IMAGE:blackw04-1024x576.jpg}})\n\n**Alexei Shostakov** / **Red Guardian** (interpretado por el actor de *Hellboy* y *Stranger Things,* **David Harbour**) era el patriarca, un boludón gigantesco que tuvo éxito en las pruebas del suero del super-soldado (el mismo de **Steve Rogers**) y que se convirtió en un ícono de Rusia hasta que fue olvidado y tirado en una celda. **Melina Vostokoff** (interpretada por la siempre efectiva **Rachel Weisz**) fue una de las primeras Viudas Negras, y oficiaba de madre coraje a través de su inteligencia, sangre fría y falta de cualquier tipo de empatía. El cuarteto se cerraba con Natasha y Yelena como las hijas y hermanas.\n\nEstos años terminaron siendo muy importantes para los cuatro, aunque no se hagan cargo y hayan tenido que emigrar a las apuradas a Cuba. Y esa relación filial es una de las bases del relato y uno de sus puntos más fuertes.\n\n![]({{INLINE_IMAGE:blackw05-1024x576.jpg}})\n\nBlack Widow es un Canto de Cisne al personaje, tiene un tono diferente al de las películas del MCU recordando que no estamos frente a personas con poderes (salvo Red Guardian), sino a humanos y humanas con grandes capacidades. El hipervínculo con *Captain America: Winter Soldier* es muy fuerte, pero agregando mucho mas tecnología, espionaje detrás del muro ruso, y todo lo que respecta a la Sala Roja… ¿y nos enteramos que pasó en Budapest? Bueno, sí. Así que vayan al cine o pongan unos morlacos más en Disney+ para verla esta semana."
+        }
+      ]
+    },
+    {
+      "wp_id": 12127,
+      "title": "Rápidos y furiosos 9: Lo primero es la familia",
+      "slug": "rapidos-y-furiosos-9-lo-primero-es-la-familia",
+      "originalUrl": "https://elian.neftis.tv/cine/rapidos-y-furiosos-9-lo-primero-es-la-familia/",
+      "publishedAt": "2021-06-25T01:01:00.000Z",
+      "createdAt": "2021-06-25T01:01:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Charlize Theron",
+          "slug": "charlize-theron"
+        },
+        {
+          "name": "Dwayne Johnson",
+          "slug": "dwayne-johnson"
+        },
+        {
+          "name": "f9",
+          "slug": "f9"
+        },
+        {
+          "name": "Helen Mirren",
+          "slug": "helen-mirren"
+        },
+        {
+          "name": "john cena",
+          "slug": "john-cena"
+        },
+        {
+          "name": "Michelle Rodriguez",
+          "slug": "michelle-rodriguez"
+        },
+        {
+          "name": "Rápidos y furiosos",
+          "slug": "rapidos-y-furiosos-2"
+        },
+        {
+          "name": "rapidos y furiosos 9",
+          "slug": "rapidos-y-furiosos-9"
+        },
+        {
+          "name": "the fast saga",
+          "slug": "the-fast-saga"
+        },
+        {
+          "name": "Tyrese Gibson",
+          "slug": "tyrese-gibson"
+        },
+        {
+          "name": "vin diesel",
+          "slug": "vin-diesel"
+        }
+      ],
+      "description": "Vin Diesel y las ruedas de las llantas de oro Vuelve la saga más impensada del mundo, aquella que inició con hombres y mujeres fuertes siendo piratas del asfalto, y finalizó convirtiéndose en una de superhéroes rompiendo todas las reglas de la física. ¿Pero hay forma de ir más allá? ¿En serio se lo preguntan?…",
+      "cover": {
+        "filename": "fast-furious-9-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-24/fast-furious-9-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/fast-furious-9-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/fast-furious-9-thumb.jpg",
+        "alt": "",
+        "bytes": 166686
+      },
+      "inlineImages": [
+        {
+          "filename": "ff9-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/ff9-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ff9-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/ff9-01-1024x576.jpg",
+          "bytes": 81021
+        },
+        {
+          "filename": "ff9-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/ff9-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ff9-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/ff9-02-1024x576.jpg",
+          "bytes": 56742
+        },
+        {
+          "filename": "ff9-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/ff9-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ff9-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/ff9-03-1024x576.jpg",
+          "bytes": 77436
+        },
+        {
+          "filename": "ff9-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/ff9-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ff9-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/ff9-04-1024x576.jpg",
+          "bytes": 81512
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vin Diesel y las ruedas de las llantas de oro\n\nVuelve la saga más impensada del mundo, aquella que inició con hombres y mujeres fuertes siendo piratas del asfalto, y finalizó convirtiéndose en una de superhéroes rompiendo todas las reglas de la física. ¿Pero hay forma de ir más allá? ¿En serio se lo preguntan?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Nueva entrega de Rápidos y furiosos, la novena de la saga. Dom (Vin Diesel) y Letty (Michelle Rodriguez) llevan una vida tranquila junto a su pequeño hijo Brian. Aunque sus prioridades hayan cambiado, deberán enfrentarse a su pasado luego de que Cypher (Charlize Theron) reclute al hermano menor de Dom, Jakob (interpretado por John Cena) para vengarse."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/ff9-01-1024x576.jpg)\n\nEl inicio es diferente a cualquiera de las anteriores películas de la franquicia: vamos a fines de los 80s para conocer al padre **Toretto**, y a un jóven **Dom**… y a un jóven **Jakob**, hermano del pelado musculoso y panzón. ¿**Mia** no era hermana única? No, y todo tiene su razón de ser.\n\nAsí como **Hal Jordan** (**Green Lantern**), Dom tiene su origen viendo morir al padre en su instrumento de trabajo: un auto de carreras. Uno que estalla en llamas, y el responsable del siniestro es ¿asesinado? por Dom, que va a la cárcel dejando sólo a su hermano.\n\nEn el presente, la nueva familia de Dom vive escondida del mundo. Hasta que son llamados a la batalla… la que responde es **Letty** hasta que su pareja se da cuenta que el villano de esta historia podría ser su pequeño hermanito. Y ahí: ¡Al infinito y más allá de la suspensión de la incredulidad!\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/ff9-02-1024x576.jpg)\n\nLa saga a partir de su quinta parte ya era de superhéroes: los personajes atraviesan paredes como si fueran papel, caen de 10 pisos de un edificio y sólo terminan con un yeso en el brazo… yeso que se lo quitan solo haciendo fuerza. Y no olvidemos cuando enfrentaron un submarino y **Dwayne Johnson** (que no está en esta parte porque tiene su propio spin-off y porque se odia con **Vin Diesel**) desvía un torpedo con sus manos desnudas…\n\nEn esta oportunidad, el verosímil no sólo es desafiado hasta el extremo sino que se juega constantemente a romper la cuarta pared. El personaje de **Tyrese Gibson** (alivio cómico desde el inicio) comienza a preguntarse como pueden sobrevivir a tantas cosas sin un rasguño… «¿seremos especiales?» elucubra en un momento donde la música se pone tensa, para terminar en una carcajada generalizada. Claro, que la gente que se ríe de él termina en EL ESPACIO, con UN AUTO con una turbina especial. ¿Es eso posible? ¿A QUIEN LE IMPORTA?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/ff9-03-1024x576.jpg)\n\nLuego, lo mismo de siempre: paseos por todo el mundo hasta que se gaste el presupuesto, persecuciones en dos, cuatro, ocho y hasta dieciséis ruedas, Vin contando lo importante que es la familia, personajes muertos que vuelven a la vida con la justificación de «es una historia para otro momento», apariciones especiales de actrices de la talla de **Helen Mirren** y **Charlize Theron**, un villano que después se hace bueno, Vin repitiendo lo importante que es la familia, y unos astronautas en el espacio encontrando a dos locos arriba de un auto en un traje de buzo… total normalidad.\n\nPero no todo es color de rosas: la exageración, inflamó tanto de esteroides a este mastodonte que no tiene a donde más expandirse. Incluso con un verosímil tan abarcativo como el que siempre demuestra, se siente todo un poco agotado. Capaz el carisma de **John Cena** no sea tan efectivo como el de Dwayne, o el *McGuffin* de «aparato ultra-secreto que puede hackear todo en el mundo» ya dejó de ser funcional, pero sus casi dos horas y media no dejan con la boca abierta ante un espectáculo visual, sino que nos hacen mirar de vez en cuando el reloj.\n\nDicen que quedan dos más… falta conocer a Mama Toretto, Abuela Toretto, Primo lejano Toretto y más integrantes del árbol familiar de quien se llenó de plata haciendo de un árbol gigante con patas que solo dice una frase. El desborde no se negocia, Vin… nunca olvides que el centro de la saga es el pochoclo. Y quédense que hay escena post-créditos…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/ff9-04-1024x576.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vin Diesel y las ruedas de las llantas de oro\n\nVuelve la saga más impensada del mundo, aquella que inició con hombres y mujeres fuertes siendo piratas del asfalto, y finalizó convirtiéndose en una de superhéroes rompiendo todas las reglas de la física. ¿Pero hay forma de ir más allá? ¿En serio se lo preguntan?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Nueva entrega de Rápidos y furiosos, la novena de la saga. Dom (Vin Diesel) y Letty (Michelle Rodriguez) llevan una vida tranquila junto a su pequeño hijo Brian. Aunque sus prioridades hayan cambiado, deberán enfrentarse a su pasado luego de que Cypher (Charlize Theron) reclute al hermano menor de Dom, Jakob (interpretado por John Cena) para vengarse."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:ff9-01-1024x576.jpg}})\n\nEl inicio es diferente a cualquiera de las anteriores películas de la franquicia: vamos a fines de los 80s para conocer al padre **Toretto**, y a un jóven **Dom**… y a un jóven **Jakob**, hermano del pelado musculoso y panzón. ¿**Mia** no era hermana única? No, y todo tiene su razón de ser.\n\nAsí como **Hal Jordan** (**Green Lantern**), Dom tiene su origen viendo morir al padre en su instrumento de trabajo: un auto de carreras. Uno que estalla en llamas, y el responsable del siniestro es ¿asesinado? por Dom, que va a la cárcel dejando sólo a su hermano.\n\nEn el presente, la nueva familia de Dom vive escondida del mundo. Hasta que son llamados a la batalla… la que responde es **Letty** hasta que su pareja se da cuenta que el villano de esta historia podría ser su pequeño hermanito. Y ahí: ¡Al infinito y más allá de la suspensión de la incredulidad!\n\n![]({{INLINE_IMAGE:ff9-02-1024x576.jpg}})\n\nLa saga a partir de su quinta parte ya era de superhéroes: los personajes atraviesan paredes como si fueran papel, caen de 10 pisos de un edificio y sólo terminan con un yeso en el brazo… yeso que se lo quitan solo haciendo fuerza. Y no olvidemos cuando enfrentaron un submarino y **Dwayne Johnson** (que no está en esta parte porque tiene su propio spin-off y porque se odia con **Vin Diesel**) desvía un torpedo con sus manos desnudas…\n\nEn esta oportunidad, el verosímil no sólo es desafiado hasta el extremo sino que se juega constantemente a romper la cuarta pared. El personaje de **Tyrese Gibson** (alivio cómico desde el inicio) comienza a preguntarse como pueden sobrevivir a tantas cosas sin un rasguño… «¿seremos especiales?» elucubra en un momento donde la música se pone tensa, para terminar en una carcajada generalizada. Claro, que la gente que se ríe de él termina en EL ESPACIO, con UN AUTO con una turbina especial. ¿Es eso posible? ¿A QUIEN LE IMPORTA?\n\n![]({{INLINE_IMAGE:ff9-03-1024x576.jpg}})\n\nLuego, lo mismo de siempre: paseos por todo el mundo hasta que se gaste el presupuesto, persecuciones en dos, cuatro, ocho y hasta dieciséis ruedas, Vin contando lo importante que es la familia, personajes muertos que vuelven a la vida con la justificación de «es una historia para otro momento», apariciones especiales de actrices de la talla de **Helen Mirren** y **Charlize Theron**, un villano que después se hace bueno, Vin repitiendo lo importante que es la familia, y unos astronautas en el espacio encontrando a dos locos arriba de un auto en un traje de buzo… total normalidad.\n\nPero no todo es color de rosas: la exageración, inflamó tanto de esteroides a este mastodonte que no tiene a donde más expandirse. Incluso con un verosímil tan abarcativo como el que siempre demuestra, se siente todo un poco agotado. Capaz el carisma de **John Cena** no sea tan efectivo como el de Dwayne, o el *McGuffin* de «aparato ultra-secreto que puede hackear todo en el mundo» ya dejó de ser funcional, pero sus casi dos horas y media no dejan con la boca abierta ante un espectáculo visual, sino que nos hacen mirar de vez en cuando el reloj.\n\nDicen que quedan dos más… falta conocer a Mama Toretto, Abuela Toretto, Primo lejano Toretto y más integrantes del árbol familiar de quien se llenó de plata haciendo de un árbol gigante con patas que solo dice una frase. El desborde no se negocia, Vin… nunca olvides que el centro de la saga es el pochoclo. Y quédense que hay escena post-créditos…\n\n![]({{INLINE_IMAGE:ff9-04-1024x576.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 12106,
+      "title": "El Protector – The Marksman: la deuda saldada",
+      "slug": "el-protector-the-marksman-la-deuda-saldada",
+      "originalUrl": "https://elian.neftis.tv/cine/el-protector-the-marksman-la-deuda-saldada/",
+      "publishedAt": "2021-06-10T17:41:00.000Z",
+      "createdAt": "2021-06-10T17:41:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "el protector",
+          "slug": "el-protector"
+        },
+        {
+          "name": "liam neeson",
+          "slug": "liam-neeson"
+        },
+        {
+          "name": "Robert Lorenz",
+          "slug": "robert-lorenz"
+        },
+        {
+          "name": "the marksman",
+          "slug": "the-marksman"
+        }
+      ],
+      "description": "El amor en tiempos de xenofobia Liam Neeson (quien fuese el vengador más efectivo de Europa, el maestro de Batman y Kenobi, el león Aslan y hasta Zeus) siempre es sinónimo de calidad. Ya sea en sus películas más pequeñas de esta última etapa, siempre logra un equilibrio y presencia actoral que demuestra su experiencia…",
+      "cover": {
+        "filename": "The-Marksman-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-24/The-Marksman-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/The-Marksman-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/The-Marksman-thumbnail.jpg",
+        "alt": "",
+        "bytes": 93477
+      },
+      "inlineImages": [
+        {
+          "filename": "elprotector05-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/elprotector05-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/elprotector05-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/elprotector05-1024x576.jpg",
+          "bytes": 61241
+        },
+        {
+          "filename": "elprotector03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/elprotector03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/elprotector03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/elprotector03-1024x576.jpg",
+          "bytes": 44121
+        },
+        {
+          "filename": "elprotector01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/elprotector01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/elprotector01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/elprotector01-1024x576.jpg",
+          "bytes": 167503
+        },
+        {
+          "filename": "elprotector02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/elprotector02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/elprotector02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/elprotector02-1024x576.jpg",
+          "bytes": 101693
+        },
+        {
+          "filename": "elprotector04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/elprotector04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/elprotector04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/elprotector04-1024x576.jpg",
+          "bytes": 33288
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El amor en tiempos de xenofobia\n\n**Liam Neeson** (quien fuese el vengador más efectivo de Europa, el maestro de **Batman** y **Kenobi**, el león **Aslan** y hasta **Zeus**) siempre es sinónimo de calidad. Ya sea en sus películas más pequeñas de esta última etapa, siempre logra un equilibrio y presencia actoral que demuestra su experiencia y años de estar bajo los focos de luz. En ***El Protector – The Marksman*** vuelve a dar vida a un adulto mayor que tiene que ponerse los guantes para enfrentar al mal, pero en este caso en la frontera con México.\n\n¿De qué va la película?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un ranchero en la frontera de Arizona se convierte en el improbable defensor de un niño mexicano que huye desesperadamente de los asesinos del cartel que lo han perseguido hasta Estados Unidos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "O sea, Liam hace de un tipo grande que debe enfrentar a unos *más-jóvenes* de un Cartel mexicano. ¿Ya estamos acostumbrados y acostumbradas a ver a nuestro héroe favorito en Europa, en un avión, en un tren, como ex-ladrón de guante blanco, peleando contra lobos en el hielo o salvando a su hijo de asesinos? Sí, pero que placer culposo el consumirlo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/elprotector05-1024x576.jpg)\n\nEn esta oportunidad, la acción es menor. Todo hace recordar más a la última de *Rambo* o a *The Last Stand* (2013, con **Arnold Schwarzenegger**), y estos ejemplos no son en balde. Para cada héroe de acción llega el momento de comenzar a bajar la intensidad, pero eso no quiere decir que haya que colgar los guantes… no. En este caso los momentos son poco, pero se disfrutan.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/elprotector03-1024x576.jpg)\n\nPero antes, el elefante en la habitación: sí, todos los mexicanos son malotes, solo cruzan la frontera para pasar droga, y están entongados con el poder policial de las fronteras. Esto es lo único que reviste de cierta crítica hacia ese estereotipo: cuando en una escena muy lograda los malechores pasan por el control con un documento correspondiente a una señora grande, mofándose del policía que no tiene otro remedio que dejarlos pasar.\n\n¿Es momento de diversificar y no caer en los estereotipos? Estamos frente a un *YSI* gigante.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/elprotector01-1024x576.jpg)\n\nNeeson comenzó a virar hacia el cine más de acción luego del fallecimiento de su esposa en 2009, un accidente sin sentido que le quitó la vida siendo muy joven producto de un golpe en una clase de ski. En *El Protector* se sienten algunos resabios de esa amargura, de cuando la compañera de tu vida se va de manera intempestiva y uno queda sin norte ni brújula.\n\nQuizás ese sea el elemento que mejor funciona en la película, este héroe a la fuerza no tiene motivaciones superheroícas, nobles o magnánimas… es una persona que perdió las ganas de seguir, está por perder su hogar y se encuentra con la posibilidad de hacer lo último de bien en su paso por el mundo. ¿Le sale de un momento a otro? Para nada, y ahí el camino se hace interesante.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/elprotector02-1024x576.jpg)\n\nLuego de salvar al nene mexicano del segundo embate de los asesinos del cartel, la película se convierte en una suerte de *road-movie* donde nuestros dos protagonistas (y su perro) atraviesan la ruta 66 para llegar a Chicago. Aunque la relación de ellos cuando mejor funciona es en esta parte del relato, también crece el inverosímil de cómo los villanos del relato los encuentran siempre. Hasta llegar al enfrentamiento final, que bebe de la última Rambo (ya mencionada) y que nos regala un lindo momento al estilo Batman hacia el final.\n\nEl Protector – The Marksman no es una joya cinematográfica, pero está hecha con mucho oficio. Oficio que no solo proviene de su protagonista, sino también de su director **Robert Lorenz** (multi-nominado en los Oscars, y asistente de dirección de **Clint Eastwood** en *Río místico, Francotirador, Poder absoluto, Jinetes del espacio,* entre otras) que sabe llevar adelante el relato con solvencia haciéndolo disfrutable.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/elprotector04-1024x576.jpg)\n\nUna película de esas que se enganchan un fin de semana en la televisión y se dejan hasta el final, que sabe equilibrar para que las escenas de acción sean potentes aunque escasas, pero por sobre todas las cosas: hace que te importen los personajes y la relación entre ellos. Y eso en el cine de hoy no es poca cosa.\n\n**EDIT:\n(en CABA, a partir del viernes 18 de junio):**\n**Hoyts Abasto\nHoyts Dot\nCinemark Palermo\nCinemark Puerto Madero\nAtlas Patio Bullrich\nCinepolis Recoleta\nAtlas Liniers\nMultiplex Monumental Lavalle\nMultiplex Belgrano\nCinema Devoto**\n\n**La pueden ver en los siguientes cines de Argentina:**\n\n**SALAS DE EXHIBICIÓN:**\n**HOYTS SALTA\nCINEMARK MENDOZA\nCINEPOLIS ARENA MAIPU\nCINEPOLIS MENDOZA\nCINEMACENTER MENDOZA\nOPERA SALTA\nALFA JUJUY\nPLAY SAN JUAN\nSTARLIGHT ENTRE RIOS\nCIRCULO PARANA\nANNUAR JUJUY**"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El amor en tiempos de xenofobia\n\n**Liam Neeson** (quien fuese el vengador más efectivo de Europa, el maestro de **Batman** y **Kenobi**, el león **Aslan** y hasta **Zeus**) siempre es sinónimo de calidad. Ya sea en sus películas más pequeñas de esta última etapa, siempre logra un equilibrio y presencia actoral que demuestra su experiencia y años de estar bajo los focos de luz. En ***El Protector – The Marksman*** vuelve a dar vida a un adulto mayor que tiene que ponerse los guantes para enfrentar al mal, pero en este caso en la frontera con México.\n\n¿De qué va la película?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un ranchero en la frontera de Arizona se convierte en el improbable defensor de un niño mexicano que huye desesperadamente de los asesinos del cartel que lo han perseguido hasta Estados Unidos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "O sea, Liam hace de un tipo grande que debe enfrentar a unos *más-jóvenes* de un Cartel mexicano. ¿Ya estamos acostumbrados y acostumbradas a ver a nuestro héroe favorito en Europa, en un avión, en un tren, como ex-ladrón de guante blanco, peleando contra lobos en el hielo o salvando a su hijo de asesinos? Sí, pero que placer culposo el consumirlo.\n\n![]({{INLINE_IMAGE:elprotector05-1024x576.jpg}})\n\nEn esta oportunidad, la acción es menor. Todo hace recordar más a la última de *Rambo* o a *The Last Stand* (2013, con **Arnold Schwarzenegger**), y estos ejemplos no son en balde. Para cada héroe de acción llega el momento de comenzar a bajar la intensidad, pero eso no quiere decir que haya que colgar los guantes… no. En este caso los momentos son poco, pero se disfrutan.\n\n![]({{INLINE_IMAGE:elprotector03-1024x576.jpg}})\n\nPero antes, el elefante en la habitación: sí, todos los mexicanos son malotes, solo cruzan la frontera para pasar droga, y están entongados con el poder policial de las fronteras. Esto es lo único que reviste de cierta crítica hacia ese estereotipo: cuando en una escena muy lograda los malechores pasan por el control con un documento correspondiente a una señora grande, mofándose del policía que no tiene otro remedio que dejarlos pasar.\n\n¿Es momento de diversificar y no caer en los estereotipos? Estamos frente a un *YSI* gigante.\n\n![]({{INLINE_IMAGE:elprotector01-1024x576.jpg}})\n\nNeeson comenzó a virar hacia el cine más de acción luego del fallecimiento de su esposa en 2009, un accidente sin sentido que le quitó la vida siendo muy joven producto de un golpe en una clase de ski. En *El Protector* se sienten algunos resabios de esa amargura, de cuando la compañera de tu vida se va de manera intempestiva y uno queda sin norte ni brújula.\n\nQuizás ese sea el elemento que mejor funciona en la película, este héroe a la fuerza no tiene motivaciones superheroícas, nobles o magnánimas… es una persona que perdió las ganas de seguir, está por perder su hogar y se encuentra con la posibilidad de hacer lo último de bien en su paso por el mundo. ¿Le sale de un momento a otro? Para nada, y ahí el camino se hace interesante.\n\n![]({{INLINE_IMAGE:elprotector02-1024x576.jpg}})\n\nLuego de salvar al nene mexicano del segundo embate de los asesinos del cartel, la película se convierte en una suerte de *road-movie* donde nuestros dos protagonistas (y su perro) atraviesan la ruta 66 para llegar a Chicago. Aunque la relación de ellos cuando mejor funciona es en esta parte del relato, también crece el inverosímil de cómo los villanos del relato los encuentran siempre. Hasta llegar al enfrentamiento final, que bebe de la última Rambo (ya mencionada) y que nos regala un lindo momento al estilo Batman hacia el final.\n\nEl Protector – The Marksman no es una joya cinematográfica, pero está hecha con mucho oficio. Oficio que no solo proviene de su protagonista, sino también de su director **Robert Lorenz** (multi-nominado en los Oscars, y asistente de dirección de **Clint Eastwood** en *Río místico, Francotirador, Poder absoluto, Jinetes del espacio,* entre otras) que sabe llevar adelante el relato con solvencia haciéndolo disfrutable.\n\n![]({{INLINE_IMAGE:elprotector04-1024x576.jpg}})\n\nUna película de esas que se enganchan un fin de semana en la televisión y se dejan hasta el final, que sabe equilibrar para que las escenas de acción sean potentes aunque escasas, pero por sobre todas las cosas: hace que te importen los personajes y la relación entre ellos. Y eso en el cine de hoy no es poca cosa.\n\n**EDIT:\n(en CABA, a partir del viernes 18 de junio):**\n**Hoyts Abasto\nHoyts Dot\nCinemark Palermo\nCinemark Puerto Madero\nAtlas Patio Bullrich\nCinepolis Recoleta\nAtlas Liniers\nMultiplex Monumental Lavalle\nMultiplex Belgrano\nCinema Devoto**\n\n**La pueden ver en los siguientes cines de Argentina:**\n\n**SALAS DE EXHIBICIÓN:**\n**HOYTS SALTA\nCINEMARK MENDOZA\nCINEPOLIS ARENA MAIPU\nCINEPOLIS MENDOZA\nCINEMACENTER MENDOZA\nOPERA SALTA\nALFA JUJUY\nPLAY SAN JUAN\nSTARLIGHT ENTRE RIOS\nCIRCULO PARANA\nANNUAR JUJUY**"
+        }
+      ]
+    },
+    {
+      "wp_id": 11714,
+      "title": "Mortal Kombat: una Fatality para las nuevas generaciones",
+      "slug": "mortal-kombat-una-fatality-para-las-nuevas-generaciones",
+      "originalUrl": "https://elian.neftis.tv/cine/mortal-kombat-una-fatality-para-las-nuevas-generaciones/",
+      "publishedAt": "2021-04-14T23:03:00.000Z",
+      "createdAt": "2021-04-14T23:03:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Cole Young",
+          "slug": "cole-young"
+        },
+        {
+          "name": "Jax",
+          "slug": "jax"
+        },
+        {
+          "name": "kano",
+          "slug": "kano"
+        },
+        {
+          "name": "Lord Raiden",
+          "slug": "lord-raiden"
+        },
+        {
+          "name": "Mortal Kombat",
+          "slug": "mortal-kombat"
+        },
+        {
+          "name": "Mundo Exterior",
+          "slug": "mundo-exterior"
+        },
+        {
+          "name": "Scorpion",
+          "slug": "scorpion"
+        },
+        {
+          "name": "Shang Tsung",
+          "slug": "shang-tsung"
+        },
+        {
+          "name": "Simon McQuoid",
+          "slug": "simon-mcquoid"
+        },
+        {
+          "name": "Sonya Blade",
+          "slug": "sonya-blade"
+        },
+        {
+          "name": "Sub-Zero",
+          "slug": "sub-zero"
+        }
+      ],
+      "description": "Mortal Kombat es una propiedad evergreen, parece no tener fin y atravesar a generaciones diversas. Para los +30, era el espacio en los videojuegos siendo chicos o comprando las revistas con muñecos de baja calidad en el menemismo, para esta generación es un juego para plataformas de alta gama con 11 entregas en su haber…",
+      "cover": {
+        "filename": "thumbnail-720-1.jpg",
+        "localPath": "cms/data/uploads/batch-24/thumbnail-720-1.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thumbnail-720-1.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail-720-1.jpg",
+        "alt": "",
+        "bytes": 267623
+      },
+      "inlineImages": [
+        {
+          "filename": "01-1-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/01-1-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/01-1-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/01-1-1024x576.jpg",
+          "bytes": 58479
+        },
+        {
+          "filename": "03-1-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/03-1-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/03-1-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/03-1-1024x576.jpg",
+          "bytes": 50677
+        },
+        {
+          "filename": "04-1-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/04-1-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/04-1-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/04-1-1024x576.jpg",
+          "bytes": 64280
+        },
+        {
+          "filename": "05-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/05-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/05-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/05-1024x576.jpg",
+          "bytes": 94644
+        },
+        {
+          "filename": "02-1-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/02-1-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/02-1-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/02-1-1024x576.jpg",
+          "bytes": 63653
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "***Mortal Kombat*** es una propiedad *evergreen*, parece no tener fin y atravesar a generaciones diversas. Para los +30, era el espacio en los videojuegos siendo chicos o comprando las revistas con muñecos de baja calidad en el menemismo, para esta generación es un juego para plataformas de alta gama con 11 entregas en su haber y crossovers con personajes del cine como invitados. Sea cual fuese tu edad, Mortal Kombat te acompañó. Y ante una nueva adaptación cinematográfica estrenándose esta semana, ¿qué mejor que meternos de lleno una vez que escuchamos «Fight!»? ¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En “Mortal Kombat”, Cole Young, un luchador de MMA acostumbrado a recibir palizas a cambio de plata, no sabe lo que heredó, ni por qué el emperador Shang Tsung del Mundo Exterior mandó a Sub-Zero, su mejor guerrero, un criomante de otro mundo, a cazarlo. Cole teme por la seguridad de su familia, y sale en busca de Sonya Blade por indicación de Jax, un comandante de las Fuerzas Especiales que tiene la misma marca rara de nacimiento que Cole, con forma de dragón. Cole llega pronto al templo de Lord Raiden, un Dios Antiguo protector de la Tierra que ofrece refugio a quienes portan la marca. Allí, Cole entrena con los guerreros expertos Liu Kang, Kung Lao y Kano, el mercenario rebelde, y se prepara para unirse a los mayores campeones de la Tierra en el combate contra los enemigos del Mundo Exterior en una arriesgada batalla por el universo. Pero ¿sentirá la presión suficiente para desbloquear a tiempo su arcano (el inmenso poder que proviene de su alma) no solo para salvar a su familia, sino también para vencer al Mundo Exterior para siempre?"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El universo que propone Mortal Kombat es gigantesco: ya de por sí es multiversal, existen varios universos y se encuentran en constante conflicto para que uno sea el definitivo. La posibilidad de personajes se agranda infinitamente, así como los lugares, los espacios, los climas. Y en los personajes también radica su éxito: no solo son actantes con poderes, cada uno tiene su personalidad, sus especificidades y por sobre todo su legado. El Mortal Kombat es algo antiquísimo, tanto que ha atravesado generaciones completas. Padres, hijos, nietos, bisnietos… el árbol genealógico que forma se va ramificando a medida que aparecen nuevas versiones del juego. Y así también la historia se va enriqueciendo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/01-1-1024x576.jpg)\n\nY ese es el arranque de esta versión. Hace algunos años «disfrutamos» de una versión en formato animado que buscaba retomar la mística de la película de los 90s, agregando hemoglobina a rolete y asentando las bases en el personaje de Scorpion. Lamentablemente, la adaptación no estuvo a la altura de las circunstancias y quedamos algo heridos. Pero el tiempo nos dio la revancha gritando «*Get over here!«*, el director **Simon McQuoid** (estrenando silla como director de largometrajes, luego de atravesar la publicidad) se puso al frente de una nueva instancia, un reseteo, la posibilidad de abrir una nueva franquicia. Luego de las intervenciones del fandom, con la serie *Mortal Kombat Legacy*, y el cortometraje *Mortal Kombat Rebirth* (que su creador participa en esta cinta como parte de la creación de la historia), la dificultad siempre radica en como mezclar el mundo «real» con lo que propone la franquicia. Así que mientras al principio somos testigos del origen de Scorpion hace muchos años, luego ya la acción se traslada a nuestro presente, con un acervo en sentirse como algo plausible, para luego presentar la rupturista opción de un «Mundo Exterior» en guerra con el nuestro.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/03-1-1024x576.jpg)\n\nLa elección de Cole Young como protagonista puede ser polémica, porque le baja el precio a personajes más icónicos de la serie. Pero mientras la historia avanza, todo el rompecabezas empieza a tener más sentido, uniendo a la generación antigua con la nueva… algo similar a lo que produce el video juego.\nLos bandos se van armando, y a medida que conocemos a nuestros protagonistas crece el amor y aversión que sentimos por Kano (**Josh Lawson**), el personaje que mejor entiende el verosímil, con la dosis justa de cinismo, violencia y humor. Pero sólo puedo prometerles algo, todo está armado para que continúe… si están esperando un Mortal Kombat, se van a decepcionar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/04-1-1024x576.jpg)\n\nEl concepto del arcano y destrabar los poderes escondidos cual si fuese un *achievement* en un juego funciona y permite usarlo para indagar en la personalidad de cada combatiente. El problema de la película, sin embargo, es cuando comienza a explicar… Se supone que por su extrema violencia y adultez recibió un rating de R (mayores de 18 años), ok: como soy mayor puedo ver insultos y tripas en pantallas, ¿pero me tienen que explicar y re-explicar todo cómo si fuese un menor de edad? Es imperdonable el momento que Lord Raiden (te extrañamos **Christopher Lambert**) le explica su origen a Cole, mostrando imágenes en blanco y negro que ya habíamos visto una hora atrás y olvidando por completo que somos seres pensantes consumiendo un producto cultural.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/05-1024x576.jpg)\n\n¿El resto? Todo fiesta, golpe, *fatalities* y hemoglobina. Las peleas no son muchas pero se disfrutan, tienen una buena coreografía y no ahorran en violencia (Kung Lao se lleva los palmares), y todo queda abierto para disfrutar lo que viene. Mortal Kombat logra captar a quienes jugamos a sus primeras versiones en alguna vacación en la costa allá por los 90s, a quienes viciaron con su versión número 10 en consolas de alta gama hace algunos años y a los que vienen (que seguramente entren a hurtadillas a los cines por ser menores de edad). Ser un puente generacional no es cosa fácil, pero esta propiedad lo logra a fuerza de golpes, grandes personajes y mucha… mucha… sangre.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/02-1-1024x576.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "***Mortal Kombat*** es una propiedad *evergreen*, parece no tener fin y atravesar a generaciones diversas. Para los +30, era el espacio en los videojuegos siendo chicos o comprando las revistas con muñecos de baja calidad en el menemismo, para esta generación es un juego para plataformas de alta gama con 11 entregas en su haber y crossovers con personajes del cine como invitados. Sea cual fuese tu edad, Mortal Kombat te acompañó. Y ante una nueva adaptación cinematográfica estrenándose esta semana, ¿qué mejor que meternos de lleno una vez que escuchamos «Fight!»? ¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En “Mortal Kombat”, Cole Young, un luchador de MMA acostumbrado a recibir palizas a cambio de plata, no sabe lo que heredó, ni por qué el emperador Shang Tsung del Mundo Exterior mandó a Sub-Zero, su mejor guerrero, un criomante de otro mundo, a cazarlo. Cole teme por la seguridad de su familia, y sale en busca de Sonya Blade por indicación de Jax, un comandante de las Fuerzas Especiales que tiene la misma marca rara de nacimiento que Cole, con forma de dragón. Cole llega pronto al templo de Lord Raiden, un Dios Antiguo protector de la Tierra que ofrece refugio a quienes portan la marca. Allí, Cole entrena con los guerreros expertos Liu Kang, Kung Lao y Kano, el mercenario rebelde, y se prepara para unirse a los mayores campeones de la Tierra en el combate contra los enemigos del Mundo Exterior en una arriesgada batalla por el universo. Pero ¿sentirá la presión suficiente para desbloquear a tiempo su arcano (el inmenso poder que proviene de su alma) no solo para salvar a su familia, sino también para vencer al Mundo Exterior para siempre?"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El universo que propone Mortal Kombat es gigantesco: ya de por sí es multiversal, existen varios universos y se encuentran en constante conflicto para que uno sea el definitivo. La posibilidad de personajes se agranda infinitamente, así como los lugares, los espacios, los climas. Y en los personajes también radica su éxito: no solo son actantes con poderes, cada uno tiene su personalidad, sus especificidades y por sobre todo su legado. El Mortal Kombat es algo antiquísimo, tanto que ha atravesado generaciones completas. Padres, hijos, nietos, bisnietos… el árbol genealógico que forma se va ramificando a medida que aparecen nuevas versiones del juego. Y así también la historia se va enriqueciendo.\n\n![]({{INLINE_IMAGE:01-1-1024x576.jpg}})\n\nY ese es el arranque de esta versión. Hace algunos años «disfrutamos» de una versión en formato animado que buscaba retomar la mística de la película de los 90s, agregando hemoglobina a rolete y asentando las bases en el personaje de Scorpion. Lamentablemente, la adaptación no estuvo a la altura de las circunstancias y quedamos algo heridos. Pero el tiempo nos dio la revancha gritando «*Get over here!«*, el director **Simon McQuoid** (estrenando silla como director de largometrajes, luego de atravesar la publicidad) se puso al frente de una nueva instancia, un reseteo, la posibilidad de abrir una nueva franquicia. Luego de las intervenciones del fandom, con la serie *Mortal Kombat Legacy*, y el cortometraje *Mortal Kombat Rebirth* (que su creador participa en esta cinta como parte de la creación de la historia), la dificultad siempre radica en como mezclar el mundo «real» con lo que propone la franquicia. Así que mientras al principio somos testigos del origen de Scorpion hace muchos años, luego ya la acción se traslada a nuestro presente, con un acervo en sentirse como algo plausible, para luego presentar la rupturista opción de un «Mundo Exterior» en guerra con el nuestro.\n\n![]({{INLINE_IMAGE:03-1-1024x576.jpg}})\n\nLa elección de Cole Young como protagonista puede ser polémica, porque le baja el precio a personajes más icónicos de la serie. Pero mientras la historia avanza, todo el rompecabezas empieza a tener más sentido, uniendo a la generación antigua con la nueva… algo similar a lo que produce el video juego.\nLos bandos se van armando, y a medida que conocemos a nuestros protagonistas crece el amor y aversión que sentimos por Kano (**Josh Lawson**), el personaje que mejor entiende el verosímil, con la dosis justa de cinismo, violencia y humor. Pero sólo puedo prometerles algo, todo está armado para que continúe… si están esperando un Mortal Kombat, se van a decepcionar.\n\n![]({{INLINE_IMAGE:04-1-1024x576.jpg}})\n\nEl concepto del arcano y destrabar los poderes escondidos cual si fuese un *achievement* en un juego funciona y permite usarlo para indagar en la personalidad de cada combatiente. El problema de la película, sin embargo, es cuando comienza a explicar… Se supone que por su extrema violencia y adultez recibió un rating de R (mayores de 18 años), ok: como soy mayor puedo ver insultos y tripas en pantallas, ¿pero me tienen que explicar y re-explicar todo cómo si fuese un menor de edad? Es imperdonable el momento que Lord Raiden (te extrañamos **Christopher Lambert**) le explica su origen a Cole, mostrando imágenes en blanco y negro que ya habíamos visto una hora atrás y olvidando por completo que somos seres pensantes consumiendo un producto cultural.\n\n![]({{INLINE_IMAGE:05-1024x576.jpg}})\n\n¿El resto? Todo fiesta, golpe, *fatalities* y hemoglobina. Las peleas no son muchas pero se disfrutan, tienen una buena coreografía y no ahorran en violencia (Kung Lao se lleva los palmares), y todo queda abierto para disfrutar lo que viene. Mortal Kombat logra captar a quienes jugamos a sus primeras versiones en alguna vacación en la costa allá por los 90s, a quienes viciaron con su versión número 10 en consolas de alta gama hace algunos años y a los que vienen (que seguramente entren a hurtadillas a los cines por ser menores de edad). Ser un puente generacional no es cosa fácil, pero esta propiedad lo logra a fuerza de golpes, grandes personajes y mucha… mucha… sangre.\n\n![]({{INLINE_IMAGE:02-1-1024x576.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 11665,
+      "title": "Nomadland: la vida en los márgenes",
+      "slug": "nomadland-la-vida-en-los-margenes",
+      "originalUrl": "https://elian.neftis.tv/cine/nomadland-la-vida-en-los-margenes/",
+      "publishedAt": "2021-04-14T20:19:00.000Z",
+      "createdAt": "2021-04-14T20:19:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Chloé Zhao",
+          "slug": "chloe-zhao"
+        },
+        {
+          "name": "Frances McDormand",
+          "slug": "frances-mcdormand"
+        },
+        {
+          "name": "Nomadland",
+          "slug": "nomadland"
+        }
+      ],
+      "description": "Esta semana se estrena en cines una de las películas nominadas para la categoría de mejor film en los Oscar. Además de contar con la actuación de la siempre rendidora Frances McDormand (Fargo, Three Billboards Outside Ebbing, Missouri), tiene en la dirección a Chloé Zhao (Songs My Brothers Taught Me, The Rider) que está tras la cámara…",
+      "cover": {
+        "filename": "thumbnail-720.jpg",
+        "localPath": "cms/data/uploads/batch-24/thumbnail-720.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thumbnail-720.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail-720.jpg",
+        "alt": "",
+        "bytes": 203018
+      },
+      "inlineImages": [
+        {
+          "filename": "01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/01-1024x576.jpg",
+          "bytes": 43858
+        },
+        {
+          "filename": "02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/02-1024x576.jpg",
+          "bytes": 54937
+        },
+        {
+          "filename": "03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/03-1024x576.jpg",
+          "bytes": 51691
+        },
+        {
+          "filename": "04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/04-1024x576.jpg",
+          "bytes": 48334
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Esta semana se estrena en cines una de las películas nominadas para la categoría de mejor film en los Oscar. Además de contar con la actuación de la siempre rendidora **Frances McDormand** (*Fargo, Three Billboards Outside Ebbing, Missouri*), tiene en la dirección a **Chloé Zhao** (*Songs My Brothers Taught Me, The Rider*) que está tras la cámara de una de las nuevas películas del MCU por estrenar. Sean bienvenides al maravilloso mundo nómada, en ***Nomadland***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después del colapso económico de una colonia industrial en una zona rural de Nevada, Fern (Frances McDormand) junta sus cosas en una van y emprende un viaje de exploración por carretera, fuera de la sociedad convencional y como una nómada de la era moderna. ***NOMADLAND*,** la tercera película de Chloé Zhao, presenta a nómadas reales como Linda May, Swankie y Bob Wells como mentores y camaradas de Fern en su viaje de exploración a lo largo del vasto paisaje del oeste estadounidense."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/01-1024x576.jpg)\n\nNomadland es un documental, desde su estructura, la manera de contar la información, la forma de poner el ojo en lo que sucede. Zhao logra la mixtura perfecta entre un relato ficcional y uno documental. Sí, es la historia de Fern y su paso por una tierra que la ha desterrado… pero ella no baja los brazos. Desde su «soy una sin techo, no una sin hogar» que le responde a una pre-adolescente en un supermercado, planta bandera de su postura ante las adversidades que le toco atravesar. Y lo lleva con hidalguía. No hay drama en vivir arriba de un motorhome, no se sufre el no tener opulentas cenas que consumir, no duele no poder adoptar un perrito abandonado. Es lo que es. Es una decisión de vida ya tomada, aceptada y que tiene sus buenos y malos momentos. Hay incluso por parte de Fern algo de decisión política, como demuestra la conversación con su hermana y cuñado.\n\nSeguir a este personaje nos permite conocer una cultura vasta, compleja y con sus propias reglas. Los y las nómades comparten la información, siguen patrones, se cuidan, se actualizan. Sus medios de transporte son su vida y compañía… pero también su posible final.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/02-1024x576.jpg)\n\nCada uno de los diversos paisajes de ese Estados Unidos marginal y gigantesco se van desarrollando a medida que Fern busca sobrevivir. Cada nuevo trabajo es una nueva región, y cada una de ellas encierran colores, sonidos y olores nuevos; y pueden deparar en nuevas amistades eternas, o reencuentros igual de inolvidables. Porque por sobre todas las cosas, Nomadland muestra eso que vive en los márgenes, eso que no se muestra en los carteles del Time Square, que no tiene el *glitter* del a*merican way of life* y el sueño americano del *self made man*. Gran acierto de parte de su directora de mostrar la mayoría del metraje entre el amanecer y el atardecer, esos momentos del día donde la iluminación es pareja pero sin contraste, donde los colores fuertes de las estructuras se pierden y todo el espectáculo lumínico se lleva a cabo en el cielo. Los atardeces, las noches y los amaneceres son también el momento donde el glamour descansa, y la subcultura del trabajo manual resurge.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/03-1024x576.jpg)\n\nTodo en Nomadland se desarrolla en los márgenes. En esos donde las sonrisas existen pero no son exageradas, donde las despedidas son agridulces y la toxicidad no existe. Un lugar que nos dicen que no está tan bueno transitar (con esa mentalidad italiana heredada que «el techo donde caerse muerto es lo más importante»), pero que viendo cómo evoluciona el mundo dan ganas de probar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/04-1024x576.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Esta semana se estrena en cines una de las películas nominadas para la categoría de mejor film en los Oscar. Además de contar con la actuación de la siempre rendidora **Frances McDormand** (*Fargo, Three Billboards Outside Ebbing, Missouri*), tiene en la dirección a **Chloé Zhao** (*Songs My Brothers Taught Me, The Rider*) que está tras la cámara de una de las nuevas películas del MCU por estrenar. Sean bienvenides al maravilloso mundo nómada, en ***Nomadland***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después del colapso económico de una colonia industrial en una zona rural de Nevada, Fern (Frances McDormand) junta sus cosas en una van y emprende un viaje de exploración por carretera, fuera de la sociedad convencional y como una nómada de la era moderna. ***NOMADLAND*,** la tercera película de Chloé Zhao, presenta a nómadas reales como Linda May, Swankie y Bob Wells como mentores y camaradas de Fern en su viaje de exploración a lo largo del vasto paisaje del oeste estadounidense."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:01-1024x576.jpg}})\n\nNomadland es un documental, desde su estructura, la manera de contar la información, la forma de poner el ojo en lo que sucede. Zhao logra la mixtura perfecta entre un relato ficcional y uno documental. Sí, es la historia de Fern y su paso por una tierra que la ha desterrado… pero ella no baja los brazos. Desde su «soy una sin techo, no una sin hogar» que le responde a una pre-adolescente en un supermercado, planta bandera de su postura ante las adversidades que le toco atravesar. Y lo lleva con hidalguía. No hay drama en vivir arriba de un motorhome, no se sufre el no tener opulentas cenas que consumir, no duele no poder adoptar un perrito abandonado. Es lo que es. Es una decisión de vida ya tomada, aceptada y que tiene sus buenos y malos momentos. Hay incluso por parte de Fern algo de decisión política, como demuestra la conversación con su hermana y cuñado.\n\nSeguir a este personaje nos permite conocer una cultura vasta, compleja y con sus propias reglas. Los y las nómades comparten la información, siguen patrones, se cuidan, se actualizan. Sus medios de transporte son su vida y compañía… pero también su posible final.\n\n![]({{INLINE_IMAGE:02-1024x576.jpg}})\n\nCada uno de los diversos paisajes de ese Estados Unidos marginal y gigantesco se van desarrollando a medida que Fern busca sobrevivir. Cada nuevo trabajo es una nueva región, y cada una de ellas encierran colores, sonidos y olores nuevos; y pueden deparar en nuevas amistades eternas, o reencuentros igual de inolvidables. Porque por sobre todas las cosas, Nomadland muestra eso que vive en los márgenes, eso que no se muestra en los carteles del Time Square, que no tiene el *glitter* del a*merican way of life* y el sueño americano del *self made man*. Gran acierto de parte de su directora de mostrar la mayoría del metraje entre el amanecer y el atardecer, esos momentos del día donde la iluminación es pareja pero sin contraste, donde los colores fuertes de las estructuras se pierden y todo el espectáculo lumínico se lleva a cabo en el cielo. Los atardeces, las noches y los amaneceres son también el momento donde el glamour descansa, y la subcultura del trabajo manual resurge.\n\n![]({{INLINE_IMAGE:03-1024x576.jpg}})\n\nTodo en Nomadland se desarrolla en los márgenes. En esos donde las sonrisas existen pero no son exageradas, donde las despedidas son agridulces y la toxicidad no existe. Un lugar que nos dicen que no está tan bueno transitar (con esa mentalidad italiana heredada que «el techo donde caerse muerto es lo más importante»), pero que viendo cómo evoluciona el mundo dan ganas de probar.\n\n![]({{INLINE_IMAGE:04-1024x576.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2578,
+      "title": "Caos: El inicio – El ruido del patriarcado",
+      "slug": "caos-el-inicio-el-ruido-del-patriarcado",
+      "originalUrl": "https://elian.neftis.tv/cine/caos-el-inicio-el-ruido-del-patriarcado/",
+      "publishedAt": "2021-03-31T18:56:25.000Z",
+      "createdAt": "2021-03-31T18:56:25.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Caos: El inicio",
+          "slug": "caos-el-inicio"
+        },
+        {
+          "name": "Charlie Kaufman",
+          "slug": "charlie-kaufman"
+        },
+        {
+          "name": "Daisy Ridley",
+          "slug": "daisy-ridley"
+        },
+        {
+          "name": "Doug Liman",
+          "slug": "doug-liman"
+        },
+        {
+          "name": "Mads Mikkelsen",
+          "slug": "mads-mikkelsen"
+        },
+        {
+          "name": "Patrick Ness",
+          "slug": "patrick-ness"
+        },
+        {
+          "name": "Robert Zemeckis",
+          "slug": "robert-zemeckis"
+        },
+        {
+          "name": "Tom Holland",
+          "slug": "tom-holland"
+        },
+        {
+          "name": "Young Adult",
+          "slug": "young-adult"
+        }
+      ],
+      "description": "Tom Holland está de parabienes. Además de haber terminado de grabar la tercera película de Spider-Man dentro del MCU, tuvo la posibilidad de grabar dos películas con directores de renombre: Cherry (de los hermanos Russo, los mismos de Avengers Endgame) y la que nos convoca hoy… Caos: El inicio, dirigida por Doug Liman. ¿De qué…",
+      "cover": {
+        "filename": "thumbnail-720-4.jpg",
+        "localPath": "cms/data/uploads/batch-24/thumbnail-720-4.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/thumbnail-720-4.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail-720-4.jpg",
+        "alt": "",
+        "bytes": 342293
+      },
+      "inlineImages": [
+        {
+          "filename": "01-8.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/01-8.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/01-8.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/01-8.jpg",
+          "bytes": 373666
+        },
+        {
+          "filename": "03-8.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/03-8.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/03-8.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/03-8.jpg",
+          "bytes": 248453
+        },
+        {
+          "filename": "02-8.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/02-8.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/02-8.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/02-8.jpg",
+          "bytes": 313932
+        },
+        {
+          "filename": "04-8.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/04-8.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/04-8.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/04-8.jpg",
+          "bytes": 232680
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "**Tom Holland** está de parabienes. Además de haber terminado de grabar la tercera película de *Spider-Man* dentro del *MCU*, tuvo la posibilidad de grabar dos películas con directores de renombre: *Cherry* (de los hermanos **Russo**, los mismos de *Avengers Endgame*) y la que nos convoca hoy… ***Caos: El inicio***, dirigida por **Doug Liman**.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En un futuro no muy lejano, en un mundo donde las mujeres han desaparecido y los hombres han sido afectados por «el ruido» -una fuerza que exhibe todos sus pensamientos- Todd Hewitt (Tom Holland) se encuentra con Viola (Daisy Ridley), una joven misteriosa que ha aterrizado en su planeta. Con Viola bajo riesgo, Todd jura protegerla y ponerla fuera de peligro. Para salvarla Todd tendrá que controlar su “ruido”, descubrir su propia fuerza y desbloquear todos los oscuros secretos que guarda su planeta y su comunidad."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "La película está basada en una serie de libro escritos por **Patrick Ness** (ésta película en particular se centra en *The Knife of Never Letting Go*, la primera parte de la saga de libros titulada *Chaos Walking*). Si les suena el nombre del director, es porque Doug Liman dirigió entre otras cosas *Identidad desconocida* (*The Bourne Identity*) y la genial *Al filo del mañana* (*Edge of Tomorrow*). Pero él no fue la primera opción para dirigir: fue **Robert Zemeckis** (*Back to the Future*, *Forrest Gump*) que por problemas de agenda sólo ofició de productor. ¡Y hay más! Como el libro es bastante introspectivo, se convocó al guionista **Charlie Kaufman** (*Being John Malkovich, Eternal Sunshine of the Spotless Mind*) para adaptar el guión. A los meses se retiró por diferencias creativas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/01-8.jpg)\n\n***Caos: El inicio*** tiene los problemas de un mastodonte (costó más de 100 millones de dólares) que tuvo problemas desde su pre-producción, con caos (je) en la producción que requirió volver a grabar muchas cosas, y una cantidad exacerbada de guionistas que van lastimando el relato a medida que avanza la trama. Al inicio todo es la típica historia *Young Adult* (esas novelas distópicas para adolescentes): una sociedad futurista compuesta solo de hombres, que deben controlar «el ruido», que es básicamente la exteriorización de sus propios pensamientos. Esta postura de «ser el macho que se aguanta lo que siente» es de lo mejor a nivel conceptual de la historia, ya que en esta sociedad es mas «fuerte» el que puede esconder mejor «su ruido». Pero eso se va al garete en el momento de la aparición de Viola (Daisy Ridley, la **Rey** de *Star Wars*).\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/03-8.jpg)\n\nTodd conoce a una mujer por primera vez, una mujer que cae del cielo en una nave/barco y la protege ya que por alguna razón que manda el guión, los pueblerinos quieren asesinar a la única mujer viva (?). Obviamente, se irá enamorando (o dejando que sus hormonas tomen el control) mientras van saliendo a la luz los secretos oscuros de esta sociedad y su máximo líder: el alcalde **Prentiss** (**Mads Mikkelsen**). Todo parece indicar que sólo en ese planeta el ruido existe, y no afecta a las mujeres.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/02-8.jpg)\n\nCaos: El inicio es una muy buena idea inicial, que no se desarrolla eficazmente. Mientras más avanza el relato, más se vuelve inentendible todo. Ni Holland ni Ridley le inoculan ángel a sus personajes, y se terminan volviendo molestos, se vuelve complicado empatizar con ellos. Tampoco entendemos hacia donde vamos en la historia, lo que nos empieza a expulsar más y más. Estoy seguro que Doug Liman no gustaría de estar cerca a la hora que vemos su película, porque si el ruido existiese… no le agradaría escuchar lo que pensamos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/04-8.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "**Tom Holland** está de parabienes. Además de haber terminado de grabar la tercera película de *Spider-Man* dentro del *MCU*, tuvo la posibilidad de grabar dos películas con directores de renombre: *Cherry* (de los hermanos **Russo**, los mismos de *Avengers Endgame*) y la que nos convoca hoy… ***Caos: El inicio***, dirigida por **Doug Liman**.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En un futuro no muy lejano, en un mundo donde las mujeres han desaparecido y los hombres han sido afectados por «el ruido» -una fuerza que exhibe todos sus pensamientos- Todd Hewitt (Tom Holland) se encuentra con Viola (Daisy Ridley), una joven misteriosa que ha aterrizado en su planeta. Con Viola bajo riesgo, Todd jura protegerla y ponerla fuera de peligro. Para salvarla Todd tendrá que controlar su “ruido”, descubrir su propia fuerza y desbloquear todos los oscuros secretos que guarda su planeta y su comunidad."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "La película está basada en una serie de libro escritos por **Patrick Ness** (ésta película en particular se centra en *The Knife of Never Letting Go*, la primera parte de la saga de libros titulada *Chaos Walking*). Si les suena el nombre del director, es porque Doug Liman dirigió entre otras cosas *Identidad desconocida* (*The Bourne Identity*) y la genial *Al filo del mañana* (*Edge of Tomorrow*). Pero él no fue la primera opción para dirigir: fue **Robert Zemeckis** (*Back to the Future*, *Forrest Gump*) que por problemas de agenda sólo ofició de productor. ¡Y hay más! Como el libro es bastante introspectivo, se convocó al guionista **Charlie Kaufman** (*Being John Malkovich, Eternal Sunshine of the Spotless Mind*) para adaptar el guión. A los meses se retiró por diferencias creativas.\n\n![]({{INLINE_IMAGE:01-8.jpg}})\n\n***Caos: El inicio*** tiene los problemas de un mastodonte (costó más de 100 millones de dólares) que tuvo problemas desde su pre-producción, con caos (je) en la producción que requirió volver a grabar muchas cosas, y una cantidad exacerbada de guionistas que van lastimando el relato a medida que avanza la trama. Al inicio todo es la típica historia *Young Adult* (esas novelas distópicas para adolescentes): una sociedad futurista compuesta solo de hombres, que deben controlar «el ruido», que es básicamente la exteriorización de sus propios pensamientos. Esta postura de «ser el macho que se aguanta lo que siente» es de lo mejor a nivel conceptual de la historia, ya que en esta sociedad es mas «fuerte» el que puede esconder mejor «su ruido». Pero eso se va al garete en el momento de la aparición de Viola (Daisy Ridley, la **Rey** de *Star Wars*).\n\n![]({{INLINE_IMAGE:03-8.jpg}})\n\nTodd conoce a una mujer por primera vez, una mujer que cae del cielo en una nave/barco y la protege ya que por alguna razón que manda el guión, los pueblerinos quieren asesinar a la única mujer viva (?). Obviamente, se irá enamorando (o dejando que sus hormonas tomen el control) mientras van saliendo a la luz los secretos oscuros de esta sociedad y su máximo líder: el alcalde **Prentiss** (**Mads Mikkelsen**). Todo parece indicar que sólo en ese planeta el ruido existe, y no afecta a las mujeres.\n\n![]({{INLINE_IMAGE:02-8.jpg}})\n\nCaos: El inicio es una muy buena idea inicial, que no se desarrolla eficazmente. Mientras más avanza el relato, más se vuelve inentendible todo. Ni Holland ni Ridley le inoculan ángel a sus personajes, y se terminan volviendo molestos, se vuelve complicado empatizar con ellos. Tampoco entendemos hacia donde vamos en la historia, lo que nos empieza a expulsar más y más. Estoy seguro que Doug Liman no gustaría de estar cerca a la hora que vemos su película, porque si el ruido existiese… no le agradaría escuchar lo que pensamos.\n\n![]({{INLINE_IMAGE:04-8.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2561,
+      "title": "Godzilla vs Kong: trae Caladryl, porque se recontra picó…",
+      "slug": "godzilla-vs-kong-trae-caladryl-porque-se-recontra-pico",
+      "originalUrl": "https://elian.neftis.tv/cine/godzilla-vs-kong-trae-caladryl-porque-se-recontra-pico/",
+      "publishedAt": "2021-03-25T16:59:26.000Z",
+      "createdAt": "2021-03-25T16:59:26.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Adam Wingard",
+          "slug": "adam-wingard"
+        },
+        {
+          "name": "godzilla",
+          "slug": "godzilla"
+        },
+        {
+          "name": "godzilla vs kong",
+          "slug": "godzilla-vs-kong"
+        },
+        {
+          "name": "kong",
+          "slug": "kong"
+        },
+        {
+          "name": "Millie Bobby Brown",
+          "slug": "millie-bobby-brown"
+        },
+        {
+          "name": "monsterverse",
+          "slug": "monsterverse"
+        }
+      ],
+      "description": "Se venía anticipando… el Monsterverse, con tres películas en su haber (Godzilla, Kong: Isla Calavera y Godzilla: El Rey de los Monstruos) venía dejando todo servido para que dos de sus kaijus más representativos se dieran a la batalla, el lagarto gigante nuclear VS el gorila rey de la selva. El enfrentamiento definitivo, el evento…",
+      "cover": {
+        "filename": "thumbnail-720-3.jpg",
+        "localPath": "cms/data/uploads/batch-24/thumbnail-720-3.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/thumbnail-720-3.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail-720-3.jpg",
+        "alt": "",
+        "bytes": 294146
+      },
+      "inlineImages": [
+        {
+          "filename": "02-7.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/02-7.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/02-7.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/02-7.jpg",
+          "bytes": 239963
+        },
+        {
+          "filename": "01-7.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/01-7.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/01-7.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/01-7.jpg",
+          "bytes": 292482
+        },
+        {
+          "filename": "05.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/05.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/05.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/05.jpg",
+          "bytes": 256279
+        },
+        {
+          "filename": "03-7.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/03-7.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/03-7.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/03-7.jpg",
+          "bytes": 183998
+        },
+        {
+          "filename": "04-7.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/04-7.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/04-7.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/04-7.jpg",
+          "bytes": 216690
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Se venía anticipando… el *Monsterverse*, con tres películas en su haber (*Godzilla*, *Kong: Isla Calavera* y *Godzilla: El Rey de los Monstruos*) venía dejando todo servido para que dos de sus *kaijus* más representativos se dieran a la batalla, el lagarto gigante nuclear VS el gorila rey de la selva. El enfrentamiento definitivo, el evento principal… ¿Quién ganará? ¿Perdemos nosotrxs? Preparense para ***Godzilla vs Kong***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Kong y sus protectores emprenden un peligroso viaje para encontrar su verdadero hogar, y con ellos está Jia, una joven huérfana con la que ha formado un vínculo único y poderoso. Pero inesperadamente se encuentran en el camino de un Godzilla enfurecido, cortando una franja de destrucción en todo el mundo. El épico choque entre los dos titanes, instigado por fuerzas invisibles, es solo el comienzo del misterio que se encuentra en las profundidades del núcleo de la Tierra."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "¿Están esperando una trama profunda y compleja que pongan a los personajes en situaciones extremas y cuidadas a nivel de guion mientras se aprovecha el ataque de bichos gigantes para hablar sobre la finitud del ser humano? ¡Vayan a ver *Evangelion*! Acá queremos acción, queremos ver a monstruos golpeándose a mansalva, destruyendo edificios y uniéndose ante la aparición de un bicho más malo aún… uno malísimo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/02-7.jpg)\n\n**Adam Wingard** (*The Guest*, *You’re Next*) dirige a un variopinto grupo de personajes que se irán alternando entre diferentes regiones del planeta (algunas conocidas por primera vez), que finalmente confluirán en una oriental ciudad de neón donde todo será piña, patada y cosha golda. **Alexander Skarsgård** (*Big Little Lies*), **Millie Bobby Brown** (*Stranger Things*), **Rebecca Hall** (*Iron Man 3*), **Brian Tyree Henry** (*Joker*), **Shun Oguri** (*Weathering with You*), **Eiza González** (*Fast & Furious: Hobbs & Shaw*), **Julian Dennison** (*Deadpool 2*), **Kyle Chandler** (*Godzilla: El Rey de los Monstruos*) y **Demián Bichir** (*La monja*) se encargan de las exposiciones y las explicaciones… pero los verdaderos protagonistas son los que lleva el título.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/01-7.jpg)\n\n**Kong** vive en la *Isla Calavera*… pero mucho cambió desde los 70s. El clima se modificó y las constantes lluvias cambiaron el ecosistema, entonces *Monarch* (la empresa que une a todo el Monsterverse) crea un domo donde el gorila gigante vive. Pero ya no está muy a gusto, porque él vivía en el bosque muy contento y caminaba, caminaba sin parar… Va destruyendo de a poco el domo, mientras hace buenas migas con una nena oriental muda (**Jia**), que parece calmarlo.\n\n**Godzilla** por otra parte, está rompiendo todo a su paso. En realidad, no todo… específicamente las oficinas de una rama de Monarch que parece estar haciendo algo de manera ilegal. Estos ataques motivan al CEO **Walter Simmons** (el mexicano Bichir) para buscar una energía específica que pueda darle *boost* a una máquina creada para detener al lagarto gigante. ¿Y dónde se puede encontrar esa energía? En la *Tierra Hueca*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/05.jpg)\n\n¿Qué es la Tierra Hueca? Un mundo debajo de nuestro mundo, repleta de teorías conspirativas y que se une con lo escrito por **Julio Verne**. Se supone que Isla Calavera tenía un acceso a este lugar, y por ello tantos bichos gigantes se asentaron. Pero ahora existe una sola entrada y está en el Ártico. El Doctor **Nathan Lind** (Skarsgård) es convocado por Simmons para llegar a ese lugar, y ADIVINEN A QUIEN NECESITAN PARA SABER DONDE IR: al simio gigante. En el medio, **Madison Russell** (Brown) sigue haciendo de las suyas y se une con un amigo y un podcastero con delirios persecutorios para entender que hay detrás de los ataques de Godzilla y Simmons. ¿**Mecha Godzilla**? ¿Algo que ver con la escena post-créditos de la segunda película del lagarto?\n\nNo seguimos para no caer en spoilers, pero va a haber golpes. De los buenos. De los gigantescos, animales, destruyendo todo a su paso sin importar los seres humanos que les rodeen. El problema de Godzilla vs Kong siguen siendo cada uno de los personajes de tamaño regular que pululan la pantalla. Exponen, aburren, carecen de rigor narrativo (lo de Madison llegando a la ciudad de neón luego de entrar a las instalaciones más protegidas del universo como si nada, es una falta de respeto al guion) y nos hacen gritarle a la pantalla «¡movete que quiero ver como se destruyen los monstruos entre ellos!».\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/03-7.jpg)\n\nLo más importante en la mitología es la introducción de la Tierra Hueca, las definiciones visuales de la misma y la potencialidad narrativa dejan todo servido para que se pueda seguir lucrando con el lagarto de los huevos de oro. Incluso, se comienzan a re-utilizar kaijus que creíamos perdidos. Nada se pierde, todo se transforma…\n\n¿Las cosas pasan porque sí? Y… bastante. La construcción de este universo específico terminó huyendo de «lo serio» (luego que no le fue muy bien con la primera película) para ir directo a los bifes. ¿Molesta? Un poco sí, ahora: si queres un *no-brainer* total, con efectos visuales correctísimos y momentos *fan service* absolutamente efectivos ***Godzilla vs Kong*** es el remedio para este año sin cines. ¿Llegaste al final pensando que te iba a decir quien gana? ¡Dale! Eso es para que lo veas vos…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/04-7.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Se venía anticipando… el *Monsterverse*, con tres películas en su haber (*Godzilla*, *Kong: Isla Calavera* y *Godzilla: El Rey de los Monstruos*) venía dejando todo servido para que dos de sus *kaijus* más representativos se dieran a la batalla, el lagarto gigante nuclear VS el gorila rey de la selva. El enfrentamiento definitivo, el evento principal… ¿Quién ganará? ¿Perdemos nosotrxs? Preparense para ***Godzilla vs Kong***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Kong y sus protectores emprenden un peligroso viaje para encontrar su verdadero hogar, y con ellos está Jia, una joven huérfana con la que ha formado un vínculo único y poderoso. Pero inesperadamente se encuentran en el camino de un Godzilla enfurecido, cortando una franja de destrucción en todo el mundo. El épico choque entre los dos titanes, instigado por fuerzas invisibles, es solo el comienzo del misterio que se encuentra en las profundidades del núcleo de la Tierra."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "¿Están esperando una trama profunda y compleja que pongan a los personajes en situaciones extremas y cuidadas a nivel de guion mientras se aprovecha el ataque de bichos gigantes para hablar sobre la finitud del ser humano? ¡Vayan a ver *Evangelion*! Acá queremos acción, queremos ver a monstruos golpeándose a mansalva, destruyendo edificios y uniéndose ante la aparición de un bicho más malo aún… uno malísimo.\n\n![]({{INLINE_IMAGE:02-7.jpg}})\n\n**Adam Wingard** (*The Guest*, *You’re Next*) dirige a un variopinto grupo de personajes que se irán alternando entre diferentes regiones del planeta (algunas conocidas por primera vez), que finalmente confluirán en una oriental ciudad de neón donde todo será piña, patada y cosha golda. **Alexander Skarsgård** (*Big Little Lies*), **Millie Bobby Brown** (*Stranger Things*), **Rebecca Hall** (*Iron Man 3*), **Brian Tyree Henry** (*Joker*), **Shun Oguri** (*Weathering with You*), **Eiza González** (*Fast & Furious: Hobbs & Shaw*), **Julian Dennison** (*Deadpool 2*), **Kyle Chandler** (*Godzilla: El Rey de los Monstruos*) y **Demián Bichir** (*La monja*) se encargan de las exposiciones y las explicaciones… pero los verdaderos protagonistas son los que lleva el título.\n\n![]({{INLINE_IMAGE:01-7.jpg}})\n\n**Kong** vive en la *Isla Calavera*… pero mucho cambió desde los 70s. El clima se modificó y las constantes lluvias cambiaron el ecosistema, entonces *Monarch* (la empresa que une a todo el Monsterverse) crea un domo donde el gorila gigante vive. Pero ya no está muy a gusto, porque él vivía en el bosque muy contento y caminaba, caminaba sin parar… Va destruyendo de a poco el domo, mientras hace buenas migas con una nena oriental muda (**Jia**), que parece calmarlo.\n\n**Godzilla** por otra parte, está rompiendo todo a su paso. En realidad, no todo… específicamente las oficinas de una rama de Monarch que parece estar haciendo algo de manera ilegal. Estos ataques motivan al CEO **Walter Simmons** (el mexicano Bichir) para buscar una energía específica que pueda darle *boost* a una máquina creada para detener al lagarto gigante. ¿Y dónde se puede encontrar esa energía? En la *Tierra Hueca*.\n\n![]({{INLINE_IMAGE:05.jpg}})\n\n¿Qué es la Tierra Hueca? Un mundo debajo de nuestro mundo, repleta de teorías conspirativas y que se une con lo escrito por **Julio Verne**. Se supone que Isla Calavera tenía un acceso a este lugar, y por ello tantos bichos gigantes se asentaron. Pero ahora existe una sola entrada y está en el Ártico. El Doctor **Nathan Lind** (Skarsgård) es convocado por Simmons para llegar a ese lugar, y ADIVINEN A QUIEN NECESITAN PARA SABER DONDE IR: al simio gigante. En el medio, **Madison Russell** (Brown) sigue haciendo de las suyas y se une con un amigo y un podcastero con delirios persecutorios para entender que hay detrás de los ataques de Godzilla y Simmons. ¿**Mecha Godzilla**? ¿Algo que ver con la escena post-créditos de la segunda película del lagarto?\n\nNo seguimos para no caer en spoilers, pero va a haber golpes. De los buenos. De los gigantescos, animales, destruyendo todo a su paso sin importar los seres humanos que les rodeen. El problema de Godzilla vs Kong siguen siendo cada uno de los personajes de tamaño regular que pululan la pantalla. Exponen, aburren, carecen de rigor narrativo (lo de Madison llegando a la ciudad de neón luego de entrar a las instalaciones más protegidas del universo como si nada, es una falta de respeto al guion) y nos hacen gritarle a la pantalla «¡movete que quiero ver como se destruyen los monstruos entre ellos!».\n\n![]({{INLINE_IMAGE:03-7.jpg}})\n\nLo más importante en la mitología es la introducción de la Tierra Hueca, las definiciones visuales de la misma y la potencialidad narrativa dejan todo servido para que se pueda seguir lucrando con el lagarto de los huevos de oro. Incluso, se comienzan a re-utilizar kaijus que creíamos perdidos. Nada se pierde, todo se transforma…\n\n¿Las cosas pasan porque sí? Y… bastante. La construcción de este universo específico terminó huyendo de «lo serio» (luego que no le fue muy bien con la primera película) para ir directo a los bifes. ¿Molesta? Un poco sí, ahora: si queres un *no-brainer* total, con efectos visuales correctísimos y momentos *fan service* absolutamente efectivos ***Godzilla vs Kong*** es el remedio para este año sin cines. ¿Llegaste al final pensando que te iba a decir quien gana? ¡Dale! Eso es para que lo veas vos…\n\n![]({{INLINE_IMAGE:04-7.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2552,
+      "title": "Los intrusos: lo primero es la familia",
+      "slug": "los-intrusos-lo-primero-es-la-familia",
+      "originalUrl": "https://elian.neftis.tv/cine/los-intrusos-lo-primero-es-la-familia/",
+      "publishedAt": "2021-03-25T00:13:00.000Z",
+      "createdAt": "2021-03-25T00:13:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "doctor who",
+          "slug": "doctor-who"
+        },
+        {
+          "name": "game of thrones",
+          "slug": "game-of-thrones"
+        },
+        {
+          "name": "Julius Berg",
+          "slug": "julius-berg"
+        },
+        {
+          "name": "los intrusos",
+          "slug": "los-intrusos"
+        },
+        {
+          "name": "Maisie Williams",
+          "slug": "maisie-williams"
+        },
+        {
+          "name": "Radagast",
+          "slug": "radagast"
+        },
+        {
+          "name": "Sylvester McCoy",
+          "slug": "sylvester-mccoy"
+        },
+        {
+          "name": "The Hobbit",
+          "slug": "the-hobbit"
+        },
+        {
+          "name": "the owners",
+          "slug": "the-owners"
+        }
+      ],
+      "description": "Este jueves 25 de Marzo se estrena en cines un thriller dirigido por el francés Julius Berg, y que tiene entre sus protagonistas a Maisie Williams (Game of Thrones) y a Sylvester McCoy (Doctor Who, The Hobbit). En Los Intrusos (The Owners en su título original) nos metemos de lleno en un robo hogareño que termina mal.…",
+      "cover": {
+        "filename": "thumbnail-720-2.jpg",
+        "localPath": "cms/data/uploads/batch-24/thumbnail-720-2.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/thumbnail-720-2.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail-720-2.jpg",
+        "alt": "",
+        "bytes": 156626
+      },
+      "inlineImages": [
+        {
+          "filename": "04-6.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/04-6.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/04-6.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/04-6.jpg",
+          "bytes": 255386
+        },
+        {
+          "filename": "02-6.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/02-6.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/02-6.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/02-6.jpg",
+          "bytes": 263799
+        },
+        {
+          "filename": "03-6.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/03-6.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/03-6.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/03-6.jpg",
+          "bytes": 223114
+        },
+        {
+          "filename": "01-6.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/01-6.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/01-6.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-24/01-6.jpg",
+          "bytes": 250783
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Este jueves 25 de Marzo se estrena en cines un thriller dirigido por el francés **Julius Berg**, y que tiene entre sus protagonistas a **Maisie Williams** (*Game of Thrones*) y a **Sylvester McCoy** (*Doctor Who, The Hobbit*). En ***Los Intrusos*** (*The Owners* en su título original) nos metemos de lleno en un robo hogareño que termina mal.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Inglaterra rural, principios de los años noventa. Un grupo de amigos creen que ingresar al caserón vacío de una pareja de ancianos será un simple robo sin consecuencias. Cuando los propietarios llegan antes, los giros inesperados de la historia te mantendrán al borde del asiento.\n\nProtagonizada por Maisie Williams la película ganó un premio en el FrightFest y participó de Sitges."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Los Intrusos tuvo un paso por varios festivales de género, su efectividad radica en tres puntos importantes: los personajes son tridimensionales y tienen luces y sombras, la locación de la casa en cuestión y las actuaciones.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/04-6.jpg)\n\nTodo arranca con un grupo de jóvenes «perdidos», que deciden entrar a la casa de una parejita de ancianos porque tienen un dato sobre la posibilidad de una caja fuerte con dinero. El grupo es variopinto y bastante genérico: el sacado, la chica que duda, el novio de la chica que tiene doble vara, y el que consiguió el dato en cuestión: un regordete bonachón que tiene a su madre trabajando durante el día en esa casa.\n\nLa tensión va creciendo, primero las dudas: «¿haremos bien en entrar a la casa?», luego la acción, la entrada al espiral de la locura, y finalmente la violencia de ser descubiertos por los moradores de la casa… dos ancianitxs que ven sus sueños ponerse en peligro por una juventud peligrosa y la posibilidad de morir.\n\nPero hay por lo menos dos falacias ahí: ¿son ancianitxs en peligro? ¿son más peligrosos los violentados?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/02-6.jpg)\n\nLa película se va asentando ladrillo a ladrillo mientras se desdibujan los límites de lo correcto y lo incorrecto, de quien es bueno o malo. Los personajes van mostrando sus momentos de fortaleza, debilidad, insania… amores prohibidos salen a la luz mientras una suerte de **Doctor Menguele** posmoderno intenta reconstruir un pasado destrozado.\n\nLa casa es el lugar perfecto para la acción: parece una mansión, las diferentes habitaciones en donde los personajes se esconden o atacan parecen pertenecer a diferentes épocas, estilos… muchas veces entre espacio y espacio parece haber una máquina del tiempo que va haciendo saltar a las presas y a lxs cazadores. Que todo se desarrolle de noche, le agrega recovecos de sombras en donde se esconde la verdad.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/03-6.jpg)\n\n¿Serán esos viajes en el tiempo producto de estar frente a uno de los Doctores? Sylvester demuestra sus capacidades actorales más primitivas, construyendo un viejito adorable y a la vez aterrador. Toda la dulzura que portó en Doctor Who o como **Radagast** en The Hobbit, muestra los dientes de su oscuridad intrínseca. Lo queremos abrazar, y otras veces correr despavoridxs. Tener un actor de este registro, suma al nivel de ida y vuelta terrorífica. Maisie, sigue siendo **Arya**, veremos si continúa eligiendo proyectos que la alejen o no de tan seminal papel.\n\nLos intrusos no es una obra maestra, pero sabe utilizar cada uno de sus elementos para meternos de lleno en la casa, querer huir o quedarnos imantados ante la situación que se desarrolla frente a nuestros ojos… esperemos que nadie llame a la policía y nos encuentre siendo los intrusos en cuestión.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/01-6.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Este jueves 25 de Marzo se estrena en cines un thriller dirigido por el francés **Julius Berg**, y que tiene entre sus protagonistas a **Maisie Williams** (*Game of Thrones*) y a **Sylvester McCoy** (*Doctor Who, The Hobbit*). En ***Los Intrusos*** (*The Owners* en su título original) nos metemos de lleno en un robo hogareño que termina mal.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Inglaterra rural, principios de los años noventa. Un grupo de amigos creen que ingresar al caserón vacío de una pareja de ancianos será un simple robo sin consecuencias. Cuando los propietarios llegan antes, los giros inesperados de la historia te mantendrán al borde del asiento.\n\nProtagonizada por Maisie Williams la película ganó un premio en el FrightFest y participó de Sitges."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Los Intrusos tuvo un paso por varios festivales de género, su efectividad radica en tres puntos importantes: los personajes son tridimensionales y tienen luces y sombras, la locación de la casa en cuestión y las actuaciones.\n\n![]({{INLINE_IMAGE:04-6.jpg}})\n\nTodo arranca con un grupo de jóvenes «perdidos», que deciden entrar a la casa de una parejita de ancianos porque tienen un dato sobre la posibilidad de una caja fuerte con dinero. El grupo es variopinto y bastante genérico: el sacado, la chica que duda, el novio de la chica que tiene doble vara, y el que consiguió el dato en cuestión: un regordete bonachón que tiene a su madre trabajando durante el día en esa casa.\n\nLa tensión va creciendo, primero las dudas: «¿haremos bien en entrar a la casa?», luego la acción, la entrada al espiral de la locura, y finalmente la violencia de ser descubiertos por los moradores de la casa… dos ancianitxs que ven sus sueños ponerse en peligro por una juventud peligrosa y la posibilidad de morir.\n\nPero hay por lo menos dos falacias ahí: ¿son ancianitxs en peligro? ¿son más peligrosos los violentados?\n\n![]({{INLINE_IMAGE:02-6.jpg}})\n\nLa película se va asentando ladrillo a ladrillo mientras se desdibujan los límites de lo correcto y lo incorrecto, de quien es bueno o malo. Los personajes van mostrando sus momentos de fortaleza, debilidad, insania… amores prohibidos salen a la luz mientras una suerte de **Doctor Menguele** posmoderno intenta reconstruir un pasado destrozado.\n\nLa casa es el lugar perfecto para la acción: parece una mansión, las diferentes habitaciones en donde los personajes se esconden o atacan parecen pertenecer a diferentes épocas, estilos… muchas veces entre espacio y espacio parece haber una máquina del tiempo que va haciendo saltar a las presas y a lxs cazadores. Que todo se desarrolle de noche, le agrega recovecos de sombras en donde se esconde la verdad.\n\n![]({{INLINE_IMAGE:03-6.jpg}})\n\n¿Serán esos viajes en el tiempo producto de estar frente a uno de los Doctores? Sylvester demuestra sus capacidades actorales más primitivas, construyendo un viejito adorable y a la vez aterrador. Toda la dulzura que portó en Doctor Who o como **Radagast** en The Hobbit, muestra los dientes de su oscuridad intrínseca. Lo queremos abrazar, y otras veces correr despavoridxs. Tener un actor de este registro, suma al nivel de ida y vuelta terrorífica. Maisie, sigue siendo **Arya**, veremos si continúa eligiendo proyectos que la alejen o no de tan seminal papel.\n\nLos intrusos no es una obra maestra, pero sabe utilizar cada uno de sus elementos para meternos de lleno en la casa, querer huir o quedarnos imantados ante la situación que se desarrolla frente a nuestros ojos… esperemos que nadie llame a la policía y nos encuentre siendo los intrusos en cuestión.\n\n![]({{INLINE_IMAGE:01-6.jpg}})"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1598 @@
+{
+  "batch": "Batch 22",
+  "batchNumber": 22,
+  "generatedAt": "2026-12-06T02:03:39.278Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-22",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 12401,
+      "title": "Moonfall: la hipérbole lunar",
+      "slug": "moonfall-la-hiperbole-lunar",
+      "originalUrl": "https://elian.neftis.tv/cine/moonfall-la-hiperbole-lunar/",
+      "publishedAt": "2022-02-03T20:33:49.000Z",
+      "createdAt": "2022-02-03T20:33:49.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "2012",
+          "slug": "2012"
+        },
+        {
+          "name": "Halle Berry",
+          "slug": "halle-berry"
+        },
+        {
+          "name": "Independence Day",
+          "slug": "independence-day"
+        },
+        {
+          "name": "John Bradley",
+          "slug": "john-bradley"
+        },
+        {
+          "name": "Moonfall",
+          "slug": "moonfall"
+        },
+        {
+          "name": "Patrick Wilson",
+          "slug": "patrick-wilson"
+        },
+        {
+          "name": "Roland Emmerich",
+          "slug": "roland-emmerich"
+        },
+        {
+          "name": "The Day After Tomorrow",
+          "slug": "the-day-after-tomorrow"
+        }
+      ],
+      "description": "Fly me to the moon… Volvió el cine pochoclero no-brainer a las salas, de la mano de Roland Emmerich un conocido de la ciencia ficción que nos ofreció piezas como Independence Day, 2012 y The Day After Tomorrow. La luna está cayendo en picada a la Tierra y nada podrá detenerla… ¿o sí?",
+      "cover": {
+        "filename": "moonfall-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-22/moonfall-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/moonfall-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/moonfall-thumb.jpg",
+        "alt": "",
+        "bytes": 154257
+      },
+      "inlineImages": [
+        {
+          "filename": "moonfall-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/moonfall-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/moonfall-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/moonfall-02-1024x576.jpg",
+          "bytes": 61370
+        },
+        {
+          "filename": "moonfall-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/moonfall-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/moonfall-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/moonfall-01-1024x576.jpg",
+          "bytes": 109110
+        },
+        {
+          "filename": "moonfall-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/moonfall-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/moonfall-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/moonfall-03-1024x576.jpg",
+          "bytes": 64720
+        },
+        {
+          "filename": "moonfall-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/moonfall-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/moonfall-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/moonfall-04-1024x576.jpg",
+          "bytes": 95028
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Fly me to the moon…\n\nVolvió el cine pochoclero *no-brainer* a las salas, de la mano de **Roland Emmerich** un conocido de la ciencia ficción que nos ofreció piezas como *Independence Day*, *2012* y *The Day After Tomorrow*. La luna está cayendo en picada a la Tierra y nada podrá detenerla… ¿o sí?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Moonfall sigue la historia sobre una fuerza misteriosa que impulsa a la Luna fuera de su órbita y la envía directamente contra la Tierra a toda velocidad. Unas semanas antes del impacto, y con el mundo al borde de la aniquilación, una ejecutiva de la NASA y antigua astronauta Jo Fowler (la ganadora del Óscar Halle Berry) tiene una idea para salvar nuestro planeta. Pero sólo el astronauta Brian Harper (Patrick Wilson, de Midway) y el encantador conspiracionista KC Houseman (John Bradley, de Game of Thrones) creen en ella. Estos héroes emprenden una insólita misión espacial, en la que dejan atrás a todos sus seres queridos, tal vez para siempre, y descubren un misterio de proporciones cósmicas acerca del único satélite “natural” de la Tierra."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "¿Estás buscando una excusa para ir a la sala? Si saliste emocionado o emocionada del discurso del presidente al mundo en Día de la Independencia… puede que esta sea una opción. Ahora, si te gusta pensar el cine, puede que te indignes un poco. Esto es ***Moonfall***.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/moonfall-02-1024x576.jpg)\n\nLa estructura que se nos presenta es similar a todo lo que ofrece este director: personas comunes que tuvieron una recaída en el pasado y llevan una vida en los márgenes (hablando de los estándares yanquis, obviamente) frustrados con todo lo que les rodea, una catástrofe de proporciones bíblicas -y que nadie vio con anterioridad, salvo un NN- explota y mientras el resto del planeta se zambulle en la desesperación estos «raritos» van a cambiar la marea con un plan alocado.\n\nSi sos seguidor/a de Roland, sabes que vas a encontrar: buenos efectos visuales, música ominosa, un sacrificio del tipo familiar y muestras gratis de lo poco empática que es la sociedad cuando hay una catástrofe. Pero también: malas actuaciones, arbitrariedades de guion y *Deus Ex Machinas* tan grandes que parecen reírse en tu cara.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/moonfall-01-1024x576.jpg)\n\nEl protagónico se reparte entre tres: **Brian Harper** es el héroe de capa caída, **Jo Fowler** la mujer de armas y decisiones tomar, y **KC Houseman** el alivio cómico. Mientras que **Patrick Wilson** y **Halle Berry** están en piloto automático, se agradece la predisposición de **John Bradley** para darle vida y frescura a su personaje… a pesar de que es un peligroso conspiranoico y que en otras situaciones seguramente sea antivacunas.\n\nLa vida de estos personajes mucho no importa, simplemente navegan aquí y allá a medida que se va descubriendo la verdad: el mundo se está por acabar y todo es irremediable. Mientras sus familiares buscan refugio en Tierra de Nadie, estos tres protagonistas van a arriesgar su vida para ir más allá.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/moonfall-03-1024x576.jpg)\n\nLo extraño de está película es que el tercer acto es completamente diferente al resto del relato: mientras claramente los dos primeros apuntan al género desastre épico, la última parte abre una puerta de *sci-fi new age* con regusto a épica fantástica / comiquera que se siente algo así como *2001* en versión pochoclo.\n\nCuando todo parece terminar se siente que comienza toda una nueva película, haciendo que nuestras caras de WTF contengan el aliento en un fruncimiento de ceño eterno hasta el final.\n\n***Moonfall*** es lo que se promete: un entretenimiento basado en efectos visuales gigantescos y un sinsentido argumental propio de los lápices de un escolar de 5 años que junta los elementos más divertidos y los mezcla sin ningún tipo de justificación. Conociendo la carrera del director, las expectativas pueden ayudar a dar de baja el cerebro por dos horas y sólo pensar en consumir pochoclo y festejar porque Estados Unidos vuelve a salvar el mundo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/moonfall-04-1024x576.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Fly me to the moon…\n\nVolvió el cine pochoclero *no-brainer* a las salas, de la mano de **Roland Emmerich** un conocido de la ciencia ficción que nos ofreció piezas como *Independence Day*, *2012* y *The Day After Tomorrow*. La luna está cayendo en picada a la Tierra y nada podrá detenerla… ¿o sí?\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Moonfall sigue la historia sobre una fuerza misteriosa que impulsa a la Luna fuera de su órbita y la envía directamente contra la Tierra a toda velocidad. Unas semanas antes del impacto, y con el mundo al borde de la aniquilación, una ejecutiva de la NASA y antigua astronauta Jo Fowler (la ganadora del Óscar Halle Berry) tiene una idea para salvar nuestro planeta. Pero sólo el astronauta Brian Harper (Patrick Wilson, de Midway) y el encantador conspiracionista KC Houseman (John Bradley, de Game of Thrones) creen en ella. Estos héroes emprenden una insólita misión espacial, en la que dejan atrás a todos sus seres queridos, tal vez para siempre, y descubren un misterio de proporciones cósmicas acerca del único satélite “natural” de la Tierra."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "¿Estás buscando una excusa para ir a la sala? Si saliste emocionado o emocionada del discurso del presidente al mundo en Día de la Independencia… puede que esta sea una opción. Ahora, si te gusta pensar el cine, puede que te indignes un poco. Esto es ***Moonfall***.\n\n![]({{INLINE_IMAGE:moonfall-02-1024x576.jpg}})\n\nLa estructura que se nos presenta es similar a todo lo que ofrece este director: personas comunes que tuvieron una recaída en el pasado y llevan una vida en los márgenes (hablando de los estándares yanquis, obviamente) frustrados con todo lo que les rodea, una catástrofe de proporciones bíblicas -y que nadie vio con anterioridad, salvo un NN- explota y mientras el resto del planeta se zambulle en la desesperación estos «raritos» van a cambiar la marea con un plan alocado.\n\nSi sos seguidor/a de Roland, sabes que vas a encontrar: buenos efectos visuales, música ominosa, un sacrificio del tipo familiar y muestras gratis de lo poco empática que es la sociedad cuando hay una catástrofe. Pero también: malas actuaciones, arbitrariedades de guion y *Deus Ex Machinas* tan grandes que parecen reírse en tu cara.\n\n![]({{INLINE_IMAGE:moonfall-01-1024x576.jpg}})\n\nEl protagónico se reparte entre tres: **Brian Harper** es el héroe de capa caída, **Jo Fowler** la mujer de armas y decisiones tomar, y **KC Houseman** el alivio cómico. Mientras que **Patrick Wilson** y **Halle Berry** están en piloto automático, se agradece la predisposición de **John Bradley** para darle vida y frescura a su personaje… a pesar de que es un peligroso conspiranoico y que en otras situaciones seguramente sea antivacunas.\n\nLa vida de estos personajes mucho no importa, simplemente navegan aquí y allá a medida que se va descubriendo la verdad: el mundo se está por acabar y todo es irremediable. Mientras sus familiares buscan refugio en Tierra de Nadie, estos tres protagonistas van a arriesgar su vida para ir más allá.\n\n![]({{INLINE_IMAGE:moonfall-03-1024x576.jpg}})\n\nLo extraño de está película es que el tercer acto es completamente diferente al resto del relato: mientras claramente los dos primeros apuntan al género desastre épico, la última parte abre una puerta de *sci-fi new age* con regusto a épica fantástica / comiquera que se siente algo así como *2001* en versión pochoclo.\n\nCuando todo parece terminar se siente que comienza toda una nueva película, haciendo que nuestras caras de WTF contengan el aliento en un fruncimiento de ceño eterno hasta el final.\n\n***Moonfall*** es lo que se promete: un entretenimiento basado en efectos visuales gigantescos y un sinsentido argumental propio de los lápices de un escolar de 5 años que junta los elementos más divertidos y los mezcla sin ningún tipo de justificación. Conociendo la carrera del director, las expectativas pueden ayudar a dar de baja el cerebro por dos horas y sólo pensar en consumir pochoclo y festejar porque Estados Unidos vuelve a salvar el mundo.\n\n![]({{INLINE_IMAGE:moonfall-04-1024x576.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 12391,
+      "title": "Boda Negra: Agua de tanga rusa",
+      "slug": "boda-negra-agua-de-tanga-rusa",
+      "originalUrl": "https://elian.neftis.tv/cine/boda-negra-agua-de-tanga-rusa/",
+      "publishedAt": "2022-01-20T20:25:23.000Z",
+      "createdAt": "2022-01-20T20:25:23.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "baba yaga",
+          "slug": "baba-yaga"
+        },
+        {
+          "name": "Boda Negra",
+          "slug": "boda-negra"
+        },
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "cine ruso",
+          "slug": "cine-ruso"
+        },
+        {
+          "name": "la novia",
+          "slug": "la-novia"
+        },
+        {
+          "name": "la sirena",
+          "slug": "la-sirena"
+        },
+        {
+          "name": "rusia",
+          "slug": "rusia"
+        },
+        {
+          "name": "Svyatoslav Podgaevskiy",
+          "slug": "svyatoslav-podgaevskiy"
+        }
+      ],
+      "description": "Cuando la brujería y el abuso no son buen maridaje Esta semana se estrena una nueva película de género rusa, siempre una buena oportunidad para ser testigos de cómo se tratan ciertas temáticas con otros tonos. En esta oportunidad, algo que se vende de terror pero es más complejo y real: Boda Negra.",
+      "cover": {
+        "filename": "Boda-Negra_thumb.jpg",
+        "localPath": "cms/data/uploads/batch-22/Boda-Negra_thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Boda-Negra_thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Boda-Negra_thumb.jpg",
+        "alt": "",
+        "bytes": 230860
+      },
+      "inlineImages": [
+        {
+          "filename": "Boda-Negra-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Boda-Negra-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Boda-Negra-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/Boda-Negra-02-1024x576.jpg",
+          "bytes": 36993
+        },
+        {
+          "filename": "Boda-Negra-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Boda-Negra-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Boda-Negra-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/Boda-Negra-01-1024x576.jpg",
+          "bytes": 35304
+        },
+        {
+          "filename": "Boda-Negra-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Boda-Negra-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Boda-Negra-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/Boda-Negra-03-1024x576.jpg",
+          "bytes": 39141
+        },
+        {
+          "filename": "Boda-Negra-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Boda-Negra-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Boda-Negra-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/Boda-Negra-04-1024x576.jpg",
+          "bytes": 39608
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Cuando la brujería y el abuso no son buen maridaje\n\nEsta semana se estrena una nueva película de género rusa, siempre una buena oportunidad para ser testigos de cómo se tratan ciertas temáticas con otros tonos. En esta oportunidad algo que se vende de terror pero es más complejo y real: ***Boda Negra***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Zhenya ha sido abandonada por Cyril, su novio. Desesperada, acude a un hechizo llamado “Boda Negra” que promete volver a unirlos. Cyril regresa, pero su amor se vuelve obsesivo y amenaza a quien se interponga entre ellos, incluida la pequeña hija de ambos. El hechizo no se detendrá al morir él en un accidente, pues nada puede separar a dos amantes unidos por el demonio."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Svyatoslav Podgaevskiy** es un cineasta reconocido en Occidente, se ha especializado en llevar a la pantalla grande una serie de relatos provenientes de mitos y supersticiones del folclore europeo, combinándolos con las fórmulas clásicas del cine hollywoodense de horror. ¿Ejemplos? *La Novia* (2017), *La Sirena* (2018) y, la última, *Baba Yaga* (2020). En esta oportunidad busca hablar sobre el abuso desde un lugar diferente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Boda-Negra-02-1024x576.jpg)\n\nDecir que Boda Negra es una película de terror es algo reduccionista. Sí: hay una bruja, fantasmas y *jumpscares*, pero lo que más terror da es la relación tóxica y violenta entre la protagonista y su pareja.\n\nElla es la típica niña buena y santa que quedó embarazada del espíritu libre y artista que es su pareja. Pero cuando ella lo descubre engañándola, él la abandona porque se «siente atrapado». La violencia que genera esa victimización y falta de cuidado emocional de **Cyril** nos mete de lleno en la motivación de **Zhenya**: aunque esté mal, queremos que lleve a cabo el gualicho porque empatizamos con ella y lo queremos ver a él en la lona.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Boda-Negra-01-1024x576.jpg)\n\nPero para poder re-enamorar (obligadamente) a su pareja ella deberá llevar a cabo un ritual desagradable en una boda, haciendo que esa pareja no tenga el «y comieron perdices» soñado que siempre se prometen en los relatos.\n\nEl gualicho hace efecto, pero Cyril se vuelve obsesivo y (más) violento. Se mete con los familiares de Zhenya, con sus amigos, conocidos… incluso con la hija de ambos. Él sólo quiere estar con ella, que ella no haga nada más, que no esté con nadie más, que sea su musa. ¿Y cuántos casos conocemos de este tipo -sin gualicho- en nuestras amistades más cercanas?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Boda-Negra-03-1024x576.jpg)\n\nBoda Negra usa el terror para hablar sobre las peores pulsiones humanas en una relación, aquellas que nos hacen querer a la otra persona como una posesión, una recompensa, una **cosa**. Y si es suficientemente incómodo ver a una mujer atrapada en un círculo de violencia con un hombre, la suma del factor «beba» termina de crear una desesperación que nos hace preocuparnos a cada momento.\n\nLa película no ofrece mucho más, hacia el final todo vuelve al plano de lo místico, ficcional y metafísico, con las fórmulas de siempre para generar terror… pero nada termina siendo más incómodo y desesperante que la realidad.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Boda-Negra-04-1024x576.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Cuando la brujería y el abuso no son buen maridaje\n\nEsta semana se estrena una nueva película de género rusa, siempre una buena oportunidad para ser testigos de cómo se tratan ciertas temáticas con otros tonos. En esta oportunidad algo que se vende de terror pero es más complejo y real: ***Boda Negra***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Zhenya ha sido abandonada por Cyril, su novio. Desesperada, acude a un hechizo llamado “Boda Negra” que promete volver a unirlos. Cyril regresa, pero su amor se vuelve obsesivo y amenaza a quien se interponga entre ellos, incluida la pequeña hija de ambos. El hechizo no se detendrá al morir él en un accidente, pues nada puede separar a dos amantes unidos por el demonio."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Svyatoslav Podgaevskiy** es un cineasta reconocido en Occidente, se ha especializado en llevar a la pantalla grande una serie de relatos provenientes de mitos y supersticiones del folclore europeo, combinándolos con las fórmulas clásicas del cine hollywoodense de horror. ¿Ejemplos? *La Novia* (2017), *La Sirena* (2018) y, la última, *Baba Yaga* (2020). En esta oportunidad busca hablar sobre el abuso desde un lugar diferente.\n\n![]({{INLINE_IMAGE:Boda-Negra-02-1024x576.jpg}})\n\nDecir que Boda Negra es una película de terror es algo reduccionista. Sí: hay una bruja, fantasmas y *jumpscares*, pero lo que más terror da es la relación tóxica y violenta entre la protagonista y su pareja.\n\nElla es la típica niña buena y santa que quedó embarazada del espíritu libre y artista que es su pareja. Pero cuando ella lo descubre engañándola, él la abandona porque se «siente atrapado». La violencia que genera esa victimización y falta de cuidado emocional de **Cyril** nos mete de lleno en la motivación de **Zhenya**: aunque esté mal, queremos que lleve a cabo el gualicho porque empatizamos con ella y lo queremos ver a él en la lona.\n\n![]({{INLINE_IMAGE:Boda-Negra-01-1024x576.jpg}})\n\nPero para poder re-enamorar (obligadamente) a su pareja ella deberá llevar a cabo un ritual desagradable en una boda, haciendo que esa pareja no tenga el «y comieron perdices» soñado que siempre se prometen en los relatos.\n\nEl gualicho hace efecto, pero Cyril se vuelve obsesivo y (más) violento. Se mete con los familiares de Zhenya, con sus amigos, conocidos… incluso con la hija de ambos. Él sólo quiere estar con ella, que ella no haga nada más, que no esté con nadie más, que sea su musa. ¿Y cuántos casos conocemos de este tipo -sin gualicho- en nuestras amistades más cercanas?\n\n![]({{INLINE_IMAGE:Boda-Negra-03-1024x576.jpg}})\n\nBoda Negra usa el terror para hablar sobre las peores pulsiones humanas en una relación, aquellas que nos hacen querer a la otra persona como una posesión, una recompensa, una **cosa**. Y si es suficientemente incómodo ver a una mujer atrapada en un círculo de violencia con un hombre, la suma del factor «beba» termina de crear una desesperación que nos hace preocuparnos a cada momento.\n\nLa película no ofrece mucho más, hacia el final todo vuelve al plano de lo místico, ficcional y metafísico, con las fórmulas de siempre para generar terror… pero nada termina siendo más incómodo y desesperante que la realidad.\n\n![]({{INLINE_IMAGE:Boda-Negra-04-1024x576.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 12376,
+      "title": "Matrix Resurrecciones: Deja Vú eterno",
+      "slug": "matrix-resurrecciones-deja-vu-eterno",
+      "originalUrl": "https://elian.neftis.tv/cine/matrix-resurrecciones-deja-vu-eterno/",
+      "publishedAt": "2021-12-23T20:27:00.000Z",
+      "createdAt": "2021-12-23T20:27:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Carrie-Anne Moss",
+          "slug": "carrie-anne-moss"
+        },
+        {
+          "name": "John Wick",
+          "slug": "john-wick"
+        },
+        {
+          "name": "Jonathan Groff",
+          "slug": "jonathan-groff"
+        },
+        {
+          "name": "Keanu Reeves",
+          "slug": "keanu-reeves"
+        },
+        {
+          "name": "Lana Wachowski",
+          "slug": "lana-wachowski"
+        },
+        {
+          "name": "Matrix Resurrecciones",
+          "slug": "matrix-resurrecciones"
+        },
+        {
+          "name": "Morpheus",
+          "slug": "morpheus"
+        },
+        {
+          "name": "Neal Patrick Harris",
+          "slug": "neal-patrick-harris"
+        },
+        {
+          "name": "Neo",
+          "slug": "neo"
+        },
+        {
+          "name": "Thomas Anderson",
+          "slug": "thomas-anderson"
+        },
+        {
+          "name": "Trinity",
+          "slug": "trinity"
+        },
+        {
+          "name": "Yahya Abdul-Mateen II",
+          "slug": "yahya-abdul-mateen-ii"
+        }
+      ],
+      "description": "Volver a entrar en la madriguera del conejo Lo dijo Joaquín Sabina «al lugar donde has sido feliz, no debieras tratar de volver». Thomas Anderson desoye esto y vuelve a tomar la pastilla roja en la cuarta parte de Matrix.",
+      "cover": {
+        "filename": "matrix-resurrecciones-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-22/matrix-resurrecciones-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/matrix-resurrecciones-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/matrix-resurrecciones-thumb.jpg",
+        "alt": "",
+        "bytes": 368164
+      },
+      "inlineImages": [
+        {
+          "filename": "matrix-resurrecciones-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/matrix-resurrecciones-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/matrix-resurrecciones-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/matrix-resurrecciones-03-1024x576.jpg",
+          "bytes": 125545
+        },
+        {
+          "filename": "matrix-resurrecciones-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/matrix-resurrecciones-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/matrix-resurrecciones-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/matrix-resurrecciones-02-1024x576.jpg",
+          "bytes": 63121
+        },
+        {
+          "filename": "matrix-resurrecciones-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/matrix-resurrecciones-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/matrix-resurrecciones-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/matrix-resurrecciones-04-1024x576.jpg",
+          "bytes": 103931
+        },
+        {
+          "filename": "matrix-resurrecciones-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/matrix-resurrecciones-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/matrix-resurrecciones-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/matrix-resurrecciones-01-1024x576.jpg",
+          "bytes": 45963
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Volver a entrar en la madriguera del conejo\n\nLo dijo Joaquín Sabina «al lugar donde has sido feliz, no debieras tratar de volver». Thomas Anderson desoye esto y vuelve a tomar la pastilla roja en la cuarta parte de Matrix.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En Matrix Resurrecciones, regresa a un mundo de dos realidades: una, la vida cotidiana; la otra, lo que hay detrás. Para descubrir si su realidad es una construcción física o mental, para conocerse verdaderamente a sí mismo, el Sr. Anderson tendrá que elegir por seguir al conejo blanco una vez más. Y si Thomas… Neo… ha aprendido algo, es que la elección, aunque es una ilusión, sigue siendo la única forma de salir o entrar en la Matrix. Por supuesto, Neo ya sabe lo que tiene que hacer. Pero lo que aún no sabe es que la Matrix es más fuerte, más segura y más peligrosa que nunca. Déjà Vu."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Luego de más de veinte años, volvemos a la Matrix. A ese lugar que modificó para siempre el cine de entretenimiento occidental, la película que durante años vivió en el futuro. Y con una de sus directoras originales (**Lana Wachowski**) en la silla principal, es momento de comprobar si está o no a la altura.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/matrix-resurrecciones-03-1024x576.jpg)\n\nLa segunda y tercera parte buscaban meterse más y más en los conceptos del lado de la programación. Y así arranca esta segunda parte, con un modal (una instancia que no se encuentra «productiva / a la vista de todo el mundo» en un servidor) desde donde nace una nueva instancia de **Morpheus**, interpretado ahora por **Yahya Abdul-Mateen II**.\n\n¿La verdad que descubrimos? Neo sigue vivo. Volvió a la fuente. Retornó a un mundo agridulce y repetitivo. Pero la Matrix no es igual a la que conocemos, es una nueva iteración más triste y melancólica. Y allí vive **Thomas Anderson** (**Keanu Reeves**) que ahora es un desarrollador de videojuegos con un gran éxito hace años: la trilogía de The Matrix.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/matrix-resurrecciones-02-1024x576.jpg)\n\nEl primer acto (algo extenso) repite los tropos de la primera parte de la trilogía original, pero haciéndolo de manera consciente. TODO EL PRIMER ACTO ES UNA GRAN PARODIA: se hacen chistes constantes que rompen la cuarta pared, se habla de Warner intentando hacer una cuarta parte del juego aunque sus creadores originales quieran o no, se oficializa la mercadotecnia alrededor del MKT de la marca de Matrix… es sin dudas la parte más divertida en donde no sabemos si Thomas está demente o no.\n\nLuego, esa autoconsciencia se pone algo burda (mostrando fragmentos de la trilogía original en las paredes) y todo se va perdiendo mientras entendemos de qué va esto: es una historia de amor. No es nada más y nada menos que ello: la búsqueda de Neo por **Trinity** (**Carrie-Anne Moss**). Ellos se viven encontrando en esta nueva Matrix (dato de color: quien hace de marido de ella es el director de **John Wick**) y luego de ser despertado, Romeo quiere salvar a su Julieta.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/matrix-resurrecciones-04-1024x576.jpg)\n\nEntre el segundo y tercer acto (claramente inferiores al primero) se cae en una suerte de confusión general basada en ciertas arbitrariedades del guion. Personajes que regresan pero en otra carne, otros que sufrieron el paso del tiempo, nuevas reglas en la guerra entre máquinas y humanos… ¿pero donde está el gran problema? Matrix Resurrecciones no innova en nada.\n\nNi gráficamente, ni a nivel de ideas de guion, esta nueva entrega se traiciona a sí misma al no hacerse cargo de su legado: Matrix es algo que sorprende siempre.\n\n**Neal Patrick Harris** y **Jonathan Groff** están muy correctos en sus papeles a pesar de estar algo atados a lo que pida la historia.\n\nVolver siempre es complicado, más luego de tantos años. Pero desmotiva no ver a Neo peleando (luego de verlo brillar como Wick), tan poca participación de Trinity, tan repetitivo y arbitrario todo a nivel relato… capaz todo es una suerte de profecía autocumplida en donde si Lana no la dirigía alguien más lo iba a ser, le guste o no.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/matrix-resurrecciones-01-1024x576.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Volver a entrar en la madriguera del conejo\n\nLo dijo Joaquín Sabina «al lugar donde has sido feliz, no debieras tratar de volver». Thomas Anderson desoye esto y vuelve a tomar la pastilla roja en la cuarta parte de Matrix.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En Matrix Resurrecciones, regresa a un mundo de dos realidades: una, la vida cotidiana; la otra, lo que hay detrás. Para descubrir si su realidad es una construcción física o mental, para conocerse verdaderamente a sí mismo, el Sr. Anderson tendrá que elegir por seguir al conejo blanco una vez más. Y si Thomas… Neo… ha aprendido algo, es que la elección, aunque es una ilusión, sigue siendo la única forma de salir o entrar en la Matrix. Por supuesto, Neo ya sabe lo que tiene que hacer. Pero lo que aún no sabe es que la Matrix es más fuerte, más segura y más peligrosa que nunca. Déjà Vu."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Luego de más de veinte años, volvemos a la Matrix. A ese lugar que modificó para siempre el cine de entretenimiento occidental, la película que durante años vivió en el futuro. Y con una de sus directoras originales (**Lana Wachowski**) en la silla principal, es momento de comprobar si está o no a la altura.\n\n![]({{INLINE_IMAGE:matrix-resurrecciones-03-1024x576.jpg}})\n\nLa segunda y tercera parte buscaban meterse más y más en los conceptos del lado de la programación. Y así arranca esta segunda parte, con un modal (una instancia que no se encuentra «productiva / a la vista de todo el mundo» en un servidor) desde donde nace una nueva instancia de **Morpheus**, interpretado ahora por **Yahya Abdul-Mateen II**.\n\n¿La verdad que descubrimos? Neo sigue vivo. Volvió a la fuente. Retornó a un mundo agridulce y repetitivo. Pero la Matrix no es igual a la que conocemos, es una nueva iteración más triste y melancólica. Y allí vive **Thomas Anderson** (**Keanu Reeves**) que ahora es un desarrollador de videojuegos con un gran éxito hace años: la trilogía de The Matrix.\n\n![]({{INLINE_IMAGE:matrix-resurrecciones-02-1024x576.jpg}})\n\nEl primer acto (algo extenso) repite los tropos de la primera parte de la trilogía original, pero haciéndolo de manera consciente. TODO EL PRIMER ACTO ES UNA GRAN PARODIA: se hacen chistes constantes que rompen la cuarta pared, se habla de Warner intentando hacer una cuarta parte del juego aunque sus creadores originales quieran o no, se oficializa la mercadotecnia alrededor del MKT de la marca de Matrix… es sin dudas la parte más divertida en donde no sabemos si Thomas está demente o no.\n\nLuego, esa autoconsciencia se pone algo burda (mostrando fragmentos de la trilogía original en las paredes) y todo se va perdiendo mientras entendemos de qué va esto: es una historia de amor. No es nada más y nada menos que ello: la búsqueda de Neo por **Trinity** (**Carrie-Anne Moss**). Ellos se viven encontrando en esta nueva Matrix (dato de color: quien hace de marido de ella es el director de **John Wick**) y luego de ser despertado, Romeo quiere salvar a su Julieta.\n\n![]({{INLINE_IMAGE:matrix-resurrecciones-04-1024x576.jpg}})\n\nEntre el segundo y tercer acto (claramente inferiores al primero) se cae en una suerte de confusión general basada en ciertas arbitrariedades del guion. Personajes que regresan pero en otra carne, otros que sufrieron el paso del tiempo, nuevas reglas en la guerra entre máquinas y humanos… ¿pero donde está el gran problema? Matrix Resurrecciones no innova en nada.\n\nNi gráficamente, ni a nivel de ideas de guion, esta nueva entrega se traiciona a sí misma al no hacerse cargo de su legado: Matrix es algo que sorprende siempre.\n\n**Neal Patrick Harris** y **Jonathan Groff** están muy correctos en sus papeles a pesar de estar algo atados a lo que pida la historia.\n\nVolver siempre es complicado, más luego de tantos años. Pero desmotiva no ver a Neo peleando (luego de verlo brillar como Wick), tan poca participación de Trinity, tan repetitivo y arbitrario todo a nivel relato… capaz todo es una suerte de profecía autocumplida en donde si Lana no la dirigía alguien más lo iba a ser, le guste o no.\n\n![]({{INLINE_IMAGE:matrix-resurrecciones-01-1024x576.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 12367,
+      "title": "Spider-Man: Sin Camino a Casa – Algo nuevo, algo azul y algo usado",
+      "slug": "spider-man-sin-camino-a-casa-algo-nuevo-algo-azul-y-algo-usado",
+      "originalUrl": "https://elian.neftis.tv/cine/spider-man-sin-camino-a-casa-algo-nuevo-algo-azul-y-algo-usado/",
+      "publishedAt": "2021-12-16T19:44:00.000Z",
+      "createdAt": "2021-12-16T19:44:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Alfred Molina",
+          "slug": "alfred-molina"
+        },
+        {
+          "name": "Andrew Garfield",
+          "slug": "andrew-garfield"
+        },
+        {
+          "name": "Benedict Cumberbatch",
+          "slug": "benedict-cumberbatch"
+        },
+        {
+          "name": "Dock Ock",
+          "slug": "dock-ock"
+        },
+        {
+          "name": "Doctor Connors",
+          "slug": "doctor-connors"
+        },
+        {
+          "name": "Doctor Strange",
+          "slug": "doctor-strange"
+        },
+        {
+          "name": "Electro",
+          "slug": "electro"
+        },
+        {
+          "name": "Jamie Foxx",
+          "slug": "jamie-foxx"
+        },
+        {
+          "name": "John Watts",
+          "slug": "john-watts"
+        },
+        {
+          "name": "Marc Webb",
+          "slug": "marc-webb"
+        },
+        {
+          "name": "marvel",
+          "slug": "marvel"
+        },
+        {
+          "name": "marvel comics",
+          "slug": "marvel-comics"
+        },
+        {
+          "name": "MCU",
+          "slug": "mcu"
+        },
+        {
+          "name": "Norman Osborn",
+          "slug": "norman-osborn"
+        },
+        {
+          "name": "peter parker",
+          "slug": "peter-parker"
+        },
+        {
+          "name": "Rhys Ifans",
+          "slug": "rhys-ifans"
+        },
+        {
+          "name": "Sam Raimi",
+          "slug": "sam-raimi"
+        },
+        {
+          "name": "Sandman",
+          "slug": "sandman"
+        },
+        {
+          "name": "Sin Camino a Casa",
+          "slug": "sin-camino-a-casa"
+        },
+        {
+          "name": "spider-man",
+          "slug": "spider-man"
+        },
+        {
+          "name": "Spider-Man: Sin Camino a Casa",
+          "slug": "spider-man-sin-camino-a-casa"
+        },
+        {
+          "name": "Thomas Haden Church",
+          "slug": "thomas-haden-church"
+        },
+        {
+          "name": "Tobey Maguire",
+          "slug": "tobey-maguire"
+        },
+        {
+          "name": "Tom Holland",
+          "slug": "tom-holland"
+        },
+        {
+          "name": "William Dafoe",
+          "slug": "william-dafoe"
+        }
+      ],
+      "description": "El 16 de Diciembre se desprende el velo dónde todas y todos podrán saber si el hype y las teorías eran reales o no… se estrena la tercera parte en solitario de Spidey, y nada será lo mismo.",
+      "cover": {
+        "filename": "spider-man-sin-camino-a-casa_thumb.jpg",
+        "localPath": "cms/data/uploads/batch-22/spider-man-sin-camino-a-casa_thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/spider-man-sin-camino-a-casa_thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/spider-man-sin-camino-a-casa_thumb.jpg",
+        "alt": "",
+        "bytes": 230877
+      },
+      "inlineImages": [
+        {
+          "filename": "spider-man-sin-camino-a-casa04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/spider-man-sin-camino-a-casa04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/spider-man-sin-camino-a-casa04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/spider-man-sin-camino-a-casa04-1024x576.jpg",
+          "bytes": 100954
+        },
+        {
+          "filename": "spider-man-sin-camino-a-casa02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/spider-man-sin-camino-a-casa02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/spider-man-sin-camino-a-casa02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/spider-man-sin-camino-a-casa02-1024x576.jpg",
+          "bytes": 132933
+        },
+        {
+          "filename": "spider-man-sin-camino-a-casa03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/spider-man-sin-camino-a-casa03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/spider-man-sin-camino-a-casa03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/spider-man-sin-camino-a-casa03-1024x576.jpg",
+          "bytes": 114878
+        },
+        {
+          "filename": "spider-man-sin-camino-a-casa01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/spider-man-sin-camino-a-casa01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/spider-man-sin-camino-a-casa01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/spider-man-sin-camino-a-casa01-1024x576.jpg",
+          "bytes": 97416
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Witzy witzy araña subió su telaraña, vino el fandom y se la llevó\n\nEl 16 de Diciembre se desprende el velo dónde todas y todos podrán saber si el hype y las teorías eran reales o no… se estrena la tercera parte en solitario de Spidey, y nada será lo mismo.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Tras descubrirse la identidad secreta de Peter Parker como Spider-Man, la vida del joven se vuelve una locura. Peter decide pedirle ayuda a Doctor Strange para recuperar su vida. Pero algo sale mal y provoca una fractura en el multiverso."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Algo importantes antes de arrancar: ***esto no tiene spoilers***.\n\nEl cierre de la trilogía en solitario de **Spider-Man** (**Tom Holland**) viene a establecer las bases de un nuevo Peter Parker luego de varias pérdidas que tuvo: primero perdió a su mentor **Iron Man**, y ahora su identidad secreta luego que **Mysterio** la revele al mundo en el final de la segunda película.\n\n**John Watts** repite la dirección, en una cinta abundante en su metraje y que mecha con personajes y villanos de las anteriores representaciones del arácnido.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/spider-man-sin-camino-a-casa04-1024x576.jpg)\n\nPorque como vimos en los trailers antes del estreno regresan **Norman Osborn** (**William Dafoe**), el **Dock Ock** (**Alfred Molina**), y **Sandman** (**Thomas Haden Church**) de la trilogía de películas dirigidas por **Sam Raimi** (que pronto estrenará su puesto como director en el MCU con la segunda parte de Doctor Strange) y en donde **Tobey Maguire** ejerció de Spider-Man. Por parte de la segunda representación del Amistoso Vecino, dirigidas por **Marc Webb** y protagonizadas por **Andrew Garfield** vuelven: el **Doctor Connors** (**Rhys Ifans**) y Electro (**Jamie Foxx**).\n\nAsí que nuestro protagonista tendrá que enfrentarse a villanos que desconoce, mientras intenta entender el concepto del multiverso que se abrió producto de un fallido conjuro realizado por Strange para que la gente olvide la identidad de Peter Parker / Spider-Man.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/spider-man-sin-camino-a-casa02-1024x576.jpg)\n\nLa película es más un evento que una película en sí misma. Y debe ser analizada como tal.\n\nLuego de los eventos de **Avengers: Endgame**, es la primera película del MCU que está hecha para vitorear a la tribuna. La cantidad de *easter-eggs*, cameos, situaciones épicas y momentos fundacionales es inmensa y parece haber sido medida milimétricamente.\n\nEstamos frente a uno de los productos Marvel más ambiciosos y de relojería suiza que vamos a encontrar por estos tiempos. ¿Pero cómo se estructuran esos villanos de otros tonos con este MCU? Ahí está el gancho: todo busca hacer confluir en una situación que apele a la nostalgia, pero a la vez ayude a hacer crecer al personaje de Peter. Y vaya si lo logra…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/spider-man-sin-camino-a-casa03-1024x576.jpg)\n\nPorque no olvidemos que todo esto gira alrededor al Spider-Man de Holland. Ese mismo que vimos siempre estar amparado bajo la tutela de Tony Stark, aquel sobre cual desconocemos a su tío Ben, que tuvo que aprender a vivir en un mundo donde perdió 5 años de su vida…\n\nSu tia **May, Happy, Ned y MJ**… su mundo se ve inmiscuido en este desbarajuste multiversal que va a tener grandes consecuencias para el futuro.\n\n**Benedict Cumberbatch** con su Doctor actúa como el nexo entre lo que ocurre internamente con el personaje de Peter al descubrirse su identidad y el universo gigante de posibilidades frente a él una vez que se mete de lleno en la aventura. El enfrentamiento que tendrán ambos, será usado por las profesoras de matemáticas para justificar que es importante aprenderlas.\n\nSpider-Man: Sin Camino a Casa es una película para ver en el cine, discutir y encontrarle mil elementos comiqueros. Además, es difícil de contar sin spoilear. Así que si llegaron hasta el final de este texto indemnes: corran al cine y emociónense como este servidor.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/spider-man-sin-camino-a-casa01-1024x576.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Witzy witzy araña subió su telaraña, vino el fandom y se la llevó\n\nEl 16 de Diciembre se desprende el velo dónde todas y todos podrán saber si el hype y las teorías eran reales o no… se estrena la tercera parte en solitario de Spidey, y nada será lo mismo.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Tras descubrirse la identidad secreta de Peter Parker como Spider-Man, la vida del joven se vuelve una locura. Peter decide pedirle ayuda a Doctor Strange para recuperar su vida. Pero algo sale mal y provoca una fractura en el multiverso."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Algo importantes antes de arrancar: ***esto no tiene spoilers***.\n\nEl cierre de la trilogía en solitario de **Spider-Man** (**Tom Holland**) viene a establecer las bases de un nuevo Peter Parker luego de varias pérdidas que tuvo: primero perdió a su mentor **Iron Man**, y ahora su identidad secreta luego que **Mysterio** la revele al mundo en el final de la segunda película.\n\n**John Watts** repite la dirección, en una cinta abundante en su metraje y que mecha con personajes y villanos de las anteriores representaciones del arácnido.\n\n![]({{INLINE_IMAGE:spider-man-sin-camino-a-casa04-1024x576.jpg}})\n\nPorque como vimos en los trailers antes del estreno regresan **Norman Osborn** (**William Dafoe**), el **Dock Ock** (**Alfred Molina**), y **Sandman** (**Thomas Haden Church**) de la trilogía de películas dirigidas por **Sam Raimi** (que pronto estrenará su puesto como director en el MCU con la segunda parte de Doctor Strange) y en donde **Tobey Maguire** ejerció de Spider-Man. Por parte de la segunda representación del Amistoso Vecino, dirigidas por **Marc Webb** y protagonizadas por **Andrew Garfield** vuelven: el **Doctor Connors** (**Rhys Ifans**) y Electro (**Jamie Foxx**).\n\nAsí que nuestro protagonista tendrá que enfrentarse a villanos que desconoce, mientras intenta entender el concepto del multiverso que se abrió producto de un fallido conjuro realizado por Strange para que la gente olvide la identidad de Peter Parker / Spider-Man.\n\n![]({{INLINE_IMAGE:spider-man-sin-camino-a-casa02-1024x576.jpg}})\n\nLa película es más un evento que una película en sí misma. Y debe ser analizada como tal.\n\nLuego de los eventos de **Avengers: Endgame**, es la primera película del MCU que está hecha para vitorear a la tribuna. La cantidad de *easter-eggs*, cameos, situaciones épicas y momentos fundacionales es inmensa y parece haber sido medida milimétricamente.\n\nEstamos frente a uno de los productos Marvel más ambiciosos y de relojería suiza que vamos a encontrar por estos tiempos. ¿Pero cómo se estructuran esos villanos de otros tonos con este MCU? Ahí está el gancho: todo busca hacer confluir en una situación que apele a la nostalgia, pero a la vez ayude a hacer crecer al personaje de Peter. Y vaya si lo logra…\n\n![]({{INLINE_IMAGE:spider-man-sin-camino-a-casa03-1024x576.jpg}})\n\nPorque no olvidemos que todo esto gira alrededor al Spider-Man de Holland. Ese mismo que vimos siempre estar amparado bajo la tutela de Tony Stark, aquel sobre cual desconocemos a su tío Ben, que tuvo que aprender a vivir en un mundo donde perdió 5 años de su vida…\n\nSu tia **May, Happy, Ned y MJ**… su mundo se ve inmiscuido en este desbarajuste multiversal que va a tener grandes consecuencias para el futuro.\n\n**Benedict Cumberbatch** con su Doctor actúa como el nexo entre lo que ocurre internamente con el personaje de Peter al descubrirse su identidad y el universo gigante de posibilidades frente a él una vez que se mete de lleno en la aventura. El enfrentamiento que tendrán ambos, será usado por las profesoras de matemáticas para justificar que es importante aprenderlas.\n\nSpider-Man: Sin Camino a Casa es una película para ver en el cine, discutir y encontrarle mil elementos comiqueros. Además, es difícil de contar sin spoilear. Así que si llegaron hasta el final de este texto indemnes: corran al cine y emociónense como este servidor.\n\n![]({{INLINE_IMAGE:spider-man-sin-camino-a-casa01-1024x576.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 12335,
+      "title": "Amor sin barreras: el sentimiento nostálgico del cine",
+      "slug": "amor-sin-barreras-el-sentimiento-nostalgico-del-cine",
+      "originalUrl": "https://elian.neftis.tv/cine/amor-sin-barreras-el-sentimiento-nostalgico-del-cine/",
+      "publishedAt": "2021-12-09T20:07:00.000Z",
+      "createdAt": "2021-12-09T20:07:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "amor sin barreras",
+          "slug": "amor-sin-barreras"
+        },
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "musical",
+          "slug": "musical"
+        },
+        {
+          "name": "musicales",
+          "slug": "musicales"
+        },
+        {
+          "name": "steven spielberg",
+          "slug": "steven-spielberg"
+        },
+        {
+          "name": "west side story",
+          "slug": "west-side-story"
+        }
+      ],
+      "description": "A finales de los años 50s apareció un musical en Broadway que se volvió icónico, haciendo que en 1961 se estrenara su versión cinematográfica para convertirse en un clásico total que varios realizadores y realizadoras tienen entre sus referentes. Vuelve Amor sin barreras (West Side Story), dirigida por Steven Spielberg.",
+      "cover": {
+        "filename": "amor-sin-barreras-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-22/amor-sin-barreras-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/amor-sin-barreras-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/amor-sin-barreras-thumb.jpg",
+        "alt": "",
+        "bytes": 222613
+      },
+      "inlineImages": [
+        {
+          "filename": "amor-sin-barreras04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/amor-sin-barreras04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/amor-sin-barreras04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/amor-sin-barreras04-1024x576.jpg",
+          "bytes": 153721
+        },
+        {
+          "filename": "amor-sin-barreras02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/amor-sin-barreras02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/amor-sin-barreras02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/amor-sin-barreras02-1024x576.jpg",
+          "bytes": 98287
+        },
+        {
+          "filename": "amor-sin-barreras01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/amor-sin-barreras01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/amor-sin-barreras01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/amor-sin-barreras01-1024x576.jpg",
+          "bytes": 116390
+        },
+        {
+          "filename": "amor-sin-barreras03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/amor-sin-barreras03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/amor-sin-barreras03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/amor-sin-barreras03-1024x576.jpg",
+          "bytes": 150095
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Steven Spielberg vuelve a la dirección con la remake de un clásico\n\nA finales de los años 50s apareció un musical en Broadway que se volvió icónico, haciendo que en 1961 se estrenara su versión cinematográfica para convertirse en un clásico total que varios realizadores y realizadoras tienen entre sus referentes. Vuelve ***Amor sin barreras*** (***West Side Story***), dirigida por **Steven Spielberg**.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Dos adolescentes de diferentes raíces étnicas se enamoran en la ciudad de Nueva York de los años 50. Nueva versión del legendario musical West Side Story sobre el enfrentamiento entre dos bandas callejeras de Nueva York, adaptación de una famosa obra de teatro de Broadway."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hablar de Amor sin Barreras es hablar de nostalgia y melancolía. Lo bueno, lo dulce, lo malo y lo amargo de algo que ya no existe. Ni los edificios bombardeados del barrio, ni ese regusto artesanal por el cine que existía en los 60s.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/amor-sin-barreras04-1024x576.jpg)\n\nSteven Spielberg lo tiene claro, sabía porqué elegía esta remake para volver a la dirección. En sus palabras:"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "*“Me encanta la película original hecha por Robert Wise con Jerome Robbins. Wise fue un amigo cercano durante muchos, muchos años, y hablé con él sobre la película hasta la saciedad. Y Walter Mirisch, que produjo Amor sin barreras [1961], es otro querido amigo que me contó todo tipo de grandes historias sobre la realización de la película”*"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "*“Tienes que pedirte a ti mismo, una y otra vez, una justificación para pisar lo que se siente como terreno sagrado. Todos lo hicimos. El riesgo que conlleva este proyecto no se nos escapa, pero todos los involucrados ingresaron a él con tremendo amor y respeto, rayando en la reverencia, por la obra y obviamente por sus legendarios creadores. De todas formas, también sabíamos que teníamos que hacer una película para nuestro tiempo y hacerla con una comprensión contemporánea, y con los valores contemporáneos a los que nos suscribimos”*"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Equipo que gana no se toca, y clásico total es difícil entrarle. Pero en este caso, Spielberg se calzó los guantes y decidió mantener mucho de la original, pero a la vez agregando su impronta realizativa de otro nivel.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/amor-sin-barreras02-1024x576.jpg)\n\nVer los movimientos de cámara, los tiempos del montaje, los detalles, las trucas… es una película en la que el director decide recordarnos en la cara porqué es considerado uno de los grandes artistas del siglo XX y XXI…\n\nCada momento tiene su razón, cada silencio, ritmo, transición, CADA UNO de los elementos audiovisuales se notan estratégicamente pensados para lo que se está contando.\n\nY a no olvidarse del tema de la música… cada nota enaltece lo que se muestra. Y no es para menos, es meterse con un clásico. Dice el director:"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "*“Esta película es probablemente la más intimidante de mi carrera. Amor sin barreras es, posiblemente, la mejor banda sonora jamás escrita para el teatro”*"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "*“Es muy intimidante tomar una obra maestra y hacerla a través de diferentes ojos y sensibilidades, sin comprometer la integridad de lo que generalmente se considera la mejor música jamás escrita para el teatro. Pero creo que las grandes historias deben contarse una y otra vez, en parte para reflejar en el trabajo las diferentes perspectivas y los distintos momentos en el tiempo”*"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/amor-sin-barreras01-1024x576.jpg)\n\nAdentrarse en la experiencia es volver al cine de antaño, que se toma su tiempo para contar las cosas, que no apura el ritmo si no es menester hacerlo. Es poder entender cada razón de cada personaje.\n\nEl cast se centra en caras no tan conocidas, permite la frescura pero pueden sentirse algo faltos de técnica y verosímil.\n\nEn el caso de las decisiones estéticas, se extraña muchísimo la saturación de los colores de la original, donde estallaban en notas de rojos, amarillos y azules, y que acá se ven apagados y desaturados por la propuesta del director.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/amor-sin-barreras03-1024x576.jpg)\n\nEsta versión en clave de xenofobia de *Romeo y Julieta* sigue siendo cautivante. Será por sus raíces atávicas, sus grandes temas, cierta inocencia… pero lo cierto es que nos atraviesa. Quizás sea la mano de un director que sabe donde y cómo contar. Quizás sea porque no hay nada mas hermoso y terrible que una gran historia de amor. O quizás simplemente que tengamos ganas de sentarnos en la butaca a maravillarnos con un bonito espectáculo de luces y colores.\n\nY para cerrar, las palabras de su director:"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "*“Lo maravilloso de esta historia es que, no importa cuánto cambie el mundo que nos rodea, las lecciones y conocimientos que nos ofrece no cambian. Es una historia que ha cautivado al público durante décadas porque no es solo una historia de amor, sino también un trabajo culturalmente significativo con una premisa central, que el amor trasciende los prejuicios y la intolerancia, que no ha perdido su relevancia con el tiempo”*"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "*«Amor sin barreras significa mucho para muchos, y estoy encantado de tener esta oportunidad de darle nueva vida y compartirla con una nueva audiencia»*"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Steven Spielberg vuelve a la dirección con la remake de un clásico\n\nA finales de los años 50s apareció un musical en Broadway que se volvió icónico, haciendo que en 1961 se estrenara su versión cinematográfica para convertirse en un clásico total que varios realizadores y realizadoras tienen entre sus referentes. Vuelve ***Amor sin barreras*** (***West Side Story***), dirigida por **Steven Spielberg**.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Dos adolescentes de diferentes raíces étnicas se enamoran en la ciudad de Nueva York de los años 50. Nueva versión del legendario musical West Side Story sobre el enfrentamiento entre dos bandas callejeras de Nueva York, adaptación de una famosa obra de teatro de Broadway."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hablar de Amor sin Barreras es hablar de nostalgia y melancolía. Lo bueno, lo dulce, lo malo y lo amargo de algo que ya no existe. Ni los edificios bombardeados del barrio, ni ese regusto artesanal por el cine que existía en los 60s.\n\n![]({{INLINE_IMAGE:amor-sin-barreras04-1024x576.jpg}})\n\nSteven Spielberg lo tiene claro, sabía porqué elegía esta remake para volver a la dirección. En sus palabras:"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "*“Me encanta la película original hecha por Robert Wise con Jerome Robbins. Wise fue un amigo cercano durante muchos, muchos años, y hablé con él sobre la película hasta la saciedad. Y Walter Mirisch, que produjo Amor sin barreras [1961], es otro querido amigo que me contó todo tipo de grandes historias sobre la realización de la película”*"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "*“Tienes que pedirte a ti mismo, una y otra vez, una justificación para pisar lo que se siente como terreno sagrado. Todos lo hicimos. El riesgo que conlleva este proyecto no se nos escapa, pero todos los involucrados ingresaron a él con tremendo amor y respeto, rayando en la reverencia, por la obra y obviamente por sus legendarios creadores. De todas formas, también sabíamos que teníamos que hacer una película para nuestro tiempo y hacerla con una comprensión contemporánea, y con los valores contemporáneos a los que nos suscribimos”*"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Equipo que gana no se toca, y clásico total es difícil entrarle. Pero en este caso, Spielberg se calzó los guantes y decidió mantener mucho de la original, pero a la vez agregando su impronta realizativa de otro nivel.\n\n![]({{INLINE_IMAGE:amor-sin-barreras02-1024x576.jpg}})\n\nVer los movimientos de cámara, los tiempos del montaje, los detalles, las trucas… es una película en la que el director decide recordarnos en la cara porqué es considerado uno de los grandes artistas del siglo XX y XXI…\n\nCada momento tiene su razón, cada silencio, ritmo, transición, CADA UNO de los elementos audiovisuales se notan estratégicamente pensados para lo que se está contando.\n\nY a no olvidarse del tema de la música… cada nota enaltece lo que se muestra. Y no es para menos, es meterse con un clásico. Dice el director:"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "*“Esta película es probablemente la más intimidante de mi carrera. Amor sin barreras es, posiblemente, la mejor banda sonora jamás escrita para el teatro”*"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "*“Es muy intimidante tomar una obra maestra y hacerla a través de diferentes ojos y sensibilidades, sin comprometer la integridad de lo que generalmente se considera la mejor música jamás escrita para el teatro. Pero creo que las grandes historias deben contarse una y otra vez, en parte para reflejar en el trabajo las diferentes perspectivas y los distintos momentos en el tiempo”*"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:amor-sin-barreras01-1024x576.jpg}})\n\nAdentrarse en la experiencia es volver al cine de antaño, que se toma su tiempo para contar las cosas, que no apura el ritmo si no es menester hacerlo. Es poder entender cada razón de cada personaje.\n\nEl cast se centra en caras no tan conocidas, permite la frescura pero pueden sentirse algo faltos de técnica y verosímil.\n\nEn el caso de las decisiones estéticas, se extraña muchísimo la saturación de los colores de la original, donde estallaban en notas de rojos, amarillos y azules, y que acá se ven apagados y desaturados por la propuesta del director.\n\n![]({{INLINE_IMAGE:amor-sin-barreras03-1024x576.jpg}})\n\nEsta versión en clave de xenofobia de *Romeo y Julieta* sigue siendo cautivante. Será por sus raíces atávicas, sus grandes temas, cierta inocencia… pero lo cierto es que nos atraviesa. Quizás sea la mano de un director que sabe donde y cómo contar. Quizás sea porque no hay nada mas hermoso y terrible que una gran historia de amor. O quizás simplemente que tengamos ganas de sentarnos en la butaca a maravillarnos con un bonito espectáculo de luces y colores.\n\nY para cerrar, las palabras de su director:"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "*“Lo maravilloso de esta historia es que, no importa cuánto cambie el mundo que nos rodea, las lecciones y conocimientos que nos ofrece no cambian. Es una historia que ha cautivado al público durante décadas porque no es solo una historia de amor, sino también un trabajo culturalmente significativo con una premisa central, que el amor trasciende los prejuicios y la intolerancia, que no ha perdido su relevancia con el tiempo”*"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "*«Amor sin barreras significa mucho para muchos, y estoy encantado de tener esta oportunidad de darle nueva vida y compartirla con una nueva audiencia»*"
+        }
+      ]
+    },
+    {
+      "wp_id": 12347,
+      "title": "36º Festival de cine de Mar del Plata – Recomendaciones",
+      "slug": "36-festival-de-cine-de-mar-del-plata-recomendaciones",
+      "originalUrl": "https://elian.neftis.tv/cine/36-festival-de-cine-de-mar-del-plata-recomendaciones/",
+      "publishedAt": "2021-11-29T18:23:00.000Z",
+      "createdAt": "2021-11-29T18:23:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "36º Festival de cine de Mar del Plata",
+          "slug": "36o-festival-de-cine-de-mar-del-plata"
+        },
+        {
+          "name": "Agustina San Martín",
+          "slug": "agustina-san-martin"
+        },
+        {
+          "name": "Álex de la Iglesia",
+          "slug": "alex-de-la-iglesia"
+        },
+        {
+          "name": "Ana Katz",
+          "slug": "ana-katz"
+        },
+        {
+          "name": "Bad luck banging or loony porn",
+          "slug": "bad-luck-banging-or-loony-porn"
+        },
+        {
+          "name": "Camila saldrá esta noche",
+          "slug": "camila-saldra-esta-noche"
+        },
+        {
+          "name": "Chema García Ibarra",
+          "slug": "chema-garcia-ibarra"
+        },
+        {
+          "name": "El perro que no calla",
+          "slug": "el-perro-que-no-calla"
+        },
+        {
+          "name": "Espíritu Sagrado",
+          "slug": "espiritu-sagrado"
+        },
+        {
+          "name": "Festival de cine de Mar del Plata",
+          "slug": "festival-de-cine-de-mar-del-plata"
+        },
+        {
+          "name": "Inés Barrionuevo",
+          "slug": "ines-barrionuevo"
+        },
+        {
+          "name": "Las noches son de los monstruos",
+          "slug": "las-noches-son-de-los-monstruos"
+        },
+        {
+          "name": "Matar a la Bestia",
+          "slug": "matar-a-la-bestia"
+        },
+        {
+          "name": "Nic Loreti",
+          "slug": "nic-loreti"
+        },
+        {
+          "name": "Punto Rojo",
+          "slug": "punto-rojo"
+        },
+        {
+          "name": "Radu Jude",
+          "slug": "radu-jude"
+        },
+        {
+          "name": "recomendaciones",
+          "slug": "recomendaciones"
+        },
+        {
+          "name": "Sebastian Perillo",
+          "slug": "sebastian-perillo"
+        },
+        {
+          "name": "Veneciafrenia",
+          "slug": "veneciafrenia"
+        }
+      ],
+      "description": "El Festival de Mar del Plata siempre es el lugar en donde encontrarse con esas películas que son tendencia en otros festivales del mundo, además de algunas sorpresas nacionales. Este es un repaso por algunas de las películas que se pasaron.",
+      "cover": {
+        "filename": "thumbnails_MDQ36.jpg",
+        "localPath": "cms/data/uploads/batch-22/thumbnails_MDQ36.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thumbnails_MDQ36.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnails_MDQ36.jpg",
+        "alt": "",
+        "bytes": 212269
+      },
+      "inlineImages": [
+        {
+          "filename": "matar_a_la_bestia01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/matar_a_la_bestia01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/matar_a_la_bestia01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/matar_a_la_bestia01-1024x576.jpg",
+          "bytes": 48390
+        },
+        {
+          "filename": "espiritu_sagrado01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/espiritu_sagrado01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/espiritu_sagrado01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/espiritu_sagrado01-1024x576.jpg",
+          "bytes": 116624
+        },
+        {
+          "filename": "camila_saldra_esta_noche01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/camila_saldra_esta_noche01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/camila_saldra_esta_noche01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/camila_saldra_esta_noche01-1024x576.jpg",
+          "bytes": 43740
+        },
+        {
+          "filename": "las_noches_son_de_los_monstruos01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/las_noches_son_de_los_monstruos01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/las_noches_son_de_los_monstruos01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/las_noches_son_de_los_monstruos01-1024x576.jpg",
+          "bytes": 50228
+        },
+        {
+          "filename": "el_perro_que_no_calla01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/el_perro_que_no_calla01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el_perro_que_no_calla01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/el_perro_que_no_calla01-1024x576.jpg",
+          "bytes": 59304
+        },
+        {
+          "filename": "punto_rojo01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/punto_rojo01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/punto_rojo01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/punto_rojo01-1024x576.jpg",
+          "bytes": 182296
+        },
+        {
+          "filename": "bad_luck_banging01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/bad_luck_banging01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/bad_luck_banging01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/bad_luck_banging01-1024x576.jpg",
+          "bytes": 80167
+        },
+        {
+          "filename": "veneciafrenia01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/veneciafrenia01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/veneciafrenia01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/veneciafrenia01-1024x576.jpg",
+          "bytes": 65577
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Del 18 al 28 de Noviembre se llevó a cabo una nueva edición del Festival de Cine de Mar del Plata.\n\nEl Festival de Mar del Plata siempre es el lugar en donde encontrarse con esas películas que son tendencia en otros festivales del mundo, además de algunas sorpresas nacionales. Este es un repaso por algunas de las películas que se pasaron.\n\n## Matar a la Bestia\n\nEmilia (**Tamara Rocca**), de 17 años, llega a un pueblo religioso en la frontera entre Argentina y Brasil. Ella está buscando a su hermano perdido hace mucho tiempo, con quien tiene asuntos oscuros e inconclusos.\nElla se queda en la selva en el hostal de su extraña tía Inés (**Ana Brun**) donde, según los rumores, una peligrosa bestia apareció hace una semana.\nEsta bestia, afirma la gente, es el espíritu de un hombre malvado que toma la forma de diferentes animales. Entre la realidad y la mitología, lo humano y lo animal, la culpa y la sexualidad, Emilia buscará confrontar su pasado.\n\nLa directora **Agustina San Martín** utiliza el paraje de la selva Argentina / Brasilera para una suerte de *coming of age* oscura y sexualizada.\n\nLos miedos de la adolescencia, los primeros golpes amorosos, el despertar sexual, la religión, la familia… todo en un clima cercano a lo que fue el NCA (Nuevo Cine Argentino) de principios del año 2000.\n\nPrometedor inicio de carrera, a pesar de contar con algunos baches en el ritmo. ¿La bestia del título? Hay que esperar al final para verla…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/matar_a_la_bestia01-1024x576.jpg)\n\n## Espíritu Sagrado\n\nMientras una investigación en curso por la misteriosa desaparición de una niña sacude a la comunidad local, José Manuel continúa con su rutina diaria. Trabaja en su modesto bar de tapas, cuida a su madre y asiste a las reuniones semanales de la asociación de ufología Ovni-Levante, donde intercambia información sobre mensajes extraterrestres y abducciones alienígenas con el resto de sus devotos miembros.\nCuando su líder muere inesperadamente, José Manuel es la única persona que conoce el secreto cósmico que podría alterar el futuro de la humanidad.\n\nLa película española de **Chema García Ibarra** es una de las gratas sorpresas del festival. Una fábula sobre la locura en tiempos de sobre-información, donde las viejas costumbres se encuentran con lo infinito de la existencia.\n\nLas teorías extraterrestres más reales (y las más alocadas) se discuten en bares y locales de antaño, con el televisor encendido y las grapas sobre las mesas. Mientras tanto, la desaparición de una niña puede ser la pieza de un rompecabezas que es por demás macabro.\n\nUna gema de esas que no hay que dejar pasar cuando llegue, una narrativa que te va envolviendo a medida que decimos «¿qué estoy viendo?», y que requiere un segundo visionado para ver las migajas desperdigadas por el suelo del metraje.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/espiritu_sagrado01-1024x576.jpg)\n\n## Camila saldrá esta noche\n\nCamila se ve obligada a mudarse a Buenos Aires cuando su abuela enferma gravemente. Deja atrás a sus amigos y una escuela secundaria pública liberal por una institución privada tradicional. El temperamento feroz pero prematuro de Camila se pone a prueba.\n\nLa directora **Inés Barrionuevo** (que ya tiene varios largometrajes en su haber como *La quietud*) lleva adelante una suerte de revolución progre que se siente más como una versión espejo seria de *Rebelde Way*. No estoy hablando peyorativamente, cada tanto aparecen relatos que cuentan lo mal que lo pasan los privilegiados que pueden exaltar sus cuerpos hegemónicos y sus crueldades de gente que tiene un plato de comida en su mesa todas las noches.\n\nEn este caso, todo se va construyendo de a poco. Con silencios, una fotografía con pocos contrastes y las miradas (literales y figurativas de sus protagonistas).\n\nUna suerte de fotografía sobre el dolor de crecer.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/camila_saldra_esta_noche01-1024x576.jpg)\n\n## Las noches son de los monstruos\n\nSol, una adolescente, se muda con su madre y el novio de ella, Gonzalo. En este pueblo, donde desde el comienzo sólo encuentra hostilidad, deberá enfrentarse al bullying de sus compañeras de colegio y al acoso de Gonzalo. Mientras deambula por las calles tratando de encontrar una salida, conocerá a una perra misteriosa y mágica con la cual entablará una relación simbiótica. Será esta perra la que sorpresivamente, aparecerá para defender a Sol hasta las últimas consecuencias.\n\nParece que este año, la historia sobre mujeres que se mudan a otro lugar y tienen que crecer a fuerza de golpes, acoso y bestias es una constante. En este caso, con un cast mucho mas reconocido, **Sebastian Perillo** (que presentó hace algunos años *Amateur*) construye algo mas mainstream.\n\nLos paisajes conurbanos se sienten argentinos, pero también internacionales. La tensión que se genera entre la protagonista y su «padrastro temporal» (**Esteban Lamothe**) es incómoda y verosímil; y en el medio de todo eso… un puma que parece estar dando vueltas por las calles.\n\nCada uno de los personajes funcionan, la fotografía (con grandes contrastes y algunas veces hasta monocromática) ayudan a generar un clima enrarecido pero a la vez reconocible. Una buena apuesta para este tipo de género.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/las_noches_son_de_los_monstruos01-1024x576.jpg)\n\n## El perro que no calla\n\nSebastián, un joven de treinta y tantos años, tiene varios trabajos temporales que van y vienen y lo presionan, y abraza el amor cada vez que encuentra la oportunidad. A través de pequeños hechos puntuales, su transformación se retrata en el contexto de un mundo que también se transforma y coquetea con un posible apocalipsis.\n\n**Ana Katz** es hoy una de las directoras más importantes de nuestro país. Ácida, precisa, observadora… navega en diferentes géneros, siempre teniendo como buque insignia el humor. Y su nueva película no escapa a eso.\n\nTodo arranca con un grupo de vecinos hartos de que el perro del protagonista ladre cuando él no está. Lo que lo lleva a renunciar y a vivir al campo en donde su mundo cambia. Quienes amen a los animales, van a empatizar mucho con lo que ocurre.\n\n¿Después? El camino de Sebastián (**Daniel Katz**, hermano de la directora) se va forjando cual si lo hubiese escrito **Joseph Campbell**, encontrando su propia voz en lugares imposibles. En el medio, se encuentra el amor, una nueva familia y una invasión extraterrestre que hace que toda la gente tenga que vivir agachada.\n\nSí… un delirio exquisito, verosímil en sus reglas, sorprendente pero a la vez muy cercano, que nos hace replantear si la vida que queremos es la que llevamos adelante día a día. Todo adornado en un potente blanco y negro, con algunos momentos experimentales en animación.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/el_perro_que_no_calla01-1024x576.jpg)\n\n## Punto Rojo\n\nDiego es un delincuente de poca monta que, solo en su coche en un descampado, participa de un concurso de trivia de Racing. Cuando un hombre cae desde el cielo sobre el capot de su coche, todo deriva en un delirio de fútbol, violencia y humor negro. La llegada de una super agente secreta lo complica todo aún más.\n\n**Nic Loreti** regresa a la cancha. Luego de *Kryptonita* (y su spin off televisivo *Nafta Super*) y *27: El club de los malditos* redobla la apuesta de lo bellamente ridículo. Con la base de lo que fue su último cortometraje *Pinball* (que desfilo por varios festivales), expande ese universo a lugares impensados. Tan impensados como Estados Unidos, la CIA, una posible bomba nuclear y un conocimiento extensivo sobre Racing Club de Avellaneda. Todo eso en 70 minutos de sorpresas sin respiro.\n\nSi buscan una apuesta al género de humor negro en el país… es por acá. Nic utiliza las herramientas que ya utilizó en gemas como *Diablo*, con personajes exagerados y muy arraigados a la cultura arrabalera. Así como en esa película, todo se va entendiendo hacia el final, donde descubrimos que la verdad puede ser ridícula pero temiblemente posible.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/punto_rojo01-1024x576.jpg)\n\n## Bad luck banging or loony porn\n\nEmi, una maestra de escuela, ve amenazada su reputación después de que se sube a Internet un video sexual personal. Obligada a encontrarse con los padres que exigen su despido, Emi se niega a rendirse. Bad luck banging or loony porn es una película en tres partes vagamente conectadas: un paseo por la ciudad de Bucarest, luego un ensayo lúdico sobre obscenidades, todo culminando, en la tercera parte, en una confrontación cómica incendiaria. Oso de Oro a la Mejor Película en la Berlinale 2021.\n\n**Radu Jude** es un director con varios títulos en su haber, en esta coproducción Croata-Rumana-Luxemburga-Republica Checa, se discuten varias cuestiones: todo arranca con un video casero porno en donde nada se censura. Se siente real, sucio y sinsentido como cualquier video de este tipo. Luego, el relato se divide en tres partes.\n\nEn el medio de esa división tripartita vemos elementos que se repiten: los barbijos y el distanciamiento social en épocas de Pandemia del COVID, la violencia social, la falta de respeto por las instituciones, la doble vara moral, la mirada del «sálvese quien pueda»…\n\nDurante la primera parte vemos la ciudad prendiéndose fuego socialmente, mientras la protagonista intenta borrar el video de internet. La segunda parte es experimental y habla sobre como interpretamos la sexualidad, mientras que la tercera es *kafkiana* en una suerte de «juicio» público que recuerda mucho a quienes estaban en contra del Aborto legal en Argentina y sus discursos, más la situación «*shame, shame, shame*» de *Game of Thrones*. Algo desprolija en esa división, es una buena película para discutir estos temas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/bad_luck_banging01-1024x576.jpg)\n\n## Veneciafrenia\n\nComo mosquitos atraídos por el faro más brillante, los turistas están apagando la luz de la ciudad más hermosa del planeta. La agonía de las últimas décadas ha desatado la ira entre los venecianos. Para frenar la invasión, algunos se han organizado, dando rienda suelta a su instinto de supervivencia.\n\n**Álex de la Iglesia** a estas alturas ha trabajado en sendos géneros, y para estas alturas podemos darnos cuenta que aunque no parezca hay una marca registrada, una huella intrínseca y propia, en cualquiera de los trabajos que realiza. Es un artesano, se pone a disposición de las reglas que tiene que cumplir y las sigue a rajatabla, propiciando meternos de lleno en lo que cuenta.\n\nAcá arranca todo en clave *Hostel*, con unos exacerbados turistas en Venecia durante el carnaval. En el medio, un «loquito» que asesina gente frente a todo el mundo y lo disfraza de performance. Uno de los turistas desaparece y todo se vuelve más una investigación policial con ribetes de **Dan Brown** y cosas de *Venecia rojo shocking*.\n\nLa desesperación, el miedo / odio / desprecio al turista, la pérdida, la lucha de los oprimidos y la muerte… todo aglutinado en una montaña rusa que no se detiene. La locación de la última secuencia nos recuerda porque hay que dejar de usar tanta pantalla verde. Otra gran película del español.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/veneciafrenia01-1024x576.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Del 18 al 28 de Noviembre se llevó a cabo una nueva edición del Festival de Cine de Mar del Plata.\n\nEl Festival de Mar del Plata siempre es el lugar en donde encontrarse con esas películas que son tendencia en otros festivales del mundo, además de algunas sorpresas nacionales. Este es un repaso por algunas de las películas que se pasaron.\n\n## Matar a la Bestia\n\nEmilia (**Tamara Rocca**), de 17 años, llega a un pueblo religioso en la frontera entre Argentina y Brasil. Ella está buscando a su hermano perdido hace mucho tiempo, con quien tiene asuntos oscuros e inconclusos.\nElla se queda en la selva en el hostal de su extraña tía Inés (**Ana Brun**) donde, según los rumores, una peligrosa bestia apareció hace una semana.\nEsta bestia, afirma la gente, es el espíritu de un hombre malvado que toma la forma de diferentes animales. Entre la realidad y la mitología, lo humano y lo animal, la culpa y la sexualidad, Emilia buscará confrontar su pasado.\n\nLa directora **Agustina San Martín** utiliza el paraje de la selva Argentina / Brasilera para una suerte de *coming of age* oscura y sexualizada.\n\nLos miedos de la adolescencia, los primeros golpes amorosos, el despertar sexual, la religión, la familia… todo en un clima cercano a lo que fue el NCA (Nuevo Cine Argentino) de principios del año 2000.\n\nPrometedor inicio de carrera, a pesar de contar con algunos baches en el ritmo. ¿La bestia del título? Hay que esperar al final para verla…\n\n![]({{INLINE_IMAGE:matar_a_la_bestia01-1024x576.jpg}})\n\n## Espíritu Sagrado\n\nMientras una investigación en curso por la misteriosa desaparición de una niña sacude a la comunidad local, José Manuel continúa con su rutina diaria. Trabaja en su modesto bar de tapas, cuida a su madre y asiste a las reuniones semanales de la asociación de ufología Ovni-Levante, donde intercambia información sobre mensajes extraterrestres y abducciones alienígenas con el resto de sus devotos miembros.\nCuando su líder muere inesperadamente, José Manuel es la única persona que conoce el secreto cósmico que podría alterar el futuro de la humanidad.\n\nLa película española de **Chema García Ibarra** es una de las gratas sorpresas del festival. Una fábula sobre la locura en tiempos de sobre-información, donde las viejas costumbres se encuentran con lo infinito de la existencia.\n\nLas teorías extraterrestres más reales (y las más alocadas) se discuten en bares y locales de antaño, con el televisor encendido y las grapas sobre las mesas. Mientras tanto, la desaparición de una niña puede ser la pieza de un rompecabezas que es por demás macabro.\n\nUna gema de esas que no hay que dejar pasar cuando llegue, una narrativa que te va envolviendo a medida que decimos «¿qué estoy viendo?», y que requiere un segundo visionado para ver las migajas desperdigadas por el suelo del metraje.\n\n![]({{INLINE_IMAGE:espiritu_sagrado01-1024x576.jpg}})\n\n## Camila saldrá esta noche\n\nCamila se ve obligada a mudarse a Buenos Aires cuando su abuela enferma gravemente. Deja atrás a sus amigos y una escuela secundaria pública liberal por una institución privada tradicional. El temperamento feroz pero prematuro de Camila se pone a prueba.\n\nLa directora **Inés Barrionuevo** (que ya tiene varios largometrajes en su haber como *La quietud*) lleva adelante una suerte de revolución progre que se siente más como una versión espejo seria de *Rebelde Way*. No estoy hablando peyorativamente, cada tanto aparecen relatos que cuentan lo mal que lo pasan los privilegiados que pueden exaltar sus cuerpos hegemónicos y sus crueldades de gente que tiene un plato de comida en su mesa todas las noches.\n\nEn este caso, todo se va construyendo de a poco. Con silencios, una fotografía con pocos contrastes y las miradas (literales y figurativas de sus protagonistas).\n\nUna suerte de fotografía sobre el dolor de crecer.\n\n![]({{INLINE_IMAGE:camila_saldra_esta_noche01-1024x576.jpg}})\n\n## Las noches son de los monstruos\n\nSol, una adolescente, se muda con su madre y el novio de ella, Gonzalo. En este pueblo, donde desde el comienzo sólo encuentra hostilidad, deberá enfrentarse al bullying de sus compañeras de colegio y al acoso de Gonzalo. Mientras deambula por las calles tratando de encontrar una salida, conocerá a una perra misteriosa y mágica con la cual entablará una relación simbiótica. Será esta perra la que sorpresivamente, aparecerá para defender a Sol hasta las últimas consecuencias.\n\nParece que este año, la historia sobre mujeres que se mudan a otro lugar y tienen que crecer a fuerza de golpes, acoso y bestias es una constante. En este caso, con un cast mucho mas reconocido, **Sebastian Perillo** (que presentó hace algunos años *Amateur*) construye algo mas mainstream.\n\nLos paisajes conurbanos se sienten argentinos, pero también internacionales. La tensión que se genera entre la protagonista y su «padrastro temporal» (**Esteban Lamothe**) es incómoda y verosímil; y en el medio de todo eso… un puma que parece estar dando vueltas por las calles.\n\nCada uno de los personajes funcionan, la fotografía (con grandes contrastes y algunas veces hasta monocromática) ayudan a generar un clima enrarecido pero a la vez reconocible. Una buena apuesta para este tipo de género.\n\n![]({{INLINE_IMAGE:las_noches_son_de_los_monstruos01-1024x576.jpg}})\n\n## El perro que no calla\n\nSebastián, un joven de treinta y tantos años, tiene varios trabajos temporales que van y vienen y lo presionan, y abraza el amor cada vez que encuentra la oportunidad. A través de pequeños hechos puntuales, su transformación se retrata en el contexto de un mundo que también se transforma y coquetea con un posible apocalipsis.\n\n**Ana Katz** es hoy una de las directoras más importantes de nuestro país. Ácida, precisa, observadora… navega en diferentes géneros, siempre teniendo como buque insignia el humor. Y su nueva película no escapa a eso.\n\nTodo arranca con un grupo de vecinos hartos de que el perro del protagonista ladre cuando él no está. Lo que lo lleva a renunciar y a vivir al campo en donde su mundo cambia. Quienes amen a los animales, van a empatizar mucho con lo que ocurre.\n\n¿Después? El camino de Sebastián (**Daniel Katz**, hermano de la directora) se va forjando cual si lo hubiese escrito **Joseph Campbell**, encontrando su propia voz en lugares imposibles. En el medio, se encuentra el amor, una nueva familia y una invasión extraterrestre que hace que toda la gente tenga que vivir agachada.\n\nSí… un delirio exquisito, verosímil en sus reglas, sorprendente pero a la vez muy cercano, que nos hace replantear si la vida que queremos es la que llevamos adelante día a día. Todo adornado en un potente blanco y negro, con algunos momentos experimentales en animación.\n\n![]({{INLINE_IMAGE:el_perro_que_no_calla01-1024x576.jpg}})\n\n## Punto Rojo\n\nDiego es un delincuente de poca monta que, solo en su coche en un descampado, participa de un concurso de trivia de Racing. Cuando un hombre cae desde el cielo sobre el capot de su coche, todo deriva en un delirio de fútbol, violencia y humor negro. La llegada de una super agente secreta lo complica todo aún más.\n\n**Nic Loreti** regresa a la cancha. Luego de *Kryptonita* (y su spin off televisivo *Nafta Super*) y *27: El club de los malditos* redobla la apuesta de lo bellamente ridículo. Con la base de lo que fue su último cortometraje *Pinball* (que desfilo por varios festivales), expande ese universo a lugares impensados. Tan impensados como Estados Unidos, la CIA, una posible bomba nuclear y un conocimiento extensivo sobre Racing Club de Avellaneda. Todo eso en 70 minutos de sorpresas sin respiro.\n\nSi buscan una apuesta al género de humor negro en el país… es por acá. Nic utiliza las herramientas que ya utilizó en gemas como *Diablo*, con personajes exagerados y muy arraigados a la cultura arrabalera. Así como en esa película, todo se va entendiendo hacia el final, donde descubrimos que la verdad puede ser ridícula pero temiblemente posible.\n\n![]({{INLINE_IMAGE:punto_rojo01-1024x576.jpg}})\n\n## Bad luck banging or loony porn\n\nEmi, una maestra de escuela, ve amenazada su reputación después de que se sube a Internet un video sexual personal. Obligada a encontrarse con los padres que exigen su despido, Emi se niega a rendirse. Bad luck banging or loony porn es una película en tres partes vagamente conectadas: un paseo por la ciudad de Bucarest, luego un ensayo lúdico sobre obscenidades, todo culminando, en la tercera parte, en una confrontación cómica incendiaria. Oso de Oro a la Mejor Película en la Berlinale 2021.\n\n**Radu Jude** es un director con varios títulos en su haber, en esta coproducción Croata-Rumana-Luxemburga-Republica Checa, se discuten varias cuestiones: todo arranca con un video casero porno en donde nada se censura. Se siente real, sucio y sinsentido como cualquier video de este tipo. Luego, el relato se divide en tres partes.\n\nEn el medio de esa división tripartita vemos elementos que se repiten: los barbijos y el distanciamiento social en épocas de Pandemia del COVID, la violencia social, la falta de respeto por las instituciones, la doble vara moral, la mirada del «sálvese quien pueda»…\n\nDurante la primera parte vemos la ciudad prendiéndose fuego socialmente, mientras la protagonista intenta borrar el video de internet. La segunda parte es experimental y habla sobre como interpretamos la sexualidad, mientras que la tercera es *kafkiana* en una suerte de «juicio» público que recuerda mucho a quienes estaban en contra del Aborto legal en Argentina y sus discursos, más la situación «*shame, shame, shame*» de *Game of Thrones*. Algo desprolija en esa división, es una buena película para discutir estos temas.\n\n![]({{INLINE_IMAGE:bad_luck_banging01-1024x576.jpg}})\n\n## Veneciafrenia\n\nComo mosquitos atraídos por el faro más brillante, los turistas están apagando la luz de la ciudad más hermosa del planeta. La agonía de las últimas décadas ha desatado la ira entre los venecianos. Para frenar la invasión, algunos se han organizado, dando rienda suelta a su instinto de supervivencia.\n\n**Álex de la Iglesia** a estas alturas ha trabajado en sendos géneros, y para estas alturas podemos darnos cuenta que aunque no parezca hay una marca registrada, una huella intrínseca y propia, en cualquiera de los trabajos que realiza. Es un artesano, se pone a disposición de las reglas que tiene que cumplir y las sigue a rajatabla, propiciando meternos de lleno en lo que cuenta.\n\nAcá arranca todo en clave *Hostel*, con unos exacerbados turistas en Venecia durante el carnaval. En el medio, un «loquito» que asesina gente frente a todo el mundo y lo disfraza de performance. Uno de los turistas desaparece y todo se vuelve más una investigación policial con ribetes de **Dan Brown** y cosas de *Venecia rojo shocking*.\n\nLa desesperación, el miedo / odio / desprecio al turista, la pérdida, la lucha de los oprimidos y la muerte… todo aglutinado en una montaña rusa que no se detiene. La locación de la última secuencia nos recuerda porque hay que dejar de usar tanta pantalla verde. Otra gran película del español.\n\n![]({{INLINE_IMAGE:veneciafrenia01-1024x576.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 12323,
+      "title": "La Forma del Bosque: Una fábula rural oscura",
+      "slug": "la-forma-del-bosque-una-fabula-rural-oscura",
+      "originalUrl": "https://elian.neftis.tv/cine/la-forma-del-bosque-una-fabula-rural-oscura/",
+      "publishedAt": "2021-11-11T14:44:00.000Z",
+      "createdAt": "2021-11-11T14:44:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Chucho Fernandez",
+          "slug": "chucho-fernandez"
+        },
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "cine argentino",
+          "slug": "cine-argentino"
+        },
+        {
+          "name": "Gonzalo Mellid",
+          "slug": "gonzalo-mellid"
+        },
+        {
+          "name": "La Forma del Bosque",
+          "slug": "la-forma-del-bosque"
+        },
+        {
+          "name": "Magui Bravi",
+          "slug": "magui-bravi"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        }
+      ],
+      "description": "Dos hermanos cometen un error en el bosque y despiertan a una entidad oscura y mítica que protege toda vida entre sus límites. Este jueves se estrena en cines La Forma del Bosque.",
+      "cover": {
+        "filename": "thumb_laforma.jpg",
+        "localPath": "cms/data/uploads/batch-22/thumb_laforma.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thumb_laforma.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb_laforma.jpg",
+        "alt": "",
+        "bytes": 334917
+      },
+      "inlineImages": [
+        {
+          "filename": "thumb_laforma02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thumb_laforma02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb_laforma02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/thumb_laforma02-1024x576.jpg",
+          "bytes": 93974
+        },
+        {
+          "filename": "thumb_laforma01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thumb_laforma01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb_laforma01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/thumb_laforma01-1024x576.jpg",
+          "bytes": 80357
+        },
+        {
+          "filename": "thumb_laforma04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thumb_laforma04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb_laforma04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/thumb_laforma04-1024x576.jpg",
+          "bytes": 71102
+        },
+        {
+          "filename": "thumb_laforma03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thumb_laforma03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb_laforma03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/thumb_laforma03-1024x576.jpg",
+          "bytes": 34193
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Magui Bravi protege el bosque en la ópera prima de Gonzalo Mellid\n\nDos hermanos cometen un error en el bosque y despiertan a una entidad oscura y mítica que protege toda vida entre sus límites. Este jueves se estrena en cines ***La Forma del Bosque***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Silvia y Andrés son dos jóvenes hermanos que viven en una cabaña remota junto a su abuelo. Solos en el bosque, los niños desatan accidentalmente la ira de un espíritu oscuro que los perseguirá durante el transcurso de una noche. Solo sobreviviendo hasta el amanecer podrán deshacerse de esta terrible maldición."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En 2019, **Gonzalo Mellid**, estrenó su cortometraje de terror *Cenizas* en el *Buenos Aires Rojo Sangre*, inaugurando así un extenso recorrido internacional. En 2020 recibió la mención como Mejor Director en el *Nox Film Fest*, en Uruguay; y el corto tuvo su debut en Estados Unidos dentro de la selección oficial del prestigioso festival *Telluride Horror Show*. Esto le allanó el camino para ir pergeñando lo que fue La Forma del Bosque, su ópera prima que tiene un estreno comercial fuerte en Argentina.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb_laforma02-1024x576.jpg)\n\nLa estructura de la película se cuenta en actos, exponiendo el truco narrativo con lo que se construyen todos los relatos. En este caso, titulando a cada acto, sumando el valor de cuento de hadas que da vueltas alrededor todo el tiempo.\n\nSu director parece haber olvidado la regla general de los *operaprimistas*: «no trabajes ni con nenes, ni con animales». Bueno… el decidió hacer caso omiso y toda la acción se apoya en ambos protagonistas menores: una llevando la parte de la luz, y el otro la oscuridad. Y hasta tienen un caballo herido.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb_laforma01-1024x576.jpg)\n\nLuego, tres protagonistas mayores de edad… cada uno con una función diferente: el abuelo de los niños con un pasado oscuro (**Chucho Fernandez**), un hombre con un alma atribulada por perder a su hijo y la forma del bosque en sí misma, la ninfa oscura: **Magui Bravi**.\n\nElla es la protagonista del poster, de la prensa y de todo lo demás… pero tarda en llegar. Ahora, cuando llega pone el cuerpo (literalmente) aprovechando que tiene figura y sabe como usarla. El maquillaje ayuda a despegarla de la idea de «ah, la de la tele», al igual que una actitud muy centrada al tono de la película.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb_laforma04-1024x576.jpg)\n\nMucha utilización de dron, para darle al bosque una presencia estelar en el relato: el ambiente es un protagonista más. La mayor parte del metraje se desarrolla en exteriores, dándole un valor de producción extra.\n\nTodo se va cocinando a fuego lento, haciendo que el final se desarrolle de manera muy apresurada y que te quedes con ganas de más. Lo mismo sucede con la historia del abuelo y la relación con su amada.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb_laforma03-1024x576.jpg)\n\nUn ejercicio de fábula oscura que no es tanto de terror, sino más bien aleccionante a través de la dinámica de la luz y la oscuridad. Un primer paso de un director que se presenta bastante coherente si vemos su cortometraje anterior, y una figura como Magui Bravi prendiendo fuego la pantalla, La Forma del Bosque es un estreno para prestarle atención."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Magui Bravi protege el bosque en la ópera prima de Gonzalo Mellid\n\nDos hermanos cometen un error en el bosque y despiertan a una entidad oscura y mítica que protege toda vida entre sus límites. Este jueves se estrena en cines ***La Forma del Bosque***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Silvia y Andrés son dos jóvenes hermanos que viven en una cabaña remota junto a su abuelo. Solos en el bosque, los niños desatan accidentalmente la ira de un espíritu oscuro que los perseguirá durante el transcurso de una noche. Solo sobreviviendo hasta el amanecer podrán deshacerse de esta terrible maldición."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En 2019, **Gonzalo Mellid**, estrenó su cortometraje de terror *Cenizas* en el *Buenos Aires Rojo Sangre*, inaugurando así un extenso recorrido internacional. En 2020 recibió la mención como Mejor Director en el *Nox Film Fest*, en Uruguay; y el corto tuvo su debut en Estados Unidos dentro de la selección oficial del prestigioso festival *Telluride Horror Show*. Esto le allanó el camino para ir pergeñando lo que fue La Forma del Bosque, su ópera prima que tiene un estreno comercial fuerte en Argentina.\n\n![]({{INLINE_IMAGE:thumb_laforma02-1024x576.jpg}})\n\nLa estructura de la película se cuenta en actos, exponiendo el truco narrativo con lo que se construyen todos los relatos. En este caso, titulando a cada acto, sumando el valor de cuento de hadas que da vueltas alrededor todo el tiempo.\n\nSu director parece haber olvidado la regla general de los *operaprimistas*: «no trabajes ni con nenes, ni con animales». Bueno… el decidió hacer caso omiso y toda la acción se apoya en ambos protagonistas menores: una llevando la parte de la luz, y el otro la oscuridad. Y hasta tienen un caballo herido.\n\n![]({{INLINE_IMAGE:thumb_laforma01-1024x576.jpg}})\n\nLuego, tres protagonistas mayores de edad… cada uno con una función diferente: el abuelo de los niños con un pasado oscuro (**Chucho Fernandez**), un hombre con un alma atribulada por perder a su hijo y la forma del bosque en sí misma, la ninfa oscura: **Magui Bravi**.\n\nElla es la protagonista del poster, de la prensa y de todo lo demás… pero tarda en llegar. Ahora, cuando llega pone el cuerpo (literalmente) aprovechando que tiene figura y sabe como usarla. El maquillaje ayuda a despegarla de la idea de «ah, la de la tele», al igual que una actitud muy centrada al tono de la película.\n\n![]({{INLINE_IMAGE:thumb_laforma04-1024x576.jpg}})\n\nMucha utilización de dron, para darle al bosque una presencia estelar en el relato: el ambiente es un protagonista más. La mayor parte del metraje se desarrolla en exteriores, dándole un valor de producción extra.\n\nTodo se va cocinando a fuego lento, haciendo que el final se desarrolle de manera muy apresurada y que te quedes con ganas de más. Lo mismo sucede con la historia del abuelo y la relación con su amada.\n\n![]({{INLINE_IMAGE:thumb_laforma03-1024x576.jpg}})\n\nUn ejercicio de fábula oscura que no es tanto de terror, sino más bien aleccionante a través de la dinámica de la luz y la oscuridad. Un primer paso de un director que se presenta bastante coherente si vemos su cortometraje anterior, y una figura como Magui Bravi prendiendo fuego la pantalla, La Forma del Bosque es un estreno para prestarle atención."
+        }
+      ]
+    },
+    {
+      "wp_id": 12313,
+      "title": "Eternals: más grande que la vida misma",
+      "slug": "eternals-mas-grande-que-la-vida-misma",
+      "originalUrl": "https://elian.neftis.tv/cine/eternals-mas-grande-que-la-vida-misma/",
+      "publishedAt": "2021-11-03T20:59:47.000Z",
+      "createdAt": "2021-11-03T20:59:47.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Angelina Jolie",
+          "slug": "angelina-jolie"
+        },
+        {
+          "name": "Barry Keoghan",
+          "slug": "barry-keoghan"
+        },
+        {
+          "name": "Brian Tyree Henry",
+          "slug": "brian-tyree-henry"
+        },
+        {
+          "name": "Celestiales",
+          "slug": "celestiales"
+        },
+        {
+          "name": "Celestials",
+          "slug": "celestials"
+        },
+        {
+          "name": "Chloé Zhao",
+          "slug": "chloe-zhao"
+        },
+        {
+          "name": "Desviantes",
+          "slug": "desviantes"
+        },
+        {
+          "name": "Eternals",
+          "slug": "eternals"
+        },
+        {
+          "name": "Eternos",
+          "slug": "eternos"
+        },
+        {
+          "name": "Gemma Chan",
+          "slug": "gemma-chan"
+        },
+        {
+          "name": "Jack Kirby",
+          "slug": "jack-kirby"
+        },
+        {
+          "name": "Kit Harington",
+          "slug": "kit-harington"
+        },
+        {
+          "name": "Kumail Nanjiani",
+          "slug": "kumail-nanjiani"
+        },
+        {
+          "name": "Lauren Ridloff",
+          "slug": "lauren-ridloff"
+        },
+        {
+          "name": "Lia McHugh",
+          "slug": "lia-mchugh"
+        },
+        {
+          "name": "Ma Dong-Seok",
+          "slug": "ma-dong-seok"
+        },
+        {
+          "name": "marvel",
+          "slug": "marvel"
+        },
+        {
+          "name": "MCU",
+          "slug": "mcu"
+        },
+        {
+          "name": "Richard Madden",
+          "slug": "richard-madden"
+        },
+        {
+          "name": "Salma Hayek",
+          "slug": "salma-hayek"
+        }
+      ],
+      "description": "Antes de los Avengers, incluso antes de la creación de la humanidad, existieron los Celestiales. Y esta es su historia… sean bienvenidos y bienvenidas a Eternals.",
+      "cover": {
+        "filename": "eternals_thumb.jpg",
+        "localPath": "cms/data/uploads/batch-22/eternals_thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/eternals_thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/eternals_thumb.jpg",
+        "alt": "",
+        "bytes": 109001
+      },
+      "inlineImages": [
+        {
+          "filename": "eternals03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/eternals03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/eternals03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/eternals03-1024x576.jpg",
+          "bytes": 78384
+        },
+        {
+          "filename": "eternals04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/eternals04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/eternals04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/eternals04-1024x576.jpg",
+          "bytes": 79565
+        },
+        {
+          "filename": "eternals02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/eternals02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/eternals02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/eternals02-1024x576.jpg",
+          "bytes": 72721
+        },
+        {
+          "filename": "eternals01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/eternals01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/eternals01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/eternals01-1024x576.jpg",
+          "bytes": 67531
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El MCU se sigue diversificando en la nueva película de Marvel\n\nAntes de los Avengers, incluso antes de la creación de la humanidad, existieron los Celestiales. Y esta es su historia… sean bienvenidos y bienvenidas a ***Eternals***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Eternals gira en torno a un grupo de héroes, los Eternos, que provienen del espacio y que han protegido la Tierra desde los comienzos de la humanidad. Cuando unas criaturas monstruosas llamadas Desviantes, que se creían perdidas en la historia, misteriosamente regresan, los Eternos se ven obligados a reencontrarse para defender al mundo una vez más."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El velo sobre el futuro del MCU se sigue abriendo poco a poco. Mientras *WandaVision* trajo el tema de la magia del caos a la receta, y *Loki* abrió el paradigma del multiverso (algo así, hilando muuuuy fino), en el medio de todo esto comienza a surgir la posibilidad de los *Dark Avengers*. Así, con cada nuevo producto que surge las piezas de lo que va a ser la cuarta fase se van acomodando.\n\nEn este caso se abre otra puerta. Una que tiene cientos de miles de billones de años.\n\nEl gran problema de Eternals (y su potencialidad) radica en que es la primera vez que Marvel abre tanto el juego a *high concepts bigger than life* (conceptos más grandes que la vida).\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/eternals03-1024x576.jpg)\n\nCuando comenzó la creación aparecieron los Celestiales… «dioses» gigantescos capaces de crear mundos y vida. Para equilibrar el universo definieron dos fuerzas: una destructora y otra para fomentar la evolución. Ambas fuerzas viven en constantes mundos y a través del tiempo en un enfrentamiento eterno por el alma de cada planeta. Ellos son los Eternos y los Desviantes.\n\nEn la Tierra, esa lucha se dio hace miles de años.\nEn el comienzo de la humanidad, entre los ríos Éufrates y Tigris, aparecieron 10 Eternos para eliminar a los Desviantes. Durante años protegieron a los humanos hasta que finalmente acabaron con la fuerza de muerte. No obstante, como consecuencia de los hechos de Avengers Endgame (y otros que no valen spoilear), los Desviantes vuelven con más fuerza que nunca… y aquellos Eternos que se habían separado hace cientos de años deben volverse a juntar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/eternals04-1024x576.jpg)\n\nLo más importante de la película es su cast: está protagonizada por **Gemma Chan** (*Locamente millonarios*), **Richard Madden** (**Game of Thrones**), **Kumail Nanjiani** (*Silicon Valley*,), **Lia McHugh** (*La cabaña siniestra*), **Brian Tyree Henry** (*Atlanta*), **Lauren Ridloff** (*The Walking Dead*), **Barry Keoghan** (*Dunkerque*), **Ma Dong-Seok** (*Invasión Zombie*), **Kit Harington** (*Game of Thrones*), **Salma Hayek** (*Del Crepúsculo al Amanecer*), y **Angelina Jolie** (*Maléfica*).\n\nLa diversidad está a la orden del día, y tiene sentido en la representación de las diferentes variantes que habitan nuestro mundo. Y detrás de todo eso está la visión de la directora **Chloé Zhao**, que ganó el premio Oscar al mejor director de este año por *Nomadland*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/eternals02-1024x576.jpg)\n\nCosas a tener en cuenta: dura casi 3 horas, tiene un ritmo muchísimo más lento que otras cintas del MCU, busca basarse más en la relación entre los personajes, su contacto con la humanidad, su pasado, y sus demonios internos que en repartir patadas y piñas.\n\nCuando la acción aparece, los efectos visuales son impactantes. En algunos aspectos, tiene un *mood* similar a *Dune* en donde todo es GIGANTE.\n\nTambién es un lindo ejercicio para quienes aman la historia. Los flashbacks nos llevan y traen a diferentes momentos de la vida de estos Eternos, y eso tiene su relato con urbes, conquistas y un pasado doloroso pero hermoso a la vez.\n\nEl humor es un poco forzado y medio innecesario, concentrándose en Kumail y Kit. Por otra parte, no teme en meterse en temas más dolorosos como el Alzheimer representado en Angelina Jolie que tiene una condición que la hace tener lagunas mentales y comenzar a perder los recuerdos sobre quien es.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/eternals01-1024x576.jpg)\n\nEternals termina siendo desafiante para quienes no aman los comics. Mientras que el mundo de Marvel se sentía con-los-pies-en-el-suelo con personajes más terrenales como Iron Man y Captain America, luego abrió el espectro a los Guardianes de la Galaxia y Captain Marvel, intentando siempre hacer base en el planeta Tierra.\n\nEsta vez, a nivel conceptual es mucho más grande, iniciando con una secuencia explicativa bastante extensa que se posiciona miles de millones de años en el pasado. Además, trae conceptos directos de **Jack Kirby** (guionista seminal del mundo comiqueril, que fue el creador de los personajes y también hizo lo suyo en *DC Comics* con **Darkseid** y el *Cuarto Mundo*) como la *Uni-Mente*, que si no estás muy enganchado con el género va a resultarte algo extraño.\n\nHacia el final, nos damos cuenta que tendríamos que haber leído la etapa actual de *Avengers* (escrita por Aaron), todo lo correspondiente a **Thanos** y su familia, y el mundo inglés de los cómics de Marvel… sin toda esta data, el final y las escenas post-créditos van a ser un *WTF* total para los y las neófitas.\n\nSin lugar a dudas, un espectáculo para ver en pantalla grande que denota la total libertad de creación para su directora Chloé Zhao… algo que en tiempos de procesados y comida rápida, no abunda."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El MCU se sigue diversificando en la nueva película de Marvel\n\nAntes de los Avengers, incluso antes de la creación de la humanidad, existieron los Celestiales. Y esta es su historia… sean bienvenidos y bienvenidas a ***Eternals***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Eternals gira en torno a un grupo de héroes, los Eternos, que provienen del espacio y que han protegido la Tierra desde los comienzos de la humanidad. Cuando unas criaturas monstruosas llamadas Desviantes, que se creían perdidas en la historia, misteriosamente regresan, los Eternos se ven obligados a reencontrarse para defender al mundo una vez más."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El velo sobre el futuro del MCU se sigue abriendo poco a poco. Mientras *WandaVision* trajo el tema de la magia del caos a la receta, y *Loki* abrió el paradigma del multiverso (algo así, hilando muuuuy fino), en el medio de todo esto comienza a surgir la posibilidad de los *Dark Avengers*. Así, con cada nuevo producto que surge las piezas de lo que va a ser la cuarta fase se van acomodando.\n\nEn este caso se abre otra puerta. Una que tiene cientos de miles de billones de años.\n\nEl gran problema de Eternals (y su potencialidad) radica en que es la primera vez que Marvel abre tanto el juego a *high concepts bigger than life* (conceptos más grandes que la vida).\n\n![]({{INLINE_IMAGE:eternals03-1024x576.jpg}})\n\nCuando comenzó la creación aparecieron los Celestiales… «dioses» gigantescos capaces de crear mundos y vida. Para equilibrar el universo definieron dos fuerzas: una destructora y otra para fomentar la evolución. Ambas fuerzas viven en constantes mundos y a través del tiempo en un enfrentamiento eterno por el alma de cada planeta. Ellos son los Eternos y los Desviantes.\n\nEn la Tierra, esa lucha se dio hace miles de años.\nEn el comienzo de la humanidad, entre los ríos Éufrates y Tigris, aparecieron 10 Eternos para eliminar a los Desviantes. Durante años protegieron a los humanos hasta que finalmente acabaron con la fuerza de muerte. No obstante, como consecuencia de los hechos de Avengers Endgame (y otros que no valen spoilear), los Desviantes vuelven con más fuerza que nunca… y aquellos Eternos que se habían separado hace cientos de años deben volverse a juntar.\n\n![]({{INLINE_IMAGE:eternals04-1024x576.jpg}})\n\nLo más importante de la película es su cast: está protagonizada por **Gemma Chan** (*Locamente millonarios*), **Richard Madden** (**Game of Thrones**), **Kumail Nanjiani** (*Silicon Valley*,), **Lia McHugh** (*La cabaña siniestra*), **Brian Tyree Henry** (*Atlanta*), **Lauren Ridloff** (*The Walking Dead*), **Barry Keoghan** (*Dunkerque*), **Ma Dong-Seok** (*Invasión Zombie*), **Kit Harington** (*Game of Thrones*), **Salma Hayek** (*Del Crepúsculo al Amanecer*), y **Angelina Jolie** (*Maléfica*).\n\nLa diversidad está a la orden del día, y tiene sentido en la representación de las diferentes variantes que habitan nuestro mundo. Y detrás de todo eso está la visión de la directora **Chloé Zhao**, que ganó el premio Oscar al mejor director de este año por *Nomadland*.\n\n![]({{INLINE_IMAGE:eternals02-1024x576.jpg}})\n\nCosas a tener en cuenta: dura casi 3 horas, tiene un ritmo muchísimo más lento que otras cintas del MCU, busca basarse más en la relación entre los personajes, su contacto con la humanidad, su pasado, y sus demonios internos que en repartir patadas y piñas.\n\nCuando la acción aparece, los efectos visuales son impactantes. En algunos aspectos, tiene un *mood* similar a *Dune* en donde todo es GIGANTE.\n\nTambién es un lindo ejercicio para quienes aman la historia. Los flashbacks nos llevan y traen a diferentes momentos de la vida de estos Eternos, y eso tiene su relato con urbes, conquistas y un pasado doloroso pero hermoso a la vez.\n\nEl humor es un poco forzado y medio innecesario, concentrándose en Kumail y Kit. Por otra parte, no teme en meterse en temas más dolorosos como el Alzheimer representado en Angelina Jolie que tiene una condición que la hace tener lagunas mentales y comenzar a perder los recuerdos sobre quien es.\n\n![]({{INLINE_IMAGE:eternals01-1024x576.jpg}})\n\nEternals termina siendo desafiante para quienes no aman los comics. Mientras que el mundo de Marvel se sentía con-los-pies-en-el-suelo con personajes más terrenales como Iron Man y Captain America, luego abrió el espectro a los Guardianes de la Galaxia y Captain Marvel, intentando siempre hacer base en el planeta Tierra.\n\nEsta vez, a nivel conceptual es mucho más grande, iniciando con una secuencia explicativa bastante extensa que se posiciona miles de millones de años en el pasado. Además, trae conceptos directos de **Jack Kirby** (guionista seminal del mundo comiqueril, que fue el creador de los personajes y también hizo lo suyo en *DC Comics* con **Darkseid** y el *Cuarto Mundo*) como la *Uni-Mente*, que si no estás muy enganchado con el género va a resultarte algo extraño.\n\nHacia el final, nos damos cuenta que tendríamos que haber leído la etapa actual de *Avengers* (escrita por Aaron), todo lo correspondiente a **Thanos** y su familia, y el mundo inglés de los cómics de Marvel… sin toda esta data, el final y las escenas post-créditos van a ser un *WTF* total para los y las neófitas.\n\nSin lugar a dudas, un espectáculo para ver en pantalla grande que denota la total libertad de creación para su directora Chloé Zhao… algo que en tiempos de procesados y comida rápida, no abunda."
+        }
+      ]
+    },
+    {
+      "wp_id": 12303,
+      "title": "Rock Dog – Una estrella renace: For Those About To Rock (We Salute You)",
+      "slug": "rock-dog-una-estrella-renace-for-those-about-to-rock-we-salute-you",
+      "originalUrl": "https://elian.neftis.tv/cine/rock-dog-una-estrella-renace-for-those-about-to-rock-we-salute-you/",
+      "publishedAt": "2021-10-28T18:46:25.000Z",
+      "createdAt": "2021-10-28T18:46:25.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "animacion",
+          "slug": "animacion"
+        },
+        {
+          "name": "bodi",
+          "slug": "bodi"
+        },
+        {
+          "name": "dibujos animados",
+          "slug": "dibujos-animados"
+        },
+        {
+          "name": "musica",
+          "slug": "musica"
+        },
+        {
+          "name": "rock",
+          "slug": "rock"
+        },
+        {
+          "name": "rock dog",
+          "slug": "rock-dog"
+        },
+        {
+          "name": "rock dog una estrella renace",
+          "slug": "rock-dog-una-estrella-renace"
+        },
+        {
+          "name": "true blue",
+          "slug": "true-blue"
+        },
+        {
+          "name": "una estrella renace",
+          "slug": "una-estrella-renace"
+        }
+      ],
+      "description": "La banda cánida rockera se va de la montaña a la ciudad a buscar su propio sonido e identidad en la secuela de Rock Dog.",
+      "cover": {
+        "filename": "rockdog_thumb.jpg",
+        "localPath": "cms/data/uploads/batch-22/rockdog_thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/rockdog_thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/rockdog_thumb.jpg",
+        "alt": "",
+        "bytes": 109982
+      },
+      "inlineImages": [
+        {
+          "filename": "rockdog01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/rockdog01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/rockdog01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/rockdog01-1024x576.jpg",
+          "bytes": 47166
+        },
+        {
+          "filename": "rockdog02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/rockdog02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/rockdog02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/rockdog02-1024x576.jpg",
+          "bytes": 106216
+        },
+        {
+          "filename": "rockdog04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/rockdog04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/rockdog04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/rockdog04-1024x576.jpg",
+          "bytes": 82222
+        },
+        {
+          "filename": "rockdog03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/rockdog03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/rockdog03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/rockdog03-1024x576.jpg",
+          "bytes": 40754
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La continuación de la historia de Rock Dog, en clave revancha\n\nLa banda cánida rockera se va de la montaña a la ciudad a buscar su propio sonido e identidad en la secuela de *Rock Dog*.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un año después de los eventos del original Rock Dog, Bodi y su banda, True Blue, se han hecho famosos en Snow Mountain Village. ¡Pero cuando un magnate de la música llamado Lang les da la oportunidad de hacer una gira con la estrella del pop Lil’Foxy; Bodi y sus amigos descubren que la fama tiene un precio y que solo si te mantienes fiel a ti mismo puedes desatar ¡el poder del rock and roll!"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/rockdog01-1024x576.jpg)\n\nUna película animada que apunta a los más chicos, explora dos grandes conceptos bien atávicos: la música como movilizadora, y el lugar de origen y la familia como seno sanador.\n\nCon una animación básica -más televisiva que cinematográfica- intenta conquistar a través de algunas canciones pegadizas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/rockdog02-1024x576.jpg)\n\nTodo gira alrededor de Bodi y su camino del héroe, cuando un lobo vestido de cordero (metafórica y literalmente hablando) lo invita junto a su banda a hacer una gran gira por la ciudad acompañando a nueva estrella pop llamada Lil’Foxy.\n\nPero las intenciones del manager son bastante poco benignas haciendo que la amistad, la familia, la música y la personalidad única de Bodi se pongan en discusión.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/rockdog04-1024x576.jpg)\n\nA pesar de ser para los más peques, la mayoría de los diálogos tienen reminiscencias a canciones clásicas del rock. Lamentablemente, en la versión doblada eso se pierde bastante y hay que hacer un esfuerzo extra por agarrar esas referencias.\n\nMientras que al principio se va construyendo las dificultades de vivir de la música, pasando la mitad todo se comienza a acelerar de manera algo torpe, haciendo que hacia el final no sepamos cuál era el conflicto principal.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/rockdog03-1024x576.jpg)\n\nHacia el final todos los lugares comunes se alinean, haciendo posible el final feliz que cualquier película animada para los niños y niñas más peques necesita.\n\n***Rock Dog: Una estrella renace*** nos recuerda que lo primero es la familia, y aunque el éxito puede hacerte perder el camino, siempre lo podes volver a encontrar entonando el *beat* de tu corazón."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La continuación de la historia de Rock Dog, en clave revancha\n\nLa banda cánida rockera se va de la montaña a la ciudad a buscar su propio sonido e identidad en la secuela de *Rock Dog*.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un año después de los eventos del original Rock Dog, Bodi y su banda, True Blue, se han hecho famosos en Snow Mountain Village. ¡Pero cuando un magnate de la música llamado Lang les da la oportunidad de hacer una gira con la estrella del pop Lil’Foxy; Bodi y sus amigos descubren que la fama tiene un precio y que solo si te mantienes fiel a ti mismo puedes desatar ¡el poder del rock and roll!"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:rockdog01-1024x576.jpg}})\n\nUna película animada que apunta a los más chicos, explora dos grandes conceptos bien atávicos: la música como movilizadora, y el lugar de origen y la familia como seno sanador.\n\nCon una animación básica -más televisiva que cinematográfica- intenta conquistar a través de algunas canciones pegadizas.\n\n![]({{INLINE_IMAGE:rockdog02-1024x576.jpg}})\n\nTodo gira alrededor de Bodi y su camino del héroe, cuando un lobo vestido de cordero (metafórica y literalmente hablando) lo invita junto a su banda a hacer una gran gira por la ciudad acompañando a nueva estrella pop llamada Lil’Foxy.\n\nPero las intenciones del manager son bastante poco benignas haciendo que la amistad, la familia, la música y la personalidad única de Bodi se pongan en discusión.\n\n![]({{INLINE_IMAGE:rockdog04-1024x576.jpg}})\n\nA pesar de ser para los más peques, la mayoría de los diálogos tienen reminiscencias a canciones clásicas del rock. Lamentablemente, en la versión doblada eso se pierde bastante y hay que hacer un esfuerzo extra por agarrar esas referencias.\n\nMientras que al principio se va construyendo las dificultades de vivir de la música, pasando la mitad todo se comienza a acelerar de manera algo torpe, haciendo que hacia el final no sepamos cuál era el conflicto principal.\n\n![]({{INLINE_IMAGE:rockdog03-1024x576.jpg}})\n\nHacia el final todos los lugares comunes se alinean, haciendo posible el final feliz que cualquier película animada para los niños y niñas más peques necesita.\n\n***Rock Dog: Una estrella renace*** nos recuerda que lo primero es la familia, y aunque el éxito puede hacerte perder el camino, siempre lo podes volver a encontrar entonando el *beat* de tu corazón."
+        }
+      ]
+    },
+    {
+      "wp_id": 12290,
+      "title": "Espíritus Oscuros: No quiero asustarte, pero el Coco está en la casa",
+      "slug": "espiritus-oscuros-no-quiero-asustarte-pero-el-coco-esta-en-la-casa",
+      "originalUrl": "https://elian.neftis.tv/cine/espiritus-oscuros-no-quiero-asustarte-pero-el-coco-esta-en-la-casa/",
+      "publishedAt": "2021-10-28T16:20:00.000Z",
+      "createdAt": "2021-10-28T16:20:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Espíritus Oscuros",
+          "slug": "espiritus-oscuros"
+        },
+        {
+          "name": "guillermo del toro",
+          "slug": "guillermo-del-toro"
+        },
+        {
+          "name": "Jeremy T. Thomas",
+          "slug": "jeremy-t-thomas"
+        },
+        {
+          "name": "Jesse Plemons",
+          "slug": "jesse-plemons"
+        },
+        {
+          "name": "Keri Russell",
+          "slug": "keri-russell"
+        },
+        {
+          "name": "Scott Cooper",
+          "slug": "scott-cooper"
+        },
+        {
+          "name": "Wendigo",
+          "slug": "wendigo"
+        }
+      ],
+      "description": "Existen varias figuras mitológicas actuales que se basan en la monstruosidad para hablar de otros temas. Aquí, un niño de bajos recursos tiene que lidiar con un padre y un hermano en transformación. Esto es Espíritus Oscuros.",
+      "cover": {
+        "filename": "espiritus-oscuros_thumb.jpg",
+        "localPath": "cms/data/uploads/batch-22/espiritus-oscuros_thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/espiritus-oscuros_thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/espiritus-oscuros_thumb.jpg",
+        "alt": "",
+        "bytes": 141291
+      },
+      "inlineImages": [
+        {
+          "filename": "espiritus-oscuros03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/espiritus-oscuros03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/espiritus-oscuros03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/espiritus-oscuros03-1024x576.jpg",
+          "bytes": 58681
+        },
+        {
+          "filename": "espiritus-oscuros04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/espiritus-oscuros04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/espiritus-oscuros04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/espiritus-oscuros04-1024x576.jpg",
+          "bytes": 56489
+        },
+        {
+          "filename": "espiritus-oscuros02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/espiritus-oscuros02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/espiritus-oscuros02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/espiritus-oscuros02-1024x576.jpg",
+          "bytes": 59174
+        },
+        {
+          "filename": "espiritus-oscuros01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/espiritus-oscuros01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/espiritus-oscuros01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-22/espiritus-oscuros01-1024x576.jpg",
+          "bytes": 96549
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Guillermo del Toro presenta: una película que parece un episodio de X-Files\n\nExisten varias figuras mitológicas actuales que se basan en la monstruosidad para hablar de otros temas. Aquí, un niño de bajos recursos tiene que lidiar con un padre y un hermano en transformación. Esto es ***Espíritus Oscuros***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En un aislado pueblo de Oregón, una maestra de escuela secundaria (Keri Russell) y su hermano (Jesse Plemons), el sheriff del pueblo, se involucran con un enigmático alumno de ella (Jeremy T. Thomas) cuyos oscuros secretos conducen a aterradores encuentros con una legendaria criatura ancestral. Basado en el cuento “The Quiet Boy”, de Nick Antosa, el guion fue escrito por C. Henry Chaisson & Nick Antosca y Scott Cooper. La película es una producción de Guillermo del Toro, David S. Goyer y J. Miles Dale."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Dirgida por **Scott Cooper** (*Corazón rebelde, Hostiles*) y y producida por **Guillermo del Toro**, Espíritus Oscuros retrata la lucha de una profesora por salvar a un alumno.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/espiritus-oscuros03-1024x576.jpg)\n\nEn un pueblo cuasi-abandonado, en donde todo es gris y húmedo… dónde el trabajo es poco y esclavo, y las desigualdades evidentes, **Julia Meadows** (**Keri Russell**) intenta dejar atrás una vida de adicciones para dar clases en un colegio.\n\nCon una historia de abusos en su espalda, vive momentáneamente con su hermano **Paul Meadows** (**Jesse Plemons**) que resulta ser el *sheriff* del lugar.\n\nMientras, en una mina, dos operarios descubren algo en las sombras que cambiará la vida de uno de ellos para siempre.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/espiritus-oscuros04-1024x576.jpg)\n\nLa historia se basa en la figura del *Wendigo*, algo muy arraigado a Estados Unidos y sus pueblos originarios. Un monstruo que tiene muchas características similares al *Hombre Lobo*, pero no.\n\nLa diferencia radica en que la historia se cuenta entre dos puntos de vista: la profesora y un alumno. Ese alumno es **Lucas Weaver** (**Jeremy T. Thomas**) un niño taciturno e introspectivo que ve su vida desmoronarse cuando su abusivo padre comienza a convertirse en otra cosa, necesitando carne cruda y secuestrando al hermano menor.\n\nCuando Julia se da cuenta que algo anda mal decide tomar cartas en el asunto, pero en un pueblo chico en donde nunca ocurren cosas demasiado espectaculares… va a ser difícil que le crean. Por lo menos, hasta que es demasiado tarde.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/espiritus-oscuros02-1024x576.jpg)\n\nA nivel realizativo, la película tiene un *mood* medio televisivo. Con su casi eterno gris, su poca saturación, movimientos de cámara escasos… se siente más como un episodio más largo de series como *X-Files* o *Supernatural*, que un largometraje.\n\nSin embargo, tiene momentos de gore muy bien logrados que siendo tan pocos se diluyen y olvidan con facilidad. El buen hacer actoral de Rusell (*Felicity*) y Plemons (*Breaking Bad*) lleva adelante la trama, aunque hacia el final todo se desarma con una resolución poco satisfactoria, y una coda un tanto previsible.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/espiritus-oscuros01-1024x576.jpg)\n\nEspíritus Oscuros funciona bien en su génesis: contar una historia de monstruos amparándose en las diferencias de clase y culturales en un pueblito de Estados Unidos. Sin embargo, la puesta algo oscura, falta de personalidad y un final previsible hacen que sea de esas experiencias que se olvidan con mucha facilidad."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Guillermo del Toro presenta: una película que parece un episodio de X-Files\n\nExisten varias figuras mitológicas actuales que se basan en la monstruosidad para hablar de otros temas. Aquí, un niño de bajos recursos tiene que lidiar con un padre y un hermano en transformación. Esto es ***Espíritus Oscuros***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En un aislado pueblo de Oregón, una maestra de escuela secundaria (Keri Russell) y su hermano (Jesse Plemons), el sheriff del pueblo, se involucran con un enigmático alumno de ella (Jeremy T. Thomas) cuyos oscuros secretos conducen a aterradores encuentros con una legendaria criatura ancestral. Basado en el cuento “The Quiet Boy”, de Nick Antosa, el guion fue escrito por C. Henry Chaisson & Nick Antosca y Scott Cooper. La película es una producción de Guillermo del Toro, David S. Goyer y J. Miles Dale."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Dirgida por **Scott Cooper** (*Corazón rebelde, Hostiles*) y y producida por **Guillermo del Toro**, Espíritus Oscuros retrata la lucha de una profesora por salvar a un alumno.\n\n![]({{INLINE_IMAGE:espiritus-oscuros03-1024x576.jpg}})\n\nEn un pueblo cuasi-abandonado, en donde todo es gris y húmedo… dónde el trabajo es poco y esclavo, y las desigualdades evidentes, **Julia Meadows** (**Keri Russell**) intenta dejar atrás una vida de adicciones para dar clases en un colegio.\n\nCon una historia de abusos en su espalda, vive momentáneamente con su hermano **Paul Meadows** (**Jesse Plemons**) que resulta ser el *sheriff* del lugar.\n\nMientras, en una mina, dos operarios descubren algo en las sombras que cambiará la vida de uno de ellos para siempre.\n\n![]({{INLINE_IMAGE:espiritus-oscuros04-1024x576.jpg}})\n\nLa historia se basa en la figura del *Wendigo*, algo muy arraigado a Estados Unidos y sus pueblos originarios. Un monstruo que tiene muchas características similares al *Hombre Lobo*, pero no.\n\nLa diferencia radica en que la historia se cuenta entre dos puntos de vista: la profesora y un alumno. Ese alumno es **Lucas Weaver** (**Jeremy T. Thomas**) un niño taciturno e introspectivo que ve su vida desmoronarse cuando su abusivo padre comienza a convertirse en otra cosa, necesitando carne cruda y secuestrando al hermano menor.\n\nCuando Julia se da cuenta que algo anda mal decide tomar cartas en el asunto, pero en un pueblo chico en donde nunca ocurren cosas demasiado espectaculares… va a ser difícil que le crean. Por lo menos, hasta que es demasiado tarde.\n\n![]({{INLINE_IMAGE:espiritus-oscuros02-1024x576.jpg}})\n\nA nivel realizativo, la película tiene un *mood* medio televisivo. Con su casi eterno gris, su poca saturación, movimientos de cámara escasos… se siente más como un episodio más largo de series como *X-Files* o *Supernatural*, que un largometraje.\n\nSin embargo, tiene momentos de gore muy bien logrados que siendo tan pocos se diluyen y olvidan con facilidad. El buen hacer actoral de Rusell (*Felicity*) y Plemons (*Breaking Bad*) lleva adelante la trama, aunque hacia el final todo se desarma con una resolución poco satisfactoria, y una coda un tanto previsible.\n\n![]({{INLINE_IMAGE:espiritus-oscuros01-1024x576.jpg}})\n\nEspíritus Oscuros funciona bien en su génesis: contar una historia de monstruos amparándose en las diferencias de clase y culturales en un pueblito de Estados Unidos. Sin embargo, la puesta algo oscura, falta de personalidad y un final previsible hacen que sea de esas experiencias que se olvidan con mucha facilidad."
+        }
+      ]
+    }
+  ]
+}

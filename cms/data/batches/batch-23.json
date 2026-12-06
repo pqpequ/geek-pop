@@ -1,0 +1,1500 @@
+{
+  "batch": "Batch 23",
+  "batchNumber": 23,
+  "generatedAt": "2026-12-06T02:04:02.475Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-23",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 12280,
+      "title": "Duna: Ciencia Ficción en modo especulativo",
+      "slug": "duna-ciencia-ficcion-en-modo-especulativo",
+      "originalUrl": "https://elian.neftis.tv/cine/duna-ciencia-ficcion-en-modo-especulativo/",
+      "publishedAt": "2021-10-21T17:43:39.000Z",
+      "createdAt": "2021-10-21T17:43:39.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Arrakis",
+          "slug": "arrakis"
+        },
+        {
+          "name": "Atreides",
+          "slug": "atreides"
+        },
+        {
+          "name": "Bene Gesserit",
+          "slug": "bene-gesserit"
+        },
+        {
+          "name": "Christopher Nolan",
+          "slug": "christopher-nolan"
+        },
+        {
+          "name": "ciencia ficcion",
+          "slug": "ciencia-ficcion"
+        },
+        {
+          "name": "ciencia ficción",
+          "slug": "ciencia-ficcion-2"
+        },
+        {
+          "name": "David Lynch",
+          "slug": "david-lynch"
+        },
+        {
+          "name": "Denis Villeneuve",
+          "slug": "denis-villeneuve"
+        },
+        {
+          "name": "Duna",
+          "slug": "duna"
+        },
+        {
+          "name": "Dune",
+          "slug": "dune"
+        },
+        {
+          "name": "Especia",
+          "slug": "especia"
+        },
+        {
+          "name": "Frank Herbert",
+          "slug": "frank-herbert"
+        },
+        {
+          "name": "Hans Zimmer",
+          "slug": "hans-zimmer"
+        },
+        {
+          "name": "jason momoa",
+          "slug": "jason-momoa"
+        },
+        {
+          "name": "Javier Bardem",
+          "slug": "javier-bardem"
+        },
+        {
+          "name": "Lady Jessica Atreides",
+          "slug": "lady-jessica-atreides"
+        },
+        {
+          "name": "Oscar Isaac",
+          "slug": "oscar-isaac"
+        },
+        {
+          "name": "Paul Atreides",
+          "slug": "paul-atreides"
+        },
+        {
+          "name": "Rebecca Ferguson",
+          "slug": "rebecca-ferguson"
+        },
+        {
+          "name": "Spice",
+          "slug": "spice"
+        },
+        {
+          "name": "Timothée Chalamet",
+          "slug": "timothee-chalamet"
+        },
+        {
+          "name": "Zendaya",
+          "slug": "zendaya"
+        }
+      ],
+      "description": "Una nueva adaptación del clásico de Frank Herbert Una obra gigantesca, un clásico que tiene una historia de adaptaciones fallidas en su haber. La llegada de Denis Villeneuve como director, y un espíritu que se aleja del entretenimiento no-brainer, para contar sobre un nuevo mundo. Sean bienvenidos y bienvenidas para conocer sobre Duna. ¿De qué…",
+      "cover": {
+        "filename": "duna_thumb.jpg",
+        "localPath": "cms/data/uploads/batch-23/duna_thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/duna_thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/duna_thumb.jpg",
+        "alt": "",
+        "bytes": 201843
+      },
+      "inlineImages": [
+        {
+          "filename": "duna01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/duna01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/duna01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/duna01-1024x576.jpg",
+          "bytes": 54464
+        },
+        {
+          "filename": "duna03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/duna03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/duna03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/duna03-1024x576.jpg",
+          "bytes": 74220
+        },
+        {
+          "filename": "duna04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/duna04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/duna04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/duna04-1024x576.jpg",
+          "bytes": 64724
+        },
+        {
+          "filename": "duna02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/duna02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/duna02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/duna02-1024x576.jpg",
+          "bytes": 38088
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una nueva adaptación del clásico de Frank Herbert\n\nUna obra gigantesca, un clásico que tiene una historia de adaptaciones fallidas en su haber. La llegada de **Denis Villeneuve** como director, y un espíritu que se aleja del entretenimiento *no-brainer*, para contar sobre un nuevo mundo. Sean bienvenidos y bienvenidas para conocer sobre ***Duna***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "“Duna” es el viaje mítico y cargado de emociones de un héroe. Cuenta la historia de Paul Atreides, un joven brillante y talentoso nacido con un gran destino que trasciende su comprensión; él debe viajar al planeta más peligroso del universo para asegurar el futuro de su familia y su pueblo. Las fuerzas malévolas estallan en un conflicto por el suministro del recurso más valioso que existe (un producto básico capaz de activar el mayor potencial de la humanidad), que se encuentra exclusivamente en ese planeta. Sobrevivirán solo quienes puedan conquistar su miedo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay obras que son complicadas de adaptar. Pero en el mundo del audiovisual todo cambió en 2001 cuando **Peter Jackson** decidió y llevó a cabo la titánica tarea de llevar adelante *The Lord of the Rings*. Pero no fue el primero en intentar llevar a cabo pruebas hercúleas de este tipo: en 1984 **David Lynch** puso toda su pluma de autor para adaptar la novela de **Frank Herbert** como sólo él podía hacerlo. Y hubo que esperar mucho para volver a ver esta historia en pantalla grande.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/duna01-1024x576.jpg)\n\nLa dificultad para Villeneuve es elegir, de todo el mastodonte de líneas argumentativas, qué camino seguir. Lo que sabemos es que hay varias familias en el Universo, bajo el régimen de un Emperador. Que algunas son poderosas a nivel armamentístico, otras a nivel político y otras a nivel recursos. Y el recurso más importante de todos está en un planeta desértico y eso desata una suerte de intrigas palaciegas que no escatima en guerras, traiciones y descubrimientos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/duna03-1024x576.jpg)\n\nLa marca de autor del director nos prepara para lo que vamos a ver: esto no es *The Chronicles of Riddick*, o una de acción en el futuro como *Minority Report*. Quien realizó *Arrival*, se despacha con algo más cercano al *Interstellar* de **Christopher Nolan**. Pero además, concatenando una cantidad grande de personajes que van entrando y saliendo de escena para mostrar que «hay algo más».\n\nEse es uno de los grandes problemas para adaptar Duna. Quienes conozcan la novela, van a sentir que algo falta (un síntoma que llamaré «El síndrome Tom Bombadill») y quienes vayan vírgenes van a sentir que no entienden todo lo que pasa. Pero en el hacer de Denis, eso se va moldeando a base de una fotografía bellísima, una música tensa y constante, y grandes actores y actrices.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/duna04-1024x576.jpg)\n\nEl protagonismo absoluto se basa en un trío de Madre / Hijo / Futura Amante compuesto por **Rebecca Ferguson**, **Timothée Chalamet** y **Zendaya**. La presencia de Zendaya es continua, aunque solo la veamos hacia el final del metraje interactuando con el protagonista. El resto del cast se maneja con soltura y le aportan su parte al relato… sobre todo **Oscar Isaac**, **Jason Momoa** y **Javier Bardem** que exudan carisma.\n\nLa presencia de Ferguson -madre del protagonista- aporta la parte «mágica» del asunto, la *Bene Gesserit*. Una suerte de matriarcado oscuro que maneja los hilos del entramado del Universo, y de la que **Lady Jessica Atreides** es parte… habiendo preparado a su hijo **Paul Atreides** (Chalamet) para que sea «el elegido».\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/duna02-1024x576.jpg)\n\nDos grandes familias que entran en conflicto para entretenimiento del Emperador, la *Especia* del planeta *Arrakis* como centro de la búsqueda, un hijo criado para ser El Elegido, una sociedad cansada que se la use sólo por sus recursos, asesinos tecnócratas, lombrices asesinas gigantes (GIGANTES), la música de **Hans Zimmer** (que rechazó trabajar en *Tenet* para estar en esta película), efectos visuales de vanguardia y algunas batallas épicas hacen de Duna una experiencia para disfrutar en pantalla grande (sobre todo el IMAX)."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una nueva adaptación del clásico de Frank Herbert\n\nUna obra gigantesca, un clásico que tiene una historia de adaptaciones fallidas en su haber. La llegada de **Denis Villeneuve** como director, y un espíritu que se aleja del entretenimiento *no-brainer*, para contar sobre un nuevo mundo. Sean bienvenidos y bienvenidas para conocer sobre ***Duna***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "“Duna” es el viaje mítico y cargado de emociones de un héroe. Cuenta la historia de Paul Atreides, un joven brillante y talentoso nacido con un gran destino que trasciende su comprensión; él debe viajar al planeta más peligroso del universo para asegurar el futuro de su familia y su pueblo. Las fuerzas malévolas estallan en un conflicto por el suministro del recurso más valioso que existe (un producto básico capaz de activar el mayor potencial de la humanidad), que se encuentra exclusivamente en ese planeta. Sobrevivirán solo quienes puedan conquistar su miedo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Hay obras que son complicadas de adaptar. Pero en el mundo del audiovisual todo cambió en 2001 cuando **Peter Jackson** decidió y llevó a cabo la titánica tarea de llevar adelante *The Lord of the Rings*. Pero no fue el primero en intentar llevar a cabo pruebas hercúleas de este tipo: en 1984 **David Lynch** puso toda su pluma de autor para adaptar la novela de **Frank Herbert** como sólo él podía hacerlo. Y hubo que esperar mucho para volver a ver esta historia en pantalla grande.\n\n![]({{INLINE_IMAGE:duna01-1024x576.jpg}})\n\nLa dificultad para Villeneuve es elegir, de todo el mastodonte de líneas argumentativas, qué camino seguir. Lo que sabemos es que hay varias familias en el Universo, bajo el régimen de un Emperador. Que algunas son poderosas a nivel armamentístico, otras a nivel político y otras a nivel recursos. Y el recurso más importante de todos está en un planeta desértico y eso desata una suerte de intrigas palaciegas que no escatima en guerras, traiciones y descubrimientos.\n\n![]({{INLINE_IMAGE:duna03-1024x576.jpg}})\n\nLa marca de autor del director nos prepara para lo que vamos a ver: esto no es *The Chronicles of Riddick*, o una de acción en el futuro como *Minority Report*. Quien realizó *Arrival*, se despacha con algo más cercano al *Interstellar* de **Christopher Nolan**. Pero además, concatenando una cantidad grande de personajes que van entrando y saliendo de escena para mostrar que «hay algo más».\n\nEse es uno de los grandes problemas para adaptar Duna. Quienes conozcan la novela, van a sentir que algo falta (un síntoma que llamaré «El síndrome Tom Bombadill») y quienes vayan vírgenes van a sentir que no entienden todo lo que pasa. Pero en el hacer de Denis, eso se va moldeando a base de una fotografía bellísima, una música tensa y constante, y grandes actores y actrices.\n\n![]({{INLINE_IMAGE:duna04-1024x576.jpg}})\n\nEl protagonismo absoluto se basa en un trío de Madre / Hijo / Futura Amante compuesto por **Rebecca Ferguson**, **Timothée Chalamet** y **Zendaya**. La presencia de Zendaya es continua, aunque solo la veamos hacia el final del metraje interactuando con el protagonista. El resto del cast se maneja con soltura y le aportan su parte al relato… sobre todo **Oscar Isaac**, **Jason Momoa** y **Javier Bardem** que exudan carisma.\n\nLa presencia de Ferguson -madre del protagonista- aporta la parte «mágica» del asunto, la *Bene Gesserit*. Una suerte de matriarcado oscuro que maneja los hilos del entramado del Universo, y de la que **Lady Jessica Atreides** es parte… habiendo preparado a su hijo **Paul Atreides** (Chalamet) para que sea «el elegido».\n\n![]({{INLINE_IMAGE:duna02-1024x576.jpg}})\n\nDos grandes familias que entran en conflicto para entretenimiento del Emperador, la *Especia* del planeta *Arrakis* como centro de la búsqueda, un hijo criado para ser El Elegido, una sociedad cansada que se la use sólo por sus recursos, asesinos tecnócratas, lombrices asesinas gigantes (GIGANTES), la música de **Hans Zimmer** (que rechazó trabajar en *Tenet* para estar en esta película), efectos visuales de vanguardia y algunas batallas épicas hacen de Duna una experiencia para disfrutar en pantalla grande (sobre todo el IMAX)."
+        }
+      ]
+    },
+    {
+      "wp_id": 12277,
+      "title": "HISTORIA DE LO OCULTO | Charlamos con Cristian Ponce, director de la nueva película de Netflix",
+      "slug": "historia-de-lo-oculto-charlamos-con-cristian-ponce-director-de-la-nueva-pelicula-de-netflix",
+      "originalUrl": "https://elian.neftis.tv/cine/historia-de-lo-oculto-charlamos-con-cristian-ponce-director-de-la-nueva-pelicula-de-netflix/",
+      "publishedAt": "2021-10-17T01:00:00.000Z",
+      "createdAt": "2021-10-17T01:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Entrevistas",
+          "slug": "entrevistas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "argentina",
+          "slug": "argentina"
+        },
+        {
+          "name": "che netflix",
+          "slug": "che-netflix"
+        },
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "cine argentino",
+          "slug": "cine-argentino"
+        },
+        {
+          "name": "cine de género",
+          "slug": "cine-de-genero"
+        },
+        {
+          "name": "cristian jesus ponce",
+          "slug": "cristian-jesus-ponce"
+        },
+        {
+          "name": "cristian ponce",
+          "slug": "cristian-ponce"
+        },
+        {
+          "name": "entrevista",
+          "slug": "entrevista"
+        },
+        {
+          "name": "fantástico",
+          "slug": "fantastico"
+        },
+        {
+          "name": "h p lovecraft",
+          "slug": "h-p-lovecraft"
+        },
+        {
+          "name": "hdlo",
+          "slug": "hdlo"
+        },
+        {
+          "name": "Historia de lo Oculto",
+          "slug": "historia-de-lo-oculto"
+        },
+        {
+          "name": "kirlian",
+          "slug": "kirlian"
+        },
+        {
+          "name": "kirlian frequence",
+          "slug": "kirlian-frequence"
+        },
+        {
+          "name": "la frecuencia kirlian",
+          "slug": "la-frecuencia-kirlian"
+        },
+        {
+          "name": "lovecraft",
+          "slug": "lovecraft"
+        },
+        {
+          "name": "mariana enriquez",
+          "slug": "mariana-enriquez"
+        },
+        {
+          "name": "mariana enríquez",
+          "slug": "mariana-enriquez-2"
+        },
+        {
+          "name": "netflix",
+          "slug": "netflix"
+        },
+        {
+          "name": "netflix argentina",
+          "slug": "netflix-argentina"
+        },
+        {
+          "name": "netflix latinoamerica",
+          "slug": "netflix-latinoamerica"
+        },
+        {
+          "name": "pelicula",
+          "slug": "pelicula-2"
+        },
+        {
+          "name": "pelicula argentina",
+          "slug": "pelicula-argentina"
+        },
+        {
+          "name": "pelicula completa",
+          "slug": "pelicula-completa-2"
+        },
+        {
+          "name": "pelicula de terror argentina",
+          "slug": "pelicula-de-terror-argentina"
+        },
+        {
+          "name": "peliculas",
+          "slug": "peliculas"
+        },
+        {
+          "name": "tangram cine",
+          "slug": "tangram-cine"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        }
+      ],
+      "description": "El nuevo opus del creador de «La Frecuencia Kirlian» Este 15 de Octubre de 2021 se estrenó en Netflix Latinoamérica «Historia de lo Oculto», película argentina de la productora platense Tangram Cine. Cristian Ponce, guionista, director y montajista nos cuenta todo sobre la película.",
+      "cover": {
+        "filename": "thumb-historia-de-lo-oculto.jpg",
+        "localPath": "cms/data/uploads/batch-23/thumb-historia-de-lo-oculto.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thumb-historia-de-lo-oculto.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb-historia-de-lo-oculto.jpg",
+        "alt": "",
+        "bytes": 154193
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El nuevo opus del creador de «La Frecuencia Kirlian»\n\nEste 15 de Octubre de 2021 se estrenó en Netflix Latinoamérica «Historia de lo Oculto», película argentina de la productora platense Tangram Cine. Cristian Ponce, guionista, director y montajista nos cuenta todo sobre la película.\n\n[Ver video: Historia de lo Oculto: Charlamos con Cristian Ponce, director de la nueva película de Netflix](https://www.youtube.com/watch?v=gTVvEo-2ZFw)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El nuevo opus del creador de «La Frecuencia Kirlian»\n\nEste 15 de Octubre de 2021 se estrenó en Netflix Latinoamérica «Historia de lo Oculto», película argentina de la productora platense Tangram Cine. Cristian Ponce, guionista, director y montajista nos cuenta todo sobre la película.\n\n[Ver video: Historia de lo Oculto: Charlamos con Cristian Ponce, director de la nueva película de Netflix](https://www.youtube.com/watch?v=gTVvEo-2ZFw)"
+        }
+      ]
+    },
+    {
+      "wp_id": 12271,
+      "title": "AMOR BANDIDO | Entrevistas a Daniel Werner, Rafael Ferro, Romina Richi y Renato Quattordio",
+      "slug": "amor-bandido-entrevistas-a-daniel-werner-rafael-ferro-romina-richi-y-renato-quattordio",
+      "originalUrl": "https://elian.neftis.tv/cine/amor-bandido-entrevistas-a-daniel-werner-rafael-ferro-romina-richi-y-renato-quattordio/",
+      "publishedAt": "2021-10-07T23:58:00.000Z",
+      "createdAt": "2021-10-07T23:58:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Entrevistas",
+          "slug": "entrevistas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Amor bandido",
+          "slug": "amor-bandido"
+        },
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "cine argentino",
+          "slug": "cine-argentino"
+        },
+        {
+          "name": "Daniel Werner",
+          "slug": "daniel-werner"
+        },
+        {
+          "name": "entrevista",
+          "slug": "entrevista"
+        },
+        {
+          "name": "ferro",
+          "slug": "ferro"
+        },
+        {
+          "name": "pelicula",
+          "slug": "pelicula-2"
+        },
+        {
+          "name": "pelicula completa",
+          "slug": "pelicula-completa-2"
+        },
+        {
+          "name": "quattordio",
+          "slug": "quattordio"
+        },
+        {
+          "name": "rafa ferro",
+          "slug": "rafa-ferro"
+        },
+        {
+          "name": "Rafael Ferro",
+          "slug": "rafael-ferro"
+        },
+        {
+          "name": "Renato Quattordio",
+          "slug": "renato-quattordio"
+        },
+        {
+          "name": "ricci",
+          "slug": "ricci"
+        },
+        {
+          "name": "richi",
+          "slug": "richi"
+        },
+        {
+          "name": "romina ricci",
+          "slug": "romina-ricci"
+        },
+        {
+          "name": "Romina Richi",
+          "slug": "romina-richi"
+        },
+        {
+          "name": "werner",
+          "slug": "werner"
+        },
+        {
+          "name": "werner cine",
+          "slug": "werner-cine"
+        },
+        {
+          "name": "yo adolescente",
+          "slug": "yo-adolescente"
+        }
+      ],
+      "description": "El regreso del thriller erótico a Argentina Aprovechando el estreno de la película AMOR BANDIDO, pude conversar con su director Daniel Werner y los protagonistas: Romina Richi, Renato Quattordio y Rafael Ferro. Sinopsis: Joan (16) es un joven ingenuo y enamoradizo, hijo de un importante juez nacional muy adinerado. Ambos llevan una relación familiar conflictiva.…",
+      "cover": {
+        "filename": "thumbnail-entrevistas.jpg",
+        "localPath": "cms/data/uploads/batch-23/thumbnail-entrevistas.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thumbnail-entrevistas.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail-entrevistas.jpg",
+        "alt": "",
+        "bytes": 189652
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El regreso del thriller erótico a Argentina\n\nAprovechando el estreno de la película AMOR BANDIDO, pude conversar con su director Daniel Werner y los protagonistas: Romina Richi, Renato Quattordio y Rafael Ferro.\n\nSinopsis: Joan (16) es un joven ingenuo y enamoradizo, hijo de un importante juez nacional muy adinerado. Ambos llevan una relación familiar conflictiva. Un día Joan decide escaparse junto a Luciana (35), una hermosa mujer que trabaja como profesora en su colegio. La pareja viaja hasta una casona en el campo para dar rienda suelta a su amor. Pero pronto él descubre con horror que ha caído en una trampa. Ahora Joan deberá luchar para salvar su vida, descubriendo en el camino el lado oscuro del amor.\n\n¿Dónde verla?\n\nEstreno 7 de Octubre EN CINE.AR TV Y CINE.AR PARA TODO EL PAÍS\n\nEn Cine Gaumont Av. Rivadavia 1635\n\nDel Jueves 7 al Miércoles 13 de octubre\n\nEntradas $50 jubilados, $90 general\n\nEn Cine.ar TV Jueves 7/10 y Sábado 9/10 a las 22hs Canal 22.4 de TDA (Televisión Digital Abierta) DirecTV – Canal 512 Cablevisión – Canal 60/300 Telecentro – Canal 400/1049 y diferentes cables de todo el país\n\nEn la plataforma Cine.ar Play Desde el Viernes 8/10 al Jueves 14/10 en forma gratuita\n\n[Ver video: AMOR BANDIDO | Entrevistas a Daniel Werner, Rafael Ferro, Romina Richi y Renato Quattordio](https://www.youtube.com/watch?v=USlDhcOKt8o)\n\nSi te gustó la entrevista, podes leer la reseña aquí: [https://elian.neftis.tv/cine/amor-bandido-enamorarse-de-la-persona-equivocada-puede-ser-doloroso](https://elian.neftis.tv/cine/amor-bandido-enamorarse-de-la-persona-equivocada-puede-ser-doloroso)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El regreso del thriller erótico a Argentina\n\nAprovechando el estreno de la película AMOR BANDIDO, pude conversar con su director Daniel Werner y los protagonistas: Romina Richi, Renato Quattordio y Rafael Ferro.\n\nSinopsis: Joan (16) es un joven ingenuo y enamoradizo, hijo de un importante juez nacional muy adinerado. Ambos llevan una relación familiar conflictiva. Un día Joan decide escaparse junto a Luciana (35), una hermosa mujer que trabaja como profesora en su colegio. La pareja viaja hasta una casona en el campo para dar rienda suelta a su amor. Pero pronto él descubre con horror que ha caído en una trampa. Ahora Joan deberá luchar para salvar su vida, descubriendo en el camino el lado oscuro del amor.\n\n¿Dónde verla?\n\nEstreno 7 de Octubre EN CINE.AR TV Y CINE.AR PARA TODO EL PAÍS\n\nEn Cine Gaumont Av. Rivadavia 1635\n\nDel Jueves 7 al Miércoles 13 de octubre\n\nEntradas $50 jubilados, $90 general\n\nEn Cine.ar TV Jueves 7/10 y Sábado 9/10 a las 22hs Canal 22.4 de TDA (Televisión Digital Abierta) DirecTV – Canal 512 Cablevisión – Canal 60/300 Telecentro – Canal 400/1049 y diferentes cables de todo el país\n\nEn la plataforma Cine.ar Play Desde el Viernes 8/10 al Jueves 14/10 en forma gratuita\n\n[Ver video: AMOR BANDIDO | Entrevistas a Daniel Werner, Rafael Ferro, Romina Richi y Renato Quattordio](https://www.youtube.com/watch?v=USlDhcOKt8o)\n\nSi te gustó la entrevista, podes leer la reseña aquí: [https://elian.neftis.tv/cine/amor-bandido-enamorarse-de-la-persona-equivocada-puede-ser-doloroso](https://elian.neftis.tv/cine/amor-bandido-enamorarse-de-la-persona-equivocada-puede-ser-doloroso)"
+        }
+      ]
+    },
+    {
+      "wp_id": 12263,
+      "title": "Venom – Carnage Liberado: la diversión del todo vale",
+      "slug": "venom-carnage-liberado-la-diversion-del-todo-vale",
+      "originalUrl": "https://elian.neftis.tv/cine/venom-carnage-liberado-la-diversion-del-todo-vale/",
+      "publishedAt": "2021-10-07T17:32:09.000Z",
+      "createdAt": "2021-10-07T17:32:09.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "andy serkis",
+          "slug": "andy-serkis"
+        },
+        {
+          "name": "carnage",
+          "slug": "carnage"
+        },
+        {
+          "name": "carnage liberado",
+          "slug": "carnage-liberado"
+        },
+        {
+          "name": "cletus kasady",
+          "slug": "cletus-kasady"
+        },
+        {
+          "name": "eddie brock",
+          "slug": "eddie-brock"
+        },
+        {
+          "name": "marvel",
+          "slug": "marvel"
+        },
+        {
+          "name": "MCU",
+          "slug": "mcu"
+        },
+        {
+          "name": "sony",
+          "slug": "sony"
+        },
+        {
+          "name": "tom hardy",
+          "slug": "tom-hardy"
+        },
+        {
+          "name": "venom",
+          "slug": "venom"
+        },
+        {
+          "name": "venom carnage liberado",
+          "slug": "venom-carnage-liberado"
+        },
+        {
+          "name": "woody harrelson",
+          "slug": "woody-harrelson"
+        }
+      ],
+      "description": "Se va la segunda del simbionte… y no está solo Andy Serkis (sí, Gollum) dirige esta secuela que demuestra que el género de superhéroes ya está llegando a su (lógico) agotamiento. Tom Hardy y Woody Harrelson se reparten tortas en Venom – Carnage Liberado. ¿De qué va? Después de encontrar un cuerpo anfitrión en el…",
+      "cover": {
+        "filename": "venom2-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-23/venom2-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/venom2-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/venom2-thumb.jpg",
+        "alt": "",
+        "bytes": 191686
+      },
+      "inlineImages": [
+        {
+          "filename": "venom2-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/venom2-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/venom2-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/venom2-03-1024x576.jpg",
+          "bytes": 146728
+        },
+        {
+          "filename": "venom2-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/venom2-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/venom2-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/venom2-02-1024x576.jpg",
+          "bytes": 60861
+        },
+        {
+          "filename": "venom2-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/venom2-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/venom2-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/venom2-01-1024x576.jpg",
+          "bytes": 101435
+        },
+        {
+          "filename": "venom2-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/venom2-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/venom2-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/venom2-04-1024x576.jpg",
+          "bytes": 51439
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Se va la segunda del simbionte… y no está solo\n\n**Andy Serkis** (sí, **Gollum**) dirige esta secuela que demuestra que el género de superhéroes ya está llegando a su (lógico) agotamiento. **Tom Hardy** y **Woody Harrelson** se reparten tortas en ***Venom – Carnage Liberado***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después de encontrar un cuerpo anfitrión en el periodista de investigación Eddie Brock, el simbionte alienígena debe enfrentarse a un nuevo enemigo, Carnage, el alter ego del asesino en serie Cletus Kasady."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En la historia del cine, desde siempre, los géneros tienen un agotamiento. Es natural, y responde a cierta saturación de conceptos y repetición de fórmulas. Mientras el *MCU* intenta diversificar en la diversidad, *Sony* decidió mixturar el tema del superhéroe con la *buddy-comedy* (la comedia de «amigos» o «compañeros», incluso «frenemies»).\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/venom2-03-1024x576.jpg)\n\n**Eddie Brock** (Hardy) sigue tan sucio como en la primera parte. No sé cuanto molesta que tenga un simbionte pegado en la espalda que le habla todo el tiempo, pero sí ese pelo todo sucio y grasiento.\n\nPerdió credibilidad como periodista, perdió a su amor (aquel que **Venom** tampoco puede olvidar) y está perdiendo en control de su «compañero». Y sí, como en todas las segundas partes de este tipo de género, Eddie va a perder sus poderes durante un tiempo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/venom2-02-1024x576.jpg)\n\nPero **Cletus Kasady** (Harrelson) se comunica con él. Le va a dar una exclusiva que nadie espera… ¿por qué a él, que perdió visibilidad y masividad? ¿Sabe de su secreto? Las respuesta son: porque el guionista así lo quiso. Como todo, en esta película el sentimiento es el de las pelis *explotation* de los 90s: todo pasa porque sí… lo importante es que sea divertido.\n\nCletus es un ser de mal. Porque sí. Hacia el final meten con calzador la búsqueda de empatía, una que es imposible de alcanzar ya que nunca se construyó. Es un asesino serial, pero como la película es PG-13… no se puede mostrar nada. Y también está enamorado. De una mujer mutante que perdió hace añares. Pero no importa: va a ser su única razón de existir y movilizarse. *WW84* haciendo escuela en eso de «nunca soltar».\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/venom2-01-1024x576.jpg)\n\nY por esas casualidades (que tienen que ver con que Cletus siente que Eddie lo traicionó periodísticamente), el asesino serial muerde en la mano al antihéroe y se convierte en **Carnage**, otro simbionte pero «de tipo rojo», uno que Venom teme. ¿Por qué teme algo que se gestó desde él? Más teniendo en cuenta como termina… «porque el guionista así lo quiso».\n\nLuego: un festival de golpes, el simbionte pasando de uno a otro sin explicación, la ex-mujer de Eddie volviendo a ser importante a pesar de la separación, el amor de Cletus convirtiéndose en novia, muchos chistes con chocolate y cerebros de pollos, otros golpes, explosiones, chistes malos… un carnaval de sin sentidos, que siendo una película corta casi que se perdonan en post de «la diversión». Si te gustó la primera, SIN DUDAS esta la vas a disfrutar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/venom2-04-1024x576.jpg)\n\nCuando el *western* se fue apagando como género cinematográfico, antes tuvo un canto de cisne llamado *spaghetti western*: un sub-género más exagerado e hiperbólico que estiraba los elementos de su papá genérico sabiéndose pupilo. Algo similar se siente con esta película: ya tan metida en una moda superheroíca, no se preocupa por construir nada, entiende que todos y todas sabemos a lo que apunta, y va directo a los bifes… olvidando construir un guión en el medio, uno que nos haga amar a los personajes y preocuparnos por ellos.\n\n¿Estamos en el final del género? Me imagino que al ver la escena post-créditos (con una justificación hermosa de «porque el guionista así lo quiso») eso se olvida, y se quedarán manijas para ver como continúa todo.\n\nAsí es el cine de entretenimiento."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Se va la segunda del simbionte… y no está solo\n\n**Andy Serkis** (sí, **Gollum**) dirige esta secuela que demuestra que el género de superhéroes ya está llegando a su (lógico) agotamiento. **Tom Hardy** y **Woody Harrelson** se reparten tortas en ***Venom – Carnage Liberado***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Después de encontrar un cuerpo anfitrión en el periodista de investigación Eddie Brock, el simbionte alienígena debe enfrentarse a un nuevo enemigo, Carnage, el alter ego del asesino en serie Cletus Kasady."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En la historia del cine, desde siempre, los géneros tienen un agotamiento. Es natural, y responde a cierta saturación de conceptos y repetición de fórmulas. Mientras el *MCU* intenta diversificar en la diversidad, *Sony* decidió mixturar el tema del superhéroe con la *buddy-comedy* (la comedia de «amigos» o «compañeros», incluso «frenemies»).\n\n![]({{INLINE_IMAGE:venom2-03-1024x576.jpg}})\n\n**Eddie Brock** (Hardy) sigue tan sucio como en la primera parte. No sé cuanto molesta que tenga un simbionte pegado en la espalda que le habla todo el tiempo, pero sí ese pelo todo sucio y grasiento.\n\nPerdió credibilidad como periodista, perdió a su amor (aquel que **Venom** tampoco puede olvidar) y está perdiendo en control de su «compañero». Y sí, como en todas las segundas partes de este tipo de género, Eddie va a perder sus poderes durante un tiempo.\n\n![]({{INLINE_IMAGE:venom2-02-1024x576.jpg}})\n\nPero **Cletus Kasady** (Harrelson) se comunica con él. Le va a dar una exclusiva que nadie espera… ¿por qué a él, que perdió visibilidad y masividad? ¿Sabe de su secreto? Las respuesta son: porque el guionista así lo quiso. Como todo, en esta película el sentimiento es el de las pelis *explotation* de los 90s: todo pasa porque sí… lo importante es que sea divertido.\n\nCletus es un ser de mal. Porque sí. Hacia el final meten con calzador la búsqueda de empatía, una que es imposible de alcanzar ya que nunca se construyó. Es un asesino serial, pero como la película es PG-13… no se puede mostrar nada. Y también está enamorado. De una mujer mutante que perdió hace añares. Pero no importa: va a ser su única razón de existir y movilizarse. *WW84* haciendo escuela en eso de «nunca soltar».\n\n![]({{INLINE_IMAGE:venom2-01-1024x576.jpg}})\n\nY por esas casualidades (que tienen que ver con que Cletus siente que Eddie lo traicionó periodísticamente), el asesino serial muerde en la mano al antihéroe y se convierte en **Carnage**, otro simbionte pero «de tipo rojo», uno que Venom teme. ¿Por qué teme algo que se gestó desde él? Más teniendo en cuenta como termina… «porque el guionista así lo quiso».\n\nLuego: un festival de golpes, el simbionte pasando de uno a otro sin explicación, la ex-mujer de Eddie volviendo a ser importante a pesar de la separación, el amor de Cletus convirtiéndose en novia, muchos chistes con chocolate y cerebros de pollos, otros golpes, explosiones, chistes malos… un carnaval de sin sentidos, que siendo una película corta casi que se perdonan en post de «la diversión». Si te gustó la primera, SIN DUDAS esta la vas a disfrutar.\n\n![]({{INLINE_IMAGE:venom2-04-1024x576.jpg}})\n\nCuando el *western* se fue apagando como género cinematográfico, antes tuvo un canto de cisne llamado *spaghetti western*: un sub-género más exagerado e hiperbólico que estiraba los elementos de su papá genérico sabiéndose pupilo. Algo similar se siente con esta película: ya tan metida en una moda superheroíca, no se preocupa por construir nada, entiende que todos y todas sabemos a lo que apunta, y va directo a los bifes… olvidando construir un guión en el medio, uno que nos haga amar a los personajes y preocuparnos por ellos.\n\n¿Estamos en el final del género? Me imagino que al ver la escena post-créditos (con una justificación hermosa de «porque el guionista así lo quiso») eso se olvida, y se quedarán manijas para ver como continúa todo.\n\nAsí es el cine de entretenimiento."
+        }
+      ]
+    },
+    {
+      "wp_id": 12253,
+      "title": "Amor Bandido: Enamorarse de la persona equivocada puede ser doloroso",
+      "slug": "amor-bandido-enamorarse-de-la-persona-equivocada-puede-ser-doloroso",
+      "originalUrl": "https://elian.neftis.tv/cine/amor-bandido-enamorarse-de-la-persona-equivocada-puede-ser-doloroso/",
+      "publishedAt": "2021-10-07T16:42:22.000Z",
+      "createdAt": "2021-10-07T16:42:22.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Amor bandido",
+          "slug": "amor-bandido"
+        },
+        {
+          "name": "Daniel Werner",
+          "slug": "daniel-werner"
+        },
+        {
+          "name": "erotico",
+          "slug": "erotico"
+        },
+        {
+          "name": "Rafael Ferro",
+          "slug": "rafael-ferro"
+        },
+        {
+          "name": "Renato Quattordio",
+          "slug": "renato-quattordio"
+        },
+        {
+          "name": "Romina Richi",
+          "slug": "romina-richi"
+        },
+        {
+          "name": "thriller",
+          "slug": "thriller"
+        }
+      ],
+      "description": "Un joven y su despertar Amor bandido, de Daniel Werner, viene a rescatar un género algo olvidado en la cinematografía argentina: el thriller. Si a eso le sumás una relación tóxica, un menor de edad con una mayor de edad (que además es su profesora) y un tercero en discordia… nada puede salir bien. ¿De…",
+      "cover": {
+        "filename": "amor-bandido-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-23/amor-bandido-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/amor-bandido-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/amor-bandido-thumb.jpg",
+        "alt": "",
+        "bytes": 88534
+      },
+      "inlineImages": [
+        {
+          "filename": "amor-bandido03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/amor-bandido03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/amor-bandido03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/amor-bandido03-1024x576.jpg",
+          "bytes": 49608
+        },
+        {
+          "filename": "amor-bandido04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/amor-bandido04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/amor-bandido04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/amor-bandido04-1024x576.jpg",
+          "bytes": 53279
+        },
+        {
+          "filename": "amor-bandido02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/amor-bandido02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/amor-bandido02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/amor-bandido02-1024x576.jpg",
+          "bytes": 68423
+        },
+        {
+          "filename": "amor-bandido01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/amor-bandido01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/amor-bandido01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/amor-bandido01-1024x576.jpg",
+          "bytes": 61468
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un joven y su despertar\n\n***Amor bandido***, de **Daniel Werner**, viene a rescatar un género algo olvidado en la cinematografía argentina: el thriller. Si a eso le sumás una relación tóxica, un menor de edad con una mayor de edad (que además es su profesora) y un tercero en discordia… nada puede salir bien.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Joan (16) es un joven ingenuo y enamoradizo, hijo de un importante juez nacional muy adinerado. Ambos llevan una relación familiar conflictiva. Un día Joan decide escaparse junto a Luciana (35), una hermosa mujer que trabaja como profesora en su colegio. La pareja viaja hasta una casona en el campo para dar rienda suelta a su amor. Pero pronto él descubre con horror que ha caído en una trampa. Ahora Joan deberá luchar para salvar su vida, descubriendo en el camino el lado oscuro del amor."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Joan (**Renato Quattordio**) vive en una burbuja. Dejó de vivir su vida cuando se enamoró. Pero no es cualquier amor, es uno prohibido, excitante y pecaminoso. Un alumno y su profesora. Un escape. El horror.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/amor-bandido03-1024x576.jpg)\n\nTodo es extrañeza en el principio, Joan se entera que su amante se retira del colegio, renuncia. No le importa haber dejado su cotidianeidad, sus vicios y sus espacios de comfort (como es el caso del instrumento que toca, y que sus padres le reclaman haber dejado de hacerlo), está pensando con la otra cabeza. Con esa con la que se toman malas decisiones.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/amor-bandido04-1024x576.jpg)\n\nLuciana (**Romina Richi**) es mayor de edad, se la ve algo triste y ansiosa. Aprovecha al máximo su sensualidad y la explota al máximo cuando está con su graduado. Pero no suena *Mrs. Robinson*, no… en este mundo él escucha **Wos** y ella **Charly García**.\n\nEsa diferencia generacional se vuelve relevante a la hora de la decisión. Ella tiene que huir. Alguien la persigue. Cual si fuese *Garganta Profunda* (el informante, no sean malpensadxs) deja en un departamento con algunos muebles y mala iluminación una serie de instrucciones para Joan. La única solución es huir, acompañadxs, juntxs, en pareja. Es dejarlo todo por el todo.\n\nPero todo es mentira.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/amor-bandido02-1024x576.jpg)\n\nYa en el viaje, a una vieja casona en provincia de Buenos Aires, nos damos cuenta que las intenciones de Luciana son *non-sanctas*. Duerme a Joan sin que él sepa hasta donde viajó.\n\nLo engatusa con sexo, con promesas vanas, lo encierra y lo hace sentir deseado.\n\nHasta que llega Gustavo (**Rafael Ferro**). Él cae herido a la casona. Se presenta como hermano de Luciana. Pero a los minutos, el aire comienza a cambiar. Hay un tema de poder, de secreto, de venganza.\n\nAmor Bandido tiene una vuelta de tuerca más. Es una película muy física que juguetea con el erotismo, pero no es el eje de su trama. Termina siendo un thriller policial, con una historia de amor prohibido en el medio.\nLa utilización de la casona permite explotar al máximo ese espacio, para convertirla en protagonista y prisión al mismo tiempo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/amor-bandido01-1024x576.jpg)\n\nLa sorpresa aparece hacia el final, y tiene muy poca construcción. Lo que nos hace pensar «¿qué está sucediendo?» y para cuando uno entiende… la película terminó.\n\nSin embargo, es un buen regreso a un género que supo engalanar las pantallas en los 90s, y que con las crisis siempre regresa. Y esperemos también revitalizar más al erotismo, que siempre es hipnótico al verlo en pantalla gigante.\n\n**Estreno 7 de Octubre**\nEN [CINE.AR TV](http://tv.cine.ar/) Y [CINE.AR](http://cine.ar/)\n**PARA TODO EL PAÍS**\n\n**En Cine Gaumont**\nAv. Rivadavia 1635\nDel Jueves 7 al Miércoles 13 de octubre\nEntradas $50 jubilados, $90 general\n\n**En Cine.ar TV**\n**Jueves 7/10 y Sábado 9/10 a las 22hs**\nCanal 22.4 de TDA (Televisión Digital Abierta)\nDirecTV – Canal 512\nCablevisión – Canal 60/300\nTelecentro – Canal 400/1049\ny diferentes cables de todo el país\n\n**En la plataforma Cine.ar Play**\n**Desde el Viernes 8/10 al Jueves 14/10**\nen forma gratuita"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Un joven y su despertar\n\n***Amor bandido***, de **Daniel Werner**, viene a rescatar un género algo olvidado en la cinematografía argentina: el thriller. Si a eso le sumás una relación tóxica, un menor de edad con una mayor de edad (que además es su profesora) y un tercero en discordia… nada puede salir bien.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Joan (16) es un joven ingenuo y enamoradizo, hijo de un importante juez nacional muy adinerado. Ambos llevan una relación familiar conflictiva. Un día Joan decide escaparse junto a Luciana (35), una hermosa mujer que trabaja como profesora en su colegio. La pareja viaja hasta una casona en el campo para dar rienda suelta a su amor. Pero pronto él descubre con horror que ha caído en una trampa. Ahora Joan deberá luchar para salvar su vida, descubriendo en el camino el lado oscuro del amor."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Joan (**Renato Quattordio**) vive en una burbuja. Dejó de vivir su vida cuando se enamoró. Pero no es cualquier amor, es uno prohibido, excitante y pecaminoso. Un alumno y su profesora. Un escape. El horror.\n\n![]({{INLINE_IMAGE:amor-bandido03-1024x576.jpg}})\n\nTodo es extrañeza en el principio, Joan se entera que su amante se retira del colegio, renuncia. No le importa haber dejado su cotidianeidad, sus vicios y sus espacios de comfort (como es el caso del instrumento que toca, y que sus padres le reclaman haber dejado de hacerlo), está pensando con la otra cabeza. Con esa con la que se toman malas decisiones.\n\n![]({{INLINE_IMAGE:amor-bandido04-1024x576.jpg}})\n\nLuciana (**Romina Richi**) es mayor de edad, se la ve algo triste y ansiosa. Aprovecha al máximo su sensualidad y la explota al máximo cuando está con su graduado. Pero no suena *Mrs. Robinson*, no… en este mundo él escucha **Wos** y ella **Charly García**.\n\nEsa diferencia generacional se vuelve relevante a la hora de la decisión. Ella tiene que huir. Alguien la persigue. Cual si fuese *Garganta Profunda* (el informante, no sean malpensadxs) deja en un departamento con algunos muebles y mala iluminación una serie de instrucciones para Joan. La única solución es huir, acompañadxs, juntxs, en pareja. Es dejarlo todo por el todo.\n\nPero todo es mentira.\n\n![]({{INLINE_IMAGE:amor-bandido02-1024x576.jpg}})\n\nYa en el viaje, a una vieja casona en provincia de Buenos Aires, nos damos cuenta que las intenciones de Luciana son *non-sanctas*. Duerme a Joan sin que él sepa hasta donde viajó.\n\nLo engatusa con sexo, con promesas vanas, lo encierra y lo hace sentir deseado.\n\nHasta que llega Gustavo (**Rafael Ferro**). Él cae herido a la casona. Se presenta como hermano de Luciana. Pero a los minutos, el aire comienza a cambiar. Hay un tema de poder, de secreto, de venganza.\n\nAmor Bandido tiene una vuelta de tuerca más. Es una película muy física que juguetea con el erotismo, pero no es el eje de su trama. Termina siendo un thriller policial, con una historia de amor prohibido en el medio.\nLa utilización de la casona permite explotar al máximo ese espacio, para convertirla en protagonista y prisión al mismo tiempo.\n\n![]({{INLINE_IMAGE:amor-bandido01-1024x576.jpg}})\n\nLa sorpresa aparece hacia el final, y tiene muy poca construcción. Lo que nos hace pensar «¿qué está sucediendo?» y para cuando uno entiende… la película terminó.\n\nSin embargo, es un buen regreso a un género que supo engalanar las pantallas en los 90s, y que con las crisis siempre regresa. Y esperemos también revitalizar más al erotismo, que siempre es hipnótico al verlo en pantalla gigante.\n\n**Estreno 7 de Octubre**\nEN [CINE.AR TV](http://tv.cine.ar/) Y [CINE.AR](http://cine.ar/)\n**PARA TODO EL PAÍS**\n\n**En Cine Gaumont**\nAv. Rivadavia 1635\nDel Jueves 7 al Miércoles 13 de octubre\nEntradas $50 jubilados, $90 general\n\n**En Cine.ar TV**\n**Jueves 7/10 y Sábado 9/10 a las 22hs**\nCanal 22.4 de TDA (Televisión Digital Abierta)\nDirecTV – Canal 512\nCablevisión – Canal 60/300\nTelecentro – Canal 400/1049\ny diferentes cables de todo el país\n\n**En la plataforma Cine.ar Play**\n**Desde el Viernes 8/10 al Jueves 14/10**\nen forma gratuita"
+        }
+      ]
+    },
+    {
+      "wp_id": 12237,
+      "title": "Nocturna: El terror a perder la identidad",
+      "slug": "nocturna-el-terror-a-perder-la-identidad",
+      "originalUrl": "https://elian.neftis.tv/cine/nocturna-el-terror-a-perder-la-identidad/",
+      "publishedAt": "2021-09-30T17:51:02.000Z",
+      "createdAt": "2021-09-30T17:51:02.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Desirée Salgueiro",
+          "slug": "desiree-salgueiro"
+        },
+        {
+          "name": "entrevista",
+          "slug": "entrevista"
+        },
+        {
+          "name": "gonzalo calzada",
+          "slug": "gonzalo-calzada"
+        },
+        {
+          "name": "la plegaria del vidente",
+          "slug": "la-plegaria-del-vidente"
+        },
+        {
+          "name": "luciferina",
+          "slug": "luciferina"
+        },
+        {
+          "name": "Marilú Marini",
+          "slug": "marilu-marini"
+        },
+        {
+          "name": "nocturna",
+          "slug": "nocturna"
+        },
+        {
+          "name": "pelicula",
+          "slug": "pelicula-2"
+        },
+        {
+          "name": "pelicula de terror argentina",
+          "slug": "pelicula-de-terror-argentina"
+        },
+        {
+          "name": "pepe soriano",
+          "slug": "pepe-soriano"
+        },
+        {
+          "name": "resurrección",
+          "slug": "resurreccion"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "terror argentino",
+          "slug": "terror-argentino"
+        }
+      ],
+      "description": "El final es en donde partí… Gonzalo Calzada acostumbra a dirigir películas que escapan de los cánones coyunturales, y en tiempos de encierro y finales, convoca a Pepe Soriano para una agridulce experiencia cinematográfica con Nocturna. ¿De qué va? Ulises está cerca de cumplir cien años, y presiente su muerte. Una noche experimentará un extraño…",
+      "cover": {
+        "filename": "thumb-nocturna.jpg",
+        "localPath": "cms/data/uploads/batch-23/thumb-nocturna.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thumb-nocturna.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb-nocturna.jpg",
+        "alt": "",
+        "bytes": 285323
+      },
+      "inlineImages": [
+        {
+          "filename": "thumb-nocturna04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thumb-nocturna04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb-nocturna04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/thumb-nocturna04-1024x576.jpg",
+          "bytes": 47056
+        },
+        {
+          "filename": "thumb-nocturna03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thumb-nocturna03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb-nocturna03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/thumb-nocturna03-1024x576.jpg",
+          "bytes": 36895
+        },
+        {
+          "filename": "thumb-nocturna05-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thumb-nocturna05-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb-nocturna05-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/thumb-nocturna05-1024x576.jpg",
+          "bytes": 64203
+        },
+        {
+          "filename": "thumb-nocturna01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thumb-nocturna01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb-nocturna01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/thumb-nocturna01-1024x576.jpg",
+          "bytes": 49440
+        },
+        {
+          "filename": "thumb-nocturna02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thumb-nocturna02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb-nocturna02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/thumb-nocturna02-1024x576.jpg",
+          "bytes": 59114
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El final es en donde partí…\n\n**Gonzalo Calzada** acostumbra a dirigir películas que escapan de los cánones coyunturales, y en tiempos de encierro y finales, convoca a **Pepe Soriano** para una agridulce experiencia cinematográfica con ***Nocturna***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Ulises está cerca de cumplir cien años, y presiente su muerte. Una noche experimentará un extraño hecho que lo obligará a replantear su pasado, su presente y su mirada sobre la realidad en la que cree vivir. Torturado por remordimientos y culpas, confundido por alucinaciones, deberá hacer un último esfuerzo por mantener la cordura en sus últimos días, o transformarse en un alma en pena en eterno retorno."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Nocturna está basado en un libro escrito por el mismo director, uno que al igual que la película no se consume de manera lineal. Estamos frente a un hecho artístico atípico, experimental, jugado… Con anclas en el género de terror gótico y oriental, pero con fuertes raíces también en el drama y las relaciones entre personajes.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb-nocturna04-1024x576.jpg)\n\nUn departamento algo antiguo, de esos que se pueden encontrar en el microcentro. De techos altos, postigones de madera y colores amarronados. En ese lugar yace una pareja de ancianos: él está llegando a los 100 años y su cabeza se pierde en el retorno a un pasado mejor, ella vive con miedo y aislada.\n\nTodo se desarrolla en una noche. Mientras las agujas del reloj avanzan, el tiempo entre las paredes del departamento se vuelven algo difusas. **Ulises** (Pepe Soriano) no recuerda como llega a cada rincón del lugar que habita, mientras el tiempo se corta (y vaya si lástima…) y salta. En la televisión un documental habla sobre cómo los elefantes al llegar al final de su vida tienen una revelación.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb-nocturna03-1024x576.jpg)\n\n**Dalia** (**Marilú Marini**) sólo vive para regañarlo. Se siente desnuda y frágil, en un edificio que fue abandonado por varios inquilinos, y que recientemente sufrió un robo. Mientras Ulises recuerda el comienzo del amor, Dalia se esconde del presente con miedo y beligerancia.\n\nPero nada, NADA es lo que parece.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb-nocturna05-1024x576.jpg)\n\nEsa misma noche llueve copiosamente, el encargado del edificio **Daniel** (**Lautaro Delgado Tymruk**) se preocupa del estado de salud del anciano propietario luego de encontrarlo parado y perdido con una lista de compras que no le muestra. Lo insta a quedarse dentro del departamento, ya que al día siguiente todo va a mejorar.\n\nGolpean la puerta, **Elena** (**Desirée Salgueiro**), fotógrafa y que vive en el piso de arriba se encuentra toda mojada pidiendo entrar al departamento de Ulises y Dalia. Se la siente descolocada, enojada y perdida, no la dejan ingresar y todo se complica desde ahí…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb-nocturna01-1024x576.jpg)\n\nNocturna es una película de terror… en realidad no. Es una experiencia cinematográfica formada de dos películas: una más «narrativa» y otra más «experimental». Una realizada de manera digital y otra analógica. Una contando una historia con cierta linealidad, y otra con pensamientos y monólogos internos que complementan lo que sucede en la primera.\n\nGonzalo Calzada expone sus fantasmas y plasma todo su amor por el cine en una receta que no se parece en nada a lo que consumimos en este país. Hay mucho del cine de terror oriental, pero también de la *Nouvelle Vague*, y cositas de **Gus Van Sant**, de **Haneke**, de **Kurosawa**, de **Wim Wenders**… algo inclasificable, Nocturna termina siendo una película de terror no tanto por los elementos genéricos que utiliza, sino por la idea que deja resonando en la cabeza: no hay terror más grande que el de perder la identidad.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb-nocturna02-1024x576.jpg)\n\nSi te gustó la reseña, podes mirar la entrevista a su director: [https://elian.neftis.tv/cine/nocturna-entrevista-a-su-director-gonzalo-calzada-masterclass-de-cine/](https://elian.neftis.tv/cine/nocturna-entrevista-a-su-director-gonzalo-calzada-masterclass-de-cine/)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El final es en donde partí…\n\n**Gonzalo Calzada** acostumbra a dirigir películas que escapan de los cánones coyunturales, y en tiempos de encierro y finales, convoca a **Pepe Soriano** para una agridulce experiencia cinematográfica con ***Nocturna***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Ulises está cerca de cumplir cien años, y presiente su muerte. Una noche experimentará un extraño hecho que lo obligará a replantear su pasado, su presente y su mirada sobre la realidad en la que cree vivir. Torturado por remordimientos y culpas, confundido por alucinaciones, deberá hacer un último esfuerzo por mantener la cordura en sus últimos días, o transformarse en un alma en pena en eterno retorno."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Nocturna está basado en un libro escrito por el mismo director, uno que al igual que la película no se consume de manera lineal. Estamos frente a un hecho artístico atípico, experimental, jugado… Con anclas en el género de terror gótico y oriental, pero con fuertes raíces también en el drama y las relaciones entre personajes.\n\n![]({{INLINE_IMAGE:thumb-nocturna04-1024x576.jpg}})\n\nUn departamento algo antiguo, de esos que se pueden encontrar en el microcentro. De techos altos, postigones de madera y colores amarronados. En ese lugar yace una pareja de ancianos: él está llegando a los 100 años y su cabeza se pierde en el retorno a un pasado mejor, ella vive con miedo y aislada.\n\nTodo se desarrolla en una noche. Mientras las agujas del reloj avanzan, el tiempo entre las paredes del departamento se vuelven algo difusas. **Ulises** (Pepe Soriano) no recuerda como llega a cada rincón del lugar que habita, mientras el tiempo se corta (y vaya si lástima…) y salta. En la televisión un documental habla sobre cómo los elefantes al llegar al final de su vida tienen una revelación.\n\n![]({{INLINE_IMAGE:thumb-nocturna03-1024x576.jpg}})\n\n**Dalia** (**Marilú Marini**) sólo vive para regañarlo. Se siente desnuda y frágil, en un edificio que fue abandonado por varios inquilinos, y que recientemente sufrió un robo. Mientras Ulises recuerda el comienzo del amor, Dalia se esconde del presente con miedo y beligerancia.\n\nPero nada, NADA es lo que parece.\n\n![]({{INLINE_IMAGE:thumb-nocturna05-1024x576.jpg}})\n\nEsa misma noche llueve copiosamente, el encargado del edificio **Daniel** (**Lautaro Delgado Tymruk**) se preocupa del estado de salud del anciano propietario luego de encontrarlo parado y perdido con una lista de compras que no le muestra. Lo insta a quedarse dentro del departamento, ya que al día siguiente todo va a mejorar.\n\nGolpean la puerta, **Elena** (**Desirée Salgueiro**), fotógrafa y que vive en el piso de arriba se encuentra toda mojada pidiendo entrar al departamento de Ulises y Dalia. Se la siente descolocada, enojada y perdida, no la dejan ingresar y todo se complica desde ahí…\n\n![]({{INLINE_IMAGE:thumb-nocturna01-1024x576.jpg}})\n\nNocturna es una película de terror… en realidad no. Es una experiencia cinematográfica formada de dos películas: una más «narrativa» y otra más «experimental». Una realizada de manera digital y otra analógica. Una contando una historia con cierta linealidad, y otra con pensamientos y monólogos internos que complementan lo que sucede en la primera.\n\nGonzalo Calzada expone sus fantasmas y plasma todo su amor por el cine en una receta que no se parece en nada a lo que consumimos en este país. Hay mucho del cine de terror oriental, pero también de la *Nouvelle Vague*, y cositas de **Gus Van Sant**, de **Haneke**, de **Kurosawa**, de **Wim Wenders**… algo inclasificable, Nocturna termina siendo una película de terror no tanto por los elementos genéricos que utiliza, sino por la idea que deja resonando en la cabeza: no hay terror más grande que el de perder la identidad.\n\n![]({{INLINE_IMAGE:thumb-nocturna02-1024x576.jpg}})\n\nSi te gustó la reseña, podes mirar la entrevista a su director: [https://elian.neftis.tv/cine/nocturna-entrevista-a-su-director-gonzalo-calzada-masterclass-de-cine/](https://elian.neftis.tv/cine/nocturna-entrevista-a-su-director-gonzalo-calzada-masterclass-de-cine/)"
+        }
+      ]
+    },
+    {
+      "wp_id": 12234,
+      "title": "NOCTURNA | Entrevista a su director Gonzalo Calzada: Masterclass de cine",
+      "slug": "nocturna-entrevista-a-su-director-gonzalo-calzada-masterclass-de-cine",
+      "originalUrl": "https://elian.neftis.tv/cine/nocturna-entrevista-a-su-director-gonzalo-calzada-masterclass-de-cine/",
+      "publishedAt": "2021-09-30T16:57:30.000Z",
+      "createdAt": "2021-09-30T16:57:30.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Entrevistas",
+          "slug": "entrevistas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Desirée Salgueiro",
+          "slug": "desiree-salgueiro"
+        },
+        {
+          "name": "entrevista",
+          "slug": "entrevista"
+        },
+        {
+          "name": "gonzalo calzada",
+          "slug": "gonzalo-calzada"
+        },
+        {
+          "name": "la plegaria del vidente",
+          "slug": "la-plegaria-del-vidente"
+        },
+        {
+          "name": "luciferina",
+          "slug": "luciferina"
+        },
+        {
+          "name": "Marilú Marini",
+          "slug": "marilu-marini"
+        },
+        {
+          "name": "nocturna",
+          "slug": "nocturna"
+        },
+        {
+          "name": "pelicula",
+          "slug": "pelicula-2"
+        },
+        {
+          "name": "pelicula de terror argentina",
+          "slug": "pelicula-de-terror-argentina"
+        },
+        {
+          "name": "pepe soriano",
+          "slug": "pepe-soriano"
+        },
+        {
+          "name": "resurrección",
+          "slug": "resurreccion"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "terror argentino",
+          "slug": "terror-argentino"
+        }
+      ],
+      "description": "Una entrevista que terminó en Masterclass sobre el cine Hoy Jueves 30/09 estrena la película #Nocturna y charlamos media hora con su director Gonzalo Calzada. El cine como arte, la tristeza del vivir, la búsqueda estética… una charla que comenzó como entrevista y terminó como una master class sobre cine. Sobre Nocturna:Ulises está cerca de…",
+      "cover": {
+        "filename": "thumb-youtube.jpg",
+        "localPath": "cms/data/uploads/batch-23/thumb-youtube.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thumb-youtube.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb-youtube.jpg",
+        "alt": "",
+        "bytes": 191736
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una entrevista que terminó en Masterclass sobre el cine\n\nHoy Jueves 30/09 estrena la película #Nocturna y charlamos media hora con su director Gonzalo Calzada. El cine como arte, la tristeza del vivir, la búsqueda estética… una charla que comenzó como entrevista y terminó como una master class sobre cine.\n\nSobre Nocturna:\nUlises está cerca de cumplir cien años, y presiente su muerte. Una noche experimentará un extraño hecho que lo obligará a replantear su pasado, su presente y su mirada sobre la realidad en la que cree vivir. Torturado por remordimientos y culpas, confundido por alucinaciones, deberá hacer un último esfuerzo por mantener la cordura en sus últimos días, o transformarse en un alma en pena en eterno retorno.\n\nEstreno 30 de septiembre\nCine Gaumont\nAvenida Rivadavia 1635\n\nFUNCION DE ESTRENO\nJUEVES 30/9 – 20HS – SALA 1 LEONARDO FAVIO\nCon la presencia del elenco y director\nEntrada general $90 – Jubilados y estudiantes $45\n\nTambién en los siguientes Espacios INCAA\nEspacio INCAA Cine Paramount Caseros\nEspacio INCAA Cine Municipal Select (La Plata)\nEspacio INCAA Barrio Alegre (Trenque Lauquen)\nEspacio INCAA Cine Teatro Oberá\nEspacio INCAA Centro Cultural Cotesma (San Martín de los Andes)\nCentro Cultural José Hernández (Rawson)\nCirculo Italiano (Villa Regina)\n\n[Ver video: NOCTURNA | Entrevista a su director Gonzalo Calzada: Masterclass de cine](https://www.youtube.com/watch?v=FDcu4YdAsH4)\n\nSi te gustó la entrevista, podes leer la reseña aquí: [https://elian.neftis.tv/cine/nocturna-el-terror-a-perder-la-identidad/](https://elian.neftis.tv/cine/nocturna-el-terror-a-perder-la-identidad/)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una entrevista que terminó en Masterclass sobre el cine\n\nHoy Jueves 30/09 estrena la película #Nocturna y charlamos media hora con su director Gonzalo Calzada. El cine como arte, la tristeza del vivir, la búsqueda estética… una charla que comenzó como entrevista y terminó como una master class sobre cine.\n\nSobre Nocturna:\nUlises está cerca de cumplir cien años, y presiente su muerte. Una noche experimentará un extraño hecho que lo obligará a replantear su pasado, su presente y su mirada sobre la realidad en la que cree vivir. Torturado por remordimientos y culpas, confundido por alucinaciones, deberá hacer un último esfuerzo por mantener la cordura en sus últimos días, o transformarse en un alma en pena en eterno retorno.\n\nEstreno 30 de septiembre\nCine Gaumont\nAvenida Rivadavia 1635\n\nFUNCION DE ESTRENO\nJUEVES 30/9 – 20HS – SALA 1 LEONARDO FAVIO\nCon la presencia del elenco y director\nEntrada general $90 – Jubilados y estudiantes $45\n\nTambién en los siguientes Espacios INCAA\nEspacio INCAA Cine Paramount Caseros\nEspacio INCAA Cine Municipal Select (La Plata)\nEspacio INCAA Barrio Alegre (Trenque Lauquen)\nEspacio INCAA Cine Teatro Oberá\nEspacio INCAA Centro Cultural Cotesma (San Martín de los Andes)\nCentro Cultural José Hernández (Rawson)\nCirculo Italiano (Villa Regina)\n\n[Ver video: NOCTURNA | Entrevista a su director Gonzalo Calzada: Masterclass de cine](https://www.youtube.com/watch?v=FDcu4YdAsH4)\n\nSi te gustó la entrevista, podes leer la reseña aquí: [https://elian.neftis.tv/cine/nocturna-el-terror-a-perder-la-identidad/](https://elian.neftis.tv/cine/nocturna-el-terror-a-perder-la-identidad/)"
+        }
+      ]
+    },
+    {
+      "wp_id": 12224,
+      "title": "Shang-Chi y la leyenda de los diez anillos: la orientalidad al poder",
+      "slug": "shang-chi-y-la-leyenda-de-los-diez-anillos-la-orientalidad-al-poder",
+      "originalUrl": "https://elian.neftis.tv/cine/shang-chi-y-la-leyenda-de-los-diez-anillos-la-orientalidad-al-poder/",
+      "publishedAt": "2021-09-01T19:27:06.000Z",
+      "createdAt": "2021-09-01T19:27:06.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Awkwafina",
+          "slug": "awkwafina"
+        },
+        {
+          "name": "Ben Kingsley",
+          "slug": "ben-kingsley"
+        },
+        {
+          "name": "Benedict Wong",
+          "slug": "benedict-wong"
+        },
+        {
+          "name": "Diez Anillos",
+          "slug": "diez-anillos"
+        },
+        {
+          "name": "Iron Fist",
+          "slug": "iron-fist"
+        },
+        {
+          "name": "iron man",
+          "slug": "iron-man"
+        },
+        {
+          "name": "Mandarín",
+          "slug": "mandarin"
+        },
+        {
+          "name": "Meng’er Zhang",
+          "slug": "menger-zhang"
+        },
+        {
+          "name": "Michelle Yeoh",
+          "slug": "michelle-yeoh"
+        },
+        {
+          "name": "Shang-Chi",
+          "slug": "shang-chi"
+        },
+        {
+          "name": "Shang-Chi y la leyenda de los diez anillos",
+          "slug": "shang-chi-y-la-leyenda-de-los-diez-anillos"
+        },
+        {
+          "name": "The Abomination",
+          "slug": "the-abomination"
+        },
+        {
+          "name": "Tony Leung",
+          "slug": "tony-leung"
+        }
+      ],
+      "description": "Shang-Chi y compañía Un nuevo héroe se aproxima en el mundo del MCU, desde costas orientales y con un tufillo a cosas que ya hemos visto. Shang-Chi y la leyenda de los diez anillos es la nueva apuesta de Marvel para incluir diferentes representaciones y lo hace a todo trapo. ¿De qué va? Shang-Chi, debe…",
+      "cover": {
+        "filename": "shang-chi-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-23/shang-chi-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/shang-chi-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/shang-chi-thumb.jpg",
+        "alt": "",
+        "bytes": 60403
+      },
+      "inlineImages": [
+        {
+          "filename": "shang-chi-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/shang-chi-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/shang-chi-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/shang-chi-01-1024x576.jpg",
+          "bytes": 49298
+        },
+        {
+          "filename": "shang-chi-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/shang-chi-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/shang-chi-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/shang-chi-02-1024x576.jpg",
+          "bytes": 214362
+        },
+        {
+          "filename": "shang-chi-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/shang-chi-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/shang-chi-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/shang-chi-04-1024x576.jpg",
+          "bytes": 118249
+        },
+        {
+          "filename": "shang-chi-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/shang-chi-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/shang-chi-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/shang-chi-03-1024x576.jpg",
+          "bytes": 80051
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Shang-Chi y compañía\n\nUn nuevo héroe se aproxima en el mundo del MCU, desde costas orientales y con un tufillo a cosas que ya hemos visto. ***Shang-Chi y la leyenda de los diez anillos*** es la nueva apuesta de Marvel para incluir diferentes representaciones y lo hace a todo trapo.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Shang-Chi, debe enfrentarse al pasado que creía haber dejado atrás cuando queda atrapado en la red de la misteriosa organización de los Diez Anillos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Si, una de las sinopsis más escuetas que vamos a encontrar en las redes oficiales de Disney… pero todo eso responde a una falta de información sobre el personaje.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/shang-chi-01-1024x576.jpg)\n\nShang-Chi era un personaje relativamente poco conocido creado por Marvel Comics en la década de 1970. Cuando el equipo creativo de Marvel, dirigido por los productores **Kevin Feige** y **Jonathan Schwartz**, exploró los cómics de 40 años de antigüedad, encontró tanto inspiración como un desafío.\n\n“*Aunque el material gráfico y la acción son increíbles, algo esperado de Marvel en la década del setenta, Shang-Chi necesitaba ser actualizado significativamente –*dice el productor Jonathan Schwartz–. *En 1973, Shang-Chi fue creado por los fanáticos del cine de kung fu, que pusieron al personaje en el centro de una historia de espías, que estaba muy de moda después del estreno, ese mismo año, de «Operación dragón». Mirándolo ahora, más de 40 años después, y considerando cómo se cuentan las historias en la actualidad, Shang-Chi no nos parecía apropiado para el público moderno. Tuvimos que pensar cómo queríamos que se escuchara esa voz en una película del Universo Cinematográfico de Marvel”.*\n\nLa versión moderna de Shang-Chi tiene una conexión estrecha familiar con la organización de los *Diez Anillos*. Esa que daba vueltas alrededor de **Iron Man**, que sobrevoló en sus tres películas en solitario y que tuvo una sorpresa en la tercera parte con la presentación de un falso Mandarín interpretado por el siempre funcional **Ben Kingsley**. ¿Tendremos la posibilidad de conocer al verdadero villano y de reivindicar a Ben? La respuesta a todo eso es **SI**, y les recomiendo ver *Iron Man 3 (2013)* y el corto *All Hail the King (2014)* antes de entrar al cine a ver al Shaun.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/shang-chi-02-1024x576.jpg)\n\nEsta nueva apuesta del MCU se basa en la pata más oriental del cine, con escenas de pelea que remiten a los fotogramas de esas costas, o quizás representaciones más reconocidas en occidente cómo la película china *La casa de las dagas voladoras (2004)*. El ritmo, la cadencia de los cortes en el montaje de los enfrentamientos, las miradas… todo tiene un *mood* muy poco occidentalizado.\n\nAdemás de nuestro protagonista, interpretado por **Simu Liu** se destacan **Awkwafina** (*Locamente millonarios, Ocean’s 8: Las estafadoras*) como la mejor amiga y alivio cómico, **Katy**; **Meng’er Zhang** como su hermana **Xialing**; **Tony Leung** (*Con ánimo de amar*, *El arte de la guerra*) como el padre y villano de la cinta; y participaciones de la incombustible **Michelle Yeoh** (*El mañana nunca muere*, *El tigre y el dragón*) y **Benedict Wong** (que a estas alturas tiene más cameos que **Nick Fury** en el MCU…).\n\nUn casting decididamente de ascendencia china, que intenta al igual que *Black Panther* ser coherente con las representaciones y estar a la altura. Mientras que Katy funciona a la perfección como la encargada del humor, lo de Xialing es todo misterio y presencia, lo que sorprende al ser el primer trabajo en cine de Meng’er Zhang. El Mandarín se encuentra un poco más desaprovechado ya que al comienzo de la historia su vida da un giro de 180%, dando más ganas de verlo actuar antes.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/shang-chi-04-1024x576.jpg)\n\nSe repiten situaciones y tonos que recuerdan a la fallida serie de Netflix *Iron Fist*, ya que ambos personajes tienen muchos puntos en común, En este caso hay más presupuesto y eso se nota en las peleas y los ambientes mágicos que beben de la mitología oriental. *Raya y el último dragón* sería una buena película para ver en tándem con Shang-Chi.\n\nLas coreografías y las situaciones cómicas son los puntos más altos de una película que intenta en un principio ser «una de orígenes separada» pero termina teniendo muchos cameos en vano (no se coman el verso de **The Abomination** peleando contra nuestro héroe) y ciertas situaciones que nos hacen pensar: «con media hora menos y sin tanta venta del resto del MCU sería una película divertida de artes marciales y magia». Tiene la responsabilidad y el peso sobre sus hombros de seguir preparando el terreno para lo que viene en Marvel / Disney, y eso le quita algo de frescura.\n\nHay escenas post-créditos y un *cliffhanger* para lo que sigue, así que recuerden quedarse hasta el final.\n\nDivertida, con escenas de peleas épicas y vistosas, Shang-Chi y la leyenda de los diez anillos se termina sintiendo algo larga en su afán de conectar puntos con el MCU que a mi forma de ver no son necesarios. Abre la puerta para el mundo místico, que tantas relaciones tiene con la magia y posiciona nuevos héroes, heroínas y villanos para seguir haciendo crecer este multiverso superheroíco.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/shang-chi-03-1024x576.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Shang-Chi y compañía\n\nUn nuevo héroe se aproxima en el mundo del MCU, desde costas orientales y con un tufillo a cosas que ya hemos visto. ***Shang-Chi y la leyenda de los diez anillos*** es la nueva apuesta de Marvel para incluir diferentes representaciones y lo hace a todo trapo.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Shang-Chi, debe enfrentarse al pasado que creía haber dejado atrás cuando queda atrapado en la red de la misteriosa organización de los Diez Anillos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Si, una de las sinopsis más escuetas que vamos a encontrar en las redes oficiales de Disney… pero todo eso responde a una falta de información sobre el personaje.\n\n![]({{INLINE_IMAGE:shang-chi-01-1024x576.jpg}})\n\nShang-Chi era un personaje relativamente poco conocido creado por Marvel Comics en la década de 1970. Cuando el equipo creativo de Marvel, dirigido por los productores **Kevin Feige** y **Jonathan Schwartz**, exploró los cómics de 40 años de antigüedad, encontró tanto inspiración como un desafío.\n\n“*Aunque el material gráfico y la acción son increíbles, algo esperado de Marvel en la década del setenta, Shang-Chi necesitaba ser actualizado significativamente –*dice el productor Jonathan Schwartz–. *En 1973, Shang-Chi fue creado por los fanáticos del cine de kung fu, que pusieron al personaje en el centro de una historia de espías, que estaba muy de moda después del estreno, ese mismo año, de «Operación dragón». Mirándolo ahora, más de 40 años después, y considerando cómo se cuentan las historias en la actualidad, Shang-Chi no nos parecía apropiado para el público moderno. Tuvimos que pensar cómo queríamos que se escuchara esa voz en una película del Universo Cinematográfico de Marvel”.*\n\nLa versión moderna de Shang-Chi tiene una conexión estrecha familiar con la organización de los *Diez Anillos*. Esa que daba vueltas alrededor de **Iron Man**, que sobrevoló en sus tres películas en solitario y que tuvo una sorpresa en la tercera parte con la presentación de un falso Mandarín interpretado por el siempre funcional **Ben Kingsley**. ¿Tendremos la posibilidad de conocer al verdadero villano y de reivindicar a Ben? La respuesta a todo eso es **SI**, y les recomiendo ver *Iron Man 3 (2013)* y el corto *All Hail the King (2014)* antes de entrar al cine a ver al Shaun.\n\n![]({{INLINE_IMAGE:shang-chi-02-1024x576.jpg}})\n\nEsta nueva apuesta del MCU se basa en la pata más oriental del cine, con escenas de pelea que remiten a los fotogramas de esas costas, o quizás representaciones más reconocidas en occidente cómo la película china *La casa de las dagas voladoras (2004)*. El ritmo, la cadencia de los cortes en el montaje de los enfrentamientos, las miradas… todo tiene un *mood* muy poco occidentalizado.\n\nAdemás de nuestro protagonista, interpretado por **Simu Liu** se destacan **Awkwafina** (*Locamente millonarios, Ocean’s 8: Las estafadoras*) como la mejor amiga y alivio cómico, **Katy**; **Meng’er Zhang** como su hermana **Xialing**; **Tony Leung** (*Con ánimo de amar*, *El arte de la guerra*) como el padre y villano de la cinta; y participaciones de la incombustible **Michelle Yeoh** (*El mañana nunca muere*, *El tigre y el dragón*) y **Benedict Wong** (que a estas alturas tiene más cameos que **Nick Fury** en el MCU…).\n\nUn casting decididamente de ascendencia china, que intenta al igual que *Black Panther* ser coherente con las representaciones y estar a la altura. Mientras que Katy funciona a la perfección como la encargada del humor, lo de Xialing es todo misterio y presencia, lo que sorprende al ser el primer trabajo en cine de Meng’er Zhang. El Mandarín se encuentra un poco más desaprovechado ya que al comienzo de la historia su vida da un giro de 180%, dando más ganas de verlo actuar antes.\n\n![]({{INLINE_IMAGE:shang-chi-04-1024x576.jpg}})\n\nSe repiten situaciones y tonos que recuerdan a la fallida serie de Netflix *Iron Fist*, ya que ambos personajes tienen muchos puntos en común, En este caso hay más presupuesto y eso se nota en las peleas y los ambientes mágicos que beben de la mitología oriental. *Raya y el último dragón* sería una buena película para ver en tándem con Shang-Chi.\n\nLas coreografías y las situaciones cómicas son los puntos más altos de una película que intenta en un principio ser «una de orígenes separada» pero termina teniendo muchos cameos en vano (no se coman el verso de **The Abomination** peleando contra nuestro héroe) y ciertas situaciones que nos hacen pensar: «con media hora menos y sin tanta venta del resto del MCU sería una película divertida de artes marciales y magia». Tiene la responsabilidad y el peso sobre sus hombros de seguir preparando el terreno para lo que viene en Marvel / Disney, y eso le quita algo de frescura.\n\nHay escenas post-créditos y un *cliffhanger* para lo que sigue, así que recuerden quedarse hasta el final.\n\nDivertida, con escenas de peleas épicas y vistosas, Shang-Chi y la leyenda de los diez anillos se termina sintiendo algo larga en su afán de conectar puntos con el MCU que a mi forma de ver no son necesarios. Abre la puerta para el mundo místico, que tantas relaciones tiene con la magia y posiciona nuevos héroes, heroínas y villanos para seguir haciendo crecer este multiverso superheroíco.\n\n![]({{INLINE_IMAGE:shang-chi-03-1024x576.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 12195,
+      "title": "Reminiscencia: la secuela profana de The Greatest Showman",
+      "slug": "reminiscencia-la-secuela-profana-de-the-greatest-showman",
+      "originalUrl": "https://elian.neftis.tv/cine/reminiscencia-la-secuela-profana-de-the-greatest-showman/",
+      "publishedAt": "2021-08-19T17:57:07.000Z",
+      "createdAt": "2021-08-19T17:57:07.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Hugh Jackman",
+          "slug": "hugh-jackman"
+        },
+        {
+          "name": "Jonathan Nolan",
+          "slug": "jonathan-nolan"
+        },
+        {
+          "name": "Lisa Joy",
+          "slug": "lisa-joy"
+        },
+        {
+          "name": "Rebecca Ferguson",
+          "slug": "rebecca-ferguson"
+        },
+        {
+          "name": "Reminiscencia",
+          "slug": "reminiscencia"
+        },
+        {
+          "name": "Thandiwe Newton",
+          "slug": "thandiwe-newton"
+        }
+      ],
+      "description": "Johnny Mnemonic volvió… en forma de fichas inundadas Hugh Jackman y Rebecca Ferguson se reencuentran luego de The Greatest Showman (2017) para darle una segunda vuelta a su historia de amor inconclusa. En este caso, invirtiendo los roles del corazón roto y sumándole futuro apocalíptico, inundaciones, drogas y máquinas que se meten en la mente…",
+      "cover": {
+        "filename": "remi-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-23/remi-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/remi-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/remi-thumb.jpg",
+        "alt": "",
+        "bytes": 116423
+      },
+      "inlineImages": [
+        {
+          "filename": "remi04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/remi04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/remi04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/remi04-1024x576.jpg",
+          "bytes": 53658
+        },
+        {
+          "filename": "remi03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/remi03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/remi03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/remi03-1024x576.jpg",
+          "bytes": 99073
+        },
+        {
+          "filename": "remi01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/remi01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/remi01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/remi01-1024x576.jpg",
+          "bytes": 92910
+        },
+        {
+          "filename": "remi02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/remi02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/remi02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/remi02-1024x576.jpg",
+          "bytes": 76017
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Johnny Mnemonic volvió… en forma de fichas inundadas\n\n**Hugh Jackman** y **Rebecca Ferguson** se reencuentran luego de *The Greatest Showman* (2017) para darle una segunda vuelta a su historia de amor inconclusa. En este caso, invirtiendo los roles del corazón roto y sumándole futuro apocalíptico, inundaciones, drogas y máquinas que se meten en la mente y muestran los recuerdos.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Nick Bannister (Jackman), investigador privado de la mente, incursiona en el mundo oscuro y seductor del pasado para ayudar a sus clientes a acceder a recuerdos perdidos. Él vive a los márgenes de la costa sumergida de Miami; su vida cambia para siempre cuando acepta a una nueva clienta, Mae (Ferguson). Un caso sencillo de recuperar algo perdido se convierte en una obsesión peligrosa. En su lucha por conocer la verdad sobre la desaparición de Mae, Bannister descubre una conspiración violenta y al final debe responder la pregunta: ¿qué llegaríamos a hacer por aferrarnos a nuestros seres queridos?"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/remi04-1024x576.jpg)\n\n***Reminiscencia*** es el debut como directora de **Lisa Joy**, que además oficia de guionista y productora. Es un policial / *thriller* en clave de *film noir*, que toma todos los elementos del subgénero y los mezcla en un escenario futurista y extrañamente familiar.\n\nEl fin del mundo está sucediendo, el cambio climático derritió los polos y el agua comenzó a inundar las costas. Miami sobrevive durante las noches, como un espacio para las fiestas, el alcohol y las drogas; y la gente continúa con su día a día sin terminar de hacerse cargo que el final está cada vez más cerca… literalmente, poco a poco va llegando a sus rodillas. Este desenlace inamovible no es espectacular o colorido, no hay aliens o un rayo de luz azul apuntando al cielo, se va desarrollando momento a momento mientras la sociedad -como zombies- acepta e intenta continuar con su vida como si nada ocurriera. ¿Les suena el Covid?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/remi03-1024x576.jpg)\n\nEn este escenario tenemos al antihéroe alcohólico, taciturno y cínico; a la femme fatale que viene a movilizar su mundo y que esconde un secreto oscuro; a políticos que se aprovechan de los recursos sin importarle la sociedad; a una policía atadas de pies y manos, y a un secreto que se va construyendo de atrás para adelante.\n\nNo todo tiene mucho sentido, los indicios no están del todo bien construidos, pero sin embargo se agradece una historia que (a pesar de tener varios minutos de sobra) intenta ser leal a su género, proponiendo interrogantes, con algunas buenas escenas de acción, y una voz en off que va tejiendo al relato. ¿Funcionaba mejor en blanco y negro?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/remi01-1024x576.jpg)\n\nLa conspiración se va desenredando aprovechando una tecnología que permite volver al pasado a través de los recuerdos. Todo eso, guardado y grabado en un pequeño disco rígido transparente que permite usarse para descubrir datos que serán de vital importancia. Recuerda bastante a *Johnny Mnemonic* (1995), con **Keanu Reeves**, mezclando *Waterworld* (1995) y un poco de *Blade Runner* (1982); pero siempre manteniendo los elementos del policial *noir*.\n\nJackman lleva con mucha altura el protagonismo, mientras que Ferguson enamora en cada aparición. Todo esto, apoyado en la siempre efectiva participación de **Thandiwe Newton** que es una sospechosa habitual del productor **Jonathan Nolan** (más conocido como el «Nolan bueno»), por su trabajo en *Westworld*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/remi02-1024x576.jpg)\n\nCon un gran trabajo de arte, Reminiscencia no será el gran tanque de esta temporada, pero a pesar de su excesivo metraje y algunas sorpresas que parecen salidas del sombrero de un mago que aún está aprendiendo el oficio, es un soplo de aire fresco a una industria que carece de ideas innovadoras que salen de la fórmula de la Coca Cola que son las franquicias y universos compartidos.\n\nY es importante nunca olvidarse de eso."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Johnny Mnemonic volvió… en forma de fichas inundadas\n\n**Hugh Jackman** y **Rebecca Ferguson** se reencuentran luego de *The Greatest Showman* (2017) para darle una segunda vuelta a su historia de amor inconclusa. En este caso, invirtiendo los roles del corazón roto y sumándole futuro apocalíptico, inundaciones, drogas y máquinas que se meten en la mente y muestran los recuerdos.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Nick Bannister (Jackman), investigador privado de la mente, incursiona en el mundo oscuro y seductor del pasado para ayudar a sus clientes a acceder a recuerdos perdidos. Él vive a los márgenes de la costa sumergida de Miami; su vida cambia para siempre cuando acepta a una nueva clienta, Mae (Ferguson). Un caso sencillo de recuperar algo perdido se convierte en una obsesión peligrosa. En su lucha por conocer la verdad sobre la desaparición de Mae, Bannister descubre una conspiración violenta y al final debe responder la pregunta: ¿qué llegaríamos a hacer por aferrarnos a nuestros seres queridos?"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:remi04-1024x576.jpg}})\n\n***Reminiscencia*** es el debut como directora de **Lisa Joy**, que además oficia de guionista y productora. Es un policial / *thriller* en clave de *film noir*, que toma todos los elementos del subgénero y los mezcla en un escenario futurista y extrañamente familiar.\n\nEl fin del mundo está sucediendo, el cambio climático derritió los polos y el agua comenzó a inundar las costas. Miami sobrevive durante las noches, como un espacio para las fiestas, el alcohol y las drogas; y la gente continúa con su día a día sin terminar de hacerse cargo que el final está cada vez más cerca… literalmente, poco a poco va llegando a sus rodillas. Este desenlace inamovible no es espectacular o colorido, no hay aliens o un rayo de luz azul apuntando al cielo, se va desarrollando momento a momento mientras la sociedad -como zombies- acepta e intenta continuar con su vida como si nada ocurriera. ¿Les suena el Covid?\n\n![]({{INLINE_IMAGE:remi03-1024x576.jpg}})\n\nEn este escenario tenemos al antihéroe alcohólico, taciturno y cínico; a la femme fatale que viene a movilizar su mundo y que esconde un secreto oscuro; a políticos que se aprovechan de los recursos sin importarle la sociedad; a una policía atadas de pies y manos, y a un secreto que se va construyendo de atrás para adelante.\n\nNo todo tiene mucho sentido, los indicios no están del todo bien construidos, pero sin embargo se agradece una historia que (a pesar de tener varios minutos de sobra) intenta ser leal a su género, proponiendo interrogantes, con algunas buenas escenas de acción, y una voz en off que va tejiendo al relato. ¿Funcionaba mejor en blanco y negro?\n\n![]({{INLINE_IMAGE:remi01-1024x576.jpg}})\n\nLa conspiración se va desenredando aprovechando una tecnología que permite volver al pasado a través de los recuerdos. Todo eso, guardado y grabado en un pequeño disco rígido transparente que permite usarse para descubrir datos que serán de vital importancia. Recuerda bastante a *Johnny Mnemonic* (1995), con **Keanu Reeves**, mezclando *Waterworld* (1995) y un poco de *Blade Runner* (1982); pero siempre manteniendo los elementos del policial *noir*.\n\nJackman lleva con mucha altura el protagonismo, mientras que Ferguson enamora en cada aparición. Todo esto, apoyado en la siempre efectiva participación de **Thandiwe Newton** que es una sospechosa habitual del productor **Jonathan Nolan** (más conocido como el «Nolan bueno»), por su trabajo en *Westworld*.\n\n![]({{INLINE_IMAGE:remi02-1024x576.jpg}})\n\nCon un gran trabajo de arte, Reminiscencia no será el gran tanque de esta temporada, pero a pesar de su excesivo metraje y algunas sorpresas que parecen salidas del sombrero de un mago que aún está aprendiendo el oficio, es un soplo de aire fresco a una industria que carece de ideas innovadoras que salen de la fórmula de la Coca Cola que son las franquicias y universos compartidos.\n\nY es importante nunca olvidarse de eso."
+        }
+      ]
+    },
+    {
+      "wp_id": 12180,
+      "title": "El Escuadrón Suicida: El reino de los cielos será para los descarriados",
+      "slug": "el-escuadron-suicida-el-reino-de-los-cielos-sera-para-los-descarriados",
+      "originalUrl": "https://elian.neftis.tv/cine/el-escuadron-suicida-el-reino-de-los-cielos-sera-para-los-descarriados/",
+      "publishedAt": "2021-08-06T02:09:00.000Z",
+      "createdAt": "2021-08-06T02:09:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Blackguard",
+          "slug": "blackguard"
+        },
+        {
+          "name": "Bloodsport",
+          "slug": "bloodsport"
+        },
+        {
+          "name": "Capitán Bumerang",
+          "slug": "capitan-bumerang"
+        },
+        {
+          "name": "Cazador de Ratas 2",
+          "slug": "cazador-de-ratas-2"
+        },
+        {
+          "name": "Daniel Melchior",
+          "slug": "daniel-melchior"
+        },
+        {
+          "name": "David Dastmalchian",
+          "slug": "david-dastmalchian"
+        },
+        {
+          "name": "escuadron suicida",
+          "slug": "escuadron-suicida"
+        },
+        {
+          "name": "Guardians of the Galaxy",
+          "slug": "guardians-of-the-galaxy"
+        },
+        {
+          "name": "harley quinn",
+          "slug": "harley-quinn"
+        },
+        {
+          "name": "Idris Elba",
+          "slug": "idris-elba"
+        },
+        {
+          "name": "Jabalina",
+          "slug": "jabalina"
+        },
+        {
+          "name": "james gunn",
+          "slug": "james-gunn"
+        },
+        {
+          "name": "Joel Kinnaman",
+          "slug": "joel-kinnaman"
+        },
+        {
+          "name": "john cena",
+          "slug": "john-cena"
+        },
+        {
+          "name": "margot robbie",
+          "slug": "margot-robbie"
+        },
+        {
+          "name": "Pacificador",
+          "slug": "pacificador"
+        },
+        {
+          "name": "Peter Capaldi",
+          "slug": "peter-capaldi"
+        },
+        {
+          "name": "Rey Tiburón",
+          "slug": "rey-tiburon"
+        },
+        {
+          "name": "Savant",
+          "slug": "savant"
+        },
+        {
+          "name": "suicide squad",
+          "slug": "suicide-squad"
+        },
+        {
+          "name": "Sylvester Stallone",
+          "slug": "sylvester-stallone"
+        },
+        {
+          "name": "Viola Davis",
+          "slug": "viola-davis"
+        }
+      ],
+      "description": "Aquellos locos bajitos (y asesinos) James Gunn (Slither, Guardians of the Galaxy) se mete con los chicos y las chicas malas de DC Comics en un espectáculo de exageraciones, sinsentidos programados y hemoglobina. El Escuadrón Suicida llegó a la pantalla para revolucionar el mundo de la Distinguida Competencia. ¿De qué va? Este es el infierno:…",
+      "cover": {
+        "filename": "ss-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-23/ss-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/ss-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ss-thumb.jpg",
+        "alt": "",
+        "bytes": 554306
+      },
+      "inlineImages": [
+        {
+          "filename": "ss04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/ss04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ss04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/ss04-1024x576.jpg",
+          "bytes": 43398
+        },
+        {
+          "filename": "ss01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/ss01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ss01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/ss01-1024x576.jpg",
+          "bytes": 148893
+        },
+        {
+          "filename": "ss03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/ss03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ss03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/ss03-1024x576.jpg",
+          "bytes": 96058
+        },
+        {
+          "filename": "ss02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/ss02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ss02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-23/ss02-1024x576.jpg",
+          "bytes": 88466
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Aquellos locos bajitos (y asesinos)\n\n**James Gunn** (*Slither, Guardians of the Galaxy*) se mete con los chicos y las chicas malas de *DC Comic*s en un espectáculo de exageraciones, sinsentidos programados y hemoglobina. ***El Escuadrón Suicida*** llegó a la pantalla para revolucionar el mundo de la Distinguida Competencia.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Este es el infierno: Belle Reve, la prisión con el mayor índice de mortalidad de los EE. UU. Ahí van a parar los peores supervillanos, que harán lo imposible por escapar, incluso unirse al Cuerpo Especial X, super secreto y super turbio. ¿La tarea a todo o nada de hoy? Reunir un grupo de estafadores, como Bloodsport, Pacificador, Capitán Bumerang, Cazador de Ratas 2, Savant, Rey Tiburón, Blackguard, Jabalina y nuestra psicópata preferida, Harley Quinn. Luego, armar al grupo hasta los dientes y tirarlo (literalmente) en la isla remota Corto Maltés, repleta de enemigos. Si alguien apuesta, lo sensato es hacerlo en su contra… en contra de todos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/ss04-1024x576.jpg)\n\nLo mejor que tiene la nueva película de Gunn (que escribió también el guión, que viene del mundo de *Troma* y hasta invitó nuevamente a **Lloyd Kaufman** para un cameo) es la manera que tiene de separarse del espíritu **Zack Snyder** pero sin tener que separarse de sus personajes. Con *Shazam*, Warner demostró que sus personajes podían tener otros tonos, pero en ese caso el camino era más simple porque no se cruzaba con ningún personaje que ya había aparecido en este mundo (salvo el chiste del final, claro).\n\nEste soft reboot retoma a personajes de la primera iteración (ese Frankenstein «dirigido» por **David Ayer**) pero logra hacerlos vivir en la retorcida manera que tiene de ver el mundo su director. Y esta es una de las cosas más importantes de esta película: se basa exclusivamente en personajes y sus interpretaciones. Si eso falla, todo se desmorona. Pero ¡albricias! eso no ocurre.\n\n**Joel Kinnaman, Idris Elba, Margot Robbie, John Cena, Viola Davis, Daniel Melchior, David Dastmalchian, Peter Capaldi**, incluso **Sylvester Stallone** solo desde lo vocal, todos y cada uno de sus personajes dan en el tono, tienen sus momentos y son tridimensionales. No son villanos (bueno, alguno que otro hay), son pobres personas que tomaron malas decisiones, tienen problemas o simplemente son ególatras.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/ss01-1024x576.jpg)\n\nEl otro punto a destacar: el humor. Un humor descarnado, desubicado, sorpresivo, aberrante en algunos casos. Tanto, que siempre está al borde de la banquina (incluso en la sala donde la vi, un tipo se rió fuerte cuando apareció una secretaria de grandes pechos, y cuando vio que nadie lo secundó se llamó al silencio con una velocidad apabullante). James Gunn es una suerte de nene de 10 años a quien le dan todos los juguetes que le gustan, para que haga la historia que quiere en su habitación.\n\nEse desparpajo, permite no sólo estar riendo a carcajadas durante gran parte del tiempo, sino también disminuir el nivel de impresión por la sangre y las muertes. Una manera inteligente de edulcorar una cinta que no debería ser vista por menores de edad… salvo que quieran salir como nosotros, obviamente.\n\nY a pesar de estar siendo parte de un sistema de estudios, se permite CIERTAS (tampoco es el **Che Guevara** del cine de entretenimiento) críticas sanas, escondidas en chistes que si los pensas con detenimiento pueden ser hasta incómodos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/ss03-1024x576.jpg)\n\nLos efectos visuales son tan efectivos, que nunca te detenes a intentar descubrir donde está el truco. En un universo con un tiburón humanizado, una estrella de mar extraterrestre gigante y un tipo que lanza círculos de colores de sus manos… es menester el nivel de profesionalismo en *vfxs*.\n\nLa cantidad de easter eggs al mundo de DC es gigantesca, con un nivel de freakismo a los detalles que recuerda mucho a cada viernes luego de mirar WandaVision en Disney+.\nADEMÁS, tiene muchos guiños a la argentinidad, visuales y sonoros, que se suman a la fiebre luego de la Copa América, los JJOO y el mate de *IT2*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/ss02-1024x576.jpg)\n\nComo toda película con tanto control de su creador, tiene algunas secuencias que podrían borrarse sin que afecte en nada al relato. Así como ciertos vaivenes temporales que algunas veces son efectivos, pero otros no. Sin embargo, esa imperfección desnuda la libertad creativa de Gunn que supo capitalizar sus decisiones en Guardians of the Galaxy, sintiéndose similar pero no como una burda copia.\n\nUna bocanada de aire fresco para el cine de superhéroes de DC, una bocanada con gusto metálico… ¿es acaso sangre esto? Bueno, hasta siempre."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Aquellos locos bajitos (y asesinos)\n\n**James Gunn** (*Slither, Guardians of the Galaxy*) se mete con los chicos y las chicas malas de *DC Comic*s en un espectáculo de exageraciones, sinsentidos programados y hemoglobina. ***El Escuadrón Suicida*** llegó a la pantalla para revolucionar el mundo de la Distinguida Competencia.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Este es el infierno: Belle Reve, la prisión con el mayor índice de mortalidad de los EE. UU. Ahí van a parar los peores supervillanos, que harán lo imposible por escapar, incluso unirse al Cuerpo Especial X, super secreto y super turbio. ¿La tarea a todo o nada de hoy? Reunir un grupo de estafadores, como Bloodsport, Pacificador, Capitán Bumerang, Cazador de Ratas 2, Savant, Rey Tiburón, Blackguard, Jabalina y nuestra psicópata preferida, Harley Quinn. Luego, armar al grupo hasta los dientes y tirarlo (literalmente) en la isla remota Corto Maltés, repleta de enemigos. Si alguien apuesta, lo sensato es hacerlo en su contra… en contra de todos."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:ss04-1024x576.jpg}})\n\nLo mejor que tiene la nueva película de Gunn (que escribió también el guión, que viene del mundo de *Troma* y hasta invitó nuevamente a **Lloyd Kaufman** para un cameo) es la manera que tiene de separarse del espíritu **Zack Snyder** pero sin tener que separarse de sus personajes. Con *Shazam*, Warner demostró que sus personajes podían tener otros tonos, pero en ese caso el camino era más simple porque no se cruzaba con ningún personaje que ya había aparecido en este mundo (salvo el chiste del final, claro).\n\nEste soft reboot retoma a personajes de la primera iteración (ese Frankenstein «dirigido» por **David Ayer**) pero logra hacerlos vivir en la retorcida manera que tiene de ver el mundo su director. Y esta es una de las cosas más importantes de esta película: se basa exclusivamente en personajes y sus interpretaciones. Si eso falla, todo se desmorona. Pero ¡albricias! eso no ocurre.\n\n**Joel Kinnaman, Idris Elba, Margot Robbie, John Cena, Viola Davis, Daniel Melchior, David Dastmalchian, Peter Capaldi**, incluso **Sylvester Stallone** solo desde lo vocal, todos y cada uno de sus personajes dan en el tono, tienen sus momentos y son tridimensionales. No son villanos (bueno, alguno que otro hay), son pobres personas que tomaron malas decisiones, tienen problemas o simplemente son ególatras.\n\n![]({{INLINE_IMAGE:ss01-1024x576.jpg}})\n\nEl otro punto a destacar: el humor. Un humor descarnado, desubicado, sorpresivo, aberrante en algunos casos. Tanto, que siempre está al borde de la banquina (incluso en la sala donde la vi, un tipo se rió fuerte cuando apareció una secretaria de grandes pechos, y cuando vio que nadie lo secundó se llamó al silencio con una velocidad apabullante). James Gunn es una suerte de nene de 10 años a quien le dan todos los juguetes que le gustan, para que haga la historia que quiere en su habitación.\n\nEse desparpajo, permite no sólo estar riendo a carcajadas durante gran parte del tiempo, sino también disminuir el nivel de impresión por la sangre y las muertes. Una manera inteligente de edulcorar una cinta que no debería ser vista por menores de edad… salvo que quieran salir como nosotros, obviamente.\n\nY a pesar de estar siendo parte de un sistema de estudios, se permite CIERTAS (tampoco es el **Che Guevara** del cine de entretenimiento) críticas sanas, escondidas en chistes que si los pensas con detenimiento pueden ser hasta incómodos.\n\n![]({{INLINE_IMAGE:ss03-1024x576.jpg}})\n\nLos efectos visuales son tan efectivos, que nunca te detenes a intentar descubrir donde está el truco. En un universo con un tiburón humanizado, una estrella de mar extraterrestre gigante y un tipo que lanza círculos de colores de sus manos… es menester el nivel de profesionalismo en *vfxs*.\n\nLa cantidad de easter eggs al mundo de DC es gigantesca, con un nivel de freakismo a los detalles que recuerda mucho a cada viernes luego de mirar WandaVision en Disney+.\nADEMÁS, tiene muchos guiños a la argentinidad, visuales y sonoros, que se suman a la fiebre luego de la Copa América, los JJOO y el mate de *IT2*.\n\n![]({{INLINE_IMAGE:ss02-1024x576.jpg}})\n\nComo toda película con tanto control de su creador, tiene algunas secuencias que podrían borrarse sin que afecte en nada al relato. Así como ciertos vaivenes temporales que algunas veces son efectivos, pero otros no. Sin embargo, esa imperfección desnuda la libertad creativa de Gunn que supo capitalizar sus decisiones en Guardians of the Galaxy, sintiéndose similar pero no como una burda copia.\n\nUna bocanada de aire fresco para el cine de superhéroes de DC, una bocanada con gusto metálico… ¿es acaso sangre esto? Bueno, hasta siempre."
+        }
+      ]
+    }
+  ]
+}

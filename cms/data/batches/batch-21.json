@@ -1,0 +1,1465 @@
+{
+  "batch": "Batch 21",
+  "batchNumber": 21,
+  "generatedAt": "2026-12-06T02:03:13.049Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-21",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 12541,
+      "title": "Thor – Amor y Trueno: el cine de autor en tiempos de franquicias",
+      "slug": "thor-amor-y-trueno-el-cine-de-autor-en-tiempos-de-franquicias",
+      "originalUrl": "https://elian.neftis.tv/cine/thor-amor-y-trueno-el-cine-de-autor-en-tiempos-de-franquicias/",
+      "publishedAt": "2022-07-07T17:46:00.000Z",
+      "createdAt": "2022-07-07T17:46:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Chris Hemsworth",
+          "slug": "chris-hemsworth"
+        },
+        {
+          "name": "Christian Bale",
+          "slug": "christian-bale"
+        },
+        {
+          "name": "Gorr",
+          "slug": "gorr"
+        },
+        {
+          "name": "Gorr el Carnicero de Dioses",
+          "slug": "gorr-el-carnicero-de-dioses"
+        },
+        {
+          "name": "guardianes de la galaxia",
+          "slug": "guardianes-de-la-galaxia"
+        },
+        {
+          "name": "Jane Foster",
+          "slug": "jane-foster"
+        },
+        {
+          "name": "Jason Aaron",
+          "slug": "jason-aaron"
+        },
+        {
+          "name": "Korg",
+          "slug": "korg"
+        },
+        {
+          "name": "Mighty Thor",
+          "slug": "mighty-thor"
+        },
+        {
+          "name": "Natalie Portman",
+          "slug": "natalie-portman"
+        },
+        {
+          "name": "Poderosa Thor",
+          "slug": "poderosa-thor"
+        },
+        {
+          "name": "Taika Waititi",
+          "slug": "taika-waititi"
+        },
+        {
+          "name": "Tessa Thompson",
+          "slug": "tessa-thompson"
+        },
+        {
+          "name": "thor",
+          "slug": "thor"
+        },
+        {
+          "name": "thor amor y trueno",
+          "slug": "thor-amor-y-trueno"
+        },
+        {
+          "name": "thor love and thunder",
+          "slug": "thor-love-and-thunder"
+        },
+        {
+          "name": "thor ragnarok",
+          "slug": "thor-ragnarok"
+        },
+        {
+          "name": "Valquiria",
+          "slug": "valquiria"
+        }
+      ],
+      "description": "Taika Waititi vuelve al MCU para continuar con la epopeya de Thor (Chris Hemsworth) en la franquicia más longeva hoy en este universo, y la primera en llegar a una cuarta parte. Dioses, asesinos de idem y el culo nórdico al desnudo en Thor: Amor y Trueno.",
+      "cover": {
+        "filename": "thumb-thor.jpg",
+        "localPath": "cms/data/uploads/batch-21/thumb-thor.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thumb-thor.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumb-thor.jpg",
+        "alt": "",
+        "bytes": 148988
+      },
+      "inlineImages": [
+        {
+          "filename": "Thor01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Thor01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Thor01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/Thor01-1024x576.jpg",
+          "bytes": 66691
+        },
+        {
+          "filename": "Thor03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Thor03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Thor03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/Thor03-1024x576.jpg",
+          "bytes": 101678
+        },
+        {
+          "filename": "Thor04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Thor04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Thor04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/Thor04-1024x576.jpg",
+          "bytes": 42434
+        },
+        {
+          "filename": "Thor02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/Thor02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Thor02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/Thor02-1024x576.jpg",
+          "bytes": 60334
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Ser o no ser un dios nórdico de cientos de años\n\n**Taika Waititi** vuelve al MCU para continuar con la epopeya de **Thor** (**Chris Hemsworth**) en la franquicia más longeva hoy en este universo, y la primera en llegar a una cuarta parte. Dioses, asesinos de idem y el culo nórdico al desnudo en Thor: Amor y Trueno.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El Dios del Trueno se embarca en un viaje diferente a los que realizó en el pasado, un viaje de autodescubrimiento. Pero su recogimiento es interrumpido por un asesino galáctico conocido como Gorr el Carnicero de Dioses, cuya misión es la extinción de todas las deidades. Para combatirlo, Thor solicita la ayuda de Rey Valquiria, Korg y su ex novia Jane Foster que, para su sorpresa, inexplicablemente es capaz de blandir el martillo mágico Mjolnir, convirtiéndose en la Poderosa Thor. Juntos se embarcan en una inquietante aventura cósmica para descubrir el misterio de la venganza del Carnicero de Dioses y detenerlo antes de que sea demasiado tarde."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Luego de los eventos de *Avengers: Endgame*, uno de los pocos sobrevivientes de la primera ola fue el Asgardiano definitivo, ese que vio morir a su hermano **Loki** demasiadas veces, a su madre a su padre, a su pueblo… demasiadas pérdidas. Luego de relegar su lugar como *Padre de Todo* en *Nueva Asgard* en manos de **Valquiria** (**Tessa Thompson**), decide irse de viaje con los **Guardianes de la Galaxia** y retomar su senda.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Thor01-1024x576.jpg)\n\nThor es sin dudas un personaje trágico, que parece no encontrar su status definitivo debido a las elecciones creativas de cada uno de los directores que tomaron el control de su devenir dramático (¿será necesaria una voz femenina?). Con cientos de años en su haber (como cuentan en *Avengers Infinity War*, en donde -a pesar de la tontera que muestra- hasta conoce el idioma de **Groot**) Odinson debería ser sabio y menos pasional. Sin embargo, el despilfarro, la falta de ubicación o responsabilidad política y emocional, se contradicen con ello.\n\nLuego de una primera parte bipolar (con un Asgard increíble por un lado y un humor pacato y soso en la Tierra por otro) y una segunda parte oscura pero que se desinflaba, llego Taika para Thor: Ragnarok y redefinió el personaje hacia un viraje humorística y bastante metatextual (además de olvidar al interés romántico de Jane Foster). Y así llegamos a una cuarta parte, repitiendo por primera vez dirección y calando más hondo en las decisiones estéticas y narrativas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Thor03-1024x576.jpg)\n\nLa aparición de dos hechos separados llevan a la acción, haciendo regresar a un más-inflado-que-nunca Thor de su viaje interestelar: el regreso de **Jane Foster** (**Natalie Portman**) como **Poderosa Thor**, y la aparición de **Gorr el Carnicero de Dioses** (**Christian Bale**).\n\n¿Cómo que Jane es Thor? ¿Dónde estuvo todo este tiempo? ¿Por qué justo ahora? Bueno, todo eso se explica en la película. Si leyeron el arco de **Jason Aaron** en los comics, es posible que se sientan UN POCO decepcionados.\nLo de Bale como Gorr suma bastante, aunque con sus pocos minutos en pantalla, queda desdibujado y se siente como si se hubiese podido mostrar más.\n\nTambién se destacan: la ya nombrada Valquiria (con una prestancia y personalidad que traspasa la pantalla), **Korg** (con la voz del director) y las dos cabras intergalácticas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Thor04-1024x576.jpg)\n\nAhora, da gusto encontrar una búsqueda unificada: la cuarta parte es una continuación clara y lógica de Ragnarok. El tipo de humor, la caracterización de los personajes… es una lástima que eso choque con lo que vimos en las dos últimas partes de Avengers, porque nos hace preguntarnos ¿entonces cuál de estos es Thor?\n\nSí es inteligente comenzar a posicionar a nuevas generaciones o buscar nuevos perfiles frescos que ayuden a que este Universo siga existiendo. Los niños y las niñas de Nuevo Asgard es un claro ejemplo de esto.\n\nY bueno, lo de Portman siempre es un diez, el ángel que tiene, su compromiso con el tipo de humor y sobre todo el trabajo físico, realmente no es necesaria mucha explicación: ella está ahí porque tiene que estar, es claramente una de las grandes estrellas de Hollywood.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Thor02-1024x576.jpg)\n\nThor: Amor y Trueno (que su título se explica en la última escena de la película) es una vuelta a las bases del personaje en su modo Ragnarok, y a la vez una flecha apuntada hacia lo que viene más adelante. Con una caterva de personajes secundarios al nivel del protagonista, y un gran antagonista que cae en la maldición del MCU, esta cuarta parte se hace divertida y pasatista pero nos hace pensar «¿cuánto más puede avanzar este personaje?».\n\nLa escena post-créditos puede dar algunas señales hacia donde, y si eso entra en conflicto con los peligros multiversales de esta fase del MCU puede llegar a ser muy interesante de ver."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Ser o no ser un dios nórdico de cientos de años\n\n**Taika Waititi** vuelve al MCU para continuar con la epopeya de **Thor** (**Chris Hemsworth**) en la franquicia más longeva hoy en este universo, y la primera en llegar a una cuarta parte. Dioses, asesinos de idem y el culo nórdico al desnudo en Thor: Amor y Trueno.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El Dios del Trueno se embarca en un viaje diferente a los que realizó en el pasado, un viaje de autodescubrimiento. Pero su recogimiento es interrumpido por un asesino galáctico conocido como Gorr el Carnicero de Dioses, cuya misión es la extinción de todas las deidades. Para combatirlo, Thor solicita la ayuda de Rey Valquiria, Korg y su ex novia Jane Foster que, para su sorpresa, inexplicablemente es capaz de blandir el martillo mágico Mjolnir, convirtiéndose en la Poderosa Thor. Juntos se embarcan en una inquietante aventura cósmica para descubrir el misterio de la venganza del Carnicero de Dioses y detenerlo antes de que sea demasiado tarde."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Luego de los eventos de *Avengers: Endgame*, uno de los pocos sobrevivientes de la primera ola fue el Asgardiano definitivo, ese que vio morir a su hermano **Loki** demasiadas veces, a su madre a su padre, a su pueblo… demasiadas pérdidas. Luego de relegar su lugar como *Padre de Todo* en *Nueva Asgard* en manos de **Valquiria** (**Tessa Thompson**), decide irse de viaje con los **Guardianes de la Galaxia** y retomar su senda.\n\n![]({{INLINE_IMAGE:Thor01-1024x576.jpg}})\n\nThor es sin dudas un personaje trágico, que parece no encontrar su status definitivo debido a las elecciones creativas de cada uno de los directores que tomaron el control de su devenir dramático (¿será necesaria una voz femenina?). Con cientos de años en su haber (como cuentan en *Avengers Infinity War*, en donde -a pesar de la tontera que muestra- hasta conoce el idioma de **Groot**) Odinson debería ser sabio y menos pasional. Sin embargo, el despilfarro, la falta de ubicación o responsabilidad política y emocional, se contradicen con ello.\n\nLuego de una primera parte bipolar (con un Asgard increíble por un lado y un humor pacato y soso en la Tierra por otro) y una segunda parte oscura pero que se desinflaba, llego Taika para Thor: Ragnarok y redefinió el personaje hacia un viraje humorística y bastante metatextual (además de olvidar al interés romántico de Jane Foster). Y así llegamos a una cuarta parte, repitiendo por primera vez dirección y calando más hondo en las decisiones estéticas y narrativas.\n\n![]({{INLINE_IMAGE:Thor03-1024x576.jpg}})\n\nLa aparición de dos hechos separados llevan a la acción, haciendo regresar a un más-inflado-que-nunca Thor de su viaje interestelar: el regreso de **Jane Foster** (**Natalie Portman**) como **Poderosa Thor**, y la aparición de **Gorr el Carnicero de Dioses** (**Christian Bale**).\n\n¿Cómo que Jane es Thor? ¿Dónde estuvo todo este tiempo? ¿Por qué justo ahora? Bueno, todo eso se explica en la película. Si leyeron el arco de **Jason Aaron** en los comics, es posible que se sientan UN POCO decepcionados.\nLo de Bale como Gorr suma bastante, aunque con sus pocos minutos en pantalla, queda desdibujado y se siente como si se hubiese podido mostrar más.\n\nTambién se destacan: la ya nombrada Valquiria (con una prestancia y personalidad que traspasa la pantalla), **Korg** (con la voz del director) y las dos cabras intergalácticas.\n\n![]({{INLINE_IMAGE:Thor04-1024x576.jpg}})\n\nAhora, da gusto encontrar una búsqueda unificada: la cuarta parte es una continuación clara y lógica de Ragnarok. El tipo de humor, la caracterización de los personajes… es una lástima que eso choque con lo que vimos en las dos últimas partes de Avengers, porque nos hace preguntarnos ¿entonces cuál de estos es Thor?\n\nSí es inteligente comenzar a posicionar a nuevas generaciones o buscar nuevos perfiles frescos que ayuden a que este Universo siga existiendo. Los niños y las niñas de Nuevo Asgard es un claro ejemplo de esto.\n\nY bueno, lo de Portman siempre es un diez, el ángel que tiene, su compromiso con el tipo de humor y sobre todo el trabajo físico, realmente no es necesaria mucha explicación: ella está ahí porque tiene que estar, es claramente una de las grandes estrellas de Hollywood.\n\n![]({{INLINE_IMAGE:Thor02-1024x576.jpg}})\n\nThor: Amor y Trueno (que su título se explica en la última escena de la película) es una vuelta a las bases del personaje en su modo Ragnarok, y a la vez una flecha apuntada hacia lo que viene más adelante. Con una caterva de personajes secundarios al nivel del protagonista, y un gran antagonista que cae en la maldición del MCU, esta cuarta parte se hace divertida y pasatista pero nos hace pensar «¿cuánto más puede avanzar este personaje?».\n\nLa escena post-créditos puede dar algunas señales hacia donde, y si eso entra en conflicto con los peligros multiversales de esta fase del MCU puede llegar a ser muy interesante de ver."
+        }
+      ]
+    },
+    {
+      "wp_id": 12530,
+      "title": "Todo en todas partes al mismo tiempo: bancando al Multiverso desde Cemento",
+      "slug": "todo-en-todas-partes-al-mismo-tiempo-bancando-al-multiverso-desde-cemento",
+      "originalUrl": "https://elian.neftis.tv/cine/todo-en-todas-partes-al-mismo-tiempo-bancando-al-multiverso-desde-cemento/",
+      "publishedAt": "2022-06-09T20:39:00.000Z",
+      "createdAt": "2022-06-09T20:39:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Dan Kwan",
+          "slug": "dan-kwan"
+        },
+        {
+          "name": "Daniel Scheinert",
+          "slug": "daniel-scheinert"
+        },
+        {
+          "name": "Daniels",
+          "slug": "daniels"
+        },
+        {
+          "name": "flash",
+          "slug": "flash"
+        },
+        {
+          "name": "Jamie Lee Curtis",
+          "slug": "jamie-lee-curtis"
+        },
+        {
+          "name": "Ke Huy Quan",
+          "slug": "ke-huy-quan"
+        },
+        {
+          "name": "Michelle Yeoh",
+          "slug": "michelle-yeoh"
+        },
+        {
+          "name": "multiverso",
+          "slug": "multiverso"
+        },
+        {
+          "name": "multiversos",
+          "slug": "multiversos"
+        },
+        {
+          "name": "the flash",
+          "slug": "the-flash"
+        },
+        {
+          "name": "Todo en todas partes al mismo tiempo",
+          "slug": "todo-en-todas-partes-al-mismo-tiempo"
+        }
+      ],
+      "description": "Un lave-rap, una inmigrante, el fin del multiverso todo, el amor, el compañerismo, problemas de derechos por Ratatouille, gente con manos de salchicha, rocas con consciencia… difícil explicar todo lo que produce la nueva película de los Daniels (Dan Kwan y Daniel Scheinert), Todo en todas partes al mismo tiempo.",
+      "cover": {
+        "filename": "thumbnail-tetpamt.jpg",
+        "localPath": "cms/data/uploads/batch-21/thumbnail-tetpamt.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/thumbnail-tetpamt.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail-tetpamt.jpg",
+        "alt": "",
+        "bytes": 224203
+      },
+      "inlineImages": [
+        {
+          "filename": "tetpamt01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/tetpamt01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/tetpamt01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/tetpamt01-1024x576.jpg",
+          "bytes": 52320
+        },
+        {
+          "filename": "tetpamt02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/tetpamt02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/tetpamt02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/tetpamt02-1024x576.jpg",
+          "bytes": 78915
+        },
+        {
+          "filename": "tetpamt03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/tetpamt03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/tetpamt03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/tetpamt03-1024x576.jpg",
+          "bytes": 63908
+        },
+        {
+          "filename": "tetpamt04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/tetpamt04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/tetpamt04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/tetpamt04-1024x576.jpg",
+          "bytes": 116752
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La insoportable levedad del multi-ser\n\nUn lave-rap, una inmigrante, el fin del multiverso todo, el amor, el compañerismo, problemas de derechos por **Ratatouille**, gente con manos de salchicha, rocas con consciencia… difícil explicar todo lo que produce la nueva película de los **Daniels** (**Dan Kwan** y **Daniel Scheinert**), ***Todo en todas partes al mismo tiempo***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Una inmigrante china, en medio de una investigación de Hacienda, se ve envuelta en una aventura salvaje en la que solo ella puede salvar el mundo explorando otros universos. Desafortunadamente, esto la lleva a una aventura aún mayor cuando se encuentra perdida en los mundos infinitos del multiverso."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Complicado abordar el análisis de una película así. Desde el hype que generó, lo complejo y gigantesco de lo que se cuenta, todos los pensamientos que moviliza… pero como siempre cuando se habla de universos paralelos hay algo que se mantiene: la constante, el pararrayos, el ancla, en este caso la GIGANTESCA **Michelle Yeoh**.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/tetpamt01-1024x576.jpg)\n\nElla es **Evelyn Wang**, una mujer timorata que lucha por mantener su negocio de limpieza de ropa funcionando, y que se encuentra en la hercúlea tarea de auditar sus impuestos con **Deirdre Beaubeirdra** (**Jamie Lee Curtis**), una despiadada oficial de estos menesteres.\n\nLa cuestión es que camino a esa situación muy estresante (ella y su marido no entienden muy bien el idioma inglés y su hija no les ayuda demasiado) Evelyn descubre que es la piedra basal que impide que el multiverso completo estalle. Ella y sólo ella puede salvarlo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/tetpamt02-1024x576.jpg)\n\nLa ternura, la empatía, el miedo, el descubrimiento, la acción, cada una de estas situaciones son llevadas a cabo y encarnadas por Yeoh de una manera maravillosa. Le creemos cada escalón que pisa en post de encontrar la verdad. También mención para su marido **Waymond Wang**, interpretado por **Ke Huy Quan** (*The Goonies, Indiana Jones and the Temple of Doom*), con una calidez y humildad exquisitas.\n\n*Todo en todas partes al mismo tiempo* no es una película sencilla, incluso es sorprendente como logran hilvanar cada una de las informaciones para mantener el ritmo y la diversión, sin empantanarse en explicaciones. Sin embargo, requiere por parte del espectador conocer un poco el concepto del multiverso: término acuñado del mundo de los comics (en el famosísimo *Flash #123*, de 1961) en donde se encontraban el Flash de la *Edad de Oro* con el Flash de la *Edad de Plata*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/tetpamt03-1024x576.jpg)\n\nEstablece que el mundo en el que vivimos es uno más de una caterva finita / infinita (según la teoría) de diferentes mundos vibrando a una velocidad ligeramente diferente y en donde lo que conocemos se encuentra trastocado. A veces mínimamente (por ejemplo, tu carrera es distinta) y otras de manera gigantesca (Hitler ganó la *Segunda Guerra* y capaz ni existís).\n\nMientras el término se popularizó por lo que *Marvel* está llevando a cabo con sus películas (y *DC* con sus películas animadas y series) lo cierto es que en esta propuesta se busca otro cariz. Hay acción y peleas (todas muy correctas y espectaculares) pero nuestra protagonista escapa al concepto de SUPER-HEROÍNA. Todo lo contrario, su especificidad es ser demasiado regular… una perdedora. ¿Pero acaso no es de lo que está formado el mundo en su mayoría?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/tetpamt04-1024x576.jpg)\n\nCon momentos absolutamente delirantes (un mundo donde los y las amantes de *Viennisima* se harían un festín, y otro donde hay un mapache Ratatouille), también es un gran poema sobre los problemas de la actualidad: las relaciones, el miedo, las responsabilidades, el creerse menos que el resto, el amor no heteronormado, la incomodidad del existir… *Todo en todas partes al mismo tiempo* es un oasis en el desierto del todo-lo-mismo, a la que se le puede reclamar no saber bien como cerrar con un buen moño el final y estirarlo de más. Sin embargo, les aseguro que sin lugar a dudas va a germinar preguntas, sensaciones y más preguntas en cada una de sus cabezas."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La insoportable levedad del multi-ser\n\nUn lave-rap, una inmigrante, el fin del multiverso todo, el amor, el compañerismo, problemas de derechos por **Ratatouille**, gente con manos de salchicha, rocas con consciencia… difícil explicar todo lo que produce la nueva película de los **Daniels** (**Dan Kwan** y **Daniel Scheinert**), ***Todo en todas partes al mismo tiempo***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Una inmigrante china, en medio de una investigación de Hacienda, se ve envuelta en una aventura salvaje en la que solo ella puede salvar el mundo explorando otros universos. Desafortunadamente, esto la lleva a una aventura aún mayor cuando se encuentra perdida en los mundos infinitos del multiverso."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Complicado abordar el análisis de una película así. Desde el hype que generó, lo complejo y gigantesco de lo que se cuenta, todos los pensamientos que moviliza… pero como siempre cuando se habla de universos paralelos hay algo que se mantiene: la constante, el pararrayos, el ancla, en este caso la GIGANTESCA **Michelle Yeoh**.\n\n![]({{INLINE_IMAGE:tetpamt01-1024x576.jpg}})\n\nElla es **Evelyn Wang**, una mujer timorata que lucha por mantener su negocio de limpieza de ropa funcionando, y que se encuentra en la hercúlea tarea de auditar sus impuestos con **Deirdre Beaubeirdra** (**Jamie Lee Curtis**), una despiadada oficial de estos menesteres.\n\nLa cuestión es que camino a esa situación muy estresante (ella y su marido no entienden muy bien el idioma inglés y su hija no les ayuda demasiado) Evelyn descubre que es la piedra basal que impide que el multiverso completo estalle. Ella y sólo ella puede salvarlo.\n\n![]({{INLINE_IMAGE:tetpamt02-1024x576.jpg}})\n\nLa ternura, la empatía, el miedo, el descubrimiento, la acción, cada una de estas situaciones son llevadas a cabo y encarnadas por Yeoh de una manera maravillosa. Le creemos cada escalón que pisa en post de encontrar la verdad. También mención para su marido **Waymond Wang**, interpretado por **Ke Huy Quan** (*The Goonies, Indiana Jones and the Temple of Doom*), con una calidez y humildad exquisitas.\n\n*Todo en todas partes al mismo tiempo* no es una película sencilla, incluso es sorprendente como logran hilvanar cada una de las informaciones para mantener el ritmo y la diversión, sin empantanarse en explicaciones. Sin embargo, requiere por parte del espectador conocer un poco el concepto del multiverso: término acuñado del mundo de los comics (en el famosísimo *Flash #123*, de 1961) en donde se encontraban el Flash de la *Edad de Oro* con el Flash de la *Edad de Plata*.\n\n![]({{INLINE_IMAGE:tetpamt03-1024x576.jpg}})\n\nEstablece que el mundo en el que vivimos es uno más de una caterva finita / infinita (según la teoría) de diferentes mundos vibrando a una velocidad ligeramente diferente y en donde lo que conocemos se encuentra trastocado. A veces mínimamente (por ejemplo, tu carrera es distinta) y otras de manera gigantesca (Hitler ganó la *Segunda Guerra* y capaz ni existís).\n\nMientras el término se popularizó por lo que *Marvel* está llevando a cabo con sus películas (y *DC* con sus películas animadas y series) lo cierto es que en esta propuesta se busca otro cariz. Hay acción y peleas (todas muy correctas y espectaculares) pero nuestra protagonista escapa al concepto de SUPER-HEROÍNA. Todo lo contrario, su especificidad es ser demasiado regular… una perdedora. ¿Pero acaso no es de lo que está formado el mundo en su mayoría?\n\n![]({{INLINE_IMAGE:tetpamt04-1024x576.jpg}})\n\nCon momentos absolutamente delirantes (un mundo donde los y las amantes de *Viennisima* se harían un festín, y otro donde hay un mapache Ratatouille), también es un gran poema sobre los problemas de la actualidad: las relaciones, el miedo, las responsabilidades, el creerse menos que el resto, el amor no heteronormado, la incomodidad del existir… *Todo en todas partes al mismo tiempo* es un oasis en el desierto del todo-lo-mismo, a la que se le puede reclamar no saber bien como cerrar con un buen moño el final y estirarlo de más. Sin embargo, les aseguro que sin lugar a dudas va a germinar preguntas, sensaciones y más preguntas en cada una de sus cabezas."
+        }
+      ]
+    },
+    {
+      "wp_id": 12478,
+      "title": "La Medium: The Blair Witch Asian Project",
+      "slug": "la-medium-the-blair-witch-asian-project",
+      "originalUrl": "https://elian.neftis.tv/cine/la-medium-the-blair-witch-asian-project/",
+      "publishedAt": "2022-05-13T00:54:00.000Z",
+      "createdAt": "2022-05-13T00:54:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "Siempre las narrativas no occidentales permiten interpelar a quien consume un género reconocido de maneras bastante diferentes a las habituales. Cómo ocurrió hace casi veinte años con el J-Horror, Oriente sigue guiando los nuevos caminos del terror en La Medium.",
+      "cover": {
+        "filename": "medium_poster.jpg",
+        "localPath": "cms/data/uploads/batch-21/medium_poster.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/medium_poster.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/medium_poster.jpg",
+        "alt": "",
+        "bytes": 127005
+      },
+      "inlineImages": [
+        {
+          "filename": "medium03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/medium03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/medium03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/medium03-1024x576.jpg",
+          "bytes": 80828
+        },
+        {
+          "filename": "medium02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/medium02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/medium02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/medium02-1024x576.jpg",
+          "bytes": 91183
+        },
+        {
+          "filename": "medium01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/medium01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/medium01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/medium01-1024x576.jpg",
+          "bytes": 82068
+        },
+        {
+          "filename": "medium04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/medium04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/medium04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/medium04-1024x576.jpg",
+          "bytes": 67894
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Los espíritus se divierten\n\nA menudo las narrativas no occidentales permiten interpelar a quien consume un género reconocido de manera bastante diferente a las habituales. Cómo ocurrió hace casi veinte años con el *J-Horror*, Oriente sigue guiando los nuevos caminos del terror en ***La Medium***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En Isan, Tailandia, una chamana se da cuenta de que su sobrina ha sido poseída. Debido a sus comportamientos extraños, la familia decide buscar a alguien que pueda liberarla, pero durante el camino se enfrentan a todo tipo de horrores y eventos sobrenaturales."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "La película se presenta en forma de material encontrado (cómo en *The Blair Witch Project*), basándose en videos de un grupo de documentalistas tailandeses que viajan a la parte noreste del país, Isan, quienes quieren contar «una historia del chamanismo en Tailandia». En esta localidad rural, registrarán la vida cotidiana de una médium espiritual de la localidad, **Nim Tonvali,** quien relata estar poseída por el espíritu de la **Diosa Bayan**, una deidad local a la que los aldeanos rinden culto e invocan en rituales de protección. En su entrevista, ella cuenta que Bayan es una deidad ancestral y que, durante generaciones, ha poseído a las mujeres de su familia, como su abuela. Tras el fallecimiento de la abuela, Nim relata que el espíritu de Bayan se trasladó a su tía y luego a su hermana, **Noi**. Sin embargo, Noi no quiso ser médium y se convirtió al cristianismo. El espíritu de Bayan se trasladó entonces a Nim y ha estado con ella desde entonces.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/medium03-1024x576.jpg)\n\nLo que podría ser una historia de esta mujer vira hacia una de las pequeñas de la familia, que comienza a exteriorizar signos que podrían significar la llegada de la transición de Bayan de una fémina de la familia por otra.\n\nAsí comienza un viaje que primero se parece mucho a un drama familiar con cierta extrañeza, que apela a los usos y costumbres de una sociedad muy diferente a la nuestra, y que podría configurarse más como un documental que como «una de terror». Pero la oscuridad que acecha comienza a tomar fuerza y relevancia…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/medium02-1024x576.jpg)\n\nCómo me comentaba una amiga, La Medium, es una muestra de cómo los camarógrafos son los escuderos más fieles de las narraciones. A pesar de registrar sangrados, golpes, gritos, vómitos… ellos nunca dejan de grabar, logrando bellos encuadres que harían las delicias de cualquier cinéfilo. Si uno puede *saltar el tiburón* al respecto de esto, la sensación de estar viviendo algo (parecido a lo) real ayuda a que los escalofríos tengan más potencia.\n\nLos personajes son tridimensionales, y lo que les sucede se encarna con más facilidad. No hay superhéroes o doctrinarios de lo que está bien o mal. Simplemente estamos frente a personas creyentes, a las que lo que conocen desde lo esotérico se está comportando de manera extraña.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/medium01-1024x576.jpg)\n\nTambién hay una suerte de disputa de poder entre el cristianismo y las religiones orientales más antiguas. Cada una con sus dogmas y costumbres.\n\nSin embargo, a pesar de buscar establecer cierto respeto de facto, algunas maneras de afrontar lo que se muestra desde la otredad, terminan parodiando la cuestión y restándole cimientos al relato.\n\n¿Su gran problema? La duración. La película en lugar de ir con la opción tripartita del relato aristotélico, termina en una híbrido con cuatro / cinco actos, que terminan agotando y bajando la potencia de los grandes momentos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/medium04-1024x576.jpg)\n\nLa Medium es una muestra de que se pueden contar otras historias de horror, fuera del maniqueísmo de Occidente / Oriente se busca apelar a centrar el relato en la familia y luego ir consumiendo y ennegreciendo desde el centro. Y aunque le quitásemos el artificio del *found footage*, aún funcionaría por tener una base sólida.\n\nEl género está más vivo que nunca, aunque se necesite una Medium que conecte con él."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Los espíritus se divierten\n\nA menudo las narrativas no occidentales permiten interpelar a quien consume un género reconocido de manera bastante diferente a las habituales. Cómo ocurrió hace casi veinte años con el *J-Horror*, Oriente sigue guiando los nuevos caminos del terror en ***La Medium***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En Isan, Tailandia, una chamana se da cuenta de que su sobrina ha sido poseída. Debido a sus comportamientos extraños, la familia decide buscar a alguien que pueda liberarla, pero durante el camino se enfrentan a todo tipo de horrores y eventos sobrenaturales."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "La película se presenta en forma de material encontrado (cómo en *The Blair Witch Project*), basándose en videos de un grupo de documentalistas tailandeses que viajan a la parte noreste del país, Isan, quienes quieren contar «una historia del chamanismo en Tailandia». En esta localidad rural, registrarán la vida cotidiana de una médium espiritual de la localidad, **Nim Tonvali,** quien relata estar poseída por el espíritu de la **Diosa Bayan**, una deidad local a la que los aldeanos rinden culto e invocan en rituales de protección. En su entrevista, ella cuenta que Bayan es una deidad ancestral y que, durante generaciones, ha poseído a las mujeres de su familia, como su abuela. Tras el fallecimiento de la abuela, Nim relata que el espíritu de Bayan se trasladó a su tía y luego a su hermana, **Noi**. Sin embargo, Noi no quiso ser médium y se convirtió al cristianismo. El espíritu de Bayan se trasladó entonces a Nim y ha estado con ella desde entonces.\n\n![]({{INLINE_IMAGE:medium03-1024x576.jpg}})\n\nLo que podría ser una historia de esta mujer vira hacia una de las pequeñas de la familia, que comienza a exteriorizar signos que podrían significar la llegada de la transición de Bayan de una fémina de la familia por otra.\n\nAsí comienza un viaje que primero se parece mucho a un drama familiar con cierta extrañeza, que apela a los usos y costumbres de una sociedad muy diferente a la nuestra, y que podría configurarse más como un documental que como «una de terror». Pero la oscuridad que acecha comienza a tomar fuerza y relevancia…\n\n![]({{INLINE_IMAGE:medium02-1024x576.jpg}})\n\nCómo me comentaba una amiga, La Medium, es una muestra de cómo los camarógrafos son los escuderos más fieles de las narraciones. A pesar de registrar sangrados, golpes, gritos, vómitos… ellos nunca dejan de grabar, logrando bellos encuadres que harían las delicias de cualquier cinéfilo. Si uno puede *saltar el tiburón* al respecto de esto, la sensación de estar viviendo algo (parecido a lo) real ayuda a que los escalofríos tengan más potencia.\n\nLos personajes son tridimensionales, y lo que les sucede se encarna con más facilidad. No hay superhéroes o doctrinarios de lo que está bien o mal. Simplemente estamos frente a personas creyentes, a las que lo que conocen desde lo esotérico se está comportando de manera extraña.\n\n![]({{INLINE_IMAGE:medium01-1024x576.jpg}})\n\nTambién hay una suerte de disputa de poder entre el cristianismo y las religiones orientales más antiguas. Cada una con sus dogmas y costumbres.\n\nSin embargo, a pesar de buscar establecer cierto respeto de facto, algunas maneras de afrontar lo que se muestra desde la otredad, terminan parodiando la cuestión y restándole cimientos al relato.\n\n¿Su gran problema? La duración. La película en lugar de ir con la opción tripartita del relato aristotélico, termina en una híbrido con cuatro / cinco actos, que terminan agotando y bajando la potencia de los grandes momentos.\n\n![]({{INLINE_IMAGE:medium04-1024x576.jpg}})\n\nLa Medium es una muestra de que se pueden contar otras historias de horror, fuera del maniqueísmo de Occidente / Oriente se busca apelar a centrar el relato en la familia y luego ir consumiendo y ennegreciendo desde el centro. Y aunque le quitásemos el artificio del *found footage*, aún funcionaría por tener una base sólida.\n\nEl género está más vivo que nunca, aunque se necesite una Medium que conecte con él."
+        }
+      ]
+    },
+    {
+      "wp_id": 12472,
+      "title": "Doctor Strange en el Multiverso de la Locura: magia y locura multiversal",
+      "slug": "doctor-strange-en-el-multiverso-de-la-locura-magia-y-locura-multiversal",
+      "originalUrl": "https://elian.neftis.tv/cine/doctor-strange-en-el-multiverso-de-la-locura-magia-y-locura-multiversal/",
+      "publishedAt": "2022-05-05T22:33:06.000Z",
+      "createdAt": "2022-05-05T22:33:06.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Darkman",
+          "slug": "darkman"
+        },
+        {
+          "name": "Doctor Strange",
+          "slug": "doctor-strange"
+        },
+        {
+          "name": "Doctor Strange en el Multiverso de la Locura",
+          "slug": "doctor-strange-en-el-multiverso-de-la-locura"
+        },
+        {
+          "name": "Dr. Stephen Strange",
+          "slug": "dr-stephen-strange"
+        },
+        {
+          "name": "Evil Dead",
+          "slug": "evil-dead"
+        },
+        {
+          "name": "Kevin Feige",
+          "slug": "kevin-feige"
+        },
+        {
+          "name": "marvel",
+          "slug": "marvel"
+        },
+        {
+          "name": "marvel comics",
+          "slug": "marvel-comics"
+        },
+        {
+          "name": "MCU",
+          "slug": "mcu"
+        },
+        {
+          "name": "Sam Raimi",
+          "slug": "sam-raimi"
+        },
+        {
+          "name": "spider-man",
+          "slug": "spider-man"
+        },
+        {
+          "name": "Tobey Maguire",
+          "slug": "tobey-maguire"
+        },
+        {
+          "name": "Wanda Maximoff",
+          "slug": "wanda-maximoff"
+        },
+        {
+          "name": "wandavision",
+          "slug": "wandavision"
+        },
+        {
+          "name": "What if...",
+          "slug": "what-if"
+        }
+      ],
+      "description": "La cuarta fase de Marvel en el cine empieza a ramificar y definir su rumbo, y entre tantas IPs nuevas vuelve una cara conocida: el Dr. Stephen Strange. El tordo, junto a Wanda Maximoff, el Hechicero Supremo Wong, su ex novia y una nueva cara joven van a adentrarse en la parte más oscura del multiverso en Doctor Strange en el Multiverso de la Locura.",
+      "cover": {
+        "filename": "dr_strange_thumb.jpg",
+        "localPath": "cms/data/uploads/batch-21/dr_strange_thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dr_strange_thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dr_strange_thumb.jpg",
+        "alt": "",
+        "bytes": 119731
+      },
+      "inlineImages": [
+        {
+          "filename": "dr_strange03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dr_strange03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dr_strange03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/dr_strange03-1024x576.jpg",
+          "bytes": 49005
+        },
+        {
+          "filename": "dr_strange01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dr_strange01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dr_strange01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/dr_strange01-1024x576.jpg",
+          "bytes": 56181
+        },
+        {
+          "filename": "dr_strange02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dr_strange02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dr_strange02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/dr_strange02-1024x576.jpg",
+          "bytes": 142327
+        },
+        {
+          "filename": "dr_strange04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/dr_strange04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/dr_strange04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/dr_strange04-1024x576.jpg",
+          "bytes": 57832
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La cosa se puso complicada en el multiverso del MCU\n\nLa cuarta fase de *Marvel* en el cine empieza a ramificar y definir su rumbo, y entre tantas *IPs* nuevas vuelve una cara conocida: el **Dr. Stephen Strange**. El tordo, junto a **Wanda Maximoff**, el **Hechicero Supremo Wong**, su ex novia y una nueva cara joven van a adentrarse en la parte más oscura del multiverso en ***Doctor Strange en el Multiverso de la Locura***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En Doctor Strange en el Multiverso de la Locura de Marvel Studios, el Universo Cinematográfico de Marvel (MCU por sus siglas en inglés) se adentra en el Multiverso y amplía sus límites más que nunca. El film presenta un viaje a lo desconocido con Doctor Strange, quien, con la ayuda de aliados místicos nuevos y otros ya conocidos por la audiencia, atraviesa las alucinantes y peligrosas realidades alternativas del Multiverso para enfrentarse a un nuevo y misterioso adversario."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Y entonces, sucedió. La tan esperada segunda parte de la franquicia de la pata mágica más fuerte del MCU ve finalmente la luz. Se prometió que iba a ser la primera película de terror de todo este universo, y luego de que el director de la original diese el portazo, se buscó a quien pudiese cumplir con tan loable tarea: el señor **Sam Raimi**.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dr_strange03-1024x576.jpg)\n\nEl director de *Evil Dead, Darkman*, las *Spider-Man* de **Tobey Maguire** o de *Drag me to Hell* venía un poco de capa caída luego de extrañezas como *Oz the Great and Powerful* que en 2013 fue su último opus como director en salas. Tenía frente a él la difícil tarea de aportar una visión algo bizarra a un esquema de producción *fordiano* que poco espacio deja al artista.\n\nSin embargo, la segunda parte de Doctor Strange, tiene muchos atisbos de la mente de Raimi. No se le puede pedir mucho más a un sistema productivista como el que pergeñó **Kevin Feige**… El nivel de violencia (siempre en los límites Disney) recuerdan más a *Captain America: Winter Soldier* que a otras producciones más vainillas del MCU.\n\n¿Es mega sangrienta y gore cómo muchos de los trabajos de Sam Raimi? Obvio que no, pero quienes consumen sólo productos Disney van a tener momentos de sustos reales y algo de asquito.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dr_strange01-1024x576.jpg)\n\nVamos a surfear la ola del spoiler y contar sobre lo que se puede: es tanto una película sobre Strange como sobre Wanda. ¿Es necesario haber visto *WandaVision* antes de encarar este relato? Un poco bastante sí.\n\nLas consecuencias del final de su serie la dejaron en un lugar de conocimiento que va a ser utilizado por Stephen ante la aparición de un ser capaz de viajar a través del multiverso, algo en lo que mucha gente quiere reclamar como propio.\n\nLa protección de ese ser va a llevar a los protagonistas por un camino multiversal con algunas sorpresas y muchas situaciones alocadas,\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dr_strange02-1024x576.jpg)\n\nLa película comienza extraña, los efectos visuales parecen no maridar con el ambiente y todo es una conjunción de luces de colores y sonidos que inundan la pantalla. A medida que el relato avanza se empieza a afianzar la búsqueda del director y su visión, haciendo que las cosas tengan más sentido.\n\nHay cameos para tirar al techo… pero PARA MIIIIIIIII hay cierto agotamiento que lleva a no emocionarse tanto con los personajes que aparecen que son MUY IMPORTANTES para el universo de los comics. También es importante mirarse la serie animada *What if…* de *Disney+* para entender ciertas cosas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/dr_strange04-1024x576.jpg)\n\n***Doctor Strange en el Multiverso de la Locura*** es una muestra de que se puede indagar en otras fórmulas. Es cierto que no puede salirse mucho todo de la ciencia de la Coca-Cola que diseñaron Feige y compañía, pero la figura de un director de peso y renombre como Sam Raimi «obligan» a la Casa de las ideas a irse un poco del camino amarillo que tantas dádivas le redituó estos años.\n\nCon un guion algo enrevesado, que tiene varias arbitrariedades, su fuerza radica en imágenes poderosas que bucean en elementos terroríficos y carnavalescos que insuflen de nueva energía y permiten soñar con un futuro de relatos diversos y extraños… como el mundo de los comics."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La cosa se puso complicada en el multiverso del MCU\n\nLa cuarta fase de *Marvel* en el cine empieza a ramificar y definir su rumbo, y entre tantas *IPs* nuevas vuelve una cara conocida: el **Dr. Stephen Strange**. El tordo, junto a **Wanda Maximoff**, el **Hechicero Supremo Wong**, su ex novia y una nueva cara joven van a adentrarse en la parte más oscura del multiverso en ***Doctor Strange en el Multiverso de la Locura***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En Doctor Strange en el Multiverso de la Locura de Marvel Studios, el Universo Cinematográfico de Marvel (MCU por sus siglas en inglés) se adentra en el Multiverso y amplía sus límites más que nunca. El film presenta un viaje a lo desconocido con Doctor Strange, quien, con la ayuda de aliados místicos nuevos y otros ya conocidos por la audiencia, atraviesa las alucinantes y peligrosas realidades alternativas del Multiverso para enfrentarse a un nuevo y misterioso adversario."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Y entonces, sucedió. La tan esperada segunda parte de la franquicia de la pata mágica más fuerte del MCU ve finalmente la luz. Se prometió que iba a ser la primera película de terror de todo este universo, y luego de que el director de la original diese el portazo, se buscó a quien pudiese cumplir con tan loable tarea: el señor **Sam Raimi**.\n\n![]({{INLINE_IMAGE:dr_strange03-1024x576.jpg}})\n\nEl director de *Evil Dead, Darkman*, las *Spider-Man* de **Tobey Maguire** o de *Drag me to Hell* venía un poco de capa caída luego de extrañezas como *Oz the Great and Powerful* que en 2013 fue su último opus como director en salas. Tenía frente a él la difícil tarea de aportar una visión algo bizarra a un esquema de producción *fordiano* que poco espacio deja al artista.\n\nSin embargo, la segunda parte de Doctor Strange, tiene muchos atisbos de la mente de Raimi. No se le puede pedir mucho más a un sistema productivista como el que pergeñó **Kevin Feige**… El nivel de violencia (siempre en los límites Disney) recuerdan más a *Captain America: Winter Soldier* que a otras producciones más vainillas del MCU.\n\n¿Es mega sangrienta y gore cómo muchos de los trabajos de Sam Raimi? Obvio que no, pero quienes consumen sólo productos Disney van a tener momentos de sustos reales y algo de asquito.\n\n![]({{INLINE_IMAGE:dr_strange01-1024x576.jpg}})\n\nVamos a surfear la ola del spoiler y contar sobre lo que se puede: es tanto una película sobre Strange como sobre Wanda. ¿Es necesario haber visto *WandaVision* antes de encarar este relato? Un poco bastante sí.\n\nLas consecuencias del final de su serie la dejaron en un lugar de conocimiento que va a ser utilizado por Stephen ante la aparición de un ser capaz de viajar a través del multiverso, algo en lo que mucha gente quiere reclamar como propio.\n\nLa protección de ese ser va a llevar a los protagonistas por un camino multiversal con algunas sorpresas y muchas situaciones alocadas,\n\n![]({{INLINE_IMAGE:dr_strange02-1024x576.jpg}})\n\nLa película comienza extraña, los efectos visuales parecen no maridar con el ambiente y todo es una conjunción de luces de colores y sonidos que inundan la pantalla. A medida que el relato avanza se empieza a afianzar la búsqueda del director y su visión, haciendo que las cosas tengan más sentido.\n\nHay cameos para tirar al techo… pero PARA MIIIIIIIII hay cierto agotamiento que lleva a no emocionarse tanto con los personajes que aparecen que son MUY IMPORTANTES para el universo de los comics. También es importante mirarse la serie animada *What if…* de *Disney+* para entender ciertas cosas.\n\n![]({{INLINE_IMAGE:dr_strange04-1024x576.jpg}})\n\n***Doctor Strange en el Multiverso de la Locura*** es una muestra de que se puede indagar en otras fórmulas. Es cierto que no puede salirse mucho todo de la ciencia de la Coca-Cola que diseñaron Feige y compañía, pero la figura de un director de peso y renombre como Sam Raimi «obligan» a la Casa de las ideas a irse un poco del camino amarillo que tantas dádivas le redituó estos años.\n\nCon un guion algo enrevesado, que tiene varias arbitrariedades, su fuerza radica en imágenes poderosas que bucean en elementos terroríficos y carnavalescos que insuflen de nueva energía y permiten soñar con un futuro de relatos diversos y extraños… como el mundo de los comics."
+        }
+      ]
+    },
+    {
+      "wp_id": 12458,
+      "title": "Virus:32: Una de zombies, en serio",
+      "slug": "virus32-una-de-zombies-en-serio",
+      "originalUrl": "https://elian.neftis.tv/cine/virus32-una-de-zombies-en-serio/",
+      "publishedAt": "2022-04-21T18:40:00.000Z",
+      "createdAt": "2022-04-21T18:40:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "argentina",
+          "slug": "argentina"
+        },
+        {
+          "name": "cine argentino",
+          "slug": "cine-argentino"
+        },
+        {
+          "name": "Daniel Hendler",
+          "slug": "daniel-hendler"
+        },
+        {
+          "name": "george romero",
+          "slug": "george-romero"
+        },
+        {
+          "name": "gustavo hernandez",
+          "slug": "gustavo-hernandez"
+        },
+        {
+          "name": "la casa muda",
+          "slug": "la-casa-muda"
+        },
+        {
+          "name": "Paula Silva",
+          "slug": "paula-silva"
+        },
+        {
+          "name": "Pilar García",
+          "slug": "pilar-garcia"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "terror argentino",
+          "slug": "terror-argentino"
+        },
+        {
+          "name": "uruguay",
+          "slug": "uruguay"
+        },
+        {
+          "name": "virus",
+          "slug": "virus"
+        },
+        {
+          "name": "virus:32",
+          "slug": "virus32"
+        },
+        {
+          "name": "zombies",
+          "slug": "zombies"
+        },
+        {
+          "name": "zombis",
+          "slug": "zombis"
+        }
+      ],
+      "description": "¿Qué harías si de repente todo a tu alrededor se derrumba y las personas empiezan a asesinar a mansalva? ¿Y si tu hija está en peligro? Gustavo Hernández sorprendió en 2010 con la película independiente uruguaya La Casa Muda, y ahora volvió a reclamar su título de Master of Horror rioplatense… esto es Virus:32.",
+      "cover": {
+        "filename": "virus32_thumb.jpg",
+        "localPath": "cms/data/uploads/batch-21/virus32_thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/virus32_thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/virus32_thumb.jpg",
+        "alt": "",
+        "bytes": 92474
+      },
+      "inlineImages": [
+        {
+          "filename": "virus32_02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/virus32_02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/virus32_02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/virus32_02-1024x576.jpg",
+          "bytes": 45731
+        },
+        {
+          "filename": "virus32_03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/virus32_03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/virus32_03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/virus32_03-1024x576.jpg",
+          "bytes": 62101
+        },
+        {
+          "filename": "virus32_04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/virus32_04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/virus32_04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/virus32_04-1024x576.jpg",
+          "bytes": 22845
+        },
+        {
+          "filename": "virus32_01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/virus32_01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/virus32_01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/virus32_01-1024x576.jpg",
+          "bytes": 33078
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## De Uruguay y Argentina para el mundo: la reinvindicación de un género que se niega a morir.\n\n¿Qué harías si de repente todo a tu alrededor se derrumba y las personas empiezan a asesinar a mansalva? ¿Y si tu hija está en peligro? **Gustavo Hernández** sorprendió en 2010 con la película independiente uruguaya La *Casa Muda*, y ahora volvió a reclamar su título de *Master of Horror* rioplatense… esto es ***Virus:32***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un virus se propaga por las calles de Montevideo, desatando una masacre escalofriante. Los enfermos se convierten en rabiosos cazadores que únicamente calman su fiebre matando a los que aún no han sido infectados. Desconociendo la situación, Iris y su hija pasan el día en el club de deportes donde Iris trabaja como guardia de seguridad. Esa noche, comenzará una salvaje lucha de supervivencia. La esperanza por fin aparece cuando descubren que luego de cada ataque, los infectados tienen 32 segundos de calma antes de volver a atacar."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Desde los años 70s, el género puramente cinematográfico creado por George Romero (con varias proto-instancias antes) no dejó de estar presente en la cultura. Mezclándose con la comedia, el fantástico, el terror más puro… siempre fue un tipo de relato que se niega a perecer. Pero ¿hay más que contar?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/virus32_02-1024x576.jpg)\n\nEs un día común y corriente en Uruguay, **Iris (Paula Silva)** acepta a regañadientes cuidar durante la jornada laboral a su hija **Tata (Pilar García)**, es cuidadora de un club abandonado en aras de que nadie lo ocupe. De repente, afuera el mundo se empieza a caer a pedazos.\n\nEl director dio muestras de saber usar la cámara. Su película La Casa Muda (ya nombrada) tenía la particularidad de ser todo un gran plano secuencia (herramienta del lenguaje audiovisual que consta en nunca cortar la cámara, obviamente se miente para dar esa sensación), y en Virus:32 sube la apuesta. Todo se inicia con un preciso y precioso plano secuencia en donde comenzamos a percibir que las cosas no están del todo bien aunque su protagonista no se percate. A partir de ahí, más y más planos bellamente compuestos e iluminados.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/virus32_03-1024x576.jpg)\n\nVirus:32 no es una experiencia para estómagos débiles. Es dura, fuerte, incorrecta, un *tour de force* para quienes no consumen el género. Los y las amantes de los come-cerebros entenderán la búsqueda por estirar una y otra vez los márgenes, conociendo los elementos base de su concepción.\n\nAdemás de la factoría técnica que nombré más arriba, tiene un preciso trabajo de realización, de ritmo y tiempos, logrando un *in crescendo* constante, que ayuda hacia el final a una sensación que todo se fue al demonio y que es gigantesco. De haber arrancado muy arriba, no existiría tal crecimiento… conociendo el género y los propios límites, todo se puede explotar mucho más y mejor.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/virus32_04-1024x576.jpg)\n\nLas actuaciones son muy acertadas, y ayudan al desarrollo de la empatía para con estos personajes que serán carne de cañón como en todas las películas de este tipo. Paula Silva (una mezcla entre la argentina **Clara Kovacic** y **Sansa Stark**) logra atravesar varios estados diferentes, respondiendo a una historia de vida que la convirtió y la hizo interpretar un papel como método de defensa. Lo de **Daniel Hendler** es para aplaudir de pie, logrando un sobreviviente de esos que llegan al extremo con tal de sobrevivir y proteger a los suyos. Su parquedad y crudeza maridan muy bien con la protagonista, haciendo que sus escenas juntos sean igualmente incómodas y sorpresivas.\n\n¿Tiene arbitrariedades? ¡Obvio! Todas las películas *explotation* las tienen. Siempre le perdonamos esas cosas a los relatos foráneos, porque no hacerlo con los propios. Cada uno de los elementos y sorpresas se van explicando a medida que avanza la historia, da pena que justo antes del final exista una ruptura del verosímil y sus propias reglas, restándole excelencia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/virus32_01-1024x576.jpg)\n\nVirus:32 entra en el Top3 de películas argentinas de zombies sin lugar a dudas… si no existiese *Plaga Zombie* y su importancia histórica, hasta podría ser la número uno. Visualmente arrolladora, incómodamente cruda en lo que sucede (¡ay esas secuencias violentas!) y con actuaciones precisas que *tridimensionalizan* a los personajes permitiéndonos sufrir cuando algo les sucede, es sin duda una obra para mirar el fin de semana con amigos y amigas, una cerveza y ganas de pasarla bien/mal."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## De Uruguay y Argentina para el mundo: la reinvindicación de un género que se niega a morir.\n\n¿Qué harías si de repente todo a tu alrededor se derrumba y las personas empiezan a asesinar a mansalva? ¿Y si tu hija está en peligro? **Gustavo Hernández** sorprendió en 2010 con la película independiente uruguaya La *Casa Muda*, y ahora volvió a reclamar su título de *Master of Horror* rioplatense… esto es ***Virus:32***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Un virus se propaga por las calles de Montevideo, desatando una masacre escalofriante. Los enfermos se convierten en rabiosos cazadores que únicamente calman su fiebre matando a los que aún no han sido infectados. Desconociendo la situación, Iris y su hija pasan el día en el club de deportes donde Iris trabaja como guardia de seguridad. Esa noche, comenzará una salvaje lucha de supervivencia. La esperanza por fin aparece cuando descubren que luego de cada ataque, los infectados tienen 32 segundos de calma antes de volver a atacar."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Desde los años 70s, el género puramente cinematográfico creado por George Romero (con varias proto-instancias antes) no dejó de estar presente en la cultura. Mezclándose con la comedia, el fantástico, el terror más puro… siempre fue un tipo de relato que se niega a perecer. Pero ¿hay más que contar?\n\n![]({{INLINE_IMAGE:virus32_02-1024x576.jpg}})\n\nEs un día común y corriente en Uruguay, **Iris (Paula Silva)** acepta a regañadientes cuidar durante la jornada laboral a su hija **Tata (Pilar García)**, es cuidadora de un club abandonado en aras de que nadie lo ocupe. De repente, afuera el mundo se empieza a caer a pedazos.\n\nEl director dio muestras de saber usar la cámara. Su película La Casa Muda (ya nombrada) tenía la particularidad de ser todo un gran plano secuencia (herramienta del lenguaje audiovisual que consta en nunca cortar la cámara, obviamente se miente para dar esa sensación), y en Virus:32 sube la apuesta. Todo se inicia con un preciso y precioso plano secuencia en donde comenzamos a percibir que las cosas no están del todo bien aunque su protagonista no se percate. A partir de ahí, más y más planos bellamente compuestos e iluminados.\n\n![]({{INLINE_IMAGE:virus32_03-1024x576.jpg}})\n\nVirus:32 no es una experiencia para estómagos débiles. Es dura, fuerte, incorrecta, un *tour de force* para quienes no consumen el género. Los y las amantes de los come-cerebros entenderán la búsqueda por estirar una y otra vez los márgenes, conociendo los elementos base de su concepción.\n\nAdemás de la factoría técnica que nombré más arriba, tiene un preciso trabajo de realización, de ritmo y tiempos, logrando un *in crescendo* constante, que ayuda hacia el final a una sensación que todo se fue al demonio y que es gigantesco. De haber arrancado muy arriba, no existiría tal crecimiento… conociendo el género y los propios límites, todo se puede explotar mucho más y mejor.\n\n![]({{INLINE_IMAGE:virus32_04-1024x576.jpg}})\n\nLas actuaciones son muy acertadas, y ayudan al desarrollo de la empatía para con estos personajes que serán carne de cañón como en todas las películas de este tipo. Paula Silva (una mezcla entre la argentina **Clara Kovacic** y **Sansa Stark**) logra atravesar varios estados diferentes, respondiendo a una historia de vida que la convirtió y la hizo interpretar un papel como método de defensa. Lo de **Daniel Hendler** es para aplaudir de pie, logrando un sobreviviente de esos que llegan al extremo con tal de sobrevivir y proteger a los suyos. Su parquedad y crudeza maridan muy bien con la protagonista, haciendo que sus escenas juntos sean igualmente incómodas y sorpresivas.\n\n¿Tiene arbitrariedades? ¡Obvio! Todas las películas *explotation* las tienen. Siempre le perdonamos esas cosas a los relatos foráneos, porque no hacerlo con los propios. Cada uno de los elementos y sorpresas se van explicando a medida que avanza la historia, da pena que justo antes del final exista una ruptura del verosímil y sus propias reglas, restándole excelencia.\n\n![]({{INLINE_IMAGE:virus32_01-1024x576.jpg}})\n\nVirus:32 entra en el Top3 de películas argentinas de zombies sin lugar a dudas… si no existiese *Plaga Zombie* y su importancia histórica, hasta podría ser la número uno. Visualmente arrolladora, incómodamente cruda en lo que sucede (¡ay esas secuencias violentas!) y con actuaciones precisas que *tridimensionalizan* a los personajes permitiéndonos sufrir cuando algo les sucede, es sin duda una obra para mirar el fin de semana con amigos y amigas, una cerveza y ganas de pasarla bien/mal."
+        }
+      ]
+    },
+    {
+      "wp_id": 12443,
+      "title": "Animales Fantásticos – Los secretos de Dumbledore: El final de un nuevo comienzo",
+      "slug": "animales-fantasticos-los-secretos-de-dumbledore-el-final-de-un-nuevo-comienzo",
+      "originalUrl": "https://elian.neftis.tv/cine/animales-fantasticos-los-secretos-de-dumbledore-el-final-de-un-nuevo-comienzo/",
+      "publishedAt": "2022-04-14T16:33:00.000Z",
+      "createdAt": "2022-04-14T16:33:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Albus Dumbledore",
+          "slug": "albus-dumbledore"
+        },
+        {
+          "name": "Animales Fantásticos",
+          "slug": "animales-fantasticos"
+        },
+        {
+          "name": "Credence Barebone",
+          "slug": "credence-barebone"
+        },
+        {
+          "name": "Eddie Redmayne",
+          "slug": "eddie-redmayne"
+        },
+        {
+          "name": "Ezra Miller",
+          "slug": "ezra-miller"
+        },
+        {
+          "name": "Gellert Grindelwald",
+          "slug": "gellert-grindelwald"
+        },
+        {
+          "name": "Harry Potter",
+          "slug": "harry-potter"
+        },
+        {
+          "name": "J. K. Rowling",
+          "slug": "j-k-rowling"
+        },
+        {
+          "name": "Jude Law",
+          "slug": "jude-law"
+        },
+        {
+          "name": "Katherine Waterston",
+          "slug": "katherine-waterston"
+        },
+        {
+          "name": "Los secretos de Dumbledore",
+          "slug": "los-secretos-de-dumbledore"
+        },
+        {
+          "name": "Mads Mikkelsen",
+          "slug": "mads-mikkelsen"
+        },
+        {
+          "name": "Newt Scamander",
+          "slug": "newt-scamander"
+        },
+        {
+          "name": "Tina Goldstein",
+          "slug": "tina-goldstein"
+        },
+        {
+          "name": "Wizarding World",
+          "slug": "wizarding-world"
+        }
+      ],
+      "description": "Finalmente se estrena (¡y en salas!) la tercera parte de la nueva saga desprendida del Wizarding World de J. K. Rowling, otrora creadora de Harry Potter. Lo que arrancó como la adaptación de un libro sobre criaturas mágicas se volvió una precuela al estilo Star Wars… ¡sean bienvenidos y bienvenidas a Animales Fantásticos: Los secretos de Dumbledore!",
+      "cover": {
+        "filename": "animales-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-21/animales-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/animales-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/animales-thumb.jpg",
+        "alt": "",
+        "bytes": 315022
+      },
+      "inlineImages": [
+        {
+          "filename": "animales03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/animales03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/animales03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/animales03-1024x576.jpg",
+          "bytes": 33064
+        },
+        {
+          "filename": "animales04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/animales04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/animales04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/animales04-1024x576.jpg",
+          "bytes": 59690
+        },
+        {
+          "filename": "animales01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/animales01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/animales01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/animales01-1024x576.jpg",
+          "bytes": 67695
+        },
+        {
+          "filename": "animales02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/animales02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/animales02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/animales02-1024x576.jpg",
+          "bytes": 55980
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El mundo mágico está de parabienes y un enamorado Dumbledore lo sabe\n\nFinalmente se estrena (¡y en salas!) la tercera parte de la nueva saga desprendida del *Wizarding World* de **J. K. Rowling**, otrora creadora de *Harry Potter*. Lo que arrancó como la adaptación de un libro sobre criaturas mágicas se volvió una precuela al estilo *Star Wars*… ¡sean bienvenidos y bienvenidas a ***Animales Fantásticos: Los secretos de Dumbledore***!\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El profesor Albus Dumbledore (Jude Law) sabe que el poderoso mago oscuro Gellert Grindelwald (Mads Mikkelsen) entró en acción para apoderarse del mundo mágico. Dado que no puede detenerlo solo, le pide al magizoólogo Newt Scamander (Eddie Redmayne) que lidere un grupo intrépido de magos, brujas y un valiente panadero muggle hacia una peligrosa misión, en la que encontrarán animales nuevos y conocidos y se enfrentarán a la creciente legión de simpatizantes de Grindelwald. Pero si hay tanto en juego, ¿cuánto tiempo podrá mantenerse al margen Dumbledore?"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Durante siete extensos libros (sobre todo los últimos), el universo del mago más famoso abrió líneas que mostraban que había MUCHO MÁS allá del enfrentamiento con Voldemort. Sobre todo en el pasado. ¿Y qué mejor que sacar más dinero yendo allí?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/animales03-1024x576.jpg)\n\nComo en el anterior episodio, el protagonismo se reparte entre **Newt Scamander** (**Eddie Redmayne**) y **Albus Dumbledore** (**Jude Law**), con el agregado de una suerte de «Fuerza de choque mágica» entre los variopintos personajes que fueron ganando su espacio como secundarios de valor en la saga.\n\nTodo se desprende de lo sucedido en la anterior película cuando **Gellert Grindelwald** (ahora interpretado por **Mads Mikkelsen**) le declara la guerra al mundo *muggle* y mágico por igual. Claro que, como toda facción déspota de derecha, va a tener ayuda en ciertos lugares de poder político que harán resquebrajar los cimientos en toda la comunidad mágica.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/animales04-1024x576.jpg)\n\nLas otras dos líneas argumentales que involucran a Dumbledore son: su historia de amor con Grindelwald y el origen de **Credence Barebone** (el hoy polémico **Ezra Miller**).\n\nLa primera está muy bien trabajada, no es burda ni remarcada y permite darle un *backend* interesante a los personajes. Hubo países orientales que censuraron segundos de una de esas escenas donde vemos la relación tortuosa y pasional de ambos.\n\n¿La segunda? Bueno, hay una explicación y podemos decir que es satisfactoria… pero al ser explicada tan inicialmente hace perder fuerza al personaje de Credence, que desaparece bastante durante el relato. **No tanto como otros…**\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/animales01-1024x576.jpg)\n\nLos animales fantásticos tienen menos participación (fueron reduciéndose desde la anterior), pero son importantes para el desarrollo y sobre todo el clímax de la historia. Aunque, los y las amantes de la saga van a querer haber visto más de los que acompañan a Newt, ya cada vez que aparecen llenan la pantalla de ternura.\n\n¿Y **Tina Goldstein** (**Katherine Waterston**)?\nAquella que una vez fuera protagonista de la primera película junto a Newt, y que luego bajó su participación en la segunda, desaparece de un plumazo en esta tercera parte. Consecuencia -seguramente- de haberse proclamado en contra de los comentarios de odio trans que profirió J. K. Rowling y que demuestran el poder de ésta en el monopolio de Warner.\n***Quien escribe esto jura y perjura que la única escena en donde aparece e interactúa (al final) es CGI completo. Les invito a que la vean y saquen sus conclusiones.***\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/animales02-1024x576.jpg)\n\nLuego de una segunda parte muy floja, Animales Fantásticos: Los secretos de Dumbledore se configura como una película mejor contada y entretenida que su antecesora. Es una suerte de *heist movie* (el sub-género de robos producidos por un grupo de gente con diferentes talentos) que aprovecha las reglas del mundo mágico para tirar sobre el lienzo de la pantalla luces de colores y sorpresas al por mayor. También ofrece *easter eggs* para los amantes de la saga original del mago que sobrevivió y SOBRE TODO lo tiene a Jude Law, uno de los mejores actores actuales, al que se le cree todo."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## El mundo mágico está de parabienes y un enamorado Dumbledore lo sabe\n\nFinalmente se estrena (¡y en salas!) la tercera parte de la nueva saga desprendida del *Wizarding World* de **J. K. Rowling**, otrora creadora de *Harry Potter*. Lo que arrancó como la adaptación de un libro sobre criaturas mágicas se volvió una precuela al estilo *Star Wars*… ¡sean bienvenidos y bienvenidas a ***Animales Fantásticos: Los secretos de Dumbledore***!\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El profesor Albus Dumbledore (Jude Law) sabe que el poderoso mago oscuro Gellert Grindelwald (Mads Mikkelsen) entró en acción para apoderarse del mundo mágico. Dado que no puede detenerlo solo, le pide al magizoólogo Newt Scamander (Eddie Redmayne) que lidere un grupo intrépido de magos, brujas y un valiente panadero muggle hacia una peligrosa misión, en la que encontrarán animales nuevos y conocidos y se enfrentarán a la creciente legión de simpatizantes de Grindelwald. Pero si hay tanto en juego, ¿cuánto tiempo podrá mantenerse al margen Dumbledore?"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Durante siete extensos libros (sobre todo los últimos), el universo del mago más famoso abrió líneas que mostraban que había MUCHO MÁS allá del enfrentamiento con Voldemort. Sobre todo en el pasado. ¿Y qué mejor que sacar más dinero yendo allí?\n\n![]({{INLINE_IMAGE:animales03-1024x576.jpg}})\n\nComo en el anterior episodio, el protagonismo se reparte entre **Newt Scamander** (**Eddie Redmayne**) y **Albus Dumbledore** (**Jude Law**), con el agregado de una suerte de «Fuerza de choque mágica» entre los variopintos personajes que fueron ganando su espacio como secundarios de valor en la saga.\n\nTodo se desprende de lo sucedido en la anterior película cuando **Gellert Grindelwald** (ahora interpretado por **Mads Mikkelsen**) le declara la guerra al mundo *muggle* y mágico por igual. Claro que, como toda facción déspota de derecha, va a tener ayuda en ciertos lugares de poder político que harán resquebrajar los cimientos en toda la comunidad mágica.\n\n![]({{INLINE_IMAGE:animales04-1024x576.jpg}})\n\nLas otras dos líneas argumentales que involucran a Dumbledore son: su historia de amor con Grindelwald y el origen de **Credence Barebone** (el hoy polémico **Ezra Miller**).\n\nLa primera está muy bien trabajada, no es burda ni remarcada y permite darle un *backend* interesante a los personajes. Hubo países orientales que censuraron segundos de una de esas escenas donde vemos la relación tortuosa y pasional de ambos.\n\n¿La segunda? Bueno, hay una explicación y podemos decir que es satisfactoria… pero al ser explicada tan inicialmente hace perder fuerza al personaje de Credence, que desaparece bastante durante el relato. **No tanto como otros…**\n\n![]({{INLINE_IMAGE:animales01-1024x576.jpg}})\n\nLos animales fantásticos tienen menos participación (fueron reduciéndose desde la anterior), pero son importantes para el desarrollo y sobre todo el clímax de la historia. Aunque, los y las amantes de la saga van a querer haber visto más de los que acompañan a Newt, ya cada vez que aparecen llenan la pantalla de ternura.\n\n¿Y **Tina Goldstein** (**Katherine Waterston**)?\nAquella que una vez fuera protagonista de la primera película junto a Newt, y que luego bajó su participación en la segunda, desaparece de un plumazo en esta tercera parte. Consecuencia -seguramente- de haberse proclamado en contra de los comentarios de odio trans que profirió J. K. Rowling y que demuestran el poder de ésta en el monopolio de Warner.\n***Quien escribe esto jura y perjura que la única escena en donde aparece e interactúa (al final) es CGI completo. Les invito a que la vean y saquen sus conclusiones.***\n\n![]({{INLINE_IMAGE:animales02-1024x576.jpg}})\n\nLuego de una segunda parte muy floja, Animales Fantásticos: Los secretos de Dumbledore se configura como una película mejor contada y entretenida que su antecesora. Es una suerte de *heist movie* (el sub-género de robos producidos por un grupo de gente con diferentes talentos) que aprovecha las reglas del mundo mágico para tirar sobre el lienzo de la pantalla luces de colores y sorpresas al por mayor. También ofrece *easter eggs* para los amantes de la saga original del mago que sobrevivió y SOBRE TODO lo tiene a Jude Law, uno de los mejores actores actuales, al que se le cree todo."
+        }
+      ]
+    },
+    {
+      "wp_id": 12437,
+      "title": "Morbius: hincarle los dientes al cringe",
+      "slug": "morbius-hincarle-los-dientes-al-cringe",
+      "originalUrl": "https://elian.neftis.tv/cine/morbius-hincarle-los-dientes-al-cringe/",
+      "publishedAt": "2022-03-31T14:53:00.000Z",
+      "createdAt": "2022-03-31T14:53:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "blade",
+          "slug": "blade"
+        },
+        {
+          "name": "daniel espinosa",
+          "slug": "daniel-espinosa"
+        },
+        {
+          "name": "dracula",
+          "slug": "dracula"
+        },
+        {
+          "name": "jared leto",
+          "slug": "jared-leto"
+        },
+        {
+          "name": "marvel",
+          "slug": "marvel"
+        },
+        {
+          "name": "marvel comics",
+          "slug": "marvel-comics"
+        },
+        {
+          "name": "MCU",
+          "slug": "mcu"
+        },
+        {
+          "name": "morbius",
+          "slug": "morbius"
+        },
+        {
+          "name": "sony",
+          "slug": "sony"
+        },
+        {
+          "name": "spider-man",
+          "slug": "spider-man"
+        },
+        {
+          "name": "spiderman",
+          "slug": "spiderman"
+        },
+        {
+          "name": "Tom Holland",
+          "slug": "tom-holland"
+        },
+        {
+          "name": "venom",
+          "slug": "venom"
+        }
+      ],
+      "description": "La caterva de héroes y heroínas del mundo de los comics es mínima al lado de sus enemigos, enemigas y sus puntos intermedios. En tiempos donde todo se adapta, se empieza a escarbar en los pasajes más oscuros y desde allí aparece Morbius, el vampiro.",
+      "cover": {
+        "filename": "morbius-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-21/morbius-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/morbius-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/morbius-thumb.jpg",
+        "alt": "",
+        "bytes": 170584
+      },
+      "inlineImages": [
+        {
+          "filename": "morbius01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/morbius01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/morbius01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/morbius01-1024x576.jpg",
+          "bytes": 65544
+        },
+        {
+          "filename": "morbius04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/morbius04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/morbius04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/morbius04-1024x576.jpg",
+          "bytes": 77203
+        },
+        {
+          "filename": "morbius03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/morbius03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/morbius03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/morbius03-1024x576.jpg",
+          "bytes": 59878
+        },
+        {
+          "filename": "morbius02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/morbius02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/morbius02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/morbius02-1024x576.jpg",
+          "bytes": 90868
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Jared Leto y su mala elección de personajes basados en comics\n\nLa caterva de héroes y heroínas del mundo de los comics es mínima al lado de sus enemigos, enemigas y sus puntos intermedios. En tiempos donde todo se adapta se empieza a escarbar en los pasajes más oscuros y desde allí aparece ***Morbius***, el vampiro.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Uno de los personajes más convincentes y conflictivos de Marvel llega a la pantalla grande, el ganador del Oscar® Jared Leto se transforma en el enigmático antihéroe Michael Morbius. Peligrosamente enfermo con un trastorno sanguíneo raro, y decidido a salvar a otros que sufren su mismo destino, el Dr. Morbius intenta una apuesta desesperada. Lo que al principio parece ser un éxito radical pronto se revela como un remedio potencialmente peor que la enfermedad."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Daniel Espinosa** es un director sueco sin muchas películas en su haber. En 2012 dirigió *Safe House*, esa con **Ryan Reynolds** y **Denzel Washington** que tenía algunas escenas de acción copadas y cero historia. Bueno, volvió fiel a su estilo pero sin las escenas de acción copadas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/morbius01-1024x576.jpg)\n\nMorbius es un personaje reconocible de la factoría de *Marvel*, precisamente del universo de **Spider-Man**. Los y las fanáticas lo pueden tener de la serie animada del arácnido (esa de los 90s) o de algunas sagas comiqueras. El personaje es una mezcla de **Drácula** y **Lizard**: un doctor con una enfermedad sanguínea hace un experimento con murciélagos para curar su condición y se termina transformando en una suerte de vampiro.\n\nDentro del canon actual del *MCU* es un personaje que queda un poco fuera de tono. Sobre todo teniendo en cuenta que no se presentó a **Blade** aún. PEEEEEEEEERO ¿dónde está la trampa?, esta película está en el mismo universo de **Venom**, diferente al del *Spidey* de **Tom Holland**. Eso permite más libertad, y estrellarla toda… como le gusta hacer a *Sony*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/morbius04-1024x576.jpg)\n\n**Jared Leto** es el protagonista, le gusta estar sin remera para mostrar como trabajó su cuerpo como cada película que hace. Si alguien tiene que decir QUIEN es el personaje sólo diría: es inteligente. Pero no tanto como para cubrir sus huellas.\n\n**Matt Smith** (*Doctor Who*) es Milo, el antagonista. Hace poco dijo en un medio de USA:"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "«La verdad es que no conocía la gran historia del personaje en muchos aspectos. Porque el guion que me presentaron no profundiza en su pasado, ni tampoco en su futuro. ¿Y no es otra persona la que lo interpreta? Todo es un poco confuso para mí, para ser sincero. Tomé como Biblia solamente el guion en sí, es la verdad. Y todo era un poco confuso sobre si era Loxias [Crown] o no. Todavía no estoy muy seguro, para ser honesto»"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Y esa confusión rodea todo el relato.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/morbius03-1024x576.jpg)\n\nMorbius también es una historia de amor, pero ese arco es RARÍSIMO y su final no tiene mucho sentido. Igual **Adria Arjona** (que interpreta a **Martine Bancroft**) le intenta poner algo de carisma a un personaje chato.\n\nUno puede disfrutar de una buena película *no-brainer*, el cine nació como un artificio de feria, y es tanto arte como entretenimiento. Podemos ir a ver *Transformers* y maravillarnos con los efectos visuales mientras masticamos pochoclo (no sean malxs y mastiquen bajito), el problema es cuando nada funciona.\n\nEl guion no tiene sorpresas y todo es bastante arbitrario, los diálogos parecen sacados de una serie de **Adrián Suar**, y las peleas NO SE ENTIENDEN NADA. Cuando los poderes del protagonista se activan, dejan una suerte de estela al utilizarlos, esa estela ensucia el plano y lo hace ilegible. Imaginen que sucede si tenemos a dos personajes con esos poderes…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/morbius02-1024x576.jpg)\n\nJared Leto viene de capa caída en su decisión de personajes: entre lo que fue su versión del **Joker** y la sobreactuación en *House of Gucci* (que le valió un premio *Razzie* por su mal desempeño), parece no estar en buena racha.\n\n¿Hay conexiones con el MCU? Les diría que esperen al final y vean VARIAS escenas que nada tienen que ver con el desarrollo de la película, pero buscan indagar un poco más en este *sonyverse*."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Jared Leto y su mala elección de personajes basados en comics\n\nLa caterva de héroes y heroínas del mundo de los comics es mínima al lado de sus enemigos, enemigas y sus puntos intermedios. En tiempos donde todo se adapta se empieza a escarbar en los pasajes más oscuros y desde allí aparece ***Morbius***, el vampiro.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Uno de los personajes más convincentes y conflictivos de Marvel llega a la pantalla grande, el ganador del Oscar® Jared Leto se transforma en el enigmático antihéroe Michael Morbius. Peligrosamente enfermo con un trastorno sanguíneo raro, y decidido a salvar a otros que sufren su mismo destino, el Dr. Morbius intenta una apuesta desesperada. Lo que al principio parece ser un éxito radical pronto se revela como un remedio potencialmente peor que la enfermedad."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Daniel Espinosa** es un director sueco sin muchas películas en su haber. En 2012 dirigió *Safe House*, esa con **Ryan Reynolds** y **Denzel Washington** que tenía algunas escenas de acción copadas y cero historia. Bueno, volvió fiel a su estilo pero sin las escenas de acción copadas.\n\n![]({{INLINE_IMAGE:morbius01-1024x576.jpg}})\n\nMorbius es un personaje reconocible de la factoría de *Marvel*, precisamente del universo de **Spider-Man**. Los y las fanáticas lo pueden tener de la serie animada del arácnido (esa de los 90s) o de algunas sagas comiqueras. El personaje es una mezcla de **Drácula** y **Lizard**: un doctor con una enfermedad sanguínea hace un experimento con murciélagos para curar su condición y se termina transformando en una suerte de vampiro.\n\nDentro del canon actual del *MCU* es un personaje que queda un poco fuera de tono. Sobre todo teniendo en cuenta que no se presentó a **Blade** aún. PEEEEEEEEERO ¿dónde está la trampa?, esta película está en el mismo universo de **Venom**, diferente al del *Spidey* de **Tom Holland**. Eso permite más libertad, y estrellarla toda… como le gusta hacer a *Sony*.\n\n![]({{INLINE_IMAGE:morbius04-1024x576.jpg}})\n\n**Jared Leto** es el protagonista, le gusta estar sin remera para mostrar como trabajó su cuerpo como cada película que hace. Si alguien tiene que decir QUIEN es el personaje sólo diría: es inteligente. Pero no tanto como para cubrir sus huellas.\n\n**Matt Smith** (*Doctor Who*) es Milo, el antagonista. Hace poco dijo en un medio de USA:"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "«La verdad es que no conocía la gran historia del personaje en muchos aspectos. Porque el guion que me presentaron no profundiza en su pasado, ni tampoco en su futuro. ¿Y no es otra persona la que lo interpreta? Todo es un poco confuso para mí, para ser sincero. Tomé como Biblia solamente el guion en sí, es la verdad. Y todo era un poco confuso sobre si era Loxias [Crown] o no. Todavía no estoy muy seguro, para ser honesto»"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Y esa confusión rodea todo el relato.\n\n![]({{INLINE_IMAGE:morbius03-1024x576.jpg}})\n\nMorbius también es una historia de amor, pero ese arco es RARÍSIMO y su final no tiene mucho sentido. Igual **Adria Arjona** (que interpreta a **Martine Bancroft**) le intenta poner algo de carisma a un personaje chato.\n\nUno puede disfrutar de una buena película *no-brainer*, el cine nació como un artificio de feria, y es tanto arte como entretenimiento. Podemos ir a ver *Transformers* y maravillarnos con los efectos visuales mientras masticamos pochoclo (no sean malxs y mastiquen bajito), el problema es cuando nada funciona.\n\nEl guion no tiene sorpresas y todo es bastante arbitrario, los diálogos parecen sacados de una serie de **Adrián Suar**, y las peleas NO SE ENTIENDEN NADA. Cuando los poderes del protagonista se activan, dejan una suerte de estela al utilizarlos, esa estela ensucia el plano y lo hace ilegible. Imaginen que sucede si tenemos a dos personajes con esos poderes…\n\n![]({{INLINE_IMAGE:morbius02-1024x576.jpg}})\n\nJared Leto viene de capa caída en su decisión de personajes: entre lo que fue su versión del **Joker** y la sobreactuación en *House of Gucci* (que le valió un premio *Razzie* por su mal desempeño), parece no estar en buena racha.\n\n¿Hay conexiones con el MCU? Les diría que esperen al final y vean VARIAS escenas que nada tienen que ver con el desarrollo de la película, pero buscan indagar un poco más en este *sonyverse*."
+        }
+      ]
+    },
+    {
+      "wp_id": 12426,
+      "title": "La llamada final: como las pesadillas, por lo soporífera",
+      "slug": "la-llamada-final-como-las-pesadillas-por-lo-soporifera",
+      "originalUrl": "https://elian.neftis.tv/cine/la-llamada-final-como-las-pesadillas-por-lo-soporifera/",
+      "publishedAt": "2022-02-23T19:19:00.000Z",
+      "createdAt": "2022-02-23T19:19:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "La llamada final",
+          "slug": "la-llamada-final"
+        },
+        {
+          "name": "Lin Shaye",
+          "slug": "lin-shaye"
+        },
+        {
+          "name": "The Call",
+          "slug": "the-call"
+        },
+        {
+          "name": "Tobin Bell",
+          "slug": "tobin-bell"
+        }
+      ],
+      "description": "Lin Shaye (Insidious) y Tobin Bell (Saw – El juego del miedo-) son una pareja de ancianos a la que el pueblo le tiene mala espina por un rumor. En tiempos aciagos, toman una decisión que pondrá en marcha un juego macabro y algo inentendible en La llamada final.",
+      "cover": {
+        "filename": "the_call_thumb.jpg",
+        "localPath": "cms/data/uploads/batch-21/the_call_thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/the_call_thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/the_call_thumb.jpg",
+        "alt": "",
+        "bytes": 183645
+      },
+      "inlineImages": [
+        {
+          "filename": "the_call04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/the_call04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/the_call04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/the_call04-1024x576.jpg",
+          "bytes": 42426
+        },
+        {
+          "filename": "the_call02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/the_call02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/the_call02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/the_call02-1024x576.jpg",
+          "bytes": 54400
+        },
+        {
+          "filename": "the_call01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/the_call01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/the_call01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/the_call01-1024x576.jpg",
+          "bytes": 50478
+        },
+        {
+          "filename": "the_call03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/the_call03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/the_call03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/the_call03-1024x576.jpg",
+          "bytes": 128112
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Dos clásicos del terror moderno… enlazados\n\n**Lin Shaye** (*Insidious*) y **Tobin Bell** (*Saw* – *El juego del miedo*-) son una pareja de ancianos a la que el pueblo le tiene mala espina por un rumor. En tiempos aciagos, toman una decisión que pondrá en marcha un juego macabro y algo inentendible en ***La llamada final***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En el otoño de 1987, un grupo de amigos de una pequeña localidad tiene que sobrevivir a una noche en casa de una longeva pareja (Tobin Bell y Lin Shaye) tras una serie de eventos que les conduce a sus puertas. La misteriosa pareja les mostrará lo que es convertir su vida en un infierno."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/the_call04-1024x576.jpg)\n\nInentendible (repito) es el concepto que rodea a esta película que fue estrenada el mismo año a una película oriental con el mismo nombre en inglés (***The Call***) y el elemento teléfono de línea como principio movilizador del relato.\n\nUna pareja de ancianos (a los que vemos juntos una sola vez… anda a saber como empatizar con ese amor) sufre el ataque durante años en un pueblo ya que Edith (Shaye) fue acusada de asesinar a una niña. Una noche, un grupo de 4 jóvenes (uno de ellos recién llegado al pueblo y que los conoció en ese momento) va a tirar piedras a la casa de la pareja, la señora sale a enfrentarlos y luego de un ataque verbal, ella fallece de un paro al corazón.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/the_call02-1024x576.jpg)\n\n¿Se viene la venganza del marido? ¿Se hace la denuncia a la policía porque este grupo arrojó piedras a la casa e hizo que se muriera del miedo su dueña? ¿Los chicos y la chica del grupo hacen un pacto de silencio y eso se empieza a quebrar? No, nada de eso que podría pasar…\n\nEdward (Bell) invita amablemente a los asesinos indirectos de su mujer a la casa y les entrega cuatro sobre. «Quiero jugar un juego» les dice. Pero esto no es Saw. Tienen que aguantar un minuto al teléfono de una llamada que van a recibir específicamente para ellos. Si pasan ese tiempo, ganan 100 mil dólares. Cómo si **Agatha Christie** se juntara con **Scooby Doo**.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/the_call01-1024x576.jpg)\n\nNada tiene sentido: las relaciones entre los personajes nunca se desarrollan, por lo tanto no nos interesa lo que suceda con ellos. Las sorpresas que descubren en las llamadas vienen de la nada y no encuentran correlato con algún indicio que se haya construido. La actitud de los personajes es arbitraria e increíble.\n\n¿Hay fantasmas? Algo así… parece existir una explicación, pero queda dispersa en un mar exasperante de «no-se-que-estoy-mirando» que se condimenta con una iluminación oscurísima que busca esconder y alivianar los severos problemas de realización con saltos de eje, problemas de *racconto* y planos mal equilibrados.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/the_call03-1024x576.jpg)\n\nLa llamada final termina siendo como una suerte de largometraje realizado a partir de cortometrajes sobre los errores pasados de los cuatro «protagonistas», contado a tijeretazos y con un aura pesadillesca que intenta emular lo circense, pero se queda en lo anecdótico e intrascendente.\n\nHabía mucho material como para hacer algo interesante, sobre todo viendo las pesadillas que atraviesan los cuatro al levantar el tubo del teléfono… pero en lugar de darnos terror, este circo nos hace reír."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Dos clásicos del terror moderno… enlazados\n\n**Lin Shaye** (*Insidious*) y **Tobin Bell** (*Saw* – *El juego del miedo*-) son una pareja de ancianos a la que el pueblo le tiene mala espina por un rumor. En tiempos aciagos, toman una decisión que pondrá en marcha un juego macabro y algo inentendible en ***La llamada final***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En el otoño de 1987, un grupo de amigos de una pequeña localidad tiene que sobrevivir a una noche en casa de una longeva pareja (Tobin Bell y Lin Shaye) tras una serie de eventos que les conduce a sus puertas. La misteriosa pareja les mostrará lo que es convertir su vida en un infierno."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:the_call04-1024x576.jpg}})\n\nInentendible (repito) es el concepto que rodea a esta película que fue estrenada el mismo año a una película oriental con el mismo nombre en inglés (***The Call***) y el elemento teléfono de línea como principio movilizador del relato.\n\nUna pareja de ancianos (a los que vemos juntos una sola vez… anda a saber como empatizar con ese amor) sufre el ataque durante años en un pueblo ya que Edith (Shaye) fue acusada de asesinar a una niña. Una noche, un grupo de 4 jóvenes (uno de ellos recién llegado al pueblo y que los conoció en ese momento) va a tirar piedras a la casa de la pareja, la señora sale a enfrentarlos y luego de un ataque verbal, ella fallece de un paro al corazón.\n\n![]({{INLINE_IMAGE:the_call02-1024x576.jpg}})\n\n¿Se viene la venganza del marido? ¿Se hace la denuncia a la policía porque este grupo arrojó piedras a la casa e hizo que se muriera del miedo su dueña? ¿Los chicos y la chica del grupo hacen un pacto de silencio y eso se empieza a quebrar? No, nada de eso que podría pasar…\n\nEdward (Bell) invita amablemente a los asesinos indirectos de su mujer a la casa y les entrega cuatro sobre. «Quiero jugar un juego» les dice. Pero esto no es Saw. Tienen que aguantar un minuto al teléfono de una llamada que van a recibir específicamente para ellos. Si pasan ese tiempo, ganan 100 mil dólares. Cómo si **Agatha Christie** se juntara con **Scooby Doo**.\n\n![]({{INLINE_IMAGE:the_call01-1024x576.jpg}})\n\nNada tiene sentido: las relaciones entre los personajes nunca se desarrollan, por lo tanto no nos interesa lo que suceda con ellos. Las sorpresas que descubren en las llamadas vienen de la nada y no encuentran correlato con algún indicio que se haya construido. La actitud de los personajes es arbitraria e increíble.\n\n¿Hay fantasmas? Algo así… parece existir una explicación, pero queda dispersa en un mar exasperante de «no-se-que-estoy-mirando» que se condimenta con una iluminación oscurísima que busca esconder y alivianar los severos problemas de realización con saltos de eje, problemas de *racconto* y planos mal equilibrados.\n\n![]({{INLINE_IMAGE:the_call03-1024x576.jpg}})\n\nLa llamada final termina siendo como una suerte de largometraje realizado a partir de cortometrajes sobre los errores pasados de los cuatro «protagonistas», contado a tijeretazos y con un aura pesadillesca que intenta emular lo circense, pero se queda en lo anecdótico e intrascendente.\n\nHabía mucho material como para hacer algo interesante, sobre todo viendo las pesadillas que atraviesan los cuatro al levantar el tubo del teléfono… pero en lugar de darnos terror, este circo nos hace reír."
+        }
+      ]
+    },
+    {
+      "wp_id": 12418,
+      "title": "Uncharted – Fuera del mapa: Indy Jones versión PS",
+      "slug": "uncharted-fuera-del-mapa-indy-jones-version-ps",
+      "originalUrl": "https://elian.neftis.tv/cine/uncharted-fuera-del-mapa-indy-jones-version-ps/",
+      "publishedAt": "2022-02-18T01:14:14.000Z",
+      "createdAt": "2022-02-18T01:14:14.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Mark Wahlberg",
+          "slug": "mark-wahlberg"
+        },
+        {
+          "name": "Nathan Drake",
+          "slug": "nathan-drake"
+        },
+        {
+          "name": "Ruben Fleischer",
+          "slug": "ruben-fleischer"
+        },
+        {
+          "name": "Sullivan",
+          "slug": "sullivan"
+        },
+        {
+          "name": "Sully",
+          "slug": "sully"
+        },
+        {
+          "name": "Tom Holland",
+          "slug": "tom-holland"
+        },
+        {
+          "name": "Uncharted",
+          "slug": "uncharted"
+        },
+        {
+          "name": "Uncharted: Fuera del mapa",
+          "slug": "uncharted-fuera-del-mapa"
+        },
+        {
+          "name": "Victor \"Sully\" Sullivan",
+          "slug": "victor-sully-sullivan"
+        }
+      ],
+      "description": "No fue hace mucho tiempo que nos quejábamos de las paupérrimas adaptaciones de videojuegos a la pantalla grande. Hoy los estudios de videojuegos, también son estudios de cine y la cosa se está revirtiendo… Uncharted: Fuera del mapa es otro ladrillo para llegar al lugar feliz donde todos y todas nos olvidemos de Super Mario Bros de 1993.",
+      "cover": {
+        "filename": "uncharted-thumb.jpg",
+        "localPath": "cms/data/uploads/batch-21/uncharted-thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/uncharted-thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/uncharted-thumb.jpg",
+        "alt": "",
+        "bytes": 216899
+      },
+      "inlineImages": [
+        {
+          "filename": "uncharted03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/uncharted03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/uncharted03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/uncharted03-1024x576.jpg",
+          "bytes": 89947
+        },
+        {
+          "filename": "uncharted01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/uncharted01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/uncharted01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/uncharted01-1024x576.jpg",
+          "bytes": 93655
+        },
+        {
+          "filename": "uncharted02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/uncharted02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/uncharted02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/uncharted02-1024x576.jpg",
+          "bytes": 61514
+        },
+        {
+          "filename": "uncharted04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/uncharted04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/uncharted04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/uncharted04-1024x576.jpg",
+          "bytes": 131451
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Aventura, piratas y Spider-Man\n\nNo fue hace mucho tiempo que nos quejábamos de las paupérrimas adaptaciones de videojuegos a la pantalla grande. Hoy los estudios de videojuegos, también son estudios de cine y la cosa se está revirtiendo… ***Uncharted: Fuera del mapa*** es otro ladrillo para llegar al lugar feliz donde todos y todas nos olvidemos de *Super Mario Bros* de 1993.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Uncharted está basada en una de las series de videojuegos más vendidas y aclamadas por la crítica de todos los tiempos. Cuenta la historia de Nathan Drake y su primera aventura con su rival convertido en socio: Victor «Sully» Sullivan. Protagonizada por Tom Holland en el papel de Nathan Drake y Mark Wahlberg en el de Sully, un personaje muy ingenioso, Uncharted mostrará al público cómo Nathan Drake se convierte en el cazador de tesoros mientras resuelve uno de los mayores misterios y tesoros de la historia, en una aventura épica de acción que se extiende por todo el mundo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Tom Holland** está de parabienes, su papel de *Spider-Man* (estrenada hace pocas semanas) lo llevó a lo más alto de la taquilla. Ahora se pone en la piel de **Nathan Drake**, un personaje reconocido por los y las fans de los fichines. ¿Estará a la altura?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/uncharted03-1024x576.jpg)\n\nLa saga de Uncharted ya tiene en su haber varios videojuegos, incluso uno de ellos es un spin-off con los personajes femeninos. En ellos se mezcla la aventura, la relación entre personajes y una pizca de fantasía a medida que avanzan las historias.\n\nDesde el museo más escondido, hasta la selva más profunda… el mundo es el patio de juegos en donde se divierte esta franquicia.\n\nSi hubiese que explicarla sería: **Indiana Jones** *meets* **Dan Brown** *meets* héroes de acción de los 80s. Y sin dudas estas fórmulas han funcionado en la pantalla grande.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/uncharted01-1024x576.jpg)\n\nLa primera historia de esta franquicia (obvio que está pensada para sendas secuelas, con dos escenas post-créditos incluidas) se mete de lleno en Magallanes, los barcos que recorrieron el mundo por primera vez en su historia y el oro.\n\nEn el medio, Drake y **Sullivan** (**Mark Wahlberg**) se conocen e inician una relación que sin dudas va a crecer de acá en adelante. También hay un villa pomposo, en la piel de **Antonio Banderas** (no se ustedes, pero yo no puedo dejar de ver al **Gato con Botas** cada vez que lo escucho) y dos mujeres con claroscuros muy marcados que irán desarrollando el punto sobre el que gira todo: no confíes en nadie.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/uncharted02-1024x576.jpg)\n\nCosas a favor: el sentido de aventura, la actuación fresca de Holland, los efectos visuales.\n\nCosas en contra: no podemos dejar de ver y pensar en Spider-Man, el verosímil -sobre todo hacia el final- se pervierte un poco, Wahlberg podría ponerle más onda. Esto puede explicarse un poco por su director: **Ruben Fleischer**, el mismo de la irregular *Venom* y las dos de *Zombieland*.\n\nLa acción se traslada en varios países con una gran estadía en Barcelona, en donde vamos a disfrutar a varios personajes hablando en español, además de imágenes espectaculares que harían las maravillas de una agencia de viajes.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/uncharted04-1024x576.jpg)\n\nUncharted: Fuera del mapa es el primer escalafón de una épica que en los videojuegos tocó El Dorado, o a los Yetis. Se apalanca en sus protagonistas y el carisma, jugando con el sentimiento de *buddy-movie* entre Drake y Sully. Los personajes femeninos son potentes y se destacan, aunque hacia el final se dispersan un poco porque así lo pide la trama.\n\nDe esas películas que se disfrutan en pantalla grande con un graaaaaaaaaaaaaaaaaaaaaaaan balde de pochoclos, para luego volver a casa y mirar la trilogía (sic) de Indiana Jones."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Aventura, piratas y Spider-Man\n\nNo fue hace mucho tiempo que nos quejábamos de las paupérrimas adaptaciones de videojuegos a la pantalla grande. Hoy los estudios de videojuegos, también son estudios de cine y la cosa se está revirtiendo… ***Uncharted: Fuera del mapa*** es otro ladrillo para llegar al lugar feliz donde todos y todas nos olvidemos de *Super Mario Bros* de 1993.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Uncharted está basada en una de las series de videojuegos más vendidas y aclamadas por la crítica de todos los tiempos. Cuenta la historia de Nathan Drake y su primera aventura con su rival convertido en socio: Victor «Sully» Sullivan. Protagonizada por Tom Holland en el papel de Nathan Drake y Mark Wahlberg en el de Sully, un personaje muy ingenioso, Uncharted mostrará al público cómo Nathan Drake se convierte en el cazador de tesoros mientras resuelve uno de los mayores misterios y tesoros de la historia, en una aventura épica de acción que se extiende por todo el mundo."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "**Tom Holland** está de parabienes, su papel de *Spider-Man* (estrenada hace pocas semanas) lo llevó a lo más alto de la taquilla. Ahora se pone en la piel de **Nathan Drake**, un personaje reconocido por los y las fans de los fichines. ¿Estará a la altura?\n\n![]({{INLINE_IMAGE:uncharted03-1024x576.jpg}})\n\nLa saga de Uncharted ya tiene en su haber varios videojuegos, incluso uno de ellos es un spin-off con los personajes femeninos. En ellos se mezcla la aventura, la relación entre personajes y una pizca de fantasía a medida que avanzan las historias.\n\nDesde el museo más escondido, hasta la selva más profunda… el mundo es el patio de juegos en donde se divierte esta franquicia.\n\nSi hubiese que explicarla sería: **Indiana Jones** *meets* **Dan Brown** *meets* héroes de acción de los 80s. Y sin dudas estas fórmulas han funcionado en la pantalla grande.\n\n![]({{INLINE_IMAGE:uncharted01-1024x576.jpg}})\n\nLa primera historia de esta franquicia (obvio que está pensada para sendas secuelas, con dos escenas post-créditos incluidas) se mete de lleno en Magallanes, los barcos que recorrieron el mundo por primera vez en su historia y el oro.\n\nEn el medio, Drake y **Sullivan** (**Mark Wahlberg**) se conocen e inician una relación que sin dudas va a crecer de acá en adelante. También hay un villa pomposo, en la piel de **Antonio Banderas** (no se ustedes, pero yo no puedo dejar de ver al **Gato con Botas** cada vez que lo escucho) y dos mujeres con claroscuros muy marcados que irán desarrollando el punto sobre el que gira todo: no confíes en nadie.\n\n![]({{INLINE_IMAGE:uncharted02-1024x576.jpg}})\n\nCosas a favor: el sentido de aventura, la actuación fresca de Holland, los efectos visuales.\n\nCosas en contra: no podemos dejar de ver y pensar en Spider-Man, el verosímil -sobre todo hacia el final- se pervierte un poco, Wahlberg podría ponerle más onda. Esto puede explicarse un poco por su director: **Ruben Fleischer**, el mismo de la irregular *Venom* y las dos de *Zombieland*.\n\nLa acción se traslada en varios países con una gran estadía en Barcelona, en donde vamos a disfrutar a varios personajes hablando en español, además de imágenes espectaculares que harían las maravillas de una agencia de viajes.\n\n![]({{INLINE_IMAGE:uncharted04-1024x576.jpg}})\n\nUncharted: Fuera del mapa es el primer escalafón de una épica que en los videojuegos tocó El Dorado, o a los Yetis. Se apalanca en sus protagonistas y el carisma, jugando con el sentimiento de *buddy-movie* entre Drake y Sully. Los personajes femeninos son potentes y se destacan, aunque hacia el final se dispersan un poco porque así lo pide la trama.\n\nDe esas películas que se disfrutan en pantalla grande con un graaaaaaaaaaaaaaaaaaaaaaaan balde de pochoclos, para luego volver a casa y mirar la trilogía (sic) de Indiana Jones."
+        }
+      ]
+    },
+    {
+      "wp_id": 12404,
+      "title": "Muerte en el Nilo: Star System en Croma",
+      "slug": "muerte-en-el-nilo-star-system-en-croma",
+      "originalUrl": "https://elian.neftis.tv/cine/muerte-en-el-nilo-star-system-en-croma/",
+      "publishedAt": "2022-02-10T23:58:00.000Z",
+      "createdAt": "2022-02-10T23:58:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Agatha Christie",
+          "slug": "agatha-christie"
+        },
+        {
+          "name": "Hercule Poirot",
+          "slug": "hercule-poirot"
+        },
+        {
+          "name": "Hércules Poirot",
+          "slug": "hercules-poirot"
+        },
+        {
+          "name": "Jennifer Saunders",
+          "slug": "jennifer-saunders"
+        },
+        {
+          "name": "Kenneth Branagh",
+          "slug": "kenneth-branagh"
+        },
+        {
+          "name": "Letitia Wright",
+          "slug": "letitia-wright"
+        },
+        {
+          "name": "muerte en el nilo",
+          "slug": "muerte-en-el-nilo"
+        }
+      ],
+      "description": "Kenneth Branagh vuelve a duplicarse como director y protagonista, en otra historia basada en los escritos de Agatha Christie. Con un conjunto de estrellas (Tom Bateman, Annette Bening, Russell Brand, Ali Fazal, Dawn French, Gal Gadot, Armie Hammer, Rose Leslie, Emma Mackey, Sophie Okonedo, Jennifer Saunders y Letitia Wright) y un misterio sin resolver, esto es Muerte en el Nilo.",
+      "cover": {
+        "filename": "muerte_en_el_nilo_thumb.jpg",
+        "localPath": "cms/data/uploads/batch-21/muerte_en_el_nilo_thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/muerte_en_el_nilo_thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/muerte_en_el_nilo_thumb.jpg",
+        "alt": "",
+        "bytes": 135320
+      },
+      "inlineImages": [
+        {
+          "filename": "muerte_en_el_nilo03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/muerte_en_el_nilo03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/muerte_en_el_nilo03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/muerte_en_el_nilo03-1024x576.jpg",
+          "bytes": 72327
+        },
+        {
+          "filename": "muerte_en_el_nilo01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/muerte_en_el_nilo01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/muerte_en_el_nilo01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/muerte_en_el_nilo01-1024x576.jpg",
+          "bytes": 156140
+        },
+        {
+          "filename": "muerte_en_el_nilo02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/muerte_en_el_nilo02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/muerte_en_el_nilo02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/muerte_en_el_nilo02-1024x576.jpg",
+          "bytes": 96229
+        },
+        {
+          "filename": "muerte_en_el_nilo04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/muerte_en_el_nilo04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/muerte_en_el_nilo04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-21/muerte_en_el_nilo04-1024x576.jpg",
+          "bytes": 61901
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Poirot lo hizo de nuevo\n\n**Kenneth Branagh** vuelve a duplicarse como director y protagonista, en otra historia basada en los escritos de Agatha Christie. Con un conjunto de estrellas (**Tom Bateman, Annette Bening, Russell Brand, Ali Fazal, Dawn French, Gal Gadot, Armie Hammer, Rose Leslie, Emma Mackey, Sophie Okonedo, Jennifer Saunders y Letitia Wright**) y un misterio sin resolver, esto es ***Muerte en el Nilo***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Las vacaciones del detective belga Hércules Poirot a bordo de un glamoroso barco de vapor en Egipto se convierten en una aterradora búsqueda de un asesino, mientras que la luna de miel idílica de una pareja perfecta se ve trágicamente interrumpida. Ambientada en un paisaje épico de amplias vistas del desierto y las majestuosas pirámides de Giza, esta historia de pasión desenfrenada y celos presenta un grupo cosmopolita de viajeros impecablemente vestidos, y los suficientes giros inesperados como para dejar al público inquieto y desconcertado hasta el impactante desenlace."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Un barco, un asesinato, muchas dudas y algunos *Deus Ex Machina* son las características de este estreno que se mece en la gran cantidad de estrellas que lo habitan.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/muerte_en_el_nilo03-1024x576.jpg)\n\nEl poder corrompe, lo saben **Saruman, Anakin Skywalker** y **Cruella**… cuanto más dinero se tenga, más poder se ostenta, y cuándo eso sucede uno tiene que vivir mirando sobre sus hombros por miedo a la traición. Algo así le sucede a **Linnet Ridgeway** (Gadot), que tiene una actitud muy poco sorora y se termina quedando con el futuro marido de una amiga.\n\nOrganiza la boda, mientras la despechada **Jacqueline de Bellefort** (Mackey) los persigue en cada ciudad donde van. En el medio de todo eso aparece **Hercule Poirot** (Branagh) que mueve su mostacho mágico cuando siente que algo no está bien. Y vaya que no lo está.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/muerte_en_el_nilo01-1024x576.jpg)\n\nComo todas las obras de este tipo, el protagonismo es más coral. Con personajes con características marcadas y exageradas, para no perder tanto tiempo con sus *backstories* y que todo se pueda concentrar en el misterio en sí. El tema en este caso es que el primer acto se estira muchísimo, y la muerte en el Nilo se da pasando la mitad del metraje… lo que hace que nos preguntemos para que sirvió tanto de lo que se contó antes.\n\nPorque el guion tiene un gran problema: los pocos indicios que se dejan para adivinar el final son muy obvios, están contados de tal manera que uno no puede no verlos, y luego la explicación de Poirot al resolver el entuerto casi ni los utiliza. Toda la resolución se dio en su cabeza, a través de situaciones que ni él ni nosotros observamos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/muerte_en_el_nilo02-1024x576.jpg)\n\nLa premisa es simple y concisa (como en la mayoría de textos de Agatha Christie): todos y todas pueden ser culpables. En este caso eso está medio diluido entre problemas del corazón, recelos, dinero, e investigaciones secundarias sorpresivas. No termina de cerrar nadie como responsable a simple vista, pero tampoco sentimos que importe quien fue.\n\nLa estética parece querer llamar al cine primigenio, con una historia que se desarrolla en los primeros años de la década del 30. Algunas imágenes son espectaculares, aunque (como siempre) se abusa del uso de CGI y pantalla verde para los fondos. No obstante, el trabajo de arte, vestuario y peinado es maravilloso.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/muerte_en_el_nilo04-1024x576.jpg)\n\nMuerte en el Nilo es un *whodunit* de manual, que aprovecha al máximo el Star System, con actores y actrices consagrados y consagradas haciendo papeles más pequeños. Nos invita a descubrir en conjunto quien es el responsable, pero olvida que para eso es necesario un guion sutil que pueda dejarnos pensando al final y con ganas de volver a ver la película para decir «estuvo ahí todo el tiempo, ¿cómo no lo vi?».\n\nNo es este el caso."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Poirot lo hizo de nuevo\n\n**Kenneth Branagh** vuelve a duplicarse como director y protagonista, en otra historia basada en los escritos de Agatha Christie. Con un conjunto de estrellas (**Tom Bateman, Annette Bening, Russell Brand, Ali Fazal, Dawn French, Gal Gadot, Armie Hammer, Rose Leslie, Emma Mackey, Sophie Okonedo, Jennifer Saunders y Letitia Wright**) y un misterio sin resolver, esto es ***Muerte en el Nilo***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Las vacaciones del detective belga Hércules Poirot a bordo de un glamoroso barco de vapor en Egipto se convierten en una aterradora búsqueda de un asesino, mientras que la luna de miel idílica de una pareja perfecta se ve trágicamente interrumpida. Ambientada en un paisaje épico de amplias vistas del desierto y las majestuosas pirámides de Giza, esta historia de pasión desenfrenada y celos presenta un grupo cosmopolita de viajeros impecablemente vestidos, y los suficientes giros inesperados como para dejar al público inquieto y desconcertado hasta el impactante desenlace."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Un barco, un asesinato, muchas dudas y algunos *Deus Ex Machina* son las características de este estreno que se mece en la gran cantidad de estrellas que lo habitan.\n\n![]({{INLINE_IMAGE:muerte_en_el_nilo03-1024x576.jpg}})\n\nEl poder corrompe, lo saben **Saruman, Anakin Skywalker** y **Cruella**… cuanto más dinero se tenga, más poder se ostenta, y cuándo eso sucede uno tiene que vivir mirando sobre sus hombros por miedo a la traición. Algo así le sucede a **Linnet Ridgeway** (Gadot), que tiene una actitud muy poco sorora y se termina quedando con el futuro marido de una amiga.\n\nOrganiza la boda, mientras la despechada **Jacqueline de Bellefort** (Mackey) los persigue en cada ciudad donde van. En el medio de todo eso aparece **Hercule Poirot** (Branagh) que mueve su mostacho mágico cuando siente que algo no está bien. Y vaya que no lo está.\n\n![]({{INLINE_IMAGE:muerte_en_el_nilo01-1024x576.jpg}})\n\nComo todas las obras de este tipo, el protagonismo es más coral. Con personajes con características marcadas y exageradas, para no perder tanto tiempo con sus *backstories* y que todo se pueda concentrar en el misterio en sí. El tema en este caso es que el primer acto se estira muchísimo, y la muerte en el Nilo se da pasando la mitad del metraje… lo que hace que nos preguntemos para que sirvió tanto de lo que se contó antes.\n\nPorque el guion tiene un gran problema: los pocos indicios que se dejan para adivinar el final son muy obvios, están contados de tal manera que uno no puede no verlos, y luego la explicación de Poirot al resolver el entuerto casi ni los utiliza. Toda la resolución se dio en su cabeza, a través de situaciones que ni él ni nosotros observamos.\n\n![]({{INLINE_IMAGE:muerte_en_el_nilo02-1024x576.jpg}})\n\nLa premisa es simple y concisa (como en la mayoría de textos de Agatha Christie): todos y todas pueden ser culpables. En este caso eso está medio diluido entre problemas del corazón, recelos, dinero, e investigaciones secundarias sorpresivas. No termina de cerrar nadie como responsable a simple vista, pero tampoco sentimos que importe quien fue.\n\nLa estética parece querer llamar al cine primigenio, con una historia que se desarrolla en los primeros años de la década del 30. Algunas imágenes son espectaculares, aunque (como siempre) se abusa del uso de CGI y pantalla verde para los fondos. No obstante, el trabajo de arte, vestuario y peinado es maravilloso.\n\n![]({{INLINE_IMAGE:muerte_en_el_nilo04-1024x576.jpg}})\n\nMuerte en el Nilo es un *whodunit* de manual, que aprovecha al máximo el Star System, con actores y actrices consagrados y consagradas haciendo papeles más pequeños. Nos invita a descubrir en conjunto quien es el responsable, pero olvida que para eso es necesario un guion sutil que pueda dejarnos pensando al final y con ganas de volver a ver la película para decir «estuvo ahí todo el tiempo, ¿cómo no lo vi?».\n\nNo es este el caso."
+        }
+      ]
+    }
+  ]
+}

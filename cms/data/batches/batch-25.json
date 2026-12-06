@@ -1,0 +1,1240 @@
+{
+  "batch": "Batch 25",
+  "batchNumber": 25,
+  "generatedAt": "2026-12-06T02:04:58.531Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-25",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 2543,
+      "title": "Zack Snyder´s Justice League: SnyderVision",
+      "slug": "zack-snyders-justice-league-snydervision",
+      "originalUrl": "https://elian.neftis.tv/cine/zack-snyders-justice-league-snydervision/",
+      "publishedAt": "2021-03-18T21:25:31.000Z",
+      "createdAt": "2021-03-18T21:25:31.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "aquaman",
+          "slug": "aquaman"
+        },
+        {
+          "name": "batman",
+          "slug": "batman"
+        },
+        {
+          "name": "ben affleck",
+          "slug": "ben-affleck"
+        },
+        {
+          "name": "Cyborg",
+          "slug": "cyborg"
+        },
+        {
+          "name": "darkseid",
+          "slug": "darkseid"
+        },
+        {
+          "name": "desaad",
+          "slug": "desaad"
+        },
+        {
+          "name": "flash",
+          "slug": "flash"
+        },
+        {
+          "name": "gal gadot",
+          "slug": "gal-gadot"
+        },
+        {
+          "name": "henry cavill",
+          "slug": "henry-cavill"
+        },
+        {
+          "name": "jason momoa",
+          "slug": "jason-momoa"
+        },
+        {
+          "name": "justice league",
+          "slug": "justice-league"
+        },
+        {
+          "name": "liga de la justicia",
+          "slug": "liga-de-la-justicia"
+        },
+        {
+          "name": "steppenwolf",
+          "slug": "steppenwolf"
+        },
+        {
+          "name": "superman",
+          "slug": "superman"
+        },
+        {
+          "name": "wonder woman",
+          "slug": "wonder-woman"
+        },
+        {
+          "name": "zack snyder",
+          "slug": "zack-snyder"
+        }
+      ],
+      "description": "Esta nota se subió originalmente en el sitio de Cine Fantástico y Bizarro: http://www.revistacfyb.com.ar/zs-justice-league-snydervision/ En 2017 llegó por primera vez a los cines la encarnación (algo retrasada, lo sabemos) del grupo de héroes más longevo del mundo de los comics: La liga de la justicia. Antes que la grieta vuelva a meter la nariz: sí, Los…",
+      "cover": {
+        "filename": "thumbnail-720-1.jpg",
+        "localPath": "cms/data/uploads/batch-25/thumbnail-720-1.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/thumbnail-720-1.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail-720-1.jpg",
+        "alt": "",
+        "bytes": 431077
+      },
+      "inlineImages": [
+        {
+          "filename": "04-5.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/04-5.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/04-5.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/04-5.jpg",
+          "bytes": 281527
+        },
+        {
+          "filename": "01-5.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/01-5.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/01-5.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/01-5.jpg",
+          "bytes": 513769
+        },
+        {
+          "filename": "03-5.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/03-5.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/03-5.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/03-5.jpg",
+          "bytes": 359545
+        },
+        {
+          "filename": "02-5.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/02-5.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/02-5.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/02-5.jpg",
+          "bytes": 332840
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Esta nota se subió originalmente en el sitio de Cine Fantástico y Bizarro: [http://www.revistacfyb.com.ar/zs-justice-league-snydervision/](http://www.revistacfyb.com.ar/zs-justice-league-snydervision/)\n\nEn 2017 llegó por primera vez a los cines la encarnación (algo retrasada, lo sabemos) del grupo de héroes más longevo del mundo de los comics: ***La liga de la justicia***. Antes que la grieta vuelva a meter la nariz: sí, Los *Cuatro Fantásticos*… lo sé, pero ahí debería decir: “la familia de héroes más longeva del mundo del comic”.\n\nLa cuestión es que, debido al fallecimiento de la hija del director y su productora, tanto **Zack Snyder** (Watchmen, 300) como su esposa **Deborah** se retiraron del proyecto y lo dejaron en manos del director **Joss Whedon** (Buffy The Vampire Slayer, Avengers).\n\nCuando la película salió cosechó críticas negativas que hablaban de una falta de “visión” del director original, y un edulcoramiento de la historia en manos del nuevo director que se encargó de re-grabar varias cosas y darnos el peor efecto de un mostacho borrado que algún *after effects* pudiera entregar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/04-5.jpg)\n\nZack y Deborah hicieron el duelo por **Autumn** y los fans de todo el mundo comenzaron a presionar en las redes sociales con el hashtag “***Release the Snyder Cut***” (liberen el Corte del director de Snyder). Al principio todo parecía una suerte de reclamo de esos que se hacen en twitter y no llegan a ningún lado, pero algo sucedió… el reclamo llegó a los oídos de quienes toman las decisiones, o tal vez los resultados de las siguientes películas de DC no colmaron expectativas, o Snyder hizo mucho lobby, o querían zafar de una demanda por los reclamos de maltrato durante las retomas de Whedon… lo cierto es que el 20 de Mayo de 2020, en una *watch party* de *Man of Steel* junto a **Henry Cavill**, Zack confirmó que su corte de la película iba a estrenarse en HBO Max durante 2021.\n\nY pasó un año en pandemia, y finalmente este 18 de Marzo se estrena en todo el mundo ***Zack Snyder´s Justice League***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Con la determinación de asegurar que el sacrificio definitivo de Superman (Henry Cavill) no fue en vano, Bruce Wayne (Ben Affleck) une fuerzas con Diana Prince (Gal Gadot) para reclutar a un equipo de metahumanos que protejan el mundo de una amenaza inminente de proporciones catastróficas. La tarea es más difícil de lo que Bruce imaginaba, ya que cada uno de los reclutas deberá enfrentarse a sus propios demonios para trascender aquello que los detenía, para unirse y formar de manera definitiva una liga de héroes sin precedentes. Ahora unidos, Batman, la Mujer Maravilla, Aquaman (Jason Momoa), Cyborg (Ray Fisher) y Flash (Ezra Miller) deberán salvar al planeta de la amenaza de Steppenwolf, DeSaad y Darkseid, antes de que sea demasiado tarde."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Si no creías cuando Snyder dijo que sólo se había usado un 10% de lo que grabó para la versión de 2017, es cierto. Si había cosas que no tenían sentido y te preguntabas cómo habían dejado destruir un incipiente nuevo universo que de brillantes dividendos a las arcas de Warner, acá vas a encontrar la razón: la historia que el director original había planteado dura CUATRO HORAS. Sí, 240 minutos.\n\nPrimero se dijo que se estrenaría en formato miniserie en partes, y luego quedó el mamotreto que nos recuerda a esos bellos momentos viendo la versión extendida de la tercera parte de *The Lord of the Rings*. Y ayer, tuvimos la posibilidad de verla… allá vamos SIN SPOILERS.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/01-5.jpg)\n\n¿Es otra película? TOTALMENTE. No sólo por el orden de las escenas, sino por la cadencia, dónde se pone el centro de la importancia de lo que se cuenta, o incluso por los diálogos donde se dice o se calla. Snyder vuelve a su amor por las escenas en cámara lenta y la música, pero que se estructura alrededor de 6 partes (cada una con un fondo en negro con las letras blancas cuál si fuera cine mudo), dónde al inicio de cada parte tenemos ese momento “musical”. ¿Las partes actúan como los episodios que iba a tener originalmente? No, ni loco… porque duran diferente cada uno, incluso las primeras cuatro partes toman la mitad de la película.\n\n¿Hay más superhéroes? Si, hay. ¿Están bien integrados? Que se yo… puede gustarte o no, pero están a la orden de ese plan a largo plazo que se filtró y veremos si tiene razón de ser en el futuro (hoy aprendimos que TODO PUEDE PASAR). También hay personajes del comic como **Ryan Choi** (que tiene un papel MUY importante en la película, y en el corte original no aparece) o **Crispus Allen** (de *Gotham Central*, que durante un tiempo fue **The Spectre**).\n\nLo que más sorprende es LO CAMBIADOS que están tanto el personaje de **Barry Allen** (**Flash**) como **Victor Stone** (**Cyborg**), el primero oficiando más de corazón del grupo que de bufón pelotudo como en la versión de Whedon; el segundo siendo un sufrido y taciturno personaje, muy alejado de la cosa superheroíca de la versión 2017. **Arthur Curry** (**Aquaman**) está mejor trabajado y permite una transición más verosimil con su película en solitario (con la aparición de **Mera** y **Vulko** en varios momentos). **Bruce** y **Diana** (**Batman** y **Wonder Woman**) pierden mucho protagonismo, haciéndonos sentir que capaz UN POQUITO MÁS los podríamos haber visto.\n\n¿Es muy violenta? Salvo momentos específicos de gente siendo arrojada a una pared y dejando un *Pollock* de hemoglobina, mucho no hay. Se permite más violencia en la pelea con **Steppenwolf** (el villano de la versión anterior, que ahora es más lugarteniente que antes) y algún que otro insulto. La escena de Wonder Woman en el banco es una muestra que, agregando un poco de picante, se puede hacer algo diferente.\n\nLos efectos visuales están muy bien, salvo la escena de la batalla de las Amazonas con Steppenwolf, que se parece mucho a la original pero tiene problemas con los caballos y las acciones en movimiento. El resto de los efectos hacen olvidar la cara rara esa de Cavill con el bigote borrado.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/03-5.jpg)\n\n¿Y **Darkseid**? Bueno, Darkseid es. Y su presencia flota alrededor de todo el relato, creando un amarre muy pronunciado con la versión Ultimate de *Batman V Superman*, película que se convierte en un *must* de visionado antes de ver Justice League.\n\nY el famoso traje negro de Superman que ya vimos en todos lados y qué no es más que eso… un cambio de outfit que significará quizás más en el futuro. ¡Ah! ¿Vieron que en el trailer aparece el **Joker** y tal? Bueno, hay que esperar bastante para eso, y la escena lo vale. Ahora, ¿no se siente muy diferente a su versión *de Suicide Squad*? Y su comentario… ¿no deja todo servido para la película de Flash que se viene?\n\nSi son fanáticos y fanáticas, seguro se enteraron de los planes que tenía Snyder para una segunda parte A y B de Justice League; con la pesadilla volviéndose realidad y la conexión con el sueño que tuvo Bruce Wayne en Batman V Superman y varias sorpresas. Bueno, un elemento que aparece en pantalla cuando vemos a Lois Lane lo confirma.\n\nUn espectáculo gigante, en un formato más 4:3 que el 16:9 que consumimos habitualmente. Al principio cuesta un poco pero luego se va naturalizando. Hay sorpresas, momentos de quietud, acción trepidante, *easter eggs*, mucha música, pero sobre todo una visión… la visión de un director que quería contar una historia y una tragedia personal le hizo perder el rumbo. Pero siempre hay revancha, y si Superman volvió de la muerte para renovar la esperanza, ¿no es una buena analogía para la historia de Zack y Deborah?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/02-5.jpg)\n\nA continuación, podrás ver las tiendas digitales y el horario de disponibilidad por país:\n\nMÉXICO (A partir de la 1:01 am):\n\nApp Apple TV\n\nTienda Prime Video\n\nCinépolis Klic\n\nClarovideo\n\nGoogle Play\n\nizzi\n\nMegacable\n\nTotalPlay\n\nAxtel\n\nMicrosoft Store\n\nARGENTINA (A partir de las 4:01 am):\n\nApp Apple TV\n\nGoogle Play\n\nDirect TV\n\nCHILE (A partir de las 4:01 am):\n\nApp Apple TV\n\nGoogle Play\n\nCinépolis Klic\n\nDirect TV\n\nCOLOMBIA (A partir de las 2:01 am):\n\nApp Apple TV\n\nGoogle Play\n\nCinépolis Klic\n\nDirect TV\n\nPERÚ (A partir de las 2:01 am):\n\nApp Apple TV\n\nGoogle Play\n\nCinépolis Klic\n\nDirect TV"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Esta nota se subió originalmente en el sitio de Cine Fantástico y Bizarro: [http://www.revistacfyb.com.ar/zs-justice-league-snydervision/](http://www.revistacfyb.com.ar/zs-justice-league-snydervision/)\n\nEn 2017 llegó por primera vez a los cines la encarnación (algo retrasada, lo sabemos) del grupo de héroes más longevo del mundo de los comics: ***La liga de la justicia***. Antes que la grieta vuelva a meter la nariz: sí, Los *Cuatro Fantásticos*… lo sé, pero ahí debería decir: “la familia de héroes más longeva del mundo del comic”.\n\nLa cuestión es que, debido al fallecimiento de la hija del director y su productora, tanto **Zack Snyder** (Watchmen, 300) como su esposa **Deborah** se retiraron del proyecto y lo dejaron en manos del director **Joss Whedon** (Buffy The Vampire Slayer, Avengers).\n\nCuando la película salió cosechó críticas negativas que hablaban de una falta de “visión” del director original, y un edulcoramiento de la historia en manos del nuevo director que se encargó de re-grabar varias cosas y darnos el peor efecto de un mostacho borrado que algún *after effects* pudiera entregar.\n\n![]({{INLINE_IMAGE:04-5.jpg}})\n\nZack y Deborah hicieron el duelo por **Autumn** y los fans de todo el mundo comenzaron a presionar en las redes sociales con el hashtag “***Release the Snyder Cut***” (liberen el Corte del director de Snyder). Al principio todo parecía una suerte de reclamo de esos que se hacen en twitter y no llegan a ningún lado, pero algo sucedió… el reclamo llegó a los oídos de quienes toman las decisiones, o tal vez los resultados de las siguientes películas de DC no colmaron expectativas, o Snyder hizo mucho lobby, o querían zafar de una demanda por los reclamos de maltrato durante las retomas de Whedon… lo cierto es que el 20 de Mayo de 2020, en una *watch party* de *Man of Steel* junto a **Henry Cavill**, Zack confirmó que su corte de la película iba a estrenarse en HBO Max durante 2021.\n\nY pasó un año en pandemia, y finalmente este 18 de Marzo se estrena en todo el mundo ***Zack Snyder´s Justice League***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Con la determinación de asegurar que el sacrificio definitivo de Superman (Henry Cavill) no fue en vano, Bruce Wayne (Ben Affleck) une fuerzas con Diana Prince (Gal Gadot) para reclutar a un equipo de metahumanos que protejan el mundo de una amenaza inminente de proporciones catastróficas. La tarea es más difícil de lo que Bruce imaginaba, ya que cada uno de los reclutas deberá enfrentarse a sus propios demonios para trascender aquello que los detenía, para unirse y formar de manera definitiva una liga de héroes sin precedentes. Ahora unidos, Batman, la Mujer Maravilla, Aquaman (Jason Momoa), Cyborg (Ray Fisher) y Flash (Ezra Miller) deberán salvar al planeta de la amenaza de Steppenwolf, DeSaad y Darkseid, antes de que sea demasiado tarde."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Si no creías cuando Snyder dijo que sólo se había usado un 10% de lo que grabó para la versión de 2017, es cierto. Si había cosas que no tenían sentido y te preguntabas cómo habían dejado destruir un incipiente nuevo universo que de brillantes dividendos a las arcas de Warner, acá vas a encontrar la razón: la historia que el director original había planteado dura CUATRO HORAS. Sí, 240 minutos.\n\nPrimero se dijo que se estrenaría en formato miniserie en partes, y luego quedó el mamotreto que nos recuerda a esos bellos momentos viendo la versión extendida de la tercera parte de *The Lord of the Rings*. Y ayer, tuvimos la posibilidad de verla… allá vamos SIN SPOILERS.\n\n![]({{INLINE_IMAGE:01-5.jpg}})\n\n¿Es otra película? TOTALMENTE. No sólo por el orden de las escenas, sino por la cadencia, dónde se pone el centro de la importancia de lo que se cuenta, o incluso por los diálogos donde se dice o se calla. Snyder vuelve a su amor por las escenas en cámara lenta y la música, pero que se estructura alrededor de 6 partes (cada una con un fondo en negro con las letras blancas cuál si fuera cine mudo), dónde al inicio de cada parte tenemos ese momento “musical”. ¿Las partes actúan como los episodios que iba a tener originalmente? No, ni loco… porque duran diferente cada uno, incluso las primeras cuatro partes toman la mitad de la película.\n\n¿Hay más superhéroes? Si, hay. ¿Están bien integrados? Que se yo… puede gustarte o no, pero están a la orden de ese plan a largo plazo que se filtró y veremos si tiene razón de ser en el futuro (hoy aprendimos que TODO PUEDE PASAR). También hay personajes del comic como **Ryan Choi** (que tiene un papel MUY importante en la película, y en el corte original no aparece) o **Crispus Allen** (de *Gotham Central*, que durante un tiempo fue **The Spectre**).\n\nLo que más sorprende es LO CAMBIADOS que están tanto el personaje de **Barry Allen** (**Flash**) como **Victor Stone** (**Cyborg**), el primero oficiando más de corazón del grupo que de bufón pelotudo como en la versión de Whedon; el segundo siendo un sufrido y taciturno personaje, muy alejado de la cosa superheroíca de la versión 2017. **Arthur Curry** (**Aquaman**) está mejor trabajado y permite una transición más verosimil con su película en solitario (con la aparición de **Mera** y **Vulko** en varios momentos). **Bruce** y **Diana** (**Batman** y **Wonder Woman**) pierden mucho protagonismo, haciéndonos sentir que capaz UN POQUITO MÁS los podríamos haber visto.\n\n¿Es muy violenta? Salvo momentos específicos de gente siendo arrojada a una pared y dejando un *Pollock* de hemoglobina, mucho no hay. Se permite más violencia en la pelea con **Steppenwolf** (el villano de la versión anterior, que ahora es más lugarteniente que antes) y algún que otro insulto. La escena de Wonder Woman en el banco es una muestra que, agregando un poco de picante, se puede hacer algo diferente.\n\nLos efectos visuales están muy bien, salvo la escena de la batalla de las Amazonas con Steppenwolf, que se parece mucho a la original pero tiene problemas con los caballos y las acciones en movimiento. El resto de los efectos hacen olvidar la cara rara esa de Cavill con el bigote borrado.\n\n![]({{INLINE_IMAGE:03-5.jpg}})\n\n¿Y **Darkseid**? Bueno, Darkseid es. Y su presencia flota alrededor de todo el relato, creando un amarre muy pronunciado con la versión Ultimate de *Batman V Superman*, película que se convierte en un *must* de visionado antes de ver Justice League.\n\nY el famoso traje negro de Superman que ya vimos en todos lados y qué no es más que eso… un cambio de outfit que significará quizás más en el futuro. ¡Ah! ¿Vieron que en el trailer aparece el **Joker** y tal? Bueno, hay que esperar bastante para eso, y la escena lo vale. Ahora, ¿no se siente muy diferente a su versión *de Suicide Squad*? Y su comentario… ¿no deja todo servido para la película de Flash que se viene?\n\nSi son fanáticos y fanáticas, seguro se enteraron de los planes que tenía Snyder para una segunda parte A y B de Justice League; con la pesadilla volviéndose realidad y la conexión con el sueño que tuvo Bruce Wayne en Batman V Superman y varias sorpresas. Bueno, un elemento que aparece en pantalla cuando vemos a Lois Lane lo confirma.\n\nUn espectáculo gigante, en un formato más 4:3 que el 16:9 que consumimos habitualmente. Al principio cuesta un poco pero luego se va naturalizando. Hay sorpresas, momentos de quietud, acción trepidante, *easter eggs*, mucha música, pero sobre todo una visión… la visión de un director que quería contar una historia y una tragedia personal le hizo perder el rumbo. Pero siempre hay revancha, y si Superman volvió de la muerte para renovar la esperanza, ¿no es una buena analogía para la historia de Zack y Deborah?\n\n![]({{INLINE_IMAGE:02-5.jpg}})\n\nA continuación, podrás ver las tiendas digitales y el horario de disponibilidad por país:\n\nMÉXICO (A partir de la 1:01 am):\n\nApp Apple TV\n\nTienda Prime Video\n\nCinépolis Klic\n\nClarovideo\n\nGoogle Play\n\nizzi\n\nMegacable\n\nTotalPlay\n\nAxtel\n\nMicrosoft Store\n\nARGENTINA (A partir de las 4:01 am):\n\nApp Apple TV\n\nGoogle Play\n\nDirect TV\n\nCHILE (A partir de las 4:01 am):\n\nApp Apple TV\n\nGoogle Play\n\nCinépolis Klic\n\nDirect TV\n\nCOLOMBIA (A partir de las 2:01 am):\n\nApp Apple TV\n\nGoogle Play\n\nCinépolis Klic\n\nDirect TV\n\nPERÚ (A partir de las 2:01 am):\n\nApp Apple TV\n\nGoogle Play\n\nCinépolis Klic\n\nDirect TV"
+        }
+      ]
+    },
+    {
+      "wp_id": 2534,
+      "title": "Mujer Maravilla 1984: Wonder XXL",
+      "slug": "mujer-maravilla-1984-wonder-xxl",
+      "originalUrl": "https://elian.neftis.tv/cine/mujer-maravilla-1984-wonder-xxl/",
+      "publishedAt": "2021-03-18T21:06:41.000Z",
+      "createdAt": "2021-03-18T21:06:41.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "barbara minerva",
+          "slug": "barbara-minerva"
+        },
+        {
+          "name": "cheetah",
+          "slug": "cheetah"
+        },
+        {
+          "name": "comic",
+          "slug": "comic"
+        },
+        {
+          "name": "comics",
+          "slug": "comics"
+        },
+        {
+          "name": "gal gadot",
+          "slug": "gal-gadot"
+        },
+        {
+          "name": "max lord",
+          "slug": "max-lord"
+        },
+        {
+          "name": "mujer maravilla",
+          "slug": "mujer-maravilla"
+        },
+        {
+          "name": "mujer maravilla 194",
+          "slug": "mujer-maravilla-194"
+        },
+        {
+          "name": "patty jenkins",
+          "slug": "patty-jenkins"
+        },
+        {
+          "name": "superheroes",
+          "slug": "superheroes"
+        },
+        {
+          "name": "wonder woman",
+          "slug": "wonder-woman"
+        },
+        {
+          "name": "wonder woman 84",
+          "slug": "wonder-woman-84"
+        }
+      ],
+      "description": "Costó, pero sucedió… finalmente tenemos en cines argentinos el estreno de la última película salida de las entrañas del DC Universe, la secuela de la Amazona que rompió récords y que posicionó a su protagonista y directora para el mundo entero: Mujer Maravilla 1984 (Wonder Woman 84, 2020). ¿De qué va? “Mujer Maravilla 1984”, de…",
+      "cover": {
+        "filename": "thumbnail-720.jpg",
+        "localPath": "cms/data/uploads/batch-25/thumbnail-720.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/thumbnail-720.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail-720.jpg",
+        "alt": "",
+        "bytes": 1073772
+      },
+      "inlineImages": [
+        {
+          "filename": "04-4.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/04-4.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/04-4.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/04-4.jpg",
+          "bytes": 522702
+        },
+        {
+          "filename": "01-4.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/01-4.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/01-4.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/01-4.jpg",
+          "bytes": 711287
+        },
+        {
+          "filename": "02-4.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/02-4.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/02-4.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/02-4.jpg",
+          "bytes": 1390375
+        },
+        {
+          "filename": "03-4.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/03-4.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/03-4.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/03-4.jpg",
+          "bytes": 545682
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Costó, pero sucedió… finalmente tenemos en cines argentinos el estreno de la última película salida de las entrañas del *DC Universe*, la secuela de la Amazona que rompió récords y que posicionó a su protagonista y directora para el mundo entero: ***Mujer Maravilla 1984*** (Wonder Woman 84, 2020).\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "“Mujer Maravilla 1984”, de la directora Patty Jenkins y con el rol protagónico de Gal Gadot, es la nueva aventura de la Mujer Maravilla en pantalla grande, con un salto a la década de 1980; la veremos montar relámpagos en el cielo, vestir alas doradas y buscar cumplir un sueño mientras persigue a dos rivales nuevos y formidables: Max Lord y Cheetah. El futuro del mundo vuelve a estar en peligro, y solo la Mujer Maravilla puede salvarlo. En este nuevo capítulo de su historia, Diana Prince vive en paz entre los mortales en la animada y elegante década de 1980, una era de excesos marcada por el afán de tenerlo todo. Si bien tiene todos sus poderes, mantiene un perfil bajo, repara artefactos antiguos y solo ejecuta sus actos superheroicos de incógnito. Pero tendrá que salir a la luz y reunir toda su sabiduría, fuerza y valentía para salvar a los seres humanos de un mundo que ellos mismos construyeron."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El carisma de **Gal Gadot** es indiscutible, y la eficacia de **Patty Jenkins** como directora también. Pero WW84 (así la nombraremos en adelante) tiene ciertos pecados que parecen acercarse a los errores del pasado cercano con el *Snyderverse*. **Diana Prince** vive en el dolor de la pérdida, pasaron muchos años pero no puede olvidar a su primer amor: **Steve Trevor** (**Chris Pine**). Su vida está en pausa, y de alguna manera está traicionando a las guerreras que la precedieron. Ella vino a cambiar el mundo de los hombres y a traer la paz, y anda llorando por su primer novio.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/04-4.jpg)\n\nSus incursiones se dan de manera esporádicas, desorganizadas y en la clandestinidad: de alguna manera parece avergonzarse de quien es y su rol en el mundo. Y ahí se abren las líneas de villanía: primero **Max Lord** (**Pedro Pascal**), un empresario en quiebra que pide convertirse en piedra que entrega deseos para ser el dueño del mundo; y luego **Bárbara Minerva** (**Kristen Wiig**), una chica inteligente y algo torpe, con amor hacia la historia y las reliquias que pide ser como Diana sin saber que eso la llevará a tener superpoderes.\n\nAmbos personajes son conocidos del comic, pero como en la mayoría de las adaptaciones nada tienen que ver con el material original, y además los descartan sin posibilitar su verdadero potencial. Pero el gran villano es la piedra: una reliquia barata que cuál si fuera la mano del mono te da un deseo pero te quita otra cosa. Esto hace surgir lo peor de los seres humanos, hasta el punto que Max pide volverse la piedra para ser quien da los deseos y consigue algo a cambio. Eso lleva a una guerra civil, una internacional, y unos alborotos frente a la Casa Blanca que fueron premonitorios teniendo en cuenta lo sucedido hace algunos meses.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/01-4.jpg)\n\nPero WW84 tiene varios pecados: la historia es larga, repetitiva y confusa. Las reglas no se cumplen del todo correctamente y se peca de cierto sentimiento *naive* donde se dejan de lado preguntas morales o cuestiones de guión duras. En otras situaciones uno podría ser menos demandante y estricto, pero DC tomó el camino de la seriedad, la opulencia y el look *grim & gritty*; y esto no nos permite desentendernos y simplemente disfrutar de la obra por ser algo fresco y liviano. Y al no ser una película corta, tampoco se le puede achacar que no tuvo tiempo de desarrollar las cosas…\n\nLas acciones de los personajes son cuestionables, las decisiones morales son turbias, las caracterizaciones son pobres (los personajes toman decisiones o las cambian porque sí de un momento a otro) y las reglas superheroicas se contradicen con lo que previamente conocíamos. ¿A Diana no la vimos volar como Superman en Justice League sin el lazo que enlaza rayos y nubes? ¿Por qué de repente Diana tiene magia capaz de hacer las cosas invisibles? ¿Cómo hicieron para llegar a Egipto en un avión que estaba en el museo? ¿Y la nafta? Si fuese una película «liviana» uno capaz podría abstraerse de estas preguntas y ponerse en modo *no-brainer* para disfrutar del espectáculo.\n\nPero esta película plantea otra cosa, es seria y adulta.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/02-4.jpg)\n\nLas peleas no tienen sentido de ser: ¿por qué estar toda la película hablando de una armadura que luego es incómoda y termina no siendo útil? ¿Por qué se arma tan burdamente la justificación para que Minerva se convierta en **Cheetah**? ¿Por qué no podemos mantener a los personajes para que crezcan en lugar de ser peones que se van eliminando ya que «así lo pide la trama»?\n\nWW84 ostenta muchos problemas de guión, se siente un poco extensa para lo que cuenta, pero se basa en el carisma de su protagonista y en escenas de acción con efectos visuales que realzan la nostalgia que produce la década de los 80s. Algo que ya vimos bastante en Netflix. Hacia los créditos hay una escena posterior, que es sobre todo un chiste (muy lindo igual) que va al podio de las escenas más intrascendentes para el universo cinematográfico, al nivel de la post-créditos de *Iron Man 3*. Ya hay confirmada una tercera parte del mismo tandem Gadot/Jenkins, esperemos que sea mejor y nos haga emocionar y sorprender como la primera parte, entendiendo que no es necesario que todo sea XXL, a pesar de haber estrenado una película de 4 horas en el mismo universo, JUSTO el mismo día.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/03-4.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Costó, pero sucedió… finalmente tenemos en cines argentinos el estreno de la última película salida de las entrañas del *DC Universe*, la secuela de la Amazona que rompió récords y que posicionó a su protagonista y directora para el mundo entero: ***Mujer Maravilla 1984*** (Wonder Woman 84, 2020).\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "“Mujer Maravilla 1984”, de la directora Patty Jenkins y con el rol protagónico de Gal Gadot, es la nueva aventura de la Mujer Maravilla en pantalla grande, con un salto a la década de 1980; la veremos montar relámpagos en el cielo, vestir alas doradas y buscar cumplir un sueño mientras persigue a dos rivales nuevos y formidables: Max Lord y Cheetah. El futuro del mundo vuelve a estar en peligro, y solo la Mujer Maravilla puede salvarlo. En este nuevo capítulo de su historia, Diana Prince vive en paz entre los mortales en la animada y elegante década de 1980, una era de excesos marcada por el afán de tenerlo todo. Si bien tiene todos sus poderes, mantiene un perfil bajo, repara artefactos antiguos y solo ejecuta sus actos superheroicos de incógnito. Pero tendrá que salir a la luz y reunir toda su sabiduría, fuerza y valentía para salvar a los seres humanos de un mundo que ellos mismos construyeron."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El carisma de **Gal Gadot** es indiscutible, y la eficacia de **Patty Jenkins** como directora también. Pero WW84 (así la nombraremos en adelante) tiene ciertos pecados que parecen acercarse a los errores del pasado cercano con el *Snyderverse*. **Diana Prince** vive en el dolor de la pérdida, pasaron muchos años pero no puede olvidar a su primer amor: **Steve Trevor** (**Chris Pine**). Su vida está en pausa, y de alguna manera está traicionando a las guerreras que la precedieron. Ella vino a cambiar el mundo de los hombres y a traer la paz, y anda llorando por su primer novio.\n\n![]({{INLINE_IMAGE:04-4.jpg}})\n\nSus incursiones se dan de manera esporádicas, desorganizadas y en la clandestinidad: de alguna manera parece avergonzarse de quien es y su rol en el mundo. Y ahí se abren las líneas de villanía: primero **Max Lord** (**Pedro Pascal**), un empresario en quiebra que pide convertirse en piedra que entrega deseos para ser el dueño del mundo; y luego **Bárbara Minerva** (**Kristen Wiig**), una chica inteligente y algo torpe, con amor hacia la historia y las reliquias que pide ser como Diana sin saber que eso la llevará a tener superpoderes.\n\nAmbos personajes son conocidos del comic, pero como en la mayoría de las adaptaciones nada tienen que ver con el material original, y además los descartan sin posibilitar su verdadero potencial. Pero el gran villano es la piedra: una reliquia barata que cuál si fuera la mano del mono te da un deseo pero te quita otra cosa. Esto hace surgir lo peor de los seres humanos, hasta el punto que Max pide volverse la piedra para ser quien da los deseos y consigue algo a cambio. Eso lleva a una guerra civil, una internacional, y unos alborotos frente a la Casa Blanca que fueron premonitorios teniendo en cuenta lo sucedido hace algunos meses.\n\n![]({{INLINE_IMAGE:01-4.jpg}})\n\nPero WW84 tiene varios pecados: la historia es larga, repetitiva y confusa. Las reglas no se cumplen del todo correctamente y se peca de cierto sentimiento *naive* donde se dejan de lado preguntas morales o cuestiones de guión duras. En otras situaciones uno podría ser menos demandante y estricto, pero DC tomó el camino de la seriedad, la opulencia y el look *grim & gritty*; y esto no nos permite desentendernos y simplemente disfrutar de la obra por ser algo fresco y liviano. Y al no ser una película corta, tampoco se le puede achacar que no tuvo tiempo de desarrollar las cosas…\n\nLas acciones de los personajes son cuestionables, las decisiones morales son turbias, las caracterizaciones son pobres (los personajes toman decisiones o las cambian porque sí de un momento a otro) y las reglas superheroicas se contradicen con lo que previamente conocíamos. ¿A Diana no la vimos volar como Superman en Justice League sin el lazo que enlaza rayos y nubes? ¿Por qué de repente Diana tiene magia capaz de hacer las cosas invisibles? ¿Cómo hicieron para llegar a Egipto en un avión que estaba en el museo? ¿Y la nafta? Si fuese una película «liviana» uno capaz podría abstraerse de estas preguntas y ponerse en modo *no-brainer* para disfrutar del espectáculo.\n\nPero esta película plantea otra cosa, es seria y adulta.\n\n![]({{INLINE_IMAGE:02-4.jpg}})\n\nLas peleas no tienen sentido de ser: ¿por qué estar toda la película hablando de una armadura que luego es incómoda y termina no siendo útil? ¿Por qué se arma tan burdamente la justificación para que Minerva se convierta en **Cheetah**? ¿Por qué no podemos mantener a los personajes para que crezcan en lugar de ser peones que se van eliminando ya que «así lo pide la trama»?\n\nWW84 ostenta muchos problemas de guión, se siente un poco extensa para lo que cuenta, pero se basa en el carisma de su protagonista y en escenas de acción con efectos visuales que realzan la nostalgia que produce la década de los 80s. Algo que ya vimos bastante en Netflix. Hacia los créditos hay una escena posterior, que es sobre todo un chiste (muy lindo igual) que va al podio de las escenas más intrascendentes para el universo cinematográfico, al nivel de la post-créditos de *Iron Man 3*. Ya hay confirmada una tercera parte del mismo tandem Gadot/Jenkins, esperemos que sea mejor y nos haga emocionar y sorprender como la primera parte, entendiendo que no es necesario que todo sea XXL, a pesar de haber estrenado una película de 4 horas en el mismo universo, JUSTO el mismo día.\n\n![]({{INLINE_IMAGE:03-4.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2525,
+      "title": "Tom y Jerry: nostalgia en tiempos de COVID-19",
+      "slug": "tom-y-jerry-nostalgia-en-tiempos-de-covid-19",
+      "originalUrl": "https://elian.neftis.tv/cine/tom-y-jerry-nostalgia-en-tiempos-de-covid-19/",
+      "publishedAt": "2021-03-12T19:38:27.000Z",
+      "createdAt": "2021-03-12T19:38:27.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "animacion",
+          "slug": "animacion"
+        },
+        {
+          "name": "dibujos animados",
+          "slug": "dibujos-animados"
+        },
+        {
+          "name": "nostalgia",
+          "slug": "nostalgia"
+        },
+        {
+          "name": "tim story",
+          "slug": "tim-story"
+        },
+        {
+          "name": "tom y jerry",
+          "slug": "tom-y-jerry"
+        }
+      ],
+      "description": "Warner Bros. Pictures vuelve a las pantallas, trayendo nuevamente a uno de los dúos más reconocidos del mundo animado. El gato y el ratón, los perseguidores eternos, los frenemies más amados por quienes tienen mas de 30 años: Tom y Jerry. ¿De qué va? Tom y Jerry reaviva una de las rivalidades más adoradas de…",
+      "cover": {
+        "filename": "poster-720-2.jpg",
+        "localPath": "cms/data/uploads/batch-25/poster-720-2.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/poster-720-2.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/poster-720-2.jpg",
+        "alt": "",
+        "bytes": 793849
+      },
+      "inlineImages": [
+        {
+          "filename": "02-3.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/02-3.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/02-3.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/02-3.jpg",
+          "bytes": 785554
+        },
+        {
+          "filename": "04-3.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/04-3.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/04-3.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/04-3.jpg",
+          "bytes": 636893
+        },
+        {
+          "filename": "01-3.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/01-3.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/01-3.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/01-3.jpg",
+          "bytes": 863593
+        },
+        {
+          "filename": "03-3.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/03-3.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/03-3.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/03-3.jpg",
+          "bytes": 1024563
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "*Warner Bros. Pictures* vuelve a las pantallas, trayendo nuevamente a uno de los dúos más reconocidos del mundo animado. El gato y el ratón, los perseguidores eternos, los *frenemies* más amados por quienes tienen mas de 30 años: ***Tom y Jerry***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Tom y Jerry reaviva una de las rivalidades más adoradas de la historia. Jerry se muda al hotel más lujoso de Nueva York justo antes del “casamiento del siglo”; la coordinadora de la ceremonia, que está desesperada, no tiene más opción que contratar a Tom para que se encargue de él. Esto desata una batalla entre gato y ratón que amenaza con destruir la carrera de la coordinadora, la ceremonia e incluso quizás el hotel mismo. Pero pronto surge un problema más grave: un empleado ambicioso y diabólico que conspira contra los tres."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Protagonizan **Chloë Grace Moretz** (*Kick-Ass*), **Michael Peña** (*Ant-Man*), con una participación de **Ken Jeong** (*The Hangover*). En la dirección encontramos a **Tim Story** (director de la fallida *Fantastic 4*), y produce **Chris DeFaria** (El mismo de *Ready Player One* y *Lego Movie 2*).\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/02-3.jpg)\n\nLa película mezcla animación con *live-action* y realza las características de los personajes, haciendo que odiemos un poco al ratón **Jerry** y empaticemos más con el gato **Tom** (aclaro porque es posible que nunca sepas cuál es cuál). Tom se gana la vida tocando el piano en *Central Park*, está bien… se hace pasar por ciego para ganar más dinero, pero la intervención de un metiche Jerry termina destruyendo el piano del gato y dejándolo triste y a la deriva. El despreocupado roedor, al no encontrar donde vivir se mete en un lujoso hotel y ahí las cosas se ponen en movimiento.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/04-3.jpg)\n\n**Kayla** (Chloë Grace Moretz) es una nini (ni estudia ni trabaja) que miente en su CV -haciendo que otra persona pierda su trabajo- y queda como ayudante de un gran evento. Jerry es un problema para ese evento, entonces la alianza ocurre.\n\nUna de las cosas que más sorprenden, es que la mayoría de los personajes son mala gente, salvo la novia por casarse, y el dueño del hotel (que está retratado como un idiota bonachón), el resto son tóxicos y tóxicas que con calzador encuentran algo de redención… al estilo cartoon.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/01-3.jpg)\n\nLa unión entre animación y humanos está MUY bien resuelta, similar a *Who Framed Roger Rabbit* (1988) y que le agrega nostalgia al combo; y un verosímil que no intenta ser serio y estructurado sino más lúdico: los humanos y los dibujos conviven y nadie se pregunta cómo y porqué. ¿O es que alguien piensa demasiado sobre cómo se esclavizan y hacen pelear animales entre ellos en *Pokemon*?\n\nTodo se termina sintiendo más como un cortometraje alargado, con una historia de amor tirada de los pelos en la que no llegamos a empatizar nunca con la pareja involucrada. Las situaciones de *slapstick* entre los personajes animados es lo más divertido , pero terminan repitiéndose y no agregándole nada a un mundo que de tan despreocupado podría haberse jugado más.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/03-3.jpg)\n\nTom y Jerry es una película para chicos y chicas, que no le mientan a los padres y madres… nuestra generación la va a encontrar simplona y repetida. AHORA… si queres un poco de nostalgia, o la necesitas porque estás agobiado/a en épocas de pandemia, quizás sea una linda terapia pasarte 90 minutos con tus amigos de la infancia."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "*Warner Bros. Pictures* vuelve a las pantallas, trayendo nuevamente a uno de los dúos más reconocidos del mundo animado. El gato y el ratón, los perseguidores eternos, los *frenemies* más amados por quienes tienen mas de 30 años: ***Tom y Jerry***.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Tom y Jerry reaviva una de las rivalidades más adoradas de la historia. Jerry se muda al hotel más lujoso de Nueva York justo antes del “casamiento del siglo”; la coordinadora de la ceremonia, que está desesperada, no tiene más opción que contratar a Tom para que se encargue de él. Esto desata una batalla entre gato y ratón que amenaza con destruir la carrera de la coordinadora, la ceremonia e incluso quizás el hotel mismo. Pero pronto surge un problema más grave: un empleado ambicioso y diabólico que conspira contra los tres."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Protagonizan **Chloë Grace Moretz** (*Kick-Ass*), **Michael Peña** (*Ant-Man*), con una participación de **Ken Jeong** (*The Hangover*). En la dirección encontramos a **Tim Story** (director de la fallida *Fantastic 4*), y produce **Chris DeFaria** (El mismo de *Ready Player One* y *Lego Movie 2*).\n\n![]({{INLINE_IMAGE:02-3.jpg}})\n\nLa película mezcla animación con *live-action* y realza las características de los personajes, haciendo que odiemos un poco al ratón **Jerry** y empaticemos más con el gato **Tom** (aclaro porque es posible que nunca sepas cuál es cuál). Tom se gana la vida tocando el piano en *Central Park*, está bien… se hace pasar por ciego para ganar más dinero, pero la intervención de un metiche Jerry termina destruyendo el piano del gato y dejándolo triste y a la deriva. El despreocupado roedor, al no encontrar donde vivir se mete en un lujoso hotel y ahí las cosas se ponen en movimiento.\n\n![]({{INLINE_IMAGE:04-3.jpg}})\n\n**Kayla** (Chloë Grace Moretz) es una nini (ni estudia ni trabaja) que miente en su CV -haciendo que otra persona pierda su trabajo- y queda como ayudante de un gran evento. Jerry es un problema para ese evento, entonces la alianza ocurre.\n\nUna de las cosas que más sorprenden, es que la mayoría de los personajes son mala gente, salvo la novia por casarse, y el dueño del hotel (que está retratado como un idiota bonachón), el resto son tóxicos y tóxicas que con calzador encuentran algo de redención… al estilo cartoon.\n\n![]({{INLINE_IMAGE:01-3.jpg}})\n\nLa unión entre animación y humanos está MUY bien resuelta, similar a *Who Framed Roger Rabbit* (1988) y que le agrega nostalgia al combo; y un verosímil que no intenta ser serio y estructurado sino más lúdico: los humanos y los dibujos conviven y nadie se pregunta cómo y porqué. ¿O es que alguien piensa demasiado sobre cómo se esclavizan y hacen pelear animales entre ellos en *Pokemon*?\n\nTodo se termina sintiendo más como un cortometraje alargado, con una historia de amor tirada de los pelos en la que no llegamos a empatizar nunca con la pareja involucrada. Las situaciones de *slapstick* entre los personajes animados es lo más divertido , pero terminan repitiéndose y no agregándole nada a un mundo que de tan despreocupado podría haberse jugado más.\n\n![]({{INLINE_IMAGE:03-3.jpg}})\n\nTom y Jerry es una película para chicos y chicas, que no le mientan a los padres y madres… nuestra generación la va a encontrar simplona y repetida. AHORA… si queres un poco de nostalgia, o la necesitas porque estás agobiado/a en épocas de pandemia, quizás sea una linda terapia pasarte 90 minutos con tus amigos de la infancia."
+        }
+      ]
+    },
+    {
+      "wp_id": 2506,
+      "title": "La Noche Mágica: risa, sangre, asesinatos, baile y Papá Noel",
+      "slug": "la-noche-magica-risa-sangre-asesinatos-baile-y-papa-noel",
+      "originalUrl": "https://elian.neftis.tv/cine/la-noche-magica-risa-sangre-asesinatos-baile-y-papa-noel/",
+      "publishedAt": "2021-03-12T00:26:35.000Z",
+      "createdAt": "2021-03-12T00:26:35.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "cine argentino",
+          "slug": "cine-argentino"
+        },
+        {
+          "name": "gaston portal",
+          "slug": "gaston-portal"
+        },
+        {
+          "name": "la noche magica",
+          "slug": "la-noche-magica"
+        }
+      ],
+      "description": "El regreso a las salas de cine ya es una realidad, y comienzan a llegar los estrenos que se venían cocinando en la parrilla de los cines y que hubo que dejarlos enfriar en el freezer. Una de las primeras películas argentinas que llega acompañando la esperada reapertura de los cines es La Noche Mágica, protagonizada…",
+      "cover": {
+        "filename": "poster-720.jpg",
+        "localPath": "cms/data/uploads/batch-25/poster-720.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/poster-720.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/poster-720.jpg",
+        "alt": "",
+        "bytes": 551499
+      },
+      "inlineImages": [
+        {
+          "filename": "04-1.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/04-1.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/04-1.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/04-1.jpg",
+          "bytes": 298322
+        },
+        {
+          "filename": "01-1.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/01-1.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/01-1.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/01-1.jpg",
+          "bytes": 339369
+        },
+        {
+          "filename": "02-1.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/02-1.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/02-1.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/02-1.jpg",
+          "bytes": 517220
+        },
+        {
+          "filename": "03-1.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/03-1.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/03-1.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/03-1.jpg",
+          "bytes": 430063
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "[et_pb_section admin_label=»section»]\n\n[et_pb_row admin_label=»row»]\n\n[et_pb_column type=»4_4″][et_pb_text admin_label=»Text»]El regreso a las salas de cine ya es una realidad, y comienzan a llegar los estrenos que se venían cocinando en la parrilla de los cines y que hubo que dejarlos enfriar en el freezer. Una de las primeras películas argentinas que llega acompañando la esperada reapertura de los cines es ***La Noche Mágica***, protagonizada por **Natalia Oreiro** y **Diego Peretti**; con dirección de **Gastón Portal**. Una experiencia diferente, un híbrido entre comedia negra, musical, o película turbia europea… un relato que se puede sobre-analizar o disfrutar sin pensar y sorprenderte con lo que pasa.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Nicola (Diego Peretti), un excéntrico ladrón de guante blanco que, como Papá Noel lleva una barba blanca y un gorro rojo, se dispone a realizar un atraco en la víspera de Navidad. Elige una casa de San Isidro, en la que sorprende a Kira (Natalia Oreiro), Juan (Esteban Bigliardi) y a su mejor amigo Cachete (Pablo Rago), en una incómoda e inesperada situación. Nicola procede a esposar a todos los presentes pero el atraco se complica cuando se encuentra con Alicia, la pequeña hija del matrimonio, quien apenas lo ve le extiende una lista de deseos…"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Si uno lee la sinopsis puede pensar que es una suerte de comedia de situaciones con algo de corazón… bueno, diría el Comandante **Ackbar**: «¡Es una trampa!». Cuando arranca el relato vemos a **Kira** fumando un cigarrillo, con un hombre en la cama de su habitación. De ahí pasamos a **Nicola**, que se mete al lujoso complejo en donde se encuentra esta pareja para llevar a cabo un hurto de guante blanco. Pero cuando está por entrar desde el balcón, sale el hombre de la cama a medio vestir que se descubre como un amante de Kira, que salió disparado al llegar **Juan** (el marido) al hogar. Nicola lo obliga a punta de pistola a ayudarlo a llevar a cabo el hurto y arranca el juego.\n\nClaro que al instante descubrimos que **Cachete**, el pata de lana, es en realidad el mejor amigo de Juan. Ya desde ahí podríamos tener una suerte de comedia de enredos europea, medio de **Alex de la Iglesia**, con un ladrón carismático y un entorno que van revelando sus cartas a medida que avanza la historia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/04-1.jpg)\n\nPero no…\n\nPorque alguien toca la puerta, y con total desdén Nicola dispara, matando al instante a quien tocaba: una mujer que parecía la encargada de cuidar el hogar. Ahí la cosa se enturbia cuando el ladrón descubre que hay alguien más en la casa: **Alicia**, la hija del matrimonio. Nicola en lugar de asesinarla, decide cumplirle una lista de deseos. Entonces allí se empiezan a descubrir secretos escondidos que involucran: sexo, homosexualidad, drogas, abusos, violencia de género, violencia doméstica, asesinatos…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/01-1.jpg)\n\nLo que parecía sólo un típico robo a una familia de clase alta argentina, se convierte en una ficción más rica que la muerte de Nisman. Dónde una sexualizada Natalia Oreiro actúa exageradamente como una de las actrices hollywoodenses del cine Noir, Pablo Rago hace de Pablo Rago, Diego Peretti la rompe (y es el único que parece entender COMPLETAMENTE el tono de la película) y Esteban Biligardi sobreactúa teatralmente a un sorete de marido de esos que queres cachetear ni bien conoces.\n\nNo se puede contar mucho para no spoilear, pero cuando crees que ya es mucho: alguien asesina a sangre fría sin remordimiento a otra persona, todxs bailan drogados una canción italiana de los 60s, Kira dice «los pezones no mienten» y besa a quien no debería, la película se ríe / crítica (elija su propia aventura) al servicio doméstico y su relación con quienes contratan, uno pregunta «¿pero vos no eras gay?», alguien camina por las paredes…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/02-1.jpg)\n\nLa noche mágica es una suerte de Frankestein, que se mantiene básicamente por la interpretación cínica pero de buen corazón de Peretti, la belleza hegemónica de Oreiro (que se anima a algo parecido a la desnudez) y por el constante volanteo a un lado del otro de la ruta mientras vas manejando en el relato. No se aconseja cerrar un segundo los ojos, porque no sabes qué te vas a encontrar…\n\nEl final, que medio se va adivinando a medida que conoces a los personajes, termina sellando una pregunta en quien miró completa la película «¿por qué no tomaron un sólo camino y lo alimentaron?». Con situaciones divertidas, otras muy efectivas de humor negro, momentos de *cringe* extremo, otras tantas situaciones fallidas y un número musical sacado de la galera, ***La Noche Mágica*** es un extraño batido *milkshake* de mil ideas que al mezclarlas pierden su sabor.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/03-1.jpg)\n\n[/et_pb_text][/et_pb_column]\n\n[/et_pb_row]\n\n[/et_pb_section]"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "[et_pb_section admin_label=»section»]\n\n[et_pb_row admin_label=»row»]\n\n[et_pb_column type=»4_4″][et_pb_text admin_label=»Text»]El regreso a las salas de cine ya es una realidad, y comienzan a llegar los estrenos que se venían cocinando en la parrilla de los cines y que hubo que dejarlos enfriar en el freezer. Una de las primeras películas argentinas que llega acompañando la esperada reapertura de los cines es ***La Noche Mágica***, protagonizada por **Natalia Oreiro** y **Diego Peretti**; con dirección de **Gastón Portal**. Una experiencia diferente, un híbrido entre comedia negra, musical, o película turbia europea… un relato que se puede sobre-analizar o disfrutar sin pensar y sorprenderte con lo que pasa.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Nicola (Diego Peretti), un excéntrico ladrón de guante blanco que, como Papá Noel lleva una barba blanca y un gorro rojo, se dispone a realizar un atraco en la víspera de Navidad. Elige una casa de San Isidro, en la que sorprende a Kira (Natalia Oreiro), Juan (Esteban Bigliardi) y a su mejor amigo Cachete (Pablo Rago), en una incómoda e inesperada situación. Nicola procede a esposar a todos los presentes pero el atraco se complica cuando se encuentra con Alicia, la pequeña hija del matrimonio, quien apenas lo ve le extiende una lista de deseos…"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Si uno lee la sinopsis puede pensar que es una suerte de comedia de situaciones con algo de corazón… bueno, diría el Comandante **Ackbar**: «¡Es una trampa!». Cuando arranca el relato vemos a **Kira** fumando un cigarrillo, con un hombre en la cama de su habitación. De ahí pasamos a **Nicola**, que se mete al lujoso complejo en donde se encuentra esta pareja para llevar a cabo un hurto de guante blanco. Pero cuando está por entrar desde el balcón, sale el hombre de la cama a medio vestir que se descubre como un amante de Kira, que salió disparado al llegar **Juan** (el marido) al hogar. Nicola lo obliga a punta de pistola a ayudarlo a llevar a cabo el hurto y arranca el juego.\n\nClaro que al instante descubrimos que **Cachete**, el pata de lana, es en realidad el mejor amigo de Juan. Ya desde ahí podríamos tener una suerte de comedia de enredos europea, medio de **Alex de la Iglesia**, con un ladrón carismático y un entorno que van revelando sus cartas a medida que avanza la historia.\n\n![]({{INLINE_IMAGE:04-1.jpg}})\n\nPero no…\n\nPorque alguien toca la puerta, y con total desdén Nicola dispara, matando al instante a quien tocaba: una mujer que parecía la encargada de cuidar el hogar. Ahí la cosa se enturbia cuando el ladrón descubre que hay alguien más en la casa: **Alicia**, la hija del matrimonio. Nicola en lugar de asesinarla, decide cumplirle una lista de deseos. Entonces allí se empiezan a descubrir secretos escondidos que involucran: sexo, homosexualidad, drogas, abusos, violencia de género, violencia doméstica, asesinatos…\n\n![]({{INLINE_IMAGE:01-1.jpg}})\n\nLo que parecía sólo un típico robo a una familia de clase alta argentina, se convierte en una ficción más rica que la muerte de Nisman. Dónde una sexualizada Natalia Oreiro actúa exageradamente como una de las actrices hollywoodenses del cine Noir, Pablo Rago hace de Pablo Rago, Diego Peretti la rompe (y es el único que parece entender COMPLETAMENTE el tono de la película) y Esteban Biligardi sobreactúa teatralmente a un sorete de marido de esos que queres cachetear ni bien conoces.\n\nNo se puede contar mucho para no spoilear, pero cuando crees que ya es mucho: alguien asesina a sangre fría sin remordimiento a otra persona, todxs bailan drogados una canción italiana de los 60s, Kira dice «los pezones no mienten» y besa a quien no debería, la película se ríe / crítica (elija su propia aventura) al servicio doméstico y su relación con quienes contratan, uno pregunta «¿pero vos no eras gay?», alguien camina por las paredes…\n\n![]({{INLINE_IMAGE:02-1.jpg}})\n\nLa noche mágica es una suerte de Frankestein, que se mantiene básicamente por la interpretación cínica pero de buen corazón de Peretti, la belleza hegemónica de Oreiro (que se anima a algo parecido a la desnudez) y por el constante volanteo a un lado del otro de la ruta mientras vas manejando en el relato. No se aconseja cerrar un segundo los ojos, porque no sabes qué te vas a encontrar…\n\nEl final, que medio se va adivinando a medida que conoces a los personajes, termina sellando una pregunta en quien miró completa la película «¿por qué no tomaron un sólo camino y lo alimentaron?». Con situaciones divertidas, otras muy efectivas de humor negro, momentos de *cringe* extremo, otras tantas situaciones fallidas y un número musical sacado de la galera, ***La Noche Mágica*** es un extraño batido *milkshake* de mil ideas que al mezclarlas pierden su sabor.\n\n![]({{INLINE_IMAGE:03-1.jpg}})\n\n[/et_pb_text][/et_pb_column]\n\n[/et_pb_row]\n\n[/et_pb_section]"
+        }
+      ]
+    },
+    {
+      "wp_id": 2515,
+      "title": "Akelarre: toda bruja es política",
+      "slug": "akelarre-toda-bruja-es-politica",
+      "originalUrl": "https://elian.neftis.tv/cine/akelarre-toda-bruja-es-politica/",
+      "publishedAt": "2021-03-11T22:24:08.000Z",
+      "createdAt": "2021-03-11T22:24:08.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "akelarre",
+          "slug": "akelarre"
+        },
+        {
+          "name": "Daniel Fanego",
+          "slug": "daniel-fanego"
+        },
+        {
+          "name": "españa",
+          "slug": "espana"
+        },
+        {
+          "name": "Pablo Agüero",
+          "slug": "pablo-aguero"
+        }
+      ],
+      "description": "Esta semana se estrena en salas, en CineAr y en Netflix Akelarre, la última película del director Pablo Agüero. Seleccionada en la Quinzaine des réalisateurs de la 73° edición del Festival de Cannes, Akelarre tuvo su premiere internacional en la Competencia Oficial de la 68° edición del Festival Internacional de Cine de San Sebastián y,…",
+      "cover": {
+        "filename": "poster-720-1.jpg",
+        "localPath": "cms/data/uploads/batch-25/poster-720-1.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/poster-720-1.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/poster-720-1.jpg",
+        "alt": "",
+        "bytes": 612165
+      },
+      "inlineImages": [
+        {
+          "filename": "04-2.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/04-2.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/04-2.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/04-2.jpg",
+          "bytes": 669793
+        },
+        {
+          "filename": "01-2.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/01-2.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/01-2.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/01-2.jpg",
+          "bytes": 553744
+        },
+        {
+          "filename": "03-2.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/03-2.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/03-2.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/03-2.jpg",
+          "bytes": 303830
+        },
+        {
+          "filename": "02-2.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/02-2.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/02-2.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/02-2.jpg",
+          "bytes": 581109
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Esta semana se estrena en salas, en *CineAr* y en *Netflix **Akelarre***, la última película del director **Pablo Agüero**. Seleccionada en la *Quinzaine des réalisateurs* de la 73° edición del *Festival de Cannes*, Akelarre tuvo su premiere internacional en la Competencia Oficial de la 68° edición del *Festival Internacional de Cine de San Sebastián* y, con 9 nominaciones, es actualmente la segunda película más nominada a los premios *Goya* de este año.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "País Vasco, 1609. Los hombres de la región se han ido a la mar. Ana participa en una fiesta en el bosque con otras chicas de la aldea. El juez Rostegui, encomendado por el Rey para purificar la región, las arresta y acusa de brujería. Decide hacer lo necesario para que confiesen lo que saben sobre el akelarre, ceremonia mágica durante la cual supuestamente el Diablo inicia a sus servidoras y se aparea con ellas."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En 1609, el juez **Pierre Rosteguy de Lancre** recorrió el País Vasco francés interrogando a centenares de personas y condenando a decenas de mujeres a la hoguera por supuestos actos de brujería. Luego relató su experiencia en el libro “Tratado de la inconstancia de los malos ángeles y demonios”. En esos textos barrocos y alucinados, Pierre Rosteguy de Lancre dio forma al mito del «*sabbat de las brujas*» (en lengua vasca: akelarre) que influyó a jueces y luego a artistas durante siglos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/04-2.jpg)\n\nLo que Pablo Agüero lleva a cabo es una suerte de re-visita al mundo de la caza de brujas, metiéndose en el mundo de las mujeres y escuchando su voz en ese proceso. A la vez, desnudando parte de la verdadera razón de este exterminio: los hombres y sus ansias por el control. Co-producción entre Argentina y España, hablada en Español y Euskera, Akelarre va recorriendo la desesperación, la entrega, el miedo, la aceptación, la venganza, la falta de acreditación ante la injustica… todo y cada uno de los procesos que viven un grupo de mujeres que sin entender que sucede se ven sumidas en un juicio del que no entienden las acusaciones.\n\nUn híbrido entre la *The Reckoning* (2020) de **Neil Marshall**, con un poco de *The VVitch: A New-England Folktale* (2015) de **Robert Eggers**; Akelarre termina dejando de lado lo espectacular de meterse en un momento histórico sucio, ruin y ruidoso como es el de la Edad Media con sus leyendas y floklore, para convertirse en un relato intimista sobre lo que le sucede a personas (en este caso particular, mujeres) que se ven privadas de sus derechos sin entender el porqué. En este punto, me recordó mucho a *Crónica de una fuga* (2006) de **Israel Adrián Caetano** y terminó llevándome a un lugar muy oscuro de nuestra historia reciente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/01-2.jpg)\n\nLas actuaciones femeninas son la razón de ser (especialmente la bellísima **Ana**, interpretada por **Amaia Aberasturi**), además del villano **Rostegui** (**Alex Brendemühl**). Entre los protagonistas aparece el argentino **Daniel Fanego**, que de tan taciturno y apocado se termina quedando escondido detrás de las velas y la oscuridad de los escenarios.\n\nLa película tiene un trabajo de arte y vestuario de alto nivel, y utiliza muy bien el trabajo fotográfico para meternos en un mundo donde no existe la luz eléctrica.\n\nSin embargo, el hecho de tener largas escenas de conversaciones y juicios, con lugares que se repiten para ayudar a sentir lo cíclico del encierro, Akelarre se termina sintiendo muy teatral. Hacia el final dispara un poco, con una escena que parece un musical de disney macabro y que demuestra cómo los hombres siempre terminan siendo hombres. La empatía, el acompañamiento, las vacilaciones, la fuerza… cada uno de los elementos femeninos en pugna en épocas de deconstrucción están presentes en un relato demasiado actual para desarrollarse en 1600.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/03-2.jpg)\n\nAkelarre es un espectáculo basado en la actuación, un cine político que aprovecha una coyuntura histórica de persecución y asesinato de las mujeres, una situación amparada por los grandes poderes fácticos y sin tener quien las proteja. Porque bien sabemos qué cómo dice el villano «No hay nada más peligroso que una mujer que baila», una que lucha, que caga frente a una iglesia, que pone el cuerpo en la calle por sus convicciones… Menos mal que todo cambió en estos 500 años.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/02-2.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Esta semana se estrena en salas, en *CineAr* y en *Netflix **Akelarre***, la última película del director **Pablo Agüero**. Seleccionada en la *Quinzaine des réalisateurs* de la 73° edición del *Festival de Cannes*, Akelarre tuvo su premiere internacional en la Competencia Oficial de la 68° edición del *Festival Internacional de Cine de San Sebastián* y, con 9 nominaciones, es actualmente la segunda película más nominada a los premios *Goya* de este año.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "País Vasco, 1609. Los hombres de la región se han ido a la mar. Ana participa en una fiesta en el bosque con otras chicas de la aldea. El juez Rostegui, encomendado por el Rey para purificar la región, las arresta y acusa de brujería. Decide hacer lo necesario para que confiesen lo que saben sobre el akelarre, ceremonia mágica durante la cual supuestamente el Diablo inicia a sus servidoras y se aparea con ellas."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "En 1609, el juez **Pierre Rosteguy de Lancre** recorrió el País Vasco francés interrogando a centenares de personas y condenando a decenas de mujeres a la hoguera por supuestos actos de brujería. Luego relató su experiencia en el libro “Tratado de la inconstancia de los malos ángeles y demonios”. En esos textos barrocos y alucinados, Pierre Rosteguy de Lancre dio forma al mito del «*sabbat de las brujas*» (en lengua vasca: akelarre) que influyó a jueces y luego a artistas durante siglos.\n\n![]({{INLINE_IMAGE:04-2.jpg}})\n\nLo que Pablo Agüero lleva a cabo es una suerte de re-visita al mundo de la caza de brujas, metiéndose en el mundo de las mujeres y escuchando su voz en ese proceso. A la vez, desnudando parte de la verdadera razón de este exterminio: los hombres y sus ansias por el control. Co-producción entre Argentina y España, hablada en Español y Euskera, Akelarre va recorriendo la desesperación, la entrega, el miedo, la aceptación, la venganza, la falta de acreditación ante la injustica… todo y cada uno de los procesos que viven un grupo de mujeres que sin entender que sucede se ven sumidas en un juicio del que no entienden las acusaciones.\n\nUn híbrido entre la *The Reckoning* (2020) de **Neil Marshall**, con un poco de *The VVitch: A New-England Folktale* (2015) de **Robert Eggers**; Akelarre termina dejando de lado lo espectacular de meterse en un momento histórico sucio, ruin y ruidoso como es el de la Edad Media con sus leyendas y floklore, para convertirse en un relato intimista sobre lo que le sucede a personas (en este caso particular, mujeres) que se ven privadas de sus derechos sin entender el porqué. En este punto, me recordó mucho a *Crónica de una fuga* (2006) de **Israel Adrián Caetano** y terminó llevándome a un lugar muy oscuro de nuestra historia reciente.\n\n![]({{INLINE_IMAGE:01-2.jpg}})\n\nLas actuaciones femeninas son la razón de ser (especialmente la bellísima **Ana**, interpretada por **Amaia Aberasturi**), además del villano **Rostegui** (**Alex Brendemühl**). Entre los protagonistas aparece el argentino **Daniel Fanego**, que de tan taciturno y apocado se termina quedando escondido detrás de las velas y la oscuridad de los escenarios.\n\nLa película tiene un trabajo de arte y vestuario de alto nivel, y utiliza muy bien el trabajo fotográfico para meternos en un mundo donde no existe la luz eléctrica.\n\nSin embargo, el hecho de tener largas escenas de conversaciones y juicios, con lugares que se repiten para ayudar a sentir lo cíclico del encierro, Akelarre se termina sintiendo muy teatral. Hacia el final dispara un poco, con una escena que parece un musical de disney macabro y que demuestra cómo los hombres siempre terminan siendo hombres. La empatía, el acompañamiento, las vacilaciones, la fuerza… cada uno de los elementos femeninos en pugna en épocas de deconstrucción están presentes en un relato demasiado actual para desarrollarse en 1600.\n\n![]({{INLINE_IMAGE:03-2.jpg}})\n\nAkelarre es un espectáculo basado en la actuación, un cine político que aprovecha una coyuntura histórica de persecución y asesinato de las mujeres, una situación amparada por los grandes poderes fácticos y sin tener quien las proteja. Porque bien sabemos qué cómo dice el villano «No hay nada más peligroso que una mujer que baila», una que lucha, que caga frente a una iglesia, que pone el cuerpo en la calle por sus convicciones… Menos mal que todo cambió en estos 500 años.\n\n![]({{INLINE_IMAGE:02-2.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2497,
+      "title": "La Leyenda de La Viuda: El Proyecto de la Bruja Blair rusa",
+      "slug": "la-leyenda-de-la-viuda-el-proyecto-de-la-bruja-blair-rusa",
+      "originalUrl": "https://elian.neftis.tv/cine/la-leyenda-de-la-viuda-el-proyecto-de-la-bruja-blair-rusa/",
+      "publishedAt": "2021-03-11T20:04:48.000Z",
+      "createdAt": "2021-03-11T20:04:48.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Ivan Minin",
+          "slug": "ivan-minin"
+        },
+        {
+          "name": "la leyenda de la viuda",
+          "slug": "la-leyenda-de-la-viuda"
+        },
+        {
+          "name": "la viuda",
+          "slug": "la-viuda"
+        },
+        {
+          "name": "rusia",
+          "slug": "rusia"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "The Blair Witch Project",
+          "slug": "the-blair-witch-project"
+        }
+      ],
+      "description": "Hace unas pocas semanas se estrenó en cines de Argentina Invasión: el fin de los tiempos, una película de ciencia ficción rusa que acompaña una nueva ola que viene desde la zona de Sputnik V, pero que en este caso se siente más como un relato occidentalizado que una nueva manera de contar historias. Este…",
+      "cover": {
+        "filename": "widow-horizontal-720.jpg",
+        "localPath": "cms/data/uploads/batch-25/widow-horizontal-720.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/widow-horizontal-720.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/widow-horizontal-720.jpg",
+        "alt": "",
+        "bytes": 839630
+      },
+      "inlineImages": [
+        {
+          "filename": "02.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/02.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/02.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/02.jpg",
+          "bytes": 751781
+        },
+        {
+          "filename": "01.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/01.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/01.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/01.jpg",
+          "bytes": 352771
+        },
+        {
+          "filename": "04.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/04.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/04.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/04.jpg",
+          "bytes": 388244
+        },
+        {
+          "filename": "03.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/03/03.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/03.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/03.jpg",
+          "bytes": 775376
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Hace unas pocas semanas se estrenó en cines de Argentina *Invasión: el fin de los tiempos*, una película de ciencia ficción rusa que acompaña una nueva ola que viene desde la zona de Sputnik V, pero que en este caso se siente más como un relato occidentalizado que una nueva manera de contar historias. Este jueves se estrena en salas Argentinas: ***La Leyenda de La Viuda***.\n\n¿De qué va la película?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En una zona densamente boscosa al norte de San Petersburgo, la gente ha estado desapareciendo durante tres décadas y los pocos cadáveres encontrados estaban desnudos. El 14 de octubre de 2017, un equipo de voluntarios salió al bosque en busca de un adolescente desaparecido. Pronto, se perdió toda comunicación con ellos. Los lugareños creen que fueron capturados por el mismo espíritu oscuro que se llevó a los demás, a quien llaman La Viuda."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Llamada ***The Widow*** en su nombre internacional y ***Vdova*** en su Rusia natal, establece su sensación terrorífica en el hecho de basarse en hechos reales, ficcionalizados a través de un grupo de rescatistas que quedan varados en ese bosque maldito de San Petersburgo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/02.jpg)\n\n**Ivan Minin**, el director, presenta su ópera prima con una estructura muy similar a *The Blair Witch Project* (*El Proyecto de la Bruja Blair*, 1999), comenzando con una placa negra avisando que lo que vamos a ver se basa en «hechos reales» (en realidad sobre lo que cuenta la localía) para luego ir hacia una ficción documentada a través de una reportera que utiliza *gadgets* audiovisuales que serán muy convenientes para la trama.\n\nUn grupo variopinto de rescatistas, que están en el medio de una práctica realista sobre accidentes en cuevas, y que tienen que encargarse de la desaparición de unxs jóvenes en el bosque, van a comenzar a sentir que hay algo que no está bien en ese bosque durante las noches, cómo cuando encuentran a una señora moribunda que les maldice por salvarle la vida y les augura que «no saldrán con vida del bosque, ella no los dejará».\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/01.jpg)\n\nA diferencia de Blair Witch, el dispositivo se encarga de armar planos en gran calidad y cinematográficos que nos despegan de esa idea de «grabación amateur» y que serían algo más cercano a REC (2007), con ese aire de amateurismo pero composiciones perfectas que son físicamente imposibles de lograr y mantener en el tiempo. La desesperación de los personajes no termina de hacerse corpórea, ya que la película está doblada al inglés; a pesar que los actores de doblaje son profesionales, uno directamente no empatiza al ver que la boca y el sonido dicen cosas diferentes, y que la actuación nunca fue vivida, de tal manera que nunca se puede encarnar apropiadamente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/04.jpg)\n\nLa figura del bosque, la oscuridad, la niebla, lo que hay fuera de campo funciona fuertemente y es lo más efectivo de la película. El elemento del ramo de pasto que oculta objetos, personas o a la viuda en cuestión se mimetiza tanto con el espacio que nos hace pensar que puede estar en cualquier lugar esperando para atacar. Uno a uno los personajes van cayendo, descubriendo con horror que no solo la presencia puede asesinarte… también el bosque. Y algunas muertes tienen buenas ideas, pero les falta mejor desarrollo en la puesta de escena para que sean mas efectivas.\n\nLa explicación termina siendo medio inconducente y para el tercer acto pasamos de Blair Witch a The Ring (2002), intentando buscarle una justificación y una vuelta de tuerca a la figura mítica de La Viuda. ¿Hace falta? ¿No suma más tener un halo de misticismo, entender que las figuras que se esconden en el rabillo del ojo no tienen mas explicación que el mal por el mal mismo?\n\nLa Leyenda de La Viuda llega tarde, se parece a películas que ya vimos varias veces para el o la consumidora más hardcore del cine de género. Ahora bien, si no sos de ir al cine a ver este tipo de películas… sentarte en la sala, que las luces se apaguen y arranque una de terror rusa puede ser una experiencia bastante reveladora. O asesina.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/03.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Hace unas pocas semanas se estrenó en cines de Argentina *Invasión: el fin de los tiempos*, una película de ciencia ficción rusa que acompaña una nueva ola que viene desde la zona de Sputnik V, pero que en este caso se siente más como un relato occidentalizado que una nueva manera de contar historias. Este jueves se estrena en salas Argentinas: ***La Leyenda de La Viuda***.\n\n¿De qué va la película?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En una zona densamente boscosa al norte de San Petersburgo, la gente ha estado desapareciendo durante tres décadas y los pocos cadáveres encontrados estaban desnudos. El 14 de octubre de 2017, un equipo de voluntarios salió al bosque en busca de un adolescente desaparecido. Pronto, se perdió toda comunicación con ellos. Los lugareños creen que fueron capturados por el mismo espíritu oscuro que se llevó a los demás, a quien llaman La Viuda."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Llamada ***The Widow*** en su nombre internacional y ***Vdova*** en su Rusia natal, establece su sensación terrorífica en el hecho de basarse en hechos reales, ficcionalizados a través de un grupo de rescatistas que quedan varados en ese bosque maldito de San Petersburgo.\n\n![]({{INLINE_IMAGE:02.jpg}})\n\n**Ivan Minin**, el director, presenta su ópera prima con una estructura muy similar a *The Blair Witch Project* (*El Proyecto de la Bruja Blair*, 1999), comenzando con una placa negra avisando que lo que vamos a ver se basa en «hechos reales» (en realidad sobre lo que cuenta la localía) para luego ir hacia una ficción documentada a través de una reportera que utiliza *gadgets* audiovisuales que serán muy convenientes para la trama.\n\nUn grupo variopinto de rescatistas, que están en el medio de una práctica realista sobre accidentes en cuevas, y que tienen que encargarse de la desaparición de unxs jóvenes en el bosque, van a comenzar a sentir que hay algo que no está bien en ese bosque durante las noches, cómo cuando encuentran a una señora moribunda que les maldice por salvarle la vida y les augura que «no saldrán con vida del bosque, ella no los dejará».\n\n![]({{INLINE_IMAGE:01.jpg}})\n\nA diferencia de Blair Witch, el dispositivo se encarga de armar planos en gran calidad y cinematográficos que nos despegan de esa idea de «grabación amateur» y que serían algo más cercano a REC (2007), con ese aire de amateurismo pero composiciones perfectas que son físicamente imposibles de lograr y mantener en el tiempo. La desesperación de los personajes no termina de hacerse corpórea, ya que la película está doblada al inglés; a pesar que los actores de doblaje son profesionales, uno directamente no empatiza al ver que la boca y el sonido dicen cosas diferentes, y que la actuación nunca fue vivida, de tal manera que nunca se puede encarnar apropiadamente.\n\n![]({{INLINE_IMAGE:04.jpg}})\n\nLa figura del bosque, la oscuridad, la niebla, lo que hay fuera de campo funciona fuertemente y es lo más efectivo de la película. El elemento del ramo de pasto que oculta objetos, personas o a la viuda en cuestión se mimetiza tanto con el espacio que nos hace pensar que puede estar en cualquier lugar esperando para atacar. Uno a uno los personajes van cayendo, descubriendo con horror que no solo la presencia puede asesinarte… también el bosque. Y algunas muertes tienen buenas ideas, pero les falta mejor desarrollo en la puesta de escena para que sean mas efectivas.\n\nLa explicación termina siendo medio inconducente y para el tercer acto pasamos de Blair Witch a The Ring (2002), intentando buscarle una justificación y una vuelta de tuerca a la figura mítica de La Viuda. ¿Hace falta? ¿No suma más tener un halo de misticismo, entender que las figuras que se esconden en el rabillo del ojo no tienen mas explicación que el mal por el mal mismo?\n\nLa Leyenda de La Viuda llega tarde, se parece a películas que ya vimos varias veces para el o la consumidora más hardcore del cine de género. Ahora bien, si no sos de ir al cine a ver este tipo de películas… sentarte en la sala, que las luces se apaguen y arranque una de terror rusa puede ser una experiencia bastante reveladora. O asesina.\n\n![]({{INLINE_IMAGE:03.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2488,
+      "title": "Invasión: el fin de los tiempos, sci-fi del otro lado del mundo occidental",
+      "slug": "invasion-el-fin-de-los-tiempos-sci-fi-del-otro-lado-del-mundo-occidental",
+      "originalUrl": "https://elian.neftis.tv/cine/invasion-el-fin-de-los-tiempos-sci-fi-del-otro-lado-del-mundo-occidental/",
+      "publishedAt": "2021-01-21T19:58:29.000Z",
+      "createdAt": "2021-01-21T19:58:29.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Fedor Bondarchuk",
+          "slug": "fedor-bondarchuk"
+        },
+        {
+          "name": "Invasión: el fin de los tiempos",
+          "slug": "invasion-el-fin-de-los-tiempos"
+        },
+        {
+          "name": "Vtorzhenie",
+          "slug": "vtorzhenie"
+        }
+      ],
+      "description": "Vtorzhenie, su nombre original en ruso, es otra apuesta más del cine de ciencia ficción made in Rusia que está teniendo algunos referentes que llegan a nuestras costas. El año pasado fue Koma (dirigida por Nikita Argunov, con mucho de fantasía) y también Sputnik (dirigida por Egor Abramenko, y que tendrá estreno pronto en Argentina) quienes pusieron…",
+      "cover": {
+        "filename": "Invasi-n_arte-horizontal-1.jpg",
+        "localPath": "cms/data/uploads/batch-25/Invasi-n_arte-horizontal-1.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/01/Invasión_arte-horizontal-1.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Invasi-n_arte-horizontal-1.jpg",
+        "alt": "",
+        "bytes": 289216
+      },
+      "inlineImages": [
+        {
+          "filename": "INVASION_TRL1_V01_GRD_V05_FOR_PRESSA_BRIGHT_088577.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/01/INVASION_TRL1_V01_GRD_V05_FOR_PRESSA_BRIGHT_088577.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/INVASION_TRL1_V01_GRD_V05_FOR_PRESSA_BRIGHT_088577.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/INVASION_TRL1_V01_GRD_V05_FOR_PRESSA_BRIGHT_088577.jpg",
+          "bytes": 113069
+        },
+        {
+          "filename": "INVASION_TRL1_V01_GRD_V05_FOR_PRESSA_BRIGHT_086565.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/01/INVASION_TRL1_V01_GRD_V05_FOR_PRESSA_BRIGHT_086565.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/INVASION_TRL1_V01_GRD_V05_FOR_PRESSA_BRIGHT_086565.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/INVASION_TRL1_V01_GRD_V05_FOR_PRESSA_BRIGHT_086565.jpg",
+          "bytes": 206211
+        },
+        {
+          "filename": "Photo_20191126_079631.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/01/Photo_20191126_079631.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Photo_20191126_079631.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/Photo_20191126_079631.jpg",
+          "bytes": 107658
+        },
+        {
+          "filename": "11111111.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2021/01/11111111.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/11111111.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/11111111.jpg",
+          "bytes": 153352
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "***Vtorzhenie***, su nombre original en ruso, es otra apuesta más del cine de ciencia ficción *made in* Rusia que está teniendo algunos referentes que llegan a nuestras costas. El año pasado fue *Koma* (dirigida por **Nikita Argunov**, con mucho de fantasía) y también *Sputnik* (dirigida por **Egor Abramenko**, y que tendrá estreno pronto en Argentina) quienes pusieron en la palestra una suerte de películas blockbuster desde la zona del Kremlin. Incluso, quienes tuvimos la oportunidad, en el **Festival Buenos Aires Rojo Sangre** se proyectó *The Times Guardians* (dirigida por **Alexey Telnov**) donde el fantástico ruso se vistió de película festivalera.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/INVASION_TRL1_V01_GRD_V05_FOR_PRESSA_BRIGHT_088577.jpg)\n\nEn este caso, **Fedor Bondarchuk** vuelve a dirigir esta saga que tuvo una primera parte en 2017 llamada *Prityazhenie* (*Attraction*, su nombre en inglés) que fue un éxito gigantesco en su país de origen y engendró esta continuación que se desarrolla tres años después y continúa indagando en los personajes que conocimos y en el mundo que cambió luego de la llegada de los extraterrestres. ¿Pero de qué va Invasión?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El accidente de una nave extraterrestre dividió las vidas en un «antes» y un «después». Una chica común de la ciudad de Moscú, Yuliya Lebedeva (Irina Starshenbaum), se ve obligada a aceptar el papel de rata de laboratorio, siendo la única persona que tuvo contacto con el extraterrestre. Tratando de comprender la naturaleza de la fuerza creciendo dentro suyo, el ejército y los científicos están dividiendo sus sentimientos y emociones en átomos. Los poderes sobrenaturales de Yuliya no son lo único que aterroriza a los habitantes de la Tierra.\n\nNuestro planeta está bajo amenaza de una invasión inminente. La única forma de ganar este conflicto que se avecina es seguir siendo humanos.\n\nCuando todos están obligados a tomar una decisión de la que depende la salvación de la Humanidad, el amor, la lealtad y la misericordia pueden volverse incluso más fuertes que el poder despiadado de una tecnología alienígena."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/INVASION_TRL1_V01_GRD_V05_FOR_PRESSA_BRIGHT_086565.jpg)\n\nPorque claro, equipo que gana no se toca… y si la primera parte fue un éxito hay que capitalizar y volver. Los aliens se habían retirado, pero dejaron cosas a su paso. Si no viste la primera parte, al principio hay un pequeño resumen para que te pongas al día, pero tampoco es tan complicado. Si viste *Dia de la Independencia: Contrataque* (*Independence Day: Resurgence*, 2016) vas a sentir algo parecido: el gobierno y los militares están tratando de entender la tecnología para estar preparados para lo que viene.\n\nPero al igual que la primera parte, no todo es tiros y cosha golda. Las implicancias filosóficas están a la orden del día, y los personajes una y otra vez van a tener conversaciones que hacen parecer a *Dawson´s Creek* un conversatorio trivial (?). ¿Pero esto hace que no haya escenas de acción? ¡No! En las mas de dos horas de película vamos a tener persecuciones, peleas al estilo Matrix, más persecuciones y muchos buenos efectos visuales. Además algunas discusiones necesarias sobre la tecnología, el uso de las comunicaciones y el agua.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Photo_20191126_079631.jpg)\n\nSiempre es bueno encontrar nuevas maneras de encarar los relatos, y además de mostrar que hay una industria incipiente en los fantástico (tanto que uno de los protagonistas de acá también lo es en Koma), algo diferente a lo que estamos acostumbrados a ver y que ADEMÁS abre al juego a las salas de cine de volver a proyectar aliens y destrucciones en sus pantallas, sobre todo para el final donde es algo espectacular para ver comiendo pochoclo.\n\nSí, ***Invasión: el fin de los tiempos*** será estrenada en cines en el país y no podemos más de contentos. Para quienes tengan la fortuna de poder volver a una sala (con todos sus protocolos, obviamente) desde acá les pedimos que la disfruten y nos cuenten. Aquí la lista de los cines:\n\nSALAS DE EXHIBICIÓN:\n\nHoyts Patio Olmos\n\nHoyts Nuevo Centro\n\nShowcase Cordoba\n\nShowcase Villa Allende\n\nCine Rio Grande\n\nAnnuar Jujuy\n\nAlfa Jujuy\n\nBoulevard Gualeguay\n\nLas Tipas Jesus Maria\n\nHolliday Carlos Paz\n\nColon Entre Rios\n\nLas Tipas, Morteros\n\nOdeon Concordia\n\nDucal Rivadavia\n\nConcepcion del Uruguay\n\nGualeguaychu\n\nChajari, Entre Rios\n\nAutocine Mar del Plata\n\nCervantes Mendoza\n\nColiseo Trelew\n\nLas Tipas Jesus Maria\n\nColon Punta Alta\n\nAuditoryum Puerto Madryn\n\nPalpala\n\nColon Entre Ríos\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/11111111.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "***Vtorzhenie***, su nombre original en ruso, es otra apuesta más del cine de ciencia ficción *made in* Rusia que está teniendo algunos referentes que llegan a nuestras costas. El año pasado fue *Koma* (dirigida por **Nikita Argunov**, con mucho de fantasía) y también *Sputnik* (dirigida por **Egor Abramenko**, y que tendrá estreno pronto en Argentina) quienes pusieron en la palestra una suerte de películas blockbuster desde la zona del Kremlin. Incluso, quienes tuvimos la oportunidad, en el **Festival Buenos Aires Rojo Sangre** se proyectó *The Times Guardians* (dirigida por **Alexey Telnov**) donde el fantástico ruso se vistió de película festivalera.\n\n![]({{INLINE_IMAGE:INVASION_TRL1_V01_GRD_V05_FOR_PRESSA_BRIGHT_088577.jpg}})\n\nEn este caso, **Fedor Bondarchuk** vuelve a dirigir esta saga que tuvo una primera parte en 2017 llamada *Prityazhenie* (*Attraction*, su nombre en inglés) que fue un éxito gigantesco en su país de origen y engendró esta continuación que se desarrolla tres años después y continúa indagando en los personajes que conocimos y en el mundo que cambió luego de la llegada de los extraterrestres. ¿Pero de qué va Invasión?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El accidente de una nave extraterrestre dividió las vidas en un «antes» y un «después». Una chica común de la ciudad de Moscú, Yuliya Lebedeva (Irina Starshenbaum), se ve obligada a aceptar el papel de rata de laboratorio, siendo la única persona que tuvo contacto con el extraterrestre. Tratando de comprender la naturaleza de la fuerza creciendo dentro suyo, el ejército y los científicos están dividiendo sus sentimientos y emociones en átomos. Los poderes sobrenaturales de Yuliya no son lo único que aterroriza a los habitantes de la Tierra.\n\nNuestro planeta está bajo amenaza de una invasión inminente. La única forma de ganar este conflicto que se avecina es seguir siendo humanos.\n\nCuando todos están obligados a tomar una decisión de la que depende la salvación de la Humanidad, el amor, la lealtad y la misericordia pueden volverse incluso más fuertes que el poder despiadado de una tecnología alienígena."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:INVASION_TRL1_V01_GRD_V05_FOR_PRESSA_BRIGHT_086565.jpg}})\n\nPorque claro, equipo que gana no se toca… y si la primera parte fue un éxito hay que capitalizar y volver. Los aliens se habían retirado, pero dejaron cosas a su paso. Si no viste la primera parte, al principio hay un pequeño resumen para que te pongas al día, pero tampoco es tan complicado. Si viste *Dia de la Independencia: Contrataque* (*Independence Day: Resurgence*, 2016) vas a sentir algo parecido: el gobierno y los militares están tratando de entender la tecnología para estar preparados para lo que viene.\n\nPero al igual que la primera parte, no todo es tiros y cosha golda. Las implicancias filosóficas están a la orden del día, y los personajes una y otra vez van a tener conversaciones que hacen parecer a *Dawson´s Creek* un conversatorio trivial (?). ¿Pero esto hace que no haya escenas de acción? ¡No! En las mas de dos horas de película vamos a tener persecuciones, peleas al estilo Matrix, más persecuciones y muchos buenos efectos visuales. Además algunas discusiones necesarias sobre la tecnología, el uso de las comunicaciones y el agua.\n\n![]({{INLINE_IMAGE:Photo_20191126_079631.jpg}})\n\nSiempre es bueno encontrar nuevas maneras de encarar los relatos, y además de mostrar que hay una industria incipiente en los fantástico (tanto que uno de los protagonistas de acá también lo es en Koma), algo diferente a lo que estamos acostumbrados a ver y que ADEMÁS abre al juego a las salas de cine de volver a proyectar aliens y destrucciones en sus pantallas, sobre todo para el final donde es algo espectacular para ver comiendo pochoclo.\n\nSí, ***Invasión: el fin de los tiempos*** será estrenada en cines en el país y no podemos más de contentos. Para quienes tengan la fortuna de poder volver a una sala (con todos sus protocolos, obviamente) desde acá les pedimos que la disfruten y nos cuenten. Aquí la lista de los cines:\n\nSALAS DE EXHIBICIÓN:\n\nHoyts Patio Olmos\n\nHoyts Nuevo Centro\n\nShowcase Cordoba\n\nShowcase Villa Allende\n\nCine Rio Grande\n\nAnnuar Jujuy\n\nAlfa Jujuy\n\nBoulevard Gualeguay\n\nLas Tipas Jesus Maria\n\nHolliday Carlos Paz\n\nColon Entre Rios\n\nLas Tipas, Morteros\n\nOdeon Concordia\n\nDucal Rivadavia\n\nConcepcion del Uruguay\n\nGualeguaychu\n\nChajari, Entre Rios\n\nAutocine Mar del Plata\n\nCervantes Mendoza\n\nColiseo Trelew\n\nLas Tipas Jesus Maria\n\nColon Punta Alta\n\nAuditoryum Puerto Madryn\n\nPalpala\n\nColon Entre Ríos\n\n![]({{INLINE_IMAGE:11111111.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2482,
+      "title": "35º Festival de cine de Mar del Plata – Shiva Baby",
+      "slug": "35o-festival-de-cine-de-mar-del-plata-shiva-baby",
+      "originalUrl": "https://elian.neftis.tv/cine/35o-festival-de-cine-de-mar-del-plata-shiva-baby/",
+      "publishedAt": "2020-11-29T18:03:56.000Z",
+      "createdAt": "2020-11-29T18:03:56.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Emma Seligman",
+          "slug": "emma-seligman"
+        },
+        {
+          "name": "festival",
+          "slug": "festival"
+        },
+        {
+          "name": "festival de cine",
+          "slug": "festival-de-cine"
+        },
+        {
+          "name": "Festival de cine de Mar del Plata",
+          "slug": "festival-de-cine-de-mar-del-plata"
+        },
+        {
+          "name": "Mar del Plata",
+          "slug": "mar-del-plata"
+        },
+        {
+          "name": "Shiva Baby",
+          "slug": "shiva-baby"
+        }
+      ],
+      "description": "Dentro de la Competencia Internacional, se estrenó una comedia (con momentos de bastante tensión) nacida en el seno de un cortometraje en 2018 del mismo nombre y dirigida por Emma Seligman: Shiva Baby. La búsqueda del ser, sugar daddies, festividades judías y demasiados familiares desubicados/as. ¿De qué va? Danielle, una graduada casi universitaria, recibe un regalo de…",
+      "cover": {
+        "filename": "thumbnails_MDQ-shiva.jpg",
+        "localPath": "cms/data/uploads/batch-25/thumbnails_MDQ-shiva.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/thumbnails_MDQ-shiva.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnails_MDQ-shiva.jpg",
+        "alt": "",
+        "bytes": 56711
+      },
+      "inlineImages": [
+        {
+          "filename": "SHIVABABY_EMMA.SELIGMAN_1.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/SHIVABABY_EMMA.SELIGMAN_1.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/SHIVABABY_EMMA.SELIGMAN_1.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/SHIVABABY_EMMA.SELIGMAN_1.jpg",
+          "bytes": 127139
+        },
+        {
+          "filename": "SHIVABABY_EMMA.SELIGMAN_4-copy.png",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/SHIVABABY_EMMA.SELIGMAN_4-copy.png",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/SHIVABABY_EMMA.SELIGMAN_4-copy.png",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/SHIVABABY_EMMA.SELIGMAN_4-copy.png",
+          "bytes": 656775
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Dentro de la Competencia Internacional, se estrenó una comedia (con momentos de bastante tensión) nacida en el seno de un cortometraje en 2018 del mismo nombre y dirigida por **Emma Seligman**: ***Shiva Baby***. La búsqueda del ser, sugar daddies, festividades judías y demasiados familiares desubicados/as.\n\n¿De qué va? Danielle, una graduada casi universitaria, recibe un regalo de su sugar daddy y luego va a encontrarse con sus padres neuróticos en una shiva (festejo judío, es el período de luto de siete días después del entierro). A su llegada, varios parientes la abordan por su apariencia y la falta de planes de posgrado, mientras que una amiga, Maya, es aplaudida por todos por ingresar a la escuela de leyes. El día de Danielle da un giro inesperado cuando su sugar daddy, Max, llega a la shiva con esposa, Kim, y un bebé llorando. A medida que avanza el día, Danielle lucha por mantener diferentes versiones de sí misma, defenderse de las presiones de su familia y confrontar sus inseguridades sin perder el control por completo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/SHIVABABY_EMMA.SELIGMAN_1.jpg)\n\nUna comedia con tintes de drama, que tiene el espíritu de *Booksmart* o del cine de **Ana Katz** (algo que discutíamos con el director **Cristian Ponce**). Un muy buen retrato sobre: la realidad de las jóvenes hoy (la seguridad sexual, el trabajo de la prostitución como una elección, las inseguridades propias, las nudes), las presiones de la sociedad (y sobre todo de los familiares metiches) sobre el futuro de las generaciones nuevas, el lobby judío por conseguir trabajo, las infidelidades, y la amistad y el amor más allá de lo que opinen los demás.\n\nTodo esto condensado en los hombros de **Rachel Sennott**, que logra crear un personaje tridimensional, querible, contradictorio, poderoso y débil. A veces exuda sensualidad, y otras nos da ganas de abrazarla y decirle que todo va a estar bien. El momento en que finalmente se quiebra es una clase de actuación.\n\nAdemás de **Danielle**, el resto de los personajes que la rodean suman y aportan, creando una idea de familiaridad que escapa de la sensación de «que están ahí porque el guion así lo pide». Y van apareciendo y desapareciendo como magos y magas en una obra que parece estar hecha para que nuestra protagonista aprenda a crecer a los golpes… o a llantos de bebé.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/SHIVABABY_EMMA.SELIGMAN_4-copy.png)\n\nEl cierre de la historia tiene uno de los mejores epílogos, que dialoga con *Familia Rodante* (2004) o *Sueño Florianópolis* (2018) y que nos enseña lo importante que es el manejo de la información en un guion para poder cultivar la tensión con las mínimas herramientas. Y podemos discutirle, achacarle o criticarle cosas a Danielle o a **Max**, incluso a **Maya**… ¿pero a quién se le ocurre llevar un bebé a una shiva?"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Dentro de la Competencia Internacional, se estrenó una comedia (con momentos de bastante tensión) nacida en el seno de un cortometraje en 2018 del mismo nombre y dirigida por **Emma Seligman**: ***Shiva Baby***. La búsqueda del ser, sugar daddies, festividades judías y demasiados familiares desubicados/as.\n\n¿De qué va? Danielle, una graduada casi universitaria, recibe un regalo de su sugar daddy y luego va a encontrarse con sus padres neuróticos en una shiva (festejo judío, es el período de luto de siete días después del entierro). A su llegada, varios parientes la abordan por su apariencia y la falta de planes de posgrado, mientras que una amiga, Maya, es aplaudida por todos por ingresar a la escuela de leyes. El día de Danielle da un giro inesperado cuando su sugar daddy, Max, llega a la shiva con esposa, Kim, y un bebé llorando. A medida que avanza el día, Danielle lucha por mantener diferentes versiones de sí misma, defenderse de las presiones de su familia y confrontar sus inseguridades sin perder el control por completo.\n\n![]({{INLINE_IMAGE:SHIVABABY_EMMA.SELIGMAN_1.jpg}})\n\nUna comedia con tintes de drama, que tiene el espíritu de *Booksmart* o del cine de **Ana Katz** (algo que discutíamos con el director **Cristian Ponce**). Un muy buen retrato sobre: la realidad de las jóvenes hoy (la seguridad sexual, el trabajo de la prostitución como una elección, las inseguridades propias, las nudes), las presiones de la sociedad (y sobre todo de los familiares metiches) sobre el futuro de las generaciones nuevas, el lobby judío por conseguir trabajo, las infidelidades, y la amistad y el amor más allá de lo que opinen los demás.\n\nTodo esto condensado en los hombros de **Rachel Sennott**, que logra crear un personaje tridimensional, querible, contradictorio, poderoso y débil. A veces exuda sensualidad, y otras nos da ganas de abrazarla y decirle que todo va a estar bien. El momento en que finalmente se quiebra es una clase de actuación.\n\nAdemás de **Danielle**, el resto de los personajes que la rodean suman y aportan, creando una idea de familiaridad que escapa de la sensación de «que están ahí porque el guion así lo pide». Y van apareciendo y desapareciendo como magos y magas en una obra que parece estar hecha para que nuestra protagonista aprenda a crecer a los golpes… o a llantos de bebé.\n\n![]({{INLINE_IMAGE:SHIVABABY_EMMA.SELIGMAN_4-copy.png}})\n\nEl cierre de la historia tiene uno de los mejores epílogos, que dialoga con *Familia Rodante* (2004) o *Sueño Florianópolis* (2018) y que nos enseña lo importante que es el manejo de la información en un guion para poder cultivar la tensión con las mínimas herramientas. Y podemos discutirle, achacarle o criticarle cosas a Danielle o a **Max**, incluso a **Maya**… ¿pero a quién se le ocurre llevar un bebé a una shiva?"
+        }
+      ]
+    },
+    {
+      "wp_id": 2474,
+      "title": "35º Festival de cine de Mar del Plata – Meander",
+      "slug": "35o-festival-de-cine-de-mar-del-plata-meander",
+      "originalUrl": "https://elian.neftis.tv/cine/35o-festival-de-cine-de-mar-del-plata-meander/",
+      "publishedAt": "2020-11-28T01:08:39.000Z",
+      "createdAt": "2020-11-28T01:08:39.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "festival",
+          "slug": "festival"
+        },
+        {
+          "name": "festival de cine",
+          "slug": "festival-de-cine"
+        },
+        {
+          "name": "Festival de cine de Mar del Plata",
+          "slug": "festival-de-cine-de-mar-del-plata"
+        },
+        {
+          "name": "Mar del Plata",
+          "slug": "mar-del-plata"
+        },
+        {
+          "name": "Mathieu Turi",
+          "slug": "mathieu-turi"
+        },
+        {
+          "name": "Meander",
+          "slug": "meander"
+        }
+      ],
+      "description": "Una historia que comienza como cualquier historia de asesinos en la ruta y rápidamente se convierte en una historia de ciencia ficción con aliens y analogías sobre el más allá. Estrenada en la sección Hora Cero: Meander, del director Mathieu Turi. ¿De qué va? Luego que un hombre desconocido la lleve en auto, Lisa se despierta en…",
+      "cover": {
+        "filename": "thumbnails_MDQ_meander.jpg",
+        "localPath": "cms/data/uploads/batch-25/thumbnails_MDQ_meander.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/thumbnails_MDQ_meander.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnails_MDQ_meander.jpg",
+        "alt": "",
+        "bytes": 45935
+      },
+      "inlineImages": [
+        {
+          "filename": "photographe-Florent-Grosnom-export-WTFilms-36.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/photographe-Florent-Grosnom-export-WTFilms-36.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/photographe-Florent-Grosnom-export-WTFilms-36.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/photographe-Florent-Grosnom-export-WTFilms-36.jpg",
+          "bytes": 205755
+        },
+        {
+          "filename": "photographe-Florent-Grosnom-export-WTFilms-7.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/photographe-Florent-Grosnom-export-WTFilms-7.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/photographe-Florent-Grosnom-export-WTFilms-7.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/photographe-Florent-Grosnom-export-WTFilms-7.jpg",
+          "bytes": 288947
+        },
+        {
+          "filename": "photographe-Florent-Grosnom-export-WTFilms-24.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/photographe-Florent-Grosnom-export-WTFilms-24.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/photographe-Florent-Grosnom-export-WTFilms-24.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/photographe-Florent-Grosnom-export-WTFilms-24.jpg",
+          "bytes": 240125
+        },
+        {
+          "filename": "photographe-Florent-Grosnom-export-WTFilms-2.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/photographe-Florent-Grosnom-export-WTFilms-2.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/photographe-Florent-Grosnom-export-WTFilms-2.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/photographe-Florent-Grosnom-export-WTFilms-2.jpg",
+          "bytes": 195502
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Una historia que comienza como cualquier historia de asesinos en la ruta y rápidamente se convierte en una historia de ciencia ficción con aliens y analogías sobre el más allá. Estrenada en la sección *Hora Cero*: ***Meander***, del director **Mathieu Turi**.\n\n¿De qué va? Luego que un hombre desconocido la lleve en auto, Lisa se despierta en una suerte de laberinto con un brazalete y una cuenta regresiva en el brazo. Rápidamente comprende que cada 8 minutos, el fuego quema una sección de ese lugar. No tiene más remedio que meterse en secciones seguras para sobrevivir. Para entender porqué está donde está y cómo escapar, Lisa tendrá que enfrentarse a los recuerdos de su hija…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/photographe-Florent-Grosnom-export-WTFilms-36.jpg)\n\nSegunda película del francés Turi, a quien conocimos en 2017 con *Hostile*, una historia post-apocalíptica donde una chica luchaba por sobrevivir con un monstruo acechándola (personificado por el gran **Javier Botet**). En Meander volvemos a encontrar una estructura reducida, donde el espacio escapa del CGI y se convierte en un personaje más… uno que antagoniza con nuestro personaje, que también es femenino.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/photographe-Florent-Grosnom-export-WTFilms-7.jpg)\n\nEmpieza como una de asesinos seriales, con todos los lugares comunes del caso. Si uno tuviese que adivinar: él la ataca y la veja para ir a una *rape & revenge;* o ella resulta ser una asesina al estilo **Yiya Murano** *hot* y convierte al pobre conductor en su mascota. Pero no, a los diez minutos ya estamos metidos en un juego del gato y el ratón dentro de un laberinto lleno de trampas que remite directamente a *Cube* (1997). Un espacio claustrofóbico y real que, a través de algunas trampas y luces, se termina convirtiendo en una gran cárcel cínica y ordenada milimétricamente donde no te queda otra que sobrevivir.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/photographe-Florent-Grosnom-export-WTFilms-24.jpg)\n\nY ahí decís: bueno, es como *Saw* (2004) y alguien con mucho tiempo libre aprovechó y durmió a la protagonista para que se despierte en este lugar lleno de posibilidades de morir para observarla y saciar sus mas pervertidos deseos de voyeur… y de repente: aliens. Y también hay otra vuelta más, pero esa no se spoilea. Si sos del mundo de la serie Vikings vas a disfrutar con la presencia de **Gaia Weiss** (**Porunn**) y de **Peter Franzen** (el mismísimo **King Harald**). Una película muy pequeña pero efectiva con un clima agobiante, instinto de supervivencia y seres de otras latitudes en otra buena muestra del cine fantástico galo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/photographe-Florent-Grosnom-export-WTFilms-2.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Una historia que comienza como cualquier historia de asesinos en la ruta y rápidamente se convierte en una historia de ciencia ficción con aliens y analogías sobre el más allá. Estrenada en la sección *Hora Cero*: ***Meander***, del director **Mathieu Turi**.\n\n¿De qué va? Luego que un hombre desconocido la lleve en auto, Lisa se despierta en una suerte de laberinto con un brazalete y una cuenta regresiva en el brazo. Rápidamente comprende que cada 8 minutos, el fuego quema una sección de ese lugar. No tiene más remedio que meterse en secciones seguras para sobrevivir. Para entender porqué está donde está y cómo escapar, Lisa tendrá que enfrentarse a los recuerdos de su hija…\n\n![]({{INLINE_IMAGE:photographe-Florent-Grosnom-export-WTFilms-36.jpg}})\n\nSegunda película del francés Turi, a quien conocimos en 2017 con *Hostile*, una historia post-apocalíptica donde una chica luchaba por sobrevivir con un monstruo acechándola (personificado por el gran **Javier Botet**). En Meander volvemos a encontrar una estructura reducida, donde el espacio escapa del CGI y se convierte en un personaje más… uno que antagoniza con nuestro personaje, que también es femenino.\n\n![]({{INLINE_IMAGE:photographe-Florent-Grosnom-export-WTFilms-7.jpg}})\n\nEmpieza como una de asesinos seriales, con todos los lugares comunes del caso. Si uno tuviese que adivinar: él la ataca y la veja para ir a una *rape & revenge;* o ella resulta ser una asesina al estilo **Yiya Murano** *hot* y convierte al pobre conductor en su mascota. Pero no, a los diez minutos ya estamos metidos en un juego del gato y el ratón dentro de un laberinto lleno de trampas que remite directamente a *Cube* (1997). Un espacio claustrofóbico y real que, a través de algunas trampas y luces, se termina convirtiendo en una gran cárcel cínica y ordenada milimétricamente donde no te queda otra que sobrevivir.\n\n![]({{INLINE_IMAGE:photographe-Florent-Grosnom-export-WTFilms-24.jpg}})\n\nY ahí decís: bueno, es como *Saw* (2004) y alguien con mucho tiempo libre aprovechó y durmió a la protagonista para que se despierte en este lugar lleno de posibilidades de morir para observarla y saciar sus mas pervertidos deseos de voyeur… y de repente: aliens. Y también hay otra vuelta más, pero esa no se spoilea. Si sos del mundo de la serie Vikings vas a disfrutar con la presencia de **Gaia Weiss** (**Porunn**) y de **Peter Franzen** (el mismísimo **King Harald**). Una película muy pequeña pero efectiva con un clima agobiante, instinto de supervivencia y seres de otras latitudes en otra buena muestra del cine fantástico galo.\n\n![]({{INLINE_IMAGE:photographe-Florent-Grosnom-export-WTFilms-2.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2467,
+      "title": "35º Festival de cine de Mar del Plata – Inmortal",
+      "slug": "35o-festival-de-cine-de-mar-del-plata-inmortal",
+      "originalUrl": "https://elian.neftis.tv/cine/35o-festival-de-cine-de-mar-del-plata-inmortal/",
+      "publishedAt": "2020-11-27T02:50:00.000Z",
+      "createdAt": "2020-11-27T02:50:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Fernando Spiner",
+          "slug": "fernando-spiner"
+        },
+        {
+          "name": "festival",
+          "slug": "festival"
+        },
+        {
+          "name": "festival de cine",
+          "slug": "festival-de-cine"
+        },
+        {
+          "name": "Festival de cine de Mar del Plata",
+          "slug": "festival-de-cine-de-mar-del-plata"
+        },
+        {
+          "name": "Immortal",
+          "slug": "immortal"
+        },
+        {
+          "name": "Inmortal",
+          "slug": "inmortal"
+        },
+        {
+          "name": "Mar del Plata",
+          "slug": "mar-del-plata"
+        }
+      ],
+      "description": "Come True, Historia de lo Oculto e Inmortal parecen salir de la misma matriz de ese tamiz llamado «Inconsciente Colectivo», las tres hablan sobre una realidad que no es la que conocemos, y cómo hay que buscar «despertarse» para lograr el objetivo. Mientras que HDLO lo hace desde el thriller político, y Come True desde…",
+      "cover": {
+        "filename": "thumbnails_MDQ-inmortal.jpg",
+        "localPath": "cms/data/uploads/batch-25/thumbnails_MDQ-inmortal.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/thumbnails_MDQ-inmortal.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnails_MDQ-inmortal.jpg",
+        "alt": "",
+        "bytes": 61817
+      },
+      "inlineImages": [
+        {
+          "filename": "Immortal_Fanego_Laboratorio.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/Immortal_Fanego_Laboratorio.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Immortal_Fanego_Laboratorio.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/Immortal_Fanego_Laboratorio.jpg",
+          "bytes": 147398
+        },
+        {
+          "filename": "Immortal_Blanco_Velazquez-beso.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/Immortal_Blanco_Velazquez-beso.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Immortal_Blanco_Velazquez-beso.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/Immortal_Blanco_Velazquez-beso.jpg",
+          "bytes": 82134
+        },
+        {
+          "filename": "Inmortal_Couceyro_Jeringa.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/Inmortal_Couceyro_Jeringa.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Inmortal_Couceyro_Jeringa.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/Inmortal_Couceyro_Jeringa.jpg",
+          "bytes": 86568
+        },
+        {
+          "filename": "Immortal_Blanco_PG_Leteo.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/Immortal_Blanco_PG_Leteo.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Immortal_Blanco_PG_Leteo.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-25/Immortal_Blanco_PG_Leteo.jpg",
+          "bytes": 145585
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "*Come True, Historia de lo Oculto* e ***Inmortal*** parecen salir de la misma matriz de ese tamiz llamado «Inconsciente Colectivo», las tres hablan sobre una realidad que no es la que conocemos, y cómo hay que buscar «despertarse» para lograr el objetivo. Mientras que HDLO lo hace desde el thriller político, y Come True desde lo científico, la nueva película de **Fernando Spiner** (el mismo director de *La Sonámbula; Adiós, Querida Luna* y *Aballay*) plantea algo mas cercano a la ciencia ficción o a *The Matrix* (1999).\n\n¿De qué va? Ana regresa a Bs. As. desde Italia para tramitar la sucesión de su padre, fallecido en su ausencia. Investigando logra dar con quien fuera su gran amigo, el Dr. Benedetti, un científico que trata de convencerla de que ha descubierto la puerta a una dimensión paralela, donde podría visitar a su padre muerto. Ana cree estar en medio de una gran estafa, mientras se acerca al umbral de una revelación que cambiará su vida por completo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Immortal_Fanego_Laboratorio.jpg)\n\nMucho se espera de este director que a pesar de no ser prolífico, siempre logra romper esquemas a través de su cine. *La boya*, su anterior película había tenido cierta resonancia. Esto hace que uno se ponga más exigente, intentando encontrar algo nuevo y mejorado en cada nuevo relato que se desprende de la lente de Spiner. Lamentablemente Inmortal se siente fallida.\n\nA pesar de lo jugado de su historia (que logra meternos en un mundo donde en uno de esos edificios de mala muerte del microcentro es posible encontrar un laboratorio de última generación) y de tener a grandes actores y actrices, se pierde entre diálogos ostentosos y ridículos, y un uso de los vfxs muy por debajo del nivel que una producción de este calibre requiere.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Immortal_Blanco_Velazquez-beso.jpg)\n\nEn los últimos años, el cine argentino se ha visto dividido entre dos escuelas de los efectos especiales: la que logra funcionar a pesar del presuesto (*Aterrados, La Valija de Benavidez, Punto Muerto*) y aquella que no tiene sentido hacerla llegar a una sala de cine (*Devoto, Invasión Silenciosa; Necronomicón, Bruja*). En esta segunda escuela, parece que ya sea por problemas durante el rodaje o por desidia/inexperiencia, los efectos no pasan el examen de seguir paso a paso un tutorial de **Andrew Kramer** en youtube. Inmortal, pertenece a esa rama.\n\nPorque muchas veces no son necesarios los grandes efectos, sino como están metidos en la historia y cuál verosímiles son a los ojos de unos espectadores que entendemos que es Argentina y el presupuesto es acotado. Pero so además de eso, las actuaciones no terminan de funcionar y los diálogos parecen puestos para literalmente hacer hablar al guión, el proyecto se deshace como el *Leteo*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Inmortal_Couceyro_Jeringa.jpg)\n\nSe notan pinceladas de querer mostrar una Ciudad de Buenos Aires diferente (algo que vimos también con Necronomicón -la referencia se hace más fuerte ya que repiten protagonista-) o algunos atisbos de cuestiones sociales (como lo de los maestros y su lucha, que de repente desaparece), pero todo pierde valor ante una historia demasiado fantástica para ser creída o verosímil, no por lo que se cuenta sino por cómo se cuenta.\n\nSeguiremos de cerca la carrera de Spiner, esperando que su próximo viaje por el género fantástico funcione como antes. Sabemos que no perdió su toque.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Immortal_Blanco_PG_Leteo.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "*Come True, Historia de lo Oculto* e ***Inmortal*** parecen salir de la misma matriz de ese tamiz llamado «Inconsciente Colectivo», las tres hablan sobre una realidad que no es la que conocemos, y cómo hay que buscar «despertarse» para lograr el objetivo. Mientras que HDLO lo hace desde el thriller político, y Come True desde lo científico, la nueva película de **Fernando Spiner** (el mismo director de *La Sonámbula; Adiós, Querida Luna* y *Aballay*) plantea algo mas cercano a la ciencia ficción o a *The Matrix* (1999).\n\n¿De qué va? Ana regresa a Bs. As. desde Italia para tramitar la sucesión de su padre, fallecido en su ausencia. Investigando logra dar con quien fuera su gran amigo, el Dr. Benedetti, un científico que trata de convencerla de que ha descubierto la puerta a una dimensión paralela, donde podría visitar a su padre muerto. Ana cree estar en medio de una gran estafa, mientras se acerca al umbral de una revelación que cambiará su vida por completo.\n\n![]({{INLINE_IMAGE:Immortal_Fanego_Laboratorio.jpg}})\n\nMucho se espera de este director que a pesar de no ser prolífico, siempre logra romper esquemas a través de su cine. *La boya*, su anterior película había tenido cierta resonancia. Esto hace que uno se ponga más exigente, intentando encontrar algo nuevo y mejorado en cada nuevo relato que se desprende de la lente de Spiner. Lamentablemente Inmortal se siente fallida.\n\nA pesar de lo jugado de su historia (que logra meternos en un mundo donde en uno de esos edificios de mala muerte del microcentro es posible encontrar un laboratorio de última generación) y de tener a grandes actores y actrices, se pierde entre diálogos ostentosos y ridículos, y un uso de los vfxs muy por debajo del nivel que una producción de este calibre requiere.\n\n![]({{INLINE_IMAGE:Immortal_Blanco_Velazquez-beso.jpg}})\n\nEn los últimos años, el cine argentino se ha visto dividido entre dos escuelas de los efectos especiales: la que logra funcionar a pesar del presuesto (*Aterrados, La Valija de Benavidez, Punto Muerto*) y aquella que no tiene sentido hacerla llegar a una sala de cine (*Devoto, Invasión Silenciosa; Necronomicón, Bruja*). En esta segunda escuela, parece que ya sea por problemas durante el rodaje o por desidia/inexperiencia, los efectos no pasan el examen de seguir paso a paso un tutorial de **Andrew Kramer** en youtube. Inmortal, pertenece a esa rama.\n\nPorque muchas veces no son necesarios los grandes efectos, sino como están metidos en la historia y cuál verosímiles son a los ojos de unos espectadores que entendemos que es Argentina y el presupuesto es acotado. Pero so además de eso, las actuaciones no terminan de funcionar y los diálogos parecen puestos para literalmente hacer hablar al guión, el proyecto se deshace como el *Leteo*.\n\n![]({{INLINE_IMAGE:Inmortal_Couceyro_Jeringa.jpg}})\n\nSe notan pinceladas de querer mostrar una Ciudad de Buenos Aires diferente (algo que vimos también con Necronomicón -la referencia se hace más fuerte ya que repiten protagonista-) o algunos atisbos de cuestiones sociales (como lo de los maestros y su lucha, que de repente desaparece), pero todo pierde valor ante una historia demasiado fantástica para ser creída o verosímil, no por lo que se cuenta sino por cómo se cuenta.\n\nSeguiremos de cerca la carrera de Spiner, esperando que su próximo viaje por el género fantástico funcione como antes. Sabemos que no perdió su toque.\n\n![]({{INLINE_IMAGE:Immortal_Blanco_PG_Leteo.jpg}})"
+        }
+      ]
+    }
+  ]
+}
