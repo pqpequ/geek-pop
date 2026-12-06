@@ -182,6 +182,35 @@ const description = "¿Querés ponerte en contacto, coordinar una entrevista, su
 				color: #9b1c1c;
 			}
 
+			.form-feedback .feedback-icon-success,
+			.form-feedback .feedback-icon-error {
+				display: none;
+				flex-shrink: 0;
+			}
+
+			.form-feedback.success .feedback-icon-success {
+				display: inline-flex;
+			}
+
+			.form-feedback.error .feedback-icon-error {
+				display: inline-flex;
+			}
+
+			.hp-field {
+				position: absolute;
+				width: 1px;
+				height: 1px;
+				padding: 0;
+				margin: -1px;
+				overflow: hidden;
+				clip: rect(0, 0, 0, 0);
+				clip-path: inset(50%);
+				white-space: nowrap;
+				border: 0;
+				opacity: 0;
+				pointer-events: none;
+			}
+
 			/* Right Column: Direct Info & Channels */
 			.info-card {
 				display: flex;
@@ -408,6 +437,17 @@ const description = "¿Querés ponerte en contacto, coordinar una entrevista, su
 					</div>
 
 					<form id="contact-form" class="contact-form">
+						<div class="hp-field" aria-hidden="true">
+							<label for="contact-website">Sitio web</label>
+							<input
+								type="text"
+								id="contact-website"
+								name="website"
+								tabindex="-1"
+								autocomplete="off"
+							/>
+						</div>
+
 						<div class="form-group">
 							<label for="contact-name" class="form-label">Tu nombre y apellido</label>
 							<input
@@ -416,6 +456,7 @@ const description = "¿Querés ponerte en contacto, coordinar una entrevista, su
 								name="name"
 								class="form-input"
 								placeholder="Tu nombre y apellido"
+								maxlength="120"
 								required
 							/>
 						</div>
@@ -428,6 +469,7 @@ const description = "¿Querés ponerte en contacto, coordinar una entrevista, su
 								name="email"
 								class="form-input"
 								placeholder="Tu correo electrónico"
+								maxlength="200"
 								required
 							/>
 						</div>
@@ -440,6 +482,7 @@ const description = "¿Querés ponerte en contacto, coordinar una entrevista, su
 								name="subject"
 								class="form-input"
 								placeholder="Asunto o motivo de contacto"
+								maxlength="200"
 								required
 							/>
 						</div>
@@ -452,6 +495,7 @@ const description = "¿Querés ponerte en contacto, coordinar una entrevista, su
 								class="form-textarea"
 								rows="5"
 								placeholder="Escribí tu mensaje acá..."
+								maxlength="5000"
 								required
 							></textarea>
 						</div>
@@ -462,8 +506,9 @@ const description = "¿Querés ponerte en contacto, coordinar una entrevista, su
 						</button>
 
 						<div id="form-feedback" class="form-feedback" role="alert">
-							<Icon name="mdi:check-circle" class="btn-icon" />
-							<span>¡Muchas gracias por tu mensaje! Te responderemos a la brevedad.</span>
+							<Icon name="mdi:check-circle" class="btn-icon feedback-icon-success" />
+							<Icon name="mdi:alert-circle" class="btn-icon feedback-icon-error" />
+							<span id="form-feedback-text">¡Muchas gracias por tu mensaje! Te responderemos a la brevedad.</span>
 						</div>
 					</form>
 				</section>
@@ -607,8 +652,12 @@ const description = "¿Querés ponerte en contacto, coordinar una entrevista, su
 		<Footer />
 
 		<script>
+			const DEFAULT_ERROR_MESSAGE =
+				"No pudimos enviar tu mensaje en este momento. Por favor, intentá nuevamente en unos minutos.";
+
 			const contactForm = document.getElementById("contact-form") as HTMLFormElement | null;
 			const feedback = document.getElementById("form-feedback");
+			const feedbackText = document.getElementById("form-feedback-text");
 			const submitBtn = document.getElementById("submit-btn") as HTMLButtonElement | null;
 
 			if (contactForm && feedback) {
@@ -616,6 +665,25 @@ const description = "¿Querés ponerte en contacto, coordinar una entrevista, su
 					e.preventDefault();
 
 					const originalBtnText = submitBtn ? submitBtn.innerHTML : "";
+					const restoreSubmitBtn = () => {
+						if (submitBtn) {
+							submitBtn.disabled = false;
+							submitBtn.style.opacity = "1";
+							submitBtn.style.cursor = "pointer";
+							submitBtn.innerHTML = originalBtnText;
+						}
+					};
+
+					const showError = (message: string) => {
+						feedback.className = "form-feedback error";
+						feedback.style.display = "flex";
+						const msgSpan = feedbackText || feedback.querySelector("span");
+						if (msgSpan) {
+							msgSpan.textContent = message;
+						}
+						restoreSubmitBtn();
+					};
+
 					if (submitBtn) {
 						submitBtn.disabled = true;
 						submitBtn.style.opacity = "0.7";
@@ -632,6 +700,7 @@ const description = "¿Querés ponerte en contacto, coordinar una entrevista, su
 						email: formData.get("email")?.toString().trim() || "",
 						subject: formData.get("subject")?.toString().trim() || "",
 						message: formData.get("message")?.toString().trim() || "",
+						website: formData.get("website")?.toString() || "",
 					};
 
 					try {
@@ -643,13 +712,20 @@ const description = "¿Querés ponerte en contacto, coordinar una entrevista, su
 							body: JSON.stringify(payload),
 						});
 
-						const json = await res.json();
-						if (res.ok && json.success) {
+						let json: { success?: boolean; error?: string } | null = null;
+						try {
+							json = await res.json();
+						} catch {
+							json = null;
+						}
+
+						if (res.ok && json?.success) {
 							feedback.className = "form-feedback success";
 							feedback.style.display = "flex";
-							const msgSpan = feedback.querySelector("span");
+							const msgSpan = feedbackText || feedback.querySelector("span");
 							if (msgSpan) {
-								msgSpan.textContent = "¡Muchas gracias por tu mensaje! Te responderemos a la brevedad.";
+								msgSpan.textContent =
+									"¡Muchas gracias por tu mensaje! Te responderemos a la brevedad.";
 							}
 							contactForm.reset();
 							if (submitBtn) {
@@ -659,21 +735,14 @@ const description = "¿Querés ponerte en contacto, coordinar una entrevista, su
 								submitBtn.innerHTML = `<span>Mensaje Enviado</span>`;
 							}
 						} else {
-							throw new Error(json.error || "No se pudo enviar el mensaje.");
+							showError(
+								typeof json?.error === "string" && json.error.trim()
+									? json.error
+									: DEFAULT_ERROR_MESSAGE
+							);
 						}
-					} catch (err: any) {
-						feedback.className = "form-feedback error";
-						feedback.style.display = "flex";
-						const msgSpan = feedback.querySelector("span");
-						if (msgSpan) {
-							msgSpan.textContent = err.message || "Ocurrió un error al enviar el mensaje. Por favor intenta nuevamente.";
-						}
-						if (submitBtn) {
-							submitBtn.disabled = false;
-							submitBtn.style.opacity = "1";
-							submitBtn.style.cursor = "pointer";
-							submitBtn.innerHTML = originalBtnText;
-						}
+					} catch {
+						showError(DEFAULT_ERROR_MESSAGE);
 					}
 				});
 			}
