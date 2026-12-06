@@ -31,6 +31,10 @@
     "read": {
       "type": "boolean",
       "default": false
+    },
+    "submittedAt": {
+      "type": "datetime",
+      "required": false
     }
   }
 }
