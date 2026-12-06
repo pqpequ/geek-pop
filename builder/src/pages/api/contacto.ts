@@ -133,6 +133,7 @@ export const POST: APIRoute = async ({ request }) => {
 				email,
 				subject,
 				message,
+				submittedAt: new Date().toISOString(),
 			},
 		});
 
