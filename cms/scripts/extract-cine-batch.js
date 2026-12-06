@@ -318,9 +318,12 @@ function normalizeInlineMarkdown(md) {
   // 2) Unicode ellipsis (…) after ASCII-punctuated closing emphasis: use ASCII `...` so flanking succeeds
   out = out.replace(/([!"#$%&'()+,\-./:;<=>?@[\]^_`{|}~])((?<!\\)\*{1,3})…/g, '$1$2...');
   out = out.replace(/…((?<!\\)\*{1,3})([!"#$%&'()+,\-./:;<=>?@[\]^_`{|}~¿¡«“‘])/g, '...$1$2');
-  // 3) Unicode closing/opening quotes or inverted marks colliding with ASCII punct across `*`
+  // 3) Unicode opening/closing quotes or inverted marks colliding with ASCII punct across `*`
+  //    Run opening-side hoist first (ignoring closing punct/whitespace after `*`), then closing-side hoist
+  //    (including typo'd opening Unicode quotes `«`, `“`, `‘` used in closing position like `«*Get over here!*«,`).
+  out = out.replace(/([«»“”‘’¿¡])((?<!\\)\*{1,3})([!"#$%&'()+,\-./:;<=>?@[\]^_`{|}~¿¡])(?!$|[\s.,;:!?)\]}–—])/g, '$2$1$3');
   out = out.replace(/([!"#$%&'()+,\-./:;<=>?@[\]^_`{|}~])((?<!\\)\*{1,3})([»”’])/g, '$1$3$2');
-  out = out.replace(/([«“‘¿¡])((?<!\\)\*{1,3})([!"#$%&'()+,\-./:;<=>?@[\]^_`{|}~¿¡])/g, '$2$1$3');
+  out = out.replace(/([!"#$%&')+,\-./:;<=>?@\]^_`{|}~])((?<!\\)\*{1,3})([«“‘])(?=$|[\s.,;:!?)\]}–—])/g, '$1$3$2');
 
   return out.trim();
 }
@@ -381,7 +384,7 @@ function convertHtmlToStrapiBlocks(html, articleSlug, allocateFilename) {
     return merged;
   }
 
-  function renderInlineNodes(nodes, mode) {
+  function renderInlineNodes(nodes, mode, ctx = { strong: false, em: false, del: false }) {
     // mode: 'gcs' | 'template'
     let out = '';
     for (const node of coalesceAdjacentInlineNodes(nodes)) {
@@ -398,14 +401,26 @@ function convertHtmlToStrapiBlocks(html, articleSlug, allocateFilename) {
       if (tag === 'br') {
         out += '  \n';
       } else if (tag === 'strong' || tag === 'b') {
-        const inner = renderInlineNodes(node.children, mode);
-        out += wrapInlineEmphasis('**', inner);
+        if (ctx.strong) {
+          out += renderInlineNodes(node.children, mode, ctx);
+        } else {
+          const inner = renderInlineNodes(node.children, mode, { ...ctx, strong: true });
+          out += wrapInlineEmphasis('**', inner);
+        }
       } else if (tag === 'em' || tag === 'i') {
-        const inner = renderInlineNodes(node.children, mode);
-        out += wrapInlineEmphasis('*', inner);
+        if (ctx.em) {
+          out += renderInlineNodes(node.children, mode, ctx);
+        } else {
+          const inner = renderInlineNodes(node.children, mode, { ...ctx, em: true });
+          out += wrapInlineEmphasis('*', inner);
+        }
       } else if (tag === 'del' || tag === 's' || tag === 'strike') {
-        const inner = renderInlineNodes(node.children, mode);
-        out += wrapInlineEmphasis('~~', inner);
+        if (ctx.del) {
+          out += renderInlineNodes(node.children, mode, ctx);
+        } else {
+          const inner = renderInlineNodes(node.children, mode, { ...ctx, del: true });
+          out += wrapInlineEmphasis('~~', inner);
+        }
       } else if (tag === 'code') {
         const txt = getPlainText(node).trim();
         if (txt) out += `\`${txt}\``;
@@ -420,7 +435,7 @@ function convertHtmlToStrapiBlocks(html, articleSlug, allocateFilename) {
             out += `\n\n${mode === 'gcs' ? imgRef.gcsMd : imgRef.templateMd}\n\n`;
           }
         } else {
-          const inner = renderInlineNodes(node.children, mode);
+          const inner = renderInlineNodes(node.children, mode, ctx);
           const trimmed = inner.trim();
           if (href && trimmed) {
             const lead = inner.match(/^(\s*)/)[1];
@@ -443,7 +458,7 @@ function convertHtmlToStrapiBlocks(html, articleSlug, allocateFilename) {
           out += `\n\n[${label}](${src})\n\n`;
         }
       } else {
-        out += renderInlineNodes(node.children, mode);
+        out += renderInlineNodes(node.children, mode, ctx);
       }
     }
     return out;
