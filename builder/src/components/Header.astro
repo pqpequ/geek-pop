@@ -94,6 +94,21 @@ const isPortfolioActive = portfolioLinks.some(
 					<li class="nav-item">
 						<HeaderLink href="/contacto" class="nav-link">Contacto</HeaderLink>
 					</li>
+					<li class="nav-item mobile-search-item">
+						<form action="/buscar" method="get" class="mobile-search-form" role="search">
+							<input
+								type="search"
+								name="q"
+								class="mobile-search-input"
+								placeholder="Buscar publicación..."
+								aria-label="Buscar publicación"
+								autocomplete="off"
+							/>
+							<button type="submit" class="mobile-search-btn" aria-label="Buscar">
+								<Icon name="mdi:magnify" />
+							</button>
+						</form>
+					</li>
 				</ul>
 			</nav>
 		</div>
@@ -435,6 +450,9 @@ const isPortfolioActive = portfolioLinks.some(
 		width: 100%;
 		min-width: 0;
 	}
+	.mobile-search-item {
+		display: none;
+	}
 
 	@media (max-width: 1300px) {
 		.site-header {
@@ -577,6 +595,59 @@ const isPortfolioActive = portfolioLinks.some(
 		.dropdown-link.active {
 			color: #DA1D54;
 			background-color: rgba(0, 0, 0, 0.02);
+		}
+		.mobile-search-item {
+			display: block;
+			padding: 14px 5% 4px;
+			box-sizing: border-box;
+		}
+		.mobile-search-form {
+			position: relative;
+			width: 100%;
+			display: flex;
+			align-items: center;
+		}
+		.mobile-search-input {
+			width: 100%;
+			box-sizing: border-box;
+			border-radius: 50px;
+			padding: 0.65rem 42px 0.65rem 1rem;
+			font-family: var(--font-raleway), Helvetica, Arial, Lucida, sans-serif;
+			font-size: 14px;
+			font-weight: 500;
+			color: #212121;
+			background-color: #f8f9fb;
+			border: 1px solid #d0d7de;
+			outline: none;
+			transition: border-color 200ms ease, background-color 200ms ease;
+		}
+		.mobile-search-input::-webkit-search-cancel-button {
+			-webkit-appearance: none;
+			appearance: none;
+		}
+		.mobile-search-input:focus {
+			border-color: #DA1D54;
+			background-color: #ffffff;
+		}
+		.mobile-search-btn {
+			position: absolute;
+			right: 6px;
+			top: 50%;
+			transform: translateY(-50%);
+			width: 32px;
+			height: 32px;
+			border: 0;
+			background: transparent;
+			color: #6c757d;
+			font-size: 1.15rem;
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			cursor: pointer;
+			padding: 0;
+		}
+		.mobile-search-btn:hover {
+			color: #DA1D54;
 		}
 	}
 

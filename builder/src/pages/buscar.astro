@@ -1,0 +1,1033 @@
+---
+import BaseHead from '@components/BaseHead.astro';
+import Header from '@components/Header.astro';
+import Hero from '@components/Hero.astro';
+import Footer from '@components/Footer.astro';
+import HeroAllPostsImage from '@assets/hero-all-posts.jpg';
+import { Icon } from 'astro-icon/components';
+
+export const prerender = true;
+
+const pageTitle = 'Buscar publicaciones';
+const pageDescription =
+	'Buscá reseñas, entrevistas, análisis, libros y notas sobre cine, series, cómics y cultura geek & pop.';
+---
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<BaseHead title={`${pageTitle} - Cultura Geek & Pop`} description={pageDescription} />
+		<style>
+			body {
+				min-height: 100vh;
+				background: #f7f9fa;
+				margin: 0;
+				padding: 0;
+				color: #333333;
+			}
+
+			main.buscar-main {
+				max-width: 100%;
+				width: 100%;
+				box-sizing: border-box;
+				margin: 0 auto;
+				padding: 3rem var(--site-gutter) 5rem var(--site-gutter);
+			}
+
+			.buscar-container {
+				width: 100%;
+				max-width: var(--site-max-width);
+				margin: 0 auto;
+			}
+
+			/* Search Controls Card */
+			.buscar-controls {
+				background: #ffffff;
+				border-radius: 10px;
+				border: 1px solid #eaeaea;
+				box-shadow: 0 4px 20px rgba(100, 146, 188, 0.08);
+				padding: 1.75rem 2rem;
+				margin-bottom: 2.5rem;
+			}
+
+			.buscar-form {
+				display: flex;
+				align-items: center;
+				gap: 0.75rem;
+				width: 100%;
+			}
+
+			.buscar-input-wrap {
+				position: relative;
+				flex: 1;
+				display: flex;
+				align-items: center;
+				min-width: 0;
+			}
+
+			.buscar-input-icon {
+				position: absolute;
+				left: 1.15rem;
+				color: #8c96a4;
+				font-size: 1.25rem;
+				display: inline-flex;
+				align-items: center;
+				pointer-events: none;
+			}
+
+			.buscar-input {
+				width: 100%;
+				box-sizing: border-box;
+				border-radius: 50px;
+				border: 1.5px solid #d5dce3;
+				background: #f8f9fb;
+				color: #212121;
+				font-family: var(--font-raleway), Helvetica, Arial, Lucida, sans-serif;
+				font-size: 1rem;
+				font-weight: 500;
+				padding: 0.85rem 2.75rem 0.85rem 3rem;
+				outline: none;
+				transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+			}
+
+			.buscar-input::-webkit-search-decoration,
+			.buscar-input::-webkit-search-cancel-button,
+			.buscar-input::-webkit-search-results-button,
+			.buscar-input::-webkit-search-results-decoration {
+				-webkit-appearance: none;
+				appearance: none;
+			}
+
+			.buscar-input:focus {
+				border-color: var(--accent);
+				background: #ffffff;
+				box-shadow: 0 0 0 3px rgba(218, 29, 84, 0.12);
+			}
+
+			.buscar-clear-btn {
+				position: absolute;
+				right: 0.65rem;
+				width: 30px;
+				height: 30px;
+				border-radius: 50%;
+				border: 0;
+				background: transparent;
+				color: #7c8591;
+				font-size: 1.15rem;
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				cursor: pointer;
+				transition: color 0.2s ease, background-color 0.2s ease;
+			}
+
+			.buscar-clear-btn[hidden] {
+				display: none;
+			}
+
+			.buscar-clear-btn:hover {
+				color: #212121;
+				background: rgba(0, 0, 0, 0.06);
+			}
+
+			.buscar-submit-btn {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				gap: 0.45rem;
+				background-color: var(--accent);
+				color: #ffffff;
+				border: 0;
+				border-radius: 50px;
+				padding: 0.85rem 1.85rem;
+				font-family: var(--font-raleway), Helvetica, Arial, Lucida, sans-serif;
+				font-size: 0.95rem;
+				font-weight: 700;
+				cursor: pointer;
+				white-space: nowrap;
+				flex-shrink: 0;
+				box-shadow: 0 4px 14px rgba(218, 29, 84, 0.25);
+				transition: background-color 0.2s ease, transform 0.2s ease;
+			}
+
+			.buscar-submit-btn:hover {
+				background-color: var(--accent-dark);
+				transform: translateY(-1px);
+			}
+
+			/* Dynamic Category Filter Pills */
+			.buscar-pills {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.5rem;
+				margin-top: 1.25rem;
+				padding-top: 1.15rem;
+				border-top: 1px solid #f0f2f5;
+			}
+
+			.buscar-pills[hidden] {
+				display: none;
+			}
+
+			.buscar-pills :global(.category-pill) {
+				display: inline-flex;
+				align-items: center;
+				gap: 0.35rem;
+				border-radius: 50px;
+				border: 1px solid #d5dce3;
+				background: #ffffff;
+				color: #0f2d40;
+				font-family: var(--font-raleway), Helvetica, Arial, Lucida, sans-serif;
+				font-size: 0.82rem;
+				font-weight: 700;
+				padding: 0.42rem 0.9rem;
+				cursor: pointer;
+				transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+			}
+
+			.buscar-pills :global(.category-pill:hover) {
+				border-color: var(--accent);
+				color: var(--accent);
+			}
+
+			.buscar-pills :global(.category-pill.active) {
+				background-color: var(--accent);
+				border-color: var(--accent);
+				color: #ffffff;
+			}
+
+			.buscar-pills :global(.pill-count) {
+				font-size: 0.75rem;
+				opacity: 0.8;
+			}
+
+			.buscar-status {
+				margin: 1rem 0 0 0;
+				font-family: var(--font-lato), sans-serif;
+				font-size: 0.92rem;
+				color: #5c6672;
+			}
+
+			/* Loading State */
+			.buscar-loading {
+				text-align: center;
+				padding: 4rem 1.5rem;
+				font-family: var(--font-lato), sans-serif;
+				font-size: 1rem;
+				color: #666666;
+			}
+
+			.buscar-loading[hidden] {
+				display: none;
+			}
+
+			/* 3-Column PostCard Grid matching ContentListLayout & PostCard.astro */
+			.posts-grid {
+				display: grid;
+				grid-template-columns: repeat(3, minmax(0, 1fr));
+				gap: 2.25rem;
+				width: 100%;
+			}
+
+			.posts-grid[hidden] {
+				display: none;
+			}
+
+			.posts-grid :global(.post-card) {
+				background: #ffffff;
+				border-radius: 8px;
+				overflow: hidden;
+				box-shadow: 0 4px 20px rgba(100, 146, 188, 0.06);
+				border: 1px solid #eaeaea;
+				display: flex;
+				flex-direction: column;
+				transition: transform 0.3s ease, box-shadow 0.3s ease;
+				height: 100%;
+				isolation: isolate;
+			}
+
+			.posts-grid :global(.post-card:hover) {
+				transform: translateY(-5px);
+				box-shadow: 0 12px 28px rgba(100, 146, 188, 0.12);
+			}
+
+			.posts-grid :global(.image-wrapper) {
+				position: relative;
+				width: 100%;
+				padding-top: 56.25%;
+				overflow: hidden;
+				background-color: #f0f0f0;
+			}
+
+			.posts-grid :global(.card-image) {
+				position: absolute;
+				top: 0;
+				left: 0;
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+				transition: transform 0.5s ease;
+			}
+
+			.posts-grid :global(.post-card:hover .card-image) {
+				transform: scale(1.05);
+			}
+
+			.posts-grid :global(.date-badge) {
+				position: absolute;
+				top: 15px;
+				left: 0;
+				background-color: #24b404;
+				color: #ffffff;
+				font-family: var(--font-lato), sans-serif;
+				font-size: 0.85rem;
+				font-weight: 700;
+				padding: 6px 14px;
+				border-radius: 0 4px 4px 0;
+				letter-spacing: 0.5px;
+			}
+
+			.posts-grid :global(.card-content) {
+				padding: 1.5rem;
+				display: flex;
+				flex-direction: column;
+				flex-grow: 1;
+			}
+
+			.posts-grid :global(.card-categories) {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.5rem;
+				margin-bottom: 1rem;
+			}
+
+			.posts-grid :global(.category-badge) {
+				background-color: #0f2d40;
+				color: #ffffff;
+				font-family: var(--font-raleway), Helvetica, Arial, Lucida, sans-serif;
+				font-size: 0.75rem;
+				font-weight: 700;
+				text-decoration: none;
+				padding: 4px 10px;
+				border-radius: 4px;
+				transition: background-color 0.2s ease;
+			}
+
+			.posts-grid :global(.category-badge:hover) {
+				background-color: var(--accent);
+			}
+
+			.posts-grid :global(.card-title) {
+				font-family: var(--font-raleway), Helvetica, Arial, Lucida, sans-serif;
+				font-size: 1.35rem;
+				font-weight: 700;
+				color: #1a1a1a;
+				margin: 0 0 0.75rem 0;
+				line-height: 1.3;
+			}
+
+			.posts-grid :global(.card-title a) {
+				color: #1a1a1a;
+				text-decoration: none;
+				transition: color 0.2s ease;
+			}
+
+			.posts-grid :global(.card-title a:hover) {
+				color: var(--accent);
+			}
+
+			.posts-grid :global(.card-description) {
+				font-family: var(--font-lato), sans-serif;
+				font-size: 0.9rem;
+				color: #666666;
+				line-height: 1.6;
+				margin: 0 0 1.5rem 0;
+				flex-grow: 1;
+				display: -webkit-box;
+				-webkit-line-clamp: 3;
+				-webkit-box-orient: vertical;
+				overflow: hidden;
+			}
+
+			.posts-grid :global(.card-footer) {
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+				gap: 0.75rem;
+				margin-top: auto;
+				border-top: 1px solid #f0f0f0;
+				padding-top: 1rem;
+			}
+
+			.posts-grid :global(.leer-mas-btn) {
+				background-color: var(--accent);
+				color: #ffffff;
+				font-family: var(--font-raleway), Helvetica, Arial, Lucida, sans-serif;
+				font-size: 0.85rem;
+				font-weight: 600;
+				text-decoration: none;
+				padding: 6px 18px;
+				border-radius: 20px;
+				display: inline-flex;
+				align-items: center;
+				gap: 0.4rem;
+				transition: background-color 0.2s ease, transform 0.2s ease;
+			}
+
+			.posts-grid :global(.leer-mas-btn:hover) {
+				background-color: var(--accent-dark);
+				transform: scale(1.03);
+			}
+
+			.posts-grid :global(.card-author) {
+				display: flex;
+				align-items: center;
+				gap: 0.35rem;
+				color: #8c8c8c;
+				font-family: var(--font-lato), sans-serif;
+				font-size: 0.8rem;
+				font-weight: 700;
+			}
+
+			.posts-grid :global(.author-icon) {
+				width: 1.05rem;
+				height: 1.05rem;
+				color: #a0a0a0;
+				flex-shrink: 0;
+			}
+
+			.posts-grid :global(.author-name) {
+				color: #777777;
+				text-decoration: none;
+				transition: color 0.2s ease;
+			}
+
+			.posts-grid :global(.author-name:hover) {
+				color: var(--accent);
+			}
+
+			/* Load More */
+			.buscar-pagination {
+				margin-top: 2.75rem;
+				text-align: center;
+			}
+
+			.buscar-pagination[hidden] {
+				display: none;
+			}
+
+			.load-more-btn {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				gap: 0.5rem;
+				background-color: #0f2d40;
+				color: #ffffff;
+				border: 0;
+				border-radius: 50px;
+				padding: 0.85rem 2.25rem;
+				font-family: var(--font-raleway), Helvetica, Arial, Lucida, sans-serif;
+				font-size: 0.95rem;
+				font-weight: 700;
+				cursor: pointer;
+				box-shadow: 0 4px 14px rgba(15, 45, 64, 0.2);
+				transition: background-color 0.2s ease, transform 0.2s ease;
+			}
+
+			.load-more-btn:hover {
+				background-color: var(--accent);
+				transform: translateY(-2px);
+			}
+
+			/* Empty State */
+			.buscar-empty {
+				background: #ffffff;
+				border: 1px solid #eaeaea;
+				border-radius: 10px;
+				box-shadow: 0 4px 20px rgba(100, 146, 188, 0.06);
+				text-align: center;
+				padding: 4rem 2rem;
+			}
+
+			.buscar-empty[hidden] {
+				display: none;
+			}
+
+			.buscar-empty-icon {
+				font-size: 3rem;
+				color: #b4bec8;
+				margin-bottom: 0.75rem;
+			}
+
+			.buscar-empty h2 {
+				font-family: var(--font-raleway), Helvetica, Arial, Lucida, sans-serif;
+				font-size: 1.55rem;
+				font-weight: 800;
+				color: #1a1a1a;
+				margin: 0 0 0.6rem 0;
+			}
+
+			.buscar-empty p {
+				font-family: var(--font-lato), sans-serif;
+				font-size: 1rem;
+				color: #666666;
+				max-width: 520px;
+				margin: 0 auto 1.75rem auto;
+				line-height: 1.6;
+			}
+
+			.buscar-empty-actions {
+				display: flex;
+				justify-content: center;
+				align-items: center;
+				flex-wrap: wrap;
+				gap: 0.85rem;
+			}
+
+			.btn-reset-search {
+				background-color: var(--accent);
+				color: #ffffff;
+				border: 0;
+				border-radius: 50px;
+				padding: 0.75rem 1.75rem;
+				font-family: var(--font-raleway), Helvetica, Arial, Lucida, sans-serif;
+				font-size: 0.92rem;
+				font-weight: 700;
+				cursor: pointer;
+				transition: background-color 0.2s ease;
+			}
+
+			.btn-reset-search:hover {
+				background-color: var(--accent-dark);
+			}
+
+			.btn-browse-all {
+				display: inline-flex;
+				align-items: center;
+				gap: 0.35rem;
+				border-radius: 50px;
+				border: 1.5px solid #0f2d40;
+				color: #0f2d40;
+				text-decoration: none;
+				padding: 0.7rem 1.65rem;
+				font-family: var(--font-raleway), Helvetica, Arial, Lucida, sans-serif;
+				font-size: 0.92rem;
+				font-weight: 700;
+				transition: background-color 0.2s ease, color 0.2s ease;
+			}
+
+			.btn-browse-all:hover {
+				background-color: #0f2d40;
+				color: #ffffff;
+			}
+
+			@media (max-width: 1024px) {
+				.posts-grid {
+					grid-template-columns: repeat(2, minmax(0, 1fr));
+					gap: 2rem;
+				}
+			}
+
+			@media (max-width: 680px) {
+				main.buscar-main {
+					padding: 2rem var(--site-gutter) 3.5rem var(--site-gutter);
+				}
+				.buscar-controls {
+					padding: 1.25rem;
+				}
+				.buscar-form {
+					flex-direction: column;
+					align-items: stretch;
+				}
+				.buscar-submit-btn {
+					width: 100%;
+				}
+				.posts-grid {
+					grid-template-columns: minmax(0, 1fr);
+					gap: 1.75rem;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<Hero title={pageTitle} image={HeroAllPostsImage.src} />
+
+		<main class="buscar-main">
+			<div class="buscar-container">
+				<section class="buscar-controls" aria-label="Filtros de búsqueda">
+					<form id="buscar-form" class="buscar-form" role="search">
+						<div class="buscar-input-wrap">
+							<span class="buscar-input-icon" aria-hidden="true">
+								<Icon name="mdi:magnify" />
+							</span>
+							<input
+								type="search"
+								id="buscar-input"
+								name="q"
+								class="buscar-input"
+								placeholder="Buscar por título, película, tema, autor..."
+								aria-label="Buscar publicaciones"
+								autocomplete="off"
+							/>
+							<button
+								type="button"
+								id="buscar-clear"
+								class="buscar-clear-btn"
+								aria-label="Limpiar búsqueda"
+								hidden
+							>
+								<Icon name="mdi:close" />
+							</button>
+						</div>
+						<button type="submit" class="buscar-submit-btn">
+							<Icon name="mdi:magnify" />
+							<span>Buscar</span>
+						</button>
+					</form>
+
+					<div
+						id="buscar-category-pills"
+						class="buscar-pills"
+						role="group"
+						aria-label="Filtrar por categoría"
+						hidden
+					></div>
+
+					<p id="buscar-status" class="buscar-status" aria-live="polite">
+						Cargando publicaciones...
+					</p>
+				</section>
+
+				<div id="buscar-loading" class="buscar-loading">
+					Cargando índice de publicaciones...
+				</div>
+
+				<div id="buscar-results-grid" class="posts-grid" hidden></div>
+
+				<div id="buscar-pagination" class="buscar-pagination" hidden>
+					<button type="button" id="buscar-load-more" class="load-more-btn">
+						Cargar más resultados
+					</button>
+				</div>
+
+				<section id="buscar-empty" class="buscar-empty" hidden>
+					<div class="buscar-empty-icon" aria-hidden="true">
+						<Icon name="mdi:magnify-close" />
+					</div>
+					<h2>No se encontraron resultados</h2>
+					<p id="buscar-empty-desc">
+						Probá con otras palabras clave o explorá todas las publicaciones del sitio.
+					</p>
+					<div class="buscar-empty-actions">
+						<button type="button" id="buscar-reset-btn" class="btn-reset-search">
+							Limpiar búsqueda
+						</button>
+						<a href="/all-posts" class="btn-browse-all">
+							Ver todas las publicaciones &raquo;
+						</a>
+					</div>
+				</section>
+			</div>
+		</main>
+
+		<Footer />
+
+		<script>
+			import {
+				EDITORIAL_CATEGORY_LABELS,
+				loadSearchIndex,
+				searchArticles,
+				type SearchIndexItem,
+			} from '@lib/search';
+
+			const PAGE_SIZE = 12;
+			const BASE_TITLE = 'Buscar publicaciones';
+			const SITE_SUFFIX = ' - Cultura Geek & Pop';
+
+			const form = document.getElementById('buscar-form') as HTMLFormElement | null;
+			const input = document.getElementById('buscar-input') as HTMLInputElement | null;
+			const clearBtn = document.getElementById('buscar-clear') as HTMLButtonElement | null;
+			const pillsContainer = document.getElementById('buscar-category-pills');
+			const statusEl = document.getElementById('buscar-status');
+			const loadingEl = document.getElementById('buscar-loading');
+			const gridEl = document.getElementById('buscar-results-grid');
+			const paginationEl = document.getElementById('buscar-pagination');
+			const loadMoreBtn = document.getElementById('buscar-load-more') as HTMLButtonElement | null;
+			const emptyEl = document.getElementById('buscar-empty');
+			const emptyDescEl = document.getElementById('buscar-empty-desc');
+			const resetBtn = document.getElementById('buscar-reset-btn') as HTMLButtonElement | null;
+			const heroTitleEl = document.querySelector<HTMLElement>('.hero-title');
+
+			let allItems: SearchIndexItem[] = [];
+			let currentQuery = '';
+			let currentCategory = 'all';
+			let visibleCount = PAGE_SIZE;
+			let filteredResults: SearchIndexItem[] = [];
+			let debounceTimer: ReturnType<typeof setTimeout> | null = null;
+			const categoryLabelMap = new Map<string, string>(Object.entries(EDITORIAL_CATEGORY_LABELS));
+
+			function getAuthorSlug(name: string): string {
+				if (!name) return 'elian';
+				if (name.toLowerCase().includes('elian')) return 'elian';
+				return name.toLowerCase().replace(/[^a-z0-9]+/g, '-') || 'elian';
+			}
+
+			function createAuthorIconSvg(): SVGSVGElement {
+				const ns = 'http://www.w3.org/2000/svg';
+				const svg = document.createElementNS(ns, 'svg');
+				svg.setAttribute('viewBox', '0 0 24 24');
+				svg.setAttribute('aria-hidden', 'true');
+				svg.classList.add('author-icon');
+				const path = document.createElementNS(ns, 'path');
+				path.setAttribute('fill', 'currentColor');
+				path.setAttribute(
+					'd',
+					'M12 4a4 4 0 0 1 4 4a4 4 0 0 1-4 4a4 4 0 0 1-4-4a4 4 0 0 1 4-4m0 10c4.42 0 8 1.79 8 4v2H4v-2c0-2.21 3.58-4 8-4'
+				);
+				svg.appendChild(path);
+				return svg;
+			}
+
+			function createPostCard(item: SearchIndexItem): HTMLElement {
+				const article = document.createElement('article');
+				article.className = 'post-card';
+
+				if (item.coverUrl) {
+					const imageWrapper = document.createElement('div');
+					imageWrapper.className = 'image-wrapper';
+
+					const imgLink = document.createElement('a');
+					imgLink.href = item.url;
+
+					const img = document.createElement('img');
+					img.src = item.coverUrl;
+					img.alt = item.title;
+					img.className = 'card-image';
+					img.loading = 'lazy';
+					img.decoding = 'async';
+
+					imgLink.appendChild(img);
+					imageWrapper.appendChild(imgLink);
+
+					if (item.dateBadge) {
+						const dateBadge = document.createElement('div');
+						dateBadge.className = 'date-badge';
+						dateBadge.textContent = item.dateBadge;
+						imageWrapper.appendChild(dateBadge);
+					}
+
+					article.appendChild(imageWrapper);
+				}
+
+				const content = document.createElement('div');
+				content.className = 'card-content';
+
+				if (item.displayCategories.length > 0) {
+					const catWrap = document.createElement('div');
+					catWrap.className = 'card-categories';
+					for (const cat of item.displayCategories.slice(0, 2)) {
+						const catLink = document.createElement('a');
+						catLink.href = `/category/${cat.slug}`;
+						catLink.className = 'category-badge';
+						catLink.textContent = cat.name;
+						catWrap.appendChild(catLink);
+					}
+					content.appendChild(catWrap);
+				}
+
+				const titleH3 = document.createElement('h3');
+				titleH3.className = 'card-title';
+				const titleLink = document.createElement('a');
+				titleLink.href = item.url;
+				titleLink.textContent = item.title;
+				titleH3.appendChild(titleLink);
+				content.appendChild(titleH3);
+
+				const descP = document.createElement('p');
+				descP.className = 'card-description';
+				descP.textContent = item.description;
+				content.appendChild(descP);
+
+				const footer = document.createElement('div');
+				footer.className = 'card-footer';
+
+				const readMore = document.createElement('a');
+				readMore.href = item.url;
+				readMore.className = 'leer-mas-btn';
+				readMore.textContent = 'Leer más ';
+				const arrowSpan = document.createElement('span');
+				arrowSpan.setAttribute('aria-hidden', 'true');
+				arrowSpan.textContent = '»';
+				readMore.appendChild(arrowSpan);
+				footer.appendChild(readMore);
+
+				if (item.authorName) {
+					const authorDiv = document.createElement('div');
+					authorDiv.className = 'card-author';
+					authorDiv.appendChild(createAuthorIconSvg());
+
+					const authorLink = document.createElement('a');
+					authorLink.href = `/author/${getAuthorSlug(item.authorName)}`;
+					authorLink.className = 'author-name';
+					authorLink.textContent = item.authorName;
+					authorDiv.appendChild(authorLink);
+					footer.appendChild(authorDiv);
+				}
+
+				content.appendChild(footer);
+				article.appendChild(content);
+				return article;
+			}
+
+			function syncUrl() {
+				const url = new URL(window.location.href);
+				url.searchParams.delete('s');
+				if (currentQuery) {
+					url.searchParams.set('q', currentQuery);
+				} else {
+					url.searchParams.delete('q');
+				}
+				if (currentCategory && currentCategory !== 'all') {
+					url.searchParams.set('cat', currentCategory);
+				} else {
+					url.searchParams.delete('cat');
+				}
+				window.history.replaceState(null, '', url.pathname + url.search);
+			}
+
+			function updateHeading() {
+				if (currentQuery) {
+					const headingText = `Resultados para "${currentQuery}"`;
+					if (heroTitleEl) heroTitleEl.textContent = headingText;
+					document.title = headingText + SITE_SUFFIX;
+				} else {
+					if (heroTitleEl) heroTitleEl.textContent = BASE_TITLE;
+					document.title = BASE_TITLE + SITE_SUFFIX;
+				}
+			}
+
+			function renderCategoryPills(queryMatches: SearchIndexItem[]) {
+				if (!pillsContainer) return;
+
+				const counts = new Map<string, number>();
+				for (const item of queryMatches) {
+					for (const slug of item.editorialSlugs) {
+						counts.set(slug, (counts.get(slug) || 0) + 1);
+					}
+				}
+
+				if (currentCategory !== 'all' && !counts.has(currentCategory)) {
+					currentCategory = 'all';
+				}
+
+				if (counts.size === 0) {
+					pillsContainer.replaceChildren();
+					pillsContainer.hidden = true;
+					return;
+				}
+
+				const sortedCategories = Array.from(counts.entries()).sort((a, b) => {
+					if (b[1] !== a[1]) return b[1] - a[1];
+					const labelA = categoryLabelMap.get(a[0]) || a[0];
+					const labelB = categoryLabelMap.get(b[0]) || b[0];
+					return labelA.localeCompare(labelB, 'es');
+				});
+
+				const frag = document.createDocumentFragment();
+
+				const makePill = (slug: string, label: string, count: number) => {
+					const btn = document.createElement('button');
+					btn.type = 'button';
+					btn.className = 'category-pill' + (currentCategory === slug ? ' active' : '');
+					btn.setAttribute('aria-pressed', String(currentCategory === slug));
+					btn.dataset.categorySlug = slug;
+
+					const labelSpan = document.createElement('span');
+					labelSpan.textContent = label;
+					btn.appendChild(labelSpan);
+
+					const countSpan = document.createElement('span');
+					countSpan.className = 'pill-count';
+					countSpan.textContent = `(${count})`;
+					btn.appendChild(countSpan);
+
+					btn.addEventListener('click', () => {
+						if (currentCategory === slug) return;
+						currentCategory = slug;
+						visibleCount = PAGE_SIZE;
+						applySearchAndRender();
+					});
+
+					return btn;
+				};
+
+				frag.appendChild(makePill('all', 'Todos', queryMatches.length));
+				for (const [slug, count] of sortedCategories) {
+					const label = categoryLabelMap.get(slug) || slug;
+					frag.appendChild(makePill(slug, label, count));
+				}
+
+				pillsContainer.replaceChildren(frag);
+				pillsContainer.hidden = false;
+			}
+
+			function renderCards() {
+				if (!gridEl || !paginationEl || !emptyEl || !statusEl) return;
+
+				const total = filteredResults.length;
+				const shown = Math.min(visibleCount, total);
+
+				if (currentQuery) {
+					const resultWord = total === 1 ? 'resultado' : 'resultados';
+					statusEl.textContent =
+						total === 0
+							? `0 resultados para «${currentQuery}»`
+							: `Mostrando ${shown} de ${total} ${resultWord} para «${currentQuery}»`;
+				} else {
+					const activeLabel =
+						currentCategory !== 'all'
+							? categoryLabelMap.get(currentCategory) || currentCategory
+							: '';
+					statusEl.textContent = activeLabel
+						? `Mostrando ${shown} de ${total} publicaciones en ${activeLabel}`
+						: `Mostrando ${shown} de ${total} publicaciones indexadas`;
+				}
+
+				if (total === 0) {
+					gridEl.replaceChildren();
+					gridEl.hidden = true;
+					paginationEl.hidden = true;
+					emptyEl.hidden = false;
+					if (emptyDescEl) {
+						emptyDescEl.textContent = currentQuery
+							? `No encontramos publicaciones que coincidan con «${currentQuery}». Probá con otros términos o explorá el archivo completo.`
+							: 'No encontramos publicaciones con los filtros seleccionados.';
+					}
+					return;
+				}
+
+				emptyEl.hidden = true;
+				gridEl.hidden = false;
+
+				const frag = document.createDocumentFragment();
+				for (let i = 0; i < shown; i++) {
+					frag.appendChild(createPostCard(filteredResults[i]));
+				}
+				gridEl.replaceChildren(frag);
+
+				paginationEl.hidden = shown >= total;
+			}
+
+			function applySearchAndRender() {
+				if (clearBtn) {
+					clearBtn.hidden = currentQuery.length === 0;
+				}
+
+				updateHeading();
+				const queryMatches = searchArticles(allItems, currentQuery);
+				renderCategoryPills(queryMatches);
+				filteredResults =
+					currentCategory === 'all'
+						? queryMatches
+						: searchArticles(allItems, currentQuery, currentCategory);
+
+				syncUrl();
+				renderCards();
+			}
+
+			async function init() {
+				const params = new URLSearchParams(window.location.search);
+				const initialQuery = (params.get('q') ?? params.get('s') ?? '').trim();
+				const initialCat = (params.get('cat') ?? 'all').trim().toLowerCase() || 'all';
+
+				currentQuery = initialQuery;
+				currentCategory = initialCat;
+
+				if (input) {
+					input.value = currentQuery;
+				}
+				if (clearBtn) {
+					clearBtn.hidden = currentQuery.length === 0;
+				}
+				updateHeading();
+
+				try {
+					const payload = await loadSearchIndex();
+					allItems = payload.items;
+
+					for (const item of allItems) {
+						if (item.mainCategory?.slug && item.mainCategory.name) {
+							categoryLabelMap.set(item.mainCategory.slug, item.mainCategory.name);
+						}
+						for (const cat of item.displayCategories) {
+							if (cat.slug && cat.name) {
+								categoryLabelMap.set(cat.slug, cat.name);
+							}
+						}
+					}
+
+					if (loadingEl) loadingEl.hidden = true;
+					applySearchAndRender();
+				} catch {
+					if (loadingEl) loadingEl.hidden = true;
+					if (statusEl) {
+						statusEl.textContent =
+							'No pudimos cargar el índice de búsqueda. Intentá recargar la página.';
+					}
+				}
+			}
+
+			form?.addEventListener('submit', (e) => {
+				e.preventDefault();
+				if (debounceTimer) clearTimeout(debounceTimer);
+				currentQuery = input?.value.trim() || '';
+				visibleCount = PAGE_SIZE;
+				applySearchAndRender();
+			});
+
+			input?.addEventListener('input', () => {
+				if (clearBtn) {
+					clearBtn.hidden = input.value.length === 0;
+				}
+				if (debounceTimer) clearTimeout(debounceTimer);
+				debounceTimer = setTimeout(() => {
+					currentQuery = input.value.trim();
+					visibleCount = PAGE_SIZE;
+					applySearchAndRender();
+				}, 150);
+			});
+
+			clearBtn?.addEventListener('click', () => {
+				if (debounceTimer) clearTimeout(debounceTimer);
+				currentQuery = '';
+				currentCategory = 'all';
+				visibleCount = PAGE_SIZE;
+				if (input) {
+					input.value = '';
+					input.focus();
+				}
+				applySearchAndRender();
+			});
+
+			resetBtn?.addEventListener('click', () => {
+				if (debounceTimer) clearTimeout(debounceTimer);
+				currentQuery = '';
+				currentCategory = 'all';
+				visibleCount = PAGE_SIZE;
+				if (input) {
+					input.value = '';
+					input.focus();
+				}
+				applySearchAndRender();
+			});
+
+			loadMoreBtn?.addEventListener('click', () => {
+				visibleCount += PAGE_SIZE;
+				renderCards();
+			});
+
+			void init();
+		</script>
+	</body>
+</html>

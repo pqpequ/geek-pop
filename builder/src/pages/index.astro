@@ -59,6 +59,16 @@ const slides: SlideItem[] = articles.slice(0, 3).map((article) => {
 <html lang="es">
 	<head>
 		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+		<script is:inline>
+			(function () {
+				var params = new URLSearchParams(window.location.search);
+				var s = params.get('s');
+				if (s !== null) {
+					var trimmed = s.trim();
+					window.location.replace(trimmed ? '/buscar?q=' + encodeURIComponent(trimmed) : '/buscar');
+				}
+			})();
+		</script>
 	</head>
 	<body>
 		<Header />

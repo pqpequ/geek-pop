@@ -2,18 +2,259 @@
 import { Icon } from 'astro-icon/components';
 ---
 
-<div class="header-search-wrap" role="search">
+<form
+	action="/buscar"
+	method="get"
+	class="header-search-wrap"
+	role="search"
+	data-header-search
+>
 	<input
-		type="text"
-		name="search"
+		type="search"
+		name="q"
 		class="header-search-input"
 		placeholder="Buscar publicación..."
 		aria-label="Buscar publicación"
+		aria-autocomplete="list"
+		aria-expanded="false"
+		aria-controls="header-search-results"
+		autocomplete="off"
+		data-header-search-input
 	/>
-	<span class="header-search-icon" aria-hidden="true">
+	<button type="submit" class="header-search-btn" aria-label="Buscar">
 		<Icon name="mdi:magnify" />
-	</span>
-</div>
+	</button>
+	<div
+		id="header-search-results"
+		class="search-dropdown"
+		role="listbox"
+		aria-label="Resultados de búsqueda"
+		hidden
+		data-header-search-dropdown
+	></div>
+</form>
+
+<script>
+	import { loadSearchIndex, searchArticles, type SearchIndexItem } from '@lib/search';
+
+	const forms = document.querySelectorAll<HTMLFormElement>('[data-header-search]');
+
+	forms.forEach((form) => {
+		const input = form.querySelector<HTMLInputElement>('[data-header-search-input]');
+		const dropdown = form.querySelector<HTMLElement>('[data-header-search-dropdown]');
+		if (!input || !dropdown) return;
+
+		let itemsCache: SearchIndexItem[] | null = null;
+		let debounceTimer: ReturnType<typeof setTimeout> | null = null;
+		let activeIndex = -1;
+
+		const getOptions = () =>
+			Array.from(dropdown.querySelectorAll<HTMLAnchorElement>('[role="option"]'));
+
+		const clearHighlight = () => {
+			activeIndex = -1;
+			input.removeAttribute('aria-activedescendant');
+			for (const opt of getOptions()) {
+				opt.classList.remove('is-highlighted');
+				opt.setAttribute('aria-selected', 'false');
+			}
+		};
+
+		const setHighlight = (index: number) => {
+			const options = getOptions();
+			if (options.length === 0) {
+				clearHighlight();
+				return;
+			}
+			const clamped = ((index % options.length) + options.length) % options.length;
+			activeIndex = clamped;
+			options.forEach((opt, i) => {
+				const isSelected = i === clamped;
+				opt.classList.toggle('is-highlighted', isSelected);
+				opt.setAttribute('aria-selected', String(isSelected));
+				if (isSelected) {
+					input.setAttribute('aria-activedescendant', opt.id);
+					opt.scrollIntoView({ block: 'nearest' });
+				}
+			});
+		};
+
+		const closeDropdown = () => {
+			dropdown.hidden = true;
+			input.setAttribute('aria-expanded', 'false');
+			clearHighlight();
+		};
+
+		const openDropdown = () => {
+			dropdown.hidden = false;
+			input.setAttribute('aria-expanded', 'true');
+		};
+
+		const ensureIndexLoaded = async (): Promise<SearchIndexItem[] | null> => {
+			if (itemsCache) return itemsCache;
+			try {
+				const payload = await loadSearchIndex();
+				itemsCache = payload.items;
+				return itemsCache;
+			} catch {
+				return null;
+			}
+		};
+
+		const renderDropdown = (matches: SearchIndexItem[], query: string) => {
+			dropdown.replaceChildren();
+			clearHighlight();
+
+			if (matches.length === 0) {
+				const emptyEl = document.createElement('div');
+				emptyEl.className = 'search-result-empty';
+				emptyEl.textContent = 'No se encontraron resultados';
+				dropdown.appendChild(emptyEl);
+				openDropdown();
+				return;
+			}
+
+			const topMatches = matches.slice(0, 5);
+			const listFrag = document.createDocumentFragment();
+
+			topMatches.forEach((item, index) => {
+				const link = document.createElement('a');
+				link.className = 'search-result-item';
+				link.id = `header-search-opt-${index}`;
+				link.setAttribute('role', 'option');
+				link.setAttribute('aria-selected', 'false');
+				link.href = item.url;
+
+				if (item.coverUrl) {
+					const thumbWrap = document.createElement('span');
+					thumbWrap.className = 'search-result-thumb';
+					const img = document.createElement('img');
+					img.src = item.coverUrl;
+					img.alt = '';
+					img.loading = 'lazy';
+					img.decoding = 'async';
+					thumbWrap.appendChild(img);
+					link.appendChild(thumbWrap);
+				}
+
+				const body = document.createElement('span');
+				body.className = 'search-result-body';
+
+				const titleEl = document.createElement('span');
+				titleEl.className = 'search-result-title';
+				titleEl.textContent = item.title;
+				body.appendChild(titleEl);
+
+				const metaParts: string[] = [];
+				const primaryCat = item.mainCategory?.name || item.displayCategories[0]?.name;
+				if (primaryCat) metaParts.push(primaryCat);
+				if (item.dateBadge) metaParts.push(item.dateBadge);
+
+				if (metaParts.length > 0) {
+					const metaEl = document.createElement('span');
+					metaEl.className = 'search-result-meta';
+					metaEl.textContent = metaParts.join(' · ');
+					body.appendChild(metaEl);
+				}
+
+				link.appendChild(body);
+				listFrag.appendChild(link);
+			});
+
+			const footerLink = document.createElement('a');
+			footerLink.className = 'search-result-footer';
+			footerLink.id = `header-search-opt-${topMatches.length}`;
+			footerLink.setAttribute('role', 'option');
+			footerLink.setAttribute('aria-selected', 'false');
+			footerLink.href = `/buscar?q=${encodeURIComponent(query.trim())}`;
+			footerLink.textContent = `Ver todos los resultados (${matches.length}) →`;
+			listFrag.appendChild(footerLink);
+
+			dropdown.appendChild(listFrag);
+			openDropdown();
+		};
+
+		const runSearch = async () => {
+			const query = input.value.trim();
+			if (query.length < 2) {
+				closeDropdown();
+				return;
+			}
+			const items = await ensureIndexLoaded();
+			if (!items) {
+				closeDropdown();
+				return;
+			}
+			if (input.value.trim() !== query) return;
+			const matches = searchArticles(items, query);
+			renderDropdown(matches, query);
+		};
+
+		input.addEventListener('focus', () => {
+			void ensureIndexLoaded();
+			if (input.value.trim().length >= 2) {
+				void runSearch();
+			}
+		});
+
+		input.addEventListener('input', () => {
+			if (debounceTimer) clearTimeout(debounceTimer);
+			const query = input.value.trim();
+			if (query.length < 2) {
+				closeDropdown();
+				return;
+			}
+			debounceTimer = setTimeout(() => {
+				void runSearch();
+			}, 150);
+		});
+
+		input.addEventListener('keydown', (e) => {
+			if (e.key === 'Escape') {
+				if (!dropdown.hidden) {
+					e.preventDefault();
+					closeDropdown();
+				}
+				return;
+			}
+
+			if (dropdown.hidden) return;
+
+			if (e.key === 'ArrowDown') {
+				e.preventDefault();
+				setHighlight(activeIndex + 1);
+			} else if (e.key === 'ArrowUp') {
+				e.preventDefault();
+				setHighlight(activeIndex <= 0 ? getOptions().length - 1 : activeIndex - 1);
+			} else if (e.key === 'Enter' && activeIndex >= 0) {
+				const options = getOptions();
+				const selected = options[activeIndex];
+				if (selected) {
+					e.preventDefault();
+					window.location.href = selected.href;
+				}
+			}
+		});
+
+		form.addEventListener('submit', (e) => {
+			const trimmed = input.value.trim();
+			if (!trimmed) {
+				e.preventDefault();
+				window.location.href = '/buscar';
+				return;
+			}
+			input.value = trimmed;
+			closeDropdown();
+		});
+
+		document.addEventListener('click', (e) => {
+			const target = e.target as Node | null;
+			if (target && !form.contains(target)) {
+				closeDropdown();
+			}
+		});
+	});
+</script>
 
 <style>
 	.header-search-wrap {
@@ -37,23 +278,41 @@ import { Icon } from 'astro-icon/components';
 		border: 1px solid rgba(18, 49, 68, 0.8);
 		transition: color 300ms ease, background-color 300ms ease, border-color 300ms ease;
 	}
+	.header-search-input::-webkit-search-decoration,
+	.header-search-input::-webkit-search-cancel-button,
+	.header-search-input::-webkit-search-results-button,
+	.header-search-input::-webkit-search-results-decoration {
+		-webkit-appearance: none;
+		appearance: none;
+	}
 	.header-search-input::placeholder {
 		color: #a4acbc;
 		opacity: 1;
 		transition: color 300ms ease;
 	}
-	.header-search-icon {
+	.header-search-btn {
 		position: absolute;
-		right: 16px;
+		right: 8px;
 		top: 50%;
 		transform: translateY(-50%);
+		width: 34px;
+		height: 34px;
+		border: 0;
+		background: transparent;
+		padding: 0;
 		display: inline-flex;
 		align-items: center;
 		justify-content: center;
 		font-size: 1.2rem;
 		color: #a4acbc;
-		pointer-events: none;
-		transition: color 300ms ease;
+		cursor: pointer;
+		border-radius: 50%;
+		transition: color 250ms ease;
+	}
+	.header-search-btn:hover,
+	.header-search-btn:focus-visible {
+		color: #DA1D54;
+		outline: none;
 	}
 
 	:global(.site-header.is-scrolled) .header-search-input {
@@ -64,13 +323,119 @@ import { Icon } from 'astro-icon/components';
 	:global(.site-header.is-scrolled) .header-search-input::placeholder {
 		color: #6C757D;
 	}
-	:global(.site-header.is-scrolled) .header-search-icon {
+	:global(.site-header.is-scrolled) .header-search-btn {
 		color: #6C757D;
+	}
+	:global(.site-header.is-scrolled) .header-search-btn:hover,
+	:global(.site-header.is-scrolled) .header-search-btn:focus-visible {
+		color: #DA1D54;
 	}
 
 	.header-search-input:focus,
 	:global(.site-header.is-scrolled) .header-search-input:focus {
 		border-color: #DA1D54;
+	}
+
+	/* Live instant-results dropdown */
+	.search-dropdown {
+		position: absolute;
+		top: calc(100% + 8px);
+		right: 0;
+		width: max(100%, 340px);
+		max-width: min(400px, calc(100vw - 40px));
+		background: #ffffff;
+		border: 1px solid rgba(15, 45, 64, 0.12);
+		border-radius: 8px;
+		box-shadow: 0 12px 32px rgba(15, 45, 64, 0.18);
+		z-index: 1002;
+		overflow: hidden;
+	}
+	.search-dropdown[hidden] {
+		display: none;
+	}
+	.search-dropdown :global(.search-result-item) {
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+		padding: 0.7rem 0.9rem;
+		text-decoration: none;
+		color: #212121;
+		border-bottom: 1px solid #f1f3f5;
+		transition: background-color 150ms ease;
+	}
+	.search-dropdown :global(.search-result-item:hover),
+	.search-dropdown :global(.search-result-item.is-highlighted) {
+		background-color: #f8f9fb;
+	}
+	.search-dropdown :global(.search-result-item:hover .search-result-title),
+	.search-dropdown :global(.search-result-item.is-highlighted .search-result-title) {
+		color: #DA1D54;
+	}
+	.search-dropdown :global(.search-result-thumb) {
+		width: 54px;
+		height: 38px;
+		border-radius: 4px;
+		overflow: hidden;
+		flex-shrink: 0;
+		background-color: #eef1f4;
+		display: block;
+	}
+	.search-dropdown :global(.search-result-thumb img) {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		display: block;
+	}
+	.search-dropdown :global(.search-result-body) {
+		display: flex;
+		flex-direction: column;
+		gap: 0.2rem;
+		min-width: 0;
+		flex: 1;
+	}
+	.search-dropdown :global(.search-result-title) {
+		font-family: var(--font-raleway), Helvetica, Arial, Lucida, sans-serif;
+		font-weight: 700;
+		font-size: 0.88rem;
+		line-height: 1.3;
+		color: #1a1a1a;
+		display: -webkit-box;
+		-webkit-line-clamp: 2;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+		transition: color 150ms ease;
+	}
+	.search-dropdown :global(.search-result-meta) {
+		font-family: var(--font-lato), sans-serif;
+		font-size: 0.76rem;
+		color: #6c757d;
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+	}
+	.search-dropdown :global(.search-result-footer) {
+		display: block;
+		padding: 0.7rem 0.9rem;
+		text-align: center;
+		font-family: var(--font-raleway), Helvetica, Arial, Lucida, sans-serif;
+		font-weight: 700;
+		font-size: 0.85rem;
+		color: #DA1D54;
+		text-decoration: none;
+		background-color: #fdf6f8;
+		transition: background-color 150ms ease, color 150ms ease;
+	}
+	.search-dropdown :global(.search-result-footer:hover),
+	.search-dropdown :global(.search-result-footer.is-highlighted) {
+		background-color: #DA1D54;
+		color: #ffffff;
+	}
+	.search-dropdown :global(.search-result-empty) {
+		padding: 1rem;
+		text-align: center;
+		font-family: var(--font-lato), sans-serif;
+		font-size: 0.9rem;
+		color: #6c757d;
 	}
 
 	@media (max-width: 1080px) {
