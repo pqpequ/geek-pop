@@ -257,6 +257,44 @@ function getPlainText(node) {
   return (node.children || []).map(getPlainText).join('');
 }
 
+const STANDALONE_MD_IMAGE_RE = /^!\[(?:\\.|[^\]\\])*\]\([^)]+\)$/;
+
+function wrapSingleParagraphEmphasis(marker, segment) {
+  if (!segment) return '';
+  if (segment.trim() === '') {
+    return segment.length > 0 ? ' ' : '';
+  }
+
+  // Hoist leading whitespace AND accidental leading separator punctuation (e.g. `, ` inside <strong>, Name</strong>
+  // or `. ` inside <strong><em>. Title</em></strong>) outside the opening delimiter so CommonMark left-flanking
+  // rules never break (e.g. `poco**, Name**` or `Occidente***. No lo abras***`), while preserving ellipses (`...`)
+  // and dot-prefixed tokens (`.NET`).
+  const leadMatch = segment.match(/^(\s*(?:[,;:]+\s*|\.(?!\.)\s+)?)/);
+  const lead = leadMatch ? leadMatch[1] : '';
+  const afterLead = segment.slice(lead.length);
+
+  const trailMatch = afterLead.match(/(\s*)$/);
+  const trail = trailMatch ? trailMatch[1] : '';
+  const core = afterLead.slice(0, afterLead.length - trail.length).trim();
+
+  if (!core) {
+    return segment;
+  }
+
+  // Never wrap standalone Markdown images (e.g. `![](https://...)` or `![]({{INLINE_IMAGE:...}})`) in emphasis
+  if (STANDALONE_MD_IMAGE_RE.test(core)) {
+    return segment;
+  }
+
+  // Do not wrap punctuation/symbol-only text in emphasis (e.g. accidental WYSIWYG `<em>.</em>` or `<strong>, </strong>`),
+  // which is visually meaningless and breaks CommonMark flanking rules (`Alien*.*`).
+  if (!/[\p{L}\p{N}]/u.test(core)) {
+    return segment;
+  }
+
+  return `${lead}${marker}${core}${marker}${trail}`;
+}
+
 function wrapInlineEmphasis(marker, innerText) {
   if (!innerText) return '';
   const normalized = innerText.replace(/\u00A0/g, ' ');
@@ -264,29 +302,21 @@ function wrapInlineEmphasis(marker, innerText) {
     return normalized.length > 0 ? ' ' : '';
   }
 
-  // Hoist leading whitespace AND accidental leading separator punctuation (e.g. `, ` inside <strong>, Name</strong>
-  // or `. ` inside <strong><em>. Title</em></strong>) outside the opening delimiter so CommonMark left-flanking
-  // rules never break (e.g. `poco**, Name**` or `Occidente***. No lo abras***`), while preserving ellipses (`...`)
-  // and dot-prefixed tokens (`.NET`).
-  const leadMatch = normalized.match(/^(\s*(?:[,;:]+\s*|\.(?!\.)\s+)?)/);
-  const lead = leadMatch ? leadMatch[1] : '';
-  const afterLead = normalized.slice(lead.length);
-
-  const trailMatch = afterLead.match(/(\s*)$/);
-  const trail = trailMatch ? trailMatch[1] : '';
-  const core = afterLead.slice(0, afterLead.length - trail.length).trim();
-
-  if (!core) {
-    return normalized;
+  // CommonMark emphasis cannot span blank-line paragraph breaks (`\n\n`, e.g. from an inline `<img>`
+  // or `<br><br>` nested inside `<strong>`/`<em>`). Split on blank-line breaks and wrap each
+  // non-image text paragraph independently so emphasis delimiters stay balanced on every paragraph.
+  if (/\n[ \t]*\n/.test(normalized)) {
+    const parts = normalized.split(/(\n[ \t]*\n(?:\s*\n)*)/);
+    return parts
+      .map((part, idx) => {
+        if (idx % 2 === 1) return part;
+        if (!part || part.trim() === '') return part;
+        return wrapSingleParagraphEmphasis(marker, part);
+      })
+      .join('');
   }
 
-  // Do not wrap punctuation/symbol-only text in emphasis (e.g. accidental WYSIWYG `<em>.</em>` or `<strong>, </strong>`),
-  // which is visually meaningless and breaks CommonMark flanking rules (`Alien*.*`).
-  if (!/[\p{L}\p{N}]/u.test(core)) {
-    return normalized;
-  }
-
-  return `${lead}${marker}${core}${marker}${trail}`;
+  return wrapSingleParagraphEmphasis(marker, normalized);
 }
 
 function normalizeInlineMarkdown(md) {
