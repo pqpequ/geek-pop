@@ -4,9 +4,9 @@ Executive status dashboard tracking the transition from WordPress (Divi) to Stra
 
 | Metric | Development Tasks | Content Backlog Items | Total |
 | :--- | :--- | :--- | :--- |
-| **TODO** | 5 | 7 | 12 |
+| **TODO** | 4 | 7 | 11 |
 | **IN-PROGRESS** | 0 | 0 | 0 |
-| **DONE** | 26 | 14 | 40 |
+| **DONE** | 27 | 14 | 41 |
 | **BLOCKED** | 0 | 0 | 0 |
 | **CANCELED** | 0 | 0 | 0 |
 

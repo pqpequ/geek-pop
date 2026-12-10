@@ -6,7 +6,6 @@ Tasks covering Strapi schemas, Astro frontend components, styling, routing, and 
 _No tasks currently in progress._
 
 ## Todo (Functionality-Heavy Components Deferred)
-- [ ] **Interactive Search modal / dropdown**: Advanced search with filtering (Deferred - placeholder input in header)
 - [ ] **Social Share Bar**: Sticky social sharing buttons on articles (Deferred)
 - [ ] **Comments System**: Interactive comment submission & moderation engine (Deferred)
 - [ ] **Dynamic Live Feeds**: Widget `[ff id="2"]` (Deferred until RSS/social API configured)
@@ -16,7 +15,7 @@ _No tasks currently in progress._
 - [x] **Repository Environment & Tooling**: Astro builder + Strapi monorepo, .gitignore, .agents rules, specialized subagents (`astro-specialist`, `strapi-specialist`, `wordpress-migrator`, `migration-tracker`), and lifecycle hooks.
 - [x] **Host Environment Migration**: Removed Docker containers and Dockerfile/docker-compose configs; configured host NVM Node v24.11 runner in `start-dev.sh`.
 - [x] **Homepage Audit**: Visual structure, Divi modules, styling tokens, and internal link inventory documented.
-- [x] **Header Navigation Component (`Header.astro`)**: Rebuilt sticky header with logo, responsive hamburger navigation with all 9 site links, search box, and exact styling.
+- [x] **Header Navigation Component (`Header.astro`)**: Rebuilt header matching the original WordPress Divi transparent-to-sticky behavior, logo, Portfolio dropdown menu, pill search bar, responsive mobile drawer navigation, and exact styling (`35c8b02`, `6e2a6e7`).
 - [x] **Post Slider Hero Component (`FeaturedSlider.astro`)**: Divi-style full-width post slider with background images, dark gradient overlays, autoplay, navigation arrows, dot indicators, responsive typography, and strict Strapi binding.
 - [x] **Blog Feed Grid Component (`BlogGrid.astro` & `PostCard.astro`)**: 2-column post grid with date badges, category tags, author metadata, read more pills, hover lift effects, and strict Strapi binding.
 - [x] **Sidebar Component (`Sidebar.astro`)**: Sidebar containing the Author profile ("¿Quién soy?"), social network circles, Cafecito banner, and Strapi categories list with counts.
@@ -39,6 +38,7 @@ _No tasks currently in progress._
 - [x] **GCP Option 2 Hybrid Deployment Setup**: Configured Astro with `@astrojs/node` standalone server adapter, added `export const prerender = true` across all 87 static routes, created `/api/contacto` server endpoint with validation and Strapi forwarding, connected `/contacto` form to `/api/contacto`, added production multi-stage Dockerfiles for `builder/` and `cms/`, installed `pg` in `cms/`, created `contact-submission` Strapi schema, and authored `project/gcp-deployment-guide.md`. Verified clean hybrid build with 0 errors.
 - [x] **Terraform Infrastructure Provisioning Scripts (GCP Option 2)**: Complete modular HCL infrastructure in `infra/` authored and validated by `infra-specialist`. Includes remote state GCS bucket with versioning and encryption, Artifact Registry Docker repository, Cloud SQL PostgreSQL (`db-f1-micro`) with automated Secret Manager password creation, Cloud Storage media bucket with public read access, Secret Manager for all Strapi and Astro tokens (zero hardcoded secrets), Cloud Run v2 services for Strapi CMS and Astro Frontend (scale-to-zero), least-privilege IAM service accounts, and verified monthly cost profile of ~$10.50–$12.00 / month.
 - [x] **Strapi API Pagination in Astro Builder (`builder/src/lib/strapi.ts`, `article.ts`, `categories.ts`)**: Added reusable `fetchAllStrapiPages<T>()` in `builder/src/lib/strapi.ts` (`pageSize=100`, loops `1..pageCount`, deduplicates, 60s in-memory build cache, HTTP 400 fallback). Updated `builder/src/lib/article.ts` (`fetchAllArticles`, `fetchAllPopulated`, encoded `fetchOne`) and `builder/src/lib/categories.ts` (`fetchAll` + `filterEditorialCategories`). Added downstream scale safety: filtered editorial categories in `Sidebar.astro` and `Footer.astro`, capped homepage `BlogGrid` to latest 12 with `/all-posts` CTA, preserved full tag/category archive generation in `category/[slug].astro`, and capped `rss.xml.js` to latest 50.
+- [x] **Interactive Search & `/buscar` Results Page (`Search.astro`, `buscar.astro`, `search-index.json.ts`, `lib/search.ts`)**: Implemented build-time static `/search-index.json` endpoint, accent-insensitive Spanish ranking engine (`builder/src/lib/search.ts`), live header dropdown and mobile drawer search (`Search.astro`, `Header.astro`), dedicated `/buscar` results page with editorial category filters and pagination (`buscar.astro`), and legacy WordPress `/?s=...` query redirect (`index.astro`).
 
 ## Blocked
 _No blocked tasks._
