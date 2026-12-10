@@ -16,7 +16,7 @@ Executive status dashboard tracking the transition from WordPress (Divi) to Stra
 
 > **Note**: Bulk content migration trackers are maintained strictly independently from the engineering [Development Board](./development-board.md) so feature/infrastructure work and article-by-article content ingestion never mix.
 
-- **[Cine Content Migration Tracker (`cine/[slug]`)](./content-migration-cine.md)**: Complete batch-by-batch ledger for all **329** `cine/[slug]` WordPress articles (**260 `DONE` / 79.0%** — Batches 0–20 `VERIFIED`, Batches 21–25 `PENDING_BUILD_CHECK`; **69 `TODO`** staged across Batches 26–32). Re-rendered deterministically from [`cms/data/cine-inventory.json`](../cms/data/cine-inventory.json).
+- **[Cine Content Migration Tracker (`cine/[slug]`)](./content-migration-cine.md)**: Complete batch-by-batch ledger for all **329** `cine/[slug]` WordPress articles (**310 `DONE` / 94.2%** — Batches 0–25 `VERIFIED`, Batches 26–30 `PENDING_BUILD_CHECK`; **19 `TODO`** staged across Batches 31–32). Re-rendered deterministically from [`cms/data/cine-inventory.json`](../cms/data/cine-inventory.json).
 
 ---
 

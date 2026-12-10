@@ -11,10 +11,10 @@
 | Metric | Value | Notes |
 | :--- | :--- | :--- |
 | **Total `cine/[slug]` Articles** | **329** | Out of 557 total published WP posts (0 nested `/cine/*/*` URLs) |
-| **Migrated (`DONE`)** | **260** (79.0%) | Batch 0 (Initial), Batch 1, Batch 2, Batch 3, Batch 4, Batch 5, Batch 6, Batch 7, Batch 8, Batch 9, Batch 10, Batch 11, Batch 12, Batch 13, Batch 14, Batch 15, Batch 16, Batch 17, Batch 18, Batch 19, Batch 20, Batch 21, Batch 22, Batch 23, Batch 24, Batch 25 (21 verified, 5 pending build check) |
-| **Unmigrated (`TODO`)** | **69** (21.0%) | Remaining across 7 batches (Batch 26 – Batch 32) |
-| **Total Planned Batches** | **32** (7 remaining) | `Batch 1` – `Batch 32` (plus `Batch 0 (Initial)`) |
-| **Unique WP Tags** | **262** unmigrated / **2,004** total | Distinct WordPress tags referenced across unmigrated / all `cine/[slug]` articles |
+| **Migrated (`DONE`)** | **310** (94.2%) | Batch 0 (Initial), Batch 1, Batch 2, Batch 3, Batch 4, Batch 5, Batch 6, Batch 7, Batch 8, Batch 9, Batch 10, Batch 11, Batch 12, Batch 13, Batch 14, Batch 15, Batch 16, Batch 17, Batch 18, Batch 19, Batch 20, Batch 21, Batch 22, Batch 23, Batch 24, Batch 25, Batch 26, Batch 27, Batch 28, Batch 29, Batch 30 (26 verified, 5 pending build check) |
+| **Unmigrated (`TODO`)** | **19** (5.8%) | Remaining across 2 batches (Batch 31 – Batch 32) |
+| **Total Planned Batches** | **32** (2 remaining) | `Batch 1` – `Batch 32` (plus `Batch 0 (Initial)`) |
+| **Unique WP Tags** | **168** unmigrated / **2,004** total | Distinct WordPress tags referenced across unmigrated / all `cine/[slug]` articles |
 | **Missing Featured Media** | **0** | Every unmigrated `cine/[slug]` article has a WordPress featured image |
 | **Out-of-Scope `Cine`-Tagged Posts** | **47** | Posts with WP category `Cine` under non-`/cine/` URLs (e.g. `/cultura-pop/`); excluded from this ledger |
 
@@ -28,10 +28,10 @@
 | 2023 | 43 | 43 | 0 | 100.0% |
 | 2022 | 18 | 18 | 0 | 100.0% |
 | 2021 | 35 | 35 | 0 | 100.0% |
-| 2020 | 38 | 3 | 35 | 7.9% |
-| 2019 | 31 | 0 | 31 | 0.0% |
+| 2020 | 38 | 38 | 0 | 100.0% |
+| 2019 | 31 | 15 | 16 | 48.4% |
 | 2018 | 3 | 0 | 3 | 0.0% |
-| **Total** | **329** | **260** | **69** | **79.0%** |
+| **Total** | **329** | **310** | **19** | **94.2%** |
 
 ### Category Breakdown
 
@@ -39,11 +39,11 @@
 
 | WP Category | WP ID | Slug | Total Articles | Migrated (`DONE`) | Unmigrated (`TODO`) |
 | :--- | ---: | :--- | ---: | ---: | ---: |
-| Cine | 48 | `cine` | 329 | 260 | 69 |
-| Reseñas | 50 | `resenas` | 320 | 257 | 63 |
-| Análisis | 51 | `analisis` | 39 | 10 | 29 |
-| Entrevistas | 325 | `entrevistas` | 9 | 3 | 6 |
-| Animación | 52 | `animacion` | 4 | 0 | 4 |
+| Cine | 48 | `cine` | 329 | 310 | 19 |
+| Reseñas | 50 | `resenas` | 320 | 304 | 16 |
+| Análisis | 51 | `analisis` | 39 | 37 | 2 |
+| Entrevistas | 325 | `entrevistas` | 9 | 6 | 3 |
+| Animación | 52 | `animacion` | 4 | 3 | 1 |
 
 ---
 
@@ -72,16 +72,16 @@
 | [Batch 18](#batch-18) | 10 | 2023-09-07 → 2023-10-26 | `DONE` | `VERIFIED` |
 | [Batch 19](#batch-19) | 10 | 2023-03-23 → 2023-08-31 | `DONE` | `VERIFIED` |
 | [Batch 20](#batch-20) | 10 | 2022-07-28 → 2023-03-23 | `DONE` | `VERIFIED` |
-| [Batch 21](#batch-21) | 10 | 2022-02-10 → 2022-07-07 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 22](#batch-22) | 10 | 2021-10-28 → 2022-02-03 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 23](#batch-23) | 10 | 2021-08-05 → 2021-10-21 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 24](#batch-24) | 10 | 2021-03-25 → 2021-08-05 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 25](#batch-25) | 10 | 2020-11-27 → 2021-03-18 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 26](#batch-26) | 10 | 2020-06-28 → 2020-11-26 | `TODO` | `PENDING` |
-| [Batch 27](#batch-27) | 10 | 2020-03-07 → 2020-05-06 | `TODO` | `PENDING` |
-| [Batch 28](#batch-28) | 10 | 2020-01-24 → 2020-03-04 | `TODO` | `PENDING` |
-| [Batch 29](#batch-29) | 10 | 2019-11-07 → 2020-01-20 | `TODO` | `PENDING` |
-| [Batch 30](#batch-30) | 10 | 2019-08-23 → 2019-11-07 | `TODO` | `PENDING` |
+| [Batch 21](#batch-21) | 10 | 2022-02-10 → 2022-07-07 | `DONE` | `VERIFIED` |
+| [Batch 22](#batch-22) | 10 | 2021-10-28 → 2022-02-03 | `DONE` | `VERIFIED` |
+| [Batch 23](#batch-23) | 10 | 2021-08-05 → 2021-10-21 | `DONE` | `VERIFIED` |
+| [Batch 24](#batch-24) | 10 | 2021-03-25 → 2021-08-05 | `DONE` | `VERIFIED` |
+| [Batch 25](#batch-25) | 10 | 2020-11-27 → 2021-03-18 | `DONE` | `VERIFIED` |
+| [Batch 26](#batch-26) | 10 | 2020-06-28 → 2020-11-26 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 27](#batch-27) | 10 | 2020-03-07 → 2020-05-06 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 28](#batch-28) | 10 | 2020-01-24 → 2020-03-04 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 29](#batch-29) | 10 | 2019-11-07 → 2020-01-20 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 30](#batch-30) | 10 | 2019-08-23 → 2019-11-07 | `DONE` | `PENDING_BUILD_CHECK` |
 | [Batch 31](#batch-31) | 10 | 2019-03-04 → 2019-08-01 | `TODO` | `PENDING` |
 | [Batch 32](#batch-32) | 9 | 2018-03-01 → 2019-02-21 | `TODO` | `PENDING` |
 
@@ -450,7 +450,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 21
 
-- **Articles**: 10 | **Date Range**: 2022-02-10 → 2022-07-07 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2022-02-10 → 2022-07-07 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -467,7 +467,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 22
 
-- **Articles**: 10 | **Date Range**: 2021-10-28 → 2022-02-03 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2021-10-28 → 2022-02-03 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -484,7 +484,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 23
 
-- **Articles**: 10 | **Date Range**: 2021-08-05 → 2021-10-21 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2021-08-05 → 2021-10-21 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -501,7 +501,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 24
 
-- **Articles**: 10 | **Date Range**: 2021-03-25 → 2021-08-05 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2021-03-25 → 2021-08-05 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -518,7 +518,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 25
 
-- **Articles**: 10 | **Date Range**: 2020-11-27 → 2021-03-18 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2020-11-27 → 2021-03-18 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -535,88 +535,88 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 26
 
-- **Articles**: 10 | **Date Range**: 2020-06-28 → 2020-11-26 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2020-06-28 → 2020-11-26 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 261 | 2459 | 2020-11-26 | 35º Festival de cine de Mar del Plata – Lúa Vermella (Red Moon Tide) | `35o-festival-de-cine-de-mar-del-plata-lua-vermella-red-moon-tide` | Cine, Análisis, Reseñas | festival, festival de cine, Festival de cine de Mar del Plata, Lois Patiño, Lúa Vermella, Mar del Plata, Red Moon Tide | `TODO` |
-| 262 | 2449 | 2020-11-25 | 35º Festival de cine de Mar del Plata – Come True | `35o-festival-de-cine-de-mar-del-plata-come-true` | Cine, Análisis, Reseñas | Anthony Scott Burns, Come True, festival de cine, Festival de cine de Mar del Plata, Mar del Plata | `TODO` |
-| 263 | 2438 | 2020-11-23 | 35º Festival de cine de Mar del Plata – Historia de lo Oculto | `35o-festival-de-cine-de-mar-del-plata-historia-de-lo-oculto` | Cine, Análisis, Reseñas | cristian ponce, festival de cine, Festival de cine de Mar del Plata, Historia de lo Oculto, Mar del Plata | `TODO` |
-| 264 | 2429 | 2020-11-22 | 35º Festival de cine de Mar del Plata – Teddy | `35o-festival-de-cine-de-mar-del-plata-teddy` | Cine, Análisis, Reseñas | festival de cine, Festival de cine de Mar del Plata, Ludovic Boukherma, Mar del Plata, Teddy | `TODO` |
-| 265 | 2419 | 2020-11-22 | 35º Festival de cine de Mar del Plata – Al morir la matineé (Red Screening) | `35o-festival-de-cine-de-mar-del-plata-al-morir-la-matinee-red-screening` | Cine, Análisis, Reseñas | Al morir la matineé, Festival de cine de Mar del Plata, Mar del Plata, Maximiliano Contenti, Red Screening | `TODO` |
-| 266 | 2407 | 2020-10-02 | Los que vuelven: Todo cine es político | `los-que-vuelven-todo-cine-es-politico` | Cine, Análisis, Reseñas | cine, cine argentino, cine argentino independiente, la vuelta del malon, laura casabe, los que vuelven, Tamae Garateguy, zombies | `TODO` |
-| 267 | 2342 | 2020-08-12 | Una chica invisible: un mundo mágico para gente regular | `una-chica-invisible-un-mundo-magico-para-gente-regular` | Cine, Análisis, Reseñas | Andrea Carballo, Francisco Bendomir, Javier de Pietro, Lola Ahumada, Pablo Greco, Una Chica Invisible | `TODO` |
-| 268 | 2375 | 2020-07-25 | The Prophecy Saga: Christopher Walken contra los ángeles | `the-prophecy-saga-christopher-walken-contra-los-angeles` | Cine, Análisis, Reseñas | — | `TODO` |
-| 269 | 2363 | 2020-07-12 | STARSHIP TROOPERS: aliens, fascismo, 1 LIBRO, 6 PELÍCULAS y 1 SERIE ANIMADA | `starship-troopers-aliens-fascismo-1-libro-6-peliculas-y-1-serie-animada` | Cine, Análisis, Reseñas | — | `TODO` |
-| 270 | 2355 | 2020-06-28 | La Saga de RIDDICK: ciencia ficción, aventura, religión y un gran proyecto TRANSMEDIA | `la-saga-de-riddick-ciencia-ficcion-aventura-religion-y-un-gran-proyecto-transmedia` | Cine, Análisis, Reseñas | — | `TODO` |
+| 261 | 2459 | 2020-11-26 | 35º Festival de cine de Mar del Plata – Lúa Vermella (Red Moon Tide) | `35o-festival-de-cine-de-mar-del-plata-lua-vermella-red-moon-tide` | Cine, Análisis, Reseñas | festival, festival de cine, Festival de cine de Mar del Plata, Lois Patiño, Lúa Vermella, Mar del Plata, Red Moon Tide | `DONE` |
+| 262 | 2449 | 2020-11-25 | 35º Festival de cine de Mar del Plata – Come True | `35o-festival-de-cine-de-mar-del-plata-come-true` | Cine, Análisis, Reseñas | Anthony Scott Burns, Come True, festival de cine, Festival de cine de Mar del Plata, Mar del Plata | `DONE` |
+| 263 | 2438 | 2020-11-23 | 35º Festival de cine de Mar del Plata – Historia de lo Oculto | `35o-festival-de-cine-de-mar-del-plata-historia-de-lo-oculto` | Cine, Análisis, Reseñas | cristian ponce, festival de cine, Festival de cine de Mar del Plata, Historia de lo Oculto, Mar del Plata | `DONE` |
+| 264 | 2429 | 2020-11-22 | 35º Festival de cine de Mar del Plata – Teddy | `35o-festival-de-cine-de-mar-del-plata-teddy` | Cine, Análisis, Reseñas | festival de cine, Festival de cine de Mar del Plata, Ludovic Boukherma, Mar del Plata, Teddy | `DONE` |
+| 265 | 2419 | 2020-11-22 | 35º Festival de cine de Mar del Plata – Al morir la matineé (Red Screening) | `35o-festival-de-cine-de-mar-del-plata-al-morir-la-matinee-red-screening` | Cine, Análisis, Reseñas | Al morir la matineé, Festival de cine de Mar del Plata, Mar del Plata, Maximiliano Contenti, Red Screening | `DONE` |
+| 266 | 2407 | 2020-10-02 | Los que vuelven: Todo cine es político | `los-que-vuelven-todo-cine-es-politico` | Cine, Análisis, Reseñas | cine, cine argentino, cine argentino independiente, la vuelta del malon, laura casabe, los que vuelven, Tamae Garateguy, zombies | `DONE` |
+| 267 | 2342 | 2020-08-12 | Una chica invisible: un mundo mágico para gente regular | `una-chica-invisible-un-mundo-magico-para-gente-regular` | Cine, Análisis, Reseñas | Andrea Carballo, Francisco Bendomir, Javier de Pietro, Lola Ahumada, Pablo Greco, Una Chica Invisible | `DONE` |
+| 268 | 2375 | 2020-07-25 | The Prophecy Saga: Christopher Walken contra los ángeles | `the-prophecy-saga-christopher-walken-contra-los-angeles` | Cine, Análisis, Reseñas | — | `DONE` |
+| 269 | 2363 | 2020-07-12 | STARSHIP TROOPERS: aliens, fascismo, 1 LIBRO, 6 PELÍCULAS y 1 SERIE ANIMADA | `starship-troopers-aliens-fascismo-1-libro-6-peliculas-y-1-serie-animada` | Cine, Análisis, Reseñas | — | `DONE` |
+| 270 | 2355 | 2020-06-28 | La Saga de RIDDICK: ciencia ficción, aventura, religión y un gran proyecto TRANSMEDIA | `la-saga-de-riddick-ciencia-ficcion-aventura-religion-y-un-gran-proyecto-transmedia` | Cine, Análisis, Reseñas | — | `DONE` |
 
 ### Batch 27
 
-- **Articles**: 10 | **Date Range**: 2020-03-07 → 2020-05-06 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2020-03-07 → 2020-05-06 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 271 | 2258 | 2020-05-06 | Devoto – La invasión silenciosa: lo ridículo de lo foráneo | `devoto-la-invasion-silenciosa-lo-ridiculo-de-lo-foraneo` | Cine, Análisis, Reseñas | devoto, diego cremonesi, la invasion silenciosa, Martín Basterretche | `TODO` |
-| 272 | 2248 | 2020-05-05 | Las Furias: Romeo, Julieta y una bruja, bailan con la muerte | `las-furias-romeo-julieta-y-una-bruja-bailan-con-la-muerte` | Cine, Análisis, Reseñas | Daniel Araóz, Guadalupe Docampo, Las Furias, Nicolás Goldschmidt, Tamae Garateguy | `TODO` |
-| 273 | 2173 | 2020-04-21 | Tóxico: el oráculo audiovisual | `toxico-el-oraculo-audiovisual` | Cine, Análisis, Reseñas | — | `TODO` |
-| 274 | 2244 | 2020-04-18 | Perdida, Pecados Capitales y Zodíaco: Tres grandes opciones para ver en Netflix | `perdida-pecados-capitales-y-zodiaco-tres-grandes-opciones-para-ver-en-netflix` | Cine, Análisis, Reseñas | — | `TODO` |
-| 275 | 2236 | 2020-04-08 | Tres reseñas de Mundos Extraños: Mars Attacks!, Vivarium y Westworld | `tres-resenas-de-mundos-extranos-mars-attacks-vivarium-y-westworld` | Cine, Análisis, Reseñas | — | `TODO` |
-| 276 | 2228 | 2020-03-29 | ¿Es Daniel Radcliffe mejor actor que Rupert Grint y Emma Watson? | `es-daniel-radcliffe-mejor-actor-que-rupert-grint-y-emma-watson` | Cine, Análisis, Reseñas | — | `TODO` |
-| 277 | 2220 | 2020-03-22 | Video Reseña Clásicos: Galaxy Quest / Mystery Men | `video-resena-clasicos-galaxy-quest-mystery-men` | Cine, Análisis, Reseñas | — | `TODO` |
-| 278 | 2212 | 2020-03-14 | Video Reseña: 3 propuestas de Netflix para ver en cuarentena | `video-resena-3-propuestas-de-netflix-para-ver-en-cuarentena` | Cine, Análisis, Reseñas | — | `TODO` |
-| 279 | 2167 | 2020-03-11 | Grandes Espías: mil intentos y un mal invento | `grandes-espias-mil-intentos-y-un-mal-invento` | Cine, Reseñas | cine, dave bautista, grandes espias, guardianes de la galaxia, james gunn | `TODO` |
-| 280 | 2204 | 2020-03-07 | Video Reseña: Unidos | `video-resena-unidos` | Cine, Análisis, Animación, Reseñas | — | `TODO` |
+| 271 | 2258 | 2020-05-06 | Devoto – La invasión silenciosa: lo ridículo de lo foráneo | `devoto-la-invasion-silenciosa-lo-ridiculo-de-lo-foraneo` | Cine, Análisis, Reseñas | devoto, diego cremonesi, la invasion silenciosa, Martín Basterretche | `DONE` |
+| 272 | 2248 | 2020-05-05 | Las Furias: Romeo, Julieta y una bruja, bailan con la muerte | `las-furias-romeo-julieta-y-una-bruja-bailan-con-la-muerte` | Cine, Análisis, Reseñas | Daniel Araóz, Guadalupe Docampo, Las Furias, Nicolás Goldschmidt, Tamae Garateguy | `DONE` |
+| 273 | 2173 | 2020-04-21 | Tóxico: el oráculo audiovisual | `toxico-el-oraculo-audiovisual` | Cine, Análisis, Reseñas | — | `DONE` |
+| 274 | 2244 | 2020-04-18 | Perdida, Pecados Capitales y Zodíaco: Tres grandes opciones para ver en Netflix | `perdida-pecados-capitales-y-zodiaco-tres-grandes-opciones-para-ver-en-netflix` | Cine, Análisis, Reseñas | — | `DONE` |
+| 275 | 2236 | 2020-04-08 | Tres reseñas de Mundos Extraños: Mars Attacks!, Vivarium y Westworld | `tres-resenas-de-mundos-extranos-mars-attacks-vivarium-y-westworld` | Cine, Análisis, Reseñas | — | `DONE` |
+| 276 | 2228 | 2020-03-29 | ¿Es Daniel Radcliffe mejor actor que Rupert Grint y Emma Watson? | `es-daniel-radcliffe-mejor-actor-que-rupert-grint-y-emma-watson` | Cine, Análisis, Reseñas | — | `DONE` |
+| 277 | 2220 | 2020-03-22 | Video Reseña Clásicos: Galaxy Quest / Mystery Men | `video-resena-clasicos-galaxy-quest-mystery-men` | Cine, Análisis, Reseñas | — | `DONE` |
+| 278 | 2212 | 2020-03-14 | Video Reseña: 3 propuestas de Netflix para ver en cuarentena | `video-resena-3-propuestas-de-netflix-para-ver-en-cuarentena` | Cine, Análisis, Reseñas | — | `DONE` |
+| 279 | 2167 | 2020-03-11 | Grandes Espías: mil intentos y un mal invento | `grandes-espias-mil-intentos-y-un-mal-invento` | Cine, Reseñas | cine, dave bautista, grandes espias, guardianes de la galaxia, james gunn | `DONE` |
+| 280 | 2204 | 2020-03-07 | Video Reseña: Unidos | `video-resena-unidos` | Cine, Análisis, Animación, Reseñas | — | `DONE` |
 
 ### Batch 28
 
-- **Articles**: 10 | **Date Range**: 2020-01-24 → 2020-03-04 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2020-01-24 → 2020-03-04 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 281 | 2158 | 2020-03-04 | Unidos: lo primero es la familia, ensamblada | `unidos-lo-primero-es-la-familia` | Cine, Reseñas | animacion, pixar, unidos | `TODO` |
-| 282 | 2192 | 2020-02-29 | Video Reseña: El hombre invisible | `video-resena-el-hombre-invisible` | Cine, Análisis, Reseñas | — | `TODO` |
-| 283 | 2138 | 2020-02-27 | El llamado salvaje: cine shampoo de alto presupuesto | `el-llamado-salvaje-cine-shampoo-de-alto-presupuesto` | Cine, Reseñas | chris sanders, el llamado salvaje, harrison ford, the call of the wild | `TODO` |
-| 284 | 2184 | 2020-02-22 | Video Reseña: Sonic – La película | `video-resena-sonic-la-pelicula` | Cine, Análisis, Animación, Reseñas | — | `TODO` |
-| 285 | 2088 | 2020-02-19 | Amenaza en lo profundo: Alien meets AVP2 | `amenaza-en-lo-profundo-alien-meets-avp2` | Cine, Reseñas | amenaza en lo profundo, Jessica Henwick, kirsten stewart, T.J. Miller, the meg, underwater, Vincent Cassel, William Eubank | `TODO` |
-| 286 | 2080 | 2020-02-19 | Gretel & Hansel: un cuento de hadas en Dagobah | `gretel-hansel-un-cuento-de-hadas-en-dagobah` | Cine, Reseñas | — | `TODO` |
-| 287 | 2120 | 2020-02-15 | Video Reseña: Aves de Presa y la fantabulosa emancipación de una Harley Quinn | `video-resena-aves-de-presa-y-la-fantabulosa-emancipacion-de-una-harley-quinn` | Cine, Reseñas | aves de presa, cine, dc, dc comics, harley quinn, video reseña | `TODO` |
-| 288 | 2113 | 2020-02-01 | Video Reseña: 1917 | `video-resena-1917` | Cine, Reseñas | 1917, belico, cine, guerra, sam mendes, video reseña | `TODO` |
-| 289 | 2072 | 2020-01-29 | Espías a escondidas: soy Bond, Creativo Bond | `espias-a-escondidas-soy-bond-creativo-bond` | Cine, Reseñas | — | `TODO` |
-| 290 | 2107 | 2020-01-24 | Video Reseña: Parasite | `video-resena-parasite` | Cine, Reseñas | cine, corea, corea del sur, parasite, video reseña | `TODO` |
+| 281 | 2158 | 2020-03-04 | Unidos: lo primero es la familia, ensamblada | `unidos-lo-primero-es-la-familia` | Cine, Reseñas | animacion, pixar, unidos | `DONE` |
+| 282 | 2192 | 2020-02-29 | Video Reseña: El hombre invisible | `video-resena-el-hombre-invisible` | Cine, Análisis, Reseñas | — | `DONE` |
+| 283 | 2138 | 2020-02-27 | El llamado salvaje: cine shampoo de alto presupuesto | `el-llamado-salvaje-cine-shampoo-de-alto-presupuesto` | Cine, Reseñas | chris sanders, el llamado salvaje, harrison ford, the call of the wild | `DONE` |
+| 284 | 2184 | 2020-02-22 | Video Reseña: Sonic – La película | `video-resena-sonic-la-pelicula` | Cine, Análisis, Animación, Reseñas | — | `DONE` |
+| 285 | 2088 | 2020-02-19 | Amenaza en lo profundo: Alien meets AVP2 | `amenaza-en-lo-profundo-alien-meets-avp2` | Cine, Reseñas | amenaza en lo profundo, Jessica Henwick, kirsten stewart, T.J. Miller, the meg, underwater, Vincent Cassel, William Eubank | `DONE` |
+| 286 | 2080 | 2020-02-19 | Gretel & Hansel: un cuento de hadas en Dagobah | `gretel-hansel-un-cuento-de-hadas-en-dagobah` | Cine, Reseñas | — | `DONE` |
+| 287 | 2120 | 2020-02-15 | Video Reseña: Aves de Presa y la fantabulosa emancipación de una Harley Quinn | `video-resena-aves-de-presa-y-la-fantabulosa-emancipacion-de-una-harley-quinn` | Cine, Reseñas | aves de presa, cine, dc, dc comics, harley quinn, video reseña | `DONE` |
+| 288 | 2113 | 2020-02-01 | Video Reseña: 1917 | `video-resena-1917` | Cine, Reseñas | 1917, belico, cine, guerra, sam mendes, video reseña | `DONE` |
+| 289 | 2072 | 2020-01-29 | Espías a escondidas: soy Bond, Creativo Bond | `espias-a-escondidas-soy-bond-creativo-bond` | Cine, Reseñas | — | `DONE` |
+| 290 | 2107 | 2020-01-24 | Video Reseña: Parasite | `video-resena-parasite` | Cine, Reseñas | cine, corea, corea del sur, parasite, video reseña | `DONE` |
 
 ### Batch 29
 
-- **Articles**: 10 | **Date Range**: 2019-11-07 → 2020-01-20 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2019-11-07 → 2020-01-20 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 291 | 2064 | 2020-01-20 | La posesión de Mary: cuando lo efectista no es efectivo | `la-posesion-de-mary-cuando-lo-efectista-no-es-efectivo` | Cine, Análisis, Reseñas | cine, gary oldman, la posesion de mary, mary | `TODO` |
-| 292 | 2052 | 2020-01-20 | Parasite: el cine como entretenimiento y denuncia | `parasite-el-cine-como-entretenimiento-y-denuncia` | Cine, Análisis, Reseñas | bong joon ho, cine, movies, oscars, parasite | `TODO` |
-| 293 | 2103 | 2020-01-18 | Video Reseña: La hora de tu muerte (Countdown) | `video-resena-la-hora-de-tu-muerte-countdown` | Cine, Reseñas | countdown, horror, la hor de tu muerte, terror, video reseña | `TODO` |
-| 294 | 2099 | 2020-01-10 | Video Reseña: El aro – Capítulo final | `video-resena-el-aro-capitulo-final` | Cine, Reseñas | capitulo final, el aro, horror, terror, video reseña | `TODO` |
-| 295 | 1918 | 2020-01-02 | Frozen 2: la búsqueda del pasado | `frozen-2-la-busqueda-del-pasado` | Cine, Animación, Reseñas | anna, elsa, frozen, frozen 2, into the unknow, kristoff, olaf | `TODO` |
-| 296 | 1819 | 2019-12-19 | Star Wars: El Ascenso de Skywalker – El fin de una era | `star-wars-el-ascenso-de-skywalker-el-fin-de-una-era` | Cine, Análisis, Reseñas | — | `TODO` |
-| 297 | 1809 | 2019-12-12 | Entre Navajas y Secretos: Todo queda en familia | `entre-navajas-y-secretos-todo-queda-en-familia` | Cine, Análisis, Reseñas | — | `TODO` |
-| 298 | 1934 | 2019-11-15 | Video-Reseña: Contra lo imposible | `video-resena-contra-lo-imposible` | Cine, Reseñas | contra lo imposible, ford vs ferrari | `TODO` |
-| 299 | 1780 | 2019-11-07 | Midsommar: la grieta del terror | `midsommar-la-grieta-del-terror` | Cine, Reseñas | — | `TODO` |
-| 300 | 1800 | 2019-11-07 | Piedra papel y tijera: entrevistas exclusivas | `piedra-papel-y-tijera-entrevistas-exclusivas` | Entrevistas, Cine | — | `TODO` |
+| 291 | 2064 | 2020-01-20 | La posesión de Mary: cuando lo efectista no es efectivo | `la-posesion-de-mary-cuando-lo-efectista-no-es-efectivo` | Cine, Análisis, Reseñas | cine, gary oldman, la posesion de mary, mary | `DONE` |
+| 292 | 2052 | 2020-01-20 | Parasite: el cine como entretenimiento y denuncia | `parasite-el-cine-como-entretenimiento-y-denuncia` | Cine, Análisis, Reseñas | bong joon ho, cine, movies, oscars, parasite | `DONE` |
+| 293 | 2103 | 2020-01-18 | Video Reseña: La hora de tu muerte (Countdown) | `video-resena-la-hora-de-tu-muerte-countdown` | Cine, Reseñas | countdown, horror, la hor de tu muerte, terror, video reseña | `DONE` |
+| 294 | 2099 | 2020-01-10 | Video Reseña: El aro – Capítulo final | `video-resena-el-aro-capitulo-final` | Cine, Reseñas | capitulo final, el aro, horror, terror, video reseña | `DONE` |
+| 295 | 1918 | 2020-01-02 | Frozen 2: la búsqueda del pasado | `frozen-2-la-busqueda-del-pasado` | Cine, Animación, Reseñas | anna, elsa, frozen, frozen 2, into the unknow, kristoff, olaf | `DONE` |
+| 296 | 1819 | 2019-12-19 | Star Wars: El Ascenso de Skywalker – El fin de una era | `star-wars-el-ascenso-de-skywalker-el-fin-de-una-era` | Cine, Análisis, Reseñas | — | `DONE` |
+| 297 | 1809 | 2019-12-12 | Entre Navajas y Secretos: Todo queda en familia | `entre-navajas-y-secretos-todo-queda-en-familia` | Cine, Análisis, Reseñas | — | `DONE` |
+| 298 | 1934 | 2019-11-15 | Video-Reseña: Contra lo imposible | `video-resena-contra-lo-imposible` | Cine, Reseñas | contra lo imposible, ford vs ferrari | `DONE` |
+| 299 | 1780 | 2019-11-07 | Midsommar: la grieta del terror | `midsommar-la-grieta-del-terror` | Cine, Reseñas | — | `DONE` |
+| 300 | 1800 | 2019-11-07 | Piedra papel y tijera: entrevistas exclusivas | `piedra-papel-y-tijera-entrevistas-exclusivas` | Entrevistas, Cine | — | `DONE` |
 
 ### Batch 30
 
-- **Articles**: 10 | **Date Range**: 2019-08-23 → 2019-11-07 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2019-08-23 → 2019-11-07 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 301 | 1772 | 2019-11-07 | Piedra, papel y tijera: lo primero es la familia | `piedra-papel-y-tijera-lo-primero-es-la-familia` | Cine, Reseñas | — | `TODO` |
-| 302 | 1761 | 2019-10-31 | Crímenes Imposibles: el difícil arte de atraer público argentino al género | `crimenes-imposibles-el-dificil-arte-de-atraer-publico-argentino-al-genero` | Cine, Reseñas | — | `TODO` |
-| 303 | 1796 | 2019-10-31 | Crimenes Imposibles: Entrevistas exclusivas | `crimenes-imposibles-entrevistas-exclusivas` | Entrevistas, Cine | — | `TODO` |
-| 304 | 1747 | 2019-10-11 | Video-Reseña: Midsommar | `video-resena-midsommar` | Cine, Análisis, Reseñas | — | `TODO` |
-| 305 | 1740 | 2019-10-03 | Punto Muerto: Entrevisto a Osmar Nuñez, su protagonista | `punto-muerto-entrevisto-a-osmar-nunez-su-protagonista` | Cine, Entrevistas | — | `TODO` |
-| 306 | 1679 | 2019-10-02 | Guasón: yo siempre amé tu locura… | `guason-yo-siempre-ame-tu-locura` | Cine, Análisis, Reseñas | — | `TODO` |
-| 307 | 1625 | 2019-09-12 | Yesterday: abran paso que llegan los reyes | `yesterday-abran-paso-que-llegan-los-reyes` | Cine, Reseñas | danny boyle, richard curtis, the beatles, yesterday | `TODO` |
-| 308 | 1611 | 2019-09-10 | Presidente Bajo Fuego: oldie but goldie, o cuando los viejitos toman el poder | `presidente-bajo-fuego-oldie-but-goldie-o-cuando-los-viejitos-toman-el-poder` | Cine, Reseñas | presidente bajo fuego | `TODO` |
-| 309 | 1593 | 2019-08-27 | Bruja: el gran problema de hacer verosímil la fantasía en Argentina | `bruja-el-gran-problema-de-hacer-verosimil-la-fantasia-en-argentina` | Cine, Reseñas | — | `TODO` |
-| 310 | 1567 | 2019-08-23 | Había una vez en Hollywood: amor por la edad dorada del cine | `habia-una-vez-en-hollywood-amor-por-la-edad-dorada-del-cine` | Cine, Reseñas | brad pitt, habia una vez en hollywood, leonardo dicaprio, margot robbie, once upon a time in hollywood, quentin tarantino, tarantino | `TODO` |
+| 301 | 1772 | 2019-11-07 | Piedra, papel y tijera: lo primero es la familia | `piedra-papel-y-tijera-lo-primero-es-la-familia` | Cine, Reseñas | — | `DONE` |
+| 302 | 1761 | 2019-10-31 | Crímenes Imposibles: el difícil arte de atraer público argentino al género | `crimenes-imposibles-el-dificil-arte-de-atraer-publico-argentino-al-genero` | Cine, Reseñas | — | `DONE` |
+| 303 | 1796 | 2019-10-31 | Crimenes Imposibles: Entrevistas exclusivas | `crimenes-imposibles-entrevistas-exclusivas` | Entrevistas, Cine | — | `DONE` |
+| 304 | 1747 | 2019-10-11 | Video-Reseña: Midsommar | `video-resena-midsommar` | Cine, Análisis, Reseñas | — | `DONE` |
+| 305 | 1740 | 2019-10-03 | Punto Muerto: Entrevisto a Osmar Nuñez, su protagonista | `punto-muerto-entrevisto-a-osmar-nunez-su-protagonista` | Cine, Entrevistas | — | `DONE` |
+| 306 | 1679 | 2019-10-02 | Guasón: yo siempre amé tu locura… | `guason-yo-siempre-ame-tu-locura` | Cine, Análisis, Reseñas | — | `DONE` |
+| 307 | 1625 | 2019-09-12 | Yesterday: abran paso que llegan los reyes | `yesterday-abran-paso-que-llegan-los-reyes` | Cine, Reseñas | danny boyle, richard curtis, the beatles, yesterday | `DONE` |
+| 308 | 1611 | 2019-09-10 | Presidente Bajo Fuego: oldie but goldie, o cuando los viejitos toman el poder | `presidente-bajo-fuego-oldie-but-goldie-o-cuando-los-viejitos-toman-el-poder` | Cine, Reseñas | presidente bajo fuego | `DONE` |
+| 309 | 1593 | 2019-08-27 | Bruja: el gran problema de hacer verosímil la fantasía en Argentina | `bruja-el-gran-problema-de-hacer-verosimil-la-fantasia-en-argentina` | Cine, Reseñas | — | `DONE` |
+| 310 | 1567 | 2019-08-23 | Había una vez en Hollywood: amor por la edad dorada del cine | `habia-una-vez-en-hollywood-amor-por-la-edad-dorada-del-cine` | Cine, Reseñas | brad pitt, habia una vez en hollywood, leonardo dicaprio, margot robbie, once upon a time in hollywood, quentin tarantino, tarantino | `DONE` |
 
 ### Batch 31
 
