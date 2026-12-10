@@ -118,7 +118,10 @@ export const POST: APIRoute = async ({ request }) => {
 
 		// Forward payload to Strapi with cold-start retry
 		const strapiUrl = (process.env.STRAPI_URL || STRAPI_DOMAIN).replace(/\/+$/, "");
-		const strapiToken = process.env.STRAPI_API_TOKEN?.trim();
+		const strapiToken = (
+			process.env.STRAPI_API_TOKEN ||
+			import.meta.env.STRAPI_API_TOKEN
+		)?.trim();
 
 		const headers: Record<string, string> = {
 			"Content-Type": "application/json",
