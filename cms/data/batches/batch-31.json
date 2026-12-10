@@ -1,0 +1,1001 @@
+{
+  "batch": "Batch 31",
+  "batchNumber": 31,
+  "generatedAt": "2026-12-10T18:31:35.867Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-31",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 1518,
+      "title": "Rápidos y furiosos – Hobbs & Shaw: La (nueva) familia está primero",
+      "slug": "rapidos-y-furiosos-hobbs-shaw-la-nueva-familia-esta-primero",
+      "originalUrl": "https://elian.neftis.tv/cine/rapidos-y-furiosos-hobbs-shaw-la-nueva-familia-esta-primero/",
+      "publishedAt": "2019-08-01T19:57:01.000Z",
+      "createdAt": "2019-08-01T19:57:01.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Dwayne Johnson",
+          "slug": "dwayne-johnson"
+        },
+        {
+          "name": "Hobbs & Shaw",
+          "slug": "hobbs-shaw"
+        },
+        {
+          "name": "Jason Statham",
+          "slug": "jason-statham"
+        },
+        {
+          "name": "Rapidos y furiosos",
+          "slug": "rapidos-y-furiosos"
+        }
+      ],
+      "description": "La discusión eterna aplica en varios órdenes de la vida: ¿fue primero el huevo o la gallina?, en este caso: ¿Rápidos y furiosos: Hobbs & Shaw existe porque se pelearon Vin Diesel y Dwayne Johnson o porque se dieron cuenta de la potencialidad infinita de la franquicia? Sea cual sea la respuesta no importa, sólo…",
+      "cover": {
+        "filename": "thumbna.jpg",
+        "localPath": "cms/data/uploads/batch-31/thumbna.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/08/thumbna.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbna.jpg",
+        "alt": "",
+        "bytes": 232086
+      },
+      "inlineImages": [
+        {
+          "filename": "D-u4brrXsAAxvGt.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/08/D-u4brrXsAAxvGt.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/D-u4brrXsAAxvGt.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-31/D-u4brrXsAAxvGt.jpg",
+          "bytes": 1115655
+        },
+        {
+          "filename": "descarga.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/08/descarga.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/descarga.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-31/descarga.jpg",
+          "bytes": 107506
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/D-u4brrXsAAxvGt.jpg)\n\nLa discusión eterna aplica en varios órdenes de la vida: ¿fue primero el huevo o la gallina?, en este caso: ¿***Rápidos y furiosos: Hobbs & Shaw*** existe porque se pelearon **Vin Diesel** y **Dwayne Johnson** o porque se dieron cuenta de la potencialidad infinita de la franquicia? Sea cual sea la respuesta no importa, sólo queda entrar en este mundo inverosímil y hermoso de una longeva saga que parece no tener fin ni techo.\n\nMientras se graba *Rápido y furiosos 9* (¿realmente creían que no iban a seguir?) nos metemos en el primer spin-off de esta franquicia que en un principio era sobre «policías en acción sobre cuatro ruedas», para luego virar a «producción pochoclera de super-acción» a lo que es hoy «la franquicia más redituable y extensa de superhéroes después de Marvel».\n\nYa está, aceptémoslo… lo que primero parecía ser simplemente un salto de fe en el verosímil de lo que sucedía en las primeras películas (algunos saltos imposibles entre auto y auto), terminó virando a una gran saga que bebe de los héroes con capas, no solamente en la cuestión de lograr hazañas físicamente imposibles sino también como se va entretejiendo el universo compartido y los personajes de las diferentes películas (no olvidemos esa INCREÍBLE escena post-créditos en R&F5 con el personaje de **Eva Mendes** de R&F2 sorprendiéndose con el regreso de entre los muertos de la mujer de Toretto…). Y la pieza fundamental que ayudó a este viraje fue la introducción de **Dwayne «no me llamen mas La Roca» Johnson**, una montaña de carne, esteroides y sobre todo mucho carisma.\n\n**La marca de las llantas**\n\nEn este caso asistimos a su merecido spin-off, pero aderezado con la genial introducción de otro personaje (que cómo en los comics) pasó de la villanía al lado más heroíco… estamos hablando de **Deckard Shaw** (**Jason Statham**), un personaje que entró a la saga para vengar a su (no tan) fallecido hermano y que fue mutando hasta salvar al SPOILERS hijo de Toretto en R&F8.\n\nHobbs & Shaw es entretenimiento puro y duro, junto con *Misión Imposible* es parte de ese engranaje perfecto entre una historia simple pero bien ejecutada, personajes con carisma y mucha sabiduría en el uso de la cámara para las escenas de acción. La excusa: hace acto de presencia una nueva hermana (esto ya parece la familia de **Freezer** de *Dragon Ball*) Shaw: **Hattie**, interpretada por **Vanessa Kirby**; ella se alejó de su familia luego de creer que su hermano era un traidor y se puso a trabajar para el MI6. Lamentablemente, se cruza con un virus letal, que una empresa maquiavélicamente diabólica *Eteon* (que tiene una agenda entre la ya nombrada MI y James Bond) está buscando. Ella tiene que inyectarse el virus y escapar, siendo acusada injustamente de traidora. Eteon se dedica a modificar genéticamente a los seres humanos hasta lograr al «Superman Negro» (esto no es un pensamiento personal, así se lo nombra en la película), **Brixton**, interpretado por **Idris Elba**, que tiene un pasado con **Deckard Shaw**.\n\n¿El resultado? Hobbs y Shaw tienen que unir fuerzas para encontrar a la hermana perdida, detener el apocalipsis virósico, recorrer el planeta, de vez en cuando subirse a un auto, y sobre todo llenar de carisma, humor y el concepto «familia» todo el metraje que sea posible. Suena como si fuese una de R&F, porque básicamente lo es.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/descarga.jpg)\n\n**Cuerpos gigantescos, corazones también**\n\nAdemás de grandes escenas de acción y un evidente cambio de paradigma hacia algo mas superheroíco, Hobbs & Shaw sorprende por un par de cameos geniales de personajes/actores que merecen mantener el secreto para que te sorprendas en la sala. No los busquen, no indaguen en IMDB, son dos personajes que ofrecen un par de escenas que sacan sonrisas y que se agradecen en tiempos de sobre-información y spoileo.\n\nEl corazón también es parte de esta franquicia, y así como la familia Toretto, una nueva se comienza a formar: Hobbs vuelve a sus raíces, luego de alejarse y separar a su hija de su abuela y tío, mientras que Shaw busca satisfacer a su madre (la gran **Helen Mirren**) y volver a unir a los hermanos.\n\n***Rápidos y furiosos – Hobbs & Shaw*** es un espectáculo pochoclero a 300 km/h, cargado de acción, comedia y carisma, que aprovecha los recursos actorales para explotarlos al máximo en el lugar donde se sienten más cómodos. Es otro peldaño de esta escalera que parece infinita llamada Rápidos y Furiosos."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:D-u4brrXsAAxvGt.jpg}})\n\nLa discusión eterna aplica en varios órdenes de la vida: ¿fue primero el huevo o la gallina?, en este caso: ¿***Rápidos y furiosos: Hobbs & Shaw*** existe porque se pelearon **Vin Diesel** y **Dwayne Johnson** o porque se dieron cuenta de la potencialidad infinita de la franquicia? Sea cual sea la respuesta no importa, sólo queda entrar en este mundo inverosímil y hermoso de una longeva saga que parece no tener fin ni techo.\n\nMientras se graba *Rápido y furiosos 9* (¿realmente creían que no iban a seguir?) nos metemos en el primer spin-off de esta franquicia que en un principio era sobre «policías en acción sobre cuatro ruedas», para luego virar a «producción pochoclera de super-acción» a lo que es hoy «la franquicia más redituable y extensa de superhéroes después de Marvel».\n\nYa está, aceptémoslo… lo que primero parecía ser simplemente un salto de fe en el verosímil de lo que sucedía en las primeras películas (algunos saltos imposibles entre auto y auto), terminó virando a una gran saga que bebe de los héroes con capas, no solamente en la cuestión de lograr hazañas físicamente imposibles sino también como se va entretejiendo el universo compartido y los personajes de las diferentes películas (no olvidemos esa INCREÍBLE escena post-créditos en R&F5 con el personaje de **Eva Mendes** de R&F2 sorprendiéndose con el regreso de entre los muertos de la mujer de Toretto…). Y la pieza fundamental que ayudó a este viraje fue la introducción de **Dwayne «no me llamen mas La Roca» Johnson**, una montaña de carne, esteroides y sobre todo mucho carisma.\n\n**La marca de las llantas**\n\nEn este caso asistimos a su merecido spin-off, pero aderezado con la genial introducción de otro personaje (que cómo en los comics) pasó de la villanía al lado más heroíco… estamos hablando de **Deckard Shaw** (**Jason Statham**), un personaje que entró a la saga para vengar a su (no tan) fallecido hermano y que fue mutando hasta salvar al SPOILERS hijo de Toretto en R&F8.\n\nHobbs & Shaw es entretenimiento puro y duro, junto con *Misión Imposible* es parte de ese engranaje perfecto entre una historia simple pero bien ejecutada, personajes con carisma y mucha sabiduría en el uso de la cámara para las escenas de acción. La excusa: hace acto de presencia una nueva hermana (esto ya parece la familia de **Freezer** de *Dragon Ball*) Shaw: **Hattie**, interpretada por **Vanessa Kirby**; ella se alejó de su familia luego de creer que su hermano era un traidor y se puso a trabajar para el MI6. Lamentablemente, se cruza con un virus letal, que una empresa maquiavélicamente diabólica *Eteon* (que tiene una agenda entre la ya nombrada MI y James Bond) está buscando. Ella tiene que inyectarse el virus y escapar, siendo acusada injustamente de traidora. Eteon se dedica a modificar genéticamente a los seres humanos hasta lograr al «Superman Negro» (esto no es un pensamiento personal, así se lo nombra en la película), **Brixton**, interpretado por **Idris Elba**, que tiene un pasado con **Deckard Shaw**.\n\n¿El resultado? Hobbs y Shaw tienen que unir fuerzas para encontrar a la hermana perdida, detener el apocalipsis virósico, recorrer el planeta, de vez en cuando subirse a un auto, y sobre todo llenar de carisma, humor y el concepto «familia» todo el metraje que sea posible. Suena como si fuese una de R&F, porque básicamente lo es.\n\n![]({{INLINE_IMAGE:descarga.jpg}})\n\n**Cuerpos gigantescos, corazones también**\n\nAdemás de grandes escenas de acción y un evidente cambio de paradigma hacia algo mas superheroíco, Hobbs & Shaw sorprende por un par de cameos geniales de personajes/actores que merecen mantener el secreto para que te sorprendas en la sala. No los busquen, no indaguen en IMDB, son dos personajes que ofrecen un par de escenas que sacan sonrisas y que se agradecen en tiempos de sobre-información y spoileo.\n\nEl corazón también es parte de esta franquicia, y así como la familia Toretto, una nueva se comienza a formar: Hobbs vuelve a sus raíces, luego de alejarse y separar a su hija de su abuela y tío, mientras que Shaw busca satisfacer a su madre (la gran **Helen Mirren**) y volver a unir a los hermanos.\n\n***Rápidos y furiosos – Hobbs & Shaw*** es un espectáculo pochoclero a 300 km/h, cargado de acción, comedia y carisma, que aprovecha los recursos actorales para explotarlos al máximo en el lugar donde se sienten más cómodos. Es otro peldaño de esta escalera que parece infinita llamada Rápidos y Furiosos."
+        }
+      ]
+    },
+    {
+      "wp_id": 1511,
+      "title": "El Rey León: el rugir de un clásico",
+      "slug": "el-rey-leon-el-rugir-de-un-clasico",
+      "originalUrl": "https://elian.neftis.tv/cine/el-rey-leon-el-rugir-de-un-clasico/",
+      "publishedAt": "2019-07-17T21:57:34.000Z",
+      "createdAt": "2019-07-17T21:57:34.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "disney",
+          "slug": "disney"
+        },
+        {
+          "name": "mufasa",
+          "slug": "mufasa"
+        },
+        {
+          "name": "nala",
+          "slug": "nala"
+        },
+        {
+          "name": "pumba",
+          "slug": "pumba"
+        },
+        {
+          "name": "pumbaa",
+          "slug": "pumbaa"
+        },
+        {
+          "name": "rey leon",
+          "slug": "rey-leon"
+        },
+        {
+          "name": "scar",
+          "slug": "scar"
+        },
+        {
+          "name": "simba",
+          "slug": "simba"
+        },
+        {
+          "name": "timon",
+          "slug": "timon"
+        },
+        {
+          "name": "zazu",
+          "slug": "zazu"
+        }
+      ],
+      "description": "Es difícil analizar el fenómeno actual de hacer remakes de películas animadas en live-action. ¿Cuándo es el momento para retomar una película y reinventarla para una nueva generación? ¿Es simplemente una falta de ideas? ¿Un camino rápido para recuperar la inversión, atacando a los antiguos chicos hoy vueltos padres y su progenie? El Rey León…",
+      "cover": {
+        "filename": "lionking_thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-31/lionking_thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/07/lionking_thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/lionking_thumbnail.jpg",
+        "alt": "",
+        "bytes": 204658
+      },
+      "inlineImages": [
+        {
+          "filename": "203890.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/07/203890.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/203890.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-31/203890.jpg",
+          "bytes": 63982
+        },
+        {
+          "filename": "lion-king.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/07/lion-king.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/lion-king.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-31/lion-king.jpg",
+          "bytes": 28975
+        },
+        {
+          "filename": "lion-king-2019-live-action-1554903316.png",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/07/lion-king-2019-live-action-1554903316.png",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/lion-king-2019-live-action-1554903316.png",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-31/lion-king-2019-live-action-1554903316.png",
+          "bytes": 171255
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/203890.jpg)\n\nEs difícil analizar el fenómeno actual de hacer remakes de películas animadas en live-action. ¿Cuándo es el momento para retomar una película y reinventarla para una nueva generación? ¿Es simplemente una falta de ideas? ¿Un camino rápido para recuperar la inversión, atacando a los antiguos chicos hoy vueltos padres y su progenie?\n\n***El Rey León*** es uno de los neo-clásicos que generó el cine, en épocas donde la literatura ya no es tan consumida (no, no voy a mirar al mago de Hogwarts) esta película modificó la infancia de una generación enorme. Todxs lloramos la muerte de **Mufasa**, y cantamos Hakuna Matata o «laaaaaaaaaaa cigüeñaaaaaa», mientras que otrxs pueden hablar de «Hamlet», «Los 10 indiecitos» o «De la Tierra a la Luna», nosotrxs tenemos «Jurassic Park», «ET», «Star Wars» o «El Rey León».\n\n**John Favreau**, el director de esta nueva interpretación, es un conocido de los geeks. No sólo por haber dirigido «El libro de la selva» (donde fusiona muy bien a los animales CGI con los humanos), sino que es el director de «Iron Man» (2008) y ex novio de Monica Geller en «Friends». Cuando le preguntaron el porqué de la razón de volver a dirigir una película basada en esta historia 25 años después el contestó: «cada generación tiene que tener su versión, no es lo mismo Hamlet interpretado hoy que hace 20 años, y sin embargo sigue siendo Hamlet».\n\nEn este caso, todo está ahí: las canciones que conocemos y amamos, las situaciones (ay por favor esa estampida del mal…), los personajes… sus convicciones y motivaciones. Hay algunas actualizaciones necesarias (sobre todo en el personaje de **Nala**), o una apertura hacia la improvisación (sobre todo en el caso de **Timón** y **Pumbaa**), pero el centro de la historia es el mismo.\n\n¿Entonces? ¿Cuál es la razón de ser? Estamos ante un espectáculo que busca enamorar a una nueva generación, aquella que si vio la original lo hizo en DVD o en alguna pasada por los canales de Disney, pero que nunca tuvo la posibilidad de ver este bonito espectáculo de luces y sonidos en pantalla grande.\n\n¿Es necesaria? Los temas que esta suerte de epopeya *hamletiana* (sic) pos-moderna maneja son atávicos e indestructibles: la responsabilidad de crecer, entender que todos somos parte de un mismo ecosistema, la amistad y el amor antes que todo, reconciliarse con las fuentes, matar al tío… bueno, esa última no tanto. Pero el resto son cosas que hacen a la cultura y que cualquier chicx que dé con la película va a poder absorberlo y disfrutarlo de manera sencilla y natural. Casi podríamos decir que… todxs somos **Simba**, querramos o no.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/lion-king.jpg)\n\nLos efectos visuales son una locura absoluta y total, el trabajo del director y el director de fotografía más el equipo de VFX sigue revolucionando la historia del cine y deja la vara muy alta para lo que viene. La falta de personajes humanos permite un nivel de foto-realismo extremo, que nos hace pensar que ya todo es posible en el mundo de los efectos visuales (salvo sacarle el bigote a Superman, claro…), y canaliza a la perfección la personalidad de cada personaje a pesar de no humanizar las facciones.\n\nLas voces son otro hallazgo, con la maravillosa **Beyonce** (All the single ladies, All the single ladies, Now put your hands up -les desafío a no escuchar todo lo que queda del resto del día esta canción en su cabeza-) como **Nala**, **Donald Glover** (Atlanta) como **Simba**, **Chiwetel Ejiofor** (12 años de esclavitud) como **Scar**, y el indestructible **James Earl Jones** (DARTH VADER) repitiendo como **Mufasa**. El círculo perfecto de la vida lo cierra el trío del humor conformado por **John Oliver** (el del Late Night de HBO) como **Zazu**, **Billy Eichner** (Parks and recreation) como **Timón** y el genial **Seth Rogen** (This is the end) como **Pumbaa**.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/lion-king-2019-live-action-1554903316.png)\n\nPara lxs fanáticxs de la película nos quedan dos caminos: emocionarnos por revivir la historia, o sentir que sólo le dan un lavado de cara a algo que amamos mucho.\n\nPero El Rey León es un clásico, y como tal se renueva para cada nueva generación. A nosotrxs nos tocará el trabajo de llevar a nuestrxs niñxs, sobrinxs, nietxs o lo que sea, como pasó con nosotros hace 25 años atrás en uno de esos cines que seguramente no existen más, y hoy sea un shopping o un lugar donde la gente reza.\n\nLos clásicos no se manchan."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:203890.jpg}})\n\nEs difícil analizar el fenómeno actual de hacer remakes de películas animadas en live-action. ¿Cuándo es el momento para retomar una película y reinventarla para una nueva generación? ¿Es simplemente una falta de ideas? ¿Un camino rápido para recuperar la inversión, atacando a los antiguos chicos hoy vueltos padres y su progenie?\n\n***El Rey León*** es uno de los neo-clásicos que generó el cine, en épocas donde la literatura ya no es tan consumida (no, no voy a mirar al mago de Hogwarts) esta película modificó la infancia de una generación enorme. Todxs lloramos la muerte de **Mufasa**, y cantamos Hakuna Matata o «laaaaaaaaaaa cigüeñaaaaaa», mientras que otrxs pueden hablar de «Hamlet», «Los 10 indiecitos» o «De la Tierra a la Luna», nosotrxs tenemos «Jurassic Park», «ET», «Star Wars» o «El Rey León».\n\n**John Favreau**, el director de esta nueva interpretación, es un conocido de los geeks. No sólo por haber dirigido «El libro de la selva» (donde fusiona muy bien a los animales CGI con los humanos), sino que es el director de «Iron Man» (2008) y ex novio de Monica Geller en «Friends». Cuando le preguntaron el porqué de la razón de volver a dirigir una película basada en esta historia 25 años después el contestó: «cada generación tiene que tener su versión, no es lo mismo Hamlet interpretado hoy que hace 20 años, y sin embargo sigue siendo Hamlet».\n\nEn este caso, todo está ahí: las canciones que conocemos y amamos, las situaciones (ay por favor esa estampida del mal…), los personajes… sus convicciones y motivaciones. Hay algunas actualizaciones necesarias (sobre todo en el personaje de **Nala**), o una apertura hacia la improvisación (sobre todo en el caso de **Timón** y **Pumbaa**), pero el centro de la historia es el mismo.\n\n¿Entonces? ¿Cuál es la razón de ser? Estamos ante un espectáculo que busca enamorar a una nueva generación, aquella que si vio la original lo hizo en DVD o en alguna pasada por los canales de Disney, pero que nunca tuvo la posibilidad de ver este bonito espectáculo de luces y sonidos en pantalla grande.\n\n¿Es necesaria? Los temas que esta suerte de epopeya *hamletiana* (sic) pos-moderna maneja son atávicos e indestructibles: la responsabilidad de crecer, entender que todos somos parte de un mismo ecosistema, la amistad y el amor antes que todo, reconciliarse con las fuentes, matar al tío… bueno, esa última no tanto. Pero el resto son cosas que hacen a la cultura y que cualquier chicx que dé con la película va a poder absorberlo y disfrutarlo de manera sencilla y natural. Casi podríamos decir que… todxs somos **Simba**, querramos o no.\n\n![]({{INLINE_IMAGE:lion-king.jpg}})\n\nLos efectos visuales son una locura absoluta y total, el trabajo del director y el director de fotografía más el equipo de VFX sigue revolucionando la historia del cine y deja la vara muy alta para lo que viene. La falta de personajes humanos permite un nivel de foto-realismo extremo, que nos hace pensar que ya todo es posible en el mundo de los efectos visuales (salvo sacarle el bigote a Superman, claro…), y canaliza a la perfección la personalidad de cada personaje a pesar de no humanizar las facciones.\n\nLas voces son otro hallazgo, con la maravillosa **Beyonce** (All the single ladies, All the single ladies, Now put your hands up -les desafío a no escuchar todo lo que queda del resto del día esta canción en su cabeza-) como **Nala**, **Donald Glover** (Atlanta) como **Simba**, **Chiwetel Ejiofor** (12 años de esclavitud) como **Scar**, y el indestructible **James Earl Jones** (DARTH VADER) repitiendo como **Mufasa**. El círculo perfecto de la vida lo cierra el trío del humor conformado por **John Oliver** (el del Late Night de HBO) como **Zazu**, **Billy Eichner** (Parks and recreation) como **Timón** y el genial **Seth Rogen** (This is the end) como **Pumbaa**.\n\n![]({{INLINE_IMAGE:lion-king-2019-live-action-1554903316.png}})\n\nPara lxs fanáticxs de la película nos quedan dos caminos: emocionarnos por revivir la historia, o sentir que sólo le dan un lavado de cara a algo que amamos mucho.\n\nPero El Rey León es un clásico, y como tal se renueva para cada nueva generación. A nosotrxs nos tocará el trabajo de llevar a nuestrxs niñxs, sobrinxs, nietxs o lo que sea, como pasó con nosotros hace 25 años atrás en uno de esos cines que seguramente no existen más, y hoy sea un shopping o un lugar donde la gente reza.\n\nLos clásicos no se manchan."
+        }
+      ]
+    },
+    {
+      "wp_id": 1487,
+      "title": "Toy Story 4: El epílogo bellamente inesperado (SIN SPOILERS)",
+      "slug": "toy-story-4-el-epilogo-bellamente-inesperado-sin-spoilers",
+      "originalUrl": "https://elian.neftis.tv/cine/toy-story-4-el-epilogo-bellamente-inesperado-sin-spoilers/",
+      "publishedAt": "2019-06-19T22:14:42.000Z",
+      "createdAt": "2019-06-19T22:14:42.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "buzz lightyear",
+          "slug": "buzz-lightyear"
+        },
+        {
+          "name": "pixar",
+          "slug": "pixar"
+        },
+        {
+          "name": "toy story",
+          "slug": "toy-story"
+        },
+        {
+          "name": "toy story 4",
+          "slug": "toy-story-4"
+        },
+        {
+          "name": "Woody",
+          "slug": "woody"
+        }
+      ],
+      "description": "Woody, Buzz y compañía están de vuelta. Luego de una emocionante tercera parte era posible que no existan más historias de este universo. Pero con algo de escepticismo (sincerémonos) descubrimos hace un año que se venía una nueva película. ¿Una precuela? ¿Una nueva trilogía como Star Wars? Que gran sorpresa disfrutar de esta experiencia cinematográfica…",
+      "cover": {
+        "filename": "thumbnail_TS4.jpg",
+        "localPath": "cms/data/uploads/batch-31/thumbnail_TS4.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/06/thumbnail_TS4.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail_TS4.jpg",
+        "alt": "",
+        "bytes": 87664
+      },
+      "inlineImages": [
+        {
+          "filename": "1183175.jpeg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/06/1183175.jpeg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/1183175.jpeg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-31/1183175.jpeg",
+          "bytes": 217384
+        },
+        {
+          "filename": "450_1000.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/06/450_1000.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/450_1000.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-31/450_1000.jpg",
+          "bytes": 98619
+        },
+        {
+          "filename": "Toy-story-4-recibe-calificacion-perfecta-rotten-tomatoes_1560957158.png",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/06/Toy-story-4-recibe-calificacion-perfecta-rotten-tomatoes_1560957158.png",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Toy-story-4-recibe-calificacion-perfecta-rotten-tomatoes_1560957158.png",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-31/Toy-story-4-recibe-calificacion-perfecta-rotten-tomatoes_1560957158.png",
+          "bytes": 878489
+        },
+        {
+          "filename": "toy_story_4_0.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/06/toy_story_4_0.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/toy_story_4_0.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-31/toy_story_4_0.jpg",
+          "bytes": 51502
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/1183175.jpeg)\n\nWoody, Buzz y compañía están de vuelta.\n\nLuego de una emocionante tercera parte era posible que no existan más historias de este universo. Pero con algo de escepticismo (sincerémonos) descubrimos hace un año que se venía una nueva película. ¿Una precuela? ¿Una nueva trilogía como *Star Wars*? Que gran sorpresa disfrutar de esta experiencia cinematográfica sin tanta información, solo maravillándose con lo que estos personajes pueden ofrecer… y el cine también.\n\n***Toy Story 4*** es un epílogo, uno que no sabíamos que necesitábamos… es una historia de amistad, lealtad, amor, compañerismo. Es crecer, descubrirse, enfrentar los conceptos conocidos. Es una gran enseñanza sobre los que son distintos, sobre lo que es ser distinto. Es una aventura de pies a cabeza, en un universo totalmente verosímil, ya establecido.\n\nTodo lo que conocíamos se ve movilizado con una nueva información: todo puede ser un muñeco, si un niño pone su imaginación en eso. Así que en la nueva familia donde se encuentran nuestros personajes ahora, un nuevo compañero hace acto de aparición: es **Forky** (tenedorcito, sería…), un tenedor customizado por **Bonnie** (la nena a la que **Andy** dejó los muñecos) en su primer día de colegio. Pero claro, Forky no entiende nada… cree ser basura, no cree ser merecedor de llamarse un juguete, de ser amado.\n\nUn viaje como recompensa por haber superado su primer día en el colegio es la excusa para poner a todos nuestros muñecos favoritos en una épica que tiene muchos factores en común con las anteriores películas, pero distinta.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/450_1000.jpg)\n\nEstamos frente a una película más de **Woody** que de **Buzz**, una suerte de círculo que se cierra sobre el Sheriff favorito de Andy. **Tom Hanks** se luce aportando todo el carisma y corazón que su personaje necesita. Por su parte, **Tim Allen** le da a su policía espacial una nueva capa teniendo que escuchar su voz interior.\n\nEs una película llena de rencuentros (bienvenida nuevamente, **Bo Peep**), de nuevos «villanos»: **Christina Hendricks** como **Gabby Gabby** encuentra la perfecta alquimia para ser vulnerable y terrorífica; el dúo de **Bunny y Ducky** (**Jordan Peele y Keegan-Michael Key**) aportan grandes dosis de humor, sobre todo en sus escenarios mentales; y **Keanu Reeves** nos sigue demostrando porque es uno de los mejores artistas autoconscientes vivo, haciendo brillar a su **Duke Caboom** en las pocas secuencias que tiene.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Toy-story-4-recibe-calificacion-perfecta-rotten-tomatoes_1560957158.png)\n\nDirigida por **Josh Cooley** (que solo ostenta en su CV dos cortometrajes -uno de ellos el de La primera cita de Riley, de *Inside Out*-) y con guiones de **Andrew Stanton** (uno de los padres de la criatura) entre otrxs, tenía la dificultad de parecer innecesaria, y se abre paso a través de sentimientos, sensatez y mucho (MUCHO) carisma. Es menester hacer hincapié en lo que puede hacer gráficamente la gente de Pixar, las texturas, el color, los escenarios… todo es un diez absoluto.\n\nToy Story 4 es un epílogo que suma elementos nuevos a este universo. Es otra carta de despedida, es seguir gastando pañuelos en el cine, es entender que jugar es eterno, como la aventura, como la risa… sin importar la edad, básicamente dejándose maravillar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/toy_story_4_0.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:1183175.jpeg}})\n\nWoody, Buzz y compañía están de vuelta.\n\nLuego de una emocionante tercera parte era posible que no existan más historias de este universo. Pero con algo de escepticismo (sincerémonos) descubrimos hace un año que se venía una nueva película. ¿Una precuela? ¿Una nueva trilogía como *Star Wars*? Que gran sorpresa disfrutar de esta experiencia cinematográfica sin tanta información, solo maravillándose con lo que estos personajes pueden ofrecer… y el cine también.\n\n***Toy Story 4*** es un epílogo, uno que no sabíamos que necesitábamos… es una historia de amistad, lealtad, amor, compañerismo. Es crecer, descubrirse, enfrentar los conceptos conocidos. Es una gran enseñanza sobre los que son distintos, sobre lo que es ser distinto. Es una aventura de pies a cabeza, en un universo totalmente verosímil, ya establecido.\n\nTodo lo que conocíamos se ve movilizado con una nueva información: todo puede ser un muñeco, si un niño pone su imaginación en eso. Así que en la nueva familia donde se encuentran nuestros personajes ahora, un nuevo compañero hace acto de aparición: es **Forky** (tenedorcito, sería…), un tenedor customizado por **Bonnie** (la nena a la que **Andy** dejó los muñecos) en su primer día de colegio. Pero claro, Forky no entiende nada… cree ser basura, no cree ser merecedor de llamarse un juguete, de ser amado.\n\nUn viaje como recompensa por haber superado su primer día en el colegio es la excusa para poner a todos nuestros muñecos favoritos en una épica que tiene muchos factores en común con las anteriores películas, pero distinta.\n\n![]({{INLINE_IMAGE:450_1000.jpg}})\n\nEstamos frente a una película más de **Woody** que de **Buzz**, una suerte de círculo que se cierra sobre el Sheriff favorito de Andy. **Tom Hanks** se luce aportando todo el carisma y corazón que su personaje necesita. Por su parte, **Tim Allen** le da a su policía espacial una nueva capa teniendo que escuchar su voz interior.\n\nEs una película llena de rencuentros (bienvenida nuevamente, **Bo Peep**), de nuevos «villanos»: **Christina Hendricks** como **Gabby Gabby** encuentra la perfecta alquimia para ser vulnerable y terrorífica; el dúo de **Bunny y Ducky** (**Jordan Peele y Keegan-Michael Key**) aportan grandes dosis de humor, sobre todo en sus escenarios mentales; y **Keanu Reeves** nos sigue demostrando porque es uno de los mejores artistas autoconscientes vivo, haciendo brillar a su **Duke Caboom** en las pocas secuencias que tiene.\n\n![]({{INLINE_IMAGE:Toy-story-4-recibe-calificacion-perfecta-rotten-tomatoes_1560957158.png}})\n\nDirigida por **Josh Cooley** (que solo ostenta en su CV dos cortometrajes -uno de ellos el de La primera cita de Riley, de *Inside Out*-) y con guiones de **Andrew Stanton** (uno de los padres de la criatura) entre otrxs, tenía la dificultad de parecer innecesaria, y se abre paso a través de sentimientos, sensatez y mucho (MUCHO) carisma. Es menester hacer hincapié en lo que puede hacer gráficamente la gente de Pixar, las texturas, el color, los escenarios… todo es un diez absoluto.\n\nToy Story 4 es un epílogo que suma elementos nuevos a este universo. Es otra carta de despedida, es seguir gastando pañuelos en el cine, es entender que jugar es eterno, como la aventura, como la risa… sin importar la edad, básicamente dejándose maravillar.\n\n![]({{INLINE_IMAGE:toy_story_4_0.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 1457,
+      "title": "Ma, «hola amigos del feis, vengan que la pile está buenísima»",
+      "slug": "ma-hola-amigos-del-feis-vengan-que-la-pile-esta-buenisima",
+      "originalUrl": "https://elian.neftis.tv/cine/ma-hola-amigos-del-feis-vengan-que-la-pile-esta-buenisima/",
+      "publishedAt": "2019-05-30T19:23:21.000Z",
+      "createdAt": "2019-05-30T19:23:21.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "ma",
+          "slug": "ma"
+        },
+        {
+          "name": "octavia spencer",
+          "slug": "octavia-spencer"
+        }
+      ],
+      "description": "Reglas básicas para cualquier pre-adolescente de familia hegemónicamente normalizada: «volvé temprano a casa», «mirá que te destapen la gaseosas», «no hables con extraños»… bueno, Ma es una muestra de lo que pasaría si no cumplís esas (y muchas otras) reglas. Dirigida por Tate Taylor (que en 2016 dirigió La chica del tren), es una suerte…",
+      "cover": {
+        "filename": "ma-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-31/ma-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/05/ma-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ma-thumbnail.jpg",
+        "alt": "",
+        "bytes": 149014
+      },
+      "inlineImages": [
+        {
+          "filename": "ma-200275965-large.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/05/ma-200275965-large.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ma-200275965-large.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-31/ma-200275965-large.jpg",
+          "bytes": 113746
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Reglas básicas para cualquier pre-adolescente de familia hegemónicamente normalizada: «volvé temprano a casa», «mirá que te destapen la gaseosas», «no hables con extraños»… bueno, ***Ma*** es una muestra de lo que pasaría si no cumplís esas (y muchas otras) reglas.\n\nDirigida por **Tate Taylor** (que en 2016 dirigió *La chica del tren*), es una suerte de thriller de venganza que da vueltas alrededor de lo que el bullying le puede hacer a una persona.\n\nEstamos en el pasado. **Octavia Spencer** es **Sue Ann**, una chica retraída que está enamorada de **Ben** (**Luke Evans**), el chico popular de la prepa (?). A Ben lo rodean **Mercedes** (**Missi Pyle**), su novia y **Erica** (**Juliette Lewis**), la mejor amiga de su novia. Sue es engañada y termina haciéndole sexo oral a un compañero random en la oscuridad de un locker creyendo que es Ben, cuando sale todos y todas se ríen de ella.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/ma-200275965-large.jpg)\n\nVolvemos al presente: Sue Ann es veterinaria y está un poco loca. Ben es un perdedor que tiene una agencia de seguridad y su mujer falleció de cáncer, él y Mercedes vuelven a estar juntos aunque a él le importa muy poco. Erica regresó luego de un matrimonio que falló. **Maggie** (**Diana Silvers**) y **Andy** (**Corey Fogelmanis**) son los hijos de Erica y Ben respectivamente, y tendrán la poca fortuna de cruzarse en la vida con Sue Ann.\n\n¿El motivo? Junto a su grupo de amigos menores de edad buscaban a un adulto que les compre bebida. Sue Ann parece retiscente, pero al darse cuenta quien es Andy decide emprender una venganza que la viene consumiendo hace más de 20 años. Así, Sue los invita a pasar el tiempo en el sótano de su casa para que «no les pase nada». Pero deja una sola regla: No se puede subir a la casa. Evidentemente algo está muy mal con «Ma» (el apodo que le ponen).\n\nLa película es un thriller hecho y derecho, donde todo se va enrareciendo y las cartas se van mostrando de a poco. Como si fuese un slasher, lxs protagonistas toman decisiones estúpidas y se van encerrando en un espiral que ellxs mismxs construyeron. La venganza se va recrudeciendo, y si en este momento del metraje entendiste el espíritu vas a disfrutar a mansalva los momentos de tortura que van de 0 a 100 en minutos. Si para la mitad de la película no entraste en el código, seguramente odies el final.\n\nMa es una suerte de mezcla entre *Misery* y *Carrie*, sin poderes sobrehumanos pero con el mismo porcentaje de cinismo y crudeza. Además, agrega algunas gotas de humor negro que son bien aceptadas una vez entendido el verosímil que propone. Octavia Spencer se lleva todos los aplausos y las miradas, mientras que se agradece volver a ver a Juliette Lewis en pantalla. Los momentos de tortura están muy bien resueltos, y no escatima en sangre y perversión.\n\nAcordate: nunca hables con extraños, y menos vayas a su sótano."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Reglas básicas para cualquier pre-adolescente de familia hegemónicamente normalizada: «volvé temprano a casa», «mirá que te destapen la gaseosas», «no hables con extraños»… bueno, ***Ma*** es una muestra de lo que pasaría si no cumplís esas (y muchas otras) reglas.\n\nDirigida por **Tate Taylor** (que en 2016 dirigió *La chica del tren*), es una suerte de thriller de venganza que da vueltas alrededor de lo que el bullying le puede hacer a una persona.\n\nEstamos en el pasado. **Octavia Spencer** es **Sue Ann**, una chica retraída que está enamorada de **Ben** (**Luke Evans**), el chico popular de la prepa (?). A Ben lo rodean **Mercedes** (**Missi Pyle**), su novia y **Erica** (**Juliette Lewis**), la mejor amiga de su novia. Sue es engañada y termina haciéndole sexo oral a un compañero random en la oscuridad de un locker creyendo que es Ben, cuando sale todos y todas se ríen de ella.\n\n![]({{INLINE_IMAGE:ma-200275965-large.jpg}})\n\nVolvemos al presente: Sue Ann es veterinaria y está un poco loca. Ben es un perdedor que tiene una agencia de seguridad y su mujer falleció de cáncer, él y Mercedes vuelven a estar juntos aunque a él le importa muy poco. Erica regresó luego de un matrimonio que falló. **Maggie** (**Diana Silvers**) y **Andy** (**Corey Fogelmanis**) son los hijos de Erica y Ben respectivamente, y tendrán la poca fortuna de cruzarse en la vida con Sue Ann.\n\n¿El motivo? Junto a su grupo de amigos menores de edad buscaban a un adulto que les compre bebida. Sue Ann parece retiscente, pero al darse cuenta quien es Andy decide emprender una venganza que la viene consumiendo hace más de 20 años. Así, Sue los invita a pasar el tiempo en el sótano de su casa para que «no les pase nada». Pero deja una sola regla: No se puede subir a la casa. Evidentemente algo está muy mal con «Ma» (el apodo que le ponen).\n\nLa película es un thriller hecho y derecho, donde todo se va enrareciendo y las cartas se van mostrando de a poco. Como si fuese un slasher, lxs protagonistas toman decisiones estúpidas y se van encerrando en un espiral que ellxs mismxs construyeron. La venganza se va recrudeciendo, y si en este momento del metraje entendiste el espíritu vas a disfrutar a mansalva los momentos de tortura que van de 0 a 100 en minutos. Si para la mitad de la película no entraste en el código, seguramente odies el final.\n\nMa es una suerte de mezcla entre *Misery* y *Carrie*, sin poderes sobrehumanos pero con el mismo porcentaje de cinismo y crudeza. Además, agrega algunas gotas de humor negro que son bien aceptadas una vez entendido el verosímil que propone. Octavia Spencer se lleva todos los aplausos y las miradas, mientras que se agradece volver a ver a Juliette Lewis en pantalla. Los momentos de tortura están muy bien resueltos, y no escatima en sangre y perversión.\n\nAcordate: nunca hables con extraños, y menos vayas a su sótano."
+        }
+      ]
+    },
+    {
+      "wp_id": 1450,
+      "title": "Godzilla 2: El Rey de los Monstruos, es un monstruo grande y spinoffea fuerte",
+      "slug": "godzilla-2-el-rey-de-los-monstruos-es-un-monstruo-grande-y-spinoffea-fuerte",
+      "originalUrl": "https://elian.neftis.tv/cine/godzilla-2-el-rey-de-los-monstruos-es-un-monstruo-grande-y-spinoffea-fuerte/",
+      "publishedAt": "2019-05-30T18:01:43.000Z",
+      "createdAt": "2019-05-30T18:01:43.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "ghidorah",
+          "slug": "ghidorah"
+        },
+        {
+          "name": "godzilla",
+          "slug": "godzilla"
+        },
+        {
+          "name": "kaiju",
+          "slug": "kaiju"
+        },
+        {
+          "name": "kaijus",
+          "slug": "kaijus"
+        },
+        {
+          "name": "kong",
+          "slug": "kong"
+        },
+        {
+          "name": "mothra",
+          "slug": "mothra"
+        },
+        {
+          "name": "rodan",
+          "slug": "rodan"
+        }
+      ],
+      "description": "Godzilla vuelve a defender su título de campeón mundial en reventar edificios en la secuela de Godzilla de 2014, que a su vez es la piedra basal de este nuevo universo de monstruos que Legendary (la productora en cuestión) ha denominado «Monsterverse» (sí, se mataron con el nombre). El otro ladrillo de este universo compartido…",
+      "cover": {
+        "filename": "godzilla.jpg",
+        "localPath": "cms/data/uploads/batch-31/godzilla.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/05/godzilla.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/godzilla.jpg",
+        "alt": "",
+        "bytes": 130431
+      },
+      "inlineImages": [
+        {
+          "filename": "4091893.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/05/4091893.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/4091893.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-31/4091893.jpg",
+          "bytes": 161955
+        },
+        {
+          "filename": "Godzilla-2.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/05/Godzilla-2.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Godzilla-2.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-31/Godzilla-2.jpg",
+          "bytes": 140708
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "**Godzilla** vuelve a defender su título de campeón mundial en reventar edificios en la secuela de *Godzilla* de 2014, que a su vez es la piedra basal de este nuevo universo de monstruos que *Legendary* (la productora en cuestión) ha denominado «*Monsterverse*» (sí, se mataron con el nombre). El otro ladrillo de este universo compartido es *Kong: Isla Calavera* que estrenó hace dos años.\n\nLa secuela está dirigida por **Michael Dougherty**, que tiene pocos papiros como director (*Trick´r Treat* y *Krampus*), pero es reconocido en su faceta como guionista (habiendo estado en *X-Men 2, Superman Returns,* o *X-Men: Apocalipsis*). Michael tiene la difícil tarea de levantar un peso pesado que fue la película original, con su enfoque desenfocado y su rimbonbante estructura donde desaparecía al toque **Bryan Cranston**. Además, la ya nombrada Kong con su desparpajo de aventura había dejado la vara alta.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/4091893.jpg)\n\n***Godzilla 2: El Rey de los Monstruos*** es sin dudas mejor que la primera, le da importancia al bicho del título, las peleas entre kaijus se entienden, y los personajes humanos son ridículos (como en tooooooodas las películas de monstruos), capaz su gran problema radica en forzar el crecimiento de este nuevo universo, olvidando un poco la película que están contando. Si hacemos un paralelo con el universo DC de las películas, Godzilla 1 sería *Man of Steel* (no se entiende que quisieron hacer, pero tenía cosas a explotar y sentó las bases de un nuevo universo), Kong sería *Wonder Woman* (divertida, fuera de la necesidad de armar un universo compartido, pero dejando entrever que hay algo mas), y Godzilla 2 sería *Batman V Superman* (el plan no tiene puto sentido, se gasta mucho tiempo abriendo las bases de las películas por venir, pero cuando llega la batalla de monstruos AGARRATE, porque es una fiesta total para los amantes del género).\n\nAcá (como en Batman V Superman), Godzilla no es el único bicharraco. Acompañan **Mothra** (la reina de los monstruos, la polilla gigante), **Ghidorah** (el dragón de tres cabezas, DAENERYS TELEFONO) y **Rodan** (un pájaro de fuego que tiene mucha pinta de un pokemon legendario – ojo con compartir más universos-). Estos cuatro monstruos principales serán el entretenimiento principal de este *WWE* de bichos gigantes, claro que habrá algunos más dando vueltas pero sin protagonismo (sí, el mono gigante también).\n\n¿La historia? Godzilla desapareció después de los hechos ocurridos en 2014 (película original) y *Monarca*, la corporación detrás de la caza de estos monstruos está diseñando una máquina con un sonar que puede calmar o volver locos a los monstruos. En el medio una familia que perdió a su hijo por culpa del rey Gojira y unos eco-terroristas que buscan terminar con la mitad de la población y dejar que los monstruos retomen el control de la Tierra (THANOS, TELEFONO).\n\nLo que sucede con los humanos carece de sentido y épica, **Vera Farmiga** (*El Conjuro*, *Bates Motel*) está desdibujadísima, **Milli Bobby Brown** (**Eleven** de *Stranger Things*) hace lo mismo que en la serie de Netflix, y **Kyle Chandler** (*Super 8*) nos quiere hacer creer que puede llegar a ser un héroe de acción. Una lástima haberle puesto tanto trabajo a los monstruos y poco a los humanos.\n\nLas explicaciones monstruosas navegan entre el mito, la ciencia, la ciencia ficción y la religión, y parecen ser una carta para poder explicar en cada momento cada cosa que pasa. A veces, a buen entendedor…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Godzilla-2.jpg)\n\nGodzilla 2 es la película de monstruos que el Rey necesitaba (luego de varios intentos yanquis por adaptarlo) y puede tener un gran potencial si deja de querer vendernos un universo compartido y nos regocija con edificios estallando y gente a los gritos en las calles. Ahora, a esperar al 2020 por el encuentro entre el Godzilla y King Kong. Vayan haciendo sus apuestas."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "**Godzilla** vuelve a defender su título de campeón mundial en reventar edificios en la secuela de *Godzilla* de 2014, que a su vez es la piedra basal de este nuevo universo de monstruos que *Legendary* (la productora en cuestión) ha denominado «*Monsterverse*» (sí, se mataron con el nombre). El otro ladrillo de este universo compartido es *Kong: Isla Calavera* que estrenó hace dos años.\n\nLa secuela está dirigida por **Michael Dougherty**, que tiene pocos papiros como director (*Trick´r Treat* y *Krampus*), pero es reconocido en su faceta como guionista (habiendo estado en *X-Men 2, Superman Returns,* o *X-Men: Apocalipsis*). Michael tiene la difícil tarea de levantar un peso pesado que fue la película original, con su enfoque desenfocado y su rimbonbante estructura donde desaparecía al toque **Bryan Cranston**. Además, la ya nombrada Kong con su desparpajo de aventura había dejado la vara alta.\n\n![]({{INLINE_IMAGE:4091893.jpg}})\n\n***Godzilla 2: El Rey de los Monstruos*** es sin dudas mejor que la primera, le da importancia al bicho del título, las peleas entre kaijus se entienden, y los personajes humanos son ridículos (como en tooooooodas las películas de monstruos), capaz su gran problema radica en forzar el crecimiento de este nuevo universo, olvidando un poco la película que están contando. Si hacemos un paralelo con el universo DC de las películas, Godzilla 1 sería *Man of Steel* (no se entiende que quisieron hacer, pero tenía cosas a explotar y sentó las bases de un nuevo universo), Kong sería *Wonder Woman* (divertida, fuera de la necesidad de armar un universo compartido, pero dejando entrever que hay algo mas), y Godzilla 2 sería *Batman V Superman* (el plan no tiene puto sentido, se gasta mucho tiempo abriendo las bases de las películas por venir, pero cuando llega la batalla de monstruos AGARRATE, porque es una fiesta total para los amantes del género).\n\nAcá (como en Batman V Superman), Godzilla no es el único bicharraco. Acompañan **Mothra** (la reina de los monstruos, la polilla gigante), **Ghidorah** (el dragón de tres cabezas, DAENERYS TELEFONO) y **Rodan** (un pájaro de fuego que tiene mucha pinta de un pokemon legendario – ojo con compartir más universos-). Estos cuatro monstruos principales serán el entretenimiento principal de este *WWE* de bichos gigantes, claro que habrá algunos más dando vueltas pero sin protagonismo (sí, el mono gigante también).\n\n¿La historia? Godzilla desapareció después de los hechos ocurridos en 2014 (película original) y *Monarca*, la corporación detrás de la caza de estos monstruos está diseñando una máquina con un sonar que puede calmar o volver locos a los monstruos. En el medio una familia que perdió a su hijo por culpa del rey Gojira y unos eco-terroristas que buscan terminar con la mitad de la población y dejar que los monstruos retomen el control de la Tierra (THANOS, TELEFONO).\n\nLo que sucede con los humanos carece de sentido y épica, **Vera Farmiga** (*El Conjuro*, *Bates Motel*) está desdibujadísima, **Milli Bobby Brown** (**Eleven** de *Stranger Things*) hace lo mismo que en la serie de Netflix, y **Kyle Chandler** (*Super 8*) nos quiere hacer creer que puede llegar a ser un héroe de acción. Una lástima haberle puesto tanto trabajo a los monstruos y poco a los humanos.\n\nLas explicaciones monstruosas navegan entre el mito, la ciencia, la ciencia ficción y la religión, y parecen ser una carta para poder explicar en cada momento cada cosa que pasa. A veces, a buen entendedor…\n\n![]({{INLINE_IMAGE:Godzilla-2.jpg}})\n\nGodzilla 2 es la película de monstruos que el Rey necesitaba (luego de varios intentos yanquis por adaptarlo) y puede tener un gran potencial si deja de querer vendernos un universo compartido y nos regocija con edificios estallando y gente a los gritos en las calles. Ahora, a esperar al 2020 por el encuentro entre el Godzilla y King Kong. Vayan haciendo sus apuestas."
+        }
+      ]
+    },
+    {
+      "wp_id": 1376,
+      "title": "John Wick 3: Parabellum, te mata cinco veces antes que toques el suelo",
+      "slug": "john-wick-3-parabellum-te-mata-cinco-veces-antes-que-toques-el-suelo",
+      "originalUrl": "https://elian.neftis.tv/cine/john-wick-3-parabellum-te-mata-cinco-veces-antes-que-toques-el-suelo/",
+      "publishedAt": "2019-05-22T01:12:26.000Z",
+      "createdAt": "2019-05-22T01:12:26.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Cecep Arif Rahman",
+          "slug": "cecep-arif-rahman"
+        },
+        {
+          "name": "Chad Stahelski",
+          "slug": "chad-stahelski"
+        },
+        {
+          "name": "Halle Berry",
+          "slug": "halle-berry"
+        },
+        {
+          "name": "Ian MacShane",
+          "slug": "ian-macshane"
+        },
+        {
+          "name": "John Wick 3: Parabellum",
+          "slug": "john-wick-3-parabellum"
+        },
+        {
+          "name": "John Wick. Parabellum",
+          "slug": "john-wick-parabellum"
+        },
+        {
+          "name": "Keanu Reeves",
+          "slug": "keanu-reeves"
+        },
+        {
+          "name": "Lance Reddick",
+          "slug": "lance-reddick"
+        },
+        {
+          "name": "Laurence Fishburne",
+          "slug": "laurence-fishburne"
+        },
+        {
+          "name": "Mark Dacascos",
+          "slug": "mark-dacascos"
+        },
+        {
+          "name": "Yayan Ruhian",
+          "slug": "yayan-ruhian"
+        }
+      ],
+      "description": "John Wick 3: Parabellum es el nuevo capítulo en la historia de acción y venganza que se inició por… la muerte de un perrito. Dirigida por Chad Stahelski (como las dos anteriores), un director que inició su carrera como responsable de dobles de acción (técnicamente llamados «stunts»), y supo imprimir en estas tres películas un…",
+      "cover": {
+        "filename": "john-wick-3-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-31/john-wick-3-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/05/john-wick-3-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/john-wick-3-thumbnail.jpg",
+        "alt": "",
+        "bytes": 268658
+      },
+      "inlineImages": [
+        {
+          "filename": "4_JohnWick-1200x1714.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/05/4_JohnWick-1200x1714.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/4_JohnWick-1200x1714.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-31/4_JohnWick-1200x1714.jpg",
+          "bytes": 201125
+        },
+        {
+          "filename": "john-wick-3-trailer-reactions-1163924-1280x0_crop1558378411626.jpeg_1945614138.jpeg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/05/john-wick-3-trailer-reactions-1163924-1280x0_crop1558378411626.jpeg_1945614138.jpeg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/john-wick-3-trailer-reactions-1163924-1280x0_crop1558378411626.jpeg_1945614138.jpeg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-31/john-wick-3-trailer-reactions-1163924-1280x0_crop1558378411626.jpeg_1945614138.jpeg",
+          "bytes": 114443
+        },
+        {
+          "filename": "john-wick-sofia-john-wick-chapter-3-parabellum-1557912452.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/05/john-wick-sofia-john-wick-chapter-3-parabellum-1557912452.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/john-wick-sofia-john-wick-chapter-3-parabellum-1557912452.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-31/john-wick-sofia-john-wick-chapter-3-parabellum-1557912452.jpg",
+          "bytes": 180797
+        },
+        {
+          "filename": "john-wick-3-1410x793.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/05/john-wick-3-1410x793.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/john-wick-3-1410x793.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-31/john-wick-3-1410x793.jpg",
+          "bytes": 193053
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/4_JohnWick-1200x1714.jpg)\n\n***John Wick 3: Parabellum*** es el nuevo capítulo en la historia de acción y venganza que se inició por… la muerte de un perrito.\n\nDirigida por **Chad Stahelski** (como las dos anteriores), un director que inició su carrera como responsable de dobles de acción (técnicamente llamados «stunts»), y supo imprimir en estas tres películas un estilo de acción nunca visto, sin tanto cortes y con una imaginación que muchas veces roza el slapstick (comedia física con golpes y coreografía cómo Chaplin o Los Tres Chiflados).\n\nJohn Wick (interpretado por **Keanu Reeves** y que descubriremos en esta tercera parte que no es su nombre original) arranca escapando, está a minutos de pagar las consecuencias de haber roto las reglas, de haber asesinado a un integrante de «La mesa grande» y además, hacerlo en el *Hotel Continental*, ese lugar que sirve de refugio y asilo para la elite de asesinos. Un lugar sagrado que es manchado por sus acciones, convirtiéndolo en un excomulgado. ¿La recompensa? 14 millones de dólares por su cabeza.\n\nWinston (**Ian MacShane**, a quien estamos viendo en *American Gods*) decide tener piedad y darle una hora para que pueda sanar y comenzar a sobrevivir. Primer paso: dejar a su nuevo perrito al cuidado de Charon (**Lance Reddick**, de *Fringe*), el manager del Hotel Continental. Segundo paso: cerrar sus heridas. Tercer paso: iniciar la mejor defensa, un ataque feroz.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/john-wick-3-trailer-reactions-1163924-1280x0_crop1558378411626.jpeg_1945614138.jpeg)\n\nA partir de acá, todo es una fiesta que arranca gritos, aplausos y sorpresas. Una secuencia con cuchillos, espadas y caballos (les juro, tiene sentido) que es una delicia visual y coreográfica, una pelea cuerpo a cuerpo con un gigante en una biblioteca (¿quién te conoce, Lyanna Mormont?), una pelea contra decenas de asesinos junto a Sofia (**Halle Berry**, de… *Catwoman*) y sus dos perros altamente entrenados, y un clímax en el hotel que es un catálogo de como abordar diferentes formas de pelea. En el medio, una persecución en la mitad de Nueva York a caballo…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/john-wick-sofia-john-wick-chapter-3-parabellum-1557912452.jpg)\n\nSólo con estas secuencias, John Wick 3 se configura como una película visualmente entretenida con grandes dosis de acción, pero decide ser mejor que su antecesora indagando aún más en este grupo de asesinos que viven bajo nuestros ojos aunque no podamos verlos. Conocemos más sobre su origen, sus objetos, su estructura interna. Además (y algo que parecía no importar, pero una vez que sucede nos hace querer conocer más) se mete de lleno en el pasado de John, enseñándonos a su familia que va a pagar un costo muy caro por ayudar (a la fuerza, claro) a nuestro héroe asesino.\n\nVuelve el rey Bowery (**Laurence Fishburne**), llenándonos la sangre de nostalgia y esperando que juntos re-creen alguna escena de *Matrix*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/john-wick-3-1410x793.jpg)\n\nHay varias caras nuevas, pero lo que se lleva todas las palmas es el trio de asesinos orientales que tienen el encargo de terminar de una vez y para siempre con el problema Wick: Zero (interpretado por la leyenda viviente de **Mark Dacascos** – *Brotherhood of the Wolf*, *Cradle 2 the grave*, *Drive*) y sus dos esbirros interpretados por **Yayan Ruhian** y **Cecep Arif Rahman** (que vimos en *The Raid 2*). Este trío tiene las mejores secuencias de acción de la película y Dacascos demuestra que a pesar de su edad sabe como patear culos.\n\nParabellum se configura entonces como una gran película de acción, que sigue agregando elementos a su mitología y que «sin quererlo» se está convirtiendo en una saga épica con reglas propias al nivel de los grandes universos superheroícos; con ramificaciones ya confirmadas como una serie por venir.\n\nMientras esperamos que Keanu estrene la tercera parte de *Bill & Ted* (llamada «Face the Music»), nos seguimos maravillando con un actor que sigue encontrando papeles importantes aunque parezca tener un solo registro. Mira que bien nos mintió…"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:4_JohnWick-1200x1714.jpg}})\n\n***John Wick 3: Parabellum*** es el nuevo capítulo en la historia de acción y venganza que se inició por… la muerte de un perrito.\n\nDirigida por **Chad Stahelski** (como las dos anteriores), un director que inició su carrera como responsable de dobles de acción (técnicamente llamados «stunts»), y supo imprimir en estas tres películas un estilo de acción nunca visto, sin tanto cortes y con una imaginación que muchas veces roza el slapstick (comedia física con golpes y coreografía cómo Chaplin o Los Tres Chiflados).\n\nJohn Wick (interpretado por **Keanu Reeves** y que descubriremos en esta tercera parte que no es su nombre original) arranca escapando, está a minutos de pagar las consecuencias de haber roto las reglas, de haber asesinado a un integrante de «La mesa grande» y además, hacerlo en el *Hotel Continental*, ese lugar que sirve de refugio y asilo para la elite de asesinos. Un lugar sagrado que es manchado por sus acciones, convirtiéndolo en un excomulgado. ¿La recompensa? 14 millones de dólares por su cabeza.\n\nWinston (**Ian MacShane**, a quien estamos viendo en *American Gods*) decide tener piedad y darle una hora para que pueda sanar y comenzar a sobrevivir. Primer paso: dejar a su nuevo perrito al cuidado de Charon (**Lance Reddick**, de *Fringe*), el manager del Hotel Continental. Segundo paso: cerrar sus heridas. Tercer paso: iniciar la mejor defensa, un ataque feroz.\n\n![]({{INLINE_IMAGE:john-wick-3-trailer-reactions-1163924-1280x0_crop1558378411626.jpeg_1945614138.jpeg}})\n\nA partir de acá, todo es una fiesta que arranca gritos, aplausos y sorpresas. Una secuencia con cuchillos, espadas y caballos (les juro, tiene sentido) que es una delicia visual y coreográfica, una pelea cuerpo a cuerpo con un gigante en una biblioteca (¿quién te conoce, Lyanna Mormont?), una pelea contra decenas de asesinos junto a Sofia (**Halle Berry**, de… *Catwoman*) y sus dos perros altamente entrenados, y un clímax en el hotel que es un catálogo de como abordar diferentes formas de pelea. En el medio, una persecución en la mitad de Nueva York a caballo…\n\n![]({{INLINE_IMAGE:john-wick-sofia-john-wick-chapter-3-parabellum-1557912452.jpg}})\n\nSólo con estas secuencias, John Wick 3 se configura como una película visualmente entretenida con grandes dosis de acción, pero decide ser mejor que su antecesora indagando aún más en este grupo de asesinos que viven bajo nuestros ojos aunque no podamos verlos. Conocemos más sobre su origen, sus objetos, su estructura interna. Además (y algo que parecía no importar, pero una vez que sucede nos hace querer conocer más) se mete de lleno en el pasado de John, enseñándonos a su familia que va a pagar un costo muy caro por ayudar (a la fuerza, claro) a nuestro héroe asesino.\n\nVuelve el rey Bowery (**Laurence Fishburne**), llenándonos la sangre de nostalgia y esperando que juntos re-creen alguna escena de *Matrix*.\n\n![]({{INLINE_IMAGE:john-wick-3-1410x793.jpg}})\n\nHay varias caras nuevas, pero lo que se lleva todas las palmas es el trio de asesinos orientales que tienen el encargo de terminar de una vez y para siempre con el problema Wick: Zero (interpretado por la leyenda viviente de **Mark Dacascos** – *Brotherhood of the Wolf*, *Cradle 2 the grave*, *Drive*) y sus dos esbirros interpretados por **Yayan Ruhian** y **Cecep Arif Rahman** (que vimos en *The Raid 2*). Este trío tiene las mejores secuencias de acción de la película y Dacascos demuestra que a pesar de su edad sabe como patear culos.\n\nParabellum se configura entonces como una gran película de acción, que sigue agregando elementos a su mitología y que «sin quererlo» se está convirtiendo en una saga épica con reglas propias al nivel de los grandes universos superheroícos; con ramificaciones ya confirmadas como una serie por venir.\n\nMientras esperamos que Keanu estrene la tercera parte de *Bill & Ted* (llamada «Face the Music»), nos seguimos maravillando con un actor que sigue encontrando papeles importantes aunque parezca tener un solo registro. Mira que bien nos mintió…"
+        }
+      ]
+    },
+    {
+      "wp_id": 1358,
+      "title": "Muere, Monstruo, Muere: terror mendocino de exportación",
+      "slug": "muere-monstruo-muere-terror-mendocino-de-exportacion",
+      "originalUrl": "https://elian.neftis.tv/cine/muere-monstruo-muere-terror-mendocino-de-exportacion/",
+      "publishedAt": "2019-05-09T14:22:03.000Z",
+      "createdAt": "2019-05-09T14:22:03.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "alejandro fadel",
+          "slug": "alejandro-fadel"
+        },
+        {
+          "name": "el estudiante",
+          "slug": "el-estudiante"
+        },
+        {
+          "name": "julian apezteguia",
+          "slug": "julian-apezteguia"
+        },
+        {
+          "name": "la cordillera",
+          "slug": "la-cordillera"
+        },
+        {
+          "name": "la union de los rios",
+          "slug": "la-union-de-los-rios"
+        },
+        {
+          "name": "los salvajes",
+          "slug": "los-salvajes"
+        },
+        {
+          "name": "muere monstruo muere",
+          "slug": "muere-monstruo-muere"
+        },
+        {
+          "name": "santiago mitre",
+          "slug": "santiago-mitre"
+        }
+      ],
+      "description": "«Muere, Monstruo, Muere» (a partir de ahora MMM) es una película… extraña. El adjetivo puede parecer peyorativo, pero lo cierto es que la segunda película en solitario de Alejandro Fadel se aleja totalmente del convencionalismo del cine argentino, con una obra visceral, distinta, extraña. En un campo alejado de Mendoza, una mujer es asesinada de…",
+      "cover": {
+        "filename": "mmm.jpg",
+        "localPath": "cms/data/uploads/batch-31/mmm.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/05/mmm.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mmm.jpg",
+        "alt": "",
+        "bytes": 45926
+      },
+      "inlineImages": [
+        {
+          "filename": "muere_monstruo_muere-225615762-large.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/05/muere_monstruo_muere-225615762-large.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/muere_monstruo_muere-225615762-large.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-31/muere_monstruo_muere-225615762-large.jpg",
+          "bytes": 81338
+        },
+        {
+          "filename": "image5cd3824211ddb.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/05/image5cd3824211ddb.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/image5cd3824211ddb.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-31/image5cd3824211ddb.jpg",
+          "bytes": 78200
+        },
+        {
+          "filename": "MMM-2-horiz.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/05/MMM-2-horiz.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/MMM-2-horiz.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-31/MMM-2-horiz.jpg",
+          "bytes": 72770
+        },
+        {
+          "filename": "Muere-Monstruo-Muere-Stills-5.jpeg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/05/Muere-Monstruo-Muere-Stills-5.jpeg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Muere-Monstruo-Muere-Stills-5.jpeg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-31/Muere-Monstruo-Muere-Stills-5.jpeg",
+          "bytes": 94794
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/muere_monstruo_muere-225615762-large.jpg)\n\n«***Muere, Monstruo, Muere***» (a partir de ahora **MMM**) es una película… extraña.\n\nEl adjetivo puede parecer peyorativo, pero lo cierto es que la segunda película en solitario de **Alejandro Fadel** se aleja totalmente del convencionalismo del cine argentino, con una obra visceral, distinta, extraña.\n\nEn un campo alejado de Mendoza, una mujer es asesinada de una manera muy sangrienta: decapitada. Lo que vemos es un plano en donde la cámara no corta hasta que la cabeza se desprende de su cuerpo. Desde el inicio sabemos que estamos viendo, una película de género (no tan comunes en nuestra cinematografía) pero con condimentos de algo más.\n\nPorque a pesar de tener sangre, decapitaciones y hasta un monstruo, el tono de la película se balancea en un verosímil extraño (¿cuantas veces más usaré esa palabra?) donde los personajes hablan raro, todos sus textos son una suerte de soliloquio shakeasperiano y sus personalidades parecen formar parte de un universo onírico más que el real. En muchos aspectos recuerda a la película «*Soñar, soñar*» de **Leonardo Favio**.\n\nLa cuestión de género (todas las personas asesinadas son mujeres), los psicofármacos, el sexo y la culpa, la locura, la religión y la búsqueda de la verdad son los pilares en los que **MMM** se balancea construyendo pequeños oasis de momentos que van desde el terror, a la risa. Si a eso lo condimentamos con la banda sonora de *Sergio Denis* podemos empezar a entender un poco el espectáculo de dos horas al que nos exponemos una vez que entramos al cine.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/image5cd3824211ddb.jpg)\n\nPorque como bien dice su director, **MMM** es una experiencia cinematográfica. Será por la fotografía de **Julián Apezteguia** (que también hizo lo propio en «*El Ángel*«), que trabaja algunas paletas ochentosas y saturadas, con paisajes preciosos de la Mendoza no tan cool; o será quizás por el arduo trabajo de todos los que forman parte de «*La unión de los Ríos*«, la productora que lleva adelante este proyecto además de haberse hecho cargo de «*El Estudiante*» y «*La Cordillera*» de **Santiago Mitre** o «*Los Salvajes*«, la opera prima de **Alejandro Fadel**.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/MMM-2-horiz.jpg)\n\nY para el final del relato todo se resuelve con la aparición del monstruo que hace honor al título, un ente extraño (y van…), amorfo, sexual… algo que por sus colores y movimientos parece formar parte del paisaje rocoso mendocino, porque como dice uno de los protagonistas «¿no te das cuenta? yo soy el monstruo», que parece ser una respuesta a una de las frases que dice una de las policías femeninas «nos están matando a todas». ¿Todos somos el monstruo? Habrá que tener cuidado de recorrer los paisajes alejados de Mendoza, esa parte sin viñedos pero con motoqueros, luces de colores y sobre todo un monstruo.\n\nEse monstruo extraño.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Muere-Monstruo-Muere-Stills-5.jpeg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:muere_monstruo_muere-225615762-large.jpg}})\n\n«***Muere, Monstruo, Muere***» (a partir de ahora **MMM**) es una película… extraña.\n\nEl adjetivo puede parecer peyorativo, pero lo cierto es que la segunda película en solitario de **Alejandro Fadel** se aleja totalmente del convencionalismo del cine argentino, con una obra visceral, distinta, extraña.\n\nEn un campo alejado de Mendoza, una mujer es asesinada de una manera muy sangrienta: decapitada. Lo que vemos es un plano en donde la cámara no corta hasta que la cabeza se desprende de su cuerpo. Desde el inicio sabemos que estamos viendo, una película de género (no tan comunes en nuestra cinematografía) pero con condimentos de algo más.\n\nPorque a pesar de tener sangre, decapitaciones y hasta un monstruo, el tono de la película se balancea en un verosímil extraño (¿cuantas veces más usaré esa palabra?) donde los personajes hablan raro, todos sus textos son una suerte de soliloquio shakeasperiano y sus personalidades parecen formar parte de un universo onírico más que el real. En muchos aspectos recuerda a la película «*Soñar, soñar*» de **Leonardo Favio**.\n\nLa cuestión de género (todas las personas asesinadas son mujeres), los psicofármacos, el sexo y la culpa, la locura, la religión y la búsqueda de la verdad son los pilares en los que **MMM** se balancea construyendo pequeños oasis de momentos que van desde el terror, a la risa. Si a eso lo condimentamos con la banda sonora de *Sergio Denis* podemos empezar a entender un poco el espectáculo de dos horas al que nos exponemos una vez que entramos al cine.\n\n![]({{INLINE_IMAGE:image5cd3824211ddb.jpg}})\n\nPorque como bien dice su director, **MMM** es una experiencia cinematográfica. Será por la fotografía de **Julián Apezteguia** (que también hizo lo propio en «*El Ángel*«), que trabaja algunas paletas ochentosas y saturadas, con paisajes preciosos de la Mendoza no tan cool; o será quizás por el arduo trabajo de todos los que forman parte de «*La unión de los Ríos*«, la productora que lleva adelante este proyecto además de haberse hecho cargo de «*El Estudiante*» y «*La Cordillera*» de **Santiago Mitre** o «*Los Salvajes*«, la opera prima de **Alejandro Fadel**.\n\n![]({{INLINE_IMAGE:MMM-2-horiz.jpg}})\n\nY para el final del relato todo se resuelve con la aparición del monstruo que hace honor al título, un ente extraño (y van…), amorfo, sexual… algo que por sus colores y movimientos parece formar parte del paisaje rocoso mendocino, porque como dice uno de los protagonistas «¿no te das cuenta? yo soy el monstruo», que parece ser una respuesta a una de las frases que dice una de las policías femeninas «nos están matando a todas». ¿Todos somos el monstruo? Habrá que tener cuidado de recorrer los paisajes alejados de Mendoza, esa parte sin viñedos pero con motoqueros, luces de colores y sobre todo un monstruo.\n\nEse monstruo extraño.\n\n![]({{INLINE_IMAGE:Muere-Monstruo-Muere-Stills-5.jpeg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 1353,
+      "title": "Entrevista a Alejandro Fadel – Muere Monstruo Muere",
+      "slug": "entrevista-a-alejandro-fadel-muere-monstruo-muere",
+      "originalUrl": "https://elian.neftis.tv/cine/entrevista-a-alejandro-fadel-muere-monstruo-muere/",
+      "publishedAt": "2019-05-08T02:48:47.000Z",
+      "createdAt": "2019-05-08T02:48:47.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Entrevistas",
+          "slug": "entrevistas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "alejandro fadel",
+          "slug": "alejandro-fadel"
+        },
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "cine argentino",
+          "slug": "cine-argentino"
+        },
+        {
+          "name": "horror",
+          "slug": "horror"
+        },
+        {
+          "name": "mendoza",
+          "slug": "mendoza"
+        },
+        {
+          "name": "muere monstruo muere",
+          "slug": "muere-monstruo-muere"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        }
+      ],
+      "description": "El mendocino Alejandro Fadel nos cuenta todo sobre su nueva película: «Muere, Monstruo, Muere». Estrena el 9 de Mayo y trae consigo un monstruo, decapitaciones, y un grupo de extraños personajes que intentan averiguar que sucede. Todo, con el bello fondo de la provincia de Mendoza. En la entrevista cuenta cómo fue el proceso de…",
+      "cover": {
+        "filename": "thumbnail.png",
+        "localPath": "cms/data/uploads/batch-31/thumbnail.png",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/05/thumbnail.png",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail.png",
+        "alt": "",
+        "bytes": 168619
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "El mendocino Alejandro Fadel nos cuenta todo sobre su nueva película: «Muere, Monstruo, Muere». Estrena el 9 de Mayo y trae consigo un monstruo, decapitaciones, y un grupo de extraños personajes que intentan averiguar que sucede. Todo, con el bello fondo de la provincia de Mendoza.\n\nEn la entrevista cuenta cómo fue el proceso de crear este extraño universo, sus actores, la música, la cuestión de género y el monstruo.\n\n[Ver video (https://www.youtube.com/watch?v=XsHQKZNIdaQ)](https://www.youtube.com/watch?v=XsHQKZNIdaQ)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "El mendocino Alejandro Fadel nos cuenta todo sobre su nueva película: «Muere, Monstruo, Muere». Estrena el 9 de Mayo y trae consigo un monstruo, decapitaciones, y un grupo de extraños personajes que intentan averiguar que sucede. Todo, con el bello fondo de la provincia de Mendoza.\n\nEn la entrevista cuenta cómo fue el proceso de crear este extraño universo, sus actores, la música, la cuestión de género y el monstruo.\n\n[Ver video (https://www.youtube.com/watch?v=XsHQKZNIdaQ)](https://www.youtube.com/watch?v=XsHQKZNIdaQ)"
+        }
+      ]
+    },
+    {
+      "wp_id": 1307,
+      "title": "Entrevista a Javier Diment, director del documental «La Feliz: Continuidades de la violencia»",
+      "slug": "entrevista-a-javier-diment-director-del-documental-la-feliz-continuidades-de-la-violencia",
+      "originalUrl": "https://elian.neftis.tv/cine/entrevista-a-javier-diment-director-del-documental-la-feliz-continuidades-de-la-violencia/",
+      "publishedAt": "2019-03-17T16:13:54.000Z",
+      "createdAt": "2019-03-17T16:13:54.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Entrevistas",
+          "slug": "entrevistas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "argentina",
+          "slug": "argentina"
+        },
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "cine argentino",
+          "slug": "cine-argentino"
+        },
+        {
+          "name": "cine independiente",
+          "slug": "cine-independiente"
+        },
+        {
+          "name": "cines",
+          "slug": "cines"
+        },
+        {
+          "name": "diment",
+          "slug": "diment"
+        },
+        {
+          "name": "entrevista",
+          "slug": "entrevista"
+        },
+        {
+          "name": "entrevistas",
+          "slug": "entrevistas"
+        },
+        {
+          "name": "independiente",
+          "slug": "independiente"
+        },
+        {
+          "name": "javier diment",
+          "slug": "javier-diment"
+        },
+        {
+          "name": "película",
+          "slug": "pelicula"
+        },
+        {
+          "name": "peliculas",
+          "slug": "peliculas"
+        },
+        {
+          "name": "valentin javier diment",
+          "slug": "valentin-javier-diment"
+        }
+      ],
+      "description": "Charlé con el director Valentin Javier Diment, hablamos sobre su nueva película «La Feliz: Continuidades de la violencia«, un documental políticamente muy potente que se está presentando en el Malba y a partir del 21/03 se podrá ver el cine Gaumont. Aprovechamos y hablamos sobre política, y su visión sobre la situación del INCAA (Instituto…",
+      "cover": {
+        "filename": "Entrevista_javi_diment.jpg",
+        "localPath": "cms/data/uploads/batch-31/Entrevista_javi_diment.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/03/Entrevista_javi_diment.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Entrevista_javi_diment.jpg",
+        "alt": "",
+        "bytes": 952877
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Charlé con el director **Valentin Javier Diment**, hablamos sobre su nueva película «***La Feliz: Continuidades de la violencia***«, un documental políticamente muy potente que se está presentando en el *Malba* y a partir del 21/03 se podrá ver el cine *Gaumont*.\nAprovechamos y hablamos sobre política, y su visión sobre la situación del *INCAA* (Instituto Nacional de Cine y Artes Audiovisuales) en la actualidad.\n\nSi quieren ver el trailer: https://www.youtube.com/watch?v=h9Y76AAWs7E\n\n[Ver video (https://www.youtube.com/watch?v=TZTWnrUow7g)](https://www.youtube.com/watch?v=TZTWnrUow7g)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Charlé con el director **Valentin Javier Diment**, hablamos sobre su nueva película «***La Feliz: Continuidades de la violencia***«, un documental políticamente muy potente que se está presentando en el *Malba* y a partir del 21/03 se podrá ver el cine *Gaumont*.\nAprovechamos y hablamos sobre política, y su visión sobre la situación del *INCAA* (Instituto Nacional de Cine y Artes Audiovisuales) en la actualidad.\n\nSi quieren ver el trailer: https://www.youtube.com/watch?v=h9Y76AAWs7E\n\n[Ver video (https://www.youtube.com/watch?v=TZTWnrUow7g)](https://www.youtube.com/watch?v=TZTWnrUow7g)"
+        }
+      ]
+    },
+    {
+      "wp_id": 1278,
+      "title": "Entrevista a Matías Rispau y Penny Lane – Director y Productora de «Blanco o Negro»",
+      "slug": "entrevista-a-matias-rispau-y-penny-lane-director-y-productora-de-blanco-o-negro",
+      "originalUrl": "https://elian.neftis.tv/cine/entrevista-a-matias-rispau-y-penny-lane-director-y-productora-de-blanco-o-negro/",
+      "publishedAt": "2019-03-04T23:53:06.000Z",
+      "createdAt": "2019-03-04T23:53:06.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Entrevistas",
+          "slug": "entrevistas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "accion",
+          "slug": "accion"
+        },
+        {
+          "name": "bama",
+          "slug": "bama"
+        },
+        {
+          "name": "blanco o negro",
+          "slug": "blanco-o-negro"
+        },
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "cine argentino",
+          "slug": "cine-argentino"
+        },
+        {
+          "name": "cine argentino independiente",
+          "slug": "cine-argentino-independiente"
+        },
+        {
+          "name": "entrevista",
+          "slug": "entrevista"
+        },
+        {
+          "name": "entrevistas",
+          "slug": "entrevistas"
+        },
+        {
+          "name": "independiente",
+          "slug": "independiente"
+        },
+        {
+          "name": "matias rispau",
+          "slug": "matias-rispau"
+        },
+        {
+          "name": "movie",
+          "slug": "movie"
+        },
+        {
+          "name": "movies",
+          "slug": "movies"
+        },
+        {
+          "name": "película",
+          "slug": "pelicula"
+        },
+        {
+          "name": "peliculas",
+          "slug": "peliculas"
+        },
+        {
+          "name": "penny lane",
+          "slug": "penny-lane"
+        },
+        {
+          "name": "policial",
+          "slug": "policial"
+        },
+        {
+          "name": "thriller",
+          "slug": "thriller"
+        }
+      ],
+      "description": "Finalmente, y luego de pasar por varios festivales de cine (incluidos Mar del Plata y el Buenos Aires Rojo Sangre), el largometraje sobre un hombre buscando venganza por la muerte de su mujer, dirigido y protagonizado por Matías Xavier Rispau va a tener estreno comercial. A partir de este jueves 07 de Marzo podrán ver…",
+      "cover": {
+        "filename": "blanco_o_negro.jpg",
+        "localPath": "cms/data/uploads/batch-31/blanco_o_negro.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/03/blanco_o_negro.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/blanco_o_negro.jpg",
+        "alt": "",
+        "bytes": 144388
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Finalmente, y luego de pasar por varios festivales de cine (incluidos *Mar del Plata* y el *Buenos Aires Rojo Sangre*), el largometraje sobre un hombre buscando venganza por la muerte de su mujer, dirigido y protagonizado por **Matías Xavier Rispau** va a tener estreno comercial.\n\nA partir de este jueves 07 de Marzo podrán ver la película en el cine BAMA, que se encuentra en Av. Pres. Roque Sáenz Peña 1150.\n\nAprovechando la ocasión, entrevisté al director y a la productora (**Penny Lane**) para que nos cuenten un poco más sobre este largometraje.\n\n[Ver video (https://www.youtube.com/watch?v=sOCPldKje-c)](https://www.youtube.com/watch?v=sOCPldKje-c)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Finalmente, y luego de pasar por varios festivales de cine (incluidos *Mar del Plata* y el *Buenos Aires Rojo Sangre*), el largometraje sobre un hombre buscando venganza por la muerte de su mujer, dirigido y protagonizado por **Matías Xavier Rispau** va a tener estreno comercial.\n\nA partir de este jueves 07 de Marzo podrán ver la película en el cine BAMA, que se encuentra en Av. Pres. Roque Sáenz Peña 1150.\n\nAprovechando la ocasión, entrevisté al director y a la productora (**Penny Lane**) para que nos cuenten un poco más sobre este largometraje.\n\n[Ver video (https://www.youtube.com/watch?v=sOCPldKje-c)](https://www.youtube.com/watch?v=sOCPldKje-c)"
+        }
+      ]
+    }
+  ]
+}

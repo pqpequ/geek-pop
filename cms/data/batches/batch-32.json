@@ -1,0 +1,1111 @@
+{
+  "batch": "Batch 32",
+  "batchNumber": 32,
+  "generatedAt": "2026-12-10T18:32:02.356Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-32",
+  "articleCount": 9,
+  "articles": [
+    {
+      "wp_id": 1223,
+      "title": "Obsesión: mirá como nos shipearon a McConaughey y Hathaway",
+      "slug": "obsesion-mira-como-nos-shipearon-a-mcconaughey-y-hathaway",
+      "originalUrl": "https://elian.neftis.tv/cine/obsesion-mira-como-nos-shipearon-a-mcconaughey-y-hathaway/",
+      "publishedAt": "2019-02-21T18:17:05.000Z",
+      "createdAt": "2019-02-21T18:17:05.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Anne Hathaway",
+          "slug": "anne-hathaway"
+        },
+        {
+          "name": "Diane Lane",
+          "slug": "diane-lane"
+        },
+        {
+          "name": "Jason Clarke",
+          "slug": "jason-clarke"
+        },
+        {
+          "name": "Matthew McConaughey",
+          "slug": "matthew-mcconaughey"
+        },
+        {
+          "name": "movie",
+          "slug": "movie"
+        },
+        {
+          "name": "movies",
+          "slug": "movies"
+        },
+        {
+          "name": "obsesion",
+          "slug": "obsesion"
+        },
+        {
+          "name": "película",
+          "slug": "pelicula"
+        },
+        {
+          "name": "peliculas",
+          "slug": "peliculas"
+        },
+        {
+          "name": "reseña",
+          "slug": "resena"
+        },
+        {
+          "name": "reseñas",
+          "slug": "resenas"
+        },
+        {
+          "name": "review",
+          "slug": "review"
+        },
+        {
+          "name": "reviews",
+          "slug": "reviews"
+        },
+        {
+          "name": "serenity",
+          "slug": "serenity"
+        },
+        {
+          "name": "Steven Knight",
+          "slug": "steven-knight"
+        }
+      ],
+      "description": "Obsesión es la nueva película protagonizada por Matthew McConaughey (EdTV, Reign of Fire, The Wolf of Wall Street) y Anne Hathaway (Interstellar, Alice in Wonderland, The Princess Diaries). El nombre original es Serenity, y responde al nombre del barco del protagonista. Es una película por demás extraña. Si sos fanáticx de Matrix, Westworld o Inception, puede que te…",
+      "cover": {
+        "filename": "serenity_poster01.jpg",
+        "localPath": "cms/data/uploads/batch-32/serenity_poster01.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/serenity_poster01.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/serenity_poster01.jpg",
+        "alt": "",
+        "bytes": 217309
+      },
+      "inlineImages": [
+        {
+          "filename": "serenity.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/serenity.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/serenity.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-32/serenity.jpg",
+          "bytes": 461710
+        },
+        {
+          "filename": "serenity02.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/serenity02.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/serenity02.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-32/serenity02.jpg",
+          "bytes": 117558
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/serenity.jpg)\n\n***Obsesión*** es la nueva película protagonizada por **Matthew McConaughey** (*EdTV, Reign of Fire, The Wolf of Wall Street*) y **Anne Hathaway** (*Interstellar, Alice in Wonderland, The Princess Diaries*). El nombre original es ***Serenity***, y responde al nombre del barco del protagonista.\n\nEs una película por demás extraña. Si sos fanáticx de *Matrix*, *Westworld* o *Inception*, puede que te sientas más cómodx con este relato. Porque seamos sinceros: lo que vende el trailer, y lo que venden los primeros 30 minutos de película ES TODO UNA CORTINA DE HUMO. Es escrita y dirigida por **Steven Knight**, el mismo que escribió *Eastern Promises* y la serie *Peaky Blinders*.\n\nSeguimos la historia de **Baker Dill** (Matthew), un ex-combatiente que no volvió completamente de la guerra y esto lo llevó a alejarse de su familia. Es huraño, trata de mantener las relaciones lo menos cercanas posibles, está obsesionado con un atún gigante que nunca puede pescar, se la pasa teniendo sexo con la *MILF* **Constance** (una preciosa **Diane Lane**) y gusta de «bañarse» en bolas en el mar.\n\nEn el pueblo pesquero de Plymouth Island no parece pasar mas nada… todo parece completamente normal y metódicamente repetitivo. Hasta que llega ella.\n\n**Karen Zariakas** (Anne) es la ex-mujer de Baker, y lo estuvo buscando desde la separación. Se casó nuevamente, y su nuevo marido **Frank Zariakas** (**Jason Clarke**) es básicamente una de las peores personas del mundo: borracho, abusador, golpeador, soberbio… ¿su solución? Pagarle 10 millones de dólares a Baker para que mate a Frank en el medio del océano.\n\n¿Parece un thriller de esos de venganza tan propios de los 90s? Bueno, no canten victoria, porque todo hacia el final vira para otro lado.\n\nEn el medio: un personaje que siempre llega tarde para encontrarse con Baker, Karen y Baker poniendo todo de sí para ser una de las parejas más hot actuales, el hijo de ellos apareciendo de manera espectral en lugares y la sensación de que hay algo que no está bien.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/serenity02.jpg)\n\n***Obsesión*** se configura como una extraña pieza que bebe mucho del mundo más millenial, pero con un relato más propio de los padres de los millenials, y la necesidad de re-visitar para entender si hay huecos en la historia o todo tiene sentido hacia el final. ¿Es una comedia? ¿Es Sci-Fi? ¿Es todo filosófico?\n\nMientras nos seguimos maravillando con esas playas y nos embarcamos en la búsqueda del gato negro (siempre será un placer cruzarse con Diane Lane) o de ese atún que parece imposible de pescar."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:serenity.jpg}})\n\n***Obsesión*** es la nueva película protagonizada por **Matthew McConaughey** (*EdTV, Reign of Fire, The Wolf of Wall Street*) y **Anne Hathaway** (*Interstellar, Alice in Wonderland, The Princess Diaries*). El nombre original es ***Serenity***, y responde al nombre del barco del protagonista.\n\nEs una película por demás extraña. Si sos fanáticx de *Matrix*, *Westworld* o *Inception*, puede que te sientas más cómodx con este relato. Porque seamos sinceros: lo que vende el trailer, y lo que venden los primeros 30 minutos de película ES TODO UNA CORTINA DE HUMO. Es escrita y dirigida por **Steven Knight**, el mismo que escribió *Eastern Promises* y la serie *Peaky Blinders*.\n\nSeguimos la historia de **Baker Dill** (Matthew), un ex-combatiente que no volvió completamente de la guerra y esto lo llevó a alejarse de su familia. Es huraño, trata de mantener las relaciones lo menos cercanas posibles, está obsesionado con un atún gigante que nunca puede pescar, se la pasa teniendo sexo con la *MILF* **Constance** (una preciosa **Diane Lane**) y gusta de «bañarse» en bolas en el mar.\n\nEn el pueblo pesquero de Plymouth Island no parece pasar mas nada… todo parece completamente normal y metódicamente repetitivo. Hasta que llega ella.\n\n**Karen Zariakas** (Anne) es la ex-mujer de Baker, y lo estuvo buscando desde la separación. Se casó nuevamente, y su nuevo marido **Frank Zariakas** (**Jason Clarke**) es básicamente una de las peores personas del mundo: borracho, abusador, golpeador, soberbio… ¿su solución? Pagarle 10 millones de dólares a Baker para que mate a Frank en el medio del océano.\n\n¿Parece un thriller de esos de venganza tan propios de los 90s? Bueno, no canten victoria, porque todo hacia el final vira para otro lado.\n\nEn el medio: un personaje que siempre llega tarde para encontrarse con Baker, Karen y Baker poniendo todo de sí para ser una de las parejas más hot actuales, el hijo de ellos apareciendo de manera espectral en lugares y la sensación de que hay algo que no está bien.\n\n![]({{INLINE_IMAGE:serenity02.jpg}})\n\n***Obsesión*** se configura como una extraña pieza que bebe mucho del mundo más millenial, pero con un relato más propio de los padres de los millenials, y la necesidad de re-visitar para entender si hay huecos en la historia o todo tiene sentido hacia el final. ¿Es una comedia? ¿Es Sci-Fi? ¿Es todo filosófico?\n\nMientras nos seguimos maravillando con esas playas y nos embarcamos en la búsqueda del gato negro (siempre será un placer cruzarse con Diane Lane) o de ese atún que parece imposible de pescar."
+        }
+      ]
+    },
+    {
+      "wp_id": 1199,
+      "title": "Venganza: queremos tanto a Liam Neeson…",
+      "slug": "venganza-queremos-tanto-a-liam-neeson",
+      "originalUrl": "https://elian.neftis.tv/cine/venganza-queremos-tanto-a-liam-neeson/",
+      "publishedAt": "2019-02-19T18:09:10.000Z",
+      "createdAt": "2019-02-19T18:09:10.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "cold pursuit",
+          "slug": "cold-pursuit"
+        },
+        {
+          "name": "Hans Petter Moland",
+          "slug": "hans-petter-moland"
+        },
+        {
+          "name": "liam neeson",
+          "slug": "liam-neeson"
+        },
+        {
+          "name": "movie",
+          "slug": "movie"
+        },
+        {
+          "name": "movies",
+          "slug": "movies"
+        },
+        {
+          "name": "película",
+          "slug": "pelicula"
+        },
+        {
+          "name": "peliculas",
+          "slug": "peliculas"
+        },
+        {
+          "name": "reseña",
+          "slug": "resena"
+        },
+        {
+          "name": "reseñas. review",
+          "slug": "resenas-review"
+        },
+        {
+          "name": "reviews",
+          "slug": "reviews"
+        },
+        {
+          "name": "venganza",
+          "slug": "venganza"
+        }
+      ],
+      "description": "Liam Neeson terminó constituyéndose en un género en sí mismo. De ser de esos actores que siempre caen bien en las películas (del mismo club de Tom Hanks o Julia Roberts, por ejemplo), pasó a convertirse en el actor veterano que patea culos y que siempre tiene pérdidas familiares… desde esa fatídica vez en 2008…",
+      "cover": {
+        "filename": "venganza01.jpg",
+        "localPath": "cms/data/uploads/batch-32/venganza01.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/venganza01.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/venganza01.jpg",
+        "alt": "",
+        "bytes": 299560
+      },
+      "inlineImages": [
+        {
+          "filename": "venganza02.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/venganza02.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/venganza02.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-32/venganza02.jpg",
+          "bytes": 173955
+        },
+        {
+          "filename": "venganza01.png",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/venganza01.png",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/venganza01.png",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-32/venganza01.png",
+          "bytes": 330583
+        },
+        {
+          "filename": "venganza03.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/venganza03.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/venganza03.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-32/venganza03.jpg",
+          "bytes": 180253
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/venganza02.jpg)\n\n**Liam Neeson** terminó constituyéndose en un género en sí mismo. De ser de esos actores que siempre caen bien en las películas (del mismo club de **Tom Hanks** o **Julia Roberts**, por ejemplo), pasó a convertirse en el actor veterano que patea culos y que siempre tiene pérdidas familiares… desde esa fatídica vez en 2008 que secuestran a su hija en *Taken*. A partir de ese momento (y luego de ser el tutor de Batman, la voz del Leon de Narnia, el Maestro Jedi de Obi Wan Kenobi, o Zeus), Liam comenzó a hacer películas de Liam en lugares enfrentando a malevos que se meten con sus allegados: Liam en un avión, en Europa, en un tren, en la nieve, contra lobos… y cada una de ellas logró emocionarnos y gritar cada vez que usaba los puños como lenguaje.\n\nY este jueves se estrena la nueva de Liam, donde, por suerte (ya que el cine aún da sorpresas), el género Neeson presenta una nueva veta, un nuevo estilo… una vuelta de tuerca.\n\n***Venganza*** (***Cold Porsuit*** en su título original) tiene todos los condimentos: nuestro protagonista vive en una ciudad helada, y es el héroe local por encargarse de abrir el paso con su camión a los diferentes vehículos que buscan atravesar la ruta. Su hijo es asesinado por estar en el lugar incorrecto, y cómo nadie parece creerle decide tomar venganza por mano propia. ¿La diferencia? La película es europea, y trae consigo condimentos que las versiones yanquis no ostentaban.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/venganza01.png)\n\nPrimero, lo primero… como todo elemento del post-modernismo, la película es una remake. La original se llama *Kraftidioten* (*In orden of Disappearance* en su traducción al inglés) y está protagonizada por **Stellan Skarsgård** (otro vejete que patea culos) y **Bruno Ganz**. **Hans Petter Moland** (director, Noruego) dirige ambas películas, la original y su remake.\n\nLa escalada de violencia en la que arremete **Nels Coxman** (así se llama el personaje de Liam) termina detonando una guerra entre traficantes de drogas, la vuelta a un pasado familiar mafioso, y una relación tensa con su mujer al no poder enfrentar la pérdida de su hijo. Y uno de los elementos más importantes que esta película maneja a la perfección: el humor negro. La constante utilización de la comedia para condimentar momentos violentos, patéticos o sangrientos es una briza de aire fresco que se agradece en este tipo de films.\n\nAdemás de nuestro protagonista brillan **Laura Dern** (como la mujer de Nels), **Tom Bateman** (como uno de los villanos), **Domenick Lombardozzi** (como uno de los lacayos del villano, y una gema como personaje), **Tom Jackson** (como otro de los villanos), **William Forsythe** (como Wingman, hermano de Nels) más **John Doman** y **Emmy Rossum** como los policías del pueblo que se encuentran en el medio de una guerra de carteles y un vigilante buscando al asesino de su hijo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/venganza03.jpg)\n\nAcción, grandes personajes, humor, sangre, y un guión que va escalando y nos va envolviendo mientras nos entregamos a un relato que siempre sorprende.\n\nLo queremos mucho a Liam, pero más si sigue evolucionando."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:venganza02.jpg}})\n\n**Liam Neeson** terminó constituyéndose en un género en sí mismo. De ser de esos actores que siempre caen bien en las películas (del mismo club de **Tom Hanks** o **Julia Roberts**, por ejemplo), pasó a convertirse en el actor veterano que patea culos y que siempre tiene pérdidas familiares… desde esa fatídica vez en 2008 que secuestran a su hija en *Taken*. A partir de ese momento (y luego de ser el tutor de Batman, la voz del Leon de Narnia, el Maestro Jedi de Obi Wan Kenobi, o Zeus), Liam comenzó a hacer películas de Liam en lugares enfrentando a malevos que se meten con sus allegados: Liam en un avión, en Europa, en un tren, en la nieve, contra lobos… y cada una de ellas logró emocionarnos y gritar cada vez que usaba los puños como lenguaje.\n\nY este jueves se estrena la nueva de Liam, donde, por suerte (ya que el cine aún da sorpresas), el género Neeson presenta una nueva veta, un nuevo estilo… una vuelta de tuerca.\n\n***Venganza*** (***Cold Porsuit*** en su título original) tiene todos los condimentos: nuestro protagonista vive en una ciudad helada, y es el héroe local por encargarse de abrir el paso con su camión a los diferentes vehículos que buscan atravesar la ruta. Su hijo es asesinado por estar en el lugar incorrecto, y cómo nadie parece creerle decide tomar venganza por mano propia. ¿La diferencia? La película es europea, y trae consigo condimentos que las versiones yanquis no ostentaban.\n\n![]({{INLINE_IMAGE:venganza01.png}})\n\nPrimero, lo primero… como todo elemento del post-modernismo, la película es una remake. La original se llama *Kraftidioten* (*In orden of Disappearance* en su traducción al inglés) y está protagonizada por **Stellan Skarsgård** (otro vejete que patea culos) y **Bruno Ganz**. **Hans Petter Moland** (director, Noruego) dirige ambas películas, la original y su remake.\n\nLa escalada de violencia en la que arremete **Nels Coxman** (así se llama el personaje de Liam) termina detonando una guerra entre traficantes de drogas, la vuelta a un pasado familiar mafioso, y una relación tensa con su mujer al no poder enfrentar la pérdida de su hijo. Y uno de los elementos más importantes que esta película maneja a la perfección: el humor negro. La constante utilización de la comedia para condimentar momentos violentos, patéticos o sangrientos es una briza de aire fresco que se agradece en este tipo de films.\n\nAdemás de nuestro protagonista brillan **Laura Dern** (como la mujer de Nels), **Tom Bateman** (como uno de los villanos), **Domenick Lombardozzi** (como uno de los lacayos del villano, y una gema como personaje), **Tom Jackson** (como otro de los villanos), **William Forsythe** (como Wingman, hermano de Nels) más **John Doman** y **Emmy Rossum** como los policías del pueblo que se encuentran en el medio de una guerra de carteles y un vigilante buscando al asesino de su hijo.\n\n![]({{INLINE_IMAGE:venganza03.jpg}})\n\nAcción, grandes personajes, humor, sangre, y un guión que va escalando y nos va envolviendo mientras nos entregamos a un relato que siempre sorprende.\n\nLo queremos mucho a Liam, pero más si sigue evolucionando."
+        }
+      ]
+    },
+    {
+      "wp_id": 1191,
+      "title": "Green Book: otro de los grandes personajes de Viggo",
+      "slug": "green-book-otro-de-los-grandes-personajes-de-viggo",
+      "originalUrl": "https://elian.neftis.tv/cine/green-book-otro-de-los-grandes-personajes-de-viggo/",
+      "publishedAt": "2019-02-14T18:10:14.000Z",
+      "createdAt": "2019-02-14T18:10:14.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "green book",
+          "slug": "green-book"
+        },
+        {
+          "name": "Mahershala Ali",
+          "slug": "mahershala-ali"
+        },
+        {
+          "name": "peter farrelly",
+          "slug": "peter-farrelly"
+        },
+        {
+          "name": "reseña",
+          "slug": "resena"
+        },
+        {
+          "name": "viggo mortensen",
+          "slug": "viggo-mortensen"
+        }
+      ],
+      "description": "Green Book, dirigida por Peter Farrelly (extrañamente un director mas abocado a la «comedia ligera» como «Loco por Mary«, «Tonto y Re-tonto» o «Irene, yo y mi otro yo«) es uno de esos viajes que da gusto hacer. Capaz no sean de los que te cambian la vida, pero son de esos que los vas…",
+      "cover": {
+        "filename": "the_green_book.jpg",
+        "localPath": "cms/data/uploads/batch-32/the_green_book.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/the_green_book.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/the_green_book.jpg",
+        "alt": "",
+        "bytes": 132005
+      },
+      "inlineImages": [
+        {
+          "filename": "Green-Book-1.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/Green-Book-1.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Green-Book-1.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-32/Green-Book-1.jpg",
+          "bytes": 71102
+        },
+        {
+          "filename": "Green-Book-2.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/Green-Book-2.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Green-Book-2.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-32/Green-Book-2.jpg",
+          "bytes": 208884
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "***Green Book***, dirigida por **Peter Farrelly** (extrañamente un director mas abocado a la «comedia ligera» como «*Loco por Mary*«, «*Tonto y Re-tonto*» o «*Irene, yo y mi otro yo*«) es uno de esos viajes que da gusto hacer. Capaz no sean de los que te cambian la vida, pero son de esos que los vas a recordar por siempre. La historia sigue a dos protagonistas: **Tony Lip** (**Viggo Mortensen**), un italiano hosco, sin pre-consciente, malhumorado, calentón pero de buen corazón… mezcla extrañísima pero que lo convierte en un perfecto personaje tridimensional, con el que algunas veces te sentís incómodo, pero que te termina llegando al corazón; por otro lado tenemos a **Dr. Don Shirley** (**Mahershala Ali**), un extraordinario pianista de música clásica que sufre algunos ataques mesiánicos que esconden muchas inseguridades y dolor.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Green-Book-1.jpg)\n\nLuego de quedarse sin trabajo, Tony va a aceptar ser el chofer de Don en una gira por las zonas más racistas de Estados Unidos durante 1960. Sería como meter en una licuadora a «*Conduciendo a Miss Daisy*» y «*Huye*«.\n\nAmbos personajes, completamente dispares, van a aprender de sus diferencias para potenciar sus puntos más débiles… tanto Tony entendiendo que el color de piel no define nada, como Don entendiendo que no está solo en la vida. Situaciones que sacan sonrisas, algunas más violentas… todos signos de una sociedad que hace demasiado poco tiempo ardía en un racismo inexplicable. Más inexplicable sí sabemos que se basa en una historia real.\n\nLa comedia de situaciones se sazona con buena música, una hermosa relación a distancia entre Tony y su mujer **Dolores** (interpretada por la bellísima **Linda Cardellini**), pollo frito, y las cartas escritas con la ayuda tras bambalinas de Don.\n\nEmotiva, real, con momentos que sacan sonrisas, buena música, y una relación que queremos acompañar por siempre, porque queremos tanto a Viggo… Lo único que se critica es que el clímax nunca llega, y que todo parece ser un viaje en un terreno plano, sin llegar nunca a un pico alto. Un viaje que recordaremos por siempre, pero difícil que sea el mejor de tu vida.\n\n### **El Viggo Mortensen de la gente**\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Green-Book-2.jpg)\n\nCada personaje lo hace suyo (siempre agregando algún elemento «cuervo», como en este caso que pasa más de la mitad de la película con una camisa roja y azul), lo llena de matices y nos hace quererlo cada vez más. Viggo no sólo es más Argentino que el dulce de leche, sino que también interpretó alguno de los grandes personajes de los últimos años:\n\n- **Aragorn**: el Rey absoluto, *Elendil*, el que traerá el balance a la fuerza (ups, saga equivocada)… un personaje que va a quedar en la historia del cine y la culturar Geek&Pop en general, en «*El Señor de los Anillos*«, dirigidas por **Peter Jackson**.\n- **Tom Stall**: su primera participación con **David Cronemberg** como director, en «*Una historia de violencia*«, interpretando a un dueño de un restaurante que ve su vida cambiada cuando llega una persona alegando conocerlo del pasado. Pura tensión y violencia acumulada.\n- **Nikolai**: segunda colaboración con **Cronemberg** en «*Promesas del Este*«, haciendo de un mafioso ucraniano temible. La pelea con cuchillos no será olvidada con facilidad.\n- **Hombre**: una de las películas más tristes de la historia, «*La carretera*«, lo encuentra protegiendo a su hijo durante el fin del mundo. Lo dirige **John Hillcoat**.\n- **Ben**: en «*Capitán Fantástico*«, siendo más Viggo que nunca, y educando a sus hijos de una manera para nada convencional. En esta película se vuelve a animar al canto y por supuesto… lo hace bien."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "***Green Book***, dirigida por **Peter Farrelly** (extrañamente un director mas abocado a la «comedia ligera» como «*Loco por Mary*«, «*Tonto y Re-tonto*» o «*Irene, yo y mi otro yo*«) es uno de esos viajes que da gusto hacer. Capaz no sean de los que te cambian la vida, pero son de esos que los vas a recordar por siempre. La historia sigue a dos protagonistas: **Tony Lip** (**Viggo Mortensen**), un italiano hosco, sin pre-consciente, malhumorado, calentón pero de buen corazón… mezcla extrañísima pero que lo convierte en un perfecto personaje tridimensional, con el que algunas veces te sentís incómodo, pero que te termina llegando al corazón; por otro lado tenemos a **Dr. Don Shirley** (**Mahershala Ali**), un extraordinario pianista de música clásica que sufre algunos ataques mesiánicos que esconden muchas inseguridades y dolor.\n\n![]({{INLINE_IMAGE:Green-Book-1.jpg}})\n\nLuego de quedarse sin trabajo, Tony va a aceptar ser el chofer de Don en una gira por las zonas más racistas de Estados Unidos durante 1960. Sería como meter en una licuadora a «*Conduciendo a Miss Daisy*» y «*Huye*«.\n\nAmbos personajes, completamente dispares, van a aprender de sus diferencias para potenciar sus puntos más débiles… tanto Tony entendiendo que el color de piel no define nada, como Don entendiendo que no está solo en la vida. Situaciones que sacan sonrisas, algunas más violentas… todos signos de una sociedad que hace demasiado poco tiempo ardía en un racismo inexplicable. Más inexplicable sí sabemos que se basa en una historia real.\n\nLa comedia de situaciones se sazona con buena música, una hermosa relación a distancia entre Tony y su mujer **Dolores** (interpretada por la bellísima **Linda Cardellini**), pollo frito, y las cartas escritas con la ayuda tras bambalinas de Don.\n\nEmotiva, real, con momentos que sacan sonrisas, buena música, y una relación que queremos acompañar por siempre, porque queremos tanto a Viggo… Lo único que se critica es que el clímax nunca llega, y que todo parece ser un viaje en un terreno plano, sin llegar nunca a un pico alto. Un viaje que recordaremos por siempre, pero difícil que sea el mejor de tu vida.\n\n### **El Viggo Mortensen de la gente**\n\n![]({{INLINE_IMAGE:Green-Book-2.jpg}})\n\nCada personaje lo hace suyo (siempre agregando algún elemento «cuervo», como en este caso que pasa más de la mitad de la película con una camisa roja y azul), lo llena de matices y nos hace quererlo cada vez más. Viggo no sólo es más Argentino que el dulce de leche, sino que también interpretó alguno de los grandes personajes de los últimos años:\n\n- **Aragorn**: el Rey absoluto, *Elendil*, el que traerá el balance a la fuerza (ups, saga equivocada)… un personaje que va a quedar en la historia del cine y la culturar Geek&Pop en general, en «*El Señor de los Anillos*«, dirigidas por **Peter Jackson**.\n- **Tom Stall**: su primera participación con **David Cronemberg** como director, en «*Una historia de violencia*«, interpretando a un dueño de un restaurante que ve su vida cambiada cuando llega una persona alegando conocerlo del pasado. Pura tensión y violencia acumulada.\n- **Nikolai**: segunda colaboración con **Cronemberg** en «*Promesas del Este*«, haciendo de un mafioso ucraniano temible. La pelea con cuchillos no será olvidada con facilidad.\n- **Hombre**: una de las películas más tristes de la historia, «*La carretera*«, lo encuentra protegiendo a su hijo durante el fin del mundo. Lo dirige **John Hillcoat**.\n- **Ben**: en «*Capitán Fantástico*«, siendo más Viggo que nunca, y educando a sus hijos de una manera para nada convencional. En esta película se vuelve a animar al canto y por supuesto… lo hace bien."
+        }
+      ]
+    },
+    {
+      "wp_id": 1147,
+      "title": "Anna and the Apocalypse: Zombies, sangre, navidad… en clave musical",
+      "slug": "anna-and-the-apocalypse-zombies-sangre-navidad-en-clave-musical",
+      "originalUrl": "https://elian.neftis.tv/cine/anna-and-the-apocalypse-zombies-sangre-navidad-en-clave-musical/",
+      "publishedAt": "2019-02-13T19:59:22.000Z",
+      "createdAt": "2019-02-13T19:59:22.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Alan McDonald",
+          "slug": "alan-mcdonald"
+        },
+        {
+          "name": "anna and the apocalypse",
+          "slug": "anna-and-the-apocalypse"
+        },
+        {
+          "name": "Ben Wiggins",
+          "slug": "ben-wiggins"
+        },
+        {
+          "name": "Christopher Leveaux",
+          "slug": "christopher-leveaux"
+        },
+        {
+          "name": "ella hunt",
+          "slug": "ella-hunt"
+        },
+        {
+          "name": "gore",
+          "slug": "gore"
+        },
+        {
+          "name": "horror",
+          "slug": "horror"
+        },
+        {
+          "name": "John McPhail",
+          "slug": "john-mcphail"
+        },
+        {
+          "name": "Malcolm Cumming",
+          "slug": "malcolm-cumming"
+        },
+        {
+          "name": "Marli",
+          "slug": "marli"
+        },
+        {
+          "name": "movie",
+          "slug": "movie"
+        },
+        {
+          "name": "movies",
+          "slug": "movies"
+        },
+        {
+          "name": "music",
+          "slug": "music"
+        },
+        {
+          "name": "musical",
+          "slug": "musical"
+        },
+        {
+          "name": "Paul Kaye",
+          "slug": "paul-kaye"
+        },
+        {
+          "name": "Ryan McHenry",
+          "slug": "ryan-mchenry"
+        },
+        {
+          "name": "Sarah Swire",
+          "slug": "sarah-swire"
+        },
+        {
+          "name": "Siu",
+          "slug": "siu"
+        },
+        {
+          "name": "songs",
+          "slug": "songs"
+        },
+        {
+          "name": "zombies",
+          "slug": "zombies"
+        }
+      ],
+      "description": "La vida de Anna y sus compañeros de secundaria se ve fuertemente afectada cuando cae una invasión zombie… ¿La peor parte? JUSTIN BEAVER FUE MORDIDO. Anna and the Apocalypse es una película musical de zombies que se desarrolla durante navidad. Así como lo leen. Una comedia musical dirigida por John McPhail, y escrita por Alan…",
+      "cover": {
+        "filename": "AATA.jpg",
+        "localPath": "cms/data/uploads/batch-32/AATA.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/AATA.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/AATA.jpg",
+        "alt": "",
+        "bytes": 480674
+      },
+      "inlineImages": [
+        {
+          "filename": "Ella-Hunt-Malcom-Cumming-star-in-Orion-Pictures-ANNA-AND-THE-APOCALYPSE.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/Ella-Hunt-Malcom-Cumming-star-in-Orion-Pictures-ANNA-AND-THE-APOCALYPSE.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Ella-Hunt-Malcom-Cumming-star-in-Orion-Pictures-ANNA-AND-THE-APOCALYPSE.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-32/Ella-Hunt-Malcom-Cumming-star-in-Orion-Pictures-ANNA-AND-THE-APOCALYPSE.jpg",
+          "bytes": 897351
+        },
+        {
+          "filename": "AATA_Image5.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/AATA_Image5.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/AATA_Image5.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-32/AATA_Image5.jpg",
+          "bytes": 342195
+        },
+        {
+          "filename": "AATA_crew.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/AATA_crew.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/AATA_crew.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-32/AATA_crew.jpg",
+          "bytes": 265506
+        },
+        {
+          "filename": "NYCCPoster.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/NYCCPoster.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/NYCCPoster.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-32/NYCCPoster.jpg",
+          "bytes": 1308192
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Ella-Hunt-Malcom-Cumming-star-in-Orion-Pictures-ANNA-AND-THE-APOCALYPSE.jpg)\n\nLa vida de Anna y sus compañeros de secundaria se ve fuertemente afectada cuando cae una invasión zombie…\n\n¿La peor parte? JUSTIN BEAVER FUE MORDIDO.\n\nAnna and the Apocalypse es una película musical de zombies que se desarrolla durante navidad. Así como lo leen. Una comedia musical dirigida por John McPhail, y escrita por Alan McDonald y Ryan McHenry que nació como cortometraje para luego dar un salto apoyada por la revivida productora Orion.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/AATA_Image5.jpg)\n\nCanciones, gore, peligro en cada esquina y la intensa sensación que no estamos frente a una película estadounidense… así que\n\ncualquier cosa puede pasar. Cada uno de ellos irán uniendo fuerzas para atravesar todo el pueblo y llegar a la escuela, el único lugar y refugio que parece haber sobrevivido… Pero nada es lo que parece.\n\nDurante la última NYCC, tuve la chance de entrevistar al director y a los actores y actrices, que contaron algunas cosas **aprovechando el estreno en plataformas digitales el 12 de Febrero**…\n\n---\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/AATA_crew.jpg)\n\n***¿Qué tipo de preparación tuvieron para la película? ¿Estudiaron canto y baile juntos? Me hizo acordar mucho al capítulo musical de Buffy.***\n\n**John McPhail (director)**: Exacto, «*Once More With Feeling*«\n\n**Ben Wiggins (actor)**: Siento que fue más un viaje individual el que tomamos todo para prepararnos para lo musical. En mi caso, mi experiencia actoral es absolutamente no musical, así que tuve que tomar clases de canto mientras pensaba «¿Cómo voy a hacer esto de la mejor manera posible?».\n\n**Ella Hunt (actriz)**: Aunque todos tuvimos viajes individuales para llegar a la película, y todos orígenes musicales diferentes, yo diría que nuestro viaje fue muy parecido al que tomamos juntos una vez que estuvimos en el set. Tuvimos que construir estos personajes juntos y pensar el contraste. Incluso me encantó eso con las voces, como, Molly tiene este tipo de tono de corazón de jazz, y Sarah tiene este tipo de sonido áspero, áspero y rocoso. Y todas las canciones tenían ese mix de influencias musicales. Me encantó eso de la película.\n\n**John McPhail (director)**: Queríamos tener un grupo diferente de voces, trabajando en conjunto, armonizando. Esto era muy importante para los que compusieron la música.\n\n**Sara Swire (actriz)**: También con el tema de la coreografía y las luchas, con Chris (Christopher Leveaux, actor) intentamos tener entrenamiento de antemano, no teníamos mucho tiempo, así que aprovechábamos el tiempo entre toma y toma para aprender las coreografías de cada escena.\n\n***Las coreografías están muy bien, se nota que hay un gran trabajo de dobles… es muy bueno.***\n\n**Marli Siu**: Ningún doble fue herido en el rodaje… porque no había. Eramos nosotros.\n\n***La película es diferente a cualquier película que vi…***\n\n**Malcom Cumming (actor)**: ¡Es única!\n\n***Así es, es única. Si tuviesen que decirles a sus familias y amigos de que se trata ¿qué les dirían? ¿Es una película de terror? ¿Es un musical?***\n\n**Marli Siu (actriz)**: ¡Directo al punto: es una película musical sobre un apocalipsis zombie, durante Navidad que se desarrolla en Escocia!\n\n***¿Cuánto odiaron al villano de la película? Porque es realmente malvado, es…***\n\n**Malcom Cumming (actor)**: ¡El hombre malvado más sexy del mundo! (risas)\n\n**Ella Hunt (actriz)**: Fue maravilloso su trabajo en la película, y lo trajo a cada escena en la que compartimos. No solo es un gran actor, lo ves especialmente hacia el final, en la que canción que cantamos juntos… fue un rodaje espectacular porque Paul (Paul Kaye, actor) se ponía en papel y era realmente malo. Y en cierta manera, es una extensión de los zombies; es la encarnación humana de ellos.\n\n#### **¡Gracias totales a Matías Muñoz (@el.flaco.munoz en IG) por hacer la transcripción del audio!**\n\n### Les compartimos el trailer por si quieren conocer más…\n\n[Ver video (https://www.youtube.com/watch?v=ssXh6EGnQHU)](https://www.youtube.com/watch?v=ssXh6EGnQHU)\n\n### Y también uno de los videos musicales oficiales\n\n[Ver video (https://www.youtube.com/watch?v=o6v0euRlT8U)](https://www.youtube.com/watch?v=o6v0euRlT8U)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/NYCCPoster.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:Ella-Hunt-Malcom-Cumming-star-in-Orion-Pictures-ANNA-AND-THE-APOCALYPSE.jpg}})\n\nLa vida de Anna y sus compañeros de secundaria se ve fuertemente afectada cuando cae una invasión zombie…\n\n¿La peor parte? JUSTIN BEAVER FUE MORDIDO.\n\nAnna and the Apocalypse es una película musical de zombies que se desarrolla durante navidad. Así como lo leen. Una comedia musical dirigida por John McPhail, y escrita por Alan McDonald y Ryan McHenry que nació como cortometraje para luego dar un salto apoyada por la revivida productora Orion.\n\n![]({{INLINE_IMAGE:AATA_Image5.jpg}})\n\nCanciones, gore, peligro en cada esquina y la intensa sensación que no estamos frente a una película estadounidense… así que\n\ncualquier cosa puede pasar. Cada uno de ellos irán uniendo fuerzas para atravesar todo el pueblo y llegar a la escuela, el único lugar y refugio que parece haber sobrevivido… Pero nada es lo que parece.\n\nDurante la última NYCC, tuve la chance de entrevistar al director y a los actores y actrices, que contaron algunas cosas **aprovechando el estreno en plataformas digitales el 12 de Febrero**…\n\n---\n\n![]({{INLINE_IMAGE:AATA_crew.jpg}})\n\n***¿Qué tipo de preparación tuvieron para la película? ¿Estudiaron canto y baile juntos? Me hizo acordar mucho al capítulo musical de Buffy.***\n\n**John McPhail (director)**: Exacto, «*Once More With Feeling*«\n\n**Ben Wiggins (actor)**: Siento que fue más un viaje individual el que tomamos todo para prepararnos para lo musical. En mi caso, mi experiencia actoral es absolutamente no musical, así que tuve que tomar clases de canto mientras pensaba «¿Cómo voy a hacer esto de la mejor manera posible?».\n\n**Ella Hunt (actriz)**: Aunque todos tuvimos viajes individuales para llegar a la película, y todos orígenes musicales diferentes, yo diría que nuestro viaje fue muy parecido al que tomamos juntos una vez que estuvimos en el set. Tuvimos que construir estos personajes juntos y pensar el contraste. Incluso me encantó eso con las voces, como, Molly tiene este tipo de tono de corazón de jazz, y Sarah tiene este tipo de sonido áspero, áspero y rocoso. Y todas las canciones tenían ese mix de influencias musicales. Me encantó eso de la película.\n\n**John McPhail (director)**: Queríamos tener un grupo diferente de voces, trabajando en conjunto, armonizando. Esto era muy importante para los que compusieron la música.\n\n**Sara Swire (actriz)**: También con el tema de la coreografía y las luchas, con Chris (Christopher Leveaux, actor) intentamos tener entrenamiento de antemano, no teníamos mucho tiempo, así que aprovechábamos el tiempo entre toma y toma para aprender las coreografías de cada escena.\n\n***Las coreografías están muy bien, se nota que hay un gran trabajo de dobles… es muy bueno.***\n\n**Marli Siu**: Ningún doble fue herido en el rodaje… porque no había. Eramos nosotros.\n\n***La película es diferente a cualquier película que vi…***\n\n**Malcom Cumming (actor)**: ¡Es única!\n\n***Así es, es única. Si tuviesen que decirles a sus familias y amigos de que se trata ¿qué les dirían? ¿Es una película de terror? ¿Es un musical?***\n\n**Marli Siu (actriz)**: ¡Directo al punto: es una película musical sobre un apocalipsis zombie, durante Navidad que se desarrolla en Escocia!\n\n***¿Cuánto odiaron al villano de la película? Porque es realmente malvado, es…***\n\n**Malcom Cumming (actor)**: ¡El hombre malvado más sexy del mundo! (risas)\n\n**Ella Hunt (actriz)**: Fue maravilloso su trabajo en la película, y lo trajo a cada escena en la que compartimos. No solo es un gran actor, lo ves especialmente hacia el final, en la que canción que cantamos juntos… fue un rodaje espectacular porque Paul (Paul Kaye, actor) se ponía en papel y era realmente malo. Y en cierta manera, es una extensión de los zombies; es la encarnación humana de ellos.\n\n#### **¡Gracias totales a Matías Muñoz (@el.flaco.munoz en IG) por hacer la transcripción del audio!**\n\n### Les compartimos el trailer por si quieren conocer más…\n\n[Ver video (https://www.youtube.com/watch?v=ssXh6EGnQHU)](https://www.youtube.com/watch?v=ssXh6EGnQHU)\n\n### Y también uno de los videos musicales oficiales\n\n[Ver video (https://www.youtube.com/watch?v=o6v0euRlT8U)](https://www.youtube.com/watch?v=o6v0euRlT8U)\n\n![]({{INLINE_IMAGE:NYCCPoster.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 1120,
+      "title": "How to Train your Dragon: The Hidden World (2019) – Fin de viaje",
+      "slug": "how-to-train-your-dragon-the-hidden-world-2019-fin-de-viaje",
+      "originalUrl": "https://elian.neftis.tv/cine/how-to-train-your-dragon-the-hidden-world-2019-fin-de-viaje/",
+      "publishedAt": "2019-02-05T19:53:51.000Z",
+      "createdAt": "2019-02-05T19:53:51.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Animación",
+          "slug": "animacion"
+        },
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Berk",
+          "slug": "berk"
+        },
+        {
+          "name": "Cate Blanchett",
+          "slug": "cate-blanchett"
+        },
+        {
+          "name": "Chimuelo",
+          "slug": "chimuelo"
+        },
+        {
+          "name": "Cressida Cowell",
+          "slug": "cressida-cowell"
+        },
+        {
+          "name": "Dreamworks",
+          "slug": "dreamworks"
+        },
+        {
+          "name": "Gerard Butler",
+          "slug": "gerard-butler"
+        },
+        {
+          "name": "Grimmel",
+          "slug": "grimmel"
+        },
+        {
+          "name": "Hiccup",
+          "slug": "hiccup"
+        },
+        {
+          "name": "Hipo",
+          "slug": "hipo"
+        },
+        {
+          "name": "How to Train your Dragon",
+          "slug": "how-to-train-your-dragon"
+        },
+        {
+          "name": "How to Train your Dragon: The Hidden World",
+          "slug": "how-to-train-your-dragon-the-hidden-world"
+        },
+        {
+          "name": "Jay Baruchel",
+          "slug": "jay-baruchel"
+        },
+        {
+          "name": "Rudyard Kipling",
+          "slug": "rudyard-kipling"
+        },
+        {
+          "name": "Stoick",
+          "slug": "stoick"
+        },
+        {
+          "name": "Toothless",
+          "slug": "toothless"
+        },
+        {
+          "name": "Valka",
+          "slug": "valka"
+        }
+      ],
+      "description": "Levantando vuelo Casi diez años pasaron desde que el héroe impensado (Hiccup –Hipo en español-, en la voz de Jay Baruchel) conoció a un dragón que se creía extinto, a la temible raza de «Furia Nocturna«, a ese otro héroe llamado Toothless (Chimuelo en español). En ese momento el mundo era diferente, el protagonista estaba entrando…",
+      "cover": {
+        "filename": "Hiddenworld.png",
+        "localPath": "cms/data/uploads/batch-32/Hiddenworld.png",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/Hiddenworld.png",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Hiddenworld.png",
+        "alt": "",
+        "bytes": 1335508
+      },
+      "inlineImages": [
+        {
+          "filename": "how-to-train-your-dragon-the-hidden-world.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/how-to-train-your-dragon-the-hidden-world.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/how-to-train-your-dragon-the-hidden-world.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-32/how-to-train-your-dragon-the-hidden-world.jpg",
+          "bytes": 192070
+        },
+        {
+          "filename": "how-to-train-your-dragon-the-hidden-world2.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/how-to-train-your-dragon-the-hidden-world2.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/how-to-train-your-dragon-the-hidden-world2.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-32/how-to-train-your-dragon-the-hidden-world2.jpg",
+          "bytes": 134864
+        },
+        {
+          "filename": "how-to-train-your-dragon-the-hidden-world3.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/how-to-train-your-dragon-the-hidden-world3.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/how-to-train-your-dragon-the-hidden-world3.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-32/how-to-train-your-dragon-the-hidden-world3.jpg",
+          "bytes": 139287
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "#### **Levantando vuelo**\n\nCasi diez años pasaron desde que el héroe impensado (**Hiccup** –**Hipo** en español-, en la voz de **Jay Baruchel**) conoció a un dragón que se creía extinto, a la temible raza de «*Furia Nocturna*«, a ese otro héroe llamado **Toothless** (**Chimuelo** en español). En ese momento el mundo era diferente, el protagonista estaba entrando a la adolescencia, su padre **Stoick** (el rey del poblado vikingo… en la voz de **Gerard Butler**) lo obligaba a seguir el mandato patriarcal, y ambos sufrían la falta de una figura femenina: Hiccup de una madre, Stoick de su esposa y compañera.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/how-to-train-your-dragon-the-hidden-world.jpg)\n\nEn esa primera parte de esta trilogía el mundo era diferente, se temía y odiaba a las bestias aladas en igual medida… el deporte era asesinarlos y el entrenamiento una manera de derrotarlos.\n\nPero llegó él… mezcla de perro y gato, con poderes especiales que irá desarrollando en toda la saga, y una impronta y actitud con las que metió a medio mundo en su bolsillo. Y del encuentro de Toothless con Hiccup surgió la chispa que modificó todo.\n\nEl hijo del rey entendió que como todo animal, el dragón no es un ser malo por naturaleza, y que a través del entendimiento y la comunicación se podría llevar a cabo una convivencia pacífica en donde ambos universos (el humano y el *dragoneril*) se verían beneficiados.\n\nEl rey entendió que se había equivocado, decidió apoyar a su único hijo y convertir a su pueblo (Berk) en un refugio único entre ambas razas.\n\nLa primera película, basada en un libro escrito por **Cressida Cowell** y estrenada en 2010, tuvo una tibia repercusión ni bien su estreno, pero luego con el boca a boca se empezó a convertir en una obra de culto… llenando de alegría (y las arcas de dinero) a *Dreamworks*, que veía con buenos ojos poder comenzar a combatir palo a palo al gigante *Disney/Pixar*.\n\nEl fanatismo tomó vuelo y propició una continuación en 2014, que marcó el retorno de la madre del protagonista (**Valka**, en la voz siempre hermosa de **Cate Blanchett**), adelantó la historia cinco años mostrándonos a un Hiccup más adulto y responsable, y tuvo un final oscuro y rompecorazones al estilo de *Episodio IV* de *Star Wars*.\n\n#### **La tercera es la vencida**\n\nEntre la primera y la segunda parte pasaron cuatro años de producción, y entre la segunda y la tercera cinco. Dreamworks realmente quería cerrar la saga con bombos y platillos, y estar a la altura de lo contado anteriormente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/how-to-train-your-dragon-the-hidden-world2.jpg)\n\nSólo pasó un año de la anterior película, el pueblo de Berk todavía llora su pérdida, mientras que el protagonista intenta encontrar su lugar en un nuevo rol. Algunos han crecido y tienen barba, y otros siguen buscando aprobación. La isla está hastiada de dragones, fruto de la estrategia de Hiccup por rescatar cuantos pueda de las garras de piratas y vikingos. Pero la convivencia los convierte en un objetivo, y un nuevo cazador (llamado **Grimmel**) se pone entre ceja y ceja asesinar al último «Furia Nocturna» vivo, el alfa de la manada de dragones, nuestro querido Toothless.\n\nPero nuestro alado amigo no se encuentra sólo… llega el amor y con él las complicaciones.\n\nUna nueva dragona hará las delicias de los ritos de apareamiento y construir una relación desde cero, y la desconcentración de Toothless por esta situación será aprovechada por el villano que pondrá en jaque a nuestro héroe y a todo su pueblo. Mientras, Hiccup intentará finalizar la labor de su padre y encontrar «El mundo escondido», un lugar en el fin del mundo de donde vienen los dragones.\n\n#### **Un cierre perfecto**\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/how-to-train-your-dragon-the-hidden-world3.jpg)\n\n***How to Train your Dragon*** es una saga que funciona de principio a fin, tiene tensión, comedia, personajes para vender merchandising, acción, aventura, personajes tridimensionales, discusiones sobre la identidad, el amor y el rol de la mujer… tiene a un protagonista entrañable y a un dragón que da placer de sólo observarlo. Los villanos son un poco acartonados y exagerados, y terminan siendo paródicos, pero solo son el catalizador para mostrar el crecimiento de una relación que cambió el mundo (literalmente). La empatía que produce no distingue de edades, y se convierte en un espectáculo que disfruta la familia entera… ahora sí (SPOILERS), si son del grupo de los que lloraron con la despedida de Butterfree en Pokemon, mantengan distancia de esta saga porque como dice el maestro **Rudyard Kipling**:"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "*Hay suficiente tristeza en la vida*\n\n*por hombres y mujeres para colmar nuestros días*\n\n*Y cuando sabemos que las reservas rebosan de tristeza*\n\n*¿Por qué buscamos añadir aún más?*\n\n*Hermanos y hermanas les pido que reflexionen antes,*\n\n*De darle su corazón a un ~~perro~~ dragón, para que lo desgarre.*"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Si se quedaron con ganas de más, visiten la serie animada en Netflix para llenar ese vacío… horas y horas de diversión."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "#### **Levantando vuelo**\n\nCasi diez años pasaron desde que el héroe impensado (**Hiccup** –**Hipo** en español-, en la voz de **Jay Baruchel**) conoció a un dragón que se creía extinto, a la temible raza de «*Furia Nocturna*«, a ese otro héroe llamado **Toothless** (**Chimuelo** en español). En ese momento el mundo era diferente, el protagonista estaba entrando a la adolescencia, su padre **Stoick** (el rey del poblado vikingo… en la voz de **Gerard Butler**) lo obligaba a seguir el mandato patriarcal, y ambos sufrían la falta de una figura femenina: Hiccup de una madre, Stoick de su esposa y compañera.\n\n![]({{INLINE_IMAGE:how-to-train-your-dragon-the-hidden-world.jpg}})\n\nEn esa primera parte de esta trilogía el mundo era diferente, se temía y odiaba a las bestias aladas en igual medida… el deporte era asesinarlos y el entrenamiento una manera de derrotarlos.\n\nPero llegó él… mezcla de perro y gato, con poderes especiales que irá desarrollando en toda la saga, y una impronta y actitud con las que metió a medio mundo en su bolsillo. Y del encuentro de Toothless con Hiccup surgió la chispa que modificó todo.\n\nEl hijo del rey entendió que como todo animal, el dragón no es un ser malo por naturaleza, y que a través del entendimiento y la comunicación se podría llevar a cabo una convivencia pacífica en donde ambos universos (el humano y el *dragoneril*) se verían beneficiados.\n\nEl rey entendió que se había equivocado, decidió apoyar a su único hijo y convertir a su pueblo (Berk) en un refugio único entre ambas razas.\n\nLa primera película, basada en un libro escrito por **Cressida Cowell** y estrenada en 2010, tuvo una tibia repercusión ni bien su estreno, pero luego con el boca a boca se empezó a convertir en una obra de culto… llenando de alegría (y las arcas de dinero) a *Dreamworks*, que veía con buenos ojos poder comenzar a combatir palo a palo al gigante *Disney/Pixar*.\n\nEl fanatismo tomó vuelo y propició una continuación en 2014, que marcó el retorno de la madre del protagonista (**Valka**, en la voz siempre hermosa de **Cate Blanchett**), adelantó la historia cinco años mostrándonos a un Hiccup más adulto y responsable, y tuvo un final oscuro y rompecorazones al estilo de *Episodio IV* de *Star Wars*.\n\n#### **La tercera es la vencida**\n\nEntre la primera y la segunda parte pasaron cuatro años de producción, y entre la segunda y la tercera cinco. Dreamworks realmente quería cerrar la saga con bombos y platillos, y estar a la altura de lo contado anteriormente.\n\n![]({{INLINE_IMAGE:how-to-train-your-dragon-the-hidden-world2.jpg}})\n\nSólo pasó un año de la anterior película, el pueblo de Berk todavía llora su pérdida, mientras que el protagonista intenta encontrar su lugar en un nuevo rol. Algunos han crecido y tienen barba, y otros siguen buscando aprobación. La isla está hastiada de dragones, fruto de la estrategia de Hiccup por rescatar cuantos pueda de las garras de piratas y vikingos. Pero la convivencia los convierte en un objetivo, y un nuevo cazador (llamado **Grimmel**) se pone entre ceja y ceja asesinar al último «Furia Nocturna» vivo, el alfa de la manada de dragones, nuestro querido Toothless.\n\nPero nuestro alado amigo no se encuentra sólo… llega el amor y con él las complicaciones.\n\nUna nueva dragona hará las delicias de los ritos de apareamiento y construir una relación desde cero, y la desconcentración de Toothless por esta situación será aprovechada por el villano que pondrá en jaque a nuestro héroe y a todo su pueblo. Mientras, Hiccup intentará finalizar la labor de su padre y encontrar «El mundo escondido», un lugar en el fin del mundo de donde vienen los dragones.\n\n#### **Un cierre perfecto**\n\n![]({{INLINE_IMAGE:how-to-train-your-dragon-the-hidden-world3.jpg}})\n\n***How to Train your Dragon*** es una saga que funciona de principio a fin, tiene tensión, comedia, personajes para vender merchandising, acción, aventura, personajes tridimensionales, discusiones sobre la identidad, el amor y el rol de la mujer… tiene a un protagonista entrañable y a un dragón que da placer de sólo observarlo. Los villanos son un poco acartonados y exagerados, y terminan siendo paródicos, pero solo son el catalizador para mostrar el crecimiento de una relación que cambió el mundo (literalmente). La empatía que produce no distingue de edades, y se convierte en un espectáculo que disfruta la familia entera… ahora sí (SPOILERS), si son del grupo de los que lloraron con la despedida de Butterfree en Pokemon, mantengan distancia de esta saga porque como dice el maestro **Rudyard Kipling**:"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "*Hay suficiente tristeza en la vida*\n\n*por hombres y mujeres para colmar nuestros días*\n\n*Y cuando sabemos que las reservas rebosan de tristeza*\n\n*¿Por qué buscamos añadir aún más?*\n\n*Hermanos y hermanas les pido que reflexionen antes,*\n\n*De darle su corazón a un ~~perro~~ dragón, para que lo desgarre.*"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Si se quedaron con ganas de más, visiten la serie animada en Netflix para llenar ese vacío… horas y horas de diversión."
+        }
+      ]
+    },
+    {
+      "wp_id": 1116,
+      "title": "El peso del legado: Suspiria (2018), de Luca Guadagnino",
+      "slug": "el-peso-del-legado-suspiria-2018-de-luca-guadagnino",
+      "originalUrl": "https://elian.neftis.tv/cine/el-peso-del-legado-suspiria-2018-de-luca-guadagnino/",
+      "publishedAt": "2019-01-31T19:26:21.000Z",
+      "createdAt": "2019-01-31T19:26:21.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Dakota Johnson",
+          "slug": "dakota-johnson"
+        },
+        {
+          "name": "Dario Argento",
+          "slug": "dario-argento"
+        },
+        {
+          "name": "Luca Guadgnino",
+          "slug": "luca-guadgnino"
+        },
+        {
+          "name": "movies",
+          "slug": "movies"
+        },
+        {
+          "name": "reseña",
+          "slug": "resena"
+        },
+        {
+          "name": "review",
+          "slug": "review"
+        },
+        {
+          "name": "Suspiria",
+          "slug": "suspiria"
+        },
+        {
+          "name": "Tilda Swinton",
+          "slug": "tilda-swinton"
+        }
+      ],
+      "description": "Tarea difícil la de esta película de Luca Guadgnino (Call me by your name), ponerle Suspiria y darla a luz como remake de aquel clásico de Dario Argento puede producir diversos sentimientos: duda, odio irracional, deseo de fracaso, intriga… las perspectivas no están a la orden del día. Por suerte, esas bajas expectativas funcionan para cierta…",
+      "cover": {
+        "filename": "suspiria01.jpg",
+        "localPath": "cms/data/uploads/batch-32/suspiria01.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/01/suspiria01.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/suspiria01.jpg",
+        "alt": "",
+        "bytes": 69494
+      },
+      "inlineImages": [
+        {
+          "filename": "suspiria.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/01/suspiria.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/suspiria.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-32/suspiria.jpg",
+          "bytes": 165521
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Tarea difícil la de esta película de *Luca Guadgnino* (**Call me by your name**), ponerle ***Suspiria*** y darla a luz como remake de aquel clásico de **Dario Argento** puede producir diversos sentimientos: duda, odio irracional, deseo de fracaso, intriga… las perspectivas no están a la orden del día.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/suspiria.jpg)\n\nPor suerte, esas bajas expectativas funcionan para cierta sorpresa a la hora de salir de la sala «al final no era tan desastrosa»…\n\nSuspiria es hipnótica, extraña, barroca… esto es un soplo de aire fresco en tiempos de películas genéricas, pero también presenta dificultades cuando se pone demasiado enroscada o lenta, para terminar en un clímax algo sobre explicativo.\n\nHay que saber que esta versión es una suerte de familiar peleado que decidió exiliarse del seno sanguíneo y arrancar una nueva aventura en otro país. Acá los colores son pastel, el ritmo es pausado, y el clima enrarecido mezcla temas de las diversas cintas del italiano en su saga de las madres.\n\nDestacan las actuaciones de Dakota Johnson y Tilda Swinton (que personifica -a título personal, innecesariamente- tres personajes diferentes), acompañadas por un aquelarre de actrices muy robusto y establecido. Uno les cree y se ve inmerso en esta suerte de estudiantina extraña donde siempre rodea la guadaña de la Sra. Muerte.\n\nA pesar de su duración (152 mins) merece un segundo visionado, para descubrir algunas cosas que pasaron desapercibidas y que se van colando en la cabeza de uno algunos días después de haber sido testigo de ese baile espectral.\n\nNo es perfecta, y tiene en contra el haberse presentado en sociedad como remake de un clásico, pero no deja de ser una apuesta arriesgada con grandes ideas visuales. Un viaje lisérgico, que como tal a algunos les pegará bien y a otros… no."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Tarea difícil la de esta película de *Luca Guadgnino* (**Call me by your name**), ponerle ***Suspiria*** y darla a luz como remake de aquel clásico de **Dario Argento** puede producir diversos sentimientos: duda, odio irracional, deseo de fracaso, intriga… las perspectivas no están a la orden del día.\n\n![]({{INLINE_IMAGE:suspiria.jpg}})\n\nPor suerte, esas bajas expectativas funcionan para cierta sorpresa a la hora de salir de la sala «al final no era tan desastrosa»…\n\nSuspiria es hipnótica, extraña, barroca… esto es un soplo de aire fresco en tiempos de películas genéricas, pero también presenta dificultades cuando se pone demasiado enroscada o lenta, para terminar en un clímax algo sobre explicativo.\n\nHay que saber que esta versión es una suerte de familiar peleado que decidió exiliarse del seno sanguíneo y arrancar una nueva aventura en otro país. Acá los colores son pastel, el ritmo es pausado, y el clima enrarecido mezcla temas de las diversas cintas del italiano en su saga de las madres.\n\nDestacan las actuaciones de Dakota Johnson y Tilda Swinton (que personifica -a título personal, innecesariamente- tres personajes diferentes), acompañadas por un aquelarre de actrices muy robusto y establecido. Uno les cree y se ve inmerso en esta suerte de estudiantina extraña donde siempre rodea la guadaña de la Sra. Muerte.\n\nA pesar de su duración (152 mins) merece un segundo visionado, para descubrir algunas cosas que pasaron desapercibidas y que se van colando en la cabeza de uno algunos días después de haber sido testigo de ese baile espectral.\n\nNo es perfecta, y tiene en contra el haberse presentado en sociedad como remake de un clásico, pero no deja de ser una apuesta arriesgada con grandes ideas visuales. Un viaje lisérgico, que como tal a algunos les pegará bien y a otros… no."
+        }
+      ]
+    },
+    {
+      "wp_id": 815,
+      "title": "«El Ángel», el morbo como forma de consumir el mundo",
+      "slug": "el-angel-el-morbo-como-forma-de-consumir-el-mundo",
+      "originalUrl": "https://elian.neftis.tv/cine/el-angel-el-morbo-como-forma-de-consumir-el-mundo/",
+      "publishedAt": "2018-07-30T18:50:27.000Z",
+      "createdAt": "2018-07-30T18:50:27.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Carlos Robledo Puch",
+          "slug": "carlos-robledo-puch"
+        },
+        {
+          "name": "Cecilia Roth",
+          "slug": "cecilia-roth"
+        },
+        {
+          "name": "Chino Darín",
+          "slug": "chino-darin"
+        },
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Daniel Fanego",
+          "slug": "daniel-fanego"
+        },
+        {
+          "name": "el angel",
+          "slug": "el-angel"
+        },
+        {
+          "name": "Lorenzo Ferro",
+          "slug": "lorenzo-ferro"
+        },
+        {
+          "name": "Luis Ortega",
+          "slug": "luis-ortega"
+        },
+        {
+          "name": "Mercedes Morán",
+          "slug": "mercedes-moran"
+        },
+        {
+          "name": "Peter Lanzani",
+          "slug": "peter-lanzani"
+        },
+        {
+          "name": "reseña",
+          "slug": "resena"
+        }
+      ],
+      "description": "La extraña empatía del asesino Las grandes historias “reales” tienen un morbo particular, el mismo que hace a la gente detenerse cuando hay un accidente automovilístico. Vivimos atentos a ese tipo de relatos, en cierta manera logramos canalizar nuestros más oscuros deseos ahí. Por eso nos gusta el cine de terror, o la ciencia ficción:…",
+      "cover": {
+        "filename": "el_angel.jpg",
+        "localPath": "cms/data/uploads/batch-32/el_angel.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2018/07/el_angel.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el_angel.jpg",
+        "alt": "",
+        "bytes": 73749
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "**La extraña empatía del asesino**\n\nLas grandes historias “reales” tienen un morbo particular, el mismo que hace a la gente detenerse cuando hay un accidente automovilístico. Vivimos atentos a ese tipo de relatos, en cierta manera logramos canalizar nuestros más oscuros deseos ahí. Por eso nos gusta el cine de terror, o la ciencia ficción: la posibilidad de contar algo más, amparados por el género, ayudando a sublimar los horrores bajo la etiqueta de “la ficción”. **Luis Ortega** decide tomar la vara de un personaje funesto de la historia argentina más cercana, y lo hace basándose en las relaciones humanas detrás del mito y en la personalidad del protagonista.\n\n***“El ángel”*** adapta la historia de vida de **Carlos Robledo Puch**, “el angel negro”, un pibe que con menos de 20 años asesinó a once personas. Una historia que mezcla un pasado post-peronista, milicos en las calles, Billy Bond en las discos de vinilo y propiedades arquitectónicamente exageradas.\n\nHay que dejar bien en claro que se trata de una adaptación, una de las tantas maneras de acomodar el cristal para ver una de las partes de la historia. Carlitos “Brown” (cómo era uno de sus alias) destila magnetismo, **Lorenzo Ferro** (el hijo de Rafael Ferro) entrega una visión cínica, inteligente y alexitímica del psicópata. En psicología se las denomina alexitímicos a ese tipo de personas que parecen no sentir nunca nada, (palabra que deriva del griego: a, negación; lexis palabra y thimos, emoción) porque lo que sucede no es que carezcan de sentimientos, sino que no pueden expresarlos. Las personas alexitímicas rara vez se enfadan, casi nunca lloran y, cuando lo hacen, se sienten muy desconcertados porque no entienden qué les está pasando ni cuál es el motivo del llanto. Son, literalmente hablando, incapaces de articular una sola palabra acerca de lo que están sintiendo, y, desde luego, no tienen la menor conciencia de sus propios sentimientos.\n\nLo maravilloso de la propuesta es que todo funciona dentro de la “normalidad”, Carlos vive entrando en lugares a robar como quien compra una mielcita en el kiosco, dispara a matar como quien come una milanesa con puré, nada es exagerado, nada es épico… La empatía que logra el actor y la “normalidad” con la que ocurren los hechos atroces nos pone en una posición incómoda en la que reaccionamos tarde a lo que sucede, sin indignarnos con el protagonista de rubia cabellera.\n\nLa banda de secundarios no desentona, y todos brillan en sus momentos: el **Chino Darín** (como Ramón, compañero de tropelías de Carlitos, y objetivo amoroso), **Cecilia Roth** (como la madre de Robledo Puch), **Mercedes Morán** y **Daniel Fanego** (como los padres de Ramón) y **Peter Lanzani**, como un malandra que aparece por el tercer acto de la película. Quizás éste es el papel más extraño, ya que parece puesto solo para ir cerrando la historia, a pesar que se conoce que su estadía en la vida de Carlitos Robledo Puch fue más importante que lo que cuenta esta adaptación.\n\nEl arte, la ambientación y la música nos mete de lleno en la época, que ayuda al relato y lo que cuenta. Hoy no podría existir un personaje como Carlitos, y viéndolo en perspectiva con el cuidado trabajo de arte, lo entendemos. La condición sexual del personaje tiene relevancia, aunque termina siendo una situación accesoria que sirve de chiste para unos comentarios catódicos hacia el final del relato. Las miradas, los silencios y la crudeza de la violencia, sin pomposidad ni épica, terminan convirtiendo esta historia en una suerte de biopic de un asesino incomprendido y sin sentimientos que todos podríamos tener como amigo."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "**La extraña empatía del asesino**\n\nLas grandes historias “reales” tienen un morbo particular, el mismo que hace a la gente detenerse cuando hay un accidente automovilístico. Vivimos atentos a ese tipo de relatos, en cierta manera logramos canalizar nuestros más oscuros deseos ahí. Por eso nos gusta el cine de terror, o la ciencia ficción: la posibilidad de contar algo más, amparados por el género, ayudando a sublimar los horrores bajo la etiqueta de “la ficción”. **Luis Ortega** decide tomar la vara de un personaje funesto de la historia argentina más cercana, y lo hace basándose en las relaciones humanas detrás del mito y en la personalidad del protagonista.\n\n***“El ángel”*** adapta la historia de vida de **Carlos Robledo Puch**, “el angel negro”, un pibe que con menos de 20 años asesinó a once personas. Una historia que mezcla un pasado post-peronista, milicos en las calles, Billy Bond en las discos de vinilo y propiedades arquitectónicamente exageradas.\n\nHay que dejar bien en claro que se trata de una adaptación, una de las tantas maneras de acomodar el cristal para ver una de las partes de la historia. Carlitos “Brown” (cómo era uno de sus alias) destila magnetismo, **Lorenzo Ferro** (el hijo de Rafael Ferro) entrega una visión cínica, inteligente y alexitímica del psicópata. En psicología se las denomina alexitímicos a ese tipo de personas que parecen no sentir nunca nada, (palabra que deriva del griego: a, negación; lexis palabra y thimos, emoción) porque lo que sucede no es que carezcan de sentimientos, sino que no pueden expresarlos. Las personas alexitímicas rara vez se enfadan, casi nunca lloran y, cuando lo hacen, se sienten muy desconcertados porque no entienden qué les está pasando ni cuál es el motivo del llanto. Son, literalmente hablando, incapaces de articular una sola palabra acerca de lo que están sintiendo, y, desde luego, no tienen la menor conciencia de sus propios sentimientos.\n\nLo maravilloso de la propuesta es que todo funciona dentro de la “normalidad”, Carlos vive entrando en lugares a robar como quien compra una mielcita en el kiosco, dispara a matar como quien come una milanesa con puré, nada es exagerado, nada es épico… La empatía que logra el actor y la “normalidad” con la que ocurren los hechos atroces nos pone en una posición incómoda en la que reaccionamos tarde a lo que sucede, sin indignarnos con el protagonista de rubia cabellera.\n\nLa banda de secundarios no desentona, y todos brillan en sus momentos: el **Chino Darín** (como Ramón, compañero de tropelías de Carlitos, y objetivo amoroso), **Cecilia Roth** (como la madre de Robledo Puch), **Mercedes Morán** y **Daniel Fanego** (como los padres de Ramón) y **Peter Lanzani**, como un malandra que aparece por el tercer acto de la película. Quizás éste es el papel más extraño, ya que parece puesto solo para ir cerrando la historia, a pesar que se conoce que su estadía en la vida de Carlitos Robledo Puch fue más importante que lo que cuenta esta adaptación.\n\nEl arte, la ambientación y la música nos mete de lleno en la época, que ayuda al relato y lo que cuenta. Hoy no podría existir un personaje como Carlitos, y viéndolo en perspectiva con el cuidado trabajo de arte, lo entendemos. La condición sexual del personaje tiene relevancia, aunque termina siendo una situación accesoria que sirve de chiste para unos comentarios catódicos hacia el final del relato. Las miradas, los silencios y la crudeza de la violencia, sin pomposidad ni épica, terminan convirtiendo esta historia en una suerte de biopic de un asesino incomprendido y sin sentimientos que todos podríamos tener como amigo."
+        }
+      ]
+    },
+    {
+      "wp_id": 791,
+      "title": "«El legado del diablo»: el terror y los problemas de la post-modernidad",
+      "slug": "el-legado-del-diablo-el-terror-y-los-problemas-de-la-post-modernidad",
+      "originalUrl": "https://elian.neftis.tv/cine/el-legado-del-diablo-el-terror-y-los-problemas-de-la-post-modernidad/",
+      "publishedAt": "2018-06-05T16:07:27.000Z",
+      "createdAt": "2018-06-05T16:07:27.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "a24",
+          "slug": "a24"
+        },
+        {
+          "name": "alex wolff",
+          "slug": "alex-wolff"
+        },
+        {
+          "name": "análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "ann dowd",
+          "slug": "ann-dowd"
+        },
+        {
+          "name": "bloomhouse",
+          "slug": "bloomhouse"
+        },
+        {
+          "name": "El legado del diablo",
+          "slug": "el-legado-del-diablo"
+        },
+        {
+          "name": "gabriel byrne",
+          "slug": "gabriel-byrne"
+        },
+        {
+          "name": "hereditary",
+          "slug": "hereditary"
+        },
+        {
+          "name": "milly shapiro",
+          "slug": "milly-shapiro"
+        },
+        {
+          "name": "película",
+          "slug": "pelicula"
+        },
+        {
+          "name": "reseña",
+          "slug": "resena"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "toni collete",
+          "slug": "toni-collete"
+        }
+      ],
+      "description": "Hoy en día la melancolía y el hipervínculo con tiempos anteriores (siempre en una burda suposición de que “todo tiempo pasado fue mejor”) no sólo nos regala una caterva de remakes, secuelas, spin offs y reversiones. También, la necesidad de los productores y distribuidores por vender, llevan a buscar el nuevo éxito “cómo… (inserte película…",
+      "cover": {
+        "filename": "hereditary_feat.jpg",
+        "localPath": "cms/data/uploads/batch-32/hereditary_feat.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/hereditary_feat.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/hereditary_feat.jpg",
+        "alt": "",
+        "bytes": 161679
+      },
+      "inlineImages": [
+        {
+          "filename": "hereditary04.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2018/06/hereditary04.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/hereditary04.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-32/hereditary04.jpg",
+          "bytes": 25477
+        },
+        {
+          "filename": "hereditary03.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2018/06/hereditary03.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/hereditary03.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-32/hereditary03.jpg",
+          "bytes": 26318
+        },
+        {
+          "filename": "hereditary02.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2018/06/hereditary02.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/hereditary02.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-32/hereditary02.jpg",
+          "bytes": 16652
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/hereditary04.jpg)\n\nHoy en día la melancolía y el hipervínculo con tiempos anteriores (siempre en una burda suposición de que “todo tiempo pasado fue mejor”) no sólo nos regala una caterva de remakes, secuelas, spin offs y reversiones.\n\nTambién, la necesidad de los productores y distribuidores por vender, llevan a buscar el nuevo éxito “cómo… (inserte película anterior a los 90s aquí)”.\n\nLo que parecía un mal centrado en el género fantástico y los superhéroes, también se fue colando en otros géneros, como en el terror. Por eso experimentos como el de la productora **Blumhouse** (que estrenó cosas como “***Insidious***”, “***The Conjuring***” o “***Get out***”), o el estreno de hace algunos meses de “***A quiet place***” se configuran en “casos de estudio” para los gurúes de los medios.\n\nEso y el hype… claro. Porque si no podemos generar ansiedad en los fans por medio de la nostalgia, podemos armar un murmullo sobre “la bomba que está llegando”… y pocas veces el hype colma las expectativas. “***El legado del diablo***” (***Hereditary***, 2018) cayó en esa trampa y desde mi punto de vista, no pudo salir de ahí.\n\n“Es El Exorcista de esta generación”, “La mejor película de terror de los últimos años”, esto y mucho más se leía en sitios especializados, y se escuchaba en los pasillos de festivales donde algunos afortunados habían presenciado la cinta.\n\n“El legado…” comienza de manera firme arrastrando tristeza y extrañeza, dignas de las películas de terror de los setentas (¿vieron cómo también caigo en esa trampa?). Nos cuenta la historia de una familia algo disfuncional: *Annie Graham* (**Toni Collete**) es una madre algo enfermiza, que se dedica a diseñar miniaturas para muestras en museos y atraviesa el duelo de la muerte de su madre, una abuela que habitaba el mismo techo y que tenía una relación muy estrecha con su nieta *Charlie Graham* (**Milly Shapiro**), la niña pequeña de la casa.\n\nDel lado masculino tenemos a *Steve Graham* (un correctísimo **Gabriel Byrne**, lo mejor de la película), marido de Annie y padre conciliador, que trata de mantener a la familia unida en una situación de duelo; y por último, el hijo mayor de la casa: *Peter Graham* (**Alex Wolff**), un adolescente conflictuado, que se refugia en la marihuana y que está bastante desconectado de la realidad.\n\nTodo comienza como “otra película de espíritus”, mientras conocemos a la familia post-velorio, y somos testigos de la presencia de la fallecida en la casa. A esto se suma la aparición de frases imperceptibles escritas en las paredes de la casa, que abren la posibilidad a una invocación demoníaca. Annie, por su parte (y algo nerviosa por una entrega importante), comienza a replicar situaciones extrañas en la casa a través de las miniaturas, aceptando la presencia de su fallecida madre entre las paredes del hogar. Además, Steve recibe un mensaje desde el cementerio: la tumba fue profanada y no encuentran el cuerpo.\n\nPero todo cambia.\n\nHacia la mitad de la película se lleva a cabo un cambio de timón gigantesco que modifica el subgénero, y convierte a “El legado…” en algo más similar a “***El bebé de Rosemary***” (***Rosemary’s Baby***, 1968). Hace su aparición *Joan*, una mujer que ayudará a Annie a atravesar su duelo, interpretada por **Ann Dowd** (que amamos odiar como la “tía” Lydia en la necesaria “***The Handmaid’s Tale***”), y que parece ocultar sus verdaderas intenciones.\n\n¿Luego? Una suerte de juego de la copa que sale mal, y el inicio de la perdición: la necesidad de verbalizar y explicar todo lo que sucede, apoyándose en planos explicativos y olvidando una primera mitad más “extraña”.\n\nEl tercer acto sólo se defiende por las grandes actuaciones de Byrne (su capacidad para parecer el único cuerdo en una situación extraordinaria es increíble), Collete (que igual peca de algo de sobreactuación) y sobre todo Wolff, que convierte a Peter en el personaje más importante de la trama sin ser el que lleva adelante la acción; a través de sus miradas y silencios, sentimos lo difícil de estar en su situación.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/hereditary03.jpg)\n\n“El legado…” podría haber sido una gran película, tiene todos elementos a su disposición: grandes actuaciones, una buena dirección que maneja la extrañeza y un tema que se trata poco en cine. Pero cae en la trampa de la post-modernidad: todo tiene que ser explicado, todo tiene que abrir posibilidades de franquicia, todo tiene que ser masticado, regurgitado y luego entregado para que el espectador solo disfrute, y no conjeture nuevas interpretaciones.\n\n**Ari Aster** (director y guionista) parece haber luchado y perdido con las grandes productoras al comunicar su visión, algo esperable siendo su ópera prima.\n\nPero hay que seguirlo de cerca, a ver si crece y se establece, explotando esos indicios que le película va mostrando en su camino. Capaz nos deje un buen legado en películas de terror, y nos haga perder la cabeza…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/hereditary02.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:hereditary04.jpg}})\n\nHoy en día la melancolía y el hipervínculo con tiempos anteriores (siempre en una burda suposición de que “todo tiempo pasado fue mejor”) no sólo nos regala una caterva de remakes, secuelas, spin offs y reversiones.\n\nTambién, la necesidad de los productores y distribuidores por vender, llevan a buscar el nuevo éxito “cómo… (inserte película anterior a los 90s aquí)”.\n\nLo que parecía un mal centrado en el género fantástico y los superhéroes, también se fue colando en otros géneros, como en el terror. Por eso experimentos como el de la productora **Blumhouse** (que estrenó cosas como “***Insidious***”, “***The Conjuring***” o “***Get out***”), o el estreno de hace algunos meses de “***A quiet place***” se configuran en “casos de estudio” para los gurúes de los medios.\n\nEso y el hype… claro. Porque si no podemos generar ansiedad en los fans por medio de la nostalgia, podemos armar un murmullo sobre “la bomba que está llegando”… y pocas veces el hype colma las expectativas. “***El legado del diablo***” (***Hereditary***, 2018) cayó en esa trampa y desde mi punto de vista, no pudo salir de ahí.\n\n“Es El Exorcista de esta generación”, “La mejor película de terror de los últimos años”, esto y mucho más se leía en sitios especializados, y se escuchaba en los pasillos de festivales donde algunos afortunados habían presenciado la cinta.\n\n“El legado…” comienza de manera firme arrastrando tristeza y extrañeza, dignas de las películas de terror de los setentas (¿vieron cómo también caigo en esa trampa?). Nos cuenta la historia de una familia algo disfuncional: *Annie Graham* (**Toni Collete**) es una madre algo enfermiza, que se dedica a diseñar miniaturas para muestras en museos y atraviesa el duelo de la muerte de su madre, una abuela que habitaba el mismo techo y que tenía una relación muy estrecha con su nieta *Charlie Graham* (**Milly Shapiro**), la niña pequeña de la casa.\n\nDel lado masculino tenemos a *Steve Graham* (un correctísimo **Gabriel Byrne**, lo mejor de la película), marido de Annie y padre conciliador, que trata de mantener a la familia unida en una situación de duelo; y por último, el hijo mayor de la casa: *Peter Graham* (**Alex Wolff**), un adolescente conflictuado, que se refugia en la marihuana y que está bastante desconectado de la realidad.\n\nTodo comienza como “otra película de espíritus”, mientras conocemos a la familia post-velorio, y somos testigos de la presencia de la fallecida en la casa. A esto se suma la aparición de frases imperceptibles escritas en las paredes de la casa, que abren la posibilidad a una invocación demoníaca. Annie, por su parte (y algo nerviosa por una entrega importante), comienza a replicar situaciones extrañas en la casa a través de las miniaturas, aceptando la presencia de su fallecida madre entre las paredes del hogar. Además, Steve recibe un mensaje desde el cementerio: la tumba fue profanada y no encuentran el cuerpo.\n\nPero todo cambia.\n\nHacia la mitad de la película se lleva a cabo un cambio de timón gigantesco que modifica el subgénero, y convierte a “El legado…” en algo más similar a “***El bebé de Rosemary***” (***Rosemary’s Baby***, 1968). Hace su aparición *Joan*, una mujer que ayudará a Annie a atravesar su duelo, interpretada por **Ann Dowd** (que amamos odiar como la “tía” Lydia en la necesaria “***The Handmaid’s Tale***”), y que parece ocultar sus verdaderas intenciones.\n\n¿Luego? Una suerte de juego de la copa que sale mal, y el inicio de la perdición: la necesidad de verbalizar y explicar todo lo que sucede, apoyándose en planos explicativos y olvidando una primera mitad más “extraña”.\n\nEl tercer acto sólo se defiende por las grandes actuaciones de Byrne (su capacidad para parecer el único cuerdo en una situación extraordinaria es increíble), Collete (que igual peca de algo de sobreactuación) y sobre todo Wolff, que convierte a Peter en el personaje más importante de la trama sin ser el que lleva adelante la acción; a través de sus miradas y silencios, sentimos lo difícil de estar en su situación.\n\n![]({{INLINE_IMAGE:hereditary03.jpg}})\n\n“El legado…” podría haber sido una gran película, tiene todos elementos a su disposición: grandes actuaciones, una buena dirección que maneja la extrañeza y un tema que se trata poco en cine. Pero cae en la trampa de la post-modernidad: todo tiene que ser explicado, todo tiene que abrir posibilidades de franquicia, todo tiene que ser masticado, regurgitado y luego entregado para que el espectador solo disfrute, y no conjeture nuevas interpretaciones.\n\n**Ari Aster** (director y guionista) parece haber luchado y perdido con las grandes productoras al comunicar su visión, algo esperable siendo su ópera prima.\n\nPero hay que seguirlo de cerca, a ver si crece y se establece, explotando esos indicios que le película va mostrando en su camino. Capaz nos deje un buen legado en películas de terror, y nos haga perder la cabeza…\n\n![]({{INLINE_IMAGE:hereditary02.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 385,
+      "title": "«The Man from Earth», el contenido por sobre la forma",
+      "slug": "the-man-from-earth-el-contenido-por-sobre-la-forma",
+      "originalUrl": "https://elian.neftis.tv/cine/the-man-from-earth-el-contenido-por-sobre-la-forma/",
+      "publishedAt": "2018-03-01T19:02:38.000Z",
+      "createdAt": "2018-03-01T19:02:38.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Body of Evidence",
+          "slug": "body-of-evidence"
+        },
+        {
+          "name": "Candyman",
+          "slug": "candyman"
+        },
+        {
+          "name": "Casino",
+          "slug": "casino"
+        },
+        {
+          "name": "ciencia ficcion",
+          "slug": "ciencia-ficcion"
+        },
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Darío Sztajnszrajber",
+          "slug": "dario-sztajnszrajber"
+        },
+        {
+          "name": "David Lee Smith",
+          "slug": "david-lee-smith"
+        },
+        {
+          "name": "filosofía",
+          "slug": "filosofia"
+        },
+        {
+          "name": "Final Destination",
+          "slug": "final-destination"
+        },
+        {
+          "name": "Jerome Bixby",
+          "slug": "jerome-bixby"
+        },
+        {
+          "name": "John Billingsley",
+          "slug": "john-billingsley"
+        },
+        {
+          "name": "John Oldman",
+          "slug": "john-oldman"
+        },
+        {
+          "name": "Night of the Living Dead",
+          "slug": "night-of-the-living-dead"
+        },
+        {
+          "name": "Office Space",
+          "slug": "office-space"
+        },
+        {
+          "name": "reseña",
+          "slug": "resena"
+        },
+        {
+          "name": "Richard Riehle",
+          "slug": "richard-riehle"
+        },
+        {
+          "name": "Richard Schenkman",
+          "slug": "richard-schenkman"
+        },
+        {
+          "name": "Star Trek: Enterprise",
+          "slug": "star-trek-enterprise"
+        },
+        {
+          "name": "The Man from Earth",
+          "slug": "the-man-from-earth"
+        },
+        {
+          "name": "Tony Todd",
+          "slug": "tony-todd"
+        }
+      ],
+      "description": "Es una suerte de secreto a voces, ese tipo de consumo cultural que no es irónico y se configura en esa extraña entelequia denominada «cine de culto«. Un guión póstumo de un escritor -que cómo la película, también es de culto y se mantuvo en las sombras- que dictó a su hijo las últimas palabras…",
+      "cover": {
+        "filename": "the_man_from_earth_feat.jpg",
+        "localPath": "cms/data/uploads/batch-32/the_man_from_earth_feat.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/02/the_man_from_earth_feat.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/the_man_from_earth_feat.jpg",
+        "alt": "",
+        "bytes": 227397
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Es una suerte de secreto a voces, ese tipo de consumo cultural que no es irónico y se configura en esa extraña entelequia denominada «***cine de culto***«.\n\nUn guión póstumo de un escritor -que cómo la película, también es de culto y se mantuvo en las sombras- que dictó a su hijo las últimas palabras antes de fallecer.\n\nLa historia de un hombre de 14.000 años que sigue vivo hasta nuestros días. La historia de la humanidad y sus grandes interrogantes en un salón al atardecer. Si no escucharon de ella, les contamos sobre «***The Man from Earth***«.\n\n## **El cuento de la historia**\n\n**Jerome Bixby** escribió durante años, escondido en varios pseudónimos y en épocas de gigantes (contemporáneo de gente como *Asimov*, por ejemplo). Fue vital para la ciencia ficción de antaño con historias que fueron adaptadas a la televisión o al cine (la historia original de *Fantastic Voyage*, episodios de *The Twilight Zone*), guiones para la serie de *Star Trek* original, y otros guiones que sirvieron de disparadores, como sucedió con su primer guión: *It! The Terror Beyond the Other Space*, que sirvió de base para Alien.\n\nEn su lecho de muerte finalizó el guión de The Man from Earth, al que dictaba a su hijo (también escritor) y que fue usado para una película de bajo presupuesto (algunos dicen que costó 200.000 dólares, otros menos) dirigida por **Richard Schenkman**.\n\n¿El argumento? Un carismático profesor universitario, llamado **John Oldman** (**David Lee Smith**, que tuvo una breve aparición en *Fight Club* y *Zodiac*) se muda de un día para otro, luego de diez años de vida en la ciudad. Sus compañeros profesores deciden ir a la casa a despedirlo y entender el porqué de la decisión. John los invita a jugar un juego dialéctico: ¿qué pasaría si les dijera que es un hombre de Cromagnon que tiene 14.000 años de edad? A partir de allí, las teorías, los enojos, las implicancias sociales, empíricas, de salud y religiosas que dispara este juego; un juego que comienza a ser cada vez más real.\n\n## **Una obra de teatro sobre una clase de filosofía, pero en video**\n\nLa experiencia de The Man from Earth es cómo estar frente a una clase de filosofía, o a esos encuentros que gente como **Darío Sztajnszrajber** lleva a cabo explicando cómo la historia en general avanza y suena en concordancia a todos los instrumentos que la rodean (la religión, el conocimiento, las artes, las enfermedades, las guerras). Inteligentemente, el guión coloca al protagonista en el centro de atención de otros profesionales: de religión, historia, arte, antropología, hasta un psicólogo; pudiendo enfrentar todas las aristas de una discusión intrigante: ¿cómo viviría hoy un inmortal? ¿cómo conoce el mundo? ¿cómo entiende lo que lo rodea?\n\nNombres como Van Gogh, Cristobal Colón, y algún que otro mito religioso dan el presente en este cuento grabado en el que participan actores de culto como **Tony Todd** (*Candyman*, *Final Destination*, *Night of the Living Dead*), **John Billingsley** (*Star Trek: Enterprise*) y **Richard Riehle** (*Body of Evidence*, *Casino*, *Office Space*) entre otros.\n\nY mientras el relato de John avanza, nos vamos metiendo en su universo, en lo que cuenta. Y el ruido de las chispas de la estufa a leños nos envuelve y nos mete de lleno en una película que en una suerte de era pre-Dan Brown (Da Vinci Code), se documenta en los datos históricos y crea «respuestas» a los grandes interrogantes de la humanidad. ¿Es una película de ciencia ficción o un tratado filosófico?\n\nHablamos antes del poco presupuesto, esto también marida con una puesta formal y estética que no resiste el paso al HD. Además del hecho de suceder todo en una sola locación (hay que tener mucha mano para mantener la tensión), los fuera de foco, los planos toscos, la extraña composición y los saltos de luz son una constante en una película que a pesar de eso nos atrapa y conmueve. Un claro ejemplo de cómo el contenido le gana a la forma; de cómo seguimos siendo hombres en las cavernas, alrededor del fuego, esperando que nos cuenten historias."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Es una suerte de secreto a voces, ese tipo de consumo cultural que no es irónico y se configura en esa extraña entelequia denominada «***cine de culto***«.\n\nUn guión póstumo de un escritor -que cómo la película, también es de culto y se mantuvo en las sombras- que dictó a su hijo las últimas palabras antes de fallecer.\n\nLa historia de un hombre de 14.000 años que sigue vivo hasta nuestros días. La historia de la humanidad y sus grandes interrogantes en un salón al atardecer. Si no escucharon de ella, les contamos sobre «***The Man from Earth***«.\n\n## **El cuento de la historia**\n\n**Jerome Bixby** escribió durante años, escondido en varios pseudónimos y en épocas de gigantes (contemporáneo de gente como *Asimov*, por ejemplo). Fue vital para la ciencia ficción de antaño con historias que fueron adaptadas a la televisión o al cine (la historia original de *Fantastic Voyage*, episodios de *The Twilight Zone*), guiones para la serie de *Star Trek* original, y otros guiones que sirvieron de disparadores, como sucedió con su primer guión: *It! The Terror Beyond the Other Space*, que sirvió de base para Alien.\n\nEn su lecho de muerte finalizó el guión de The Man from Earth, al que dictaba a su hijo (también escritor) y que fue usado para una película de bajo presupuesto (algunos dicen que costó 200.000 dólares, otros menos) dirigida por **Richard Schenkman**.\n\n¿El argumento? Un carismático profesor universitario, llamado **John Oldman** (**David Lee Smith**, que tuvo una breve aparición en *Fight Club* y *Zodiac*) se muda de un día para otro, luego de diez años de vida en la ciudad. Sus compañeros profesores deciden ir a la casa a despedirlo y entender el porqué de la decisión. John los invita a jugar un juego dialéctico: ¿qué pasaría si les dijera que es un hombre de Cromagnon que tiene 14.000 años de edad? A partir de allí, las teorías, los enojos, las implicancias sociales, empíricas, de salud y religiosas que dispara este juego; un juego que comienza a ser cada vez más real.\n\n## **Una obra de teatro sobre una clase de filosofía, pero en video**\n\nLa experiencia de The Man from Earth es cómo estar frente a una clase de filosofía, o a esos encuentros que gente como **Darío Sztajnszrajber** lleva a cabo explicando cómo la historia en general avanza y suena en concordancia a todos los instrumentos que la rodean (la religión, el conocimiento, las artes, las enfermedades, las guerras). Inteligentemente, el guión coloca al protagonista en el centro de atención de otros profesionales: de religión, historia, arte, antropología, hasta un psicólogo; pudiendo enfrentar todas las aristas de una discusión intrigante: ¿cómo viviría hoy un inmortal? ¿cómo conoce el mundo? ¿cómo entiende lo que lo rodea?\n\nNombres como Van Gogh, Cristobal Colón, y algún que otro mito religioso dan el presente en este cuento grabado en el que participan actores de culto como **Tony Todd** (*Candyman*, *Final Destination*, *Night of the Living Dead*), **John Billingsley** (*Star Trek: Enterprise*) y **Richard Riehle** (*Body of Evidence*, *Casino*, *Office Space*) entre otros.\n\nY mientras el relato de John avanza, nos vamos metiendo en su universo, en lo que cuenta. Y el ruido de las chispas de la estufa a leños nos envuelve y nos mete de lleno en una película que en una suerte de era pre-Dan Brown (Da Vinci Code), se documenta en los datos históricos y crea «respuestas» a los grandes interrogantes de la humanidad. ¿Es una película de ciencia ficción o un tratado filosófico?\n\nHablamos antes del poco presupuesto, esto también marida con una puesta formal y estética que no resiste el paso al HD. Además del hecho de suceder todo en una sola locación (hay que tener mucha mano para mantener la tensión), los fuera de foco, los planos toscos, la extraña composición y los saltos de luz son una constante en una película que a pesar de eso nos atrapa y conmueve. Un claro ejemplo de cómo el contenido le gana a la forma; de cómo seguimos siendo hombres en las cavernas, alrededor del fuego, esperando que nos cuenten historias."
+        }
+      ]
+    }
+  ]
+}
