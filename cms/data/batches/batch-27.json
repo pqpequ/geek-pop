@@ -1,0 +1,707 @@
+{
+  "batch": "Batch 27",
+  "batchNumber": 27,
+  "generatedAt": "2026-12-09T18:01:37.318Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-27",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 2258,
+      "title": "Devoto – La invasión silenciosa: lo ridículo de lo foráneo",
+      "slug": "devoto-la-invasion-silenciosa-lo-ridiculo-de-lo-foraneo",
+      "originalUrl": "https://elian.neftis.tv/cine/devoto-la-invasion-silenciosa-lo-ridiculo-de-lo-foraneo/",
+      "publishedAt": "2020-05-06T21:41:22.000Z",
+      "createdAt": "2020-05-06T21:41:22.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "devoto",
+          "slug": "devoto"
+        },
+        {
+          "name": "diego cremonesi",
+          "slug": "diego-cremonesi"
+        },
+        {
+          "name": "la invasion silenciosa",
+          "slug": "la-invasion-silenciosa"
+        },
+        {
+          "name": "Martín Basterretche",
+          "slug": "martin-basterretche"
+        }
+      ],
+      "description": "El cine de género (expresión muy abarcativa) en Argentina siempre la tuvo difícil. Cuando éramos industria, se exportaba y consumía comedia, policiales… luego llegaron los dramas existenciales costumbristas, muy aparejados al momento histórico y a una reducción de presupuesto. No obstante, desde la periferia muchos autores independientes comenzaron a incursionar en el terror, la ciencia…",
+      "cover": {
+        "filename": "thumbnail_devoto.jpg",
+        "localPath": "cms/data/uploads/batch-27/thumbnail_devoto.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/05/thumbnail_devoto.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail_devoto.jpg",
+        "alt": "",
+        "bytes": 113598
+      },
+      "inlineImages": [
+        {
+          "filename": "Devotoposter.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/05/Devotoposter.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Devotoposter.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-27/Devotoposter.jpg",
+          "bytes": 168004
+        },
+        {
+          "filename": "devoto1.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/05/devoto1.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/devoto1.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-27/devoto1.jpg",
+          "bytes": 92815
+        },
+        {
+          "filename": "devoto3.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/05/devoto3.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/devoto3.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-27/devoto3.jpg",
+          "bytes": 121494
+        },
+        {
+          "filename": "devoto2.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/05/devoto2.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/devoto2.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-27/devoto2.jpg",
+          "bytes": 131955
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine de género (expresión muy abarcativa) en Argentina siempre la tuvo difícil. Cuando éramos industria, se exportaba y consumía comedia, policiales… luego llegaron los dramas existenciales costumbristas, muy aparejados al momento histórico y a una reducción de presupuesto. No obstante, desde la periferia muchos autores independientes comenzaron a incursionar en el terror, la ciencia ficción, la aventura. Muchos de estos realizadores terminaron estrenando en cines comerciales, como es el caso de **Demian Rugna, Javier Diment, Daniel de la Vega, Fabian Forte** y otros (y algunas) mas… pero para el público a pie, el cine argentino es aburrido y solo tiene gente tomando mate con un ficus de fondo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Devotoposter.jpg)\n\nAsí que estrenar una historia con reminiscencias a *V – Invasión Extraterrestre*, *El Cubo*, el cine de *Carpenter*, y algunos hipervínculos con los comics crea ciertas expectativa de cara al gran público. Lamentablemente, ***Devoto – La invasión silenciosa*** del director **Martín Basterretche**, no sólo decepciona sino que además puede ser un gran golpe para cierto nicho que esperaba con ganas esta producción y que seguirá teniendo razones para aseverar que «todo el cine argentino es aburrido».\n\nTodo arranca con cinco personajes que despiertan en una estructura edilicia extraña… no se conocen entre sí y no saben como llegaron allí. El espacio parece repetirse constantemente y todo está teñido de un color verde. Quienes hayan visto *Cube*, del director **Vincenzo Natali** todo parece exclamar a gritos «referencia»… como al principio, donde la V del «Devoto» del título se convierta en una V aerografiada igualita a la de V – Invasión extraterrestre.\n\nEl problema de la película comienza a hacerse evidente: en lugar de apropiarse de los elementos, el tono, la fotografía o algo, el director parece *copy-pastear* referencias externas, creando un híbrido que parece querer imitar a las «películas de afuera», pero no logra configurarse ni como un relato coherente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/devoto1.jpg)\n\nAvanzando el relato, los personajes empiezan a unir los puntos, ayudados por una voz que los va guiando en el edificio (un trabajo de sonido espantoso, que remite al amateurismo mas despreocupado) y descubren que fueron elegidos por una mujer que es la encargada de La Resistencia contra unos extraterrestres que en algunas horas conquistarán todo mediante una máquina. De ahí vamos a unos desprolijos flashbacks donde cada personajes recuerda en el pasado como conoció a esta mujer (llamada La Lancera), al mejor estilo de *Lost*.\n\nEsta mezcla de referencias podrían resultar en un producto entretenido y diferente, que tranquilamente podría dialogar con películas como *Invasión*, de **Hugo Santiago** (escrita por **Borges y Bioy Cásares**), pero no. Devoto – La Invasión Silenciosa termina siendo un suerte de experimento amateur con planos mal encuadrados, efectos visuales mal realizados, un trabajo de sonido espantoso y una música que parece estar para «parchear» falencias realizativas. Incluso a nivel relato la película falla estrepitosamente, con diálogos imposibles de decir (capaz es una referencia a *Star Wars*, y la capacidad de **George Lucas** de crear soliloquios impronunciables), falta de estructura dramática (el desenlace parece sacado de una galera) y grandes plots puestos con calzador para hacer avanzar la historia (la manera es que nos dan la información de como detener a los extraterrestres es vergonzosa).\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/devoto3.jpg)\n\nIncluso, logra algo que parecía imposible hasta ahora: hacer actuar mal a **Diego Cremonesi**, que a pesar de todo da lo mejor de sí para no quedar tan mal parado. El resto del elenco parece preguntarse muchas veces como llegó ahí, perdiendo la capacidad lúdica de divertirse con lo que se cuenta y traspasarlo a nosotros como espectadores. No obstante, los props (en especial las armas) son de un nivel superior, haciéndonos pensar que quizás con mejores vfxs todo sería menos peor.\n\nEl género de ciencia ficción, terror y fantástico en Argentina necesita crecer y establecerse. Pero en ese juego, no sólo tiene que haber realizadores que se dediquen a ello, sino espectadores que comiencen a frecuentar esas películas y las viralicen de manera orgánica ayudando a que se hagan más y más populares. Devoto – La Invasión Silenciosa es un paso hacia atrás, una recaída que no tiene que ver con la historia o el presupuesto, sino con la manera de realizar una obra que sea respetable y respetada. Y por sobre todo, que se sienta como un relato propio, sino queda en evidencia lo ridículo de lo foráneo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/devoto2.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine de género (expresión muy abarcativa) en Argentina siempre la tuvo difícil. Cuando éramos industria, se exportaba y consumía comedia, policiales… luego llegaron los dramas existenciales costumbristas, muy aparejados al momento histórico y a una reducción de presupuesto. No obstante, desde la periferia muchos autores independientes comenzaron a incursionar en el terror, la ciencia ficción, la aventura. Muchos de estos realizadores terminaron estrenando en cines comerciales, como es el caso de **Demian Rugna, Javier Diment, Daniel de la Vega, Fabian Forte** y otros (y algunas) mas… pero para el público a pie, el cine argentino es aburrido y solo tiene gente tomando mate con un ficus de fondo.\n\n![]({{INLINE_IMAGE:Devotoposter.jpg}})\n\nAsí que estrenar una historia con reminiscencias a *V – Invasión Extraterrestre*, *El Cubo*, el cine de *Carpenter*, y algunos hipervínculos con los comics crea ciertas expectativa de cara al gran público. Lamentablemente, ***Devoto – La invasión silenciosa*** del director **Martín Basterretche**, no sólo decepciona sino que además puede ser un gran golpe para cierto nicho que esperaba con ganas esta producción y que seguirá teniendo razones para aseverar que «todo el cine argentino es aburrido».\n\nTodo arranca con cinco personajes que despiertan en una estructura edilicia extraña… no se conocen entre sí y no saben como llegaron allí. El espacio parece repetirse constantemente y todo está teñido de un color verde. Quienes hayan visto *Cube*, del director **Vincenzo Natali** todo parece exclamar a gritos «referencia»… como al principio, donde la V del «Devoto» del título se convierta en una V aerografiada igualita a la de V – Invasión extraterrestre.\n\nEl problema de la película comienza a hacerse evidente: en lugar de apropiarse de los elementos, el tono, la fotografía o algo, el director parece *copy-pastear* referencias externas, creando un híbrido que parece querer imitar a las «películas de afuera», pero no logra configurarse ni como un relato coherente.\n\n![]({{INLINE_IMAGE:devoto1.jpg}})\n\nAvanzando el relato, los personajes empiezan a unir los puntos, ayudados por una voz que los va guiando en el edificio (un trabajo de sonido espantoso, que remite al amateurismo mas despreocupado) y descubren que fueron elegidos por una mujer que es la encargada de La Resistencia contra unos extraterrestres que en algunas horas conquistarán todo mediante una máquina. De ahí vamos a unos desprolijos flashbacks donde cada personajes recuerda en el pasado como conoció a esta mujer (llamada La Lancera), al mejor estilo de *Lost*.\n\nEsta mezcla de referencias podrían resultar en un producto entretenido y diferente, que tranquilamente podría dialogar con películas como *Invasión*, de **Hugo Santiago** (escrita por **Borges y Bioy Cásares**), pero no. Devoto – La Invasión Silenciosa termina siendo un suerte de experimento amateur con planos mal encuadrados, efectos visuales mal realizados, un trabajo de sonido espantoso y una música que parece estar para «parchear» falencias realizativas. Incluso a nivel relato la película falla estrepitosamente, con diálogos imposibles de decir (capaz es una referencia a *Star Wars*, y la capacidad de **George Lucas** de crear soliloquios impronunciables), falta de estructura dramática (el desenlace parece sacado de una galera) y grandes plots puestos con calzador para hacer avanzar la historia (la manera es que nos dan la información de como detener a los extraterrestres es vergonzosa).\n\n![]({{INLINE_IMAGE:devoto3.jpg}})\n\nIncluso, logra algo que parecía imposible hasta ahora: hacer actuar mal a **Diego Cremonesi**, que a pesar de todo da lo mejor de sí para no quedar tan mal parado. El resto del elenco parece preguntarse muchas veces como llegó ahí, perdiendo la capacidad lúdica de divertirse con lo que se cuenta y traspasarlo a nosotros como espectadores. No obstante, los props (en especial las armas) son de un nivel superior, haciéndonos pensar que quizás con mejores vfxs todo sería menos peor.\n\nEl género de ciencia ficción, terror y fantástico en Argentina necesita crecer y establecerse. Pero en ese juego, no sólo tiene que haber realizadores que se dediquen a ello, sino espectadores que comiencen a frecuentar esas películas y las viralicen de manera orgánica ayudando a que se hagan más y más populares. Devoto – La Invasión Silenciosa es un paso hacia atrás, una recaída que no tiene que ver con la historia o el presupuesto, sino con la manera de realizar una obra que sea respetable y respetada. Y por sobre todo, que se sienta como un relato propio, sino queda en evidencia lo ridículo de lo foráneo.\n\n![]({{INLINE_IMAGE:devoto2.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2248,
+      "title": "Las Furias: Romeo, Julieta y una bruja, bailan con la muerte",
+      "slug": "las-furias-romeo-julieta-y-una-bruja-bailan-con-la-muerte",
+      "originalUrl": "https://elian.neftis.tv/cine/las-furias-romeo-julieta-y-una-bruja-bailan-con-la-muerte/",
+      "publishedAt": "2020-05-05T19:34:12.000Z",
+      "createdAt": "2020-05-05T19:34:12.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Daniel Araóz",
+          "slug": "daniel-araoz"
+        },
+        {
+          "name": "Guadalupe Docampo",
+          "slug": "guadalupe-docampo"
+        },
+        {
+          "name": "Las Furias",
+          "slug": "las-furias"
+        },
+        {
+          "name": "Nicolás Goldschmidt",
+          "slug": "nicolas-goldschmidt"
+        },
+        {
+          "name": "Tamae Garateguy",
+          "slug": "tamae-garateguy"
+        }
+      ],
+      "description": "Tamae Garateguy es una directora todo terreno, arrancó su carrera con UPA! Una película argentina (en 2007) y fue alternando su recorrido con jugados experimentos audiovisuales como Mujer lobo (2013) y Hasta que me desates (2017). En 2015 hizo un cortometraje llamado Las Furias, y eso fue el puntapié para la aparición de su nuevo…",
+      "cover": {
+        "filename": "las_furias_thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-27/las_furias_thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/05/las_furias_thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/las_furias_thumbnail.jpg",
+        "alt": "",
+        "bytes": 95615
+      },
+      "inlineImages": [
+        {
+          "filename": "lasfurias4.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/05/lasfurias4.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/lasfurias4.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-27/lasfurias4.jpg",
+          "bytes": 143211
+        },
+        {
+          "filename": "lasfurias3.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/05/lasfurias3.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/lasfurias3.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-27/lasfurias3.jpg",
+          "bytes": 236511
+        },
+        {
+          "filename": "lasfurias2.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/05/lasfurias2.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/lasfurias2.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-27/lasfurias2.jpg",
+          "bytes": 153379
+        },
+        {
+          "filename": "lasfurias1.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/05/lasfurias1.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/lasfurias1.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-27/lasfurias1.jpg",
+          "bytes": 130653
+        },
+        {
+          "filename": "lasfurias5.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/05/lasfurias5.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/lasfurias5.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-27/lasfurias5.jpg",
+          "bytes": 175904
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "**Tamae Garateguy** es una directora todo terreno, arrancó su carrera con *UPA! Una película argentina* (en 2007) y fue alternando su recorrido con jugados experimentos audiovisuales como *Mujer lobo* (2013) y *Hasta que me desates* (2017). En 2015 hizo un cortometraje llamado *Las Furias*, y eso fue el puntapié para la aparición de su nuevo largometraje.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/lasfurias4.jpg)\n\nLa nueva versión de ***Las Furias*** es una suerte de tragedia griega con hechicería y sangre, una adaptación mendocina de *Romeo y Julieta;* pero entre los Capuletto y los Montesco sabemos que de un lado hay una familia terrateniente muy (muy) mala, y del otro… brujería. **Leónidas** (**Nicolás Goldschmidt**), un joven Huarpe destinado a ser el líder de su comunidad, se enamora de **Lourdes** (**Guadalupe Docampo**), la hija del terrateniente blanco del Pueblo interpretado por un sobreactuado **Daniel Araóz**.\n\nYa de por sí la situación podría ser tensa, pero el terrateniente es más malo que COVID19: golpeador, misógino, asesino, violador… y claro que Leónidas no va a soportar que Lourdes viva en un mundo así, pero las cosas no van a salir como ellos lo esperaban. Como cualquier otra historia de corte trágico, el amor no salva, no resuelve, no cura… sólo la sangre y la venganza lo hacen, y el relato se va construyendo entre idas y vueltas en un lapso de aproximadamente 5/7 años donde sus protagonistas no son los mismos. Salvo el terrateniente, que como la maldad se mantiene siempre igual.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/lasfurias3.jpg)\n\nTamae construye una historia que no escatima en gore hacia sus inicios, pero que luego va virando hacia otro tono. Al principio sólo conocemos a una pareja de jóvenes adultos que huyen en las áridas rutas de Mendoza, pareciendo huir de su pasado y sin recordar que éste nunca se olvida, algo que pronto van a descubrir. Leónidas lleva consigo las marcas de haberse jugado por amor, y Lourdes mutó su cuerpo y personalidad adaptándose al viento más seco y molesto… ese que levanta el polvo y no permite ver el camino. Y cuando llegamos al origen de su amor todo se aclara: violaciones, desconfianzas, engaños, pérdidas, traiciones… creíamos que el presente era lo peor hasta que conocimos el pasado.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/lasfurias2.jpg)\n\nLos temas de rigor actual abundan: los pueblos originarios y el robo de sus tierras, la maldita policía, el patriarcado decidiendo sobre el cuerpo de las mujeres… y además de la sangre, los vínculos de los Huarpes con la tierra y la brujería. Porque si algo faltaba para terminar de definir ese espíritu de género que siempre imprime Tamae Garateguy, tenemos a una bruja capaz de proliferar las peores maldiciones por dolor… o quizás por otro tipo de amor.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/lasfurias1.jpg)\n\nHacia el final Leónidas y Lourdes deciden enfrentar el pasado, en vistas de un futuro que desconocían pero estaba allí esperándolos. Luego de desafiar a diferentes sicarios, sus propios miedos y reafirmar su amor, los protagonistas le verán las caras a Las Furias… que en la mitología griega se conocen como las Erinias, y que son las personificaciones femeninas de la venganza, encargadas de perseguir a los culpables. Aunque pueda que ellos sean simplemente culpables de un amor que para ciertas posiciones de poder no es correspondido.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/lasfurias5.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "**Tamae Garateguy** es una directora todo terreno, arrancó su carrera con *UPA! Una película argentina* (en 2007) y fue alternando su recorrido con jugados experimentos audiovisuales como *Mujer lobo* (2013) y *Hasta que me desates* (2017). En 2015 hizo un cortometraje llamado *Las Furias*, y eso fue el puntapié para la aparición de su nuevo largometraje.\n\n![]({{INLINE_IMAGE:lasfurias4.jpg}})\n\nLa nueva versión de ***Las Furias*** es una suerte de tragedia griega con hechicería y sangre, una adaptación mendocina de *Romeo y Julieta;* pero entre los Capuletto y los Montesco sabemos que de un lado hay una familia terrateniente muy (muy) mala, y del otro… brujería. **Leónidas** (**Nicolás Goldschmidt**), un joven Huarpe destinado a ser el líder de su comunidad, se enamora de **Lourdes** (**Guadalupe Docampo**), la hija del terrateniente blanco del Pueblo interpretado por un sobreactuado **Daniel Araóz**.\n\nYa de por sí la situación podría ser tensa, pero el terrateniente es más malo que COVID19: golpeador, misógino, asesino, violador… y claro que Leónidas no va a soportar que Lourdes viva en un mundo así, pero las cosas no van a salir como ellos lo esperaban. Como cualquier otra historia de corte trágico, el amor no salva, no resuelve, no cura… sólo la sangre y la venganza lo hacen, y el relato se va construyendo entre idas y vueltas en un lapso de aproximadamente 5/7 años donde sus protagonistas no son los mismos. Salvo el terrateniente, que como la maldad se mantiene siempre igual.\n\n![]({{INLINE_IMAGE:lasfurias3.jpg}})\n\nTamae construye una historia que no escatima en gore hacia sus inicios, pero que luego va virando hacia otro tono. Al principio sólo conocemos a una pareja de jóvenes adultos que huyen en las áridas rutas de Mendoza, pareciendo huir de su pasado y sin recordar que éste nunca se olvida, algo que pronto van a descubrir. Leónidas lleva consigo las marcas de haberse jugado por amor, y Lourdes mutó su cuerpo y personalidad adaptándose al viento más seco y molesto… ese que levanta el polvo y no permite ver el camino. Y cuando llegamos al origen de su amor todo se aclara: violaciones, desconfianzas, engaños, pérdidas, traiciones… creíamos que el presente era lo peor hasta que conocimos el pasado.\n\n![]({{INLINE_IMAGE:lasfurias2.jpg}})\n\nLos temas de rigor actual abundan: los pueblos originarios y el robo de sus tierras, la maldita policía, el patriarcado decidiendo sobre el cuerpo de las mujeres… y además de la sangre, los vínculos de los Huarpes con la tierra y la brujería. Porque si algo faltaba para terminar de definir ese espíritu de género que siempre imprime Tamae Garateguy, tenemos a una bruja capaz de proliferar las peores maldiciones por dolor… o quizás por otro tipo de amor.\n\n![]({{INLINE_IMAGE:lasfurias1.jpg}})\n\nHacia el final Leónidas y Lourdes deciden enfrentar el pasado, en vistas de un futuro que desconocían pero estaba allí esperándolos. Luego de desafiar a diferentes sicarios, sus propios miedos y reafirmar su amor, los protagonistas le verán las caras a Las Furias… que en la mitología griega se conocen como las Erinias, y que son las personificaciones femeninas de la venganza, encargadas de perseguir a los culpables. Aunque pueda que ellos sean simplemente culpables de un amor que para ciertas posiciones de poder no es correspondido.\n\n![]({{INLINE_IMAGE:lasfurias5.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2173,
+      "title": "Tóxico: el oráculo audiovisual",
+      "slug": "toxico-el-oraculo-audiovisual",
+      "originalUrl": "https://elian.neftis.tv/cine/toxico-el-oraculo-audiovisual/",
+      "publishedAt": "2020-04-21T18:39:49.000Z",
+      "createdAt": "2020-04-21T18:39:49.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "El género de ciencia ficción (así como Los Simpsons) siempre fue considerado «de anticipación». Por sus elementos intrínsecos podía adelantarnos lo que ocurriría muchos años después. Miren sino El Planeta de los Simios. Siguiendo esta línea, se estrena online este jueves 23 de Abril en Cine.Ar TV y en la plataforma Cine.Ar PLAY la película…",
+      "cover": {
+        "filename": "thumbnail-toxico.jpg",
+        "localPath": "cms/data/uploads/batch-27/thumbnail-toxico.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/04/thumbnail-toxico.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail-toxico.jpg",
+        "alt": "",
+        "bytes": 210754
+      },
+      "inlineImages": [
+        {
+          "filename": "Toxico-still-19.jpg.png",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/04/Toxico-still-19.jpg.png",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Toxico-still-19.jpg.png",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-27/Toxico-still-19.jpg.png",
+          "bytes": 746909
+        },
+        {
+          "filename": "Toxico-still-21.jpg.png",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/04/Toxico-still-21.jpg.png",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Toxico-still-21.jpg.png",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-27/Toxico-still-21.jpg.png",
+          "bytes": 514030
+        },
+        {
+          "filename": "Toxico-still-22.jpg.png",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/04/Toxico-still-22.jpg.png",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Toxico-still-22.jpg.png",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-27/Toxico-still-22.jpg.png",
+          "bytes": 759074
+        },
+        {
+          "filename": "Back-Toxico-Ph-Vicky-Elmo.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/04/Back-Toxico-Ph-Vicky-Elmo.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Back-Toxico-Ph-Vicky-Elmo.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-27/Back-Toxico-Ph-Vicky-Elmo.jpg",
+          "bytes": 316979
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "El género de ciencia ficción (así como *Los Simpsons*) siempre fue considerado «de anticipación». Por sus elementos intrínsecos podía adelantarnos lo que ocurriría muchos años después. Miren sino *El Planeta de los Simios*. Siguiendo esta línea, se estrena online este jueves 23 de Abril en Cine.Ar TV y en la plataforma Cine.Ar PLAY la película argentina ***Tóxico***, dirigida por **Ariel Martínez Herrera**. En este caso, la producción se adelantó bastante al evento de la crisis actual del Coronavirus, y eso que comenzó su andar cuatro años atrás. Aunque su director alega que la idea comenzó a gestarse durante la locura de la gripe A, en 2008.\n\nEn medio de una pandemia que cobra lentamente dimensiones catastróficas, Laura y Augusto huyen de la ciudad en su motorhome para alejarse del caos. A medida que avanzan por la ruta, el mundo se vuelve un lugar cada vez más extraño y peligroso. Pero antes somos testigos del desabastecimiento, la gente rompiendo las reglas, la policía reprimiendo, el sistema de salud desbordado, el agotamiento por el uso de barbijos… cómo si fuera un mal chiste, ***Tóxico*** reunió todas las fobias que viviríamos ante una pandemia global… una que nunca creímos llegar a vivir.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Toxico-still-19.jpg.png)\n\nLa película es una suerte de *road movie* (género que acompaña a personajes en un viaje) pero con un ritmo más propio de UN3TV, este canal nacido de la Universidad Tres de Febrero que albergó a diferentes figuras del under argentino que luego se fueron haciendo masivas. Incluso, su director, hizo carrera produciendo desde GRANDES EXITOS (junto a **Martín Garabal**), web series como «*Famoso*» (TURNER) y «*Periodismo Total*» (UN3) además de ser creador de «*El show de Cúmulo & Nimbo*» y «*Aventuras de Corazón Roto*» (UN3).\n\nLa presencia de Martín Garabal (hoy una figura en ascenso por el programa multimedial de Vorterix «*Últimos Cartuchos*«) oficia no sólo de productor, sino tambíen de actor y director de casting. Y sospechamos que fue quien sumó a **Lucas Fridman** (productor y *alma mater* de «Últimos Cartuchos») para que compusiera la música original, que tiene un sello propio y una personalidad que casi compite con la visual.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Toxico-still-21.jpg.png)\n\nLa dinámica y demencia de algunos personajes secundarios recuerda a «*Tarde Baby*«, otra de las producciones de UN3TV con muchos puntos en común con ***Tóxico***, pero llevando el foco a la discusión al aborto legal, seguro y gratuito. Sin embargo, la película de **Ariel Martínez Herrera** intenta tener un sello propio, con algunas composiciones de plano muy estéticas, un uso fuerte del fuera de campo y planos gran angulares gigantescos (aprovechando «el campo» como un personaje más de la historia), más algunas demencias propias de Monty Python. Lo más criticable es la poca cantidad de planos, haciendo que algunas escenas sean muy teatrales. En el plano actoral, Jazmín Stuart tiene ángel (aunque algunas veces sobreactúa un poco) y Agustín Rittano lleva a cabo un complejo personaje con varias capas y momentos interpretados muy sólidamente. Tres highlights: el momento tensionante con los policías, el drogón con la tortuga y el gran personaje que cierra la película que nunca puede cumplir su objetivo. Claro que, además de las noticias del fin del mundo, ésta es una historia de un re-descubrimiento de una pareja algo distante, ante una noticia que puede cambiarlo todo, una extraña historia de amor real… muy real.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Toxico-still-22.jpg.png)\n\n***Tóxico*** termina siendo una producción adelantada a su tiempo. Quienes no conozcan las complejidades y el tiempo para estrenar una película en nuestro país pensarán que fue hecha a propósito para aprovechar el momentum, pero lo cierto es que su director logró acumular las filias y fobias que tenemos ante el terror de una pandemia y de esa manera exteriorizar y poner de manifiesto una sensación que sin saberlo, teníamos todos y todas. Y de paso, hacer un gran homenaje a **Wos** y sus videoclips del disco *Caravana* con el motorhome y unas reposeras ante un campo que se va oscureciendo en el atardecer.\n\n**El estreno será digital, el jueves 23 de Abril en Cine.Ar TV y en la plataforma Cine.Ar PLAY a las 22 hs, repitiendo el Sábado 25 de Abril a las 22 hs.**\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Back-Toxico-Ph-Vicky-Elmo.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "El género de ciencia ficción (así como *Los Simpsons*) siempre fue considerado «de anticipación». Por sus elementos intrínsecos podía adelantarnos lo que ocurriría muchos años después. Miren sino *El Planeta de los Simios*. Siguiendo esta línea, se estrena online este jueves 23 de Abril en Cine.Ar TV y en la plataforma Cine.Ar PLAY la película argentina ***Tóxico***, dirigida por **Ariel Martínez Herrera**. En este caso, la producción se adelantó bastante al evento de la crisis actual del Coronavirus, y eso que comenzó su andar cuatro años atrás. Aunque su director alega que la idea comenzó a gestarse durante la locura de la gripe A, en 2008.\n\nEn medio de una pandemia que cobra lentamente dimensiones catastróficas, Laura y Augusto huyen de la ciudad en su motorhome para alejarse del caos. A medida que avanzan por la ruta, el mundo se vuelve un lugar cada vez más extraño y peligroso. Pero antes somos testigos del desabastecimiento, la gente rompiendo las reglas, la policía reprimiendo, el sistema de salud desbordado, el agotamiento por el uso de barbijos… cómo si fuera un mal chiste, ***Tóxico*** reunió todas las fobias que viviríamos ante una pandemia global… una que nunca creímos llegar a vivir.\n\n![]({{INLINE_IMAGE:Toxico-still-19.jpg.png}})\n\nLa película es una suerte de *road movie* (género que acompaña a personajes en un viaje) pero con un ritmo más propio de UN3TV, este canal nacido de la Universidad Tres de Febrero que albergó a diferentes figuras del under argentino que luego se fueron haciendo masivas. Incluso, su director, hizo carrera produciendo desde GRANDES EXITOS (junto a **Martín Garabal**), web series como «*Famoso*» (TURNER) y «*Periodismo Total*» (UN3) además de ser creador de «*El show de Cúmulo & Nimbo*» y «*Aventuras de Corazón Roto*» (UN3).\n\nLa presencia de Martín Garabal (hoy una figura en ascenso por el programa multimedial de Vorterix «*Últimos Cartuchos*«) oficia no sólo de productor, sino tambíen de actor y director de casting. Y sospechamos que fue quien sumó a **Lucas Fridman** (productor y *alma mater* de «Últimos Cartuchos») para que compusiera la música original, que tiene un sello propio y una personalidad que casi compite con la visual.\n\n![]({{INLINE_IMAGE:Toxico-still-21.jpg.png}})\n\nLa dinámica y demencia de algunos personajes secundarios recuerda a «*Tarde Baby*«, otra de las producciones de UN3TV con muchos puntos en común con ***Tóxico***, pero llevando el foco a la discusión al aborto legal, seguro y gratuito. Sin embargo, la película de **Ariel Martínez Herrera** intenta tener un sello propio, con algunas composiciones de plano muy estéticas, un uso fuerte del fuera de campo y planos gran angulares gigantescos (aprovechando «el campo» como un personaje más de la historia), más algunas demencias propias de Monty Python. Lo más criticable es la poca cantidad de planos, haciendo que algunas escenas sean muy teatrales. En el plano actoral, Jazmín Stuart tiene ángel (aunque algunas veces sobreactúa un poco) y Agustín Rittano lleva a cabo un complejo personaje con varias capas y momentos interpretados muy sólidamente. Tres highlights: el momento tensionante con los policías, el drogón con la tortuga y el gran personaje que cierra la película que nunca puede cumplir su objetivo. Claro que, además de las noticias del fin del mundo, ésta es una historia de un re-descubrimiento de una pareja algo distante, ante una noticia que puede cambiarlo todo, una extraña historia de amor real… muy real.\n\n![]({{INLINE_IMAGE:Toxico-still-22.jpg.png}})\n\n***Tóxico*** termina siendo una producción adelantada a su tiempo. Quienes no conozcan las complejidades y el tiempo para estrenar una película en nuestro país pensarán que fue hecha a propósito para aprovechar el momentum, pero lo cierto es que su director logró acumular las filias y fobias que tenemos ante el terror de una pandemia y de esa manera exteriorizar y poner de manifiesto una sensación que sin saberlo, teníamos todos y todas. Y de paso, hacer un gran homenaje a **Wos** y sus videoclips del disco *Caravana* con el motorhome y unas reposeras ante un campo que se va oscureciendo en el atardecer.\n\n**El estreno será digital, el jueves 23 de Abril en Cine.Ar TV y en la plataforma Cine.Ar PLAY a las 22 hs, repitiendo el Sábado 25 de Abril a las 22 hs.**\n\n![]({{INLINE_IMAGE:Back-Toxico-Ph-Vicky-Elmo.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2244,
+      "title": "Perdida, Pecados Capitales y Zodíaco: Tres grandes opciones para ver en Netflix",
+      "slug": "perdida-pecados-capitales-y-zodiaco-tres-grandes-opciones-para-ver-en-netflix",
+      "originalUrl": "https://elian.neftis.tv/cine/perdida-pecados-capitales-y-zodiaco-tres-grandes-opciones-para-ver-en-netflix/",
+      "publishedAt": "2020-04-18T20:52:18.000Z",
+      "createdAt": "2020-04-18T20:52:18.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "Perdida, Pecados Capitales y Zodíaco: Tres grandes opciones para ver en Netflix En Netflix se pueden encontrar algunas buenas opciones, casi siempre escondidas entre algoritmos. En esta oportunidad me gustó la idea de reseñar tres películas de David Fincher, uno de los mejores directores de la historia del cine. Gone Girl, Se7en y Zodiac son…",
+      "cover": {
+        "filename": "perdida_seven_zodiaco.jpg",
+        "localPath": "cms/data/uploads/batch-27/perdida_seven_zodiaco.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/04/perdida_seven_zodiaco.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/perdida_seven_zodiaco.jpg",
+        "alt": "",
+        "bytes": 185064
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Perdida, Pecados Capitales y Zodíaco: Tres grandes opciones para ver en Netflix\n\nEn Netflix se pueden encontrar algunas buenas opciones, casi siempre escondidas entre algoritmos.\n\nEn esta oportunidad me gustó la idea de reseñar tres películas de David Fincher, uno de los mejores directores de la historia del cine. Gone Girl, Se7en y Zodiac son tres propuestas diferentes pero muy potentes.\n\nEspero que lo disfruten.\n\n[Ver video (https://www.youtube.com/watch?v=iXvrWcHOibM)](https://www.youtube.com/watch?v=iXvrWcHOibM)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Perdida, Pecados Capitales y Zodíaco: Tres grandes opciones para ver en Netflix\n\nEn Netflix se pueden encontrar algunas buenas opciones, casi siempre escondidas entre algoritmos.\n\nEn esta oportunidad me gustó la idea de reseñar tres películas de David Fincher, uno de los mejores directores de la historia del cine. Gone Girl, Se7en y Zodiac son tres propuestas diferentes pero muy potentes.\n\nEspero que lo disfruten.\n\n[Ver video (https://www.youtube.com/watch?v=iXvrWcHOibM)](https://www.youtube.com/watch?v=iXvrWcHOibM)"
+        }
+      ]
+    },
+    {
+      "wp_id": 2236,
+      "title": "Tres reseñas de Mundos Extraños: Mars Attacks!, Vivarium y Westworld",
+      "slug": "tres-resenas-de-mundos-extranos-mars-attacks-vivarium-y-westworld",
+      "originalUrl": "https://elian.neftis.tv/cine/tres-resenas-de-mundos-extranos-mars-attacks-vivarium-y-westworld/",
+      "publishedAt": "2020-04-08T20:35:41.000Z",
+      "createdAt": "2020-04-08T20:35:41.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "Tres reseñas de Mundos Extraños: Mars Attacks!, Vivarium y Westworld Seguimos aprovechando la cuarentena para ver cosas. En esta oportunidad hago una reseña sobre tres producciones que tienen un hilo en común: mundos extraños. Marcianos al ataque! (Mars Attacks!) de Tim Burton, un clásico de culto; Vivarium, de Lorcan Finnegan, una película muy extraña con…",
+      "cover": {
+        "filename": "mundos_extranos.jpg",
+        "localPath": "cms/data/uploads/batch-27/mundos_extranos.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/04/mundos_extranos.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/mundos_extranos.jpg",
+        "alt": "",
+        "bytes": 212341
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Tres reseñas de Mundos Extraños: Mars Attacks!, Vivarium y Westworld\n\nSeguimos aprovechando la cuarentena para ver cosas. En esta oportunidad hago una reseña sobre tres producciones que tienen un hilo en común: mundos extraños. Marcianos al ataque! (Mars Attacks!) de Tim Burton, un clásico de culto; Vivarium, de Lorcan Finnegan, una película muy extraña con Imogen Poots y Jesse Eisenberg estrenada hace poco; y Westworld, la serie que actualmente se encuentra en HBO.\n\n[Ver video (https://www.youtube.com/watch?v=D5SfDF1_m0I)](https://www.youtube.com/watch?v=D5SfDF1_m0I)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Tres reseñas de Mundos Extraños: Mars Attacks!, Vivarium y Westworld\n\nSeguimos aprovechando la cuarentena para ver cosas. En esta oportunidad hago una reseña sobre tres producciones que tienen un hilo en común: mundos extraños. Marcianos al ataque! (Mars Attacks!) de Tim Burton, un clásico de culto; Vivarium, de Lorcan Finnegan, una película muy extraña con Imogen Poots y Jesse Eisenberg estrenada hace poco; y Westworld, la serie que actualmente se encuentra en HBO.\n\n[Ver video (https://www.youtube.com/watch?v=D5SfDF1_m0I)](https://www.youtube.com/watch?v=D5SfDF1_m0I)"
+        }
+      ]
+    },
+    {
+      "wp_id": 2228,
+      "title": "¿Es Daniel Radcliffe mejor actor que Rupert Grint y Emma Watson?",
+      "slug": "es-daniel-radcliffe-mejor-actor-que-rupert-grint-y-emma-watson",
+      "originalUrl": "https://elian.neftis.tv/cine/es-daniel-radcliffe-mejor-actor-que-rupert-grint-y-emma-watson/",
+      "publishedAt": "2020-03-29T20:26:03.000Z",
+      "createdAt": "2020-03-29T20:26:03.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "¿Es Daniel Radcliffe mejor actor que Rupert Grint y Emma Watson? Hago un repaso por la carrera de los tres protagonistas de la saga de Harry Potter para comprobar si fue el mismísimo mago que lleva el nombre de la saga el actor que mejor hizo la transición de Hogwarts al mundo en 24 fotogramas…",
+      "cover": {
+        "filename": "actores_de_HP.jpg",
+        "localPath": "cms/data/uploads/batch-27/actores_de_HP.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/04/actores_de_HP.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/actores_de_HP.jpg",
+        "alt": "",
+        "bytes": 198302
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### ¿Es Daniel Radcliffe mejor actor que Rupert Grint y Emma Watson?\n\nHago un repaso por la carrera de los tres protagonistas de la saga de Harry Potter para comprobar si fue el mismísimo mago que lleva el nombre de la saga el actor que mejor hizo la transición de Hogwarts al mundo en 24 fotogramas por segundo.\n\nAlgunos datos de color y tres reseñas: Horns, Swiss Army Man y Guns Akimbo.\n\n[Ver video (https://www.youtube.com/watch?v=CEgJ-ENIAMg)](https://www.youtube.com/watch?v=CEgJ-ENIAMg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### ¿Es Daniel Radcliffe mejor actor que Rupert Grint y Emma Watson?\n\nHago un repaso por la carrera de los tres protagonistas de la saga de Harry Potter para comprobar si fue el mismísimo mago que lleva el nombre de la saga el actor que mejor hizo la transición de Hogwarts al mundo en 24 fotogramas por segundo.\n\nAlgunos datos de color y tres reseñas: Horns, Swiss Army Man y Guns Akimbo.\n\n[Ver video (https://www.youtube.com/watch?v=CEgJ-ENIAMg)](https://www.youtube.com/watch?v=CEgJ-ENIAMg)"
+        }
+      ]
+    },
+    {
+      "wp_id": 2220,
+      "title": "Video Reseña Clásicos: Galaxy Quest / Mystery Men",
+      "slug": "video-resena-clasicos-galaxy-quest-mystery-men",
+      "originalUrl": "https://elian.neftis.tv/cine/video-resena-clasicos-galaxy-quest-mystery-men/",
+      "publishedAt": "2020-03-22T20:15:26.000Z",
+      "createdAt": "2020-03-22T20:15:26.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "Video Reseña Clásicos: Galaxy Quest / Mystery Men «Never Give Up, Never Surrender», si esa frase te suena a algo este video es para vos. Aprovechando que nos quedamos en casa para frenar el coronavirus, repaso dos películas que se estrenaron en 1999 y que de una manera u otra son referentes de culto que…",
+      "cover": {
+        "filename": "galaxy_quest_mystery_men.jpg",
+        "localPath": "cms/data/uploads/batch-27/galaxy_quest_mystery_men.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/04/galaxy_quest_mystery_men.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/galaxy_quest_mystery_men.jpg",
+        "alt": "",
+        "bytes": 225667
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video Reseña Clásicos: Galaxy Quest / Mystery Men\n\n«Never Give Up, Never Surrender», si esa frase te suena a algo este video es para vos. Aprovechando que nos quedamos en casa para frenar el coronavirus, repaso dos películas que se estrenaron en 1999 y que de una manera u otra son referentes de culto que nunca se volvieron clásicas. O sí?\n\nAnálisis, data y mucha nerditud!\n\n[Ver video (https://www.youtube.com/watch?v=84ojp4-adyw)](https://www.youtube.com/watch?v=84ojp4-adyw)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video Reseña Clásicos: Galaxy Quest / Mystery Men\n\n«Never Give Up, Never Surrender», si esa frase te suena a algo este video es para vos. Aprovechando que nos quedamos en casa para frenar el coronavirus, repaso dos películas que se estrenaron en 1999 y que de una manera u otra son referentes de culto que nunca se volvieron clásicas. O sí?\n\nAnálisis, data y mucha nerditud!\n\n[Ver video (https://www.youtube.com/watch?v=84ojp4-adyw)](https://www.youtube.com/watch?v=84ojp4-adyw)"
+        }
+      ]
+    },
+    {
+      "wp_id": 2212,
+      "title": "Video Reseña: 3 propuestas de Netflix para ver en cuarentena",
+      "slug": "video-resena-3-propuestas-de-netflix-para-ver-en-cuarentena",
+      "originalUrl": "https://elian.neftis.tv/cine/video-resena-3-propuestas-de-netflix-para-ver-en-cuarentena/",
+      "publishedAt": "2020-03-14T20:03:22.000Z",
+      "createdAt": "2020-03-14T20:03:22.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "Video Reseña: 3 propuestas de Netflix para ver en cuarentena Esta semana (y no se por cuantas mas) en lugar de recomendar películas para ver en el cine voy a ir por aquellas que se pueden ver en casa. En esta oportunidad les cuento de Epidemia, Virus y Pandemia. Tres propuestas muy diferentes que se…",
+      "cover": {
+        "filename": "netflix-coronavirus.jpg",
+        "localPath": "cms/data/uploads/batch-27/netflix-coronavirus.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/04/netflix-coronavirus.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/netflix-coronavirus.jpg",
+        "alt": "",
+        "bytes": 245985
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video Reseña: 3 propuestas de Netflix para ver en cuarentena\n\nEsta semana (y no se por cuantas mas) en lugar de recomendar películas para ver en el cine voy a ir por aquellas que se pueden ver en casa.\n\nEn esta oportunidad les cuento de Epidemia, Virus y Pandemia. Tres propuestas muy diferentes que se encuentran en Netflix, pero todas tienen a un virus como tema central.\n\nEspero les guste!\n\n[Ver video (https://www.youtube.com/watch?v=bFO0__hb7mg)](https://www.youtube.com/watch?v=bFO0__hb7mg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video Reseña: 3 propuestas de Netflix para ver en cuarentena\n\nEsta semana (y no se por cuantas mas) en lugar de recomendar películas para ver en el cine voy a ir por aquellas que se pueden ver en casa.\n\nEn esta oportunidad les cuento de Epidemia, Virus y Pandemia. Tres propuestas muy diferentes que se encuentran en Netflix, pero todas tienen a un virus como tema central.\n\nEspero les guste!\n\n[Ver video (https://www.youtube.com/watch?v=bFO0__hb7mg)](https://www.youtube.com/watch?v=bFO0__hb7mg)"
+        }
+      ]
+    },
+    {
+      "wp_id": 2167,
+      "title": "Grandes Espías: mil intentos y un mal invento",
+      "slug": "grandes-espias-mil-intentos-y-un-mal-invento",
+      "originalUrl": "https://elian.neftis.tv/cine/grandes-espias-mil-intentos-y-un-mal-invento/",
+      "publishedAt": "2020-03-11T18:49:22.000Z",
+      "createdAt": "2020-03-11T18:49:22.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "dave bautista",
+          "slug": "dave-bautista"
+        },
+        {
+          "name": "grandes espias",
+          "slug": "grandes-espias"
+        },
+        {
+          "name": "guardianes de la galaxia",
+          "slug": "guardianes-de-la-galaxia"
+        },
+        {
+          "name": "james gunn",
+          "slug": "james-gunn"
+        }
+      ],
+      "description": "Los grandes actores de acción siempre se encuentran en la disyuntiva de atravesar el sinuoso camino de entrar en el género de comedia infantil, siendo algo que muy pocas veces funciona bien. Arnold Schwarzenegger, Sly Stallone, incluso nuevos valores de la acción como Dwayne Johnson y Vin Diesel pusieron el cuerpo, dejaron la vergüenza de lado…",
+      "cover": {
+        "filename": "my_spy_thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-27/my_spy_thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/03/my_spy_thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/my_spy_thumbnail.jpg",
+        "alt": "",
+        "bytes": 59784
+      },
+      "inlineImages": [
+        {
+          "filename": "046_MYSPY_Unit_04470R.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/03/046_MYSPY_Unit_04470R.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/046_MYSPY_Unit_04470R.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-27/046_MYSPY_Unit_04470R.jpg",
+          "bytes": 323224
+        },
+        {
+          "filename": "MYSPY_Unit_00802CR.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/03/MYSPY_Unit_00802CR.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/MYSPY_Unit_00802CR.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-27/MYSPY_Unit_00802CR.jpg",
+          "bytes": 319377
+        },
+        {
+          "filename": "MYSPY_Unit_00279R.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/03/MYSPY_Unit_00279R.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/MYSPY_Unit_00279R.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-27/MYSPY_Unit_00279R.jpg",
+          "bytes": 205246
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Los grandes actores de acción siempre se encuentran en la disyuntiva de atravesar el sinuoso camino de entrar en el género de comedia infantil, siendo algo que muy pocas veces funciona bien. **Arnold Schwarzenegger, Sly Stallone**, incluso nuevos valores de la acción como **Dwayne Johnson** y **Vin Diesel** pusieron el cuerpo, dejaron la vergüenza de lado y se embarcaron en este tipo de empresas. Entonces, luego de demostrar buen timing en el humor con *Guardianes de la Galaxia*, **Dave Bautista** (a.k.a.: Drax) se suma a este tipo de experimentos audiovisuales con ***Grandes Espías***, aunque sin mucho tino.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/046_MYSPY_Unit_04470R.jpg)\n\nLa historia es bastante simple: cuando el agente de campo de la CIA **Jason Jones** (Dave Bautista) es degradado a un simple trabajo de vigilancia -luego de una misión infructuosa-, en él tendrá que espiar a una madre y a su hija de 9 años, **Sophie** (**Chloe Coleman**). Ésta usa su habilidad tecnológica y astucia para encontrar el escondite secreto de Jones cerca del apartamento que comparte con su madre. A cambio de no revelar el secreto del espía, Sophie lo convence de pasar tiempo con ella y enseñarle todos los secretos de su profesión.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/MYSPY_Unit_00802CR.jpg)\n\nEl director, **Peter Segal**, es un conocido del género habiendo dirigido cosas como *Naked Gun 33 1/3: The Final Insult* (*La pistola desnuda 33 1/3*, 1994), *50 First Dates* (*Como si fuera la primera vez*, 2004) o la nueva versión de *Get Smart* (*El súper agente 86*, 2008). En este caso se apoya demasiado en Bautista que carece de las capacidades actorales de otros héroes de acción. La falta de movilidad en los músculos de la cara (algo que Dwayne Johnson maneja muy bien) le quita posibilidades cómicas y lo estanca mucho al timing que se logre en el guión (algo que **James Gunn**, director de la ya nombrada Guardianes de la Galaxia, maneja a la perfección) que en este caso es simple y carente de grandes gags. Lo que llama mucho la atención es el buen trabajo de Coleman, que con su corta edad logra mostrar varios registros, poniéndose al hombro todo lo que no puede entregar Bautista.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/MYSPY_Unit_00279R.jpg)\n\nEscenas de acción mal resueltas, mucho cringe (hay una historia de amor que es increíble -no se puede creer- por la poca química de ambos) y algunos destellos en el ida y vuelta de los diálogos, ***Grandes Espías*** es una clara película infantil que extrañamente apunta con sus chistes a un público mayor de edad, colocándola en un limbo extrañísimo de la que no sale muy bien parada. Teniendo en cuenta que otros héroes de acción lo intentaron y fallaron, no es algo de lo que Dave Bautista se deba arrepentir mucho… ¿o sí?"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Los grandes actores de acción siempre se encuentran en la disyuntiva de atravesar el sinuoso camino de entrar en el género de comedia infantil, siendo algo que muy pocas veces funciona bien. **Arnold Schwarzenegger, Sly Stallone**, incluso nuevos valores de la acción como **Dwayne Johnson** y **Vin Diesel** pusieron el cuerpo, dejaron la vergüenza de lado y se embarcaron en este tipo de empresas. Entonces, luego de demostrar buen timing en el humor con *Guardianes de la Galaxia*, **Dave Bautista** (a.k.a.: Drax) se suma a este tipo de experimentos audiovisuales con ***Grandes Espías***, aunque sin mucho tino.\n\n![]({{INLINE_IMAGE:046_MYSPY_Unit_04470R.jpg}})\n\nLa historia es bastante simple: cuando el agente de campo de la CIA **Jason Jones** (Dave Bautista) es degradado a un simple trabajo de vigilancia -luego de una misión infructuosa-, en él tendrá que espiar a una madre y a su hija de 9 años, **Sophie** (**Chloe Coleman**). Ésta usa su habilidad tecnológica y astucia para encontrar el escondite secreto de Jones cerca del apartamento que comparte con su madre. A cambio de no revelar el secreto del espía, Sophie lo convence de pasar tiempo con ella y enseñarle todos los secretos de su profesión.\n\n![]({{INLINE_IMAGE:MYSPY_Unit_00802CR.jpg}})\n\nEl director, **Peter Segal**, es un conocido del género habiendo dirigido cosas como *Naked Gun 33 1/3: The Final Insult* (*La pistola desnuda 33 1/3*, 1994), *50 First Dates* (*Como si fuera la primera vez*, 2004) o la nueva versión de *Get Smart* (*El súper agente 86*, 2008). En este caso se apoya demasiado en Bautista que carece de las capacidades actorales de otros héroes de acción. La falta de movilidad en los músculos de la cara (algo que Dwayne Johnson maneja muy bien) le quita posibilidades cómicas y lo estanca mucho al timing que se logre en el guión (algo que **James Gunn**, director de la ya nombrada Guardianes de la Galaxia, maneja a la perfección) que en este caso es simple y carente de grandes gags. Lo que llama mucho la atención es el buen trabajo de Coleman, que con su corta edad logra mostrar varios registros, poniéndose al hombro todo lo que no puede entregar Bautista.\n\n![]({{INLINE_IMAGE:MYSPY_Unit_00279R.jpg}})\n\nEscenas de acción mal resueltas, mucho cringe (hay una historia de amor que es increíble -no se puede creer- por la poca química de ambos) y algunos destellos en el ida y vuelta de los diálogos, ***Grandes Espías*** es una clara película infantil que extrañamente apunta con sus chistes a un público mayor de edad, colocándola en un limbo extrañísimo de la que no sale muy bien parada. Teniendo en cuenta que otros héroes de acción lo intentaron y fallaron, no es algo de lo que Dave Bautista se deba arrepentir mucho… ¿o sí?"
+        }
+      ]
+    },
+    {
+      "wp_id": 2204,
+      "title": "Video Reseña: Unidos",
+      "slug": "video-resena-unidos",
+      "originalUrl": "https://elian.neftis.tv/cine/video-resena-unidos/",
+      "publishedAt": "2020-03-07T19:54:54.000Z",
+      "createdAt": "2020-03-07T19:54:54.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Animación",
+          "slug": "animacion"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "Video Reseña: Unidos Reseña de la nueva película animada de Pixar con un mundo mágico y una historia llena de emoción. Reseña sin spoilers!! Mucha data y nerditud!",
+      "cover": {
+        "filename": "thumbnail-unidos.jpg",
+        "localPath": "cms/data/uploads/batch-27/thumbnail-unidos.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/04/thumbnail-unidos.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail-unidos.jpg",
+        "alt": "",
+        "bytes": 126475
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video Reseña: Unidos\n\nReseña de la nueva película animada de Pixar con un mundo mágico y una historia llena de emoción. Reseña sin spoilers!!\n\nMucha data y nerditud!\n\n[Ver video (https://www.youtube.com/watch?v=xW0_Z0wApCc)](https://www.youtube.com/watch?v=xW0_Z0wApCc)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video Reseña: Unidos\n\nReseña de la nueva película animada de Pixar con un mundo mágico y una historia llena de emoción. Reseña sin spoilers!!\n\nMucha data y nerditud!\n\n[Ver video (https://www.youtube.com/watch?v=xW0_Z0wApCc)](https://www.youtube.com/watch?v=xW0_Z0wApCc)"
+        }
+      ]
+    }
+  ]
+}

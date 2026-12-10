@@ -1,0 +1,715 @@
+{
+  "batch": "Batch 30",
+  "batchNumber": 30,
+  "generatedAt": "2026-12-10T13:58:10.346Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-30",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 1772,
+      "title": "Piedra, papel y tijera: lo primero es la familia",
+      "slug": "piedra-papel-y-tijera-lo-primero-es-la-familia",
+      "originalUrl": "https://elian.neftis.tv/cine/piedra-papel-y-tijera-lo-primero-es-la-familia/",
+      "publishedAt": "2019-11-07T16:13:04.000Z",
+      "createdAt": "2019-11-07T16:13:04.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "Dos hermanos viven en una casa ochentosa, derruida, de esas repletas de objetos anacrónicos y marchitos, de botellas con vidrio esmerilado, con colores pastel y amarronados. Su padre, un hombre muy enfermo y con tendencias suicidas, fallece y la tercera hermana (en este caso, hermanastra) vuelve de España para llevar a cabo toda la burocracia.…",
+      "cover": {
+        "filename": "thumbn_ppyt.jpg",
+        "localPath": "cms/data/uploads/batch-30/thumbn_ppyt.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/11/thumbn_ppyt.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbn_ppyt.jpg",
+        "alt": "",
+        "bytes": 124513
+      },
+      "inlineImages": [
+        {
+          "filename": "02.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/11/02.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/02.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/02.jpg",
+          "bytes": 86383
+        },
+        {
+          "filename": "04.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/11/04.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/04.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/04.jpg",
+          "bytes": 97476
+        },
+        {
+          "filename": "05.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/11/05.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/05.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/05.jpg",
+          "bytes": 47179
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Dos hermanos viven en una casa ochentosa, derruida, de esas repletas de objetos anacrónicos y marchitos, de botellas con vidrio esmerilado, con colores pastel y amarronados. Su padre, un hombre muy enfermo y con tendencias suicidas, fallece y la tercera hermana (en este caso, hermanastra) vuelve de España para llevar a cabo toda la burocracia. ¿Qué podría salir mal?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/02.jpg)\n\n***Piedra, papel y tijera*** es una co-dirección, y ambxs directores estrenan título como tales. **Macarena García Lenzi** es dramaturga y directora de teatro. Dirigió *Tripas Corazón*, *Sangre de mi sangre* y *Mis cosas preferidas*. Esta es su primera película como directora, siendo una adaptación de su obra *Sangre de mi sangre*. **Martín Blousson**, por su parte, es montajista y guionista. Escribió *La Memoria del Muerto* (**Valentín J. Diment**) y participó de los guiones de *Hermanos de Sangre* (**Daniel de la Vega**) y *El Eslabón Podrido* (**Valentín J. Diment**), entre otros. Tuvo a cargo el montaje de *La Memoria del Muerto*, *Necrofobia* (**Daniel de la Vega**), *La Valija de Benavídez* (**Laura Casabé**) y la multipremiada *El Eslabón Podrido*, también de Diment, entre otras. Antes de encarar esta primera co-dirección en ficción dirigió el documental *El Sentido Derby*, estrenado en el BAFICI 2016. La producción es del gran **Valentín J. Diment**, que además de *El Eslabón Podrido* dirigió dos documentales muy fuertes como *Parapolicial negro, apuntes para una prehistoria de la AAA* y La *Feliz: Continuidades de la violencia*.\n\nEstamos frente a conocedores del género y sus diferentes facetas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/04.jpg)\n\nLa dinámica es clara: el juego del gato y el ratón (en este caso, cobayo) se inicia cuando **Magdalena** (**Agustina Cerviño**) sufre un «accidente» y queda postrada en la cama de la casa de sus hermanastros, la misma que alojó a su padre cuando éste estaba moribundo. **María José** (**Valeria Giorcelli**) y **Jesús** (**Pablo Sigal**) comenzarán a mostrar la hilacha y a generar alianzas y traiciones alrededor del nuevo integrante. Claro, los nombres son una clara alusión bíblica, pero no se detiene allí… la película del *Mago de Oz*, aquella de 1939 también tiene un juego metatextual, con la guerra entre las dos brujas: la del Este y el Oeste. E incluso… un momento musical.\n\nLa casa, los colores y el arte engalanan un duelo actoral muy interesante, convirtiéndose en un protagonista más a través de una paleta que se va modificando a medida que las alianzas hacen lo propio, y a través de diversos elementos *vintage* que tendrán una repercusión importante en el relato. Esa calma que genera la casa (que es imposible que no nos recuerde a nuestrxs abuelxs) va jugando de contrapunto a la tensión entre los personajes, llegando a dar ganas de gritar «¡SALI DE AHÍ MARAVILLA!» a grito pelado en la sala.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/05.jpg)\n\nCon buenas actuaciones, un aprovechamiento del poco presupuesto en estas producciones a través del arte y las paletas cromáticas, una tensión que recuerda a *Misery*, *¿Qué pasó con Baby Jane*? y *El bebé de Rosemary*, y bastante humor negro, ***Piedra, papel y tijera*** termina siendo una muy buena opción para meternos de lleno en ese terror que no te hace dar saltos a través de *jump scares*, pero que una vez que termina te das cuenta lo tenso que estaban cada uno de los músculos agarrados a la silla.\n\nY necesitamos un spin-off del cobayo, claro está."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Dos hermanos viven en una casa ochentosa, derruida, de esas repletas de objetos anacrónicos y marchitos, de botellas con vidrio esmerilado, con colores pastel y amarronados. Su padre, un hombre muy enfermo y con tendencias suicidas, fallece y la tercera hermana (en este caso, hermanastra) vuelve de España para llevar a cabo toda la burocracia. ¿Qué podría salir mal?\n\n![]({{INLINE_IMAGE:02.jpg}})\n\n***Piedra, papel y tijera*** es una co-dirección, y ambxs directores estrenan título como tales. **Macarena García Lenzi** es dramaturga y directora de teatro. Dirigió *Tripas Corazón*, *Sangre de mi sangre* y *Mis cosas preferidas*. Esta es su primera película como directora, siendo una adaptación de su obra *Sangre de mi sangre*. **Martín Blousson**, por su parte, es montajista y guionista. Escribió *La Memoria del Muerto* (**Valentín J. Diment**) y participó de los guiones de *Hermanos de Sangre* (**Daniel de la Vega**) y *El Eslabón Podrido* (**Valentín J. Diment**), entre otros. Tuvo a cargo el montaje de *La Memoria del Muerto*, *Necrofobia* (**Daniel de la Vega**), *La Valija de Benavídez* (**Laura Casabé**) y la multipremiada *El Eslabón Podrido*, también de Diment, entre otras. Antes de encarar esta primera co-dirección en ficción dirigió el documental *El Sentido Derby*, estrenado en el BAFICI 2016. La producción es del gran **Valentín J. Diment**, que además de *El Eslabón Podrido* dirigió dos documentales muy fuertes como *Parapolicial negro, apuntes para una prehistoria de la AAA* y La *Feliz: Continuidades de la violencia*.\n\nEstamos frente a conocedores del género y sus diferentes facetas.\n\n![]({{INLINE_IMAGE:04.jpg}})\n\nLa dinámica es clara: el juego del gato y el ratón (en este caso, cobayo) se inicia cuando **Magdalena** (**Agustina Cerviño**) sufre un «accidente» y queda postrada en la cama de la casa de sus hermanastros, la misma que alojó a su padre cuando éste estaba moribundo. **María José** (**Valeria Giorcelli**) y **Jesús** (**Pablo Sigal**) comenzarán a mostrar la hilacha y a generar alianzas y traiciones alrededor del nuevo integrante. Claro, los nombres son una clara alusión bíblica, pero no se detiene allí… la película del *Mago de Oz*, aquella de 1939 también tiene un juego metatextual, con la guerra entre las dos brujas: la del Este y el Oeste. E incluso… un momento musical.\n\nLa casa, los colores y el arte engalanan un duelo actoral muy interesante, convirtiéndose en un protagonista más a través de una paleta que se va modificando a medida que las alianzas hacen lo propio, y a través de diversos elementos *vintage* que tendrán una repercusión importante en el relato. Esa calma que genera la casa (que es imposible que no nos recuerde a nuestrxs abuelxs) va jugando de contrapunto a la tensión entre los personajes, llegando a dar ganas de gritar «¡SALI DE AHÍ MARAVILLA!» a grito pelado en la sala.\n\n![]({{INLINE_IMAGE:05.jpg}})\n\nCon buenas actuaciones, un aprovechamiento del poco presupuesto en estas producciones a través del arte y las paletas cromáticas, una tensión que recuerda a *Misery*, *¿Qué pasó con Baby Jane*? y *El bebé de Rosemary*, y bastante humor negro, ***Piedra, papel y tijera*** termina siendo una muy buena opción para meternos de lleno en ese terror que no te hace dar saltos a través de *jump scares*, pero que una vez que termina te das cuenta lo tenso que estaban cada uno de los músculos agarrados a la silla.\n\nY necesitamos un spin-off del cobayo, claro está."
+        }
+      ]
+    },
+    {
+      "wp_id": 1761,
+      "title": "Crímenes Imposibles: el difícil arte de atraer público argentino al género",
+      "slug": "crimenes-imposibles-el-dificil-arte-de-atraer-publico-argentino-al-genero",
+      "originalUrl": "https://elian.neftis.tv/cine/crimenes-imposibles-el-dificil-arte-de-atraer-publico-argentino-al-genero/",
+      "publishedAt": "2019-10-31T22:59:57.000Z",
+      "createdAt": "2019-10-31T22:59:57.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "Hernán Findling es un viejo lobo de mar del género en Argentina, productor de primeras películas de muchos directores consagrados, siempre anda buscando nuevos guiones, historias… se lo ve siempre en los pasillos a fin de año del Festival Buenos Aires Rojo Sangre, y de allí surge el germen de lo que es su nueva…",
+      "cover": {
+        "filename": "maxresdefault.jpg",
+        "localPath": "cms/data/uploads/batch-30/maxresdefault.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/10/maxresdefault.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/maxresdefault.jpg",
+        "alt": "",
+        "bytes": 201823
+      },
+      "inlineImages": [
+        {
+          "filename": "973c95CRIMENESIMPOSIBLESTAPA.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/10/973c95CRIMENESIMPOSIBLESTAPA.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/973c95CRIMENESIMPOSIBLESTAPA.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/973c95CRIMENESIMPOSIBLESTAPA.jpg",
+          "bytes": 511466
+        },
+        {
+          "filename": "crimenes-imposibles-poster.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/10/crimenes-imposibles-poster.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/crimenes-imposibles-poster.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/crimenes-imposibles-poster.jpg",
+          "bytes": 242135
+        },
+        {
+          "filename": "3129910.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/10/3129910.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/3129910.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/3129910.jpg",
+          "bytes": 152819
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "**Hernán Findling** es un viejo lobo de mar del género en Argentina, productor de primeras películas de muchos directores consagrados, siempre anda buscando nuevos guiones, historias… se lo ve siempre en los pasillos a fin de año del *Festival Buenos Aires Rojo Sangre*, y de allí surge el germen de lo que es su nueva película, esta vez como director. Estamos hablando de ***Crímenes Imposibles***.\n\nDurante 2016 se realizó un concurso de guión en el BARS (las siglas del festival en cuestión) en donde el premio era dinero y la posibilidad de ver la película en cines comerciales, algo casi imposible para cualquiera que quiera dar ese paso. Este premio lo gano **Nora Leticia Sarti**, y su guión que se centraba en una monja que asesinaba gente de maneras improbables fue modificado por Findling para adaptarse a algo que estaba buscando, y así nació el proceso que dio inicio a lo que hoy vemos en pantallas de todo el país.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/973c95CRIMENESIMPOSIBLESTAPA.jpg)\n\n¿La historia? **Lorenzo Brandoni** (**Federico Bal**), un hombre con una pérdida en el pasado y una familia feliz ve su mundo derrumbarse tras un accidente automovilístico. Mucho tiempo después, y siendo detective en un extraño mundo anacrónico, da con el caso de una monja de nombre **Caterina** (**Sofía del Tuffo**, que vimos en *Luciferina*) que jura ser la asesina de una mujer pero que el homicidio lo cometió desde la distancia, con una maldición. Al principio todo es incredulidad, pero luego cuando otros cuerpos aparecen y la información coincide, Lorenzo comenzará a creer que algo singular está sucediendo. La aparición de un cura exorcista (el padre **Miguel**, interpretado por **Guido D´Albo**) pondrá el elemento sobrenatural que falta para ir acomodando el relato que se va volviendo más y más exótico hasta un final con una vuelta de tuerca un poco predecible para aquellos y aquellas que estamos atentxs.\n\nLa factura técnica de la película no puede criticarse, se ve y escucha muy profesional y no teme en ofrecer movimientos de cámara jugados y constantes, conformando una suerte de montaje interno que se agradece mucho en épocas (justificadas por poco tiempo de rodaje) de puestas más televisivas y conformadas por un plano y su contraplano. Los efectos visuales son muy buenos, al igual que algunas ideas gráficas como la de la sobre-exposición de la luz.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/crimenes-imposibles-poster.jpg)\n\nEl centro de todas las miradas está puesto en la participación de **Federico Bal** como protagonista, y a pesar de cierta predisposición negativa, su actuación (que a veces se va un poco del tono) se ve muy cuidada y cercada tanto por su co-protagonista **Sofía** (con más experiencia, y también en el género) cómo por su compañero de armas **Julito** (interpretado por **Marcelo Sein** y que aporta una muy agradecida cuota de humor). Habrá que ver como avanza su carrera y si estamos frente a un actor completo de cine, ya sabiendo que se viene una nueva película producida por Findling que también lo tiene como protagonista…\n\nLa película comienza como una de terror, se convierte en un thriller de suspenso y luego va mutando en una suerte de película de auto-ayuda new age que juega todo el tiempo con el concepto de la fe y la redención a pesar de todo. ¿Sos de las personas que disfrutaron consumiendo best-sellers como *La décima revelación* de **James Redfield**? Sin dudas, esta puede ser tu tipo de película.\n\nEl cine argentino no está en su mejor momento, la falta de presupuesto, de estrenos constantes… sumado al problema de la distribución y que el público siempre mira de costado cuando llegan productos diferentes al «costumbrismo realista» (discutamos este concepto en otro momento), un proyecto como ***Crímenes imposibles*** busca romper ese preconcepto, con un trailer con gancho, un cartel atrayente, una figura de la farándula y una película que se ve y oye bien. Nada mal para arrancar el camino…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/3129910.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "**Hernán Findling** es un viejo lobo de mar del género en Argentina, productor de primeras películas de muchos directores consagrados, siempre anda buscando nuevos guiones, historias… se lo ve siempre en los pasillos a fin de año del *Festival Buenos Aires Rojo Sangre*, y de allí surge el germen de lo que es su nueva película, esta vez como director. Estamos hablando de ***Crímenes Imposibles***.\n\nDurante 2016 se realizó un concurso de guión en el BARS (las siglas del festival en cuestión) en donde el premio era dinero y la posibilidad de ver la película en cines comerciales, algo casi imposible para cualquiera que quiera dar ese paso. Este premio lo gano **Nora Leticia Sarti**, y su guión que se centraba en una monja que asesinaba gente de maneras improbables fue modificado por Findling para adaptarse a algo que estaba buscando, y así nació el proceso que dio inicio a lo que hoy vemos en pantallas de todo el país.\n\n![]({{INLINE_IMAGE:973c95CRIMENESIMPOSIBLESTAPA.jpg}})\n\n¿La historia? **Lorenzo Brandoni** (**Federico Bal**), un hombre con una pérdida en el pasado y una familia feliz ve su mundo derrumbarse tras un accidente automovilístico. Mucho tiempo después, y siendo detective en un extraño mundo anacrónico, da con el caso de una monja de nombre **Caterina** (**Sofía del Tuffo**, que vimos en *Luciferina*) que jura ser la asesina de una mujer pero que el homicidio lo cometió desde la distancia, con una maldición. Al principio todo es incredulidad, pero luego cuando otros cuerpos aparecen y la información coincide, Lorenzo comenzará a creer que algo singular está sucediendo. La aparición de un cura exorcista (el padre **Miguel**, interpretado por **Guido D´Albo**) pondrá el elemento sobrenatural que falta para ir acomodando el relato que se va volviendo más y más exótico hasta un final con una vuelta de tuerca un poco predecible para aquellos y aquellas que estamos atentxs.\n\nLa factura técnica de la película no puede criticarse, se ve y escucha muy profesional y no teme en ofrecer movimientos de cámara jugados y constantes, conformando una suerte de montaje interno que se agradece mucho en épocas (justificadas por poco tiempo de rodaje) de puestas más televisivas y conformadas por un plano y su contraplano. Los efectos visuales son muy buenos, al igual que algunas ideas gráficas como la de la sobre-exposición de la luz.\n\n![]({{INLINE_IMAGE:crimenes-imposibles-poster.jpg}})\n\nEl centro de todas las miradas está puesto en la participación de **Federico Bal** como protagonista, y a pesar de cierta predisposición negativa, su actuación (que a veces se va un poco del tono) se ve muy cuidada y cercada tanto por su co-protagonista **Sofía** (con más experiencia, y también en el género) cómo por su compañero de armas **Julito** (interpretado por **Marcelo Sein** y que aporta una muy agradecida cuota de humor). Habrá que ver como avanza su carrera y si estamos frente a un actor completo de cine, ya sabiendo que se viene una nueva película producida por Findling que también lo tiene como protagonista…\n\nLa película comienza como una de terror, se convierte en un thriller de suspenso y luego va mutando en una suerte de película de auto-ayuda new age que juega todo el tiempo con el concepto de la fe y la redención a pesar de todo. ¿Sos de las personas que disfrutaron consumiendo best-sellers como *La décima revelación* de **James Redfield**? Sin dudas, esta puede ser tu tipo de película.\n\nEl cine argentino no está en su mejor momento, la falta de presupuesto, de estrenos constantes… sumado al problema de la distribución y que el público siempre mira de costado cuando llegan productos diferentes al «costumbrismo realista» (discutamos este concepto en otro momento), un proyecto como ***Crímenes imposibles*** busca romper ese preconcepto, con un trailer con gancho, un cartel atrayente, una figura de la farándula y una película que se ve y oye bien. Nada mal para arrancar el camino…\n\n![]({{INLINE_IMAGE:3129910.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 1796,
+      "title": "Crimenes Imposibles: Entrevistas exclusivas",
+      "slug": "crimenes-imposibles-entrevistas-exclusivas",
+      "originalUrl": "https://elian.neftis.tv/cine/crimenes-imposibles-entrevistas-exclusivas/",
+      "publishedAt": "2019-10-31T19:00:54.000Z",
+      "createdAt": "2019-10-31T19:00:54.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Entrevistas",
+          "slug": "entrevistas"
+        },
+        {
+          "name": "Cine",
+          "slug": "cine"
+        }
+      ],
+      "tags": [],
+      "description": "Crimenes Imposibles: Entrevistas exclusivas Tuve la fortuna de poder entrevistar al director y todxs lxs protagonistas de la nueva película argentina de género «Crímenes Imposibles». Pude dialogar con: Hernán Findling (Director), Sofía del Tuffo (Caterina), Guido D´Albo (Padre Miguel), Marcelo Sein (Julio) y Federico Bal (Lorenzo). La película es una mezcla de suspenso, terror y…",
+      "cover": {
+        "filename": "crimenes_imposibles_entrevistas.jpg",
+        "localPath": "cms/data/uploads/batch-30/crimenes_imposibles_entrevistas.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/11/crimenes_imposibles_entrevistas.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/crimenes_imposibles_entrevistas.jpg",
+        "alt": "",
+        "bytes": 83099
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Crimenes Imposibles: Entrevistas exclusivas\n\nTuve la fortuna de poder entrevistar al director y todxs lxs protagonistas de la nueva película argentina de género «Crímenes Imposibles».\n\nPude dialogar con: Hernán Findling (Director), Sofía del Tuffo (Caterina), Guido D´Albo (Padre Miguel), Marcelo Sein (Julio) y Federico Bal (Lorenzo).\n\nLa película es una mezcla de suspenso, terror y new age y se estrena en cines el 31 de Octubre.\n\n[Ver video (https://www.youtube.com/watch?v=8E0lwQCwPlE)](https://www.youtube.com/watch?v=8E0lwQCwPlE)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Crimenes Imposibles: Entrevistas exclusivas\n\nTuve la fortuna de poder entrevistar al director y todxs lxs protagonistas de la nueva película argentina de género «Crímenes Imposibles».\n\nPude dialogar con: Hernán Findling (Director), Sofía del Tuffo (Caterina), Guido D´Albo (Padre Miguel), Marcelo Sein (Julio) y Federico Bal (Lorenzo).\n\nLa película es una mezcla de suspenso, terror y new age y se estrena en cines el 31 de Octubre.\n\n[Ver video (https://www.youtube.com/watch?v=8E0lwQCwPlE)](https://www.youtube.com/watch?v=8E0lwQCwPlE)"
+        }
+      ]
+    },
+    {
+      "wp_id": 1747,
+      "title": "Video-Reseña: Midsommar",
+      "slug": "video-resena-midsommar",
+      "originalUrl": "https://elian.neftis.tv/cine/video-resena-midsommar/",
+      "publishedAt": "2019-10-11T15:20:30.000Z",
+      "createdAt": "2019-10-11T15:20:30.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "Video-Reseña: Midsommar Reseña sin spoiler sobre la película de Ari Aster. Análisis, películas similares y mucha nerditud.",
+      "cover": {
+        "filename": "video-resena-midsommar.jpg",
+        "localPath": "cms/data/uploads/batch-30/video-resena-midsommar.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/10/video-resena-midsommar.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/video-resena-midsommar.jpg",
+        "alt": "",
+        "bytes": 226009
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video-Reseña: Midsommar\n\nReseña sin spoiler sobre la película de Ari Aster. Análisis, películas similares y mucha nerditud.\n\n[Ver video (https://www.youtube.com/watch?v=oL_B2g7CdIM)](https://www.youtube.com/watch?v=oL_B2g7CdIM)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video-Reseña: Midsommar\n\nReseña sin spoiler sobre la película de Ari Aster. Análisis, películas similares y mucha nerditud.\n\n[Ver video (https://www.youtube.com/watch?v=oL_B2g7CdIM)](https://www.youtube.com/watch?v=oL_B2g7CdIM)"
+        }
+      ]
+    },
+    {
+      "wp_id": 1740,
+      "title": "Punto Muerto: Entrevisto a Osmar Nuñez, su protagonista",
+      "slug": "punto-muerto-entrevisto-a-osmar-nunez-su-protagonista",
+      "originalUrl": "https://elian.neftis.tv/cine/punto-muerto-entrevisto-a-osmar-nunez-su-protagonista/",
+      "publishedAt": "2019-10-03T15:09:19.000Z",
+      "createdAt": "2019-10-03T15:09:19.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Entrevistas",
+          "slug": "entrevistas"
+        }
+      ],
+      "tags": [],
+      "description": "Punto Muerto: Entrevisto a Osmar Nuñez, su protagonista Hoy 3 de Octubre estrena en cines la nueva película de Daniel de la Vega «Punto Muerto». Entrevisté a su protagonista, el gran actor argentino Osmar Nuñez. Sinopsis: Luís Peñafiel es un escritor que acaba de finalizar una novela que plantea el crimen perfecto en una habitación…",
+      "cover": {
+        "filename": "Entrevista-Osmar.jpg",
+        "localPath": "cms/data/uploads/batch-30/Entrevista-Osmar.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/10/Entrevista-Osmar.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Entrevista-Osmar.jpg",
+        "alt": "",
+        "bytes": 153966
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Punto Muerto: Entrevisto a Osmar Nuñez, su protagonista\n\nHoy 3 de Octubre estrena en cines la nueva película de Daniel de la Vega «Punto Muerto».\n\nEntrevisté a su protagonista, el gran actor argentino Osmar Nuñez.\n\nSinopsis:\n\nLuís Peñafiel es un escritor que acaba de finalizar una novela que plantea el crimen perfecto en una habitación cerrada. La sorprendente resolución dramática de su relato le vale el respeto y la admiración de todos sus colegas escritores; y es que nunca nadie había encontrado, jamás, una resolución tan convincente como la suya.\n\nEsa misma noche, un escritor será asesinado siguiendo el mismo patrón de su historia. Peñafiel es acusado del crimen, y para probar su inocencia, deberá encontrar al verdadero asesino.\n\nEn su afán por lograrlo, Peñafiel, descubrirá que nada es más engañoso que un hecho evidente…\n\nSalas donde ver la película\n\nGaumont\n\nHoyts Dot\n\nCinemark Malvinas\n\nHoyts Quilmes\n\nHoyts Moron\n\nShowcase Norte\n\nEco Select – La Plata\n\nCine Unicen – Tandil\n\nCine Teatro Rivadavia – Unquillo\n\nCine Italia – Formosa\n\nCine Teatro Renzi – La Banda\n\nHynes O’Connor – Tucuman\n\nSan Juan Municipal – San Juan\n\nCentro Cultural Cotesna – San Martin de los Andes\n\n[Ver video (https://www.youtube.com/watch?v=WGI3wG8WZsw)](https://www.youtube.com/watch?v=WGI3wG8WZsw)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Punto Muerto: Entrevisto a Osmar Nuñez, su protagonista\n\nHoy 3 de Octubre estrena en cines la nueva película de Daniel de la Vega «Punto Muerto».\n\nEntrevisté a su protagonista, el gran actor argentino Osmar Nuñez.\n\nSinopsis:\n\nLuís Peñafiel es un escritor que acaba de finalizar una novela que plantea el crimen perfecto en una habitación cerrada. La sorprendente resolución dramática de su relato le vale el respeto y la admiración de todos sus colegas escritores; y es que nunca nadie había encontrado, jamás, una resolución tan convincente como la suya.\n\nEsa misma noche, un escritor será asesinado siguiendo el mismo patrón de su historia. Peñafiel es acusado del crimen, y para probar su inocencia, deberá encontrar al verdadero asesino.\n\nEn su afán por lograrlo, Peñafiel, descubrirá que nada es más engañoso que un hecho evidente…\n\nSalas donde ver la película\n\nGaumont\n\nHoyts Dot\n\nCinemark Malvinas\n\nHoyts Quilmes\n\nHoyts Moron\n\nShowcase Norte\n\nEco Select – La Plata\n\nCine Unicen – Tandil\n\nCine Teatro Rivadavia – Unquillo\n\nCine Italia – Formosa\n\nCine Teatro Renzi – La Banda\n\nHynes O’Connor – Tucuman\n\nSan Juan Municipal – San Juan\n\nCentro Cultural Cotesna – San Martin de los Andes\n\n[Ver video (https://www.youtube.com/watch?v=WGI3wG8WZsw)](https://www.youtube.com/watch?v=WGI3wG8WZsw)"
+        }
+      ]
+    },
+    {
+      "wp_id": 1679,
+      "title": "Guasón: yo siempre amé tu locura…",
+      "slug": "guason-yo-siempre-ame-tu-locura",
+      "originalUrl": "https://elian.neftis.tv/cine/guason-yo-siempre-ame-tu-locura/",
+      "publishedAt": "2019-10-02T00:01:17.000Z",
+      "createdAt": "2019-10-02T00:01:17.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "La grieta atraviesa fuertemente cualquier conversación digital (y no) hoy en día, y el cine no está exento. Que sí Avengers, que sí Batman, que sí el mostacho de Superman, que sí copiar esquemas que funcionaron… El estreno de Guasón (Joker para les amigues) puede leerse de dos maneras: como un elemento más para agrandar…",
+      "cover": {
+        "filename": "thumbnail_joker.jpg",
+        "localPath": "cms/data/uploads/batch-30/thumbnail_joker.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/10/thumbnail_joker.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail_joker.jpg",
+        "alt": "",
+        "bytes": 172247
+      },
+      "inlineImages": [
+        {
+          "filename": "joker02.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/10/joker02.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/joker02.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/joker02.jpg",
+          "bytes": 50324
+        },
+        {
+          "filename": "GUASON_VERTICAL.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/10/GUASON_VERTICAL.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/GUASON_VERTICAL.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/GUASON_VERTICAL.jpg",
+          "bytes": 183067
+        },
+        {
+          "filename": "joker01.jpeg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/10/joker01.jpeg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/joker01.jpeg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/joker01.jpeg",
+          "bytes": 47421
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/joker02.jpg)\n\nLa grieta atraviesa fuertemente cualquier conversación digital (y no) hoy en día, y el cine no está exento. Que sí *Avengers*, que sí *Batman*, que sí el mostacho de *Superman*, que sí copiar esquemas que funcionaron… El estreno de ***Guasón*** (***Joker*** para les amigues) puede leerse de dos maneras: como un elemento más para agrandar la grieta, o cómo una manera de saltarla, evitarla, achicarla… Lo que **Todd Phillips** (*The Hangover, Old School, War Dogs*) hizo es de otro planeta, aprovechando el rugir económico de las películas de superhéroes, se puso la capa para hablar sobre la demencia, el pobre sistema de salud estadounidense, la violencia armamentística, el espectáculo morboso, etc…\n\n#### Tenemos que hablar de Arthur Fleck\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/GUASON_VERTICAL.jpg)\n\nEl ***Guasón*** (a partir de ahora, ***Joker***) es un personaje reconocido en la cultura pop. A niveles sintéticos es el antagonista principal de Batman, pero como su contracara los niveles de complejidad que conlleva el personaje, su destrozada psiquis, y esa sensación de libertad (tan explotada por **Ledger** en la trilogía de **Nolan**) lo convierten en un entretenimiento por sí mismo. Piensen lo siguiente: ¿recuerdan más las películas de Batman con o sin Joker? ¿Recuerdan todos los personajes que interpretaron a Batman en cines y series? ¿Y del Joker?\n\nEsa misma complejidad permite a los actores abordarlo desde diferentes aristas (no olvidemos que en universo de los comics, puede que existan 3 Jokers conviviendo al mismo tiempo), y a nosotrxs esperando a ver con qué nos sorprende el nuevo intérprete. Esta simpleza en la complejidad posicionan al Joker como un personaje «evergreen», cómo dicen las empresas de medios: es un personaje vigente todo el tiempo y que puede acomodarse a cada coyuntura. Es en este escenario que la jugada de Phillips parece ser maestra. Pudiendo caer en un error de forzar la conexión con un universo expandido de DC algo confuso, decide llevar adelante un proyecto separado (o no…) y explotar sus filias y fobias desde allí. Ofreciendo un espectáculo amargo, espeso, incómodo… villanesco.\n\n**Arthur Fleck** (Joaquin Phoenix) es un hombre con transtornos psiquiátricos, tiene una enfermedad que lo hace reir compulsivamente aunque no quiera hacerlo. Su madre se encuentra postrada en un departamento desvencijado y él se gana la vida vendiendo publicidad disfrazado de payaso y soñando con ser comediante de stand up. Su pasado es algo incoherente y su futuro no parece tener mucho vuelo. Pequeños sinsabores diarios y cachetadas burocráticas van a comenzar a convertir a este pobre hombre en un sociópata asesino que con su accionar va a poner de pie a una parte de la sociedad de Gotham (Ciudad Gótica para los que veían la serie de Adam West) que ya no aguanta más que los ricos gobiernen solo para ellos, olvidando a los de abajo.\n\nTodo esto engalanado por artistas como **Robert De Niro, Zazie Beetz, Frances Conroy** o **Brett Cullen**.\n\n#### Que no es un antihéroe… es un villano\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/joker01.jpeg)\n\nLas primeras impresiones de la película levantaron polvareda: que aprueba la violencia, que no es de superhéroes, que Marvel lo hace mejor, que el Oscar a Phoenix, y un largo etcétera.\n\nJoker no es una película sencilla. No es «divertida» y simple. No es pasatista. No es para ver de reojo en la gran plataforma de la N mientras hacemos otra cosa para luego contar en redes que vimos toda una temporada de un tirón. Joker es una película que te requiere atento, activo, pensante, sintiente. Te genera dudas, te cambia el punto de focalización, te demuestra que sólo existen los grises… no es una película de superhéroes entendida como *Infinity War*. Es el siguiente paso de la evolución, eso que se demostró tibiamente con *Logan*, el género superheroíco se estableció tan fuertemente que ya comienzan a surgir productos que fusionan los géneros. Pasó con *Brightburn* y el terror, pasa con Joker y el thriller policial / drama. Y recordando siempre lo más importante: el Joker es un VILLANO, no es un antihéroe, no es Punisher… que gane él es que gane el mal. Y eso en tiempos tan edulcorados es un poco molesto… incómodo.\n\n¿Hay conexiones con Batman? ¡Pues claro! Algunas mas inteligentes que otras. ¿Se puede leer como parte de otros Jokers y Batmans que hemos conocido? ¡Por supuesto! Pará… ¿puede incluso relacionarse con el Batman de Pattinson? ¡Para que te digo que no, sí si! Tantas capas, tantas aristas, tanto a la interpretación… Phillips decide no cerrar las puertas a un universo expandido y en eso saltea totalmente la grieta, aprovechando para hablar de cosas que quería.\n\nRobert De Niro es un presentador televisivo, usado para una crítica de los medios incluso en tiempos de los 70s/80s. Zazie Beetz es el «interés romántico» que muestra lo que le sucede a la gente común. Frances Conroy es su madre, y sufre ante la falta de ayuda del estado ante un problema de salud, mientras evita escarbar en el pasado de ambos: madre e hijo. Y Brett Cullen es el meritócrata que buscar ser gobernador, que cree que puede sacar adelante a Gotham City a pesar de venir de un stablishment alejado de «la gente común». Interpreta a un personaje conocido, y como tal, aprovecha la poca información para mostrar todos sus matices. Puede ser un faro de esperanza, o un garca neoliberal.\n\n#### El show del payaso\n\nDolor, muerte, asesinato, medios, corrupción, problemas en los sistemas de salud estatales, personajes profundos, claroscuros, justicia…\n\nLa grieta va a existir desde siempre, pero la existencia de películas como Joker puede ser la gasa que cure este mal que nos aqueja. Y a la vez nos permite sentirnos interpelados de manera oscura y adulta con un personaje que podría considerarse infantil. Pero tengamos en cuenta: el payaso homicida nunca debería tomarse a la ligera…"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:joker02.jpg}})\n\nLa grieta atraviesa fuertemente cualquier conversación digital (y no) hoy en día, y el cine no está exento. Que sí *Avengers*, que sí *Batman*, que sí el mostacho de *Superman*, que sí copiar esquemas que funcionaron… El estreno de ***Guasón*** (***Joker*** para les amigues) puede leerse de dos maneras: como un elemento más para agrandar la grieta, o cómo una manera de saltarla, evitarla, achicarla… Lo que **Todd Phillips** (*The Hangover, Old School, War Dogs*) hizo es de otro planeta, aprovechando el rugir económico de las películas de superhéroes, se puso la capa para hablar sobre la demencia, el pobre sistema de salud estadounidense, la violencia armamentística, el espectáculo morboso, etc…\n\n#### Tenemos que hablar de Arthur Fleck\n\n![]({{INLINE_IMAGE:GUASON_VERTICAL.jpg}})\n\nEl ***Guasón*** (a partir de ahora, ***Joker***) es un personaje reconocido en la cultura pop. A niveles sintéticos es el antagonista principal de Batman, pero como su contracara los niveles de complejidad que conlleva el personaje, su destrozada psiquis, y esa sensación de libertad (tan explotada por **Ledger** en la trilogía de **Nolan**) lo convierten en un entretenimiento por sí mismo. Piensen lo siguiente: ¿recuerdan más las películas de Batman con o sin Joker? ¿Recuerdan todos los personajes que interpretaron a Batman en cines y series? ¿Y del Joker?\n\nEsa misma complejidad permite a los actores abordarlo desde diferentes aristas (no olvidemos que en universo de los comics, puede que existan 3 Jokers conviviendo al mismo tiempo), y a nosotrxs esperando a ver con qué nos sorprende el nuevo intérprete. Esta simpleza en la complejidad posicionan al Joker como un personaje «evergreen», cómo dicen las empresas de medios: es un personaje vigente todo el tiempo y que puede acomodarse a cada coyuntura. Es en este escenario que la jugada de Phillips parece ser maestra. Pudiendo caer en un error de forzar la conexión con un universo expandido de DC algo confuso, decide llevar adelante un proyecto separado (o no…) y explotar sus filias y fobias desde allí. Ofreciendo un espectáculo amargo, espeso, incómodo… villanesco.\n\n**Arthur Fleck** (Joaquin Phoenix) es un hombre con transtornos psiquiátricos, tiene una enfermedad que lo hace reir compulsivamente aunque no quiera hacerlo. Su madre se encuentra postrada en un departamento desvencijado y él se gana la vida vendiendo publicidad disfrazado de payaso y soñando con ser comediante de stand up. Su pasado es algo incoherente y su futuro no parece tener mucho vuelo. Pequeños sinsabores diarios y cachetadas burocráticas van a comenzar a convertir a este pobre hombre en un sociópata asesino que con su accionar va a poner de pie a una parte de la sociedad de Gotham (Ciudad Gótica para los que veían la serie de Adam West) que ya no aguanta más que los ricos gobiernen solo para ellos, olvidando a los de abajo.\n\nTodo esto engalanado por artistas como **Robert De Niro, Zazie Beetz, Frances Conroy** o **Brett Cullen**.\n\n#### Que no es un antihéroe… es un villano\n\n![]({{INLINE_IMAGE:joker01.jpeg}})\n\nLas primeras impresiones de la película levantaron polvareda: que aprueba la violencia, que no es de superhéroes, que Marvel lo hace mejor, que el Oscar a Phoenix, y un largo etcétera.\n\nJoker no es una película sencilla. No es «divertida» y simple. No es pasatista. No es para ver de reojo en la gran plataforma de la N mientras hacemos otra cosa para luego contar en redes que vimos toda una temporada de un tirón. Joker es una película que te requiere atento, activo, pensante, sintiente. Te genera dudas, te cambia el punto de focalización, te demuestra que sólo existen los grises… no es una película de superhéroes entendida como *Infinity War*. Es el siguiente paso de la evolución, eso que se demostró tibiamente con *Logan*, el género superheroíco se estableció tan fuertemente que ya comienzan a surgir productos que fusionan los géneros. Pasó con *Brightburn* y el terror, pasa con Joker y el thriller policial / drama. Y recordando siempre lo más importante: el Joker es un VILLANO, no es un antihéroe, no es Punisher… que gane él es que gane el mal. Y eso en tiempos tan edulcorados es un poco molesto… incómodo.\n\n¿Hay conexiones con Batman? ¡Pues claro! Algunas mas inteligentes que otras. ¿Se puede leer como parte de otros Jokers y Batmans que hemos conocido? ¡Por supuesto! Pará… ¿puede incluso relacionarse con el Batman de Pattinson? ¡Para que te digo que no, sí si! Tantas capas, tantas aristas, tanto a la interpretación… Phillips decide no cerrar las puertas a un universo expandido y en eso saltea totalmente la grieta, aprovechando para hablar de cosas que quería.\n\nRobert De Niro es un presentador televisivo, usado para una crítica de los medios incluso en tiempos de los 70s/80s. Zazie Beetz es el «interés romántico» que muestra lo que le sucede a la gente común. Frances Conroy es su madre, y sufre ante la falta de ayuda del estado ante un problema de salud, mientras evita escarbar en el pasado de ambos: madre e hijo. Y Brett Cullen es el meritócrata que buscar ser gobernador, que cree que puede sacar adelante a Gotham City a pesar de venir de un stablishment alejado de «la gente común». Interpreta a un personaje conocido, y como tal, aprovecha la poca información para mostrar todos sus matices. Puede ser un faro de esperanza, o un garca neoliberal.\n\n#### El show del payaso\n\nDolor, muerte, asesinato, medios, corrupción, problemas en los sistemas de salud estatales, personajes profundos, claroscuros, justicia…\n\nLa grieta va a existir desde siempre, pero la existencia de películas como Joker puede ser la gasa que cure este mal que nos aqueja. Y a la vez nos permite sentirnos interpelados de manera oscura y adulta con un personaje que podría considerarse infantil. Pero tengamos en cuenta: el payaso homicida nunca debería tomarse a la ligera…"
+        }
+      ]
+    },
+    {
+      "wp_id": 1625,
+      "title": "Yesterday: abran paso que llegan los reyes",
+      "slug": "yesterday-abran-paso-que-llegan-los-reyes",
+      "originalUrl": "https://elian.neftis.tv/cine/yesterday-abran-paso-que-llegan-los-reyes/",
+      "publishedAt": "2019-09-12T17:53:47.000Z",
+      "createdAt": "2019-09-12T17:53:47.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "danny boyle",
+          "slug": "danny-boyle"
+        },
+        {
+          "name": "richard curtis",
+          "slug": "richard-curtis"
+        },
+        {
+          "name": "the beatles",
+          "slug": "the-beatles"
+        },
+        {
+          "name": "yesterday",
+          "slug": "yesterday"
+        }
+      ],
+      "description": "Las películas con canciones de artistas reconocidos han tenido una suerte de revival estos años, Queen, Elton John, incluso (yendo por otro lado, claro está) la remake de A Star is Born con Lady Gaga. Con tamañas figuras, difícil era doblar la apuesta, saaaaaalvo que vengan The Beatles. Y bueno, pasó. De la mano de…",
+      "cover": {
+        "filename": "thumbnail_yesterday.jpg",
+        "localPath": "cms/data/uploads/batch-30/thumbnail_yesterday.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/09/thumbnail_yesterday.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail_yesterday.jpg",
+        "alt": "",
+        "bytes": 277472
+      },
+      "inlineImages": [
+        {
+          "filename": "yesterday-pelicula-danny-boyle-1557994510.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/09/yesterday-pelicula-danny-boyle-1557994510.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/yesterday-pelicula-danny-boyle-1557994510.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/yesterday-pelicula-danny-boyle-1557994510.jpg",
+          "bytes": 80787
+        },
+        {
+          "filename": "450_1000.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/09/450_1000.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/450_1000.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/450_1000.jpg",
+          "bytes": 61763
+        },
+        {
+          "filename": "5c647453828ce.jpeg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/09/5c647453828ce.jpeg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/5c647453828ce.jpeg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/5c647453828ce.jpeg",
+          "bytes": 12582
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Las películas con canciones de artistas reconocidos han tenido una suerte de revival estos años, **Queen**, **Elton John**, incluso (yendo por otro lado, claro está) la remake de *A Star is Born* con **Lady Gaga**. Con tamañas figuras, difícil era doblar la apuesta, saaaaaalvo que vengan **The Beatles**. Y bueno, pasó. De la mano de **Danny Boyle** (*Slumdog Millonaire*, *28 days later...*, *127 hours* y *Trainspotting*) en la dirección y **Richard Curtis** (*Four Weddings and a Funeral, Notting Hill, Love Actually, About Time* y uno de los mejores episodios de *Doctor Who*) en los guiones. Con este equipo, más los cuatro fantásticos de Liverpool era difícil fallar… Sean bienvenidxs a ***Yesterday***.\n\n#### ![](https://storage.googleapis.com/neftis-515917-geek-pop-media/yesterday-pelicula-danny-boyle-1557994510.jpg)\n\nUn nuevo mundo\n\n**Jack Malik** (**Himesh Patel**) es un cantante y un empleado a medio tiempo, va a todos lados con su guitarra y sus canciones no tan espectaculares siempre acompañado por su manager y amiga de toda la vida **Ellie Appleton** (**Lily James**). Pero claro, su público es escaso y su arte poco comprendido, así que muy a su pesar decide dejar la música y meterse de lleno en la docencia. Pero algo sucede, el mundo entero (ENTERO) cae en la negrura total por la falta de electricidad, 12 segundos de oscuridad (¡hola **Jorge Drexler**!) en donde Jack va a ser atropellado por un colectivo, perdiendo dos dientes y quedando en una cama de hospital.\n\nAl salir se da cuenta, el mundo está diferente. No existe la Coca Cola, ni **Oasis**… tampoco **The Beatles**. Al principio sus amigos se emocionan al escuchar Yesterday como si fuera por primera vez, y luego comienza a caer de la cruel realidad: en este mundo no existen los dioses de la música popular. ¿Entonces qué hace? Se pone a rememorar (con dificultad) las canciones para apropiarse de ellas, convirtiéndose instantáneamente en un ícono de la música pop en épocas de *Spotify* y plataformas digitales.\n\n#### ![](https://storage.googleapis.com/neftis-515917-geek-pop-media/450_1000.jpg)\n\nUna buena premisa que va desafinando\n\nJack comienza a atravesar un camino del héroe en el mundo musical, primero recibe la visita en su casa de **Ed Sheeran** (uno de los protagonistas de esta película), que lo invita a ser telonero. Luego de volverse viral, la manager de **Ed Debra Hammer** (la comediante **Kate McKinnon**) decide representarlo y llevarlo a Los Angeles, por lo que Jack deberá cortar sus raíces y salir al mundo.\n\nLa película ataca varios frentes de esta gran idea, pero lo hace sin mantenerse claramente en alguno. ¿Es una historia sobre un hombre que se sienta fracasado y sucio por traer a la gente canciones que no son suyas pero las presenta como tal? ¿Es una historia de amor entre Jack y Ellie más allá de todo? ¿Es una de ciencia ficción sobre el cambio del mundo cuando una mariposa agita sus alas? ¿Es una película musical como *The Beatles: A Hard Day’s Night*? ¿Es sobre encontrarse a uno mismo a pesar de todo? ¿Es una crítica a la industria musical? Bueno, es todo eso… pero al no focalizar en alguno de estos temas la película se siente como inacabada, endeble, fallida. Claro que las expectativas también pueden influir.\n\nLa actuación de Himesh es muy buena, logrando transmitir ese estado intermedio en el que se encuentra entre la culpa, la fascinación y la alegría de cumplir sus sueños. Lo de Lily James es de otro planeta, no solo es hermosa, fresca, graciosa, angelada… sino que verla con el corazón roto es doloroso más allá de la pantalla.\n\n#### Los reyes de la colina musical\n\n***Yesterday*** tiene un gran gérmen de historia: el paso de The Beatles por la vida de cada una de las personas y la cultura general es movilizador, gigantesco, inolvidable. El problema es que la película indaga poco sobre esto, el mundo no es un lugar más triste, todo sigue existiendo, rodando, avanzando… hay algunos indicios (sobre todo en algunos personajes que esconden una verdad), pero ese punto que podría ser importante no es muy trabajado.\n\nPor otra parte, que lindo es escuchar a este grupo en el cine, que experiencia hermosa su música, sus canciones… a pesar que las canciones no son tantas (entendiendo que es casi imposible abarcar todos sus hits), lo divertido es ver como Jack intenta recordar los temas.\n\nAl terminar la película deja un sinsabor, una oportunidad desaprovechada, un detonante narrativo precioso que en el desarrollo se va desinflando, algo similar a lo que pasa con películas como *The invention of Lying* por ejemplo. La película tiene un potencial, las actuaciones son correctas y se siente un poco la mano de Curtis en el desarrollo de los personajes y de Boyle en la imagen (con algunos montajes muy bien logrados), pero de todas las líneas posibles se elige una carretera rápida, algo sosa y en mal estado.\n\nLamentablemente, Yesterday tiene altas posibilidades de ser olvidada en el futuro, como les paso a The Beatles en la película. Sin embargo, por suerte, las canciones van a seguir estando ahí. Para siempre. Salvo que haya algún apagón.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/5c647453828ce.jpeg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Las películas con canciones de artistas reconocidos han tenido una suerte de revival estos años, **Queen**, **Elton John**, incluso (yendo por otro lado, claro está) la remake de *A Star is Born* con **Lady Gaga**. Con tamañas figuras, difícil era doblar la apuesta, saaaaaalvo que vengan **The Beatles**. Y bueno, pasó. De la mano de **Danny Boyle** (*Slumdog Millonaire*, *28 days later...*, *127 hours* y *Trainspotting*) en la dirección y **Richard Curtis** (*Four Weddings and a Funeral, Notting Hill, Love Actually, About Time* y uno de los mejores episodios de *Doctor Who*) en los guiones. Con este equipo, más los cuatro fantásticos de Liverpool era difícil fallar… Sean bienvenidxs a ***Yesterday***.\n\n#### ![]({{INLINE_IMAGE:yesterday-pelicula-danny-boyle-1557994510.jpg}})\n\nUn nuevo mundo\n\n**Jack Malik** (**Himesh Patel**) es un cantante y un empleado a medio tiempo, va a todos lados con su guitarra y sus canciones no tan espectaculares siempre acompañado por su manager y amiga de toda la vida **Ellie Appleton** (**Lily James**). Pero claro, su público es escaso y su arte poco comprendido, así que muy a su pesar decide dejar la música y meterse de lleno en la docencia. Pero algo sucede, el mundo entero (ENTERO) cae en la negrura total por la falta de electricidad, 12 segundos de oscuridad (¡hola **Jorge Drexler**!) en donde Jack va a ser atropellado por un colectivo, perdiendo dos dientes y quedando en una cama de hospital.\n\nAl salir se da cuenta, el mundo está diferente. No existe la Coca Cola, ni **Oasis**… tampoco **The Beatles**. Al principio sus amigos se emocionan al escuchar Yesterday como si fuera por primera vez, y luego comienza a caer de la cruel realidad: en este mundo no existen los dioses de la música popular. ¿Entonces qué hace? Se pone a rememorar (con dificultad) las canciones para apropiarse de ellas, convirtiéndose instantáneamente en un ícono de la música pop en épocas de *Spotify* y plataformas digitales.\n\n#### ![]({{INLINE_IMAGE:450_1000.jpg}})\n\nUna buena premisa que va desafinando\n\nJack comienza a atravesar un camino del héroe en el mundo musical, primero recibe la visita en su casa de **Ed Sheeran** (uno de los protagonistas de esta película), que lo invita a ser telonero. Luego de volverse viral, la manager de **Ed Debra Hammer** (la comediante **Kate McKinnon**) decide representarlo y llevarlo a Los Angeles, por lo que Jack deberá cortar sus raíces y salir al mundo.\n\nLa película ataca varios frentes de esta gran idea, pero lo hace sin mantenerse claramente en alguno. ¿Es una historia sobre un hombre que se sienta fracasado y sucio por traer a la gente canciones que no son suyas pero las presenta como tal? ¿Es una historia de amor entre Jack y Ellie más allá de todo? ¿Es una de ciencia ficción sobre el cambio del mundo cuando una mariposa agita sus alas? ¿Es una película musical como *The Beatles: A Hard Day’s Night*? ¿Es sobre encontrarse a uno mismo a pesar de todo? ¿Es una crítica a la industria musical? Bueno, es todo eso… pero al no focalizar en alguno de estos temas la película se siente como inacabada, endeble, fallida. Claro que las expectativas también pueden influir.\n\nLa actuación de Himesh es muy buena, logrando transmitir ese estado intermedio en el que se encuentra entre la culpa, la fascinación y la alegría de cumplir sus sueños. Lo de Lily James es de otro planeta, no solo es hermosa, fresca, graciosa, angelada… sino que verla con el corazón roto es doloroso más allá de la pantalla.\n\n#### Los reyes de la colina musical\n\n***Yesterday*** tiene un gran gérmen de historia: el paso de The Beatles por la vida de cada una de las personas y la cultura general es movilizador, gigantesco, inolvidable. El problema es que la película indaga poco sobre esto, el mundo no es un lugar más triste, todo sigue existiendo, rodando, avanzando… hay algunos indicios (sobre todo en algunos personajes que esconden una verdad), pero ese punto que podría ser importante no es muy trabajado.\n\nPor otra parte, que lindo es escuchar a este grupo en el cine, que experiencia hermosa su música, sus canciones… a pesar que las canciones no son tantas (entendiendo que es casi imposible abarcar todos sus hits), lo divertido es ver como Jack intenta recordar los temas.\n\nAl terminar la película deja un sinsabor, una oportunidad desaprovechada, un detonante narrativo precioso que en el desarrollo se va desinflando, algo similar a lo que pasa con películas como *The invention of Lying* por ejemplo. La película tiene un potencial, las actuaciones son correctas y se siente un poco la mano de Curtis en el desarrollo de los personajes y de Boyle en la imagen (con algunos montajes muy bien logrados), pero de todas las líneas posibles se elige una carretera rápida, algo sosa y en mal estado.\n\nLamentablemente, Yesterday tiene altas posibilidades de ser olvidada en el futuro, como les paso a The Beatles en la película. Sin embargo, por suerte, las canciones van a seguir estando ahí. Para siempre. Salvo que haya algún apagón.\n\n![]({{INLINE_IMAGE:5c647453828ce.jpeg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 1611,
+      "title": "Presidente Bajo Fuego: oldie but goldie, o cuando los viejitos toman el poder",
+      "slug": "presidente-bajo-fuego-oldie-but-goldie-o-cuando-los-viejitos-toman-el-poder",
+      "originalUrl": "https://elian.neftis.tv/cine/presidente-bajo-fuego-oldie-but-goldie-o-cuando-los-viejitos-toman-el-poder/",
+      "publishedAt": "2019-09-10T20:16:21.000Z",
+      "createdAt": "2019-09-10T20:16:21.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "presidente bajo fuego",
+          "slug": "presidente-bajo-fuego"
+        }
+      ],
+      "description": "El paradigma de héroe mayor de edad fue el de Liam Neeson estos últimos años, con su venganza en todos lados: Europa, un tren, un avión, un páramo helado. Pero no fue el único, ¿acaso ya olvidamos a Old Man Logan hace algún tiempo? ¿A los Expendables? ¿Al regreso de Rocky y Terminator? ¿A la…",
+      "cover": {
+        "filename": "presidente-bajo-fuego-oldie-but-goldie-o-cuando-los-viejitos-toman-el-poder-maxresdefault.jpg",
+        "localPath": "cms/data/uploads/batch-30/presidente-bajo-fuego-oldie-but-goldie-o-cuando-los-viejitos-toman-el-poder-maxresdefault.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/09/maxresdefault.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/presidente-bajo-fuego-oldie-but-goldie-o-cuando-los-viejitos-toman-el-poder-maxresdefault.jpg",
+        "alt": "",
+        "bytes": 46188
+      },
+      "inlineImages": [
+        {
+          "filename": "PresidenteBajoFuego.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/09/PresidenteBajoFuego.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/PresidenteBajoFuego.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/PresidenteBajoFuego.jpg",
+          "bytes": 263564
+        },
+        {
+          "filename": "ngel_1567438630.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/09/ngel_1567438630.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ngel_1567438630.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/ngel_1567438630.jpg",
+          "bytes": 85658
+        },
+        {
+          "filename": "Presidente_bajo_fuego-635113133-large.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/09/Presidente_bajo_fuego-635113133-large.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Presidente_bajo_fuego-635113133-large.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/Presidente_bajo_fuego-635113133-large.jpg",
+          "bytes": 181395
+        },
+        {
+          "filename": "514b34b1e2895ad96a0f3e33d4ffa1d2.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/09/514b34b1e2895ad96a0f3e33d4ffa1d2.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/514b34b1e2895ad96a0f3e33d4ffa1d2.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/514b34b1e2895ad96a0f3e33d4ffa1d2.jpg",
+          "bytes": 155169
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/PresidenteBajoFuego.jpg)\n\nEl paradigma de héroe mayor de edad fue el de **Liam Neeson** estos últimos años, con su venganza en todos lados: Europa, un tren, un avión, un páramo helado. Pero no fue el único, ¿acaso ya olvidamos a *Old Man Logan* hace algún tiempo? ¿A los *Expendables*? ¿Al regreso de *Rocky* y *Terminator*? ¿A la adaptación de *RED* con **Bruce Willis**? ¿Al regreso de **Clint Eastwood** o de **Mel Gibson**? Bueno, en el medio de todo eso destaca otro actor que viene envejeciendo en pantalla grande y que lo está haciendo de manera muy loable, digna y divertida: estamos hablando de **Gerard Butler**. Sí, el mismo que mostraba sus músculos estomacales cuadrados, perfectos, homoeróticos y llenos de aceite en *300*. Y lo hace siguiendo un camino muy similar a otro personaje que está en boga en este momento, y además cierra una trilogía. Hablamos de ***Presidente bajo fuego***.\n\n#### Los herederos de Jack Ryan\n\n**Tom Clancy** escribió aproximadamente 20 libros sobre su personaje **Jack Ryan**, varios tuvieron adaptaciones cinematográficas (encarnado por reconocidos actores como **Harrison Ford**, **Alec Baldwin**, **Chris Pine**, **Ben Affleck**…), y ahora mismo se encuentra por estrenar una segunda temporada de una serie producida por *Amazon Prime* con este personaje, no basada en ningún libro y protagonizada por **John Krasinski**.\n\nEn todo el recorrido literario del personaje comenzaba como soldado, luego pasaba a la CIA, a director de inteligencia, y llegaba incluso a la presidencia luego de un ataque a la Casa Blanca que se adelantó varios años al ataque del 2001.\n\n¿Les parece muy similar a **Jack Bauer** de *24*? Bueno, si.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/ngel_1567438630.jpg)\n\nEl caso es que durante tres películas vimos crecer a **Mike Banning** (**Gerard Butler**) hasta ganarse su lugar junto al presidente de EE.UU., de soldado con síndrome post-traumático a mano derecha de una de las personas más influyentes del mundo. En *Ataque a la casa Blanca* (2013) Mike era un paria, y se encontraba siendo la llave de la liberación del presidente **Benjamin Asher** (**Aaron Ekchart**) cuando un grupo terrorista entraba al centro del poder político a terminar con la vida del mandatario. Allí ya aparecía **Allan Trumbull** (**Morgan Freeman**) y se iba definiendo la mitología. *En Londres bajo fuego* (2016), la acción se traslada a Europa, cuando un político importante es asesinado y todos los mandatarios mundiales van a su funeral. Aquí Trumbull ya es Vice-Presidente, y Mike es el guardaespaldas del Presidente Asher.\n\n#### ![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Presidente_bajo_fuego-635113133-large.jpg)\n\n#### La franquicia impensada\n\n***Presidente bajo fuego*** es el cierre de una trilogía, de Asher ni noticias, pero Trumbull es el Presidente, y Mike está por ser ascendido a director de seguridad. Claro que no todo es perfecto, y ex-combatientes trabajando en el mercado privado deciden atacar a toda la comitiva presidencial, dejando en coma al «dueño del mundo libre» e inculpando a Banning por toda la situación.\n\nNuestro protagonista deberá evitar a todas las fuerzas de seguridad, encontrar a los culpables, proteger a su familia y limpiar su nombre. Una suerte de *El protegido* con altas dosis de acción.\n\nGerard Butler tiene mucho carisma, la acción es cuidada y espectacular, los villanos son muy villanos y algunos guiños de comedia (casi siempre sostenidos sobre la espalda de un geronte **Nick Nolte**) descomprimen la tensión inteligentemente, jugando justo entre lo pochoclero y auto-consciente. La acción no se detiene un minuto, y tiene algunas secuencias muy logradas (el inicio, emulando a un videojuego está muy bien) que abusan un poco del montaje, demostrando que **Keanu Reeves** hay uno solo, pero dejando bien parado en el proceso a Butler. En esto hay virtud de su director **Ric Roman Waugh**, que arrancó su carrera como coreógrafo de dobles en grandes películas de los 80s.\n\nPresidente bajo fuego es un subidón de adrenalina, con auto-consciencia y algunos palos internos (sobre todo a la presidencia de **Trump**) que la convierten en un producto de entretenimiento puro y duro con algunas búsquedas que la colocan un poco por encima del cine pochoclero actual.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/514b34b1e2895ad96a0f3e33d4ffa1d2.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:PresidenteBajoFuego.jpg}})\n\nEl paradigma de héroe mayor de edad fue el de **Liam Neeson** estos últimos años, con su venganza en todos lados: Europa, un tren, un avión, un páramo helado. Pero no fue el único, ¿acaso ya olvidamos a *Old Man Logan* hace algún tiempo? ¿A los *Expendables*? ¿Al regreso de *Rocky* y *Terminator*? ¿A la adaptación de *RED* con **Bruce Willis**? ¿Al regreso de **Clint Eastwood** o de **Mel Gibson**? Bueno, en el medio de todo eso destaca otro actor que viene envejeciendo en pantalla grande y que lo está haciendo de manera muy loable, digna y divertida: estamos hablando de **Gerard Butler**. Sí, el mismo que mostraba sus músculos estomacales cuadrados, perfectos, homoeróticos y llenos de aceite en *300*. Y lo hace siguiendo un camino muy similar a otro personaje que está en boga en este momento, y además cierra una trilogía. Hablamos de ***Presidente bajo fuego***.\n\n#### Los herederos de Jack Ryan\n\n**Tom Clancy** escribió aproximadamente 20 libros sobre su personaje **Jack Ryan**, varios tuvieron adaptaciones cinematográficas (encarnado por reconocidos actores como **Harrison Ford**, **Alec Baldwin**, **Chris Pine**, **Ben Affleck**…), y ahora mismo se encuentra por estrenar una segunda temporada de una serie producida por *Amazon Prime* con este personaje, no basada en ningún libro y protagonizada por **John Krasinski**.\n\nEn todo el recorrido literario del personaje comenzaba como soldado, luego pasaba a la CIA, a director de inteligencia, y llegaba incluso a la presidencia luego de un ataque a la Casa Blanca que se adelantó varios años al ataque del 2001.\n\n¿Les parece muy similar a **Jack Bauer** de *24*? Bueno, si.\n\n![]({{INLINE_IMAGE:ngel_1567438630.jpg}})\n\nEl caso es que durante tres películas vimos crecer a **Mike Banning** (**Gerard Butler**) hasta ganarse su lugar junto al presidente de EE.UU., de soldado con síndrome post-traumático a mano derecha de una de las personas más influyentes del mundo. En *Ataque a la casa Blanca* (2013) Mike era un paria, y se encontraba siendo la llave de la liberación del presidente **Benjamin Asher** (**Aaron Ekchart**) cuando un grupo terrorista entraba al centro del poder político a terminar con la vida del mandatario. Allí ya aparecía **Allan Trumbull** (**Morgan Freeman**) y se iba definiendo la mitología. *En Londres bajo fuego* (2016), la acción se traslada a Europa, cuando un político importante es asesinado y todos los mandatarios mundiales van a su funeral. Aquí Trumbull ya es Vice-Presidente, y Mike es el guardaespaldas del Presidente Asher.\n\n#### ![]({{INLINE_IMAGE:Presidente_bajo_fuego-635113133-large.jpg}})\n\n#### La franquicia impensada\n\n***Presidente bajo fuego*** es el cierre de una trilogía, de Asher ni noticias, pero Trumbull es el Presidente, y Mike está por ser ascendido a director de seguridad. Claro que no todo es perfecto, y ex-combatientes trabajando en el mercado privado deciden atacar a toda la comitiva presidencial, dejando en coma al «dueño del mundo libre» e inculpando a Banning por toda la situación.\n\nNuestro protagonista deberá evitar a todas las fuerzas de seguridad, encontrar a los culpables, proteger a su familia y limpiar su nombre. Una suerte de *El protegido* con altas dosis de acción.\n\nGerard Butler tiene mucho carisma, la acción es cuidada y espectacular, los villanos son muy villanos y algunos guiños de comedia (casi siempre sostenidos sobre la espalda de un geronte **Nick Nolte**) descomprimen la tensión inteligentemente, jugando justo entre lo pochoclero y auto-consciente. La acción no se detiene un minuto, y tiene algunas secuencias muy logradas (el inicio, emulando a un videojuego está muy bien) que abusan un poco del montaje, demostrando que **Keanu Reeves** hay uno solo, pero dejando bien parado en el proceso a Butler. En esto hay virtud de su director **Ric Roman Waugh**, que arrancó su carrera como coreógrafo de dobles en grandes películas de los 80s.\n\nPresidente bajo fuego es un subidón de adrenalina, con auto-consciencia y algunos palos internos (sobre todo a la presidencia de **Trump**) que la convierten en un producto de entretenimiento puro y duro con algunas búsquedas que la colocan un poco por encima del cine pochoclero actual.\n\n![]({{INLINE_IMAGE:514b34b1e2895ad96a0f3e33d4ffa1d2.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 1593,
+      "title": "Bruja: el gran problema de hacer verosímil la fantasía en Argentina",
+      "slug": "bruja-el-gran-problema-de-hacer-verosimil-la-fantasia-en-argentina",
+      "originalUrl": "https://elian.neftis.tv/cine/bruja-el-gran-problema-de-hacer-verosimil-la-fantasia-en-argentina/",
+      "publishedAt": "2019-08-27T20:01:15.000Z",
+      "createdAt": "2019-08-27T20:01:15.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "Bruja es la nueva película de Marcelo Paez-Cubells (su anterior película fue «Omisión«, de 2013), está protagonizada por Erica Rivas, acompañada por gente de la talla de Pablo Rago, Leticia Bredice o Rita Cortese. La historia se centra en algo no muy explotado en nuestro cine: la existencia de la magia como algo real, rural, sucio……",
+      "cover": {
+        "filename": "thumbn.jpg",
+        "localPath": "cms/data/uploads/batch-30/thumbn.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/08/thumbn.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbn.jpg",
+        "alt": "",
+        "bytes": 73679
+      },
+      "inlineImages": [
+        {
+          "filename": "bruja-774037038-large.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/08/bruja-774037038-large.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/bruja-774037038-large.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/bruja-774037038-large.jpg",
+          "bytes": 104776
+        },
+        {
+          "filename": "maxresdefault-1.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/08/maxresdefault-1.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/maxresdefault-1.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/maxresdefault-1.jpg",
+          "bytes": 86424
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/bruja-774037038-large.jpg)\n\n***Bruja*** es la nueva película de **Marcelo Paez-Cubells** (su anterior película fue «*Omisión*«, de 2013), está protagonizada por **Erica Rivas**, acompañada por gente de la talla de **Pablo Rago, Leticia Bredice** o **Rita Cortese**.\n\nLa historia se centra en algo no muy explotado en nuestro cine: la existencia de la magia como algo real, rural, sucio… y la figura de la bruja, interpretada por Rivas, cómo esa persona foránea dentro del pueblo, víctima de las miradas, de los susurros de otros.\n\n**Selena** es madre soltera (aún más factores para el desprecio pueblerino popular), desde niña practica la magia ofreciéndole a la «Gran Maga» algo a cambio. Cuando inicia la película la vemos reticente a aceptar su destino, no quiere hacer daño… pero su madre (interpretada por Rita Cortese) le demuestra que ciertos hombres sólo pueden rendir cuentas si es a través de los hechizos. De ahí nos vamos al presente, su hija está por ser mayor de edad y comienza a buscar la independencia. Ellas conviven alejadas de la ciudad, con Selena renegando de la tecnología y generando sus propios alimentos a través de una huerta.\n\nPero «hay gente mala en el pueblo» y su hija cae en una red de trata de personas, y como nadie en el pueblo parece reaccionar, Selena saldrá a relucir sus dotes de madre-bruja-leona para encontrar a su hija y luchar contra un sistema corrupto y podrido.\n\nCómo fue hace algunos años con «*Hipersomnia*» de **Gabriel Grieco**, estamos frente a una película de género (entendida como algo fantástico, de terror…) que usa su verosímil para contar una realidad cruda y dolorosa como es la de la trata de mujeres en los pueblos.\n\n**A pesar que la actuación de Erica Rivas es gigantesca (exuda locura, fragilidad, poder, sensualidad… todos los atributos de las brujas) y que el diseño de sonido es de calidad de exportación**, la película termina cayendo por sus propios defectos en la imagen. Los efectos visuales (innecesarios en su mayoría) son paupérrimos, utilizando librerías genéricas que asemejan el producto más a un video viral de youtube que a una película propiamente dicha.\n\nEl verosímil rural que plantea la película choca contra una utilización de VFXs con humo de colores, y lucecitas, que al estar mal trabajados en la imagen terminan restándole mística al relato y haciéndolo navegar en una suerte de sátira que quita valor y agrega risas incómodas que gritan «¿ésto está pasando?».\n\nUn guión digno, con actuaciones acordes, y momentos de tensión muy logrados (sobre todo los que involucra a la maldita policía) se ven totalmente opacados por cromas horrorosos, tomas realizadas de día con efecto de noche que saltan a la vista automáticamente, o efectos de humo y fuego que no están integrados a la imagen y parecen haber sido pegados por alguien sin ganas y/o conocimiento.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/maxresdefault-1.jpg)\n\nEn tiempos donde el cine argentino escasea en cantidad, y que no es común encontrar películas de género (razón por la que se celebran estrenos como «*Muere monstruo muere*«), es una lástima ver desperdiciado un producto de calidad por un trabajo tan pobre de efectos visuales, más teniendo en cuenta que existen grandes profesionales en el país.\n\n***Bruja*** no tiene vistas de convertirse en un clásico, sino en otro peldaño fallido en ese complicado camino de encontrar un cine de género de calidad en el país. Mientras los *haters* de siempre siguen teniendo razones y argumentos para ver la misma horrorosa película de terror yanqui ya que «acá no hacen nada bueno». Esperemos que Selena tome cartas en el asunto y haga un hechizo para revertir esto en el futuro."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:bruja-774037038-large.jpg}})\n\n***Bruja*** es la nueva película de **Marcelo Paez-Cubells** (su anterior película fue «*Omisión*«, de 2013), está protagonizada por **Erica Rivas**, acompañada por gente de la talla de **Pablo Rago, Leticia Bredice** o **Rita Cortese**.\n\nLa historia se centra en algo no muy explotado en nuestro cine: la existencia de la magia como algo real, rural, sucio… y la figura de la bruja, interpretada por Rivas, cómo esa persona foránea dentro del pueblo, víctima de las miradas, de los susurros de otros.\n\n**Selena** es madre soltera (aún más factores para el desprecio pueblerino popular), desde niña practica la magia ofreciéndole a la «Gran Maga» algo a cambio. Cuando inicia la película la vemos reticente a aceptar su destino, no quiere hacer daño… pero su madre (interpretada por Rita Cortese) le demuestra que ciertos hombres sólo pueden rendir cuentas si es a través de los hechizos. De ahí nos vamos al presente, su hija está por ser mayor de edad y comienza a buscar la independencia. Ellas conviven alejadas de la ciudad, con Selena renegando de la tecnología y generando sus propios alimentos a través de una huerta.\n\nPero «hay gente mala en el pueblo» y su hija cae en una red de trata de personas, y como nadie en el pueblo parece reaccionar, Selena saldrá a relucir sus dotes de madre-bruja-leona para encontrar a su hija y luchar contra un sistema corrupto y podrido.\n\nCómo fue hace algunos años con «*Hipersomnia*» de **Gabriel Grieco**, estamos frente a una película de género (entendida como algo fantástico, de terror…) que usa su verosímil para contar una realidad cruda y dolorosa como es la de la trata de mujeres en los pueblos.\n\n**A pesar que la actuación de Erica Rivas es gigantesca (exuda locura, fragilidad, poder, sensualidad… todos los atributos de las brujas) y que el diseño de sonido es de calidad de exportación**, la película termina cayendo por sus propios defectos en la imagen. Los efectos visuales (innecesarios en su mayoría) son paupérrimos, utilizando librerías genéricas que asemejan el producto más a un video viral de youtube que a una película propiamente dicha.\n\nEl verosímil rural que plantea la película choca contra una utilización de VFXs con humo de colores, y lucecitas, que al estar mal trabajados en la imagen terminan restándole mística al relato y haciéndolo navegar en una suerte de sátira que quita valor y agrega risas incómodas que gritan «¿ésto está pasando?».\n\nUn guión digno, con actuaciones acordes, y momentos de tensión muy logrados (sobre todo los que involucra a la maldita policía) se ven totalmente opacados por cromas horrorosos, tomas realizadas de día con efecto de noche que saltan a la vista automáticamente, o efectos de humo y fuego que no están integrados a la imagen y parecen haber sido pegados por alguien sin ganas y/o conocimiento.\n\n![]({{INLINE_IMAGE:maxresdefault-1.jpg}})\n\nEn tiempos donde el cine argentino escasea en cantidad, y que no es común encontrar películas de género (razón por la que se celebran estrenos como «*Muere monstruo muere*«), es una lástima ver desperdiciado un producto de calidad por un trabajo tan pobre de efectos visuales, más teniendo en cuenta que existen grandes profesionales en el país.\n\n***Bruja*** no tiene vistas de convertirse en un clásico, sino en otro peldaño fallido en ese complicado camino de encontrar un cine de género de calidad en el país. Mientras los *haters* de siempre siguen teniendo razones y argumentos para ver la misma horrorosa película de terror yanqui ya que «acá no hacen nada bueno». Esperemos que Selena tome cartas en el asunto y haga un hechizo para revertir esto en el futuro."
+        }
+      ]
+    },
+    {
+      "wp_id": 1567,
+      "title": "Había una vez en Hollywood: amor por la edad dorada del cine",
+      "slug": "habia-una-vez-en-hollywood-amor-por-la-edad-dorada-del-cine",
+      "originalUrl": "https://elian.neftis.tv/cine/habia-una-vez-en-hollywood-amor-por-la-edad-dorada-del-cine/",
+      "publishedAt": "2019-08-23T20:59:57.000Z",
+      "createdAt": "2019-08-23T20:59:57.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "brad pitt",
+          "slug": "brad-pitt"
+        },
+        {
+          "name": "habia una vez en hollywood",
+          "slug": "habia-una-vez-en-hollywood"
+        },
+        {
+          "name": "leonardo dicaprio",
+          "slug": "leonardo-dicaprio"
+        },
+        {
+          "name": "margot robbie",
+          "slug": "margot-robbie"
+        },
+        {
+          "name": "once upon a time in hollywood",
+          "slug": "once-upon-a-time-in-hollywood"
+        },
+        {
+          "name": "quentin tarantino",
+          "slug": "quentin-tarantino"
+        },
+        {
+          "name": "tarantino",
+          "slug": "tarantino"
+        }
+      ],
+      "description": "Quentin Tarantino está de vuelta. Esto siempre es motivo de algarabía, de nervios, de fanáticxs haciendo F5 en la página de los cines para conseguir su entrada. Volver a ver a uno de los autores de nuestra generación siempre es para festejar, pero a la vez el reloj sigue sonando y el tan mentado «hago…",
+      "cover": {
+        "filename": "web.jpg",
+        "localPath": "cms/data/uploads/batch-30/web.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/08/web.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/web.jpg",
+        "alt": "",
+        "bytes": 195586
+      },
+      "inlineImages": [
+        {
+          "filename": "Once-Upon-a-Time--in-Hollywood.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/08/Once-Upon-a-Time…-in-Hollywood.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Once-Upon-a-Time--in-Hollywood.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/Once-Upon-a-Time--in-Hollywood.jpg",
+          "bytes": 163333
+        },
+        {
+          "filename": "onceuponatimeinhollywoodspahnranch.png",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/08/onceuponatimeinhollywoodspahnranch.png",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/onceuponatimeinhollywoodspahnranch.png",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/onceuponatimeinhollywoodspahnranch.png",
+          "bytes": 926675
+        },
+        {
+          "filename": "bruce-lee-once-upon-time-hollywood.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/08/bruce-lee-once-upon-time-hollywood.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/bruce-lee-once-upon-time-hollywood.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-30/bruce-lee-once-upon-time-hollywood.jpg",
+          "bytes": 324734
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Once-Upon-a-Time--in-Hollywood.jpg)\n\nQuentin Tarantino está de vuelta. Esto siempre es motivo de algarabía, de nervios, de fanáticxs haciendo F5 en la página de los cines para conseguir su entrada. Volver a ver a uno de los autores de nuestra generación siempre es para festejar, pero a la vez el reloj sigue sonando y el tan mentado «hago diez películas y dejo el cine» se encuentra cada vez más cerca. «Había una vez en Hollywood» es la novena película, y ya falta poco…\n\n**Caída en desgracia**\n\nRick Dalton (un gigante Leonardo DiCaprio) no está feliz, su carrera se ve empantanada, y su agente Marvin Schwarz (Al Pacino) le dice que sería mejor viajar a Italia a participar de Spaghetti Westerns en lugar de seguir siendo el villano que siempre perece en las series de moda televisiva. Pero Rick no se encuentra solo, junto a él cual sombra se encuentra Cliff Booth (Brad Pitt), un doble de acción con un pasado algo turbio, que es una suerte de sidekick del héroe y que parece ser metódico y pragmático.\n\nEn Los Angeles, y junto a la casa de Dalton se muda la pareja de Roman Polanski y Sharon Tate (Margot Robbie), junto a Jay Sebring (Emile Hirsch), ex pareja de ella y compañero de la vida ahora de ambos.\n\nMientras conocemos más sobre la vida de Rick y su relación con el ambiente del cine, nos metemos en la privacidad (muy seca y desaliñada) de Cliff y en el nuevo mundo de Sharon Tate convirtiéndose de a poco en estrella.\n\n**Amor por el cine**\n\nLa película es un poco confusa en su conflicto. Tiene mucho de «Bastardos sin gloria» ya que mezcla historia real con fantasía, y de «Death Proof» en los diálogos que esconden una tensión que termina explotando hacia el final.\n\nPero lo cierto es que el largo del metraje (2 horas 40 minutos) conspira en contra, cayendo en repeticiones de fórmulas ya conocidas del director (por favor, que no caiga en el virus Burton…) y mareando un poco sobre el curso de lo que quiere contar. Pero claro, son tan bellos los planos, son tan nítidos y estridentes los colores, y es tan mágica y movediza la música, que no es difícil caer encantados ante la sabia música de este flautista de Hamelin que es Tarantino.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/onceuponatimeinhollywoodspahnranch.png)\n\n**No tan parejo**\n\nLa tensión y la historia son un poco desparejas, cómo así también el tiempo en pantalla de lxs tres protagonistas, Leo DiCaprio se lleva la mayor cantidad de minutos en pantalla, demostrando su calidad actoral y haciéndonos aplaudir de pie en algunas secuencias preciosas que van desde el drama a la comedia. Brad Pitt liga menos, pero todas sus escenas son importantes, incluso a nivel tensión, dramatismo e importancia narrativa casi todas sus escenas son imprescindibles para la historia, y todo esto se hace carne en el clímax. Margot Robbie es la mas desdibujada ya que no comparte casi tiempo con los otros dos protagonistas, tiene muchos menos minutos, pero no deja de hacer brillar su ángel y belleza en cada plano que le toca.\n\nLa cantidad exacerbada de cameos es gigantesca, y es casi un «Buscando a Wally» meterse en el cine y tratar de encontrar a su actor o actriz favoritx. Algunxs pasan muy desapercibidxs, y otrxs incluso quedaron fuera del corte final. También es muy importante todo «el temita» del Clan Manson, y el ideal hippie de la época.\n\n**Cine al cuadrado**\n\n«Había una vez en Hollywood» se pierde un poco en sí misma, o en el onanismo de un director que ya se conoce y reconoce, claro que no deja de ser un espectáculo cinematográfico gigantesco para todxs lxs que amamos el cine y su cine. Podría ser su película más fallida si no fuese por la última media hora, y un par de secuencias donde destaca Brad Pitt (por favor que genial la pelea con Bruce Lee).\n\nEsperemos que la próxima película de Quentin Tarantino (¿será la última?) lo encuentre en una zona de no confort, y pueda seguir encontrando esa chispa cinéfila y de autor que sólo un talento verborrágico como él nos puede ofrecer.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/bruce-lee-once-upon-time-hollywood.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:Once-Upon-a-Time--in-Hollywood.jpg}})\n\nQuentin Tarantino está de vuelta. Esto siempre es motivo de algarabía, de nervios, de fanáticxs haciendo F5 en la página de los cines para conseguir su entrada. Volver a ver a uno de los autores de nuestra generación siempre es para festejar, pero a la vez el reloj sigue sonando y el tan mentado «hago diez películas y dejo el cine» se encuentra cada vez más cerca. «Había una vez en Hollywood» es la novena película, y ya falta poco…\n\n**Caída en desgracia**\n\nRick Dalton (un gigante Leonardo DiCaprio) no está feliz, su carrera se ve empantanada, y su agente Marvin Schwarz (Al Pacino) le dice que sería mejor viajar a Italia a participar de Spaghetti Westerns en lugar de seguir siendo el villano que siempre perece en las series de moda televisiva. Pero Rick no se encuentra solo, junto a él cual sombra se encuentra Cliff Booth (Brad Pitt), un doble de acción con un pasado algo turbio, que es una suerte de sidekick del héroe y que parece ser metódico y pragmático.\n\nEn Los Angeles, y junto a la casa de Dalton se muda la pareja de Roman Polanski y Sharon Tate (Margot Robbie), junto a Jay Sebring (Emile Hirsch), ex pareja de ella y compañero de la vida ahora de ambos.\n\nMientras conocemos más sobre la vida de Rick y su relación con el ambiente del cine, nos metemos en la privacidad (muy seca y desaliñada) de Cliff y en el nuevo mundo de Sharon Tate convirtiéndose de a poco en estrella.\n\n**Amor por el cine**\n\nLa película es un poco confusa en su conflicto. Tiene mucho de «Bastardos sin gloria» ya que mezcla historia real con fantasía, y de «Death Proof» en los diálogos que esconden una tensión que termina explotando hacia el final.\n\nPero lo cierto es que el largo del metraje (2 horas 40 minutos) conspira en contra, cayendo en repeticiones de fórmulas ya conocidas del director (por favor, que no caiga en el virus Burton…) y mareando un poco sobre el curso de lo que quiere contar. Pero claro, son tan bellos los planos, son tan nítidos y estridentes los colores, y es tan mágica y movediza la música, que no es difícil caer encantados ante la sabia música de este flautista de Hamelin que es Tarantino.\n\n![]({{INLINE_IMAGE:onceuponatimeinhollywoodspahnranch.png}})\n\n**No tan parejo**\n\nLa tensión y la historia son un poco desparejas, cómo así también el tiempo en pantalla de lxs tres protagonistas, Leo DiCaprio se lleva la mayor cantidad de minutos en pantalla, demostrando su calidad actoral y haciéndonos aplaudir de pie en algunas secuencias preciosas que van desde el drama a la comedia. Brad Pitt liga menos, pero todas sus escenas son importantes, incluso a nivel tensión, dramatismo e importancia narrativa casi todas sus escenas son imprescindibles para la historia, y todo esto se hace carne en el clímax. Margot Robbie es la mas desdibujada ya que no comparte casi tiempo con los otros dos protagonistas, tiene muchos menos minutos, pero no deja de hacer brillar su ángel y belleza en cada plano que le toca.\n\nLa cantidad exacerbada de cameos es gigantesca, y es casi un «Buscando a Wally» meterse en el cine y tratar de encontrar a su actor o actriz favoritx. Algunxs pasan muy desapercibidxs, y otrxs incluso quedaron fuera del corte final. También es muy importante todo «el temita» del Clan Manson, y el ideal hippie de la época.\n\n**Cine al cuadrado**\n\n«Había una vez en Hollywood» se pierde un poco en sí misma, o en el onanismo de un director que ya se conoce y reconoce, claro que no deja de ser un espectáculo cinematográfico gigantesco para todxs lxs que amamos el cine y su cine. Podría ser su película más fallida si no fuese por la última media hora, y un par de secuencias donde destaca Brad Pitt (por favor que genial la pelea con Bruce Lee).\n\nEsperemos que la próxima película de Quentin Tarantino (¿será la última?) lo encuentre en una zona de no confort, y pueda seguir encontrando esa chispa cinéfila y de autor que sólo un talento verborrágico como él nos puede ofrecer.\n\n![]({{INLINE_IMAGE:bruce-lee-once-upon-time-hollywood.jpg}})"
+        }
+      ]
+    }
+  ]
+}

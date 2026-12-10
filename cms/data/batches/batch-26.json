@@ -1,0 +1,948 @@
+{
+  "batch": "Batch 26",
+  "batchNumber": 26,
+  "generatedAt": "2026-12-09T17:51:25.723Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-26",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 2459,
+      "title": "35º Festival de cine de Mar del Plata – Lúa Vermella (Red Moon Tide)",
+      "slug": "35o-festival-de-cine-de-mar-del-plata-lua-vermella-red-moon-tide",
+      "originalUrl": "https://elian.neftis.tv/cine/35o-festival-de-cine-de-mar-del-plata-lua-vermella-red-moon-tide/",
+      "publishedAt": "2020-11-26T02:48:41.000Z",
+      "createdAt": "2020-11-26T02:48:41.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "festival",
+          "slug": "festival"
+        },
+        {
+          "name": "festival de cine",
+          "slug": "festival-de-cine"
+        },
+        {
+          "name": "Festival de cine de Mar del Plata",
+          "slug": "festival-de-cine-de-mar-del-plata"
+        },
+        {
+          "name": "Lois Patiño",
+          "slug": "lois-patino"
+        },
+        {
+          "name": "Lúa Vermella",
+          "slug": "lua-vermella"
+        },
+        {
+          "name": "Mar del Plata",
+          "slug": "mar-del-plata"
+        },
+        {
+          "name": "Red Moon Tide",
+          "slug": "red-moon-tide"
+        }
+      ],
+      "description": "Extraña, personal, hipnótica… la segunda película del director Lois Patiño nos mete de lleno de un mundo extraño, oscuro y rojo. Tan rojo como la luna y la sangre. Dentro de la sección Competencia Estados Alterados (bien elegida la categoría) se estrenó Lúa Vermella (Red Moon Tide). ¿De qué va? El tiempo parece haberse detenido en un…",
+      "cover": {
+        "filename": "thumbnails_MDQ-redmoontide.jpg",
+        "localPath": "cms/data/uploads/batch-26/thumbnails_MDQ-redmoontide.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/thumbnails_MDQ-redmoontide.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnails_MDQ-redmoontide.jpg",
+        "alt": "",
+        "bytes": 51746
+      },
+      "inlineImages": [
+        {
+          "filename": "LUA-VERMELLA_RED-MOON-TIDE_still-06.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/LUA-VERMELLA_RED-MOON-TIDE_still-06.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/LUA-VERMELLA_RED-MOON-TIDE_still-06.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/LUA-VERMELLA_RED-MOON-TIDE_still-06.jpg",
+          "bytes": 224753
+        },
+        {
+          "filename": "LUA-VERMELLA_RED-MOON-TIDE_still-02.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/LUA-VERMELLA_RED-MOON-TIDE_still-02.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/LUA-VERMELLA_RED-MOON-TIDE_still-02.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/LUA-VERMELLA_RED-MOON-TIDE_still-02.jpg",
+          "bytes": 266145
+        },
+        {
+          "filename": "LUA-VERMELLA_RED-MOON-TIDE_still-04.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/LUA-VERMELLA_RED-MOON-TIDE_still-04.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/LUA-VERMELLA_RED-MOON-TIDE_still-04.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/LUA-VERMELLA_RED-MOON-TIDE_still-04.jpg",
+          "bytes": 338192
+        },
+        {
+          "filename": "LUA-VERMELLA_RED-MOON-TIDE_still-05.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/LUA-VERMELLA_RED-MOON-TIDE_still-05.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/LUA-VERMELLA_RED-MOON-TIDE_still-05.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/LUA-VERMELLA_RED-MOON-TIDE_still-05.jpg",
+          "bytes": 191187
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Extraña, personal, hipnótica… la segunda película del director **Lois Patiño** nos mete de lleno de un mundo extraño, oscuro y rojo. Tan rojo como la luna y la sangre. Dentro de la sección Competencia Estados Alterados (bien elegida la categoría) se estrenó ***Lúa Vermella (Red Moon Tide)***.\n\n¿De qué va? El tiempo parece haberse detenido en un pueblo de la costa gallega. Todo el mundo está paralizado aunque todavía se escuchan sus voces: hablan de fantasmas, de brujas, de monstruos. Aparecen tres mujeres, están tratando de encontrar a Rubio, un marinero que recientemente ha desaparecido en el mar\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/LUA-VERMELLA_RED-MOON-TIDE_still-06.jpg)\n\nDirecto desde Galicia y hablada en catalán, nos presenta un viaje ajeno a una estructura narrativa ficcional de occidente. La historia (si la hay) se va construyendo con imágenes pictóricas, que algunas veces tienen movimiento y otras no. Cuando en esos planos estáticos nace algún elemento con movimiento (ya sea una planta, un reflejo, una sábana, una cabra…) todo se resignifica y da una nueva lectura. Claro, no es una película para ver con pochoclo, es algo sensorial, más compañero de viaje iniciático a las partes más oscuras de nuestro inconsciente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/LUA-VERMELLA_RED-MOON-TIDE_still-02.jpg)\n\nEl trabajo sonoro hace la diferencia, todo está grabado aparte, haciendo que las imágenes se vayan realzando con un relato leído que a través de una cadencia muy propia y hasta musical te va llevando hacia el estómago de la bestia. Ojo, también puede que los cantos de sirena no te convoquen y despiertes rápidamente para huir, sabiendo que no es el tipo de película que queres ver. El uso de sonidos ambientes definidos y «ruidosos» en sus peculiaridades (viento, hojarasca, grillos) recuerdan mucho al uso que vemos del sonido en animes como *Neon Genesis Evangelion* (que potenciado con esos planos gran angulares compuestos, remiten directamente a esta gema oriental).\n\nDesde lo gráfico, *Muere, Monstruo, Muere* (2019) puede ser una referencia para tener en cuenta: la capacidad de usar el espacio, las luces y el montaje interno del plano para darle belleza a algo que capaz lo tenga por si mismo, pero que se potencia a través de ciertas decisiones. La quietud de algunos de los personajes (todos y todas con sus caras en sombra sin poder saber cuál es su expresión y su realidad), el uso de los espejos, las sombras y las imágenes poéticas pueden ser tanto regocijo como aburrimiento. Nuevamente, dependiendo de tu estado de ánimo o qué buscas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/LUA-VERMELLA_RED-MOON-TIDE_still-04.jpg)\n\nPorque en el fondo, todos tenemos algo de Casandra. Todos y todas sentimos que, como Rubio, le avisábamos a la gente que algo iba a ocurrir aunque no nos oigan y quedemos como dementes. Pero al final siempre sucede que alguien dice «tenía razón…», y con la marea en baja y una luna roja podemos estar en paz con nuestro propio universo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/LUA-VERMELLA_RED-MOON-TIDE_still-05.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Extraña, personal, hipnótica… la segunda película del director **Lois Patiño** nos mete de lleno de un mundo extraño, oscuro y rojo. Tan rojo como la luna y la sangre. Dentro de la sección Competencia Estados Alterados (bien elegida la categoría) se estrenó ***Lúa Vermella (Red Moon Tide)***.\n\n¿De qué va? El tiempo parece haberse detenido en un pueblo de la costa gallega. Todo el mundo está paralizado aunque todavía se escuchan sus voces: hablan de fantasmas, de brujas, de monstruos. Aparecen tres mujeres, están tratando de encontrar a Rubio, un marinero que recientemente ha desaparecido en el mar\n\n![]({{INLINE_IMAGE:LUA-VERMELLA_RED-MOON-TIDE_still-06.jpg}})\n\nDirecto desde Galicia y hablada en catalán, nos presenta un viaje ajeno a una estructura narrativa ficcional de occidente. La historia (si la hay) se va construyendo con imágenes pictóricas, que algunas veces tienen movimiento y otras no. Cuando en esos planos estáticos nace algún elemento con movimiento (ya sea una planta, un reflejo, una sábana, una cabra…) todo se resignifica y da una nueva lectura. Claro, no es una película para ver con pochoclo, es algo sensorial, más compañero de viaje iniciático a las partes más oscuras de nuestro inconsciente.\n\n![]({{INLINE_IMAGE:LUA-VERMELLA_RED-MOON-TIDE_still-02.jpg}})\n\nEl trabajo sonoro hace la diferencia, todo está grabado aparte, haciendo que las imágenes se vayan realzando con un relato leído que a través de una cadencia muy propia y hasta musical te va llevando hacia el estómago de la bestia. Ojo, también puede que los cantos de sirena no te convoquen y despiertes rápidamente para huir, sabiendo que no es el tipo de película que queres ver. El uso de sonidos ambientes definidos y «ruidosos» en sus peculiaridades (viento, hojarasca, grillos) recuerdan mucho al uso que vemos del sonido en animes como *Neon Genesis Evangelion* (que potenciado con esos planos gran angulares compuestos, remiten directamente a esta gema oriental).\n\nDesde lo gráfico, *Muere, Monstruo, Muere* (2019) puede ser una referencia para tener en cuenta: la capacidad de usar el espacio, las luces y el montaje interno del plano para darle belleza a algo que capaz lo tenga por si mismo, pero que se potencia a través de ciertas decisiones. La quietud de algunos de los personajes (todos y todas con sus caras en sombra sin poder saber cuál es su expresión y su realidad), el uso de los espejos, las sombras y las imágenes poéticas pueden ser tanto regocijo como aburrimiento. Nuevamente, dependiendo de tu estado de ánimo o qué buscas.\n\n![]({{INLINE_IMAGE:LUA-VERMELLA_RED-MOON-TIDE_still-04.jpg}})\n\nPorque en el fondo, todos tenemos algo de Casandra. Todos y todas sentimos que, como Rubio, le avisábamos a la gente que algo iba a ocurrir aunque no nos oigan y quedemos como dementes. Pero al final siempre sucede que alguien dice «tenía razón…», y con la marea en baja y una luna roja podemos estar en paz con nuestro propio universo.\n\n![]({{INLINE_IMAGE:LUA-VERMELLA_RED-MOON-TIDE_still-05.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2449,
+      "title": "35º Festival de cine de Mar del Plata – Come True",
+      "slug": "35o-festival-de-cine-de-mar-del-plata-come-true",
+      "originalUrl": "https://elian.neftis.tv/cine/35o-festival-de-cine-de-mar-del-plata-come-true/",
+      "publishedAt": "2020-11-25T01:55:37.000Z",
+      "createdAt": "2020-11-25T01:55:37.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Anthony Scott Burns",
+          "slug": "anthony-scott-burns"
+        },
+        {
+          "name": "Come True",
+          "slug": "come-true"
+        },
+        {
+          "name": "festival de cine",
+          "slug": "festival-de-cine"
+        },
+        {
+          "name": "Festival de cine de Mar del Plata",
+          "slug": "festival-de-cine-de-mar-del-plata"
+        },
+        {
+          "name": "Mar del Plata",
+          "slug": "mar-del-plata"
+        }
+      ],
+      "description": "Trastornos del sueño, figuras siniestras, un mundo extraño y confuso y una protagonista femenina que tiene que salir de un círculo de ensoñación. Todo eso venido de la cabeza del director canadiense Anthony Scott Burns, que ya dirigió algunas cosas de género y además fue director de segunda unidad de The Prodigy (2019) y la…",
+      "cover": {
+        "filename": "thumbnails_MDQ-cometrue.jpg",
+        "localPath": "cms/data/uploads/batch-26/thumbnails_MDQ-cometrue.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/thumbnails_MDQ-cometrue.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnails_MDQ-cometrue.jpg",
+        "alt": "",
+        "bytes": 90682
+      },
+      "inlineImages": [
+        {
+          "filename": "COME-TRUE-2.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/COME-TRUE-2.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/COME-TRUE-2.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/COME-TRUE-2.jpg",
+          "bytes": 99352
+        },
+        {
+          "filename": "COME-TRUE-7.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/COME-TRUE-7.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/COME-TRUE-7.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/COME-TRUE-7.jpg",
+          "bytes": 77405
+        },
+        {
+          "filename": "COME-TRUE-3.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/COME-TRUE-3.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/COME-TRUE-3.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/COME-TRUE-3.jpg",
+          "bytes": 140693
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Trastornos del sueño, figuras siniestras, un mundo extraño y confuso y una protagonista femenina que tiene que salir de un círculo de ensoñación. Todo eso venido de la cabeza del director canadiense **Anthony Scott Burns**, que ya dirigió algunas cosas de género y además fue director de segunda unidad de *The Prodigy* (2019) y la adaptación del texto de **Stephen King**: *In Tall Grass* (2019), distribuida por *Netflix*. Esto es ***Come True***, otra de las películas dentro de Hora Cero.\n\n¿De qué va? Sueños oscuros preocupan a la adolescente rebelde Sarah. Con dificultades en la escuela y sin poder volver a casa, Sarah se siente aliviada de encontrar refugio en un estudio de sueño de la universidad. Con la esperanza de que esto finalmente la ayude a deshacerse de sus pesadillas, sin saberlo, se convierte en el canal hacia un nuevo y horrible descubrimiento.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/COME-TRUE-2.jpg)\n\nUna película oscura, no tanto por su tono o trama, sino porque básicamente está hiper sub-expuesta, lo que hace complicado entender lo que está pasando. Este es básicamente el eje de esta obra canadiense: elementos narrativos, visuales y sonoros que confunden, nos precisan activos, presentes. Pero tampoco la historia es demasiado complicada o enrevesada.\n\nLo que se cuenta sobre **Sarah** es bastante simple, incluso se adivina el final desde el minuto 20 si ya consumieron películas de este género como el falso documental *The Nightmare* (2015), la película rusa *Koma* (2019), la yanqui *Flatliners* (1990) o incluso la versión Argentina original de ésta última: *Alguien te está mirando* (1988).\n\nEsto se acompaña con sombras, una paleta azulada y que esconde todo, además de una música ominosa y gigantesca, al estilo **Christopher Nolan**, que se encuentra presente en todo momento hasta en los menos épicos del mundo. Esto agota y hace que todo se sienta más pretenciosa de lo que es.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/COME-TRUE-7.jpg)\n\nLos conceptos funcionan, y si alguien vivió esa sensación es cierto que puede llegar a empatizar y sentir terror. Esos seres oscuros que persiguen a nuestros protagonistas terminan siendo efectivos al no explicar tanto. No así ese plano final con un texto siendo absolutamente literal para exponer la vuelta de tuerca.\n\nEl mundo del espacio REM se siente algo desaprovechado, teniendo en cuenta todas las posibilidades narrativas y audiovisuales que propone un lugar así. Pero desde el inicio, todo parece achicarse, ir hacia las sombras y un sonido que molesta e incomoda.\n\nOtra obra más de un género no tan explorado, pero qué con grandes referentes se consolidó en el mundo del terror y el fantástico. Pero la posibilidad que Come True se nos olvidé al instante como los sueños al despertarnos es muy probable…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/COME-TRUE-3.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Trastornos del sueño, figuras siniestras, un mundo extraño y confuso y una protagonista femenina que tiene que salir de un círculo de ensoñación. Todo eso venido de la cabeza del director canadiense **Anthony Scott Burns**, que ya dirigió algunas cosas de género y además fue director de segunda unidad de *The Prodigy* (2019) y la adaptación del texto de **Stephen King**: *In Tall Grass* (2019), distribuida por *Netflix*. Esto es ***Come True***, otra de las películas dentro de Hora Cero.\n\n¿De qué va? Sueños oscuros preocupan a la adolescente rebelde Sarah. Con dificultades en la escuela y sin poder volver a casa, Sarah se siente aliviada de encontrar refugio en un estudio de sueño de la universidad. Con la esperanza de que esto finalmente la ayude a deshacerse de sus pesadillas, sin saberlo, se convierte en el canal hacia un nuevo y horrible descubrimiento.\n\n![]({{INLINE_IMAGE:COME-TRUE-2.jpg}})\n\nUna película oscura, no tanto por su tono o trama, sino porque básicamente está hiper sub-expuesta, lo que hace complicado entender lo que está pasando. Este es básicamente el eje de esta obra canadiense: elementos narrativos, visuales y sonoros que confunden, nos precisan activos, presentes. Pero tampoco la historia es demasiado complicada o enrevesada.\n\nLo que se cuenta sobre **Sarah** es bastante simple, incluso se adivina el final desde el minuto 20 si ya consumieron películas de este género como el falso documental *The Nightmare* (2015), la película rusa *Koma* (2019), la yanqui *Flatliners* (1990) o incluso la versión Argentina original de ésta última: *Alguien te está mirando* (1988).\n\nEsto se acompaña con sombras, una paleta azulada y que esconde todo, además de una música ominosa y gigantesca, al estilo **Christopher Nolan**, que se encuentra presente en todo momento hasta en los menos épicos del mundo. Esto agota y hace que todo se sienta más pretenciosa de lo que es.\n\n![]({{INLINE_IMAGE:COME-TRUE-7.jpg}})\n\nLos conceptos funcionan, y si alguien vivió esa sensación es cierto que puede llegar a empatizar y sentir terror. Esos seres oscuros que persiguen a nuestros protagonistas terminan siendo efectivos al no explicar tanto. No así ese plano final con un texto siendo absolutamente literal para exponer la vuelta de tuerca.\n\nEl mundo del espacio REM se siente algo desaprovechado, teniendo en cuenta todas las posibilidades narrativas y audiovisuales que propone un lugar así. Pero desde el inicio, todo parece achicarse, ir hacia las sombras y un sonido que molesta e incomoda.\n\nOtra obra más de un género no tan explorado, pero qué con grandes referentes se consolidó en el mundo del terror y el fantástico. Pero la posibilidad que Come True se nos olvidé al instante como los sueños al despertarnos es muy probable…\n\n![]({{INLINE_IMAGE:COME-TRUE-3.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2438,
+      "title": "35º Festival de cine de Mar del Plata – Historia de lo Oculto",
+      "slug": "35o-festival-de-cine-de-mar-del-plata-historia-de-lo-oculto",
+      "originalUrl": "https://elian.neftis.tv/cine/35o-festival-de-cine-de-mar-del-plata-historia-de-lo-oculto/",
+      "publishedAt": "2020-11-23T17:40:51.000Z",
+      "createdAt": "2020-11-23T17:40:51.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "cristian ponce",
+          "slug": "cristian-ponce"
+        },
+        {
+          "name": "festival de cine",
+          "slug": "festival-de-cine"
+        },
+        {
+          "name": "Festival de cine de Mar del Plata",
+          "slug": "festival-de-cine-de-mar-del-plata"
+        },
+        {
+          "name": "Historia de lo Oculto",
+          "slug": "historia-de-lo-oculto"
+        },
+        {
+          "name": "Mar del Plata",
+          "slug": "mar-del-plata"
+        }
+      ],
+      "description": "El primer largometraje de Cristian Ponce (luego de su paso en Historias Breves y en Netflix con La Frecuencia Kirlian) presenta dos grandes problemas a la hora de abordarlo: es casi imposible contar de qué va sin arruinarle a alguna sorpresa a quien va a entrar en ese universo, y además: requiere un observador atento,…",
+      "cover": {
+        "filename": "thumbnail-HDLO.jpg",
+        "localPath": "cms/data/uploads/batch-26/thumbnail-HDLO.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/thumbnail-HDLO.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail-HDLO.jpg",
+        "alt": "",
+        "bytes": 45438
+      },
+      "inlineImages": [
+        {
+          "filename": "HDLO-2.png",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/HDLO-2.png",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/HDLO-2.png",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/HDLO-2.png",
+          "bytes": 687579
+        },
+        {
+          "filename": "HDLO-3.png",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/HDLO-3.png",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/HDLO-3.png",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/HDLO-3.png",
+          "bytes": 792100
+        },
+        {
+          "filename": "HDLO-1.png",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/HDLO-1.png",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/HDLO-1.png",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/HDLO-1.png",
+          "bytes": 279594
+        },
+        {
+          "filename": "HDLO-5.png",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/HDLO-5.png",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/HDLO-5.png",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/HDLO-5.png",
+          "bytes": 631996
+        },
+        {
+          "filename": "HDLO-4.png",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/HDLO-4.png",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/HDLO-4.png",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/HDLO-4.png",
+          "bytes": 504597
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "El primer largometraje de **Cristian Ponce** (luego de su paso en *Historias Breves* y en **Netflix** con *La Frecuencia Kirlian*) presenta dos grandes problemas a la hora de abordarlo: es casi imposible contar de qué va sin arruinarle a alguna sorpresa a quien va a entrar en ese universo, y además: requiere un observador atento, activo, presente. Ergo, si vas a enfrentar ***Historia de lo Oculto*** (que está en la sección de Competencia Argentina) deberías: ir sin saber demasiado sobre que se trata y dejando de lado el celular y las historias de Instagram para entrar de lleno.\n\n¿De qué va? Es la última emisión de «60 Minutos Antes de la Medianoche», el programa periodístico más visto de la televisión. La estrella de la noche es Adrián Marcato, quien podría exponer una conspiración y vincular al gobierno con un aquelarre. Al mismo tiempo, un grupo de periodistas correrá contrarreloj para localizar un artículo que permitiría la confesión de Marcato al aire. Se valdrán de su oficio, pero también de métodos mucho menos habituales.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/HDLO-2.png)\n\n¿Entonces es una película sobre periodismo? Pues claro, con sus claras reminiscencias a *Todos los hombres del Presidente* (1976), HDLO (a partir de ahora usaré el acrónimo) es una clase sobre cómo hacer periodismo, como tener A y C pero que te falte B y cómo encontrar ese camino, esa historia. En tiempos donde un odiador serial se pone los domingos en la televisión abierta a explicarte «la realidad» con muñequitos, la película de Ponce termina siendo una carta de amor a un trabajo denostado y reformulado a la fuerza en tiempos de internet a base de *fake news*. Centrando su fuerza en esto, adquiere una voz de denuncia y a la vez compromiso con la realidad y la actualidad.\n\nPero la historia no atraviesa la actualidad, vive en una especie de 80´s ucrónicos en donde *ATC* no es LS82 ni es Canal 7, donde las Malvinas son Argentinas, y los teléfonos de Entel aún tienen problemas de señal. Tan antiguo, que la vida es en blanco y negro (quien haya visto la película entenderá…) y los valores son diferentes.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/HDLO-3.png)\n\nHDLO también es un thriller político, en donde un grupo de héroes y heroínas de la información real viven escondidos y amedrentados al intentar llevar luz a una conspiración en las altas esferas del poder político. Un poder político que podría o no estar relacionado con fuerzas de la oscuridad. Con efectivos golpes de guión y diálogos lacónicos que van construyendo una escalera hacia la luz (una luz roja), se van desenredando las hebras de un ovillo que sostiene **Adrián Marcato** (un genuino **Germán Baudino**) y que intenta sacar a nuestro héroes del laberinto donde un Minotauro Presidente de la Nación los persigue de cerca.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/HDLO-1.png)\n\nAdemás, es una película de género fantástico. Pero logrando mezclar tanto la magia como la ciencia ficción, ¿es un relato fantástico entonces? ¿Es una versión filosófica al estilo de *The Matrix* (1999)? ¿O es otra cosa? Sin lugar a dudas, HDLO se queda prendida en tu cabeza, y seguramente será caldo de cultivo para futuros estudios y discusiones. Pero lo más increíble, es que los elementos que coquetean con la fantasía podrían o no ser reales, podrían ser parte de una inducción alucinógena, ¿o será que estos procesos terminan abriendo los ojos a otros aspectos de la realidad?\n\nHDLO es también un manifiesto. Su director, fanático confeso de la película de los *Expedientes X* (*Fight the Future*, 1998) modifica el planteamiento de esa adaptación de la serie televisiva, en donde los villanos se preguntaban a propósito de **Fox Mulder**, el héroe de la historia: «¿Creen que es posible que un hombre pueda combatir al futuro?». En su primer largometraje termina discutiendo consigo mismo y llegando a una conclusión oscura y fatídica: «**Se acabó el futuro**«. En tiempos de posverdad, de fake news, de periodistas sin compromiso, de gente en el poder que busca su crecimiento propio y no el del pueblo, de los buenos siendo acallados… esa frase termina siendo demoledora.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/HDLO-5.png)\n\nBasada enteramente en el trabajo actoral (donde se destaca también **Nadia Lozano** como **María**), con un guión inteligente y preciso como los mecanismos de un reloj, una propuesta estética que escapa del artificio y el «miren que loco lo que puedo hacer», para ser una herramienta a pedido de la historia y un final increíble que demuele y resignifica todo lo visto con anterioridad (y que te requiere un segundo visionado), ***Historia de lo Oculto*** demuestra que no es necesario mucho dinero cuando hay ideas. Estaría bueno que el *INCAA* vea y aprenda de sus errores, que deje de lado la Productocracia, y confíe en nuevas voces.\n\nY esperemos pronto un especial de navidad con el universo compartido de *HDLO*, *La Frecuencia Kirlian* y *Ripio, Camionero y Detective*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/HDLO-4.png)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "El primer largometraje de **Cristian Ponce** (luego de su paso en *Historias Breves* y en **Netflix** con *La Frecuencia Kirlian*) presenta dos grandes problemas a la hora de abordarlo: es casi imposible contar de qué va sin arruinarle a alguna sorpresa a quien va a entrar en ese universo, y además: requiere un observador atento, activo, presente. Ergo, si vas a enfrentar ***Historia de lo Oculto*** (que está en la sección de Competencia Argentina) deberías: ir sin saber demasiado sobre que se trata y dejando de lado el celular y las historias de Instagram para entrar de lleno.\n\n¿De qué va? Es la última emisión de «60 Minutos Antes de la Medianoche», el programa periodístico más visto de la televisión. La estrella de la noche es Adrián Marcato, quien podría exponer una conspiración y vincular al gobierno con un aquelarre. Al mismo tiempo, un grupo de periodistas correrá contrarreloj para localizar un artículo que permitiría la confesión de Marcato al aire. Se valdrán de su oficio, pero también de métodos mucho menos habituales.\n\n![]({{INLINE_IMAGE:HDLO-2.png}})\n\n¿Entonces es una película sobre periodismo? Pues claro, con sus claras reminiscencias a *Todos los hombres del Presidente* (1976), HDLO (a partir de ahora usaré el acrónimo) es una clase sobre cómo hacer periodismo, como tener A y C pero que te falte B y cómo encontrar ese camino, esa historia. En tiempos donde un odiador serial se pone los domingos en la televisión abierta a explicarte «la realidad» con muñequitos, la película de Ponce termina siendo una carta de amor a un trabajo denostado y reformulado a la fuerza en tiempos de internet a base de *fake news*. Centrando su fuerza en esto, adquiere una voz de denuncia y a la vez compromiso con la realidad y la actualidad.\n\nPero la historia no atraviesa la actualidad, vive en una especie de 80´s ucrónicos en donde *ATC* no es LS82 ni es Canal 7, donde las Malvinas son Argentinas, y los teléfonos de Entel aún tienen problemas de señal. Tan antiguo, que la vida es en blanco y negro (quien haya visto la película entenderá…) y los valores son diferentes.\n\n![]({{INLINE_IMAGE:HDLO-3.png}})\n\nHDLO también es un thriller político, en donde un grupo de héroes y heroínas de la información real viven escondidos y amedrentados al intentar llevar luz a una conspiración en las altas esferas del poder político. Un poder político que podría o no estar relacionado con fuerzas de la oscuridad. Con efectivos golpes de guión y diálogos lacónicos que van construyendo una escalera hacia la luz (una luz roja), se van desenredando las hebras de un ovillo que sostiene **Adrián Marcato** (un genuino **Germán Baudino**) y que intenta sacar a nuestro héroes del laberinto donde un Minotauro Presidente de la Nación los persigue de cerca.\n\n![]({{INLINE_IMAGE:HDLO-1.png}})\n\nAdemás, es una película de género fantástico. Pero logrando mezclar tanto la magia como la ciencia ficción, ¿es un relato fantástico entonces? ¿Es una versión filosófica al estilo de *The Matrix* (1999)? ¿O es otra cosa? Sin lugar a dudas, HDLO se queda prendida en tu cabeza, y seguramente será caldo de cultivo para futuros estudios y discusiones. Pero lo más increíble, es que los elementos que coquetean con la fantasía podrían o no ser reales, podrían ser parte de una inducción alucinógena, ¿o será que estos procesos terminan abriendo los ojos a otros aspectos de la realidad?\n\nHDLO es también un manifiesto. Su director, fanático confeso de la película de los *Expedientes X* (*Fight the Future*, 1998) modifica el planteamiento de esa adaptación de la serie televisiva, en donde los villanos se preguntaban a propósito de **Fox Mulder**, el héroe de la historia: «¿Creen que es posible que un hombre pueda combatir al futuro?». En su primer largometraje termina discutiendo consigo mismo y llegando a una conclusión oscura y fatídica: «**Se acabó el futuro**«. En tiempos de posverdad, de fake news, de periodistas sin compromiso, de gente en el poder que busca su crecimiento propio y no el del pueblo, de los buenos siendo acallados… esa frase termina siendo demoledora.\n\n![]({{INLINE_IMAGE:HDLO-5.png}})\n\nBasada enteramente en el trabajo actoral (donde se destaca también **Nadia Lozano** como **María**), con un guión inteligente y preciso como los mecanismos de un reloj, una propuesta estética que escapa del artificio y el «miren que loco lo que puedo hacer», para ser una herramienta a pedido de la historia y un final increíble que demuele y resignifica todo lo visto con anterioridad (y que te requiere un segundo visionado), ***Historia de lo Oculto*** demuestra que no es necesario mucho dinero cuando hay ideas. Estaría bueno que el *INCAA* vea y aprenda de sus errores, que deje de lado la Productocracia, y confíe en nuevas voces.\n\nY esperemos pronto un especial de navidad con el universo compartido de *HDLO*, *La Frecuencia Kirlian* y *Ripio, Camionero y Detective*.\n\n![]({{INLINE_IMAGE:HDLO-4.png}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2429,
+      "title": "35º Festival de cine de Mar del Plata – Teddy",
+      "slug": "35o-festival-de-cine-de-mar-del-plata-teddy",
+      "originalUrl": "https://elian.neftis.tv/cine/35o-festival-de-cine-de-mar-del-plata-teddy/",
+      "publishedAt": "2020-11-22T19:27:27.000Z",
+      "createdAt": "2020-11-22T19:27:27.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "festival de cine",
+          "slug": "festival-de-cine"
+        },
+        {
+          "name": "Festival de cine de Mar del Plata",
+          "slug": "festival-de-cine-de-mar-del-plata"
+        },
+        {
+          "name": "Ludovic Boukherma",
+          "slug": "ludovic-boukherma"
+        },
+        {
+          "name": "Mar del Plata",
+          "slug": "mar-del-plata"
+        },
+        {
+          "name": "Teddy",
+          "slug": "teddy"
+        }
+      ],
+      "description": "En el Festival de Cine de Mar del Plata, siempre es menester prestar atención a Panorama – Hora Cero, para comprender que está pasando con el cine de género en el mundo. En este caso, y venida desde las costas galas una historia de licantropía made in Francia: Teddy, dirigida por Ludovic Boukherma. ¿De qué va? En…",
+      "cover": {
+        "filename": "thumbnail-teddy.jpg",
+        "localPath": "cms/data/uploads/batch-26/thumbnail-teddy.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/thumbnail-teddy.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail-teddy.jpg",
+        "alt": "",
+        "bytes": 90960
+      },
+      "inlineImages": [
+        {
+          "filename": "TEDDY_PHOTOGRAMME_00297842.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/TEDDY_PHOTOGRAMME_00297842.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/TEDDY_PHOTOGRAMME_00297842.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/TEDDY_PHOTOGRAMME_00297842.jpg",
+          "bytes": 143651
+        },
+        {
+          "filename": "TEDDY_PHOTOGRAMME_00193770.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/TEDDY_PHOTOGRAMME_00193770.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/TEDDY_PHOTOGRAMME_00193770.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/TEDDY_PHOTOGRAMME_00193770.jpg",
+          "bytes": 200847
+        },
+        {
+          "filename": "TEDDY_PHOTOGRAMME_00101751.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/TEDDY_PHOTOGRAMME_00101751.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/TEDDY_PHOTOGRAMME_00101751.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/TEDDY_PHOTOGRAMME_00101751.jpg",
+          "bytes": 110798
+        },
+        {
+          "filename": "TEDDY_PHOTOGRAMME_00186734.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/TEDDY_PHOTOGRAMME_00186734.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/TEDDY_PHOTOGRAMME_00186734.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/TEDDY_PHOTOGRAMME_00186734.jpg",
+          "bytes": 98286
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "En el Festival de Cine de Mar del Plata, siempre es menester prestar atención a Panorama – Hora Cero, para comprender que está pasando con el cine de género en el mundo. En este caso, y venida desde las costas galas una historia de licantropía *made in* Francia: ***Teddy***, dirigida por **Ludovic Boukherma**.\n\n¿De qué va? En los Pirineos, un lobo despierta la ira de los aldeanos. Teddy, de 19 años, sin diploma, vive con su tío adoptivo y trabaja en una sala de masajes. Su novia Rebecca pronto se graduará con un futuro brillante. Para ellos, les espera un verano normal. Pero una noche de luna llena, Teddy es arañado por una bestia desconocida. Las siguientes semanas, es atrapado por curiosos impulsos animales.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/TEDDY_PHOTOGRAMME_00297842.jpg)\n\n**Teddy** es más una *coming of age* que una película sobre hombres lobo. Todo se centra en el personaje del título (un cautivante **Anthony Bajon**) que intenta buscar su lugar en el mundo, desde un lugar cínico muy propio de la generación Z y viendo que todo se va desmoronando a su alrededor. Tiene un plan: tener su casa soñada y perfecta, pero para eso tiene que seguir viviendo con una familia disfuncional, y un trabajo que odia en donde enfrenta los embates sexuales de su jefa. Y siempre, el amor.\n\n**Rebecca** (**Christine Gautier**) es el centro del universo de Teddy, el único lugar donde no se siente perdido. Con ella vive sus expectativas, sus viajes alucinógenos y sus frustraciones. Pero hay una mentira entre ellos dos, y esa mentira es el catalizador para el gran final… un muy *Grand Guignol Finale*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/TEDDY_PHOTOGRAMME_00193770.jpg)\n\nMás amiga del hoy en boga «terror sofisticado», la película de Boukherma usa la licantropía como una forma de mostrar los cambios que Teddy atraviesa. Si cambia sus hábitos alimenticios, es por una razón de la historia, el crecimiento de las vellosidades responden también a situaciones personales que el personaje atraviesa y que sean parte de su transformación licantrópica es casi una excusa, un artificio.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/TEDDY_PHOTOGRAMME_00101751.jpg)\n\nY es al final donde ambos elementos convergen. Como una suerte de *Carrie* (1976), el personaje de Teddy se mete en un torbellino de emociones que lo llevan a la transformación final, a cambiar de piel, a enfrentarse a nuevos retos… pero sólo vemos la consecuencia, no llegamos a ser testigos de esa necesidad de liberar tensión que tenemos luego de acompañar al protagonista en su viaje. Nos cortan antes de que podamos acabar, y luego vamos directamente a la escena en donde nuestra pareja está tomando un vaso con algo mientras chequea las historias en Instagram. Podría ser la falta de la figura del lobo en todo su esplendor (si sos amante del género lo estás esperando), o también evitar hacerse cargo de lo sangriento. ¿Qué sentido tiene matar a mansalva como venganza y no ver eso? ¿Por qué no quedarse simplemente con lxs responsables de su dolor? Ese camino en el que fuimos testigos de la transformación de Teddy se trunca para poner fast forward y volver a esa instancia de «te estoy contando la historia de un chico y no de un lobo».\n\nDespués de varias frustraciones personales con este «terror sofisticado», este es solo otro escalón más. Pero con acento francés.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/TEDDY_PHOTOGRAMME_00186734.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "En el Festival de Cine de Mar del Plata, siempre es menester prestar atención a Panorama – Hora Cero, para comprender que está pasando con el cine de género en el mundo. En este caso, y venida desde las costas galas una historia de licantropía *made in* Francia: ***Teddy***, dirigida por **Ludovic Boukherma**.\n\n¿De qué va? En los Pirineos, un lobo despierta la ira de los aldeanos. Teddy, de 19 años, sin diploma, vive con su tío adoptivo y trabaja en una sala de masajes. Su novia Rebecca pronto se graduará con un futuro brillante. Para ellos, les espera un verano normal. Pero una noche de luna llena, Teddy es arañado por una bestia desconocida. Las siguientes semanas, es atrapado por curiosos impulsos animales.\n\n![]({{INLINE_IMAGE:TEDDY_PHOTOGRAMME_00297842.jpg}})\n\n**Teddy** es más una *coming of age* que una película sobre hombres lobo. Todo se centra en el personaje del título (un cautivante **Anthony Bajon**) que intenta buscar su lugar en el mundo, desde un lugar cínico muy propio de la generación Z y viendo que todo se va desmoronando a su alrededor. Tiene un plan: tener su casa soñada y perfecta, pero para eso tiene que seguir viviendo con una familia disfuncional, y un trabajo que odia en donde enfrenta los embates sexuales de su jefa. Y siempre, el amor.\n\n**Rebecca** (**Christine Gautier**) es el centro del universo de Teddy, el único lugar donde no se siente perdido. Con ella vive sus expectativas, sus viajes alucinógenos y sus frustraciones. Pero hay una mentira entre ellos dos, y esa mentira es el catalizador para el gran final… un muy *Grand Guignol Finale*.\n\n![]({{INLINE_IMAGE:TEDDY_PHOTOGRAMME_00193770.jpg}})\n\nMás amiga del hoy en boga «terror sofisticado», la película de Boukherma usa la licantropía como una forma de mostrar los cambios que Teddy atraviesa. Si cambia sus hábitos alimenticios, es por una razón de la historia, el crecimiento de las vellosidades responden también a situaciones personales que el personaje atraviesa y que sean parte de su transformación licantrópica es casi una excusa, un artificio.\n\n![]({{INLINE_IMAGE:TEDDY_PHOTOGRAMME_00101751.jpg}})\n\nY es al final donde ambos elementos convergen. Como una suerte de *Carrie* (1976), el personaje de Teddy se mete en un torbellino de emociones que lo llevan a la transformación final, a cambiar de piel, a enfrentarse a nuevos retos… pero sólo vemos la consecuencia, no llegamos a ser testigos de esa necesidad de liberar tensión que tenemos luego de acompañar al protagonista en su viaje. Nos cortan antes de que podamos acabar, y luego vamos directamente a la escena en donde nuestra pareja está tomando un vaso con algo mientras chequea las historias en Instagram. Podría ser la falta de la figura del lobo en todo su esplendor (si sos amante del género lo estás esperando), o también evitar hacerse cargo de lo sangriento. ¿Qué sentido tiene matar a mansalva como venganza y no ver eso? ¿Por qué no quedarse simplemente con lxs responsables de su dolor? Ese camino en el que fuimos testigos de la transformación de Teddy se trunca para poner fast forward y volver a esa instancia de «te estoy contando la historia de un chico y no de un lobo».\n\nDespués de varias frustraciones personales con este «terror sofisticado», este es solo otro escalón más. Pero con acento francés.\n\n![]({{INLINE_IMAGE:TEDDY_PHOTOGRAMME_00186734.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2419,
+      "title": "35º Festival de cine de Mar del Plata – Al morir la matineé (Red Screening)",
+      "slug": "35o-festival-de-cine-de-mar-del-plata-al-morir-la-matinee-red-screening",
+      "originalUrl": "https://elian.neftis.tv/cine/35o-festival-de-cine-de-mar-del-plata-al-morir-la-matinee-red-screening/",
+      "publishedAt": "2020-11-22T18:25:44.000Z",
+      "createdAt": "2020-11-22T18:25:44.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Al morir la matineé",
+          "slug": "al-morir-la-matinee"
+        },
+        {
+          "name": "Festival de cine de Mar del Plata",
+          "slug": "festival-de-cine-de-mar-del-plata"
+        },
+        {
+          "name": "Mar del Plata",
+          "slug": "mar-del-plata"
+        },
+        {
+          "name": "Maximiliano Contenti",
+          "slug": "maximiliano-contenti"
+        },
+        {
+          "name": "Red Screening",
+          "slug": "red-screening"
+        }
+      ],
+      "description": "Una de las películas más esperadas de este festival es sin dudas Al morir la matineé, una producción uruguaya (en co-producción con Argentina) con muchas luces de neón, «tá», sangre y ojos… muchos ojos. Dirigida por Maximiliano Contenti (mismo director de Muñeco viviente V, una película con mucho espíritu Farsa Producciones), estamos ante un espectáculo de…",
+      "cover": {
+        "filename": "thumbnail_AMLM.jpg",
+        "localPath": "cms/data/uploads/batch-26/thumbnail_AMLM.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/thumbnail_AMLM.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail_AMLM.jpg",
+        "alt": "",
+        "bytes": 42594
+      },
+      "inlineImages": [
+        {
+          "filename": "AMLM-STILL3.png",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/AMLM-STILL3.png",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/AMLM-STILL3.png",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/AMLM-STILL3.png",
+          "bytes": 779202
+        },
+        {
+          "filename": "STILL-AMLM-13.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/STILL-AMLM-13.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/STILL-AMLM-13.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/STILL-AMLM-13.jpg",
+          "bytes": 111928
+        },
+        {
+          "filename": "STILL-AMLM-6.png",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/STILL-AMLM-6.png",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/STILL-AMLM-6.png",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/STILL-AMLM-6.png",
+          "bytes": 879137
+        },
+        {
+          "filename": "STILL-TOMAS.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/11/STILL-TOMAS.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/STILL-TOMAS.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/STILL-TOMAS.jpg",
+          "bytes": 93741
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Una de las películas más esperadas de este festival es sin dudas ***Al morir la matineé***, una producción uruguaya (en co-producción con Argentina) con muchas luces de neón, «tá», sangre y ojos… muchos ojos. Dirigida por **Maximiliano Contenti** (mismo director de *Muñeco viviente V*, una película con mucho espíritu **Farsa Producciones**), estamos ante un espectáculo de amor al cine, con muchas referencias al slasher de los 80s, pero también a una suerte de cine de nostalgia que está siendo desarrollado en todas las latitudes.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/AMLM-STILL3.png)\n\n¿De qué va? Montevideo, 1993. Una noche tormentosa en el “Cine Opera”. Durante la proyección de una película de terror italiana, un hombre particularmente sospechoso ingresa a esta proyección de matinée poco concurrida. Ana, la hija del proyeccionista, queda a cargo de la última función, tomando el lugar de su padre sólo por esta noche. En la oscuridad de la sala, los espectadores comienzan a caer en las manos de este hombre. El astuto asesino logra hacer del propio cine un callejón sin salida. Ana, desde la sala de proyección, se da cuenta de que algo fuera de lo normal sucede; teniendo que enfrentarse a situaciones extremas para salvar su vida, la de los espectadores, y evitar que se realice una masacre sangrienta.\n\nEstamos frente a un cine claramente *explotation*, que se encarga de mezclar elementos para encontrar un sabor único y extraño. Un poco de *Mirada de Cristal* (2017, **Ezequiel Endelman y Leandro Montejano**), otro poco de **Jason Voorhees** y una pizca de *Cinema Paradiso* (1988). Aderezar con sangre y ojos a gusto y ¡voilá!\n\nTodo destila sabor a amor por el cine, desde la búsqueda de potenciar los espacios de una sala que termina siendo gigantesca y llena de recovecos, un preciso trabajo del color y sus paletas, una música que va de la mano con lo que se cuenta, y de una época… una época donde no se buscaban los nombres de las actrices en *imdb*, se fumaba mucho, y los teléfonos sólo eran de pared.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/STILL-AMLM-13.jpg)\n\nEn un inicio espectacular, con una atmósfera lluviosa y húmeda que recuerda a *Blade Runner* (1982) se van asentado las bases de quienes van a habitar la trama. Lamentablemente, aquí radica para mí uno de los problemas de la película: a pesar de tomarse un tiempo con cada uno, no se terminan de definir o generar empatía. Exceptuando la muerte de uno de los personajes que creíamos protagonista, el resto de las muertes producen poco impacto al no conectar con cada uno de lxs fallecidxs; pero esto es algo común en el cine slasher, así que podríamos sentar las dudas de una posible búsqueda. Luego, el uso de la cámara lenta no termina de ser funcional nunca a lo que se cuenta, pareciendo más un artificio que algo aplicado a la historia.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/STILL-AMLM-6.png)\n\nLas muertes son todas sorprendentes y directas. No se escatima en sangre y se agradece que las protagonistas femeninas no apliquen solo como *scream queens*, sino que también pateen culos. Aunque en un momento el ritmo baja y la película decae, sólo hace falta llegar a la secuencia final con el poster de fondo de *Plaga Zombie*, y ese homenaje a una de las escenas más conocidas del cine (en su tríptico *Acorazado Potemkin / Los Intocables / La Pistola Desnuda 33 1/3*) en su versión uruguaya y asquerosa para irse con una sonrisa en el rostro rememorando esos viejos tiempos en el videoclub devolviendo la película del asesino de la semana. ¡Y sin olvidarse de rebobinar!\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/STILL-TOMAS.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Una de las películas más esperadas de este festival es sin dudas ***Al morir la matineé***, una producción uruguaya (en co-producción con Argentina) con muchas luces de neón, «tá», sangre y ojos… muchos ojos. Dirigida por **Maximiliano Contenti** (mismo director de *Muñeco viviente V*, una película con mucho espíritu **Farsa Producciones**), estamos ante un espectáculo de amor al cine, con muchas referencias al slasher de los 80s, pero también a una suerte de cine de nostalgia que está siendo desarrollado en todas las latitudes.\n\n![]({{INLINE_IMAGE:AMLM-STILL3.png}})\n\n¿De qué va? Montevideo, 1993. Una noche tormentosa en el “Cine Opera”. Durante la proyección de una película de terror italiana, un hombre particularmente sospechoso ingresa a esta proyección de matinée poco concurrida. Ana, la hija del proyeccionista, queda a cargo de la última función, tomando el lugar de su padre sólo por esta noche. En la oscuridad de la sala, los espectadores comienzan a caer en las manos de este hombre. El astuto asesino logra hacer del propio cine un callejón sin salida. Ana, desde la sala de proyección, se da cuenta de que algo fuera de lo normal sucede; teniendo que enfrentarse a situaciones extremas para salvar su vida, la de los espectadores, y evitar que se realice una masacre sangrienta.\n\nEstamos frente a un cine claramente *explotation*, que se encarga de mezclar elementos para encontrar un sabor único y extraño. Un poco de *Mirada de Cristal* (2017, **Ezequiel Endelman y Leandro Montejano**), otro poco de **Jason Voorhees** y una pizca de *Cinema Paradiso* (1988). Aderezar con sangre y ojos a gusto y ¡voilá!\n\nTodo destila sabor a amor por el cine, desde la búsqueda de potenciar los espacios de una sala que termina siendo gigantesca y llena de recovecos, un preciso trabajo del color y sus paletas, una música que va de la mano con lo que se cuenta, y de una época… una época donde no se buscaban los nombres de las actrices en *imdb*, se fumaba mucho, y los teléfonos sólo eran de pared.\n\n![]({{INLINE_IMAGE:STILL-AMLM-13.jpg}})\n\nEn un inicio espectacular, con una atmósfera lluviosa y húmeda que recuerda a *Blade Runner* (1982) se van asentado las bases de quienes van a habitar la trama. Lamentablemente, aquí radica para mí uno de los problemas de la película: a pesar de tomarse un tiempo con cada uno, no se terminan de definir o generar empatía. Exceptuando la muerte de uno de los personajes que creíamos protagonista, el resto de las muertes producen poco impacto al no conectar con cada uno de lxs fallecidxs; pero esto es algo común en el cine slasher, así que podríamos sentar las dudas de una posible búsqueda. Luego, el uso de la cámara lenta no termina de ser funcional nunca a lo que se cuenta, pareciendo más un artificio que algo aplicado a la historia.\n\n![]({{INLINE_IMAGE:STILL-AMLM-6.png}})\n\nLas muertes son todas sorprendentes y directas. No se escatima en sangre y se agradece que las protagonistas femeninas no apliquen solo como *scream queens*, sino que también pateen culos. Aunque en un momento el ritmo baja y la película decae, sólo hace falta llegar a la secuencia final con el poster de fondo de *Plaga Zombie*, y ese homenaje a una de las escenas más conocidas del cine (en su tríptico *Acorazado Potemkin / Los Intocables / La Pistola Desnuda 33 1/3*) en su versión uruguaya y asquerosa para irse con una sonrisa en el rostro rememorando esos viejos tiempos en el videoclub devolviendo la película del asesino de la semana. ¡Y sin olvidarse de rebobinar!\n\n![]({{INLINE_IMAGE:STILL-TOMAS.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2407,
+      "title": "Los que vuelven: Todo cine es político",
+      "slug": "los-que-vuelven-todo-cine-es-politico",
+      "originalUrl": "https://elian.neftis.tv/cine/los-que-vuelven-todo-cine-es-politico/",
+      "publishedAt": "2020-10-02T14:45:51.000Z",
+      "createdAt": "2020-10-02T14:45:51.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "cine argentino",
+          "slug": "cine-argentino"
+        },
+        {
+          "name": "cine argentino independiente",
+          "slug": "cine-argentino-independiente"
+        },
+        {
+          "name": "la vuelta del malon",
+          "slug": "la-vuelta-del-malon"
+        },
+        {
+          "name": "laura casabe",
+          "slug": "laura-casabe"
+        },
+        {
+          "name": "los que vuelven",
+          "slug": "los-que-vuelven"
+        },
+        {
+          "name": "Tamae Garateguy",
+          "slug": "tamae-garateguy"
+        },
+        {
+          "name": "zombies",
+          "slug": "zombies"
+        }
+      ],
+      "description": "Laura Casabé dirigió su primer largometraje autofinanciado El Hada buena, una fábula peronista en 2009 (luego de varios años de idas y vueltas para poder finalizarlo) y en el 2016 con el apoyo del INCAA filmó La valija de Benavidez, alcanzando ese camino virtuoso de los directores independientes que llegan a las salas de cine comerciales…",
+      "cover": {
+        "filename": "LQV_thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-26/LQV_thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/10/LQV_thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/LQV_thumbnail.jpg",
+        "alt": "",
+        "bytes": 172817
+      },
+      "inlineImages": [
+        {
+          "filename": "LQV-new3.jpeg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/10/LQV-new3.jpeg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/LQV-new3.jpeg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/LQV-new3.jpeg",
+          "bytes": 34536
+        },
+        {
+          "filename": "LQV_STILL4-prensa.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/10/LQV_STILL4-prensa.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/LQV_STILL4-prensa.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/LQV_STILL4-prensa.jpg",
+          "bytes": 66308
+        },
+        {
+          "filename": "LQV_STILL1-prensa.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/10/LQV_STILL1-prensa.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/LQV_STILL1-prensa.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/LQV_STILL1-prensa.jpg",
+          "bytes": 253328
+        },
+        {
+          "filename": "LQV_STILL3-prensa.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/10/LQV_STILL3-prensa.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/LQV_STILL3-prensa.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/LQV_STILL3-prensa.jpg",
+          "bytes": 69184
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "**Laura Casabé** dirigió su primer largometraje autofinanciado *El Hada buena, una fábula peronista* en 2009 (luego de varios años de idas y vueltas para poder finalizarlo) y en el 2016 con el apoyo del INCAA filmó *La valija de Benavidez*, alcanzando ese camino virtuoso de los directores independientes que llegan a las salas de cine comerciales (además de Netflix). En el medio, entre delirios de la Plop!, hizo un cortometraje que fue galardonado en diferentes festivales: *La vuelta del Malón*, una suerte de mezcla del cine de zombies con las cuestiones de la otredad indígena. Ese corto, basado en la obra de **Angel de La Valle** de 1892 se siguió gestando en la cabeza de la directora, lo que nos trae a ***Los que vuelven***.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/LQV-new3.jpeg)\n\nAmérica del Sur, 1919. Los guaraníes fueron asesinados, desterrados o reducidos a servidumbre. **Julia**, esposa de **Mariano**, un terrateniente yerbatero, concibe a su tercer hijo muerto. Desesperada, le ruega a **Kerana**, su criada indígena, que lo traiga de vuelta a la vida. La criatura vuelve. Pero no vuelve sola.\n\nLa cuestión de género siempre está presente en la obra de Casabé, así que leyendo la sinopsis por arriba entenderíamos que el largometraje mantiene las bases del corto que vio nacer la idea: un abrazo (manteniendo distancia social hoy) con el cine de **George Romero**, con muertos volviendo a la vida para representar una idea política específica escondida entre los intersticios del género fantástico. Un clásico de cada década, desde la guerra fría, hasta la era de la sobre-información. Pero es un poco más que eso… ***Los que vuelven*** discute sobre la otredad, sobre la idea del indígena como servidumbre, la barbarie contra la civilización, el rol de la mujer, la concentración del poder en pocos, la xenofobia, y el miedo a perder a quienes más amamos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/LQV_STILL4-prensa.jpg)\n\n¿Hay zombies? Sí, más en línea con *White Zombie* que con lo propuesto por Romero; no hay un chamán que convoque a estas almas, podría ser una diosa o directamente la Madre Tierra. Pero esa es la excusa argumental, la razón por la que los indios comienzan a emigrar de los campos de yerba hacia la profundidad de la selva, el miedo primigenio a vientos de cambios que ven que se avecinan. Y claro, los terratenientes blancos y heterosexuales no quieren perder a sus sirvientes, aquellos que hacen el trabajo real.\n\nY hay una mujer deseseperada, Julia (**María Soldi**), que tiene un hijo pero ve truncada la posibilidad de tener un segundo. Y ante la tragedia de otro hijo no-nato decide refugiarse en la magia, trayendo consecuencias devastadoras para su círculo. A destacar el trabajo de actuación con figuras no tan reconocibles de primera mano, pero con mucha experiencia y oficio que acompañan y potencian el relato, haciéndonos sentir que hay verdad en lo que se cuenta. Y la selva, ese espacio que se termina convirtiendo en un protagonista más.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/LQV_STILL1-prensa.jpg)\n\nComo todo inconsciente colectivo, hay una suerte de hilo rojo invisible que va uniendo obras contemporáneas, y ***Los que vuelven*** tiene un hipervínculo con *Las Furias*, película de **Tamae Garateguy** que abordaba temas muy similares en diferentes épocas. Y no sorprende que esas voces, esa necesidad de traer desde los márgenes temas como el rol de la mujer, los lugares de privilegios de los hombres heterosexuales y blancos, la persecución histórica a los pueblos originarios, la decisión de la mujer sobre la maternidad, y otros temas que se encuentran en discusión en la agenda actual venga de dos mujeres con fuerza y algunos largometrajes encima como directoras.\n\nPorqué tanto en cultura como en la sociedad, todo cine también es político.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/LQV_STILL3-prensa.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "**Laura Casabé** dirigió su primer largometraje autofinanciado *El Hada buena, una fábula peronista* en 2009 (luego de varios años de idas y vueltas para poder finalizarlo) y en el 2016 con el apoyo del INCAA filmó *La valija de Benavidez*, alcanzando ese camino virtuoso de los directores independientes que llegan a las salas de cine comerciales (además de Netflix). En el medio, entre delirios de la Plop!, hizo un cortometraje que fue galardonado en diferentes festivales: *La vuelta del Malón*, una suerte de mezcla del cine de zombies con las cuestiones de la otredad indígena. Ese corto, basado en la obra de **Angel de La Valle** de 1892 se siguió gestando en la cabeza de la directora, lo que nos trae a ***Los que vuelven***.\n\n![]({{INLINE_IMAGE:LQV-new3.jpeg}})\n\nAmérica del Sur, 1919. Los guaraníes fueron asesinados, desterrados o reducidos a servidumbre. **Julia**, esposa de **Mariano**, un terrateniente yerbatero, concibe a su tercer hijo muerto. Desesperada, le ruega a **Kerana**, su criada indígena, que lo traiga de vuelta a la vida. La criatura vuelve. Pero no vuelve sola.\n\nLa cuestión de género siempre está presente en la obra de Casabé, así que leyendo la sinopsis por arriba entenderíamos que el largometraje mantiene las bases del corto que vio nacer la idea: un abrazo (manteniendo distancia social hoy) con el cine de **George Romero**, con muertos volviendo a la vida para representar una idea política específica escondida entre los intersticios del género fantástico. Un clásico de cada década, desde la guerra fría, hasta la era de la sobre-información. Pero es un poco más que eso… ***Los que vuelven*** discute sobre la otredad, sobre la idea del indígena como servidumbre, la barbarie contra la civilización, el rol de la mujer, la concentración del poder en pocos, la xenofobia, y el miedo a perder a quienes más amamos.\n\n![]({{INLINE_IMAGE:LQV_STILL4-prensa.jpg}})\n\n¿Hay zombies? Sí, más en línea con *White Zombie* que con lo propuesto por Romero; no hay un chamán que convoque a estas almas, podría ser una diosa o directamente la Madre Tierra. Pero esa es la excusa argumental, la razón por la que los indios comienzan a emigrar de los campos de yerba hacia la profundidad de la selva, el miedo primigenio a vientos de cambios que ven que se avecinan. Y claro, los terratenientes blancos y heterosexuales no quieren perder a sus sirvientes, aquellos que hacen el trabajo real.\n\nY hay una mujer deseseperada, Julia (**María Soldi**), que tiene un hijo pero ve truncada la posibilidad de tener un segundo. Y ante la tragedia de otro hijo no-nato decide refugiarse en la magia, trayendo consecuencias devastadoras para su círculo. A destacar el trabajo de actuación con figuras no tan reconocibles de primera mano, pero con mucha experiencia y oficio que acompañan y potencian el relato, haciéndonos sentir que hay verdad en lo que se cuenta. Y la selva, ese espacio que se termina convirtiendo en un protagonista más.\n\n![]({{INLINE_IMAGE:LQV_STILL1-prensa.jpg}})\n\nComo todo inconsciente colectivo, hay una suerte de hilo rojo invisible que va uniendo obras contemporáneas, y ***Los que vuelven*** tiene un hipervínculo con *Las Furias*, película de **Tamae Garateguy** que abordaba temas muy similares en diferentes épocas. Y no sorprende que esas voces, esa necesidad de traer desde los márgenes temas como el rol de la mujer, los lugares de privilegios de los hombres heterosexuales y blancos, la persecución histórica a los pueblos originarios, la decisión de la mujer sobre la maternidad, y otros temas que se encuentran en discusión en la agenda actual venga de dos mujeres con fuerza y algunos largometrajes encima como directoras.\n\nPorqué tanto en cultura como en la sociedad, todo cine también es político.\n\n![]({{INLINE_IMAGE:LQV_STILL3-prensa.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2342,
+      "title": "Una chica invisible: un mundo mágico para gente regular",
+      "slug": "una-chica-invisible-un-mundo-magico-para-gente-regular",
+      "originalUrl": "https://elian.neftis.tv/cine/una-chica-invisible-un-mundo-magico-para-gente-regular/",
+      "publishedAt": "2020-08-12T23:55:59.000Z",
+      "createdAt": "2020-08-12T23:55:59.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Andrea Carballo",
+          "slug": "andrea-carballo"
+        },
+        {
+          "name": "Francisco Bendomir",
+          "slug": "francisco-bendomir"
+        },
+        {
+          "name": "Javier de Pietro",
+          "slug": "javier-de-pietro"
+        },
+        {
+          "name": "Lola Ahumada",
+          "slug": "lola-ahumada"
+        },
+        {
+          "name": "Pablo Greco",
+          "slug": "pablo-greco"
+        },
+        {
+          "name": "Una Chica Invisible",
+          "slug": "una-chica-invisible"
+        }
+      ],
+      "description": "Reza Jorge Drexler en su tema La infidelidad en la era de la informática: Y la obsesión desencripta en lo críptico Viola lo mágico, vence a la máquina Y tarde o temprano nada es secreto En los vericuetos de la informática Y algo de eso hay en la ópera prima de Francisco Bendomir, Una Chica…",
+      "cover": {
+        "filename": "thumbnail_uci.jpg",
+        "localPath": "cms/data/uploads/batch-26/thumbnail_uci.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/08/thumbnail_uci.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail_uci.jpg",
+        "alt": "",
+        "bytes": 101928
+      },
+      "inlineImages": [
+        {
+          "filename": "unachicainvisible-still-03.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/08/unachicainvisible-still-03.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/unachicainvisible-still-03.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/unachicainvisible-still-03.jpg",
+          "bytes": 67998
+        },
+        {
+          "filename": "unachicainvisible-still-02.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/08/unachicainvisible-still-02.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/unachicainvisible-still-02.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/unachicainvisible-still-02.jpg",
+          "bytes": 111196
+        },
+        {
+          "filename": "unachicainvisible-still-09.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/08/unachicainvisible-still-09.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/unachicainvisible-still-09.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/unachicainvisible-still-09.jpg",
+          "bytes": 118309
+        },
+        {
+          "filename": "poster-unachicainvisible-andrea.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/08/poster-unachicainvisible-andrea.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/poster-unachicainvisible-andrea.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-26/poster-unachicainvisible-andrea.jpg",
+          "bytes": 388563
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Reza **Jorge Drexler** en su tema *La infidelidad en la era de la informática*:"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Y la obsesión desencripta en lo críptico\n\nViola lo mágico, vence a la máquina\n\nY tarde o temprano nada es secreto\n\nEn los vericuetos de la informática"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Y algo de eso hay en la ópera prima de **Francisco Bendomir**, ***Una Chica Invisible***.\n\n*Desentramemos* la trama y entremos en la sinopsis, en lo que vende el poster y el trailer: Un hacker a sueldo instala cámaras ocultas en el departamento de una actriz que decide suicidarse al descubrir que la peor audición de su vida se viralizó en YouTube.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/unachicainvisible-still-03.jpg)\n\nO sea, estaríamos frente a un drama sobre los límites de la privacidad en los tiempos de redes sociales y hackers, de la viralización de los contenidos sin consentimiento, sobre cómo retirarle el velo de lo secreto a algo que es nuestro. Sí, un poco de eso hay… pero tampoco es el centro.\n\nComo en la letra del tema musical, todo se vuelve un vericueto, todo se comienza multiplicar como una suerte de algoritmo algo torpe pero con buenas intenciones. ***Una Chica Invisible*** es en realidad la historia de un padre soltero y joven, muy pajero, que trabaja arreglando PCs y tiene una hija de once años que peca del virus de las películas de Hollywood: niñes que actúan como adultos. **Daniel (Javier de Pietro)** nuestro protagonista, cuando arranca el relato, es enviado a espiar la computadora de **Andrea (Andrea Carballo)**, una actriz que busca triunfar y que está en una relación tóxica y desvencijada con **Mauro (Pablo Greco)**, un conflictivo pasivo-agresivo de aquellos que le pide el favor a Daniel de tener acceso a la privacidad de su (ahora ex) pareja.\n\nEn el medio de esto, sin saber porqué, se viraliza un video de un casting de Andrea donde termina vomitando como si fuese una de las chicas de *Pitch Perfect* (sorry not sorry por la referencia). Esto la lleva separarse de Mauro, y en una noche de depresión clavarse más pastillas que Esmeralda Mitre, pero es detenida por Daniel desde la clandestinidad de la virtualidad, convenciéndola que no se encuentra sola. Y si ahí la obsesión desencripta lo críptico, la magia hace su aparición.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/unachicainvisible-still-02.jpg)\n\nPorque también es la historia de **Juana (Lola Ahumada)**, una nena de 11 años que viraliza un video suyo clavándose un cuchillo y que tiene que lidiar con un padre sobrepasado y pajero, mientras consume un manga que lleva el título de la película. Ella, una chica que ya vimos en varias películas de género en nuestro país y que se configura con un futuro prometedor, será el centro del relato y parte fundamental del cierre del conflicto, a pesar de estar siempre en la puerta viendo al resto jugar.\n\n¿Confundidos y confundidas? ¿Si? Entonces van bien. El mundo que propone Bendomir es extraño, los planos tienen un trabajo espectacular de luz y composición, aunque abusan de una repetición que parece ser parte de la propuesta estética, pero permite adivinarlos antes que aparezcan y le pegan en contra a la búsqueda que parece tener de un relato donde cualquier cosa puede pasar. El trabajo actoral es deparejo, Andrea Carballo vuelve a repetir esa rigidez en los gestos y los acentos que vimos en el corto viral *Ni una sola palabra de amor (2013)*, Javier de Pietro no termina de definir si busca ser un pende-viejo o sólo un ser apático, y cuando tiene que putear produce bastante cringe. De Pablo Greco vemos poco, y tampoco brilla porque el relato no se lo pide… ahora, Lola Ahumada parece ser la única que entendió a la perfección el tono. Su «naturalidad», su decir, su *timing*, permiten reforzar ese clima enrarecido de incomodidad y humor que potencian las líneas de diálogo que parecen salir de un soliloquio del director de *The Room (2003)*. Sin lugar a dudas, ella es la que mas brilla y mejor sale parada en el total, quizás porque el espíritu jovial, cercano a la cultura oriental (lo vemos en su forma de vestir) que tiene la película marida mejor con su edad.\n\nY luego hay preguntas que no encontrarán respuestas **SPOILERS ALERT**: ¿la obsesión de Daniel viene de antes y JUSTO JUSTO JUSTO -sic *Te lo Resumo Así Nomás*– se encuentra con Mauro que le pide espiar a esa mujer en particular? ¿Cómo se entera Andrea dónde vive Daniel y porqué es la primera persona en la que piensa como responsable? ¿No piensa en Mauro? ¿Cómo se entera Juana de lo que hacía su padre con las cámaras? ¿A qué va la historia del indigente que para en el kiosco de Mauro? ¿Por qué tanto *product placement*? **FIN DEL ESPACIO SPOILER**\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/unachicainvisible-still-09.jpg)\n\n***Una Chica Invisible*** es un experimento con muy buenas intenciones y grandes aciertos. Al ser ópera prima también algunas incongruencias, pero la práctica hace al maestro y todes sabemos que tarde o temprano nada es secreto en el mundo del cine. Se huelen las intenciones de un espíritu lúdico y más musical, y se agradece el juego estético en los planos y en una secuencia animada. Es llamativo que, a pesar de no haber sido realizada durante la pandemia responda a esa urgencia de les realizadorxs de hablar sobre las pantallas y la forma de comunicarnos. Sin olvidarnos que en la era de la informática nadie es invisible, aunque lo quiera.\n\nSalvo que te caiga un rayo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/poster-unachicainvisible-andrea.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Reza **Jorge Drexler** en su tema *La infidelidad en la era de la informática*:"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Y la obsesión desencripta en lo críptico\n\nViola lo mágico, vence a la máquina\n\nY tarde o temprano nada es secreto\n\nEn los vericuetos de la informática"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Y algo de eso hay en la ópera prima de **Francisco Bendomir**, ***Una Chica Invisible***.\n\n*Desentramemos* la trama y entremos en la sinopsis, en lo que vende el poster y el trailer: Un hacker a sueldo instala cámaras ocultas en el departamento de una actriz que decide suicidarse al descubrir que la peor audición de su vida se viralizó en YouTube.\n\n![]({{INLINE_IMAGE:unachicainvisible-still-03.jpg}})\n\nO sea, estaríamos frente a un drama sobre los límites de la privacidad en los tiempos de redes sociales y hackers, de la viralización de los contenidos sin consentimiento, sobre cómo retirarle el velo de lo secreto a algo que es nuestro. Sí, un poco de eso hay… pero tampoco es el centro.\n\nComo en la letra del tema musical, todo se vuelve un vericueto, todo se comienza multiplicar como una suerte de algoritmo algo torpe pero con buenas intenciones. ***Una Chica Invisible*** es en realidad la historia de un padre soltero y joven, muy pajero, que trabaja arreglando PCs y tiene una hija de once años que peca del virus de las películas de Hollywood: niñes que actúan como adultos. **Daniel (Javier de Pietro)** nuestro protagonista, cuando arranca el relato, es enviado a espiar la computadora de **Andrea (Andrea Carballo)**, una actriz que busca triunfar y que está en una relación tóxica y desvencijada con **Mauro (Pablo Greco)**, un conflictivo pasivo-agresivo de aquellos que le pide el favor a Daniel de tener acceso a la privacidad de su (ahora ex) pareja.\n\nEn el medio de esto, sin saber porqué, se viraliza un video de un casting de Andrea donde termina vomitando como si fuese una de las chicas de *Pitch Perfect* (sorry not sorry por la referencia). Esto la lleva separarse de Mauro, y en una noche de depresión clavarse más pastillas que Esmeralda Mitre, pero es detenida por Daniel desde la clandestinidad de la virtualidad, convenciéndola que no se encuentra sola. Y si ahí la obsesión desencripta lo críptico, la magia hace su aparición.\n\n![]({{INLINE_IMAGE:unachicainvisible-still-02.jpg}})\n\nPorque también es la historia de **Juana (Lola Ahumada)**, una nena de 11 años que viraliza un video suyo clavándose un cuchillo y que tiene que lidiar con un padre sobrepasado y pajero, mientras consume un manga que lleva el título de la película. Ella, una chica que ya vimos en varias películas de género en nuestro país y que se configura con un futuro prometedor, será el centro del relato y parte fundamental del cierre del conflicto, a pesar de estar siempre en la puerta viendo al resto jugar.\n\n¿Confundidos y confundidas? ¿Si? Entonces van bien. El mundo que propone Bendomir es extraño, los planos tienen un trabajo espectacular de luz y composición, aunque abusan de una repetición que parece ser parte de la propuesta estética, pero permite adivinarlos antes que aparezcan y le pegan en contra a la búsqueda que parece tener de un relato donde cualquier cosa puede pasar. El trabajo actoral es deparejo, Andrea Carballo vuelve a repetir esa rigidez en los gestos y los acentos que vimos en el corto viral *Ni una sola palabra de amor (2013)*, Javier de Pietro no termina de definir si busca ser un pende-viejo o sólo un ser apático, y cuando tiene que putear produce bastante cringe. De Pablo Greco vemos poco, y tampoco brilla porque el relato no se lo pide… ahora, Lola Ahumada parece ser la única que entendió a la perfección el tono. Su «naturalidad», su decir, su *timing*, permiten reforzar ese clima enrarecido de incomodidad y humor que potencian las líneas de diálogo que parecen salir de un soliloquio del director de *The Room (2003)*. Sin lugar a dudas, ella es la que mas brilla y mejor sale parada en el total, quizás porque el espíritu jovial, cercano a la cultura oriental (lo vemos en su forma de vestir) que tiene la película marida mejor con su edad.\n\nY luego hay preguntas que no encontrarán respuestas **SPOILERS ALERT**: ¿la obsesión de Daniel viene de antes y JUSTO JUSTO JUSTO -sic *Te lo Resumo Así Nomás*– se encuentra con Mauro que le pide espiar a esa mujer en particular? ¿Cómo se entera Andrea dónde vive Daniel y porqué es la primera persona en la que piensa como responsable? ¿No piensa en Mauro? ¿Cómo se entera Juana de lo que hacía su padre con las cámaras? ¿A qué va la historia del indigente que para en el kiosco de Mauro? ¿Por qué tanto *product placement*? **FIN DEL ESPACIO SPOILER**\n\n![]({{INLINE_IMAGE:unachicainvisible-still-09.jpg}})\n\n***Una Chica Invisible*** es un experimento con muy buenas intenciones y grandes aciertos. Al ser ópera prima también algunas incongruencias, pero la práctica hace al maestro y todes sabemos que tarde o temprano nada es secreto en el mundo del cine. Se huelen las intenciones de un espíritu lúdico y más musical, y se agradece el juego estético en los planos y en una secuencia animada. Es llamativo que, a pesar de no haber sido realizada durante la pandemia responda a esa urgencia de les realizadorxs de hablar sobre las pantallas y la forma de comunicarnos. Sin olvidarnos que en la era de la informática nadie es invisible, aunque lo quiera.\n\nSalvo que te caiga un rayo.\n\n![]({{INLINE_IMAGE:poster-unachicainvisible-andrea.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2375,
+      "title": "The Prophecy Saga: Christopher Walken contra los ángeles",
+      "slug": "the-prophecy-saga-christopher-walken-contra-los-angeles",
+      "originalUrl": "https://elian.neftis.tv/cine/the-prophecy-saga-christopher-walken-contra-los-angeles/",
+      "publishedAt": "2020-07-25T15:40:10.000Z",
+      "createdAt": "2020-07-25T15:40:10.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "The Prophecy Saga: Christopher Walken contra los ángeles En 1995 se estrenó una película oscura y rara que contaba una guerra entre ángeles, interpretada por Christopher Walken, Eric Stolz, Elias Koteas, Virginia Madsen, Steve Hytner, Amanda Plummer y el gran Viggo Mortensen como Lucifer. Esto se convirtió en una saga de cinco películas, que fueron…",
+      "cover": {
+        "filename": "the-prophecy.jpg",
+        "localPath": "cms/data/uploads/batch-26/the-prophecy.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/08/the-prophecy.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/the-prophecy.jpg",
+        "alt": "",
+        "bytes": 183203
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### The Prophecy Saga: Christopher Walken contra los ángeles\n\nEn 1995 se estrenó una película oscura y rara que contaba una guerra entre ángeles, interpretada por Christopher Walken, Eric Stolz, Elias Koteas, Virginia Madsen, Steve Hytner, Amanda Plummer y el gran Viggo Mortensen como Lucifer.\n\nEsto se convirtió en una saga de cinco películas, que fueron contando el desarrollo de esta guerra angelical.\n\nAcá un resúmen de toda la saga y algunos datos que van a gustarle!\n\n[Ver video (https://www.youtube.com/watch?v=xkciicoh0Bs)](https://www.youtube.com/watch?v=xkciicoh0Bs)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### The Prophecy Saga: Christopher Walken contra los ángeles\n\nEn 1995 se estrenó una película oscura y rara que contaba una guerra entre ángeles, interpretada por Christopher Walken, Eric Stolz, Elias Koteas, Virginia Madsen, Steve Hytner, Amanda Plummer y el gran Viggo Mortensen como Lucifer.\n\nEsto se convirtió en una saga de cinco películas, que fueron contando el desarrollo de esta guerra angelical.\n\nAcá un resúmen de toda la saga y algunos datos que van a gustarle!\n\n[Ver video (https://www.youtube.com/watch?v=xkciicoh0Bs)](https://www.youtube.com/watch?v=xkciicoh0Bs)"
+        }
+      ]
+    },
+    {
+      "wp_id": 2363,
+      "title": "STARSHIP TROOPERS: aliens, fascismo, 1 LIBRO, 6 PELÍCULAS y 1 SERIE ANIMADA",
+      "slug": "starship-troopers-aliens-fascismo-1-libro-6-peliculas-y-1-serie-animada",
+      "originalUrl": "https://elian.neftis.tv/cine/starship-troopers-aliens-fascismo-1-libro-6-peliculas-y-1-serie-animada/",
+      "publishedAt": "2020-07-12T15:22:24.000Z",
+      "createdAt": "2020-07-12T15:22:24.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "STARSHIP TROOPERS: aliens, fascismo, 1 LIBRO, 6 PELÍCULAS y 1 SERIE ANIMADA En 1997 Paul Verhoeven (Robocop) estrenó Starship Troopers (Invasión), en donde unos bichos del espacio destruyen a la gema de Latinoamérica, Buenos Aires. Y esto lleva a una guerra interplanetaria. La saga nació de un libro de 1959 y tuvo varias adaptaciones, las…",
+      "cover": {
+        "filename": "starship-troopers.jpg",
+        "localPath": "cms/data/uploads/batch-26/starship-troopers.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/08/starship-troopers.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/starship-troopers.jpg",
+        "alt": "",
+        "bytes": 225069
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### STARSHIP TROOPERS: aliens, fascismo, 1 LIBRO, 6 PELÍCULAS y 1 SERIE ANIMADA\n\nEn 1997 Paul Verhoeven (Robocop) estrenó Starship Troopers (Invasión), en donde unos bichos del espacio destruyen a la gema de Latinoamérica, Buenos Aires. Y esto lleva a una guerra interplanetaria.\n\nLa saga nació de un libro de 1959 y tuvo varias adaptaciones, las cuales repaso en este video. Espero les guste!\n\n[Ver video (https://www.youtube.com/watch?v=q601_o2uzS0)](https://www.youtube.com/watch?v=q601_o2uzS0)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### STARSHIP TROOPERS: aliens, fascismo, 1 LIBRO, 6 PELÍCULAS y 1 SERIE ANIMADA\n\nEn 1997 Paul Verhoeven (Robocop) estrenó Starship Troopers (Invasión), en donde unos bichos del espacio destruyen a la gema de Latinoamérica, Buenos Aires. Y esto lleva a una guerra interplanetaria.\n\nLa saga nació de un libro de 1959 y tuvo varias adaptaciones, las cuales repaso en este video. Espero les guste!\n\n[Ver video (https://www.youtube.com/watch?v=q601_o2uzS0)](https://www.youtube.com/watch?v=q601_o2uzS0)"
+        }
+      ]
+    },
+    {
+      "wp_id": 2355,
+      "title": "La Saga de RIDDICK: ciencia ficción, aventura, religión y un gran proyecto TRANSMEDIA",
+      "slug": "la-saga-de-riddick-ciencia-ficcion-aventura-religion-y-un-gran-proyecto-transmedia",
+      "originalUrl": "https://elian.neftis.tv/cine/la-saga-de-riddick-ciencia-ficcion-aventura-religion-y-un-gran-proyecto-transmedia/",
+      "publishedAt": "2020-06-28T15:12:04.000Z",
+      "createdAt": "2020-06-28T15:12:04.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "La Saga de RIDDICK: ciencia ficción, aventura, religión y un gran proyecto TRANSMEDIA El director David Twohy y el actor Vin Diesel parieron en el 2000 una película de muy bajo presupuesto, que se convirtió en la primera pieza de un entramado multi-plataforma que tuvo una saga cinematográfica, algunos videojuegos, un mediometraje animado y algunas…",
+      "cover": {
+        "filename": "Riddick.jpg",
+        "localPath": "cms/data/uploads/batch-26/Riddick.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/08/Riddick.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Riddick.jpg",
+        "alt": "",
+        "bytes": 188228
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### La Saga de RIDDICK: ciencia ficción, aventura, religión y un gran proyecto TRANSMEDIA\n\nEl director David Twohy y el actor Vin Diesel parieron en el 2000 una película de muy bajo presupuesto, que se convirtió en la primera pieza de un entramado multi-plataforma que tuvo una saga cinematográfica, algunos videojuegos, un mediometraje animado y algunas novelas. La saga de Richard B. Riddick sigue viviendo y actualmente hay algunos proyectos dando vueltas. La reseña de la saga, y algunos datos que son de extrema utilidad para sacar charla en las filas para entrar a comprar durante la pandemia.\n\n[Ver video (https://www.youtube.com/watch?v=CRt5IjU0tB8)](https://www.youtube.com/watch?v=CRt5IjU0tB8)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### La Saga de RIDDICK: ciencia ficción, aventura, religión y un gran proyecto TRANSMEDIA\n\nEl director David Twohy y el actor Vin Diesel parieron en el 2000 una película de muy bajo presupuesto, que se convirtió en la primera pieza de un entramado multi-plataforma que tuvo una saga cinematográfica, algunos videojuegos, un mediometraje animado y algunas novelas. La saga de Richard B. Riddick sigue viviendo y actualmente hay algunos proyectos dando vueltas. La reseña de la saga, y algunos datos que son de extrema utilidad para sacar charla en las filas para entrar a comprar durante la pandemia.\n\n[Ver video (https://www.youtube.com/watch?v=CRt5IjU0tB8)](https://www.youtube.com/watch?v=CRt5IjU0tB8)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,829 @@
+{
+  "batch": "Batch 29",
+  "batchNumber": 29,
+  "generatedAt": "2026-12-10T13:57:45.094Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-29",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 2064,
+      "title": "La posesión de Mary: cuando lo efectista no es efectivo",
+      "slug": "la-posesion-de-mary-cuando-lo-efectista-no-es-efectivo",
+      "originalUrl": "https://elian.neftis.tv/cine/la-posesion-de-mary-cuando-lo-efectista-no-es-efectivo/",
+      "publishedAt": "2020-01-20T19:09:58.000Z",
+      "createdAt": "2020-01-20T19:09:58.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "gary oldman",
+          "slug": "gary-oldman"
+        },
+        {
+          "name": "la posesion de mary",
+          "slug": "la-posesion-de-mary"
+        },
+        {
+          "name": "mary",
+          "slug": "mary"
+        }
+      ],
+      "description": "El cine de terror funciona muy bien en nuestro país, de los grandes tanques hasta películas que en USA van directo a video… nuestro pueblo bien al sur lo recibe con los brazos abiertos. Y dentro del gran entramado de este género hay un sub-mundo que nunca falla: las películas de posesiones demoníacas. Será por…",
+      "cover": {
+        "filename": "thumbnail-la-posesion-de-mary-2.jpg",
+        "localPath": "cms/data/uploads/batch-29/thumbnail-la-posesion-de-mary-2.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/01/thumbnail-la-posesion-de-mary-2.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail-la-posesion-de-mary-2.jpg",
+        "alt": "",
+        "bytes": 82564
+      },
+      "inlineImages": [
+        {
+          "filename": "ID9A8813.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/01/ID9A8813.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ID9A8813.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/ID9A8813.jpg",
+          "bytes": 102281
+        },
+        {
+          "filename": "2S6A9798.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/01/2S6A9798.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/2S6A9798.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/2S6A9798.jpg",
+          "bytes": 253003
+        },
+        {
+          "filename": "2S6A7814.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/01/2S6A7814.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/2S6A7814.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/2S6A7814.jpg",
+          "bytes": 144507
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine de terror funciona muy bien en nuestro país, de los grandes tanques hasta películas que en USA van directo a video… nuestro pueblo bien al sur lo recibe con los brazos abiertos. Y dentro del gran entramado de este género hay un sub-mundo que nunca falla: las películas de posesiones demoníacas. Será por la educación mayoritariamente cristiana, por el miedo a lo desconocido, o porque ya hemos pasado por tantos monstruos que necesitamos asustarnos con algo nuevo. Por eso, no es de extrañar que si sale una película de terror, sobre posesiones y protagonizada por **Gary Oldman**… sea estrenada en cines comerciales. Pero ¿es ***La posesión de Mary*** una película a la altura?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/ID9A8813.jpg)\n\nEs una película de posesiones. Como bien dice una de las protagonistas al inicio: «el mal mas poderoso necesita un *vessel* (la traducción puede ser recipiente o buque) para vivir, en este caso fue un barco». Sí, estamos frente a una película de un barco embrujado; y esto podría ser (saltando los tiburones del «*buen gusto*«) una grata experiencia… pero no. En realidad estamos frente a un fantasma que vive en el bote. Y ahí ya entramos en mares conocidos: *jumpscares* con el sonido fuerte e híper predecibles, personajes unidimensionales, una nena que dibuja cosas terroríficas y camina dormida… PERO ADEMÁS lo aderezamos con malas actuaciones y un problema realizativo impensado: más de la mitad de los planos están fuera de foco…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/2S6A9798.jpg)\n\n¿La historia? Una familia con problemas decide invertir lo que no tiene para comprarse un barco que permita transportar pasajeros que anden vacacionando, es un último tiro por la borda del patriarca de la familia (Gary Oldman) que cree que sino seguirá toda su vida navegando para su jefe. Aparece este barco que se llama **Mary**, como la hija menor, y deciden restaurarlo haciendo el primer viaje con familia completa: pareja, dos hijas, amigo del padre/inversor y novio de la hija. Entonces… cuando se encuentran en mitad de la nada: comienza a acechar el fantasma.\n\nTener a personajes con claros conflictos entre ellos, teniendo que convivir en un espacio reducido en el medio de la nada con una presencia poderosa acechándolos no suena a una mala idea, incluso podría tener mucho potencial. Pero en este caso, lo chato del guión, las frases hechas, los giros previsibles, los lugares comunes del género… todo va llevándote por un río rápido repleto de piedras que conoces de memoria si viste muchas películas de terror y pierde toda la emoción. Nada puede hacer un sobreactuado Oldman, o una exagerada **Emily Mortimer**: el relato tiene el ancla puesta desde el inicio, y aunque pongan el motor a toda velocidad nada ocurre. Incluso hay informaciones confusas, mal construidas y preguntas que quedarán para siempre sin contestar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/2S6A7814.jpg)\n\n***La posesión de Mary*** viene a marcar el ritmo de algo que es una (in) sana costumbre en nuestro cine: importamos películas de dudosa calidad en lugar de potenciar nuestro propio cine de género, sin importar nada más que sea de USA. Ahora, si sos de esas personas que se asustan con facilidad y gustan de pasar malos/buenos momentos en la oscuridad de un cine, ésta puede ser una buena opción durante la temporada de premios…"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "El cine de terror funciona muy bien en nuestro país, de los grandes tanques hasta películas que en USA van directo a video… nuestro pueblo bien al sur lo recibe con los brazos abiertos. Y dentro del gran entramado de este género hay un sub-mundo que nunca falla: las películas de posesiones demoníacas. Será por la educación mayoritariamente cristiana, por el miedo a lo desconocido, o porque ya hemos pasado por tantos monstruos que necesitamos asustarnos con algo nuevo. Por eso, no es de extrañar que si sale una película de terror, sobre posesiones y protagonizada por **Gary Oldman**… sea estrenada en cines comerciales. Pero ¿es ***La posesión de Mary*** una película a la altura?\n\n![]({{INLINE_IMAGE:ID9A8813.jpg}})\n\nEs una película de posesiones. Como bien dice una de las protagonistas al inicio: «el mal mas poderoso necesita un *vessel* (la traducción puede ser recipiente o buque) para vivir, en este caso fue un barco». Sí, estamos frente a una película de un barco embrujado; y esto podría ser (saltando los tiburones del «*buen gusto*«) una grata experiencia… pero no. En realidad estamos frente a un fantasma que vive en el bote. Y ahí ya entramos en mares conocidos: *jumpscares* con el sonido fuerte e híper predecibles, personajes unidimensionales, una nena que dibuja cosas terroríficas y camina dormida… PERO ADEMÁS lo aderezamos con malas actuaciones y un problema realizativo impensado: más de la mitad de los planos están fuera de foco…\n\n![]({{INLINE_IMAGE:2S6A9798.jpg}})\n\n¿La historia? Una familia con problemas decide invertir lo que no tiene para comprarse un barco que permita transportar pasajeros que anden vacacionando, es un último tiro por la borda del patriarca de la familia (Gary Oldman) que cree que sino seguirá toda su vida navegando para su jefe. Aparece este barco que se llama **Mary**, como la hija menor, y deciden restaurarlo haciendo el primer viaje con familia completa: pareja, dos hijas, amigo del padre/inversor y novio de la hija. Entonces… cuando se encuentran en mitad de la nada: comienza a acechar el fantasma.\n\nTener a personajes con claros conflictos entre ellos, teniendo que convivir en un espacio reducido en el medio de la nada con una presencia poderosa acechándolos no suena a una mala idea, incluso podría tener mucho potencial. Pero en este caso, lo chato del guión, las frases hechas, los giros previsibles, los lugares comunes del género… todo va llevándote por un río rápido repleto de piedras que conoces de memoria si viste muchas películas de terror y pierde toda la emoción. Nada puede hacer un sobreactuado Oldman, o una exagerada **Emily Mortimer**: el relato tiene el ancla puesta desde el inicio, y aunque pongan el motor a toda velocidad nada ocurre. Incluso hay informaciones confusas, mal construidas y preguntas que quedarán para siempre sin contestar.\n\n![]({{INLINE_IMAGE:2S6A7814.jpg}})\n\n***La posesión de Mary*** viene a marcar el ritmo de algo que es una (in) sana costumbre en nuestro cine: importamos películas de dudosa calidad en lugar de potenciar nuestro propio cine de género, sin importar nada más que sea de USA. Ahora, si sos de esas personas que se asustan con facilidad y gustan de pasar malos/buenos momentos en la oscuridad de un cine, ésta puede ser una buena opción durante la temporada de premios…"
+        }
+      ]
+    },
+    {
+      "wp_id": 2052,
+      "title": "Parasite: el cine como entretenimiento y denuncia",
+      "slug": "parasite-el-cine-como-entretenimiento-y-denuncia",
+      "originalUrl": "https://elian.neftis.tv/cine/parasite-el-cine-como-entretenimiento-y-denuncia/",
+      "publishedAt": "2020-01-20T16:43:32.000Z",
+      "createdAt": "2020-01-20T16:43:32.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "bong joon ho",
+          "slug": "bong-joon-ho"
+        },
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "movies",
+          "slug": "movies"
+        },
+        {
+          "name": "oscars",
+          "slug": "oscars"
+        },
+        {
+          "name": "parasite",
+          "slug": "parasite"
+        }
+      ],
+      "description": "«Más vale tarde que nunca» reza un dicho popular… aunque en este caso podría modificarse al lenguaje cinéfilo con: «más vale nominaciones al Oscar que salas» porque costó… pero llegó. Finalmente Parasite, la nueva obra de Bong Joon Ho (The Host, Snowpiercer, Okja) se estrena en el circuito de cines comerciales de Argentina, luego de…",
+      "cover": {
+        "filename": "thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-29/thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/01/thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail.jpg",
+        "alt": "",
+        "bytes": 163412
+      },
+      "inlineImages": [
+        {
+          "filename": "PST_STI-PRE_04.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/01/PST_STI-PRE_04.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/PST_STI-PRE_04.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/PST_STI-PRE_04.jpg",
+          "bytes": 100198
+        },
+        {
+          "filename": "PST_STI-PRE_11.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/01/PST_STI-PRE_11.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/PST_STI-PRE_11.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/PST_STI-PRE_11.jpg",
+          "bytes": 91122
+        },
+        {
+          "filename": "PST_STI-PRE_01.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/01/PST_STI-PRE_01.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/PST_STI-PRE_01.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/PST_STI-PRE_01.jpg",
+          "bytes": 86603
+        },
+        {
+          "filename": "PST_STI-PRE_05.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/01/PST_STI-PRE_05.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/PST_STI-PRE_05.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/PST_STI-PRE_05.jpg",
+          "bytes": 140767
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "«Más vale tarde que nunca» reza un dicho popular… aunque en este caso podría modificarse al lenguaje cinéfilo con: «más vale nominaciones al Oscar que salas» porque costó… pero llegó. Finalmente ***Parasite***, la nueva obra de **Bong Joon Ho** *(The Host, Snowpiercer, Okja*) se estrena en el circuito de cines comerciales de Argentina, luego de haberse pre-estrenado en el Festival de Cine de Mar del Plata y de estar a la mano de los cinéfilos acérrimos en plataformas de dudosa precedencia en el sub-mundo de la internet. Pero… Es menester verla en pantalla grande.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/PST_STI-PRE_04.jpg)\n\n¿De qué va la película? La sinopsis reza lo siguiente:"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "«Tanto Gi Taek (Song Kang Ho) como su familia están sin trabajo. Cuando su hijo mayor, Gi Woo (Choi Woo Shik), empieza a dar clases particulares en casa de Park (Lee Sun Gyun), las dos familias, que tienen mucho en común pese a pertenecer a dos mundos totalmente distintos, comienzan una interrelación de resultados imprevisibles.»"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Pero este estreno es mucho más que eso, es una experiencia cinematográfica deliciosa capaz de tomar por sorpresa a les desprevenides que vayan buscando «una de los Oscars», o a aquelles que ya conozcan el cine de **Bong**.\n\n***Parasite*** es *incategorizable*, resulta complejo estancarla en algún género en particular, va fluyendo y encontrando diferentes tonos navegando en el mundo incómodo donde no existen los blancos y negros, pero sí muchísimos grises. Y qué difícil encontrar relatos audiovisuales actuales que trabajen en esos grises…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/PST_STI-PRE_11.jpg)\n\nEl cine actual se encuentra en una discusión constante producto de los grandes monopolios, los problemas de presupuesto, de distribución y esa tendencia que viene hace años que solo existen producciones chicas o gigantescas (los famosos «tanques»). El objetivo es recuperar de manera rápida la inversión, apostando por universos compartidos que permitan un ventaneo más claro de distribución, manteniendo «atado» al espectador y ayudando a «masticar» mejor sus productos. Esto deparó en un acalorado debate que se da hace tiempo entre el «cine de entretenimiento» y el cine «artístico», que se reflejó claramente en el Scorsese-gate. Pero esto es algo que ocurre… en el cine industrial occidental, que está cooptado mayoritariamente por Estados Unidos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/PST_STI-PRE_01.jpg)\n\n¿Entonces, que representa ***Parasite***? Otro modo de ver el cine, **Bong** siempre pudo jugar con los límites: en *Snowpiercer* usó un juego de anillos dantescos para hablar sobre la pirámide social, en *Okja* se fue a un futuro muy cercano para discutir sobre el veganismo… a pesar de estar dentro del sistema ofrece un matiz, algo diferente… único. La nueva película de este director es un drama, una comedia, una de terror por momentos. Es una crítica al sistema clasista, evitando caer en subjetividades dónde un lado de la balanza es el bueno y el otro el malo. Es una historia sobre el amor: entre jóvenes, familiar, entre parejas eternas. Es una crítica mordaz al arte, al consumismo y al capitalismo. Incluso durante mucho metraje es una película sobre atracos, con un plan y un montaje similar a otras películas de este género.\n\nInclasificable, altanera, mordaz, graciosa, incómoda… humana. ***Parasite*** es un producto extraño, que logró atravesar la cadena de producción del cine «convencional» que consumimos regularmente, demostrando que existe otro modo de ver el cine, otros relatos, nuevas direcciones… aunque necesitemos subtítulos y tengamos que confiar en ellos ciegamente.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/PST_STI-PRE_05.jpg)\n\nY a pesar de venir de Corea del Sur ***Parasite*** parece más Argentina que el dulce de leche, si uno está conectado con la empatía social se va a ver altamente interpelado: la dignidad del trabajo, la falta de recursos, las necesidades básicas del post-modernismo (como el wifi), el flagelo de las inundaciones, el arreglarse con lo que se tiene permitiéndose mentiras piadosas en pos de sobrevivir… si la nueva película tuviese una remake en Argentina, grabada en el tercer cordón del conurbano y dirigida por **Adrian Caetano** a nadie le sorprendería."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "«Más vale tarde que nunca» reza un dicho popular… aunque en este caso podría modificarse al lenguaje cinéfilo con: «más vale nominaciones al Oscar que salas» porque costó… pero llegó. Finalmente ***Parasite***, la nueva obra de **Bong Joon Ho** *(The Host, Snowpiercer, Okja*) se estrena en el circuito de cines comerciales de Argentina, luego de haberse pre-estrenado en el Festival de Cine de Mar del Plata y de estar a la mano de los cinéfilos acérrimos en plataformas de dudosa precedencia en el sub-mundo de la internet. Pero… Es menester verla en pantalla grande.\n\n![]({{INLINE_IMAGE:PST_STI-PRE_04.jpg}})\n\n¿De qué va la película? La sinopsis reza lo siguiente:"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "«Tanto Gi Taek (Song Kang Ho) como su familia están sin trabajo. Cuando su hijo mayor, Gi Woo (Choi Woo Shik), empieza a dar clases particulares en casa de Park (Lee Sun Gyun), las dos familias, que tienen mucho en común pese a pertenecer a dos mundos totalmente distintos, comienzan una interrelación de resultados imprevisibles.»"
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Pero este estreno es mucho más que eso, es una experiencia cinematográfica deliciosa capaz de tomar por sorpresa a les desprevenides que vayan buscando «una de los Oscars», o a aquelles que ya conozcan el cine de **Bong**.\n\n***Parasite*** es *incategorizable*, resulta complejo estancarla en algún género en particular, va fluyendo y encontrando diferentes tonos navegando en el mundo incómodo donde no existen los blancos y negros, pero sí muchísimos grises. Y qué difícil encontrar relatos audiovisuales actuales que trabajen en esos grises…\n\n![]({{INLINE_IMAGE:PST_STI-PRE_11.jpg}})\n\nEl cine actual se encuentra en una discusión constante producto de los grandes monopolios, los problemas de presupuesto, de distribución y esa tendencia que viene hace años que solo existen producciones chicas o gigantescas (los famosos «tanques»). El objetivo es recuperar de manera rápida la inversión, apostando por universos compartidos que permitan un ventaneo más claro de distribución, manteniendo «atado» al espectador y ayudando a «masticar» mejor sus productos. Esto deparó en un acalorado debate que se da hace tiempo entre el «cine de entretenimiento» y el cine «artístico», que se reflejó claramente en el Scorsese-gate. Pero esto es algo que ocurre… en el cine industrial occidental, que está cooptado mayoritariamente por Estados Unidos.\n\n![]({{INLINE_IMAGE:PST_STI-PRE_01.jpg}})\n\n¿Entonces, que representa ***Parasite***? Otro modo de ver el cine, **Bong** siempre pudo jugar con los límites: en *Snowpiercer* usó un juego de anillos dantescos para hablar sobre la pirámide social, en *Okja* se fue a un futuro muy cercano para discutir sobre el veganismo… a pesar de estar dentro del sistema ofrece un matiz, algo diferente… único. La nueva película de este director es un drama, una comedia, una de terror por momentos. Es una crítica al sistema clasista, evitando caer en subjetividades dónde un lado de la balanza es el bueno y el otro el malo. Es una historia sobre el amor: entre jóvenes, familiar, entre parejas eternas. Es una crítica mordaz al arte, al consumismo y al capitalismo. Incluso durante mucho metraje es una película sobre atracos, con un plan y un montaje similar a otras películas de este género.\n\nInclasificable, altanera, mordaz, graciosa, incómoda… humana. ***Parasite*** es un producto extraño, que logró atravesar la cadena de producción del cine «convencional» que consumimos regularmente, demostrando que existe otro modo de ver el cine, otros relatos, nuevas direcciones… aunque necesitemos subtítulos y tengamos que confiar en ellos ciegamente.\n\n![]({{INLINE_IMAGE:PST_STI-PRE_05.jpg}})\n\nY a pesar de venir de Corea del Sur ***Parasite*** parece más Argentina que el dulce de leche, si uno está conectado con la empatía social se va a ver altamente interpelado: la dignidad del trabajo, la falta de recursos, las necesidades básicas del post-modernismo (como el wifi), el flagelo de las inundaciones, el arreglarse con lo que se tiene permitiéndose mentiras piadosas en pos de sobrevivir… si la nueva película tuviese una remake en Argentina, grabada en el tercer cordón del conurbano y dirigida por **Adrian Caetano** a nadie le sorprendería."
+        }
+      ]
+    },
+    {
+      "wp_id": 2103,
+      "title": "Video Reseña: La hora de tu muerte (Countdown)",
+      "slug": "video-resena-la-hora-de-tu-muerte-countdown",
+      "originalUrl": "https://elian.neftis.tv/cine/video-resena-la-hora-de-tu-muerte-countdown/",
+      "publishedAt": "2020-01-18T18:46:25.000Z",
+      "createdAt": "2020-01-18T18:46:25.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "countdown",
+          "slug": "countdown"
+        },
+        {
+          "name": "horror",
+          "slug": "horror"
+        },
+        {
+          "name": "la hor de tu muerte",
+          "slug": "la-hor-de-tu-muerte"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "video reseña",
+          "slug": "video-resena"
+        }
+      ],
+      "description": "Video Reseña: La hora de tu muerte (Countdown) Reseña sin spoilers de la película de terror que se estrenó esta semana. Opinión, data y mucha nerditud.",
+      "cover": {
+        "filename": "countdown-videoresena.jpg",
+        "localPath": "cms/data/uploads/batch-29/countdown-videoresena.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/02/countdown-videoresena.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/countdown-videoresena.jpg",
+        "alt": "",
+        "bytes": 87570
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video Reseña: La hora de tu muerte (Countdown)\n\nReseña sin spoilers de la película de terror que se estrenó esta semana.\nOpinión, data y mucha nerditud.\n\n[Ver video (https://www.youtube.com/watch?v=xyx7HguioVM)](https://www.youtube.com/watch?v=xyx7HguioVM)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video Reseña: La hora de tu muerte (Countdown)\n\nReseña sin spoilers de la película de terror que se estrenó esta semana.\nOpinión, data y mucha nerditud.\n\n[Ver video (https://www.youtube.com/watch?v=xyx7HguioVM)](https://www.youtube.com/watch?v=xyx7HguioVM)"
+        }
+      ]
+    },
+    {
+      "wp_id": 2099,
+      "title": "Video Reseña: El aro – Capítulo final",
+      "slug": "video-resena-el-aro-capitulo-final",
+      "originalUrl": "https://elian.neftis.tv/cine/video-resena-el-aro-capitulo-final/",
+      "publishedAt": "2020-01-10T18:42:12.000Z",
+      "createdAt": "2020-01-10T18:42:12.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "capitulo final",
+          "slug": "capitulo-final"
+        },
+        {
+          "name": "el aro",
+          "slug": "el-aro"
+        },
+        {
+          "name": "horror",
+          "slug": "horror"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "video reseña",
+          "slug": "video-resena"
+        }
+      ],
+      "description": "Video Reseña: El aro – Capítulo final Reseña sin spoilers de la nueva parte de la saga de The Ringu, con el regreso de Hideo Nakata (el autor original) y algunos cambios de género. Opinión, data y mucha nerditud.",
+      "cover": {
+        "filename": "el-aro-videoresena.jpg",
+        "localPath": "cms/data/uploads/batch-29/el-aro-videoresena.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/02/el-aro-videoresena.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/el-aro-videoresena.jpg",
+        "alt": "",
+        "bytes": 49281
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video Reseña: El aro – Capítulo final\n\nReseña sin spoilers de la nueva parte de la saga de The Ringu, con el regreso de Hideo Nakata (el autor original) y algunos cambios de género.\nOpinión, data y mucha nerditud.\n\n[Ver video (https://www.youtube.com/watch?v=nI_kTQovyXQ)](https://www.youtube.com/watch?v=nI_kTQovyXQ)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video Reseña: El aro – Capítulo final\n\nReseña sin spoilers de la nueva parte de la saga de The Ringu, con el regreso de Hideo Nakata (el autor original) y algunos cambios de género.\nOpinión, data y mucha nerditud.\n\n[Ver video (https://www.youtube.com/watch?v=nI_kTQovyXQ)](https://www.youtube.com/watch?v=nI_kTQovyXQ)"
+        }
+      ]
+    },
+    {
+      "wp_id": 1918,
+      "title": "Frozen 2: la búsqueda del pasado",
+      "slug": "frozen-2-la-busqueda-del-pasado",
+      "originalUrl": "https://elian.neftis.tv/cine/frozen-2-la-busqueda-del-pasado/",
+      "publishedAt": "2020-01-02T20:58:03.000Z",
+      "createdAt": "2020-01-02T20:58:03.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Animación",
+          "slug": "animacion"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "anna",
+          "slug": "anna"
+        },
+        {
+          "name": "elsa",
+          "slug": "elsa"
+        },
+        {
+          "name": "frozen",
+          "slug": "frozen"
+        },
+        {
+          "name": "frozen 2",
+          "slug": "frozen-2"
+        },
+        {
+          "name": "into the unknow",
+          "slug": "into-the-unknow"
+        },
+        {
+          "name": "kristoff",
+          "slug": "kristoff"
+        },
+        {
+          "name": "olaf",
+          "slug": "olaf"
+        }
+      ],
+      "description": "En épocas de secuelas y remakes, era extraño no encontrar una continuación al neo-clásico de Disney llamado Frozen, que estrenó por 2013 y abrió una catarata de venta de trajes de princesa azul, pelo blanco y mucha interpretación sobre la salida del clóset al ritmo de «Libre Soy». Pero el billete manda, y seis años…",
+      "cover": {
+        "filename": "frozen.jpg",
+        "localPath": "cms/data/uploads/batch-29/frozen.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/01/frozen.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/frozen.jpg",
+        "alt": "",
+        "bytes": 58750
+      },
+      "inlineImages": [
+        {
+          "filename": "FROZEN2-Online-Use-fullcomp_167_450_4k.0095.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/01/FROZEN2-Online-Use-fullcomp_167_450_4k.0095.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/FROZEN2-Online-Use-fullcomp_167_450_4k.0095.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/FROZEN2-Online-Use-fullcomp_167_450_4k.0095.jpg",
+          "bytes": 340734
+        },
+        {
+          "filename": "FROZEN-2-ONLINE-USE-168_18.5_150.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/01/FROZEN-2-ONLINE-USE-168_18.5_150.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/FROZEN-2-ONLINE-USE-168_18.5_150.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/FROZEN-2-ONLINE-USE-168_18.5_150.jpg",
+          "bytes": 384506
+        },
+        {
+          "filename": "FROZEN-2-ONLINE-USE-fullcomp_120_28_6k.0107_1920x1080.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/01/FROZEN-2-ONLINE-USE-fullcomp_120_28_6k.0107_1920x1080.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/FROZEN-2-ONLINE-USE-fullcomp_120_28_6k.0107_1920x1080.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/FROZEN-2-ONLINE-USE-fullcomp_120_28_6k.0107_1920x1080.jpg",
+          "bytes": 497174
+        },
+        {
+          "filename": "FROZEN_2_ONLINE_USE_IceCastleLongShot_-_165.0-002_frame33_Revised_FINAL.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/01/FROZEN_2_ONLINE_USE_IceCastleLongShot_-_165.0-002_frame33_Revised_FINAL.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/FROZEN_2_ONLINE_USE_IceCastleLongShot_-_165.0-002_frame33_Revised_FINAL.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/FROZEN_2_ONLINE_USE_IceCastleLongShot_-_165.0-002_frame33_Revised_FINAL.jpg",
+          "bytes": 374829
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "En épocas de secuelas y remakes, era extraño no encontrar una continuación al neo-clásico de *Disney* llamado ***Frozen***, que estrenó por 2013 y abrió una catarata de venta de trajes de princesa azul, pelo blanco y mucha interpretación sobre la salida del clóset al ritmo de «Libre Soy». Pero el billete manda, y seis años después (y habiéndose estrenado un corto en el medio) tenemos en cines Frozen 2.\n\nRepiten **Chris Buck** y **Jennifer Lee** en la dirección, y el cuarteto original compuesto por **Kristen Bell (Anna), Idina Menzel (Elsa), Josh Gad (Olaf)** y **Jonathan Groff (Kristoff)**. ¿La historia? Las hermanas llevan adelante al pueblo luego de los eventos de la primera parte, Anna y Kristoff siguen en una relación donde él tiene ganas de casarse, Olaf está feliz ahora que está compuesto de hielo eterno y Elsa escucha un cántico que la llama más allá de los confines del pueblo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/FROZEN2-Online-Use-fullcomp_167_450_4k.0095.jpg)\n\nFrozen 2 indaga nuevamente en el descubrimiento, pero mientras que en la primera parte era sobre los poderes y dejar de estar a la sombra, ésta vez es sobre quienes somos en relación a nuestro pasado, a nuestros padres y la conformación de nosotrxs personas a partir de saber de donde venimos. La película arranca con la pregunta que nunca nos hicimos «¿cómo obtuvo Elsa sus poderes?», algo que dimos por hecho sin preguntarnos si era «normal». Ahora, con un cántico de una voz reconocible, Elsa y su familia entrarán a un bosque perdido en el tiempo para entender que pasó con el abuelo y el padre de la reina y su hermana, y sus papeles en un guerra que hubo con un pueblo mágico ahora desaparecido.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/FROZEN-2-ONLINE-USE-168_18.5_150.jpg)\n\nTodo esto en clave musical, porque Frozen es (más que nunca) un espectáculo musical digno de *Broadway*, luego del éxito de la adaptación de la primera parte, parece que ya está todo listo para llevar la segunda a los escenarios. Las canciones no tienen la fuerza y la contundencia de «*Let it go*«, sin embargo «*Into the unknow*» es un gran tema musical, y «*Show yourself*» también; pero el premio se lo lleva «*Lost in the woods*«, cantado por Kristoff en clave rock glam de los 80s con un videoclip delicioso.\n\nOlaf se lleva las palmas con una secuencia donde actúa y resume la primera parte en clave comedia, y Anna se pone al hombro la mayor parte de la acción de la película y a pesar de no tener poderes es una gran heroína. Por otra parte, los personajes nuevos son pocos y no tienen mucha participación, salvo las personificaciones de los 4 elementos (agua, fuego, tierra y viento) que tienen una importancia relevante en el relato.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/FROZEN-2-ONLINE-USE-fullcomp_120_28_6k.0107_1920x1080.jpg)\n\n***Frozen 2*** es un bonito show de luces y sonidos, con algunas pinceladas de terror (algo que se agradece) y mucho foco en los personajes y sus relaciones. El factor de lo mágico gana puntos y eso suma mucho a la saga, que regala un espectáculo digno de disfrutar con niñxs o en soledad gritando a viva voz que vamos hacia lo desconocido. Y nos encanta…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/FROZEN_2_ONLINE_USE_IceCastleLongShot_-_165.0-002_frame33_Revised_FINAL.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "En épocas de secuelas y remakes, era extraño no encontrar una continuación al neo-clásico de *Disney* llamado ***Frozen***, que estrenó por 2013 y abrió una catarata de venta de trajes de princesa azul, pelo blanco y mucha interpretación sobre la salida del clóset al ritmo de «Libre Soy». Pero el billete manda, y seis años después (y habiéndose estrenado un corto en el medio) tenemos en cines Frozen 2.\n\nRepiten **Chris Buck** y **Jennifer Lee** en la dirección, y el cuarteto original compuesto por **Kristen Bell (Anna), Idina Menzel (Elsa), Josh Gad (Olaf)** y **Jonathan Groff (Kristoff)**. ¿La historia? Las hermanas llevan adelante al pueblo luego de los eventos de la primera parte, Anna y Kristoff siguen en una relación donde él tiene ganas de casarse, Olaf está feliz ahora que está compuesto de hielo eterno y Elsa escucha un cántico que la llama más allá de los confines del pueblo.\n\n![]({{INLINE_IMAGE:FROZEN2-Online-Use-fullcomp_167_450_4k.0095.jpg}})\n\nFrozen 2 indaga nuevamente en el descubrimiento, pero mientras que en la primera parte era sobre los poderes y dejar de estar a la sombra, ésta vez es sobre quienes somos en relación a nuestro pasado, a nuestros padres y la conformación de nosotrxs personas a partir de saber de donde venimos. La película arranca con la pregunta que nunca nos hicimos «¿cómo obtuvo Elsa sus poderes?», algo que dimos por hecho sin preguntarnos si era «normal». Ahora, con un cántico de una voz reconocible, Elsa y su familia entrarán a un bosque perdido en el tiempo para entender que pasó con el abuelo y el padre de la reina y su hermana, y sus papeles en un guerra que hubo con un pueblo mágico ahora desaparecido.\n\n![]({{INLINE_IMAGE:FROZEN-2-ONLINE-USE-168_18.5_150.jpg}})\n\nTodo esto en clave musical, porque Frozen es (más que nunca) un espectáculo musical digno de *Broadway*, luego del éxito de la adaptación de la primera parte, parece que ya está todo listo para llevar la segunda a los escenarios. Las canciones no tienen la fuerza y la contundencia de «*Let it go*«, sin embargo «*Into the unknow*» es un gran tema musical, y «*Show yourself*» también; pero el premio se lo lleva «*Lost in the woods*«, cantado por Kristoff en clave rock glam de los 80s con un videoclip delicioso.\n\nOlaf se lleva las palmas con una secuencia donde actúa y resume la primera parte en clave comedia, y Anna se pone al hombro la mayor parte de la acción de la película y a pesar de no tener poderes es una gran heroína. Por otra parte, los personajes nuevos son pocos y no tienen mucha participación, salvo las personificaciones de los 4 elementos (agua, fuego, tierra y viento) que tienen una importancia relevante en el relato.\n\n![]({{INLINE_IMAGE:FROZEN-2-ONLINE-USE-fullcomp_120_28_6k.0107_1920x1080.jpg}})\n\n***Frozen 2*** es un bonito show de luces y sonidos, con algunas pinceladas de terror (algo que se agradece) y mucho foco en los personajes y sus relaciones. El factor de lo mágico gana puntos y eso suma mucho a la saga, que regala un espectáculo digno de disfrutar con niñxs o en soledad gritando a viva voz que vamos hacia lo desconocido. Y nos encanta…\n\n![]({{INLINE_IMAGE:FROZEN_2_ONLINE_USE_IceCastleLongShot_-_165.0-002_frame33_Revised_FINAL.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 1819,
+      "title": "Star Wars: El Ascenso de Skywalker – El fin de una era",
+      "slug": "star-wars-el-ascenso-de-skywalker-el-fin-de-una-era",
+      "originalUrl": "https://elian.neftis.tv/cine/star-wars-el-ascenso-de-skywalker-el-fin-de-una-era/",
+      "publishedAt": "2019-12-19T23:51:48.000Z",
+      "createdAt": "2019-12-19T23:51:48.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "2019 va a ser un año bisagra para el cine: además del regreso de Tarantino a la pantalla grande y de Scorsese a la pantalla (no tan) chica, fuimos testigos del fin de un proceso de entretenimiento transmedia que se llamó Avengers: Endgame, y ahora mismo volvemos a darle un cierre a una saga que…",
+      "cover": {
+        "filename": "episodio9-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-29/episodio9-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/12/episodio9-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/episodio9-thumbnail.jpg",
+        "alt": "",
+        "bytes": 69998
+      },
+      "inlineImages": [
+        {
+          "filename": "Star_Wars_El_Ascenso_de_Skywalker_-_Poster_Oficial.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/12/Star_Wars_El_Ascenso_de_Skywalker_-_Poster_Oficial.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Star_Wars_El_Ascenso_de_Skywalker_-_Poster_Oficial.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/Star_Wars_El_Ascenso_de_Skywalker_-_Poster_Oficial.jpg",
+          "bytes": 773902
+        },
+        {
+          "filename": "EP9-FF-001865.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/12/EP9-FF-001865.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/EP9-FF-001865.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/EP9-FF-001865.jpg",
+          "bytes": 697005
+        },
+        {
+          "filename": "EP9-FF-000039.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/12/EP9-FF-000039.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/EP9-FF-000039.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/EP9-FF-000039.jpg",
+          "bytes": 455460
+        },
+        {
+          "filename": "EP9-127597_R.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/12/EP9-127597_R.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/EP9-127597_R.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/EP9-127597_R.jpg",
+          "bytes": 912323
+        },
+        {
+          "filename": "EP9-FF-000005.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/12/EP9-FF-000005.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/EP9-FF-000005.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/EP9-FF-000005.jpg",
+          "bytes": 564508
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Star_Wars_El_Ascenso_de_Skywalker_-_Poster_Oficial.jpg)\n\n2019 va a ser un año bisagra para el cine: además del regreso de **Tarantino** a la pantalla grande y de **Scorsese** a la pantalla (no tan) chica, fuimos testigos del fin de un proceso de entretenimiento transmedia que se llamó *Avengers: Endgame*, y ahora mismo volvemos a darle un cierre a una saga que definió para siempre el cine de entretenimiento y acompañó a varias generaciones desde su estreno (cuando no era Episodio IV) allá por 1977. *Star Wars* cierra su derrotero de la ahora llama «Saga Skywalker» con su novena entrega: ***El Ascenso de Skywalker***, habiendo cambiado para siempre el paradigma del negocio audiovisual a través del merchandising, los productos satélites y el concepto de precuelas/secuelas.\n\nEntender la novena parte de esta saga en un todo en el tiempo es esencial para un análisis certero, porque al igual de lo que sucedió con Endgame esto ya no es sólo una película, es una franquicia, una maquinaria ideada por Disney para perpetuarse en el tiempo jugando en una lógica entre lo melancólico y lo nuevo. La idea ya no es contar historias nuevas, sino vivir en un hilo finito y endeble entre vender muñecos nuevos, videojuegos, comics, novelas y a la vez intentar mantenerse jovial para que el demográfico no sea +45. Y ahí veo necesario detenerse, y analizar un poco el bloque de cada una de las tres trilogías por separado… (pueden saltearse todo el análisis e ir a la reseña si así lo desean).\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/EP9-FF-001865.jpg)\n\n#### Tres veces tres\n\nLa trilogía «original» y la que todos aman surgió en 1977. A pesar de estar avanzada en su tiempo, los efectos visuales no sólo son impresionantes sino que fueron la vara en la que se midió todo el cine de verano de ahí en adelante. ¿La historia? Una *Soap-Opera Espacial* (género arbitrario por demás) que seguía las peripecias de un granjero (**Luke Skywalker**) en un planeta olvidado y distante que se convertía en un caballero poderoso para derrotar al Imperio del mal que tenía como lugarteniente principal a su padre (**Darth Vader**). En el medio, una hermana princesa revolucionaria (**Leia Organa-Skywalker**), un antihéroe carismático con un amigo peludo (**Han Solo** y **Chewbacca**) y por sobre todas las cosas un concepto *new age* que modificaría para siempre la sensación al pararse frente a una puerta corrediza automática: LA FUERZA.\n\nLa trilogía tuvo continuación en 1980 y tercera parte en 1983, y la segunda parte es considerada por la mayoría como la mejor. Se vendieron millones de muñecos, *Marvel* publicó cientos de comics y todo fue alegría. Su creador, **George Lucas**, decía todo el tiempo que esto formaba parte de una saga de seis partes, o nueve, de acuerdo en qué momento de la vida hacías la pregunta.\n\nEn 1999 fue momento de reavivar la llama y de volver a meterse en esta galaxia muy muy lejana. Los efectos visuales ya eran moneda corriente y el tío **Spielberg** había demostrado con *Jurassic Park* que había con qué. Pero George Lucas se dejó llevar por los cantos de sirena de los VFXs y no estuvo a la altura de las circunstancias. En este caso conoceríamos el nacimiento y caída de **Anakin Skywalker**, quien en el futuro se convertiría en Darth Vader por odiar la arena (eso entendimos). También vemos la caída de los Jedi (una orden antigua que usaba la fuerza) y el ascenso de el Imperio en manos de los Sith (enemigos naturales de los Jedi). Todo esto aderezado con discusiones parlamentarias, efectos visuales defectuosos y muy malas actuaciones. Las precuelas (como se llamaron) se estrenaron en 1999, 2002 y 2005, fueron escritas y dirigidas por Lucas y terminaron llevando la saga a un ostracismo total hasta que llegó… Disney.\n\nEn 2012 Disney compra Lucasfilm, quedándose con el negocio millonario de Star Wars y produciendo una nueva trilogía que se desarrollaría en 2015, 2017 y 2019. Continuaría a lo que sucedía en la trilogía original e intentaría atraer a toda una nueva generación de futuros compradores de merchandising. Esto no era tarea fácil ya que: muchos habían abandonado el bote luego de las precuelas, y por otra parte el elenco original estaba cansado o en otra. Peeeeeeero… llegó el Sr. Billetín y con él ***El despertar de la Fuerza***. En este caso seguíamos las peripecias de una suerte de pepenadora (**Rey**) en un planeta olvidado y distante que se convertía en una caballera poderosa para derrotal al Imperio del mal que tenía como lugarteniente principal a un chico con el que tiene mucha conexión (**Kylo Ren**). En el medio, una princesa revolucionaria (**Leia Organa-Skywalker**), un antihéroe carismático con un amigo robótico y redondo (**Poe Dameron** y **BB8**) más un antihéroe carismático con un amigo peludo (**Han Solo** y **Chewbacca**) y un desertor del Imperio (**Finn**). La fórmula tenía muchos parecidos a la primera película y esto dividió las aguas tanto entre los que gustaron de esto, como los que creyeron sentirse estafados por la repetición.\n\nEso cambió en 2017 con ***Los últimos Jedi***, donde la polémica se hizo mas potente que la fuerza del maestro **Yoda**: un cambio de paradigma total, ideas jugadas que sacaban del lugar de comodidad, una cantidad gigantesca de agujeros de guión y un final que llevó al paroxismo la discusión en redes sociales bajo el lema: «Not my Luke» (no es mi Luke). En este escenario, se desacralizaba la idea de los Jedi, la fuerza y Luke Skywalker; se relativizaba el pasado de Rey (era una don nadie) y se instauraba la idea que nada era tan blanco o negro.\n\nClaro que esto enervó a jóvenes y grandes por igual, colocando en un lugar incómodo a Disney que volvió a contratar a J J Abrams (el director del Episodio 7) para hacerse cargo del final de la saga y ver de volver a encontrar ese fino límite entre lo conocido y lo… nuevo.\n\n#### ![](https://storage.googleapis.com/neftis-515917-geek-pop-media/EP9-FF-000039.jpg)\n\n#### Una despedida que lleva años\n\nLa saga de Star Wars, entonces, se resiente del mismo problema que los comics: tiene que mantenerse igual a través de todo el tiempo y al mismo tiempo reinventándose. Bruce Wayne tiene que seguir siendo Batman a pesar que tiene buenos personajes para que lo sucedan, pero «para la gente común» no serían Batman. En el universo de SW estamos en una Galaxia Muy Muy Lejana, GIGANTESCA, pero siempre encontramos a los mismos personajes y todos por una cuestión u otra están relacionados.\n\nEl inicio de ***El Ascenso de Skywalker*** actúa como una respuesta a los fans y a **Rian Johnson** (director de Episodio 8), se plantea un «nuevo» villano que maneja los hilos desde el fondo y qué cuál Mago de Oz fue el responsable de Snoke, de Kylo Ren, de Rey, y de la devaluación luego de las PASO. En el medio de todo esto Rey se encuentra entrenando con Leia para ser más poderosa en la fuerza y la Resistencia está diezmada.\n\nA diferencia de *Los Últimos Jedi*, acá tenemos a todo el equipo nuevo junto durante casi toda la película, el trinomio **Finn / Rey / Poe** crece y se consolida con una trifecta nostálgica telonera compuesta por **C3PO** (en su mejor participación en años), **Chewbacca** y **Lando Calrissian**, que vuelve para despedir la saga como corresponde (y no es el único).\n\n¿El objetivo? Derrotar a la armada definitiva: La orden final. Una legión de naves espectrales con la capacidad de destruir un planeta (ya ni es necesario otra Estrella de la Muerte, ahora son todas). En el medio de esto, Rey va a descubrir su origen y objetivo final, Kylo Ren va a ser lo mejor de la cinta mostrando matices y contradicciones, Finn va a tener algo que hacer en lugar de sólo huir y van a aparecer un par de personajes nuevos con potencial pero muy poco tiempo en pantalla cómo para destacar (o sea, es la novena película gente). Hurgar más sería entrar en detalles, pero si sos amante incondicional de la saga, la última hora va a ser un viaje emotivo que te mantiene con un nudo en la garganta y del que no te conviene estar al tanto antes de sentarte en la butaca.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/EP9-127597_R.jpg)\n\nPero claro, el viaje emotivo también tiene sus turbulencias: todo es casual, todo esta puesto para forzar la narración en una dirección. Las sorpresas no son tales, porque huelen más a bálsamo para el humor de los fans que buscaban a su Luke maestro groso, a Leia no volando por los aires y a Kylo y Rey casándose entre flores como Anakin y Padme en Episodio 2. El villano parecía conocer al detalle todo lo que iba a suceder, pero a su vez parece no estar en control total. Dos puntos interesantes y que la separan de otras películas de la saga: el tono terrorífico es algo que nunca vimos y que se agradece enormemente, algo heredado de los comics donde se cuentan historias de los Siths, y por otro lado el tema de la aventura. Una aventura más cercana a Indiana Jones que a la espada y hechicería espacial, y que le da un toque diferente al cierre de la saga, que a su vez puede emparentarse (un poco, no se asusten) con lo que fue Episodio 6.\n\n***Star Wars Episodio 9: El Ascenso de Skywalker*** es difícil de analizarse como película unitaria, si así se hiciese sería ilógica, irracional, imperfecta, hasta en algunos puntos intentendible. Pero si tomamos la foto de una historia que arrancó en 1977 vamos a ver el gran entramado que hay detrás, una narración mítica donde el bien y el mal se enfrentan entre generaciones, y las postas se van pasando de abuelos a nietos. Así como en la vida, pero con sables laser y en una galaxia muy muy lejana. Esa misma que no volveremos a ver con los ojos de Skywalker nunca mas.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/EP9-FF-000005.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:Star_Wars_El_Ascenso_de_Skywalker_-_Poster_Oficial.jpg}})\n\n2019 va a ser un año bisagra para el cine: además del regreso de **Tarantino** a la pantalla grande y de **Scorsese** a la pantalla (no tan) chica, fuimos testigos del fin de un proceso de entretenimiento transmedia que se llamó *Avengers: Endgame*, y ahora mismo volvemos a darle un cierre a una saga que definió para siempre el cine de entretenimiento y acompañó a varias generaciones desde su estreno (cuando no era Episodio IV) allá por 1977. *Star Wars* cierra su derrotero de la ahora llama «Saga Skywalker» con su novena entrega: ***El Ascenso de Skywalker***, habiendo cambiado para siempre el paradigma del negocio audiovisual a través del merchandising, los productos satélites y el concepto de precuelas/secuelas.\n\nEntender la novena parte de esta saga en un todo en el tiempo es esencial para un análisis certero, porque al igual de lo que sucedió con Endgame esto ya no es sólo una película, es una franquicia, una maquinaria ideada por Disney para perpetuarse en el tiempo jugando en una lógica entre lo melancólico y lo nuevo. La idea ya no es contar historias nuevas, sino vivir en un hilo finito y endeble entre vender muñecos nuevos, videojuegos, comics, novelas y a la vez intentar mantenerse jovial para que el demográfico no sea +45. Y ahí veo necesario detenerse, y analizar un poco el bloque de cada una de las tres trilogías por separado… (pueden saltearse todo el análisis e ir a la reseña si así lo desean).\n\n![]({{INLINE_IMAGE:EP9-FF-001865.jpg}})\n\n#### Tres veces tres\n\nLa trilogía «original» y la que todos aman surgió en 1977. A pesar de estar avanzada en su tiempo, los efectos visuales no sólo son impresionantes sino que fueron la vara en la que se midió todo el cine de verano de ahí en adelante. ¿La historia? Una *Soap-Opera Espacial* (género arbitrario por demás) que seguía las peripecias de un granjero (**Luke Skywalker**) en un planeta olvidado y distante que se convertía en un caballero poderoso para derrotar al Imperio del mal que tenía como lugarteniente principal a su padre (**Darth Vader**). En el medio, una hermana princesa revolucionaria (**Leia Organa-Skywalker**), un antihéroe carismático con un amigo peludo (**Han Solo** y **Chewbacca**) y por sobre todas las cosas un concepto *new age* que modificaría para siempre la sensación al pararse frente a una puerta corrediza automática: LA FUERZA.\n\nLa trilogía tuvo continuación en 1980 y tercera parte en 1983, y la segunda parte es considerada por la mayoría como la mejor. Se vendieron millones de muñecos, *Marvel* publicó cientos de comics y todo fue alegría. Su creador, **George Lucas**, decía todo el tiempo que esto formaba parte de una saga de seis partes, o nueve, de acuerdo en qué momento de la vida hacías la pregunta.\n\nEn 1999 fue momento de reavivar la llama y de volver a meterse en esta galaxia muy muy lejana. Los efectos visuales ya eran moneda corriente y el tío **Spielberg** había demostrado con *Jurassic Park* que había con qué. Pero George Lucas se dejó llevar por los cantos de sirena de los VFXs y no estuvo a la altura de las circunstancias. En este caso conoceríamos el nacimiento y caída de **Anakin Skywalker**, quien en el futuro se convertiría en Darth Vader por odiar la arena (eso entendimos). También vemos la caída de los Jedi (una orden antigua que usaba la fuerza) y el ascenso de el Imperio en manos de los Sith (enemigos naturales de los Jedi). Todo esto aderezado con discusiones parlamentarias, efectos visuales defectuosos y muy malas actuaciones. Las precuelas (como se llamaron) se estrenaron en 1999, 2002 y 2005, fueron escritas y dirigidas por Lucas y terminaron llevando la saga a un ostracismo total hasta que llegó… Disney.\n\nEn 2012 Disney compra Lucasfilm, quedándose con el negocio millonario de Star Wars y produciendo una nueva trilogía que se desarrollaría en 2015, 2017 y 2019. Continuaría a lo que sucedía en la trilogía original e intentaría atraer a toda una nueva generación de futuros compradores de merchandising. Esto no era tarea fácil ya que: muchos habían abandonado el bote luego de las precuelas, y por otra parte el elenco original estaba cansado o en otra. Peeeeeeero… llegó el Sr. Billetín y con él ***El despertar de la Fuerza***. En este caso seguíamos las peripecias de una suerte de pepenadora (**Rey**) en un planeta olvidado y distante que se convertía en una caballera poderosa para derrotal al Imperio del mal que tenía como lugarteniente principal a un chico con el que tiene mucha conexión (**Kylo Ren**). En el medio, una princesa revolucionaria (**Leia Organa-Skywalker**), un antihéroe carismático con un amigo robótico y redondo (**Poe Dameron** y **BB8**) más un antihéroe carismático con un amigo peludo (**Han Solo** y **Chewbacca**) y un desertor del Imperio (**Finn**). La fórmula tenía muchos parecidos a la primera película y esto dividió las aguas tanto entre los que gustaron de esto, como los que creyeron sentirse estafados por la repetición.\n\nEso cambió en 2017 con ***Los últimos Jedi***, donde la polémica se hizo mas potente que la fuerza del maestro **Yoda**: un cambio de paradigma total, ideas jugadas que sacaban del lugar de comodidad, una cantidad gigantesca de agujeros de guión y un final que llevó al paroxismo la discusión en redes sociales bajo el lema: «Not my Luke» (no es mi Luke). En este escenario, se desacralizaba la idea de los Jedi, la fuerza y Luke Skywalker; se relativizaba el pasado de Rey (era una don nadie) y se instauraba la idea que nada era tan blanco o negro.\n\nClaro que esto enervó a jóvenes y grandes por igual, colocando en un lugar incómodo a Disney que volvió a contratar a J J Abrams (el director del Episodio 7) para hacerse cargo del final de la saga y ver de volver a encontrar ese fino límite entre lo conocido y lo… nuevo.\n\n#### ![]({{INLINE_IMAGE:EP9-FF-000039.jpg}})\n\n#### Una despedida que lleva años\n\nLa saga de Star Wars, entonces, se resiente del mismo problema que los comics: tiene que mantenerse igual a través de todo el tiempo y al mismo tiempo reinventándose. Bruce Wayne tiene que seguir siendo Batman a pesar que tiene buenos personajes para que lo sucedan, pero «para la gente común» no serían Batman. En el universo de SW estamos en una Galaxia Muy Muy Lejana, GIGANTESCA, pero siempre encontramos a los mismos personajes y todos por una cuestión u otra están relacionados.\n\nEl inicio de ***El Ascenso de Skywalker*** actúa como una respuesta a los fans y a **Rian Johnson** (director de Episodio 8), se plantea un «nuevo» villano que maneja los hilos desde el fondo y qué cuál Mago de Oz fue el responsable de Snoke, de Kylo Ren, de Rey, y de la devaluación luego de las PASO. En el medio de todo esto Rey se encuentra entrenando con Leia para ser más poderosa en la fuerza y la Resistencia está diezmada.\n\nA diferencia de *Los Últimos Jedi*, acá tenemos a todo el equipo nuevo junto durante casi toda la película, el trinomio **Finn / Rey / Poe** crece y se consolida con una trifecta nostálgica telonera compuesta por **C3PO** (en su mejor participación en años), **Chewbacca** y **Lando Calrissian**, que vuelve para despedir la saga como corresponde (y no es el único).\n\n¿El objetivo? Derrotar a la armada definitiva: La orden final. Una legión de naves espectrales con la capacidad de destruir un planeta (ya ni es necesario otra Estrella de la Muerte, ahora son todas). En el medio de esto, Rey va a descubrir su origen y objetivo final, Kylo Ren va a ser lo mejor de la cinta mostrando matices y contradicciones, Finn va a tener algo que hacer en lugar de sólo huir y van a aparecer un par de personajes nuevos con potencial pero muy poco tiempo en pantalla cómo para destacar (o sea, es la novena película gente). Hurgar más sería entrar en detalles, pero si sos amante incondicional de la saga, la última hora va a ser un viaje emotivo que te mantiene con un nudo en la garganta y del que no te conviene estar al tanto antes de sentarte en la butaca.\n\n![]({{INLINE_IMAGE:EP9-127597_R.jpg}})\n\nPero claro, el viaje emotivo también tiene sus turbulencias: todo es casual, todo esta puesto para forzar la narración en una dirección. Las sorpresas no son tales, porque huelen más a bálsamo para el humor de los fans que buscaban a su Luke maestro groso, a Leia no volando por los aires y a Kylo y Rey casándose entre flores como Anakin y Padme en Episodio 2. El villano parecía conocer al detalle todo lo que iba a suceder, pero a su vez parece no estar en control total. Dos puntos interesantes y que la separan de otras películas de la saga: el tono terrorífico es algo que nunca vimos y que se agradece enormemente, algo heredado de los comics donde se cuentan historias de los Siths, y por otro lado el tema de la aventura. Una aventura más cercana a Indiana Jones que a la espada y hechicería espacial, y que le da un toque diferente al cierre de la saga, que a su vez puede emparentarse (un poco, no se asusten) con lo que fue Episodio 6.\n\n***Star Wars Episodio 9: El Ascenso de Skywalker*** es difícil de analizarse como película unitaria, si así se hiciese sería ilógica, irracional, imperfecta, hasta en algunos puntos intentendible. Pero si tomamos la foto de una historia que arrancó en 1977 vamos a ver el gran entramado que hay detrás, una narración mítica donde el bien y el mal se enfrentan entre generaciones, y las postas se van pasando de abuelos a nietos. Así como en la vida, pero con sables laser y en una galaxia muy muy lejana. Esa misma que no volveremos a ver con los ojos de Skywalker nunca mas.\n\n![]({{INLINE_IMAGE:EP9-FF-000005.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 1809,
+      "title": "Entre Navajas y Secretos: Todo queda en familia",
+      "slug": "entre-navajas-y-secretos-todo-queda-en-familia",
+      "originalUrl": "https://elian.neftis.tv/cine/entre-navajas-y-secretos-todo-queda-en-familia/",
+      "publishedAt": "2019-12-12T02:02:38.000Z",
+      "createdAt": "2019-12-12T02:02:38.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "Rian Johnson (el encargado de la polémica Star Wars Episodio 8) dirige y escribe esta película que se enmarca dentro del género de whodunnit… ¿qué? Sí, este es un sub-género, ese heredado de las novelas de Agatha Christie, de Sherlock Holmes donde un asesinato sin resolución pone en jaque a un grupo variopinto de personajes que…",
+      "cover": {
+        "filename": "entre-secretos-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-29/entre-secretos-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/12/entre-secretos-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/entre-secretos-thumbnail.jpg",
+        "alt": "",
+        "bytes": 101841
+      },
+      "inlineImages": [
+        {
+          "filename": "Poster-final-ARG_Entre-navajas-y-secretos.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/12/Poster-final-ARG_Entre-navajas-y-secretos.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/Poster-final-ARG_Entre-navajas-y-secretos.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/Poster-final-ARG_Entre-navajas-y-secretos.jpg",
+          "bytes": 713366
+        },
+        {
+          "filename": "KO_D10_04517_R_rgb.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/12/KO_D10_04517_R_rgb.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/KO_D10_04517_R_rgb.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/KO_D10_04517_R_rgb.jpg",
+          "bytes": 315622
+        },
+        {
+          "filename": "KO_D24_09710_R.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/12/KO_D24_09710_R.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/KO_D24_09710_R.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/KO_D24_09710_R.jpg",
+          "bytes": 605206
+        },
+        {
+          "filename": "KO_D21_08914_R.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/12/KO_D21_08914_R.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/KO_D21_08914_R.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/KO_D21_08914_R.jpg",
+          "bytes": 806375
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![](https://storage.googleapis.com/neftis-515917-geek-pop-media/Poster-final-ARG_Entre-navajas-y-secretos.jpg)\n\n**Rian Johnson** (el encargado de la polémica Star Wars Episodio 8) dirige y escribe esta película que se enmarca dentro del género de *whodunnit*… ¿qué? Sí, este es un sub-género, ese heredado de las novelas de Agatha Christie, de Sherlock Holmes donde un asesinato sin resolución pone en jaque a un grupo variopinto de personajes que tienen (en su mayoría) las razones para llevar a cabo tamaña atrocidad. En este caso el misterio, las vueltas de rosca, el relato divergente a través de relatos de culpables lleva el metraje adelante con hidalguía a pesar de superar las dos horas.\n\nEn la mañana después de su fiesta de cumpleaños número 85, el acaudalado escritor de novelas de misterio **Harlan Thrombey (Christopher Plummer)** es encontrado muerto en su propiedad. El famoso detective sureño **Benoit Blanc (Daniel Craig)** se alista en el caso y desconfía de un juego sucio. Todos son sospechosos y sospechosas y, a medida que se acerca la lectura del testamento y la investigación se calienta, la familia de Harlan, que se empeña en su dinero, comienza a revelarse como mucho más intrigante y competitiva de lo que parece.\n\nPorque ante todo, la familia Thrombey es una foto de lo que es la sociedad: personajes empáticos, rastreros, ladrones, anodinos, mentirosos, bondadosos… hay de todo, cada uno parece cumplir un rol actancial en un modelo que se parece mucho a lo que sucede en las reuniones familiares de fin de año. Hasta uno de los personajes es un troll de derecha en redes sociales, habrase visto.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/KO_D10_04517_R_rgb.jpg)\n\nPero no sólo eso, sino que esta familia es estelar con los ya nombrados Daniel Craig y Christopher Plummer, más **Chris Evans, Jamie Lee Curtis, Michael Shannon, Toni Collette, Lakeith Stanfield, Ana de Armas, Don Johnson, Katherine Langford y Jaeden Martell**. Y no sólo esto, además cada uno de los actores y actrices están a la altura, enalteciendo el relato con una tridimensionalidad que se agradece mucho para sobrellevar el ida y vuelta que tiene la historia, y haciéndonos creer cuando los héroes se convierten en villanos y viceversa.\n\n***Entre Navajas y Secretos*** es una película de actores, que los tiene como piedra basal y a la vez fertilizante, demostrando que Rian es un gran director de actores logrando ecualizar las diferentes energías y escuelas actorales en un *mood* muy propio y particular que, como dije antes, enaltece el relato.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/KO_D24_09710_R.jpg)\n\nTanto Daniel Craig como Ana de Armas son los motores principales, pero se agradece mucho la incorporación a mitad de la película de Chris Evans y todos los matices de Toni Collete.\n\nCómo toda historia de misterio, uno puede ir intentando adivinar lo que sigue, pero las vueltas de tuercas van moldeando la tensión de manera muy prolija y nos ofrece un plano final que dan ganas de aplaudir y ponerse de ese lado de la mecha por siempre.\n\nEntre Navajas y Secretos parece haber salido de otros tiempos, de la época del star system con figuras de relevancia, planos y tiempos prolijos, y una trama que entretiene y nos invita a pronosticar lo que viene como si fuésemos la persona del clima, pero todos y todas sabemos… casi siempre vamos a fallar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/KO_D21_08914_R.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "![]({{INLINE_IMAGE:Poster-final-ARG_Entre-navajas-y-secretos.jpg}})\n\n**Rian Johnson** (el encargado de la polémica Star Wars Episodio 8) dirige y escribe esta película que se enmarca dentro del género de *whodunnit*… ¿qué? Sí, este es un sub-género, ese heredado de las novelas de Agatha Christie, de Sherlock Holmes donde un asesinato sin resolución pone en jaque a un grupo variopinto de personajes que tienen (en su mayoría) las razones para llevar a cabo tamaña atrocidad. En este caso el misterio, las vueltas de rosca, el relato divergente a través de relatos de culpables lleva el metraje adelante con hidalguía a pesar de superar las dos horas.\n\nEn la mañana después de su fiesta de cumpleaños número 85, el acaudalado escritor de novelas de misterio **Harlan Thrombey (Christopher Plummer)** es encontrado muerto en su propiedad. El famoso detective sureño **Benoit Blanc (Daniel Craig)** se alista en el caso y desconfía de un juego sucio. Todos son sospechosos y sospechosas y, a medida que se acerca la lectura del testamento y la investigación se calienta, la familia de Harlan, que se empeña en su dinero, comienza a revelarse como mucho más intrigante y competitiva de lo que parece.\n\nPorque ante todo, la familia Thrombey es una foto de lo que es la sociedad: personajes empáticos, rastreros, ladrones, anodinos, mentirosos, bondadosos… hay de todo, cada uno parece cumplir un rol actancial en un modelo que se parece mucho a lo que sucede en las reuniones familiares de fin de año. Hasta uno de los personajes es un troll de derecha en redes sociales, habrase visto.\n\n![]({{INLINE_IMAGE:KO_D10_04517_R_rgb.jpg}})\n\nPero no sólo eso, sino que esta familia es estelar con los ya nombrados Daniel Craig y Christopher Plummer, más **Chris Evans, Jamie Lee Curtis, Michael Shannon, Toni Collette, Lakeith Stanfield, Ana de Armas, Don Johnson, Katherine Langford y Jaeden Martell**. Y no sólo esto, además cada uno de los actores y actrices están a la altura, enalteciendo el relato con una tridimensionalidad que se agradece mucho para sobrellevar el ida y vuelta que tiene la historia, y haciéndonos creer cuando los héroes se convierten en villanos y viceversa.\n\n***Entre Navajas y Secretos*** es una película de actores, que los tiene como piedra basal y a la vez fertilizante, demostrando que Rian es un gran director de actores logrando ecualizar las diferentes energías y escuelas actorales en un *mood* muy propio y particular que, como dije antes, enaltece el relato.\n\n![]({{INLINE_IMAGE:KO_D24_09710_R.jpg}})\n\nTanto Daniel Craig como Ana de Armas son los motores principales, pero se agradece mucho la incorporación a mitad de la película de Chris Evans y todos los matices de Toni Collete.\n\nCómo toda historia de misterio, uno puede ir intentando adivinar lo que sigue, pero las vueltas de tuercas van moldeando la tensión de manera muy prolija y nos ofrece un plano final que dan ganas de aplaudir y ponerse de ese lado de la mecha por siempre.\n\nEntre Navajas y Secretos parece haber salido de otros tiempos, de la época del star system con figuras de relevancia, planos y tiempos prolijos, y una trama que entretiene y nos invita a pronosticar lo que viene como si fuésemos la persona del clima, pero todos y todas sabemos… casi siempre vamos a fallar.\n\n![]({{INLINE_IMAGE:KO_D21_08914_R.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 1934,
+      "title": "Video-Reseña: Contra lo imposible",
+      "slug": "video-resena-contra-lo-imposible",
+      "originalUrl": "https://elian.neftis.tv/cine/video-resena-contra-lo-imposible/",
+      "publishedAt": "2019-11-15T16:39:49.000Z",
+      "createdAt": "2019-11-15T16:39:49.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "contra lo imposible",
+          "slug": "contra-lo-imposible"
+        },
+        {
+          "name": "ford vs ferrari",
+          "slug": "ford-vs-ferrari"
+        }
+      ],
+      "description": "Video-Reseña: Contra lo imposible Reseña sin spoiler sobre la nueva película que cuenta el enfrentamiento entre Ford y Ferrari. Análisis, películas similares y mucha nerditud.",
+      "cover": {
+        "filename": "contra-lo-imposible.jpg",
+        "localPath": "cms/data/uploads/batch-29/contra-lo-imposible.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/01/contra-lo-imposible.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/contra-lo-imposible.jpg",
+        "alt": "",
+        "bytes": 73443
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video-Reseña: Contra lo imposible\n\nReseña sin spoiler sobre la nueva película que cuenta el enfrentamiento entre Ford y Ferrari. Análisis, películas similares y mucha nerditud.\n\n[Ver video (https://www.youtube.com/watch?v=Q07cjfXqlTQ)](https://www.youtube.com/watch?v=Q07cjfXqlTQ)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video-Reseña: Contra lo imposible\n\nReseña sin spoiler sobre la nueva película que cuenta el enfrentamiento entre Ford y Ferrari. Análisis, películas similares y mucha nerditud.\n\n[Ver video (https://www.youtube.com/watch?v=Q07cjfXqlTQ)](https://www.youtube.com/watch?v=Q07cjfXqlTQ)"
+        }
+      ]
+    },
+    {
+      "wp_id": 1780,
+      "title": "Midsommar: la grieta del terror",
+      "slug": "midsommar-la-grieta-del-terror",
+      "originalUrl": "https://elian.neftis.tv/cine/midsommar-la-grieta-del-terror/",
+      "publishedAt": "2019-11-07T19:25:44.000Z",
+      "createdAt": "2019-11-07T19:25:44.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "Ari Aster no es un director que pase desapercibido, después de dirigir diversos cortometrajes saltó a la fama con El legado del diablo (Hereditary, 2018), una película «de terror» que abrió muchos debates entre los amantes del género y que lo convirtió en un referente a pesar de haber dirigido un solo largometraje. Un año…",
+      "cover": {
+        "filename": "midsommar_thumb.jpg",
+        "localPath": "cms/data/uploads/batch-29/midsommar_thumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/11/midsommar_thumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/midsommar_thumb.jpg",
+        "alt": "",
+        "bytes": 60843
+      },
+      "inlineImages": [
+        {
+          "filename": "midsommar1.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/11/midsommar1.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/midsommar1.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/midsommar1.jpg",
+          "bytes": 69066
+        },
+        {
+          "filename": "midsommar2.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/11/midsommar2.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/midsommar2.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/midsommar2.jpg",
+          "bytes": 41671
+        },
+        {
+          "filename": "midsommar3.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/11/midsommar3.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/midsommar3.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-29/midsommar3.jpg",
+          "bytes": 394425
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "**Ari Aster** no es un director que pase desapercibido, después de dirigir diversos cortometrajes saltó a la fama con *El legado del diablo* (*Hereditary*, 2018), una película «de terror» que abrió muchos debates entre los amantes del género y que lo convirtió en un referente a pesar de haber dirigido un solo largometraje.\n\nUn año después llega ***Midsommar***, su nueva película, y Aster vuelve a incursionar en el género para reversionarlo y meter su propia impronta.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/midsommar1.jpg)\n\n**Dani** (**Florence Pugh**) no la tiene fácil, su hermana tiene tendencias suicidas y decide no sólo irse del mundo, sino llevarse a sus padres con ella. Entra en una depresión importante, a la que **Christian** (**Jack Reynor**) su anodino novio no puede apoyar y consolar. Él sólo quiere terminar la relación, pero no se anima a dar el paso dadas las circunstancias. La posibilidad de arreglar las cosas aparece de la mano de **Pelle** (**Vilhelm Blomgren**) un estudiante de intercambio amigo de él que lo invita con su grupo (conformado por **Josh** y **Mark**) a conocer una celebración pagana sueca que se lleva a cabo cada 90 años y que se llama *Midsommar*. Christian decide unilateralmente invitar a Dani a que los acompañe a ver si eso la hace sentir mejor. Pero nada es lo que parece…\n\nLa película se vende como «una de terror que ocurre de día», pero lo cierto es que no es tan raro en el género. Lo nuevo de Aster parece ser una reversión moderna de ese clásico de culto llamado *The Wicker Man* de 1973, protagonizada por el incombustible **Christopher Lee**. Sí, hubo una remake protagonizada por **Nicolas Cage** en 2006 pero todos decidimos olvidarla.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/midsommar2.jpg)\n\n¿Con qué se encuentra nuestro grupo de 5 amigxs? Un lugar paradisíaco, alejado de la tecnología, con gente vestida de blanco y sonrisas sostenidas ad-eternum. ¿Qué hay detrás de eso? Un culto, sangre, asesinatos, gente mayor desnuda, sexo entre parientes y un libro profético que parece más antiguo que la cultura occidental.\n\n***Midsommar*** es un recorrido emocional y de sensaciones. Imágenes potentes y a la vez preciosas con un uso de la cámara muy preciso y una fotografía clara, simétrica y profunda. El horror se va apoderando de la historia de a poco, primero a través de la extrañeza, a la otredad a partir de este culto añejo y diferente; luego por usos y costumbres rituales, tan diferentes a los y la protagonista; y finalmente un festival de sangre, drogas, sexo y horror.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/midsommar3.jpg)\n\nExiste una versión extendida, un corte del director, que tiene aproximadamente media hora más de material… sólo para quienes tienen paciencia y el estómago de hierro. ***Midsommar*** vuelve a crear una grieta, vuelve a hacernos pensar al respecto del género y cómo crear horror… y no es algo para tomar a la ligera."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "**Ari Aster** no es un director que pase desapercibido, después de dirigir diversos cortometrajes saltó a la fama con *El legado del diablo* (*Hereditary*, 2018), una película «de terror» que abrió muchos debates entre los amantes del género y que lo convirtió en un referente a pesar de haber dirigido un solo largometraje.\n\nUn año después llega ***Midsommar***, su nueva película, y Aster vuelve a incursionar en el género para reversionarlo y meter su propia impronta.\n\n![]({{INLINE_IMAGE:midsommar1.jpg}})\n\n**Dani** (**Florence Pugh**) no la tiene fácil, su hermana tiene tendencias suicidas y decide no sólo irse del mundo, sino llevarse a sus padres con ella. Entra en una depresión importante, a la que **Christian** (**Jack Reynor**) su anodino novio no puede apoyar y consolar. Él sólo quiere terminar la relación, pero no se anima a dar el paso dadas las circunstancias. La posibilidad de arreglar las cosas aparece de la mano de **Pelle** (**Vilhelm Blomgren**) un estudiante de intercambio amigo de él que lo invita con su grupo (conformado por **Josh** y **Mark**) a conocer una celebración pagana sueca que se lleva a cabo cada 90 años y que se llama *Midsommar*. Christian decide unilateralmente invitar a Dani a que los acompañe a ver si eso la hace sentir mejor. Pero nada es lo que parece…\n\nLa película se vende como «una de terror que ocurre de día», pero lo cierto es que no es tan raro en el género. Lo nuevo de Aster parece ser una reversión moderna de ese clásico de culto llamado *The Wicker Man* de 1973, protagonizada por el incombustible **Christopher Lee**. Sí, hubo una remake protagonizada por **Nicolas Cage** en 2006 pero todos decidimos olvidarla.\n\n![]({{INLINE_IMAGE:midsommar2.jpg}})\n\n¿Con qué se encuentra nuestro grupo de 5 amigxs? Un lugar paradisíaco, alejado de la tecnología, con gente vestida de blanco y sonrisas sostenidas ad-eternum. ¿Qué hay detrás de eso? Un culto, sangre, asesinatos, gente mayor desnuda, sexo entre parientes y un libro profético que parece más antiguo que la cultura occidental.\n\n***Midsommar*** es un recorrido emocional y de sensaciones. Imágenes potentes y a la vez preciosas con un uso de la cámara muy preciso y una fotografía clara, simétrica y profunda. El horror se va apoderando de la historia de a poco, primero a través de la extrañeza, a la otredad a partir de este culto añejo y diferente; luego por usos y costumbres rituales, tan diferentes a los y la protagonista; y finalmente un festival de sangre, drogas, sexo y horror.\n\n![]({{INLINE_IMAGE:midsommar3.jpg}})\n\nExiste una versión extendida, un corte del director, que tiene aproximadamente media hora más de material… sólo para quienes tienen paciencia y el estómago de hierro. ***Midsommar*** vuelve a crear una grieta, vuelve a hacernos pensar al respecto del género y cómo crear horror… y no es algo para tomar a la ligera."
+        }
+      ]
+    },
+    {
+      "wp_id": 1800,
+      "title": "Piedra papel y tijera: entrevistas exclusivas",
+      "slug": "piedra-papel-y-tijera-entrevistas-exclusivas",
+      "originalUrl": "https://elian.neftis.tv/cine/piedra-papel-y-tijera-entrevistas-exclusivas/",
+      "publishedAt": "2019-11-07T19:04:08.000Z",
+      "createdAt": "2019-11-07T19:04:08.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Entrevistas",
+          "slug": "entrevistas"
+        },
+        {
+          "name": "Cine",
+          "slug": "cine"
+        }
+      ],
+      "tags": [],
+      "description": "Piedra papel y tijera: entrevistas exclusivas Hoy se estrena en el Gaumont y en cines espacio INCAA «Piedra, papel y tijera». Jesús y María José son hermanos. Viven juntos en la casa que perteneció a su padre, recién fallecido. Su rutina es interrumpida por la llegada desde España de Magdalena, su medio hermana por parte…",
+      "cover": {
+        "filename": "piedra_papel_tijera_entrevistas.jpg",
+        "localPath": "cms/data/uploads/batch-29/piedra_papel_tijera_entrevistas.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2019/11/piedra_papel_tijera_entrevistas.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/piedra_papel_tijera_entrevistas.jpg",
+        "alt": "",
+        "bytes": 103258
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Piedra papel y tijera: entrevistas exclusivas\n\nHoy se estrena en el Gaumont y en cines espacio INCAA «Piedra, papel y tijera».\n\nJesús y María José son hermanos. Viven juntos en la casa que perteneció a su padre, recién fallecido. Su rutina es interrumpida por la llegada desde España de Magdalena, su medio hermana por parte del padre. Luego de varios años sin verse ella viene en busca de la parte que le corresponde legalmente por la propiedad. Pero ellos no quieren vender la casa y para lograr su objetivo se servirán de una cantidad de juegos perversos donde será difícil distinguir quién tiene la piedra, quién el papel y quién la tijera.\n\nPude hablar con sus directores (Macarena García Lenzi y Martín Blousson) y sus protagonistas (Valeria Giorcelli, Agustina Cerviño y Pablo Sigal).\n\nCómo nació y mutó el proyecto, el trabajo de co-dirección, el arte y las actuaciones a través de la voz de quienes trabajaron en la película.\n\n[Ver video (https://www.youtube.com/watch?v=YSJZo1rM9rM)](https://www.youtube.com/watch?v=YSJZo1rM9rM)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Piedra papel y tijera: entrevistas exclusivas\n\nHoy se estrena en el Gaumont y en cines espacio INCAA «Piedra, papel y tijera».\n\nJesús y María José son hermanos. Viven juntos en la casa que perteneció a su padre, recién fallecido. Su rutina es interrumpida por la llegada desde España de Magdalena, su medio hermana por parte del padre. Luego de varios años sin verse ella viene en busca de la parte que le corresponde legalmente por la propiedad. Pero ellos no quieren vender la casa y para lograr su objetivo se servirán de una cantidad de juegos perversos donde será difícil distinguir quién tiene la piedra, quién el papel y quién la tijera.\n\nPude hablar con sus directores (Macarena García Lenzi y Martín Blousson) y sus protagonistas (Valeria Giorcelli, Agustina Cerviño y Pablo Sigal).\n\nCómo nació y mutó el proyecto, el trabajo de co-dirección, el arte y las actuaciones a través de la voz de quienes trabajaron en la película.\n\n[Ver video (https://www.youtube.com/watch?v=YSJZo1rM9rM)](https://www.youtube.com/watch?v=YSJZo1rM9rM)"
+        }
+      ]
+    }
+  ]
+}

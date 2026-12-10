@@ -1,0 +1,746 @@
+{
+  "batch": "Batch 28",
+  "batchNumber": 28,
+  "generatedAt": "2026-12-10T13:57:11.695Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-28",
+  "articleCount": 10,
+  "articles": [
+    {
+      "wp_id": 2158,
+      "title": "Unidos: lo primero es la familia, ensamblada",
+      "slug": "unidos-lo-primero-es-la-familia",
+      "originalUrl": "https://elian.neftis.tv/cine/unidos-lo-primero-es-la-familia/",
+      "publishedAt": "2020-03-04T20:36:03.000Z",
+      "createdAt": "2020-03-04T20:36:03.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "animacion",
+          "slug": "animacion"
+        },
+        {
+          "name": "pixar",
+          "slug": "pixar"
+        },
+        {
+          "name": "unidos",
+          "slug": "unidos"
+        }
+      ],
+      "description": "La capacidad de Pixar no sólo radica en su innovación tecnológica (capaz de ir cada vez más allá a nivel de imagen y nuevas técnicas), o en la cantidad de premios que ya tiene en su haber, o en la taquilla, o en su manera de vender muñecos, de estar a la vanguardia… Pixar tiene…",
+      "cover": {
+        "filename": "unidos-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-28/unidos-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/03/unidos-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/unidos-thumbnail.jpg",
+        "alt": "",
+        "bytes": 160872
+      },
+      "inlineImages": [
+        {
+          "filename": "unidos-01.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/03/unidos-01.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/unidos-01.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-28/unidos-01.jpg",
+          "bytes": 149416
+        },
+        {
+          "filename": "unidos-02.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/03/unidos-02.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/unidos-02.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-28/unidos-02.jpg",
+          "bytes": 40593
+        },
+        {
+          "filename": "unidos-03.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/03/unidos-03.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/unidos-03.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-28/unidos-03.jpg",
+          "bytes": 115502
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "La capacidad de **Pixar** no sólo radica en su innovación tecnológica (capaz de ir cada vez más allá a nivel de imagen y nuevas técnicas), o en la cantidad de premios que ya tiene en su haber, o en la taquilla, o en su manera de vender muñecos, de estar a la vanguardia… Pixar tiene una capacidad única de crear universos narrativos propios, únicos, irrepetibles… y adentrarnos en ellos en menos de 120 minutos.\n\nSi le creíamos a la historia de un universo futurista post-apocalíptico y a una amistad de un robot con una cucaracha, o que los muñecos pueden hablar, o que un hombre decide llenar su casa de globos para salir volando, o que una rata puede ser chef… fue porque Pixar nos hace creer que esos relatos son posibles, y que son nuestros. Sea de la generación que sea. Y con ***Unidos***, lo hace de nuevo.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/unidos-01.jpg)\n\nEn este mundo, la magia existía desde los albores de la humanidad. Una humanidad mágica, más cercana a las criaturas mitológicas. Pero la misma, pensada para ayudar a quienes más lo necesitaban, era un arte complejo… por lo que la aparición de la tecnología fue ganándole terreno y convirtiendo a todos estos seres en una involución de sí mismos (no al nivel de los obesos de *Wall-E*, pero con la misma crítica). Pero la magia siempre quedó allí… esperando.\n\nEn el presente **Ian** (voz de **Tom «Spider-Man» Holland**) está cumpliendo 16 años… nunca conoció a su padre (que falleció unos meses antes de nacer) y vive en una familia ensamblada con su hermano mayor **Barley** (voz de **Chris «Star-Lord, men» Pratt**), su madre **Laurel** (voz de **Julia «Veep» Louis-Dreyfus**) y su padrastro: el Centauro policía **Colt Bronco** (**Mel Rodriguez**).\n\nSu madre, lo reúne con su hermano y les entrega un regalo post-mortem que su padre había dejado una vez que Ian cumpliese los 16 años: un báculo. Sí, el padre era un mago, ¿el truco? un encantamiento capaz de permitirle pasar 24 horas en el mundo de los vivos para poder tener por primera vez una charla entre padre e hijos. Barley (un rebelde total, metalero y amante de los juegos de rol) intenta el encantamiento sin suerte; pero Ian al sostener el báculo descubre que tiene la capacidad de hacer magia, claro que el hechizo sale mal y el padre queda re-aparecido en el mundo de los vivos por la mitad. Sí, por la mitad… de la cintura para abajo. ¿Entonces? cómo si fuera una suerte de *Fin de semana de locura* (*Weekend at Bernie’s*, 1989) el dúo de hijos deberán recuperar una piedra capaz de completar a su padre en menos de 24 horas. Pero en lugar de cargar con un hombre muerto y hacerlo pasar por vivo, deberán hacerlo pasar por un hombre completo en el medio de un mundo de fantasía y tecnología muy similar a la nuestra.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/unidos-02.jpg)\n\nLa historia en su estructura es muy parecida a *Buscando a Nemo*, con tres líneas paralelas que se encuentran hacia el final y permiten explotar las características de cada uno de los personajes. Los hermanos en su *quest* (término de los juegos de rol) por tener la posibilidad de conocer a su padre, la madre junto a un ser mitológico (la **Manticora**, en la voz de **Octavia Spencer**) buscando a sus hijos para protegerlos de una maldición, y el padrastro intentando entender que está sucediendo.\n\n***Unidos*** (***Onward*** en su título original, que significa «Avanzando / Hacia adelante», un título que funcionaría mejor) es una muestra garrafal de lo que Pixar es capaz: una historia creativa y llena de imaginación, personajes tridimensionales con motivaciones reales y empáticas, conflictos claros y bien resueltos, emoción pura sin golpes bajos y una exquisitez visual tan bien lograda que muchas veces se confunde con el live action. Sin olvidar que logran establecer un personaje que ESTA COMPUESTO SOLO DE DOS PIERNAS.\n\nPixar es sinónimo de calidad innegable, de apostar siempre a más en cada una de sus películas, demostrando que nunca llegamos a ver lo más alto de su vara… como tampoco logramos ver la parte de arriba del padre de Ian y Barley.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/unidos-03.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "La capacidad de **Pixar** no sólo radica en su innovación tecnológica (capaz de ir cada vez más allá a nivel de imagen y nuevas técnicas), o en la cantidad de premios que ya tiene en su haber, o en la taquilla, o en su manera de vender muñecos, de estar a la vanguardia… Pixar tiene una capacidad única de crear universos narrativos propios, únicos, irrepetibles… y adentrarnos en ellos en menos de 120 minutos.\n\nSi le creíamos a la historia de un universo futurista post-apocalíptico y a una amistad de un robot con una cucaracha, o que los muñecos pueden hablar, o que un hombre decide llenar su casa de globos para salir volando, o que una rata puede ser chef… fue porque Pixar nos hace creer que esos relatos son posibles, y que son nuestros. Sea de la generación que sea. Y con ***Unidos***, lo hace de nuevo.\n\n![]({{INLINE_IMAGE:unidos-01.jpg}})\n\nEn este mundo, la magia existía desde los albores de la humanidad. Una humanidad mágica, más cercana a las criaturas mitológicas. Pero la misma, pensada para ayudar a quienes más lo necesitaban, era un arte complejo… por lo que la aparición de la tecnología fue ganándole terreno y convirtiendo a todos estos seres en una involución de sí mismos (no al nivel de los obesos de *Wall-E*, pero con la misma crítica). Pero la magia siempre quedó allí… esperando.\n\nEn el presente **Ian** (voz de **Tom «Spider-Man» Holland**) está cumpliendo 16 años… nunca conoció a su padre (que falleció unos meses antes de nacer) y vive en una familia ensamblada con su hermano mayor **Barley** (voz de **Chris «Star-Lord, men» Pratt**), su madre **Laurel** (voz de **Julia «Veep» Louis-Dreyfus**) y su padrastro: el Centauro policía **Colt Bronco** (**Mel Rodriguez**).\n\nSu madre, lo reúne con su hermano y les entrega un regalo post-mortem que su padre había dejado una vez que Ian cumpliese los 16 años: un báculo. Sí, el padre era un mago, ¿el truco? un encantamiento capaz de permitirle pasar 24 horas en el mundo de los vivos para poder tener por primera vez una charla entre padre e hijos. Barley (un rebelde total, metalero y amante de los juegos de rol) intenta el encantamiento sin suerte; pero Ian al sostener el báculo descubre que tiene la capacidad de hacer magia, claro que el hechizo sale mal y el padre queda re-aparecido en el mundo de los vivos por la mitad. Sí, por la mitad… de la cintura para abajo. ¿Entonces? cómo si fuera una suerte de *Fin de semana de locura* (*Weekend at Bernie’s*, 1989) el dúo de hijos deberán recuperar una piedra capaz de completar a su padre en menos de 24 horas. Pero en lugar de cargar con un hombre muerto y hacerlo pasar por vivo, deberán hacerlo pasar por un hombre completo en el medio de un mundo de fantasía y tecnología muy similar a la nuestra.\n\n![]({{INLINE_IMAGE:unidos-02.jpg}})\n\nLa historia en su estructura es muy parecida a *Buscando a Nemo*, con tres líneas paralelas que se encuentran hacia el final y permiten explotar las características de cada uno de los personajes. Los hermanos en su *quest* (término de los juegos de rol) por tener la posibilidad de conocer a su padre, la madre junto a un ser mitológico (la **Manticora**, en la voz de **Octavia Spencer**) buscando a sus hijos para protegerlos de una maldición, y el padrastro intentando entender que está sucediendo.\n\n***Unidos*** (***Onward*** en su título original, que significa «Avanzando / Hacia adelante», un título que funcionaría mejor) es una muestra garrafal de lo que Pixar es capaz: una historia creativa y llena de imaginación, personajes tridimensionales con motivaciones reales y empáticas, conflictos claros y bien resueltos, emoción pura sin golpes bajos y una exquisitez visual tan bien lograda que muchas veces se confunde con el live action. Sin olvidar que logran establecer un personaje que ESTA COMPUESTO SOLO DE DOS PIERNAS.\n\nPixar es sinónimo de calidad innegable, de apostar siempre a más en cada una de sus películas, demostrando que nunca llegamos a ver lo más alto de su vara… como tampoco logramos ver la parte de arriba del padre de Ian y Barley.\n\n![]({{INLINE_IMAGE:unidos-03.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2192,
+      "title": "Video Reseña: El hombre invisible",
+      "slug": "video-resena-el-hombre-invisible",
+      "originalUrl": "https://elian.neftis.tv/cine/video-resena-el-hombre-invisible/",
+      "publishedAt": "2020-02-29T19:41:04.000Z",
+      "createdAt": "2020-02-29T19:41:04.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "Video Reseña: El hombre invisible Reseña de la película basada en el personaje clásico del terror y la ciencia ficción. Tensión, cuestiones de género y buenos climas en esta nueva adaptación. Reseña sin spoilers!! Mucha data y nerditud!",
+      "cover": {
+        "filename": "hombre_invisible_thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-28/hombre_invisible_thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/04/hombre_invisible_thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/hombre_invisible_thumbnail.jpg",
+        "alt": "",
+        "bytes": 117138
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video Reseña: El hombre invisible\n\nReseña de la película basada en el personaje clásico del terror y la ciencia ficción. Tensión, cuestiones de género y buenos climas en esta nueva adaptación. Reseña sin spoilers!!\nMucha data y nerditud!\n\n[Ver video (https://www.youtube.com/watch?v=fQV-CKSVU1g)](https://www.youtube.com/watch?v=fQV-CKSVU1g)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video Reseña: El hombre invisible\n\nReseña de la película basada en el personaje clásico del terror y la ciencia ficción. Tensión, cuestiones de género y buenos climas en esta nueva adaptación. Reseña sin spoilers!!\nMucha data y nerditud!\n\n[Ver video (https://www.youtube.com/watch?v=fQV-CKSVU1g)](https://www.youtube.com/watch?v=fQV-CKSVU1g)"
+        }
+      ]
+    },
+    {
+      "wp_id": 2138,
+      "title": "El llamado salvaje: cine shampoo de alto presupuesto",
+      "slug": "el-llamado-salvaje-cine-shampoo-de-alto-presupuesto",
+      "originalUrl": "https://elian.neftis.tv/cine/el-llamado-salvaje-cine-shampoo-de-alto-presupuesto/",
+      "publishedAt": "2020-02-27T20:01:58.000Z",
+      "createdAt": "2020-02-27T20:01:58.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "chris sanders",
+          "slug": "chris-sanders"
+        },
+        {
+          "name": "el llamado salvaje",
+          "slug": "el-llamado-salvaje"
+        },
+        {
+          "name": "harrison ford",
+          "slug": "harrison-ford"
+        },
+        {
+          "name": "the call of the wild",
+          "slug": "the-call-of-the-wild"
+        }
+      ],
+      "description": "Entender el estreno de El llamado salvaje, protagonizada por Harrison Ford (interpretando al mítico personaje de John Thornton -más abajo entenderán porqué ese adjetivo-) y un perro gigantesco y querible necesita un poco de contexto. The Call of the Wild (así su nombre original) es una novela corta escrita por Jack London en los primeros años de…",
+      "cover": {
+        "filename": "elllamadosalvajethumb.jpg",
+        "localPath": "cms/data/uploads/batch-28/elllamadosalvajethumb.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/02/elllamadosalvajethumb.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/elllamadosalvajethumb.jpg",
+        "alt": "",
+        "bytes": 249881
+      },
+      "inlineImages": [
+        {
+          "filename": "elllamadosalvaje01.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/02/elllamadosalvaje01.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/elllamadosalvaje01.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-28/elllamadosalvaje01.jpg",
+          "bytes": 115882
+        },
+        {
+          "filename": "elllamadosalvaje02.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/02/elllamadosalvaje02.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/elllamadosalvaje02.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-28/elllamadosalvaje02.jpg",
+          "bytes": 151099
+        },
+        {
+          "filename": "elllamadosalvaje03.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/02/elllamadosalvaje03.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/elllamadosalvaje03.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-28/elllamadosalvaje03.jpg",
+          "bytes": 83054
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Entender el estreno de ***El llamado salvaje***, protagonizada por **Harrison Ford** (interpretando al mítico personaje de **John Thornton** -más abajo entenderán porqué ese adjetivo-) y un perro gigantesco y querible necesita un poco de contexto.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/elllamadosalvaje01.jpg)\n\n***The Call of the Wild*** (así su nombre original) es una novela corta escrita por **Jack London** en los primeros años de 1900, tuvo su primera traducción al español a finales de 1930 y desde su concepción se convirtió en un clásico de la literatura. El libro cuenta la historia de **Buck**, un perro que es arrastrado a *Yukón* (*Canadá*) y vendido para ser un animal de transporte en la nieve, durante la época de la fiebre del oro del siglo XIX.\n\nTuvo tres adaptaciones audiovisuales: 1972 (con **Charles Heston** haciendo de Thornton), 1976 (una película para TV) y en 1997 (con **Rutger Hauer** personificando a Thornton y la voz narradora de **Richard Dreyfuss)**. Como ven, no sólo ha sido muy adaptado sino que grandes figuras han tomado el manto de este arisco y mítico personaje.\n\nEn este caso, la historia respeta bastante del texto original. Está dirigida por **Chris Sanders** (*Lilo y Stich*, *How to train your dragon* -en ambas también guionó-), ayudando a reforzar la figura de **Buck**, ese perro gigantesco e inteligente, que es robado de una casa sureña en donde hacía desmadres al estilo de *Beethoven* (1992) para terminar en el lugar más frío del mundo. Allí, una figura espectral, un lobo oscuro, le seguirá el rastro y le mostrará el camino para que conecte con su lado salvaje. Obviamente, en el medio de su camino le va a cambiar la vida a humanos y animales por igual.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/elllamadosalvaje02.jpg)\n\nBuck, recreado digitalmente en su totalidad, es una gran apuesta y sale airoso; aporta una cuota de humanidad que le suma al relato y permite entender el crecimiento y el camino que lleva adelante. Parece hasta más humano que algunos personajes que se presentan durante la historia. Harrison Ford aporta su experiencia y años frente a la cámara para representar un hombre gastado, taciturno, deprimido… pero no por eso menos humano. Sus minutos en pantalla no son tantos, pero su presencia ilumina todo.\n\nLa fiebre del oro, la maravilla de la naturaleza (con su nieve, sus montañas, sus ríos y sus bosques), la fraternidad, la codicia, la pérdida… El Llamado Salvaje es cómo esas películas de domingo que veíamos en la caja boba durante nuestra niñez, pero en esta oportunidad con mucho más presupuesto y (claro) un perrito digital.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/elllamadosalvaje03.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "Entender el estreno de ***El llamado salvaje***, protagonizada por **Harrison Ford** (interpretando al mítico personaje de **John Thornton** -más abajo entenderán porqué ese adjetivo-) y un perro gigantesco y querible necesita un poco de contexto.\n\n![]({{INLINE_IMAGE:elllamadosalvaje01.jpg}})\n\n***The Call of the Wild*** (así su nombre original) es una novela corta escrita por **Jack London** en los primeros años de 1900, tuvo su primera traducción al español a finales de 1930 y desde su concepción se convirtió en un clásico de la literatura. El libro cuenta la historia de **Buck**, un perro que es arrastrado a *Yukón* (*Canadá*) y vendido para ser un animal de transporte en la nieve, durante la época de la fiebre del oro del siglo XIX.\n\nTuvo tres adaptaciones audiovisuales: 1972 (con **Charles Heston** haciendo de Thornton), 1976 (una película para TV) y en 1997 (con **Rutger Hauer** personificando a Thornton y la voz narradora de **Richard Dreyfuss)**. Como ven, no sólo ha sido muy adaptado sino que grandes figuras han tomado el manto de este arisco y mítico personaje.\n\nEn este caso, la historia respeta bastante del texto original. Está dirigida por **Chris Sanders** (*Lilo y Stich*, *How to train your dragon* -en ambas también guionó-), ayudando a reforzar la figura de **Buck**, ese perro gigantesco e inteligente, que es robado de una casa sureña en donde hacía desmadres al estilo de *Beethoven* (1992) para terminar en el lugar más frío del mundo. Allí, una figura espectral, un lobo oscuro, le seguirá el rastro y le mostrará el camino para que conecte con su lado salvaje. Obviamente, en el medio de su camino le va a cambiar la vida a humanos y animales por igual.\n\n![]({{INLINE_IMAGE:elllamadosalvaje02.jpg}})\n\nBuck, recreado digitalmente en su totalidad, es una gran apuesta y sale airoso; aporta una cuota de humanidad que le suma al relato y permite entender el crecimiento y el camino que lleva adelante. Parece hasta más humano que algunos personajes que se presentan durante la historia. Harrison Ford aporta su experiencia y años frente a la cámara para representar un hombre gastado, taciturno, deprimido… pero no por eso menos humano. Sus minutos en pantalla no son tantos, pero su presencia ilumina todo.\n\nLa fiebre del oro, la maravilla de la naturaleza (con su nieve, sus montañas, sus ríos y sus bosques), la fraternidad, la codicia, la pérdida… El Llamado Salvaje es cómo esas películas de domingo que veíamos en la caja boba durante nuestra niñez, pero en esta oportunidad con mucho más presupuesto y (claro) un perrito digital.\n\n![]({{INLINE_IMAGE:elllamadosalvaje03.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2184,
+      "title": "Video Reseña: Sonic – La película",
+      "slug": "video-resena-sonic-la-pelicula",
+      "originalUrl": "https://elian.neftis.tv/cine/video-resena-sonic-la-pelicula/",
+      "publishedAt": "2020-02-22T19:24:18.000Z",
+      "createdAt": "2020-02-22T19:24:18.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Análisis",
+          "slug": "analisis"
+        },
+        {
+          "name": "Animación",
+          "slug": "animacion"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "Video Reseña: Sonic – La película Reseña de la película basada en un personaje salido directamente de los fichines. Luego de su primer trailer, se cambió su fisionomía y nos sorprendió con su adaptación. Sin spoilers!! Mucha data, nerditud y efectos visuales dignos de Bollywood.",
+      "cover": {
+        "filename": "thumbnail-sonic.jpg",
+        "localPath": "cms/data/uploads/batch-28/thumbnail-sonic.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/04/thumbnail-sonic.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail-sonic.jpg",
+        "alt": "",
+        "bytes": 153383
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video Reseña: Sonic – La película\n\nReseña de la película basada en un personaje salido directamente de los fichines. Luego de su primer trailer, se cambió su fisionomía y nos sorprendió con su adaptación. Sin spoilers!!\nMucha data, nerditud y efectos visuales dignos de Bollywood.\n\n[Ver video (https://www.youtube.com/watch?v=Cldebm_Z62U)](https://www.youtube.com/watch?v=Cldebm_Z62U)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video Reseña: Sonic – La película\n\nReseña de la película basada en un personaje salido directamente de los fichines. Luego de su primer trailer, se cambió su fisionomía y nos sorprendió con su adaptación. Sin spoilers!!\nMucha data, nerditud y efectos visuales dignos de Bollywood.\n\n[Ver video (https://www.youtube.com/watch?v=Cldebm_Z62U)](https://www.youtube.com/watch?v=Cldebm_Z62U)"
+        }
+      ]
+    },
+    {
+      "wp_id": 2088,
+      "title": "Amenaza en lo profundo: Alien meets AVP2",
+      "slug": "amenaza-en-lo-profundo-alien-meets-avp2",
+      "originalUrl": "https://elian.neftis.tv/cine/amenaza-en-lo-profundo-alien-meets-avp2/",
+      "publishedAt": "2020-02-19T18:55:09.000Z",
+      "createdAt": "2020-02-19T18:55:09.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "amenaza en lo profundo",
+          "slug": "amenaza-en-lo-profundo"
+        },
+        {
+          "name": "Jessica Henwick",
+          "slug": "jessica-henwick"
+        },
+        {
+          "name": "kirsten stewart",
+          "slug": "kirsten-stewart"
+        },
+        {
+          "name": "T.J. Miller",
+          "slug": "t-j-miller"
+        },
+        {
+          "name": "the meg",
+          "slug": "the-meg"
+        },
+        {
+          "name": "underwater",
+          "slug": "underwater"
+        },
+        {
+          "name": "Vincent Cassel",
+          "slug": "vincent-cassel"
+        },
+        {
+          "name": "William Eubank",
+          "slug": "william-eubank"
+        }
+      ],
+      "description": "Norah (Kirsten Stewart) se lava los dientes de manera apática (¡Sorpresa!) en una estación sub-acuática que está perforando el punto más profundo del lecho marino conocido por la humanidad. Lo que podría continuar como «y entonces aparece Jason Statham y nada contra un tiburón de 25 metros, ¡Y le gana!» se convierte más en una…",
+      "cover": {
+        "filename": "thumbnail-underwater.jpg",
+        "localPath": "cms/data/uploads/batch-28/thumbnail-underwater.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/02/thumbnail-underwater.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail-underwater.jpg",
+        "alt": "",
+        "bytes": 93565
+      },
+      "inlineImages": [
+        {
+          "filename": "02-underwater.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/02/02-underwater.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/02-underwater.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-28/02-underwater.jpg",
+          "bytes": 292417
+        },
+        {
+          "filename": "01-underwater.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/02/01-underwater.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/01-underwater.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-28/01-underwater.jpg",
+          "bytes": 51820
+        },
+        {
+          "filename": "03-underwater.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/02/03-underwater.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/03-underwater.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-28/03-underwater.jpg",
+          "bytes": 81352
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "**Norah** (**Kirsten Stewart**) se lava los dientes de manera apática (¡Sorpresa!) en una estación sub-acuática que está perforando el punto más profundo del lecho marino conocido por la humanidad. Lo que podría continuar como «y entonces aparece Jason Statham y nada contra un tiburón de 25 metros, ¡Y le gana!» se convierte más en una experiencia abrumadora y que te hace perder el aire. La estación comienza a desmoronarse, y cómo si fuera un nivel del videojuego *Uncharted*, vamos a acompañar a Norah hasta entender que sucede con el lugar y con la tripulación.\n\nSí, ***Amenaza en lo profundo*** arranca muy bien. Utiliza los elementos más conocidos del *survival horror* y va de a poco cocinando la acción para lo que va a ser el plato fuerte: los pocos personajes que sobrevivieron van a tener que caminar hasta una estación cercana para poder escapar en naves acuáticas submarinas. La cuestión del encierro, la soledad, el miedo a lo desconocido y los trajes con casco parecen ser algo repetitivo en la obra de su director **William Eubank**, que luego de *Love* (2011) y *The Signal* (2014) vuelve a apostar a este tipo de relatos más claustrofóbicos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/02-underwater.jpg)\n\nLo de Kirsten Stewart es un misterio, la forma abúlica y monótona de encarar sus personajes son motivo de burlas, y cuando busca salirse de ese personaje (como en la última adaptación de *Charlie´s Angels*) sólo termina dando vergüenza ajena. Sin embargo en este caso, interpretando a una ingeniera de pelo corto y muchas ganas de vivir, nos encontramos con una faceta no tan visible de la actriz que ayuda al relato y suma. **T.J. Miller** y **Vincent Cassel**, como el alivio cómico y el capitán respectivamente también están muy equilibrados con lo que se cuenta, y logran una empatía muy necesaria en este tipo de historias donde te tiene que interesar que sucede con los personajes. Pero por sobre todo destaca **Jessica Henwick** (la **Colleen Wig** de *Iron Fist*), con un personaje que arranca muy débil y dubitativo y se va estableciendo a los golpes mientras la película avanza.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/01-underwater.jpg)\n\nPero para poder ponerle un *check* al género falta alguien que aceche, un monstruo… algo más allá del entendimiento humano. En ***Amenaza en lo profundo*** es una criatura que fue despertada de un sueño de muchísimos años debajo del lecho submarino más profundo (sí, como *The Meg*), y además de estar muy molesta con qué le corten la siesta, esta figura (que podría ser mitológica, extraterrestre o anda a saber…) está decidida a destruir por completo la instalación que la arrebató de los campos de Morfeo.\n\n¿Entonces, es como *Alien* pero en las profundidades del mar? ¿Algo así como *The Abbys* pero con monstruos malos? Lamentablemente no, la película va perdiendo el buen tino a la hora de generar climas, y cuando los personajes deciden enfrentar a la criatura todo se vuelve un sinsentido de planos y montaje inentendible, la acción se vuelve borrosa y el accionar de cada uno de los protagonistas se percibe confusa. Parecería que el director estaba más cómodo en la generación de climas y suspenso, pero mucho menos en las escenas de acción bajo el agua. O también podríamos estar frente a un homenaje a esa pieza de confusión audiovisual llamada *AVP2.*\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/03-underwater.jpg)\n\nSin embargo, ***Amenaza en lo profundo*** es un buen espectáculo para ver en la oscuridad de la sala. Durante más de una hora nos encontramos agarrados de la butaca ante los nervios y la tensión. Hacia el final eso se va perdiendo, pero podemos decir que es por la falta de oxígeno, y que en realidad nada de lo que está sucediendo es real. Total, en la profundidad del espacio… nadie te escuchará gritar, o quejarte."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "**Norah** (**Kirsten Stewart**) se lava los dientes de manera apática (¡Sorpresa!) en una estación sub-acuática que está perforando el punto más profundo del lecho marino conocido por la humanidad. Lo que podría continuar como «y entonces aparece Jason Statham y nada contra un tiburón de 25 metros, ¡Y le gana!» se convierte más en una experiencia abrumadora y que te hace perder el aire. La estación comienza a desmoronarse, y cómo si fuera un nivel del videojuego *Uncharted*, vamos a acompañar a Norah hasta entender que sucede con el lugar y con la tripulación.\n\nSí, ***Amenaza en lo profundo*** arranca muy bien. Utiliza los elementos más conocidos del *survival horror* y va de a poco cocinando la acción para lo que va a ser el plato fuerte: los pocos personajes que sobrevivieron van a tener que caminar hasta una estación cercana para poder escapar en naves acuáticas submarinas. La cuestión del encierro, la soledad, el miedo a lo desconocido y los trajes con casco parecen ser algo repetitivo en la obra de su director **William Eubank**, que luego de *Love* (2011) y *The Signal* (2014) vuelve a apostar a este tipo de relatos más claustrofóbicos.\n\n![]({{INLINE_IMAGE:02-underwater.jpg}})\n\nLo de Kirsten Stewart es un misterio, la forma abúlica y monótona de encarar sus personajes son motivo de burlas, y cuando busca salirse de ese personaje (como en la última adaptación de *Charlie´s Angels*) sólo termina dando vergüenza ajena. Sin embargo en este caso, interpretando a una ingeniera de pelo corto y muchas ganas de vivir, nos encontramos con una faceta no tan visible de la actriz que ayuda al relato y suma. **T.J. Miller** y **Vincent Cassel**, como el alivio cómico y el capitán respectivamente también están muy equilibrados con lo que se cuenta, y logran una empatía muy necesaria en este tipo de historias donde te tiene que interesar que sucede con los personajes. Pero por sobre todo destaca **Jessica Henwick** (la **Colleen Wig** de *Iron Fist*), con un personaje que arranca muy débil y dubitativo y se va estableciendo a los golpes mientras la película avanza.\n\n![]({{INLINE_IMAGE:01-underwater.jpg}})\n\nPero para poder ponerle un *check* al género falta alguien que aceche, un monstruo… algo más allá del entendimiento humano. En ***Amenaza en lo profundo*** es una criatura que fue despertada de un sueño de muchísimos años debajo del lecho submarino más profundo (sí, como *The Meg*), y además de estar muy molesta con qué le corten la siesta, esta figura (que podría ser mitológica, extraterrestre o anda a saber…) está decidida a destruir por completo la instalación que la arrebató de los campos de Morfeo.\n\n¿Entonces, es como *Alien* pero en las profundidades del mar? ¿Algo así como *The Abbys* pero con monstruos malos? Lamentablemente no, la película va perdiendo el buen tino a la hora de generar climas, y cuando los personajes deciden enfrentar a la criatura todo se vuelve un sinsentido de planos y montaje inentendible, la acción se vuelve borrosa y el accionar de cada uno de los protagonistas se percibe confusa. Parecería que el director estaba más cómodo en la generación de climas y suspenso, pero mucho menos en las escenas de acción bajo el agua. O también podríamos estar frente a un homenaje a esa pieza de confusión audiovisual llamada *AVP2.*\n\n![]({{INLINE_IMAGE:03-underwater.jpg}})\n\nSin embargo, ***Amenaza en lo profundo*** es un buen espectáculo para ver en la oscuridad de la sala. Durante más de una hora nos encontramos agarrados de la butaca ante los nervios y la tensión. Hacia el final eso se va perdiendo, pero podemos decir que es por la falta de oxígeno, y que en realidad nada de lo que está sucediendo es real. Total, en la profundidad del espacio… nadie te escuchará gritar, o quejarte."
+        }
+      ]
+    },
+    {
+      "wp_id": 2080,
+      "title": "Gretel & Hansel: un cuento de hadas en Dagobah",
+      "slug": "gretel-hansel-un-cuento-de-hadas-en-dagobah",
+      "originalUrl": "https://elian.neftis.tv/cine/gretel-hansel-un-cuento-de-hadas-en-dagobah/",
+      "publishedAt": "2020-02-19T16:49:57.000Z",
+      "createdAt": "2020-02-19T16:49:57.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "Gretel & Hansel: un siniestro cuento de hadas es una nueva adaptación a la fábula de los hermanos Grimm que tantas horas de historias audiovisuales nos dio. En este caso, y con la renacida productora Orion detrás, la historia busca dar un vuelco no sólo cambiando el orden de los factores en el título, sino…",
+      "cover": {
+        "filename": "gretel_hansel_thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-28/gretel_hansel_thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/02/gretel_hansel_thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/gretel_hansel_thumbnail.jpg",
+        "alt": "",
+        "bytes": 163016
+      },
+      "inlineImages": [
+        {
+          "filename": "01.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/02/01.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/01.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-28/01.jpg",
+          "bytes": 53990
+        },
+        {
+          "filename": "03.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/02/03.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/03.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-28/03.jpg",
+          "bytes": 73286
+        },
+        {
+          "filename": "02.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/02/02.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/02.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-28/02.jpg",
+          "bytes": 73479
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "***Gretel & Hansel: un siniestro cuento de hadas*** es una nueva adaptación a la fábula de los hermanos Grimm que tantas horas de historias audiovisuales nos dio. En este caso, y con la renacida productora Orion detrás, la historia busca dar un vuelco no sólo cambiando el orden de los factores en el título, sino también alterando el producto…\n\nLa película, dirigida por **Oz Perkins** y escrita por **Rob Hayes** (dos nombres con poco CV en sus espaldas) se centra en la magia, en las posibilidades que los encantamientos y poderes atávicos pueden ofrecer en una era oscura y sin la sobre-información que ostentamos hoy día. Pero también dialoga con los mandatos: el mandato de ser madre, el mandato de cuidar a tu familia y sobre todo a tener que ser una sirviente de los hombres si sos mujer.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/01.jpg)\n\nEn este escenario **Gretel** (**Sophia Lillis**, a quien vimos en *It* y ahora veremos en *I Am Not Okay with This* por *Netflix*) es una *wild card*, una mujer independiente y fuerte que no quiere someterse a los mandatos de la época, eso hace que tenga que abandonar su pueblo para buscar un trabajo junto a su hermano menor, **Hansel** (**Samuel Leakey**) una vez que su madre les abandona por no querer «entrar en el sistema»… que significa dejarte violar por un viejo sólo por el hecho de ofrecerte un techo y matrimonio. Así, ambos hermanos, parias del sistema comienzan a vagar hasta llegar a la famosa cabaña llena de dulces, que en este caso es menos colorida pero no por eso menos abundante en alimento cárnico.\n\nY allí aparece la bruja, llamada **Holda** (**Alice Krige**, a quien conocimos como la reina Borg en *Star Trek: First Contact*) quien siempre parece sospechosa, y que empatiza con Gretel viendo en ella su posible heredera.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/03.jpg)\n\nLa nueva adaptación arranca como una suerte de manifiesto feminista que buscar reforzar la idea que en la edad media la cacería de brujas se dio ante la avanzada de mujeres fuertes que buscaban ir contra un sistema que las quería sometidas, no obstante ese eje se va corriendo y lo que parecía una suerte de entrenamiento *jedi* entre Holda y Gretel se va desvirtuando junto a la idea de ALGO que da vueltas en el bosque, algo que quiere a los hermanos… ¿o sólo a Hansel?\n\nLa casa de la bruja se termina convirtiendo en una suerte de **Dagobah**, ese planeta donde **Luke Skywalker** iba a entrenar conociendo a **Yoda** en la hermosa *The Empire Strikes Back*, con un espacio oscuro y lleno de negrura donde no hay que ir, salvo que quieras enfrentarte a tu propia oscuridad. Hacia el final ya con todas las cartas sobre la mesa (al igual que toda la comida que la bruja prepara de manera que ruborizaría a bromatología en casa), encontramos alguna que otra sorpresita y asistimos a un enfrentamiento *jedi* entre maestra y aprendiz que nos hace pensar «¿qué empezamos a ver y cómo terminamos acá?».\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/02.jpg)\n\n***Gretel & Hansel: un siniestro cuento de hadas*** apela a lo climático, haciendo avanzar todo muy lentamente (a veces demasiado) y utilizando las texturas, las luces y sobre todo las sombras para indagar en una fábula sobre encontrarse a uno mismo, cuidar a tu familia y sobre todo aprender a usar la fuerza para elevar la nave espacial que se encuentra bajo el agua y poder escapar de ese oscuro lugar."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "***Gretel & Hansel: un siniestro cuento de hadas*** es una nueva adaptación a la fábula de los hermanos Grimm que tantas horas de historias audiovisuales nos dio. En este caso, y con la renacida productora Orion detrás, la historia busca dar un vuelco no sólo cambiando el orden de los factores en el título, sino también alterando el producto…\n\nLa película, dirigida por **Oz Perkins** y escrita por **Rob Hayes** (dos nombres con poco CV en sus espaldas) se centra en la magia, en las posibilidades que los encantamientos y poderes atávicos pueden ofrecer en una era oscura y sin la sobre-información que ostentamos hoy día. Pero también dialoga con los mandatos: el mandato de ser madre, el mandato de cuidar a tu familia y sobre todo a tener que ser una sirviente de los hombres si sos mujer.\n\n![]({{INLINE_IMAGE:01.jpg}})\n\nEn este escenario **Gretel** (**Sophia Lillis**, a quien vimos en *It* y ahora veremos en *I Am Not Okay with This* por *Netflix*) es una *wild card*, una mujer independiente y fuerte que no quiere someterse a los mandatos de la época, eso hace que tenga que abandonar su pueblo para buscar un trabajo junto a su hermano menor, **Hansel** (**Samuel Leakey**) una vez que su madre les abandona por no querer «entrar en el sistema»… que significa dejarte violar por un viejo sólo por el hecho de ofrecerte un techo y matrimonio. Así, ambos hermanos, parias del sistema comienzan a vagar hasta llegar a la famosa cabaña llena de dulces, que en este caso es menos colorida pero no por eso menos abundante en alimento cárnico.\n\nY allí aparece la bruja, llamada **Holda** (**Alice Krige**, a quien conocimos como la reina Borg en *Star Trek: First Contact*) quien siempre parece sospechosa, y que empatiza con Gretel viendo en ella su posible heredera.\n\n![]({{INLINE_IMAGE:03.jpg}})\n\nLa nueva adaptación arranca como una suerte de manifiesto feminista que buscar reforzar la idea que en la edad media la cacería de brujas se dio ante la avanzada de mujeres fuertes que buscaban ir contra un sistema que las quería sometidas, no obstante ese eje se va corriendo y lo que parecía una suerte de entrenamiento *jedi* entre Holda y Gretel se va desvirtuando junto a la idea de ALGO que da vueltas en el bosque, algo que quiere a los hermanos… ¿o sólo a Hansel?\n\nLa casa de la bruja se termina convirtiendo en una suerte de **Dagobah**, ese planeta donde **Luke Skywalker** iba a entrenar conociendo a **Yoda** en la hermosa *The Empire Strikes Back*, con un espacio oscuro y lleno de negrura donde no hay que ir, salvo que quieras enfrentarte a tu propia oscuridad. Hacia el final ya con todas las cartas sobre la mesa (al igual que toda la comida que la bruja prepara de manera que ruborizaría a bromatología en casa), encontramos alguna que otra sorpresita y asistimos a un enfrentamiento *jedi* entre maestra y aprendiz que nos hace pensar «¿qué empezamos a ver y cómo terminamos acá?».\n\n![]({{INLINE_IMAGE:02.jpg}})\n\n***Gretel & Hansel: un siniestro cuento de hadas*** apela a lo climático, haciendo avanzar todo muy lentamente (a veces demasiado) y utilizando las texturas, las luces y sobre todo las sombras para indagar en una fábula sobre encontrarse a uno mismo, cuidar a tu familia y sobre todo aprender a usar la fuerza para elevar la nave espacial que se encuentra bajo el agua y poder escapar de ese oscuro lugar."
+        }
+      ]
+    },
+    {
+      "wp_id": 2120,
+      "title": "Video Reseña: Aves de Presa y la fantabulosa emancipación de una Harley Quinn",
+      "slug": "video-resena-aves-de-presa-y-la-fantabulosa-emancipacion-de-una-harley-quinn",
+      "originalUrl": "https://elian.neftis.tv/cine/video-resena-aves-de-presa-y-la-fantabulosa-emancipacion-de-una-harley-quinn/",
+      "publishedAt": "2020-02-15T19:01:42.000Z",
+      "createdAt": "2020-02-15T19:01:42.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "aves de presa",
+          "slug": "aves-de-presa"
+        },
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "dc",
+          "slug": "dc"
+        },
+        {
+          "name": "dc comics",
+          "slug": "dc-comics"
+        },
+        {
+          "name": "harley quinn",
+          "slug": "harley-quinn"
+        },
+        {
+          "name": "video reseña",
+          "slug": "video-resena"
+        }
+      ],
+      "description": "Video Reseña: Aves de Presa y la fantabulosa emancipación de una Harley Quinn Reseña sin spoilers de la película que vuelve a traer a Margot Robbie en el papel de Harley Quinn, la (ex) pareja del Joker. Además, vamos a conocer a todo un nuevo grupo de heroínas. Opinión, data, mucha nerditud y una cantidad…",
+      "cover": {
+        "filename": "avesdepresa-videoresena.jpg",
+        "localPath": "cms/data/uploads/batch-28/avesdepresa-videoresena.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/02/avesdepresa-videoresena.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/avesdepresa-videoresena.jpg",
+        "alt": "",
+        "bytes": 201789
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video Reseña: Aves de Presa y la fantabulosa emancipación de una Harley Quinn\n\nReseña sin spoilers de la película que vuelve a traer a Margot Robbie en el papel de Harley Quinn, la (ex) pareja del Joker. Además, vamos a conocer a todo un nuevo grupo de heroínas.\nOpinión, data, mucha nerditud y una cantidad exagerada de veces que digo «Personajes».\n\n[Ver video (https://www.youtube.com/watch?v=eLHRPhV50lU)](https://www.youtube.com/watch?v=eLHRPhV50lU)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video Reseña: Aves de Presa y la fantabulosa emancipación de una Harley Quinn\n\nReseña sin spoilers de la película que vuelve a traer a Margot Robbie en el papel de Harley Quinn, la (ex) pareja del Joker. Además, vamos a conocer a todo un nuevo grupo de heroínas.\nOpinión, data, mucha nerditud y una cantidad exagerada de veces que digo «Personajes».\n\n[Ver video (https://www.youtube.com/watch?v=eLHRPhV50lU)](https://www.youtube.com/watch?v=eLHRPhV50lU)"
+        }
+      ]
+    },
+    {
+      "wp_id": 2113,
+      "title": "Video Reseña: 1917",
+      "slug": "video-resena-1917",
+      "originalUrl": "https://elian.neftis.tv/cine/video-resena-1917/",
+      "publishedAt": "2020-02-01T18:57:22.000Z",
+      "createdAt": "2020-02-01T18:57:22.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "1917",
+          "slug": "1917"
+        },
+        {
+          "name": "belico",
+          "slug": "belico"
+        },
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "guerra",
+          "slug": "guerra"
+        },
+        {
+          "name": "sam mendes",
+          "slug": "sam-mendes"
+        },
+        {
+          "name": "video reseña",
+          "slug": "video-resena"
+        }
+      ],
+      "description": "Video Reseña: 1917 Reseña sin spoilers de la película bélica dirigida por Sam Mendes que está haciendo mucho ruido en todas las jornadas de premios. Opinión, data y mucha nerditud.",
+      "cover": {
+        "filename": "1917-videoresena.jpg",
+        "localPath": "cms/data/uploads/batch-28/1917-videoresena.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/02/1917-videoresena.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/1917-videoresena.jpg",
+        "alt": "",
+        "bytes": 212390
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video Reseña: 1917\n\nReseña sin spoilers de la película bélica dirigida por Sam Mendes que está haciendo mucho ruido en todas las jornadas de premios.\nOpinión, data y mucha nerditud.\n\n[Ver video (https://www.youtube.com/watch?v=5IAOc-ht61g)](https://www.youtube.com/watch?v=5IAOc-ht61g)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video Reseña: 1917\n\nReseña sin spoilers de la película bélica dirigida por Sam Mendes que está haciendo mucho ruido en todas las jornadas de premios.\nOpinión, data y mucha nerditud.\n\n[Ver video (https://www.youtube.com/watch?v=5IAOc-ht61g)](https://www.youtube.com/watch?v=5IAOc-ht61g)"
+        }
+      ]
+    },
+    {
+      "wp_id": 2072,
+      "title": "Espías a escondidas: soy Bond, Creativo Bond",
+      "slug": "espias-a-escondidas-soy-bond-creativo-bond",
+      "originalUrl": "https://elian.neftis.tv/cine/espias-a-escondidas-soy-bond-creativo-bond/",
+      "publishedAt": "2020-01-29T03:09:43.000Z",
+      "createdAt": "2020-01-29T03:09:43.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [],
+      "description": "El mundo de la animación siempre busca establecer nuevas franquicias, nuevas maneras de perpetuarse en las salas sin importar mucho a que costo. Y algunas veces eso funciona y salen películas divertidas y frescas, como es el caso de Espías a escondidas. Basada en un corto llamado Pigeon: Impossible (que suena a Misión: Imposible en…",
+      "cover": {
+        "filename": "thumbnail-1.jpg",
+        "localPath": "cms/data/uploads/batch-28/thumbnail-1.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/01/thumbnail-1.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/thumbnail-1.jpg",
+        "alt": "",
+        "bytes": 65809
+      },
+      "inlineImages": [
+        {
+          "filename": "espias_escondidas02.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/01/espias_escondidas02.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/espias_escondidas02.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-28/espias_escondidas02.jpg",
+          "bytes": 39305
+        },
+        {
+          "filename": "espias_escondidas03.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/01/espias_escondidas03.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/espias_escondidas03.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-28/espias_escondidas03.jpg",
+          "bytes": 101275
+        },
+        {
+          "filename": "espias_escondidas01.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/01/espias_escondidas01.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/espias_escondidas01.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-28/espias_escondidas01.jpg",
+          "bytes": 115991
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "El mundo de la animación siempre busca establecer nuevas franquicias, nuevas maneras de perpetuarse en las salas sin importar mucho a que costo. Y algunas veces eso funciona y salen películas divertidas y frescas, como es el caso de ***Espías a escondidas***. Basada en un corto llamado *Pigeon: Impossible* (que suena a *Misión: Imposible* en inglés, pero se traduce como *Paloma: Imposible*), la película marca el debut como directores de **Nick Bruno** y **Troy Quane** que ya venían de trabajar en el departamento de arte de muchísimas pelis de animación.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/espias_escondidas02.jpg)\n\nLos protagonistas son **Lance Sterling** (voz de **Will Smith**) y **Walter Beckett** (voz de **Tom Holland**). Uno es el mejor espía del mundo, tiene onda, carisma, inteligencia, destreza… pero trabaja solo. ¿Se imaginan quien de los dos es? ¿Eh? ¿No vieron *Hombres de Negro 3*?… El otro es un joven científico, encargado de crear artefactos para los espías; es tímido, ingenuo, ama a las palomas y se siente diferente por ir contra la corriente. Walter no cree en blancos y negros, en cambio Lance sólo concibe el mundo de esa manera.\n\nUn villano incrimina a Lance, y éste debe huir de toda la agencia de espías que lo persigue. Termina agobiado en la casa de Walter y bebe una fórmula que éste estaba testeando para «ser invisible». Claro, que lo hace convirtiendo al agente en una paloma. Una paloma que habla. Sí, una paloma (que linda es la animación…).\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/espias_escondidas03.jpg)\n\nEspías a escondidas parece salir de una fórmula que conjuga lo mejor de *Shrek* (antes que decidan hacer más de dos partes), y ese clásico infravalorado llamado *Lluvia de Hamburguesas*. Del monstruo verde saca ese personaje fuerte y carismático que no se está dando cuenta de lo que se pierde estando solo, y va a atravesar todo un largo camino para entenderlo. De la segunda película podemos encontrar dos aristas: una búsqueda estética similar (con los personajes angulosos y desgarbados), y luego un tema que la atraviesa fuerte: la imaginación como fuente de creatividad e inteligencia, a pesar de lo que diga «el sistema». En el caso de Lluvia de Hamburguesas es un científico loco que nadie escucha pero que tiene en sí la capacidad para cambiar el mundo, y en el caso de esta nueva película… bueno, también. Otro dato que la emparenta a Shrek: los constantes chistes de doble sentido, imperceptibles para les niñes, pero que son una brisa de aire fresco para les mayores.\n\nObviamente hay mucha acción, palomas, villanos muy maléficos, chistes y referencias a la cultura pop, ninguna relación amorosa entre los personajes masculinos y femeninos fuertes, viajes a lugares paradisíacos y mucho carisma desde la voz de ambos protagonistas. ***Espías a escondidas*** es una gran oportunidad para compartir en el cine con les mas chicxs sin culpa, con un relato inteligente y divertido; aunque me imagino que se debe perder un poco en la versión doblada… pero quien te quita lo volado, ¿no? (¿vieron lo que hice ahí? sí, es cierto… he tenido mejores chistes)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/espias_escondidas01.jpg)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "El mundo de la animación siempre busca establecer nuevas franquicias, nuevas maneras de perpetuarse en las salas sin importar mucho a que costo. Y algunas veces eso funciona y salen películas divertidas y frescas, como es el caso de ***Espías a escondidas***. Basada en un corto llamado *Pigeon: Impossible* (que suena a *Misión: Imposible* en inglés, pero se traduce como *Paloma: Imposible*), la película marca el debut como directores de **Nick Bruno** y **Troy Quane** que ya venían de trabajar en el departamento de arte de muchísimas pelis de animación.\n\n![]({{INLINE_IMAGE:espias_escondidas02.jpg}})\n\nLos protagonistas son **Lance Sterling** (voz de **Will Smith**) y **Walter Beckett** (voz de **Tom Holland**). Uno es el mejor espía del mundo, tiene onda, carisma, inteligencia, destreza… pero trabaja solo. ¿Se imaginan quien de los dos es? ¿Eh? ¿No vieron *Hombres de Negro 3*?… El otro es un joven científico, encargado de crear artefactos para los espías; es tímido, ingenuo, ama a las palomas y se siente diferente por ir contra la corriente. Walter no cree en blancos y negros, en cambio Lance sólo concibe el mundo de esa manera.\n\nUn villano incrimina a Lance, y éste debe huir de toda la agencia de espías que lo persigue. Termina agobiado en la casa de Walter y bebe una fórmula que éste estaba testeando para «ser invisible». Claro, que lo hace convirtiendo al agente en una paloma. Una paloma que habla. Sí, una paloma (que linda es la animación…).\n\n![]({{INLINE_IMAGE:espias_escondidas03.jpg}})\n\nEspías a escondidas parece salir de una fórmula que conjuga lo mejor de *Shrek* (antes que decidan hacer más de dos partes), y ese clásico infravalorado llamado *Lluvia de Hamburguesas*. Del monstruo verde saca ese personaje fuerte y carismático que no se está dando cuenta de lo que se pierde estando solo, y va a atravesar todo un largo camino para entenderlo. De la segunda película podemos encontrar dos aristas: una búsqueda estética similar (con los personajes angulosos y desgarbados), y luego un tema que la atraviesa fuerte: la imaginación como fuente de creatividad e inteligencia, a pesar de lo que diga «el sistema». En el caso de Lluvia de Hamburguesas es un científico loco que nadie escucha pero que tiene en sí la capacidad para cambiar el mundo, y en el caso de esta nueva película… bueno, también. Otro dato que la emparenta a Shrek: los constantes chistes de doble sentido, imperceptibles para les niñes, pero que son una brisa de aire fresco para les mayores.\n\nObviamente hay mucha acción, palomas, villanos muy maléficos, chistes y referencias a la cultura pop, ninguna relación amorosa entre los personajes masculinos y femeninos fuertes, viajes a lugares paradisíacos y mucho carisma desde la voz de ambos protagonistas. ***Espías a escondidas*** es una gran oportunidad para compartir en el cine con les mas chicxs sin culpa, con un relato inteligente y divertido; aunque me imagino que se debe perder un poco en la versión doblada… pero quien te quita lo volado, ¿no? (¿vieron lo que hice ahí? sí, es cierto… he tenido mejores chistes)\n\n![]({{INLINE_IMAGE:espias_escondidas01.jpg}})"
+        }
+      ]
+    },
+    {
+      "wp_id": 2107,
+      "title": "Video Reseña: Parasite",
+      "slug": "video-resena-parasite",
+      "originalUrl": "https://elian.neftis.tv/cine/video-resena-parasite/",
+      "publishedAt": "2020-01-24T18:50:06.000Z",
+      "createdAt": "2020-01-24T18:50:06.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "cine",
+          "slug": "cine"
+        },
+        {
+          "name": "corea",
+          "slug": "corea"
+        },
+        {
+          "name": "corea del sur",
+          "slug": "corea-del-sur"
+        },
+        {
+          "name": "parasite",
+          "slug": "parasite"
+        },
+        {
+          "name": "video reseña",
+          "slug": "video-resena"
+        }
+      ],
+      "description": "Video Reseña: Parasite Reseña sin spoilers de la película coreana que está ganando todos los premios. Opinión, data y mucha nerditud.",
+      "cover": {
+        "filename": "parasite-videoresena.jpg",
+        "localPath": "cms/data/uploads/batch-28/parasite-videoresena.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/2020/02/parasite-videoresena.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/parasite-videoresena.jpg",
+        "alt": "",
+        "bytes": 137015
+      },
+      "inlineImages": [],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video Reseña: Parasite\n\nReseña sin spoilers de la película coreana que está ganando todos los premios.\n\nOpinión, data y mucha nerditud.\n\n[Ver video (https://www.youtube.com/watch?v=M3hDz9QZTlA)](https://www.youtube.com/watch?v=M3hDz9QZTlA)"
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "### Video Reseña: Parasite\n\nReseña sin spoilers de la película coreana que está ganando todos los premios.\n\nOpinión, data y mucha nerditud.\n\n[Ver video (https://www.youtube.com/watch?v=M3hDz9QZTlA)](https://www.youtube.com/watch?v=M3hDz9QZTlA)"
+        }
+      ]
+    }
+  ]
+}
