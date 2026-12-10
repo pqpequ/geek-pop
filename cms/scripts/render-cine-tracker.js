@@ -217,8 +217,12 @@ function main() {
   lines.push(
     `| **Migrated (\`DONE\`)** | **${formatNumber(migratedCount)}** (${formatPercent(migratedCount, totalCount)}) | ${completedBatchLabels.join(", ")} (${verifiedBatchLabels.length} verified, ${completedBatchLabels.length - verifiedBatchLabels.length} pending build check) |`
   );
+  const remainingNote =
+    remainingBatchCount === 0
+      ? "All batches migrated (0 remaining)"
+      : `Remaining across ${formatNumber(remainingBatchCount)} ${remainingBatchCount === 1 ? "batch" : "batches"} (${remainingBatchLabels[0]} – ${remainingBatchLabels[remainingBatchLabels.length - 1]})`;
   lines.push(
-    `| **Unmigrated (\`TODO\`)** | **${formatNumber(unmigratedCount)}** (${formatPercent(unmigratedCount, totalCount)}) | Remaining across ${formatNumber(remainingBatchCount)} batches (${remainingBatchLabels[0] || "None"} – ${remainingBatchLabels[remainingBatchLabels.length - 1] || "None"}) |`
+    `| **Unmigrated (\`TODO\`)** | **${formatNumber(unmigratedCount)}** (${formatPercent(unmigratedCount, totalCount)}) | ${remainingNote} |`
   );
   lines.push(
     `| **Total Planned Batches** | **${formatNumber(plannedBatchCount)}** (${formatNumber(remainingBatchCount)} remaining) | \`Batch 1\` – \`Batch ${plannedBatchCount}\` (plus \`Batch 0 (Initial)\`) |`

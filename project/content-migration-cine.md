@@ -11,10 +11,10 @@
 | Metric | Value | Notes |
 | :--- | :--- | :--- |
 | **Total `cine/[slug]` Articles** | **329** | Out of 557 total published WP posts (0 nested `/cine/*/*` URLs) |
-| **Migrated (`DONE`)** | **310** (94.2%) | Batch 0 (Initial), Batch 1, Batch 2, Batch 3, Batch 4, Batch 5, Batch 6, Batch 7, Batch 8, Batch 9, Batch 10, Batch 11, Batch 12, Batch 13, Batch 14, Batch 15, Batch 16, Batch 17, Batch 18, Batch 19, Batch 20, Batch 21, Batch 22, Batch 23, Batch 24, Batch 25, Batch 26, Batch 27, Batch 28, Batch 29, Batch 30 (26 verified, 5 pending build check) |
-| **Unmigrated (`TODO`)** | **19** (5.8%) | Remaining across 2 batches (Batch 31 – Batch 32) |
-| **Total Planned Batches** | **32** (2 remaining) | `Batch 1` – `Batch 32` (plus `Batch 0 (Initial)`) |
-| **Unique WP Tags** | **168** unmigrated / **2,004** total | Distinct WordPress tags referenced across unmigrated / all `cine/[slug]` articles |
+| **Migrated (`DONE`)** | **329** (100.0%) | Batch 0 (Initial), Batch 1, Batch 2, Batch 3, Batch 4, Batch 5, Batch 6, Batch 7, Batch 8, Batch 9, Batch 10, Batch 11, Batch 12, Batch 13, Batch 14, Batch 15, Batch 16, Batch 17, Batch 18, Batch 19, Batch 20, Batch 21, Batch 22, Batch 23, Batch 24, Batch 25, Batch 26, Batch 27, Batch 28, Batch 29, Batch 30, Batch 31, Batch 32 (26 verified, 7 pending build check) |
+| **Unmigrated (`TODO`)** | **0** (0.0%) | All batches migrated (0 remaining) |
+| **Total Planned Batches** | **32** (0 remaining) | `Batch 1` – `Batch 32` (plus `Batch 0 (Initial)`) |
+| **Unique WP Tags** | **0** unmigrated / **2,004** total | Distinct WordPress tags referenced across unmigrated / all `cine/[slug]` articles |
 | **Missing Featured Media** | **0** | Every unmigrated `cine/[slug]` article has a WordPress featured image |
 | **Out-of-Scope `Cine`-Tagged Posts** | **47** | Posts with WP category `Cine` under non-`/cine/` URLs (e.g. `/cultura-pop/`); excluded from this ledger |
 
@@ -29,9 +29,9 @@
 | 2022 | 18 | 18 | 0 | 100.0% |
 | 2021 | 35 | 35 | 0 | 100.0% |
 | 2020 | 38 | 38 | 0 | 100.0% |
-| 2019 | 31 | 15 | 16 | 48.4% |
-| 2018 | 3 | 0 | 3 | 0.0% |
-| **Total** | **329** | **310** | **19** | **94.2%** |
+| 2019 | 31 | 31 | 0 | 100.0% |
+| 2018 | 3 | 3 | 0 | 100.0% |
+| **Total** | **329** | **329** | **0** | **100.0%** |
 
 ### Category Breakdown
 
@@ -39,11 +39,11 @@
 
 | WP Category | WP ID | Slug | Total Articles | Migrated (`DONE`) | Unmigrated (`TODO`) |
 | :--- | ---: | :--- | ---: | ---: | ---: |
-| Cine | 48 | `cine` | 329 | 310 | 19 |
-| Reseñas | 50 | `resenas` | 320 | 304 | 16 |
-| Análisis | 51 | `analisis` | 39 | 37 | 2 |
-| Entrevistas | 325 | `entrevistas` | 9 | 6 | 3 |
-| Animación | 52 | `animacion` | 4 | 3 | 1 |
+| Cine | 48 | `cine` | 329 | 329 | 0 |
+| Reseñas | 50 | `resenas` | 320 | 320 | 0 |
+| Análisis | 51 | `analisis` | 39 | 39 | 0 |
+| Entrevistas | 325 | `entrevistas` | 9 | 9 | 0 |
+| Animación | 52 | `animacion` | 4 | 4 | 0 |
 
 ---
 
@@ -82,8 +82,8 @@
 | [Batch 28](#batch-28) | 10 | 2020-01-24 → 2020-03-04 | `DONE` | `PENDING_BUILD_CHECK` |
 | [Batch 29](#batch-29) | 10 | 2019-11-07 → 2020-01-20 | `DONE` | `PENDING_BUILD_CHECK` |
 | [Batch 30](#batch-30) | 10 | 2019-08-23 → 2019-11-07 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 31](#batch-31) | 10 | 2019-03-04 → 2019-08-01 | `TODO` | `PENDING` |
-| [Batch 32](#batch-32) | 9 | 2018-03-01 → 2019-02-21 | `TODO` | `PENDING` |
+| [Batch 31](#batch-31) | 10 | 2019-03-04 → 2019-08-01 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 32](#batch-32) | 9 | 2018-03-01 → 2019-02-21 | `DONE` | `PENDING_BUILD_CHECK` |
 
 ---
 
@@ -620,33 +620,33 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 31
 
-- **Articles**: 10 | **Date Range**: 2019-03-04 → 2019-08-01 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 10 | **Date Range**: 2019-03-04 → 2019-08-01 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 311 | 1518 | 2019-08-01 | Rápidos y furiosos – Hobbs & Shaw: La (nueva) familia está primero | `rapidos-y-furiosos-hobbs-shaw-la-nueva-familia-esta-primero` | Cine, Reseñas | Dwayne Johnson, Hobbs & Shaw, Jason Statham, Rapidos y furiosos | `TODO` |
-| 312 | 1511 | 2019-07-17 | El Rey León: el rugir de un clásico | `el-rey-leon-el-rugir-de-un-clasico` | Cine, Reseñas | cine, disney, mufasa, nala, pumba, pumbaa, rey leon, scar, simba, timon, zazu | `TODO` |
-| 313 | 1487 | 2019-06-19 | Toy Story 4: El epílogo bellamente inesperado (SIN SPOILERS) | `toy-story-4-el-epilogo-bellamente-inesperado-sin-spoilers` | Cine, Reseñas | buzz lightyear, pixar, toy story, toy story 4, Woody | `TODO` |
-| 314 | 1457 | 2019-05-30 | Ma, «hola amigos del feis, vengan que la pile está buenísima» | `ma-hola-amigos-del-feis-vengan-que-la-pile-esta-buenisima` | Cine, Reseñas | ma, octavia spencer | `TODO` |
-| 315 | 1450 | 2019-05-30 | Godzilla 2: El Rey de los Monstruos, es un monstruo grande y spinoffea fuerte | `godzilla-2-el-rey-de-los-monstruos-es-un-monstruo-grande-y-spinoffea-fuerte` | Cine, Reseñas | ghidorah, godzilla, kaiju, kaijus, kong, mothra, rodan | `TODO` |
-| 316 | 1376 | 2019-05-22 | John Wick 3: Parabellum, te mata cinco veces antes que toques el suelo | `john-wick-3-parabellum-te-mata-cinco-veces-antes-que-toques-el-suelo` | Cine, Reseñas | Cecep Arif Rahman, Chad Stahelski, Halle Berry, Ian MacShane, John Wick 3: Parabellum, John Wick. Parabellum, Keanu Reeves, Lance Reddick, Laurence Fishburne, Mark Dacascos, Yayan Ruhian | `TODO` |
-| 317 | 1358 | 2019-05-09 | Muere, Monstruo, Muere: terror mendocino de exportación | `muere-monstruo-muere-terror-mendocino-de-exportacion` | Cine, Reseñas | alejandro fadel, el estudiante, julian apezteguia, la cordillera, la union de los rios, los salvajes, muere monstruo muere, santiago mitre | `TODO` |
-| 318 | 1353 | 2019-05-08 | Entrevista a Alejandro Fadel – Muere Monstruo Muere | `entrevista-a-alejandro-fadel-muere-monstruo-muere` | Cine, Entrevistas | alejandro fadel, cine, cine argentino, horror, mendoza, muere monstruo muere, terror | `TODO` |
-| 319 | 1307 | 2019-03-17 | Entrevista a Javier Diment, director del documental «La Feliz: Continuidades de la violencia» | `entrevista-a-javier-diment-director-del-documental-la-feliz-continuidades-de-la-violencia` | Análisis, Cine, Entrevistas | argentina, cine, cine argentino, cine independiente, cines, diment, entrevista, entrevistas, independiente, javier diment, película, peliculas, valentin javier diment | `TODO` |
-| 320 | 1278 | 2019-03-04 | Entrevista a Matías Rispau y Penny Lane – Director y Productora de «Blanco o Negro» | `entrevista-a-matias-rispau-y-penny-lane-director-y-productora-de-blanco-o-negro` | Cine, Entrevistas | accion, bama, blanco o negro, cine, cine argentino, cine argentino independiente, entrevista, entrevistas, independiente, matias rispau, movie, movies, película, peliculas, penny lane, policial, thriller | `TODO` |
+| 311 | 1518 | 2019-08-01 | Rápidos y furiosos – Hobbs & Shaw: La (nueva) familia está primero | `rapidos-y-furiosos-hobbs-shaw-la-nueva-familia-esta-primero` | Cine, Reseñas | Dwayne Johnson, Hobbs & Shaw, Jason Statham, Rapidos y furiosos | `DONE` |
+| 312 | 1511 | 2019-07-17 | El Rey León: el rugir de un clásico | `el-rey-leon-el-rugir-de-un-clasico` | Cine, Reseñas | cine, disney, mufasa, nala, pumba, pumbaa, rey leon, scar, simba, timon, zazu | `DONE` |
+| 313 | 1487 | 2019-06-19 | Toy Story 4: El epílogo bellamente inesperado (SIN SPOILERS) | `toy-story-4-el-epilogo-bellamente-inesperado-sin-spoilers` | Cine, Reseñas | buzz lightyear, pixar, toy story, toy story 4, Woody | `DONE` |
+| 314 | 1457 | 2019-05-30 | Ma, «hola amigos del feis, vengan que la pile está buenísima» | `ma-hola-amigos-del-feis-vengan-que-la-pile-esta-buenisima` | Cine, Reseñas | ma, octavia spencer | `DONE` |
+| 315 | 1450 | 2019-05-30 | Godzilla 2: El Rey de los Monstruos, es un monstruo grande y spinoffea fuerte | `godzilla-2-el-rey-de-los-monstruos-es-un-monstruo-grande-y-spinoffea-fuerte` | Cine, Reseñas | ghidorah, godzilla, kaiju, kaijus, kong, mothra, rodan | `DONE` |
+| 316 | 1376 | 2019-05-22 | John Wick 3: Parabellum, te mata cinco veces antes que toques el suelo | `john-wick-3-parabellum-te-mata-cinco-veces-antes-que-toques-el-suelo` | Cine, Reseñas | Cecep Arif Rahman, Chad Stahelski, Halle Berry, Ian MacShane, John Wick 3: Parabellum, John Wick. Parabellum, Keanu Reeves, Lance Reddick, Laurence Fishburne, Mark Dacascos, Yayan Ruhian | `DONE` |
+| 317 | 1358 | 2019-05-09 | Muere, Monstruo, Muere: terror mendocino de exportación | `muere-monstruo-muere-terror-mendocino-de-exportacion` | Cine, Reseñas | alejandro fadel, el estudiante, julian apezteguia, la cordillera, la union de los rios, los salvajes, muere monstruo muere, santiago mitre | `DONE` |
+| 318 | 1353 | 2019-05-08 | Entrevista a Alejandro Fadel – Muere Monstruo Muere | `entrevista-a-alejandro-fadel-muere-monstruo-muere` | Cine, Entrevistas | alejandro fadel, cine, cine argentino, horror, mendoza, muere monstruo muere, terror | `DONE` |
+| 319 | 1307 | 2019-03-17 | Entrevista a Javier Diment, director del documental «La Feliz: Continuidades de la violencia» | `entrevista-a-javier-diment-director-del-documental-la-feliz-continuidades-de-la-violencia` | Análisis, Cine, Entrevistas | argentina, cine, cine argentino, cine independiente, cines, diment, entrevista, entrevistas, independiente, javier diment, película, peliculas, valentin javier diment | `DONE` |
+| 320 | 1278 | 2019-03-04 | Entrevista a Matías Rispau y Penny Lane – Director y Productora de «Blanco o Negro» | `entrevista-a-matias-rispau-y-penny-lane-director-y-productora-de-blanco-o-negro` | Cine, Entrevistas | accion, bama, blanco o negro, cine, cine argentino, cine argentino independiente, entrevista, entrevistas, independiente, matias rispau, movie, movies, película, peliculas, penny lane, policial, thriller | `DONE` |
 
 ### Batch 32
 
-- **Articles**: 9 | **Date Range**: 2018-03-01 → 2019-02-21 | **Status**: `TODO` | **Review / Build Verification**: `PENDING`
+- **Articles**: 9 | **Date Range**: 2018-03-01 → 2019-02-21 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 321 | 1223 | 2019-02-21 | Obsesión: mirá como nos shipearon a McConaughey y Hathaway | `obsesion-mira-como-nos-shipearon-a-mcconaughey-y-hathaway` | Cine, Reseñas | Anne Hathaway, Diane Lane, Jason Clarke, Matthew McConaughey, movie, movies, obsesion, película, peliculas, reseña, reseñas, review, reviews, serenity, Steven Knight | `TODO` |
-| 322 | 1199 | 2019-02-19 | Venganza: queremos tanto a Liam Neeson… | `venganza-queremos-tanto-a-liam-neeson` | Cine, Reseñas | cine, cold pursuit, Hans Petter Moland, liam neeson, movie, movies, película, peliculas, reseña, reseñas. review, reviews, venganza | `TODO` |
-| 323 | 1191 | 2019-02-14 | Green Book: otro de los grandes personajes de Viggo | `green-book-otro-de-los-grandes-personajes-de-viggo` | Cine, Reseñas | cine, green book, Mahershala Ali, peter farrelly, reseña, viggo mortensen | `TODO` |
-| 324 | 1147 | 2019-02-13 | Anna and the Apocalypse: Zombies, sangre, navidad… en clave musical | `anna-and-the-apocalypse-zombies-sangre-navidad-en-clave-musical` | Cine, Reseñas | Alan McDonald, anna and the apocalypse, Ben Wiggins, Christopher Leveaux, ella hunt, gore, horror, John McPhail, Malcolm Cumming, Marli, movie, movies, music, musical, Paul Kaye, Ryan McHenry, Sarah Swire, Siu, songs, zombies | `TODO` |
-| 325 | 1120 | 2019-02-05 | How to Train your Dragon: The Hidden World (2019) – Fin de viaje | `how-to-train-your-dragon-the-hidden-world-2019-fin-de-viaje` | Animación, Cine, Reseñas | Berk, Cate Blanchett, Chimuelo, Cressida Cowell, Dreamworks, Gerard Butler, Grimmel, Hiccup, Hipo, How to Train your Dragon, How to Train your Dragon: The Hidden World, Jay Baruchel, Rudyard Kipling, Stoick, Toothless, Valka | `TODO` |
-| 326 | 1116 | 2019-01-31 | El peso del legado: Suspiria (2018), de Luca Guadagnino | `el-peso-del-legado-suspiria-2018-de-luca-guadagnino` | Cine, Reseñas | cine, Dakota Johnson, Dario Argento, Luca Guadgnino, movies, reseña, review, Suspiria, Tilda Swinton | `TODO` |
-| 327 | 815 | 2018-07-30 | «El Ángel», el morbo como forma de consumir el mundo | `el-angel-el-morbo-como-forma-de-consumir-el-mundo` | Cine, Reseñas | análisis, Carlos Robledo Puch, Cecilia Roth, Chino Darín, cine, Daniel Fanego, el angel, Lorenzo Ferro, Luis Ortega, Mercedes Morán, Peter Lanzani, reseña | `TODO` |
-| 328 | 791 | 2018-06-05 | «El legado del diablo»: el terror y los problemas de la post-modernidad | `el-legado-del-diablo-el-terror-y-los-problemas-de-la-post-modernidad` | Análisis, Cine, Reseñas | a24, alex wolff, análisis, ann dowd, bloomhouse, El legado del diablo, gabriel byrne, hereditary, milly shapiro, película, reseña, terror, toni collete | `TODO` |
-| 329 | 385 | 2018-03-01 | «The Man from Earth», el contenido por sobre la forma | `the-man-from-earth-el-contenido-por-sobre-la-forma` | Cine, Reseñas | Body of Evidence, Candyman, Casino, ciencia ficcion, cine, Darío Sztajnszrajber, David Lee Smith, filosofía, Final Destination, Jerome Bixby, John Billingsley, John Oldman, Night of the Living Dead, Office Space, reseña, Richard Riehle, Richard Schenkman, Star Trek: Enterprise, The Man from Earth, Tony Todd | `TODO` |
+| 321 | 1223 | 2019-02-21 | Obsesión: mirá como nos shipearon a McConaughey y Hathaway | `obsesion-mira-como-nos-shipearon-a-mcconaughey-y-hathaway` | Cine, Reseñas | Anne Hathaway, Diane Lane, Jason Clarke, Matthew McConaughey, movie, movies, obsesion, película, peliculas, reseña, reseñas, review, reviews, serenity, Steven Knight | `DONE` |
+| 322 | 1199 | 2019-02-19 | Venganza: queremos tanto a Liam Neeson… | `venganza-queremos-tanto-a-liam-neeson` | Cine, Reseñas | cine, cold pursuit, Hans Petter Moland, liam neeson, movie, movies, película, peliculas, reseña, reseñas. review, reviews, venganza | `DONE` |
+| 323 | 1191 | 2019-02-14 | Green Book: otro de los grandes personajes de Viggo | `green-book-otro-de-los-grandes-personajes-de-viggo` | Cine, Reseñas | cine, green book, Mahershala Ali, peter farrelly, reseña, viggo mortensen | `DONE` |
+| 324 | 1147 | 2019-02-13 | Anna and the Apocalypse: Zombies, sangre, navidad… en clave musical | `anna-and-the-apocalypse-zombies-sangre-navidad-en-clave-musical` | Cine, Reseñas | Alan McDonald, anna and the apocalypse, Ben Wiggins, Christopher Leveaux, ella hunt, gore, horror, John McPhail, Malcolm Cumming, Marli, movie, movies, music, musical, Paul Kaye, Ryan McHenry, Sarah Swire, Siu, songs, zombies | `DONE` |
+| 325 | 1120 | 2019-02-05 | How to Train your Dragon: The Hidden World (2019) – Fin de viaje | `how-to-train-your-dragon-the-hidden-world-2019-fin-de-viaje` | Animación, Cine, Reseñas | Berk, Cate Blanchett, Chimuelo, Cressida Cowell, Dreamworks, Gerard Butler, Grimmel, Hiccup, Hipo, How to Train your Dragon, How to Train your Dragon: The Hidden World, Jay Baruchel, Rudyard Kipling, Stoick, Toothless, Valka | `DONE` |
+| 326 | 1116 | 2019-01-31 | El peso del legado: Suspiria (2018), de Luca Guadagnino | `el-peso-del-legado-suspiria-2018-de-luca-guadagnino` | Cine, Reseñas | cine, Dakota Johnson, Dario Argento, Luca Guadgnino, movies, reseña, review, Suspiria, Tilda Swinton | `DONE` |
+| 327 | 815 | 2018-07-30 | «El Ángel», el morbo como forma de consumir el mundo | `el-angel-el-morbo-como-forma-de-consumir-el-mundo` | Cine, Reseñas | análisis, Carlos Robledo Puch, Cecilia Roth, Chino Darín, cine, Daniel Fanego, el angel, Lorenzo Ferro, Luis Ortega, Mercedes Morán, Peter Lanzani, reseña | `DONE` |
+| 328 | 791 | 2018-06-05 | «El legado del diablo»: el terror y los problemas de la post-modernidad | `el-legado-del-diablo-el-terror-y-los-problemas-de-la-post-modernidad` | Análisis, Cine, Reseñas | a24, alex wolff, análisis, ann dowd, bloomhouse, El legado del diablo, gabriel byrne, hereditary, milly shapiro, película, reseña, terror, toni collete | `DONE` |
+| 329 | 385 | 2018-03-01 | «The Man from Earth», el contenido por sobre la forma | `the-man-from-earth-el-contenido-por-sobre-la-forma` | Cine, Reseñas | Body of Evidence, Candyman, Casino, ciencia ficcion, cine, Darío Sztajnszrajber, David Lee Smith, filosofía, Final Destination, Jerome Bixby, John Billingsley, John Oldman, Night of the Living Dead, Office Space, reseña, Richard Riehle, Richard Schenkman, Star Trek: Enterprise, The Man from Earth, Tony Todd | `DONE` |
