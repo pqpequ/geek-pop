@@ -2,8 +2,15 @@
 import HeaderLink from './HeaderLink.astro';
 import { Image } from 'astro:assets';
 import Search from '@components/Search.astro';
-import LogoImage from '@assets/cultura-gyp-blue.png';
+import LogoWhite from '@assets/cultura-gyp-wh.png';
+import LogoBlue from '@assets/cultura-gyp-blue.png';
 import { Icon } from 'astro-icon/components';
+
+interface Props {
+	solid?: boolean;
+}
+
+const { solid = false } = Astro.props;
 
 const portfolioLinks = [
 	{ href: '/all-libros', label: 'Libros' },
@@ -19,70 +26,77 @@ const isPortfolioActive = portfolioLinks.some(
 );
 ---
 
-<header class="site-header">
+<header
+	class:list={['site-header', { 'is-scrolled': solid, 'is-solid': solid }]}
+	data-site-header
+	data-solid={solid ? 'true' : 'false'}
+>
 	<div class="header-inner">
-		<a href="/" class="logo-link">
-			<Image src={LogoImage} alt="Cultura Geek y Pop" class="site-logo" />
-		</a>
-		<nav class="nav-container" aria-label="Navegación principal">
-			<button
-				type="button"
-				data-main-menu-button
-				class="mobile-menu-btn"
-				aria-label="Abrir menú"
-				aria-expanded="false"
-				aria-controls="main-nav-list"
-			>
-				<Icon name="mdi:menu" />
-			</button>
-			<ul id="main-nav-list" class="nav-list" data-main-menu>
-				<li class="nav-item">
-					<HeaderLink href="/" class="nav-link">Home</HeaderLink>
-				</li>
-				<li class="nav-item">
-					<HeaderLink href="/all-posts" class="nav-link">Posts</HeaderLink>
-				</li>
-				<li class:list={['nav-item', 'has-dropdown', { 'is-active': isPortfolioActive }]} data-dropdown>
-					<button
-						type="button"
-						class:list={['dropdown-trigger', { active: isPortfolioActive }]}
-						aria-expanded="false"
-						aria-haspopup="true"
-						aria-controls="portfolio-submenu"
-						data-dropdown-trigger
-						data-default-open={isPortfolioActive ? 'true' : 'false'}
-					>
-						<span>Portfolio</span>
-						<Icon name="mdi:chevron-down" class="dropdown-chevron" aria-hidden="true" />
-					</button>
-					<ul id="portfolio-submenu" class="dropdown-menu">
-						{portfolioLinks.map((item) => {
-							const isChildActive = item.href === pathname || item.href === firstSegment;
-							return (
-								<li class="dropdown-item">
-									<a
-										href={item.href}
-										class:list={['dropdown-link', { active: isChildActive }]}
-										aria-current={isChildActive ? 'page' : undefined}
-									>
-										{item.label}
-									</a>
-								</li>
-							);
-						})}
-					</ul>
-				</li>
-				<li class="nav-item">
-					<HeaderLink href="/redes" class="nav-link">Redes</HeaderLink>
-				</li>
-				<li class="nav-item">
-					<HeaderLink href="/este-soy-yo" class="nav-link">Acerca de mi</HeaderLink>
-				</li>
-				<li class="nav-item">
-					<HeaderLink href="/contacto" class="nav-link">Contacto</HeaderLink>
-				</li>
-			</ul>
-		</nav>
+		<div class="header-left">
+			<a href="/" class="logo-link" aria-label="Cultura Geek y Pop - Inicio">
+				<Image src={LogoWhite} alt="Cultura Geek y Pop" class="site-logo logo-white" loading="eager" />
+				<Image src={LogoBlue} alt="Cultura Geek y Pop" class="site-logo logo-blue" loading="eager" />
+			</a>
+			<nav class="nav-container" aria-label="Navegación principal">
+				<button
+					type="button"
+					data-main-menu-button
+					class="mobile-menu-btn"
+					aria-label="Abrir menú"
+					aria-expanded="false"
+					aria-controls="main-nav-list"
+				>
+					<Icon name="mdi:menu" />
+				</button>
+				<ul id="main-nav-list" class="nav-list" data-main-menu>
+					<li class="nav-item">
+						<HeaderLink href="/" class="nav-link">Home</HeaderLink>
+					</li>
+					<li class="nav-item">
+						<HeaderLink href="/all-posts" class="nav-link">Posts</HeaderLink>
+					</li>
+					<li class:list={['nav-item', 'has-dropdown', { 'is-active': isPortfolioActive }]} data-dropdown>
+						<button
+							type="button"
+							class:list={['dropdown-trigger', { active: isPortfolioActive }]}
+							aria-expanded="false"
+							aria-haspopup="true"
+							aria-controls="portfolio-submenu"
+							data-dropdown-trigger
+							data-default-open={isPortfolioActive ? 'true' : 'false'}
+						>
+							<span>Portfolio</span>
+							<Icon name="mdi:chevron-down" class="dropdown-chevron" aria-hidden="true" />
+						</button>
+						<ul id="portfolio-submenu" class="dropdown-menu">
+							{portfolioLinks.map((item) => {
+								const isChildActive = item.href === pathname || item.href === firstSegment;
+								return (
+									<li class="dropdown-item">
+										<a
+											href={item.href}
+											class:list={['dropdown-link', { active: isChildActive }]}
+											aria-current={isChildActive ? 'page' : undefined}
+										>
+											{item.label}
+										</a>
+									</li>
+								);
+							})}
+						</ul>
+					</li>
+					<li class="nav-item">
+						<HeaderLink href="/redes" class="nav-link">Redes</HeaderLink>
+					</li>
+					<li class="nav-item">
+						<HeaderLink href="/este-soy-yo" class="nav-link">Acerca de mi</HeaderLink>
+					</li>
+					<li class="nav-item">
+						<HeaderLink href="/contacto" class="nav-link">Contacto</HeaderLink>
+					</li>
+				</ul>
+			</nav>
+		</div>
 		<div class="search-wrapper">
 			<Search />
 		</div>
@@ -90,11 +104,24 @@ const isPortfolioActive = portfolioLinks.some(
 </header>
 
 <script>
+	const siteHeader = document.querySelector<HTMLElement>('[data-site-header]');
 	const menuButton = document.querySelector<HTMLButtonElement>('[data-main-menu-button]');
 	const mainMenu = document.querySelector<HTMLElement>('[data-main-menu]');
 	const dropdown = document.querySelector<HTMLElement>('[data-dropdown]');
 	const dropdownTrigger = document.querySelector<HTMLButtonElement>('[data-dropdown-trigger]');
-	const mobileMedia = window.matchMedia('(max-width: 1100px)');
+	const mobileMedia = window.matchMedia('(max-width: 1080px)');
+
+	const updateScrolledState = () => {
+		if (!siteHeader) return;
+		if (siteHeader.dataset.solid === 'true') {
+			siteHeader.classList.add('is-scrolled');
+			return;
+		}
+		siteHeader.classList.toggle('is-scrolled', window.scrollY >= 100);
+	};
+
+	updateScrolledState();
+	window.addEventListener('scroll', updateScrolledState, { passive: true });
 
 	const setDropdownOpen = (isOpen: boolean) => {
 		if (!dropdown || !dropdownTrigger) return;
@@ -182,43 +209,76 @@ const isPortfolioActive = portfolioLinks.some(
 <style>
 	.site-header {
 		margin: 0;
-		padding: 0.75rem var(--site-gutter);
+		padding: 5px var(--site-gutter);
 		box-sizing: border-box;
-		background: #ffffff;
-		box-shadow: 0px 4px 18px rgba(100, 146, 188, 0.16);
-		position: sticky;
+		background-color: transparent;
+		box-shadow: 0px 5px 20px 0px rgba(0, 0, 0, 0);
+		position: fixed;
 		top: 0;
+		left: 0;
+		right: 0;
 		z-index: 999;
+		transition: background-color 300ms ease, box-shadow 300ms ease, padding 300ms ease;
 	}
+	.site-header.is-scrolled {
+		background-color: #ffffff;
+		box-shadow: 0px 5px 20px 0px rgba(100, 146, 188, 0.4);
+		padding-top: 0;
+		padding-bottom: 0;
+	}
+
 	.header-inner {
 		width: 100%;
 		max-width: var(--site-max-width);
 		margin: 0 auto;
 		box-sizing: border-box;
-		display: flex;
-		justify-content: space-between;
+		display: grid;
+		grid-template-columns: minmax(0, 3fr) minmax(220px, 1fr);
+		gap: clamp(1rem, 2.5vw, 2.5rem);
 		align-items: center;
-		gap: 1.5rem;
 	}
+	.header-left {
+		display: flex;
+		align-items: center;
+		min-width: 0;
+	}
+
 	.logo-link {
 		display: flex;
 		align-items: center;
 		text-decoration: none;
 		flex-shrink: 0;
+		margin-right: 30px;
 	}
 	.site-logo {
-		height: 48px;
-		width: auto;
+		width: 250px;
+		max-width: 100%;
+		height: auto;
 		object-fit: contain;
 	}
+	.logo-white {
+		display: block;
+	}
+	.logo-blue {
+		display: none;
+	}
+	.site-header.is-scrolled .logo-white {
+		display: none;
+	}
+	.site-header.is-scrolled .logo-blue {
+		display: block;
+	}
+
 	.nav-container {
+		flex: 1;
 		display: flex;
 		align-items: center;
+		justify-content: center;
+		min-width: 0;
 	}
 	.nav-list {
 		display: flex;
 		align-items: center;
-		gap: 0.35rem;
 		list-style: none;
 		margin: 0;
 		padding: 0;
@@ -226,71 +286,89 @@ const isPortfolioActive = portfolioLinks.some(
 	.nav-item {
 		list-style: none;
 		margin: 0;
-		padding: 0;
+		padding: 0 11px;
 	}
 	.has-dropdown {
 		position: relative;
 	}
+
 	.nav-list :global(a.nav-link),
 	.dropdown-trigger {
 		display: inline-flex;
 		align-items: center;
-		gap: 0.25rem;
-		padding: 0.6rem 0.75rem;
-		color: #212121;
+		gap: 4px;
+		padding: 26px 0;
+		color: #ffffff;
 		text-decoration: none;
-		font-family: var(--font-raleway), sans-serif;
-		font-weight: 700;
-		font-size: 0.88rem;
-		letter-spacing: 0.2px;
-		line-height: 1.4;
+		font-family: var(--font-raleway), Helvetica, Arial, Lucida, sans-serif;
+		font-weight: 600;
+		font-size: 16px;
+		line-height: 1.7em;
 		background: transparent;
 		border: 0;
-		border-bottom: 3px solid transparent;
 		cursor: pointer;
-		transition: color 0.2s ease, border-color 0.2s ease;
 		white-space: nowrap;
+		transition: color 300ms ease, padding 300ms ease;
 	}
-	.nav-list :global(a.nav-link:hover),
 	.nav-list :global(a.nav-link.active),
-	.dropdown-trigger:hover,
-	.dropdown-trigger.active,
-	.has-dropdown.open > .dropdown-trigger {
-		color: var(--accent);
-		border-bottom-color: var(--accent);
+	.dropdown-trigger.active {
+		color: #ffffff;
 		text-decoration: none;
 	}
-	.dropdown-chevron {
-		font-size: 1.05rem;
-		flex-shrink: 0;
-		transition: transform 0.2s ease;
+	.nav-list :global(a.nav-link:hover),
+	.dropdown-trigger:hover,
+	.has-dropdown.open > .dropdown-trigger {
+		color: #DA1D54;
+		text-decoration: none;
 	}
+
+	.site-header.is-scrolled .nav-list :global(a.nav-link),
+	.site-header.is-scrolled .dropdown-trigger {
+		color: #000000;
+		padding: 20px 0;
+	}
+	.site-header.is-scrolled .nav-list :global(a.nav-link:hover),
+	.site-header.is-scrolled .nav-list :global(a.nav-link.active),
+	.site-header.is-scrolled .dropdown-trigger:hover,
+	.site-header.is-scrolled .dropdown-trigger.active,
+	.site-header.is-scrolled .has-dropdown.open > .dropdown-trigger {
+		color: #DA1D54;
+		text-decoration: none;
+	}
+
+	.dropdown-chevron {
+		font-size: 16px;
+		width: 16px;
+		height: 16px;
+		flex-shrink: 0;
+		transition: transform 200ms ease;
+	}
+
 	.dropdown-menu {
 		list-style: none;
 		margin: 0;
 		position: absolute;
-		top: calc(100% + 8px);
+		top: calc(100% - 1px);
 		left: 0;
-		min-width: 220px;
-		background: #ffffff;
-		border-top: 3px solid var(--accent);
-		border-radius: 0 0 6px 6px;
-		box-shadow: 0 10px 28px rgba(15, 45, 64, 0.14);
-		padding: 0.65rem 0;
+		width: 240px;
+		background-color: #ffffff;
+		border: 0;
+		border-radius: 0;
+		box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+		padding: 20px 0;
 		z-index: 1001;
 		opacity: 0;
 		visibility: hidden;
 		pointer-events: none;
-		transform: translateY(6px);
-		transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+		transition: opacity 200ms ease-in-out, visibility 200ms ease-in-out;
 	}
 	.dropdown-menu::before {
 		content: '';
 		position: absolute;
-		top: -14px;
+		top: -4px;
 		left: 0;
 		right: 0;
-		height: 14px;
+		height: 4px;
 	}
 	.dropdown-item {
 		list-style: none;
@@ -299,32 +377,29 @@ const isPortfolioActive = portfolioLinks.some(
 	}
 	.dropdown-link {
 		display: block;
-		padding: 0.55rem 1.25rem;
+		padding: 6px 20px;
+		text-align: left;
 		color: #212121;
 		text-decoration: none;
-		font-family: var(--font-raleway), sans-serif;
+		font-family: var(--font-raleway), Helvetica, Arial, Lucida, sans-serif;
 		font-weight: 600;
-		font-size: 0.9rem;
-		line-height: 1.4;
+		font-size: 16px;
+		line-height: 1.7em;
 		white-space: nowrap;
-		transition: color 0.2s ease, background-color 0.2s ease;
+		transition: color 200ms ease, background-color 200ms ease;
 	}
 	.dropdown-link:hover,
 	.dropdown-link:focus-visible,
 	.dropdown-link.active {
-		color: var(--accent);
-		background-color: #f8f9fb;
+		color: #DA1D54;
+		background-color: rgba(0, 0, 0, 0.03);
 		text-decoration: none;
 	}
-	.dropdown-link.active {
-		font-weight: 700;
-	}
 
-	@media (min-width: 1101px) {
-		.has-dropdown:hover > .dropdown-trigger,
-		.has-dropdown:not(.escape-closed):focus-within > .dropdown-trigger {
-			color: var(--accent);
-			border-bottom-color: var(--accent);
+	@media (min-width: 1081px) {
+		.site-header .has-dropdown:hover > .dropdown-trigger,
+		.site-header .has-dropdown:not(.escape-closed):focus-within > .dropdown-trigger {
+			color: #DA1D54;
 		}
 		.has-dropdown:hover > .dropdown-menu,
 		.has-dropdown:not(.escape-closed):focus-within > .dropdown-menu,
@@ -332,7 +407,6 @@ const isPortfolioActive = portfolioLinks.some(
 			opacity: 1;
 			visibility: visible;
 			pointer-events: auto;
-			transform: translateY(0);
 		}
 		.has-dropdown:hover .dropdown-chevron,
 		.has-dropdown:not(.escape-closed):focus-within .dropdown-chevron,
@@ -345,23 +419,72 @@ const isPortfolioActive = portfolioLinks.some(
 		font-size: 2rem;
 		background: transparent;
 		border: 0;
-		color: #212121;
+		color: #ffffff;
 		cursor: pointer;
 		display: none;
 		padding: 0.25rem;
+		transition: color 300ms ease;
 	}
+	.site-header.is-scrolled .mobile-menu-btn {
+		color: #212121;
+	}
+
 	.search-wrapper {
 		display: flex;
 		align-items: center;
-		flex-shrink: 0;
+		width: 100%;
+		min-width: 0;
 	}
 
-	@media (max-width: 1100px) {
+	@media (max-width: 1300px) {
 		.site-header {
-			padding: 0.6rem var(--site-gutter);
+			padding: 5px 20px;
+		}
+		.site-header.is-scrolled {
+			padding: 0 20px;
+		}
+	}
+
+	@media (max-width: 1240px) {
+		.logo-link {
+			margin-right: 16px;
 		}
 		.site-logo {
-			height: 38px;
+			width: 195px;
+		}
+		.nav-item {
+			padding: 0 8px;
+		}
+		.nav-list :global(a.nav-link),
+		.dropdown-trigger {
+			font-size: 15px;
+		}
+	}
+
+	@media (max-width: 1080px) {
+		.site-header,
+		.site-header.is-scrolled {
+			padding: 5px 20px;
+		}
+		.header-inner {
+			display: block;
+		}
+		.header-left {
+			justify-content: space-between;
+			width: 100%;
+		}
+		.logo-link {
+			margin-right: 0;
+		}
+		.site-logo {
+			width: 200px;
+		}
+		.nav-container {
+			flex: 0 0 auto;
+			justify-content: flex-end;
+		}
+		.search-wrapper {
+			display: none;
 		}
 		.mobile-menu-btn {
 			display: flex;
@@ -374,36 +497,46 @@ const isPortfolioActive = portfolioLinks.some(
 		.nav-list.active {
 			display: flex;
 			flex-direction: column;
-			position: fixed;
-			top: 65px;
+			position: absolute;
+			top: 100%;
 			left: 0;
-			right: 0;
-			max-height: calc(100vh - 65px);
+			width: 100%;
+			max-height: calc(100vh - 64px);
 			overflow-y: auto;
 			background: #ffffff;
-			box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
-			padding: 1rem 1.75rem 1.5rem;
-			gap: 0;
+			box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+			padding: 1.25rem 5%;
+			box-sizing: border-box;
 			align-items: stretch;
 			z-index: 1000;
 		}
 		.nav-item {
 			width: 100%;
+			padding: 0;
 		}
-		.nav-list.active :global(a.nav-link),
-		.nav-list.active .dropdown-trigger {
+		.site-header .nav-list.active :global(a.nav-link),
+		.site-header .nav-list.active .dropdown-trigger {
 			display: flex;
 			align-items: center;
 			justify-content: space-between;
 			width: 100%;
 			box-sizing: border-box;
-			font-size: 1.05rem;
-			padding: 0.75rem 0;
-			border-bottom: 1px solid #f0f0f0;
+			color: #212121;
+			font-size: 14px;
+			font-weight: 600;
+			line-height: 1.7em;
+			padding: 10px 5%;
+			border-bottom: 1px solid rgba(0, 0, 0, 0.03);
 		}
-		.nav-list.active :global(a.nav-link.active),
-		.nav-list.active .dropdown-trigger.active {
-			border-bottom-color: #f0f0f0;
+		.site-header .nav-list.active .dropdown-trigger {
+			font-weight: 700;
+			background-color: rgba(0, 0, 0, 0.03);
+		}
+		.site-header .nav-list.active :global(a.nav-link:hover),
+		.site-header .nav-list.active :global(a.nav-link.active),
+		.site-header .nav-list.active .dropdown-trigger:hover,
+		.site-header .nav-list.active .dropdown-trigger.active {
+			color: #DA1D54;
 		}
 		.has-dropdown.open .dropdown-chevron {
 			transform: rotate(180deg);
@@ -412,20 +545,17 @@ const isPortfolioActive = portfolioLinks.some(
 			position: static;
 			top: auto;
 			left: auto;
-			min-width: 0;
 			width: 100%;
 			box-sizing: border-box;
-			background: #f8f9fb;
-			border-top: 0;
-			border-left: 3px solid var(--accent);
+			background: transparent;
+			border: 0;
 			border-radius: 0;
 			box-shadow: none;
-			padding: 0.25rem 0;
-			margin: 0.25rem 0 0.5rem 0;
+			padding: 0;
+			margin: 0;
 			opacity: 1;
 			visibility: visible;
 			pointer-events: auto;
-			transform: none;
 			transition: none;
 			display: none;
 		}
@@ -436,8 +566,24 @@ const isPortfolioActive = portfolioLinks.some(
 			display: block;
 		}
 		.dropdown-link {
-			padding: 0.7rem 1rem 0.7rem 1.25rem;
-			font-size: 0.96rem;
+			padding: 10px 5% 10px 10%;
+			font-size: 14px;
+			font-weight: 600;
+			color: #212121;
+			border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+		}
+		.dropdown-link:hover,
+		.dropdown-link:focus-visible,
+		.dropdown-link.active {
+			color: #DA1D54;
+			background-color: rgba(0, 0, 0, 0.02);
+		}
+	}
+
+	@media (max-width: 600px) {
+		.site-logo {
+			width: 170px;
+			max-width: 180px;
 		}
 	}
 </style>

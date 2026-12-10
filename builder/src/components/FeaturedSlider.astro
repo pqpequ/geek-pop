@@ -156,6 +156,7 @@ const { slides = [] } = Astro.props;
 		display: flex;
 		align-items: center;
 		justify-content: center;
+		padding-top: 84px;
 		padding-inline: var(--site-gutter);
 		box-sizing: border-box;
 	}
@@ -167,12 +168,14 @@ const { slides = [] } = Astro.props;
 	.slide-overlay {
 		position: absolute;
 		inset: 0;
-		background: linear-gradient(
-			to right,
-			rgba(15, 45, 64, 0.85) 0%,
-			rgba(15, 45, 64, 0.55) 60%,
-			rgba(15, 45, 64, 0.25) 100%
-		);
+		background:
+			linear-gradient(180deg, rgba(0, 4, 63, 0.55) 0%, rgba(0, 4, 63, 0) 35%),
+			linear-gradient(
+				to right,
+				rgba(15, 45, 64, 0.85) 0%,
+				rgba(15, 45, 64, 0.55) 60%,
+				rgba(15, 45, 64, 0.25) 100%
+			);
 		z-index: 2;
 	}
 	.slide-container {
