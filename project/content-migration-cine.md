@@ -2,7 +2,7 @@
 
 > **Workstream Separation**: This ledger tracks **content migration** for all `cine/[slug]` articles from WordPress (`elian.neftis.tv`) to Strapi v5. It is maintained strictly independently from the engineering [Development Board](./development-board.md).
 >
-> **Source of Truth**: [`cms/data/cine-inventory.json`](../cms/data/cine-inventory.json) (snapshot generated `2026-12-03T13:36:33.073Z`). Re-render deterministically after updating the inventory with `node cms/scripts/render-cine-tracker.js`.
+> **Source of Truth**: [`cms/data/cine-inventory.json`](../cms/data/cine-inventory.json) (snapshot generated `2026-12-16T19:20:28.000Z`). Re-render deterministically after updating the inventory with `node cms/scripts/render-cine-tracker.js`.
 
 ---
 
@@ -10,11 +10,11 @@
 
 | Metric | Value | Notes |
 | :--- | :--- | :--- |
-| **Total `cine/[slug]` Articles** | **329** | Out of 557 total published WP posts (0 nested `/cine/*/*` URLs) |
-| **Migrated (`DONE`)** | **329** (100.0%) | Batch 0 (Initial), Batch 1, Batch 2, Batch 3, Batch 4, Batch 5, Batch 6, Batch 7, Batch 8, Batch 9, Batch 10, Batch 11, Batch 12, Batch 13, Batch 14, Batch 15, Batch 16, Batch 17, Batch 18, Batch 19, Batch 20, Batch 21, Batch 22, Batch 23, Batch 24, Batch 25, Batch 26, Batch 27, Batch 28, Batch 29, Batch 30, Batch 31, Batch 32 (26 verified, 7 pending build check) |
+| **Total `cine/[slug]` Articles** | **335** | Out of 564 total published WP posts (0 nested `/cine/*/*` URLs) |
+| **Migrated (`DONE`)** | **335** (100.0%) | Batch 0 (Initial), Batch 1, Batch 2, Batch 3, Batch 4, Batch 5, Batch 6, Batch 7, Batch 8, Batch 9, Batch 10, Batch 11, Batch 12, Batch 13, Batch 14, Batch 15, Batch 16, Batch 17, Batch 18, Batch 19, Batch 20, Batch 21, Batch 22, Batch 23, Batch 24, Batch 25, Batch 26, Batch 27, Batch 28, Batch 29, Batch 30, Batch 31, Batch 32, Batch 33 (33 verified, 1 pending build check) |
 | **Unmigrated (`TODO`)** | **0** (0.0%) | All batches migrated (0 remaining) |
-| **Total Planned Batches** | **32** (0 remaining) | `Batch 1` – `Batch 32` (plus `Batch 0 (Initial)`) |
-| **Unique WP Tags** | **0** unmigrated / **2,004** total | Distinct WordPress tags referenced across unmigrated / all `cine/[slug]` articles |
+| **Total Planned Batches** | **33** (0 remaining) | `Batch 1` – `Batch 33` (plus `Batch 0 (Initial)`) |
+| **Unique WP Tags** | **0** unmigrated / **2,059** total | Distinct WordPress tags referenced across unmigrated / all `cine/[slug]` articles |
 | **Missing Featured Media** | **0** | Every unmigrated `cine/[slug]` article has a WordPress featured image |
 | **Out-of-Scope `Cine`-Tagged Posts** | **47** | Posts with WP category `Cine` under non-`/cine/` URLs (e.g. `/cultura-pop/`); excluded from this ledger |
 
@@ -22,7 +22,7 @@
 
 | Year | Total | Migrated (`DONE`) | Unmigrated (`TODO`) | Progress |
 | :--- | ---: | ---: | ---: | ---: |
-| 2026 | 43 | 43 | 0 | 100.0% |
+| 2026 | 49 | 49 | 0 | 100.0% |
 | 2025 | 58 | 58 | 0 | 100.0% |
 | 2024 | 60 | 60 | 0 | 100.0% |
 | 2023 | 43 | 43 | 0 | 100.0% |
@@ -31,7 +31,7 @@
 | 2020 | 38 | 38 | 0 | 100.0% |
 | 2019 | 31 | 31 | 0 | 100.0% |
 | 2018 | 3 | 3 | 0 | 100.0% |
-| **Total** | **329** | **329** | **0** | **100.0%** |
+| **Total** | **335** | **335** | **0** | **100.0%** |
 
 ### Category Breakdown
 
@@ -39,8 +39,8 @@
 
 | WP Category | WP ID | Slug | Total Articles | Migrated (`DONE`) | Unmigrated (`TODO`) |
 | :--- | ---: | :--- | ---: | ---: | ---: |
-| Cine | 48 | `cine` | 329 | 329 | 0 |
-| Reseñas | 50 | `resenas` | 320 | 320 | 0 |
+| Cine | 48 | `cine` | 335 | 335 | 0 |
+| Reseñas | 50 | `resenas` | 326 | 326 | 0 |
 | Análisis | 51 | `analisis` | 39 | 39 | 0 |
 | Entrevistas | 325 | `entrevistas` | 9 | 9 | 0 |
 | Animación | 52 | `animacion` | 4 | 4 | 0 |
@@ -77,19 +77,20 @@
 | [Batch 23](#batch-23) | 10 | 2021-08-05 → 2021-10-21 | `DONE` | `VERIFIED` |
 | [Batch 24](#batch-24) | 10 | 2021-03-25 → 2021-08-05 | `DONE` | `VERIFIED` |
 | [Batch 25](#batch-25) | 10 | 2020-11-27 → 2021-03-18 | `DONE` | `VERIFIED` |
-| [Batch 26](#batch-26) | 10 | 2020-06-28 → 2020-11-26 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 27](#batch-27) | 10 | 2020-03-07 → 2020-05-06 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 28](#batch-28) | 10 | 2020-01-24 → 2020-03-04 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 29](#batch-29) | 10 | 2019-11-07 → 2020-01-20 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 30](#batch-30) | 10 | 2019-08-23 → 2019-11-07 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 31](#batch-31) | 10 | 2019-03-04 → 2019-08-01 | `DONE` | `PENDING_BUILD_CHECK` |
-| [Batch 32](#batch-32) | 9 | 2018-03-01 → 2019-02-21 | `DONE` | `PENDING_BUILD_CHECK` |
+| [Batch 26](#batch-26) | 10 | 2020-06-28 → 2020-11-26 | `DONE` | `VERIFIED` |
+| [Batch 27](#batch-27) | 10 | 2020-03-07 → 2020-05-06 | `DONE` | `VERIFIED` |
+| [Batch 28](#batch-28) | 10 | 2020-01-24 → 2020-03-04 | `DONE` | `VERIFIED` |
+| [Batch 29](#batch-29) | 10 | 2019-11-07 → 2020-01-20 | `DONE` | `VERIFIED` |
+| [Batch 30](#batch-30) | 10 | 2019-08-23 → 2019-11-07 | `DONE` | `VERIFIED` |
+| [Batch 31](#batch-31) | 10 | 2019-03-04 → 2019-08-01 | `DONE` | `VERIFIED` |
+| [Batch 32](#batch-32) | 9 | 2018-03-01 → 2019-02-21 | `DONE` | `VERIFIED` |
+| [Batch 33](#batch-33) | 6 | 2026-10-16 → 2026-11-23 | `DONE` | `PENDING_BUILD_CHECK` |
 
 ---
 
 ## Complete Article Ledger (Grouped by Batch)
 
-All **329** `cine/[slug]` articles ordered chronologically from newest to oldest within each batch.
+All **335** `cine/[slug]` articles ordered chronologically from newest to oldest within each batch.
 
 ### Batch 0 (Initial)
 
@@ -535,7 +536,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 26
 
-- **Articles**: 10 | **Date Range**: 2020-06-28 → 2020-11-26 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2020-06-28 → 2020-11-26 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -552,7 +553,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 27
 
-- **Articles**: 10 | **Date Range**: 2020-03-07 → 2020-05-06 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2020-03-07 → 2020-05-06 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -569,7 +570,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 28
 
-- **Articles**: 10 | **Date Range**: 2020-01-24 → 2020-03-04 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2020-01-24 → 2020-03-04 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -586,7 +587,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 29
 
-- **Articles**: 10 | **Date Range**: 2019-11-07 → 2020-01-20 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2019-11-07 → 2020-01-20 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -603,7 +604,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 30
 
-- **Articles**: 10 | **Date Range**: 2019-08-23 → 2019-11-07 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2019-08-23 → 2019-11-07 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -620,7 +621,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 31
 
-- **Articles**: 10 | **Date Range**: 2019-03-04 → 2019-08-01 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 10 | **Date Range**: 2019-03-04 → 2019-08-01 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -637,7 +638,7 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 
 ### Batch 32
 
-- **Articles**: 9 | **Date Range**: 2018-03-01 → 2019-02-21 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+- **Articles**: 9 | **Date Range**: 2018-03-01 → 2019-02-21 | **Status**: `DONE` | **Review / Build Verification**: `VERIFIED`
 
 | # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
 | ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -650,3 +651,16 @@ All **329** `cine/[slug]` articles ordered chronologically from newest to oldest
 | 327 | 815 | 2018-07-30 | «El Ángel», el morbo como forma de consumir el mundo | `el-angel-el-morbo-como-forma-de-consumir-el-mundo` | Cine, Reseñas | análisis, Carlos Robledo Puch, Cecilia Roth, Chino Darín, cine, Daniel Fanego, el angel, Lorenzo Ferro, Luis Ortega, Mercedes Morán, Peter Lanzani, reseña | `DONE` |
 | 328 | 791 | 2018-06-05 | «El legado del diablo»: el terror y los problemas de la post-modernidad | `el-legado-del-diablo-el-terror-y-los-problemas-de-la-post-modernidad` | Análisis, Cine, Reseñas | a24, alex wolff, análisis, ann dowd, bloomhouse, El legado del diablo, gabriel byrne, hereditary, milly shapiro, película, reseña, terror, toni collete | `DONE` |
 | 329 | 385 | 2018-03-01 | «The Man from Earth», el contenido por sobre la forma | `the-man-from-earth-el-contenido-por-sobre-la-forma` | Cine, Reseñas | Body of Evidence, Candyman, Casino, ciencia ficcion, cine, Darío Sztajnszrajber, David Lee Smith, filosofía, Final Destination, Jerome Bixby, John Billingsley, John Oldman, Night of the Living Dead, Office Space, reseña, Richard Riehle, Richard Schenkman, Star Trek: Enterprise, The Man from Earth, Tony Todd | `DONE` |
+
+### Batch 33
+
+- **Articles**: 6 | **Date Range**: 2026-10-16 → 2026-11-23 | **Status**: `DONE` | **Review / Build Verification**: `PENDING_BUILD_CHECK`
+
+| # | WP ID | Date | Title | Slug | WP Categories | WP Tags | Status |
+| ---: | ---: | :--- | :--- | :--- | :--- | :--- | :--- |
+| 330 | 15517 | 2026-11-23 | Los juegos del hambre: Amanecer en la cosecha – Pasado que duele | `los-juegos-del-hambre-amanecer-en-la-cosecha` | Cine, Reseñas | Ben Wang, Elle Fanning, Francis Lawrence, glenn close, Jennifer Lawrence, Jesse Plemons, Joseph Zada, Josh Hutcherson, Kelvin Harrison Jr., Kieran Culkin, Los juegos del hambre, Los juegos del hambre: Amanecer en la cosecha, Maya Hawke, Mckenna Grace, Ralph Fiennes, The Hunger Games, The Hunger Games: Sunrise on the Reaping, Whitney Peak, woody harrelson | `DONE` |
+| 331 | 15512 | 2026-11-17 | Yo soy Rocky: el peso de seguir los sueños | `yo-soy-rocky-stallone-farelly-ippolito` | Cine, Reseñas | AnnaSophia Robb, Anthony Ippolito, Erik Palladino, I play Rocky, Jay Duplass, Kiki Seto, Matt Dillon, peter farrelly, PJ Byrne, Robert Morgan, Rocky, Rocky Balboa, Stephan James, Sylvester Stallone, Toby Kebbell, Tracy Letts, Yo soy Rocky | `DONE` |
+| 332 | 15499 | 2026-11-06 | Godzilla Minus Zero: lucha de gigantes | `godzilla-minus-zero-kaijus-takashi-yamazaki` | Cine, Reseñas | godzilla, Godzilla Minus Zero, kaijus, Takashi Yamazaki | `DONE` |
+| 333 | 15495 | 2026-10-28 | Clayface: terror superheroíco | `clayface-terror-dc-comics-batman-rhys-harries` | Cine, Reseñas | Clayface, David Dencik, dc, dc comic, dc comics, Eddie Marsan, james gunn, James Watkins, Joshua James, Max Minghella, mike flanagan, Nancy Carroll, Naomi Ackie, superheroes, terror, Tom Rhys Harries | `DONE` |
+| 334 | 15492 | 2026-10-21 | Quiero tu sexo: juego de roles | `quiero-tu-sexo-wilde-hoffman-araki` | Cine, Reseñas | Cooper Hoffman, Gregg Araki, I want your sex, Olivia Wilde, Quiero tu sexo | `DONE` |
+| 335 | 15489 | 2026-10-16 | Street Fighter: Sin miedo al ridículo | `street-fighter-noah-centineo-capcom` | Cine, Reseñas | Alexander Volkanovski, Andrew Koji, Andrew Schulz, Callina Liang, capcom, Cody Rhodes, Curtis “50 Cent” Jackson, David Dastmalchian, Eric André, Hirooki Goto, jason momoa, Joe "Roman Reigns" Anoai, Kitao Sakurai, Noah Centineo, Olivier Richters, Orville Peck, Rayna Vallandingham, street fighter, videojuegos, Vidyut Jammwal | `DONE` |

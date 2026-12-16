@@ -16,7 +16,8 @@ Executive status dashboard tracking the transition from WordPress (Divi) to Stra
 
 > **Note**: Bulk content migration trackers are maintained strictly independently from the engineering [Development Board](./development-board.md) so feature/infrastructure work and article-by-article content ingestion never mix.
 
-- **[Cine Content Migration Tracker (`cine/[slug]`)](./content-migration-cine.md)**: Complete batch-by-batch ledger for all **329** `cine/[slug]` WordPress articles (**329 / 329 `DONE` / 100.0%** — Batches 0–25 `VERIFIED`, Batches 26–32 `PENDING_BUILD_CHECK`; **0 `TODO`**). Re-rendered deterministically from [`cms/data/cine-inventory.json`](../cms/data/cine-inventory.json).
+- **[Cine Content Migration Tracker (`cine/[slug]`)](./content-migration-cine.md)**: Complete batch-by-batch ledger for all **335** `cine/[slug]` WordPress articles (**335 / 335 `DONE` / 100.0%** — Batches 0–32 `VERIFIED`, Batch 33 `PENDING_BUILD_CHECK`; **0 `TODO`**). Re-rendered deterministically from [`cms/data/cine-inventory.json`](../cms/data/cine-inventory.json).
+- **Cultura Pop Incremental Sync (`/cultura-pop/`)**: Newly published WordPress article `#15540` (`argentina-comic-con-2026-cronica-fotos`, `2026-12-08`, `20/20` inline images, `docId=i5hh25srsrm10t3omkpdnzp3`) migrated and verified in production Strapi via [`cms/data/batches/batch-cultura-pop-2026-12.json`](../cms/data/batches/batch-cultura-pop-2026-12.json) (tracked separately outside `cine-inventory.json`).
 
 ---
 
@@ -24,7 +25,7 @@ Executive status dashboard tracking the transition from WordPress (Divi) to Stra
 
 1. **[Development Board](./development-board.md)**: Engineering tasks (Strapi schema updates, shared components, Astro pages, layouts, styles, migration scripts).
 2. **[Content Backlog](./content-backlog.md)**: Catalog of copy, images, and entries to be ingested into the target Strapi instance upon confirmation.
-3. **[Cine Content Migration Tracker](./content-migration-cine.md)**: Dedicated batch ledger for the 329 `cine/[slug]` articles (maintained separately from engineering tasks).
+3. **[Cine Content Migration Tracker](./content-migration-cine.md)**: Dedicated batch ledger for the 335 `cine/[slug]` articles (maintained separately from engineering tasks).
 4. **[Pages Inventory](./pages-inventory.md)**: Mapping matrix of legacy WordPress/Divi URLs to destination Astro routes.
 5. **[Site Map & URL Architecture](./sitemap.md)**: Master routing reference, URL patterns, taxonomies, and 301 redirect matrix.
 6. **[Routes Simplification Proposal](./routes-proposal.csv)**: Proposed streamlined Spanish routing architecture removing hybrid/English prefixes and unifying taxonomy/author namespaces.

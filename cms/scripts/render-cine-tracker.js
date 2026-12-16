@@ -47,6 +47,13 @@ const VERIFIED_BATCHES = new Set([
   "Batch 23",
   "Batch 24",
   "Batch 25",
+  "Batch 26",
+  "Batch 27",
+  "Batch 28",
+  "Batch 29",
+  "Batch 30",
+  "Batch 31",
+  "Batch 32",
 ]);
 
 function escapeMdCell(value) {
