@@ -154,6 +154,70 @@ function cleanTaxonomyName(name) {
   return decodeHtmlEntities(name || '').replace(/\s+/g, ' ').trim();
 }
 
+function deriveMainCategorySlug(permalink, categories) {
+  if (permalink && typeof permalink === 'string') {
+    try {
+      const parsed = new URL(permalink);
+      const segments = parsed.pathname.split('/').filter(Boolean);
+      // Permalink structure on elian.neftis.tv is `/<category-slug>/<post-slug>/`
+      if (segments.length >= 2) {
+        const firstSeg = decodeURIComponent(segments[0]).trim().toLowerCase();
+        if (firstSeg && !/^\d{4}$/.test(firstSeg)) {
+          return firstSeg;
+        }
+      }
+    } catch {
+      // Ignore malformed URL and fall back to WP categories
+    }
+  }
+  if (Array.isArray(categories) && categories.length > 0 && categories[0]?.slug) {
+    return String(categories[0].slug).trim().toLowerCase();
+  }
+  return 'cine';
+}
+
+function extractEmbeddedTerms(post) {
+  const groups = Array.isArray(post?._embedded?.['wp:term']) ? post._embedded['wp:term'] : [];
+  const categories = [];
+  const tags = [];
+  for (const group of groups) {
+    if (!Array.isArray(group)) continue;
+    for (const term of group) {
+      if (!term || !term.slug) continue;
+      const item = { name: cleanTaxonomyName(term.name), slug: term.slug };
+      if (term.taxonomy === 'category') {
+        categories.push(item);
+      } else if (term.taxonomy === 'post_tag') {
+        tags.push(item);
+      }
+    }
+  }
+  return { categories, tags };
+}
+
+async function resolvePostTaxonomies(post, invItem) {
+  if (invItem && Array.isArray(invItem.categories) && Array.isArray(invItem.tags)) {
+    return {
+      categories: invItem.categories.map((c) => ({ name: cleanTaxonomyName(c.name), slug: c.slug })),
+      tags: invItem.tags.map((t) => ({ name: cleanTaxonomyName(t.name), slug: t.slug })),
+    };
+  }
+  let { categories, tags } = extractEmbeddedTerms(post);
+  if (Array.isArray(post?.categories) && post.categories.length > categories.length) {
+    const fetched = await fetchJsonWithRetry(
+      `${WP_BASE}/categories?include=${post.categories.join(',')}&per_page=100`
+    );
+    categories = (fetched || []).map((c) => ({ name: cleanTaxonomyName(c.name), slug: c.slug }));
+  }
+  if (Array.isArray(post?.tags) && post.tags.length > tags.length) {
+    const fetched = await fetchJsonWithRetry(
+      `${WP_BASE}/tags?include=${post.tags.join(',')}&per_page=100`
+    );
+    tags = (fetched || []).map((t) => ({ name: cleanTaxonomyName(t.name), slug: t.slug }));
+  }
+  return { categories, tags };
+}
+
 // ---------- Lightweight HTML AST Parser ----------
 
 const VOID_TAGS = new Set([
@@ -596,7 +660,78 @@ function convertHtmlToStrapiBlocks(html, articleSlug, allocateFilename) {
     }
 
     if (tag === 'figure') {
-      // Check if it's a gallery (multiple imgs)
+      const directFigcaption = (node.children || []).find(
+        (c) => c.type === 'element' && c.tag === 'figcaption'
+      );
+      const outerCaptionText = directFigcaption
+        ? normalizeInlineMarkdown(renderInlineNodes(directFigcaption.children, 'gcs'))
+        : '';
+
+      // Check for nested <figure> items (e.g. Gutenberg wp-block-gallery with nested wp-block-image figures)
+      const nestedFigures = [];
+      (function collectNestedFigures(n) {
+        for (const c of n.children || []) {
+          if (c.type !== 'element') continue;
+          if (c.tag === 'figure') {
+            nestedFigures.push(c);
+          } else {
+            collectNestedFigures(c);
+          }
+        }
+      })(node);
+
+      if (nestedFigures.length > 0) {
+        const gcsParts = [];
+        const tplParts = [];
+        for (const fig of nestedFigures) {
+          const figImgs = [];
+          (function collectImgs(n) {
+            if (!n) return;
+            if (n.type === 'element' && n.tag === 'img') figImgs.push(n);
+            for (const c of n.children || []) collectImgs(c);
+          })(fig);
+          const figCapNode = findFirstElement(fig, 'figcaption');
+          const figCap = figCapNode
+            ? normalizeInlineMarkdown(renderInlineNodes(figCapNode.children, 'gcs'))
+            : '';
+          figImgs.forEach((img, idx) => {
+            const cap = figImgs.length === 1 || idx === figImgs.length - 1 ? figCap : '';
+            const ref = registerImage(img, cap);
+            if (ref) {
+              gcsParts.push(ref.gcsMd);
+              tplParts.push(ref.templateMd);
+            }
+          });
+        }
+        // Also collect any stray <img> directly inside the outer figure outside nested figures
+        const directImgs = [];
+        (function collectDirectImgs(n) {
+          for (const c of n.children || []) {
+            if (c.type !== 'element') continue;
+            if (c.tag === 'figure') continue;
+            if (c.tag === 'img') directImgs.push(c);
+            else collectDirectImgs(c);
+          }
+        })(node);
+        for (const img of directImgs) {
+          const ref = registerImage(img, '');
+          if (ref) {
+            gcsParts.push(ref.gcsMd);
+            tplParts.push(ref.templateMd);
+          }
+        }
+        if (outerCaptionText) {
+          const capMd = wrapInlineEmphasis('*', outerCaptionText);
+          gcsParts.push(capMd);
+          tplParts.push(capMd);
+        }
+        if (gcsParts.length) {
+          pushRichChunk(gcsParts.join('\n\n'), tplParts.join('\n\n'));
+          return;
+        }
+      }
+
+      // Check if it's a single-figure or flat gallery (multiple imgs without nested <figure>)
       const allImgs = [];
       (function collectImgs(n) {
         if (!n) return;
@@ -605,7 +740,7 @@ function convertHtmlToStrapiBlocks(html, articleSlug, allocateFilename) {
       })(node);
 
       const iframeNode = findFirstElement(node, 'iframe');
-      const figcaptionNode = findFirstElement(node, 'figcaption');
+      const figcaptionNode = directFigcaption || findFirstElement(node, 'figcaption');
       const captionText = figcaptionNode ? normalizeInlineMarkdown(renderInlineNodes(figcaptionNode.children, 'gcs')) : '';
 
       if (allImgs.length > 0) {
@@ -1031,6 +1166,7 @@ function runQualityAudit(batchData, rawWpMetaById, inventoryById) {
       wp_id: article.wp_id,
       slug: article.slug,
       title: article.title,
+      mainCategorySlug: article.mainCategorySlug || deriveMainCategorySlug(article.originalUrl, article.categories),
       wpImgCount: rawMeta ? rawMeta.wpImgCount : mdImgMatches.length,
       extractedImgCount: article.inlineImages.length,
       coverBytes: article.cover?.bytes || 0,
@@ -1055,65 +1191,184 @@ function runQualityAudit(batchData, rawWpMetaById, inventoryById) {
 // ---------- CLI Main ----------
 
 function parseArgs(argv) {
-  const args = { batch: null, auditOnly: false };
-  for (const a of argv.slice(2)) {
-    const m = a.match(/^--batch=(\d+)$/);
-    if (m) args.batch = parseInt(m[1], 10);
-    if (a === '--audit-only') args.auditOnly = true;
+  const args = {
+    batch: null,
+    ids: null,
+    out: null,
+    uploadsDir: null,
+    auditOnly: false,
+  };
+  const raw = argv.slice(2);
+  for (let i = 0; i < raw.length; i++) {
+    const a = raw[i];
+    if (a === '--audit-only') {
+      args.auditOnly = true;
+      continue;
+    }
+    const batchMatch = a.match(/^--batch=(\d+)$/);
+    if (batchMatch) {
+      args.batch = parseInt(batchMatch[1], 10);
+      continue;
+    }
+    if (a === '--batch' && raw[i + 1] && /^\d+$/.test(raw[i + 1])) {
+      args.batch = parseInt(raw[++i], 10);
+      continue;
+    }
+    const idsMatch = a.match(/^--ids=(.+)$/);
+    if (idsMatch || (a === '--ids' && raw[i + 1])) {
+      const val = idsMatch ? idsMatch[1] : raw[++i];
+      const tokens = val
+        .split(',')
+        .map((s) => s.trim())
+        .filter(Boolean);
+      const ids = [];
+      const seen = new Set();
+      for (const token of tokens) {
+        if (!/^\d+$/.test(token)) {
+          throw new Error(`Invalid WP post ID in --ids: "${token}"`);
+        }
+        const n = parseInt(token, 10);
+        if (n < 1) throw new Error(`Invalid WP post ID in --ids: "${token}"`);
+        if (!seen.has(n)) {
+          seen.add(n);
+          ids.push(n);
+        }
+      }
+      if (ids.length === 0) {
+        throw new Error('--ids requires at least one numeric WordPress post ID');
+      }
+      args.ids = ids;
+      continue;
+    }
+    const outMatch = a.match(/^--out=(.+)$/);
+    if (outMatch) {
+      args.out = outMatch[1];
+      continue;
+    }
+    if (a === '--out' && raw[i + 1]) {
+      args.out = raw[++i];
+      continue;
+    }
+    const uploadsMatch = a.match(/^--uploads-dir=(.+)$/);
+    if (uploadsMatch) {
+      args.uploadsDir = uploadsMatch[1];
+      continue;
+    }
+    if (a === '--uploads-dir' && raw[i + 1]) {
+      args.uploadsDir = raw[++i];
+      continue;
+    }
   }
   return args;
 }
 
+function resolvePathsAndMode(args) {
+  const hasBatch = args.batch !== null && args.batch >= 1;
+  const hasIds = Array.isArray(args.ids) && args.ids.length > 0;
+  const hasAuditOut = args.auditOnly && Boolean(args.out);
+
+  if (!hasBatch && !hasIds && !hasAuditOut) {
+    return null;
+  }
+
+  let outputPath;
+  let uploadsDir;
+  let batchNum = hasBatch ? args.batch : null;
+  let batchLabel;
+
+  if (hasBatch) {
+    const batchPadded = String(args.batch).padStart(2, '0');
+    outputPath = args.out ? path.resolve(args.out) : path.join(BATCHES_DIR, `batch-${batchPadded}.json`);
+    const defaultUploadsName = args.out
+      ? path.basename(outputPath, path.extname(outputPath))
+      : `batch-${batchPadded}`;
+    uploadsDir = args.uploadsDir
+      ? path.resolve(args.uploadsDir)
+      : path.join(UPLOADS_BASE_DIR, defaultUploadsName);
+    batchLabel = `Batch ${args.batch}`;
+  } else {
+    outputPath = args.out ? path.resolve(args.out) : path.join(BATCHES_DIR, 'batch-custom.json');
+    const outBase = path.basename(outputPath, path.extname(outputPath));
+    uploadsDir = args.uploadsDir
+      ? path.resolve(args.uploadsDir)
+      : path.join(UPLOADS_BASE_DIR, outBase);
+    const numMatch = outBase.match(/^batch-(\d+)$/i);
+    if (numMatch) {
+      batchNum = parseInt(numMatch[1], 10);
+      batchLabel = `Batch ${batchNum}`;
+    } else {
+      batchNum = null;
+      batchLabel = outBase;
+    }
+  }
+
+  return { hasBatch, hasIds, outputPath, uploadsDir, batchNum, batchLabel };
+}
+
+function printAuditReport(audit) {
+  for (const r of audit.results) {
+    const status = r.passed ? 'PASS' : 'FAIL';
+    console.log(
+      `[${status}] #${r.wp_id} ${r.slug} | mainCat=${r.mainCategorySlug} | cover=${r.coverBytes}B | imgs=${r.extractedImgCount}/${r.wpImgCount} | cats=${r.categoriesCount} | tags=${r.tagsCount} | blocks=[${r.blockTypes.join(',')}]`
+    );
+    for (const err of r.errors) console.log(`   ERROR:   ${err}`);
+    for (const warn of r.warnings) console.log(`   WARNING: ${warn}`);
+  }
+  console.log(`\nAudit summary: ${audit.passedCount}/${audit.totalArticles} PASSED, ${audit.failedCount} FAILED.`);
+}
+
 async function main() {
   const args = parseArgs(process.argv);
-  if (!args.batch || args.batch < 1) {
-    console.error('Usage: node cms/scripts/extract-cine-batch.js --batch=<number> [--audit-only]');
+  const resolved = resolvePathsAndMode(args);
+  if (!resolved) {
+    console.error(
+      'Usage:\n' +
+        '  node cms/scripts/extract-cine-batch.js --batch=<number> [--out=<path>] [--uploads-dir=<path>] [--audit-only]\n' +
+        '  node cms/scripts/extract-cine-batch.js --ids=<id1,id2,...> [--out=<path>] [--uploads-dir=<path>] [--audit-only]\n' +
+        '  node cms/scripts/extract-cine-batch.js --audit-only --out=<path>'
+    );
     process.exit(1);
   }
 
-  const batchNum = args.batch;
-  const batchPadded = String(batchNum).padStart(2, '0');
-  const batchLabel = `Batch ${batchNum}`;
-  const uploadsDir = path.join(UPLOADS_BASE_DIR, `batch-${batchPadded}`);
-  const outputPath = path.join(BATCHES_DIR, `batch-${batchPadded}.json`);
+  const { hasBatch, hasIds, outputPath, uploadsDir, batchNum, batchLabel } = resolved;
 
-  if (!fs.existsSync(INVENTORY_PATH)) {
-    throw new Error(`Inventory not found at ${INVENTORY_PATH}. Run inventory-cine-articles.js first.`);
+  let inventory = null;
+  let allInventoryById = new Map();
+  if (fs.existsSync(INVENTORY_PATH)) {
+    inventory = JSON.parse(fs.readFileSync(INVENTORY_PATH, 'utf8'));
+    allInventoryById = new Map((inventory.articles || []).map((a) => [a.wp_id, a]));
   }
-
-  const inventory = JSON.parse(fs.readFileSync(INVENTORY_PATH, 'utf8'));
-  const targetArticles = inventory.articles.filter((a) => a.batch === batchLabel);
-
-  if (targetArticles.length === 0) {
-    throw new Error(`No articles found for "${batchLabel}" in ${INVENTORY_PATH}`);
-  }
-
-  const inventoryById = new Map(targetArticles.map((a) => [a.wp_id, a]));
 
   if (args.auditOnly) {
     if (!fs.existsSync(outputPath)) {
       throw new Error(`Batch file not found at ${outputPath}. Run extraction first.`);
     }
     const batchPayload = JSON.parse(fs.readFileSync(outputPath, 'utf8'));
-    console.log(`=== Offline Quality Audit for ${batchLabel} (${outputPath}) ===\n`);
-    const audit = runQualityAudit(batchPayload, null, inventoryById);
-    for (const r of audit.results) {
-      const status = r.passed ? 'PASS' : 'FAIL';
-      console.log(
-        `[${status}] #${r.wp_id} ${r.slug} | cover=${r.coverBytes}B | imgs=${r.extractedImgCount}/${r.wpImgCount} | cats=${r.categoriesCount} | tags=${r.tagsCount} | blocks=[${r.blockTypes.join(',')}]`
-      );
-      for (const err of r.errors) console.log(`   ERROR:   ${err}`);
-      for (const warn of r.warnings) console.log(`   WARNING: ${warn}`);
-    }
-    console.log(`\nAudit summary: ${audit.passedCount}/${audit.totalArticles} PASSED, ${audit.failedCount} FAILED.`);
+    const displayLabel = batchPayload.batch || batchLabel;
+    console.log(`=== Offline Quality Audit for ${displayLabel} (${outputPath}) ===\n`);
+    const audit = runQualityAudit(batchPayload, null, allInventoryById);
+    printAuditReport(audit);
     if (!audit.passedAll) process.exitCode = 1;
     return;
   }
 
-  fs.mkdirSync(uploadsDir, { recursive: true });
-  fs.mkdirSync(BATCHES_DIR, { recursive: true });
+  let targetItems;
+  if (hasIds) {
+    targetItems = args.ids.map((wpId) => allInventoryById.get(wpId) || { wp_id: wpId });
+  } else {
+    if (!inventory) {
+      throw new Error(`Inventory not found at ${INVENTORY_PATH}. Run inventory-cine-articles.js first.`);
+    }
+    targetItems = inventory.articles.filter((a) => a.batch === batchLabel);
+    if (targetItems.length === 0) {
+      throw new Error(`No articles found for "${batchLabel}" in ${INVENTORY_PATH}`);
+    }
+  }
 
-  console.log(`=== Extracting ${batchLabel} (${targetArticles.length} articles) ===`);
+  fs.mkdirSync(uploadsDir, { recursive: true });
+  fs.mkdirSync(path.dirname(outputPath), { recursive: true });
+
+  console.log(`=== Extracting ${batchLabel} (${targetItems.length} articles) ===`);
   console.log(`Uploads directory: ${uploadsDir}`);
   console.log(`Output file:       ${outputPath}\n`);
 
@@ -1126,27 +1381,50 @@ async function main() {
       usedFilenames.set(key, cleanUrl);
       return rawBase;
     }
-    // Collision with a different URL: prefix with article slug
-    const disambiguated = `${articleSlug}-${rawBase}`;
-    usedFilenames.set(disambiguated.toLowerCase(), cleanUrl);
-    return disambiguated;
+    // Collision with a different URL: prefix with article slug (and numeric suffix if still colliding)
+    let candidate = `${articleSlug}-${rawBase}`;
+    let counter = 2;
+    while (
+      usedFilenames.has(candidate.toLowerCase()) &&
+      usedFilenames.get(candidate.toLowerCase()) !== cleanUrl
+    ) {
+      const ext = path.extname(rawBase);
+      const stem = rawBase.slice(0, rawBase.length - ext.length);
+      candidate = `${articleSlug}-${stem}-${counter}${ext}`;
+      counter++;
+    }
+    usedFilenames.set(candidate.toLowerCase(), cleanUrl);
+    return candidate;
   }
 
   const extractedArticles = [];
   const rawWpMetaById = new Map();
   const repoRoot = path.resolve(path.join(__dirname, '../..'));
 
-  for (let i = 0; i < targetArticles.length; i++) {
-    const invItem = targetArticles[i];
-    console.log(`[${i + 1}/${targetArticles.length}] Fetching WP #${invItem.wp_id}: ${invItem.slug}`);
+  for (let i = 0; i < targetItems.length; i++) {
+    const target = targetItems[i];
+    const invItem = allInventoryById.get(target.wp_id) || null;
+    console.log(
+      `[${i + 1}/${targetItems.length}] Fetching WP #${target.wp_id}${target.slug ? `: ${target.slug}` : ''}`
+    );
 
-    const post = await fetchJsonWithRetry(`${WP_BASE}/posts/${invItem.wp_id}?_embed`);
+    const post = await fetchJsonWithRetry(`${WP_BASE}/posts/${target.wp_id}?_embed`);
     const contentHtml = post.content?.rendered || '';
     const excerptHtml = post.excerpt?.rendered || '';
 
+    const slug = invItem?.slug || post.slug || String(target.wp_id);
+    const originalUrl = post.link || invItem?.link || '';
+    const publishedAt =
+      invItem?.publishedAt ||
+      (post.date_gmt
+        ? new Date(post.date_gmt.endsWith('Z') ? post.date_gmt : `${post.date_gmt}Z`).toISOString()
+        : post.date
+        ? new Date(post.date).toISOString()
+        : new Date().toISOString());
+
     // Count raw <img> tags in WP HTML for audit verification
     const wpImgCount = (contentHtml.match(/<img\b[^>]*>/gi) || []).length;
-    rawWpMetaById.set(invItem.wp_id, { wpImgCount });
+    rawWpMetaById.set(target.wp_id, { wpImgCount });
 
     // 1. Cover image from _embed['wp:featuredmedia'] (fallback to /media/:id)
     let featuredMedia = post._embedded?.['wp:featuredmedia']?.[0];
@@ -1158,7 +1436,7 @@ async function main() {
     if (featuredMedia && featuredMedia.source_url) {
       const coverOriginalUrl = featuredMedia.source_url;
       const coverCleanUrl = coverOriginalUrl.split('?')[0];
-      const coverFilename = allocateFilename(coverCleanUrl, invItem.slug);
+      const coverFilename = allocateFilename(coverCleanUrl, slug);
       const coverAbsPath = path.join(uploadsDir, coverFilename);
       const dl = await downloadFileWithRetry(coverOriginalUrl, coverAbsPath);
       cover = {
@@ -1171,13 +1449,13 @@ async function main() {
       };
       console.log(`    Cover: ${coverFilename} (${dl.size} bytes${dl.downloaded ? ', downloaded' : ', cached'})`);
     } else {
-      console.warn(`    WARNING: No featured media found for WP #${invItem.wp_id}`);
+      console.warn(`    WARNING: No featured media found for WP #${target.wp_id}`);
     }
 
     // 2. Convert HTML -> Strapi blocks + inlineImages
     const { blocks, blocksTemplate, inlineImages } = convertHtmlToStrapiBlocks(
       contentHtml,
-      invItem.slug,
+      slug,
       allocateFilename
     );
 
@@ -1189,33 +1467,39 @@ async function main() {
       img.bytes = dl.size;
       delete img.cleanUrl;
     }
+
+    // 4. Taxonomies & mainCategorySlug
+    const { categories, tags } = await resolvePostTaxonomies(post, invItem);
+    const mainCategorySlug = deriveMainCategorySlug(originalUrl, categories);
+
     console.log(
-      `    Inline images: ${inlineImages.length} (WP raw: ${wpImgCount}) | Blocks: ${blocks
+      `    Slug: ${slug} | mainCat: ${mainCategorySlug} | Inline images: ${inlineImages.length} (WP raw: ${wpImgCount}) | Blocks: ${blocks
         .map((b) => b.__component.replace('shared.', ''))
         .join(', ')}`
     );
 
-    // 4. Clean title & description
-    const cleanTitle = decodeHtmlEntities(post.title?.rendered || invItem.title).trim();
+    // 5. Clean title & description
+    const cleanTitle = decodeHtmlEntities(post.title?.rendered || invItem?.title || '').trim();
     const description = cleanExcerpt(excerptHtml, blocks);
 
-    // 5. Author metadata
+    // 6. Author metadata
     const embeddedAuthor = post._embedded?.author?.[0];
-    const authorName = decodeHtmlEntities(embeddedAuthor?.name || invItem.author?.name || 'Elian Aguilar').trim();
+    const authorName = decodeHtmlEntities(embeddedAuthor?.name || invItem?.author?.name || 'Elian Aguilar').trim();
 
     extractedArticles.push({
-      wp_id: invItem.wp_id,
+      wp_id: target.wp_id,
       title: cleanTitle,
-      slug: invItem.slug,
-      originalUrl: post.link || invItem.link,
-      publishedAt: invItem.publishedAt,
-      createdAt: invItem.publishedAt,
+      slug,
+      originalUrl,
+      mainCategorySlug,
+      publishedAt,
+      createdAt: publishedAt,
       author: {
         name: authorName,
         email: authorName === 'Elian Aguilar' ? 'elian_aguilar@yahoo.com' : '',
       },
-      categories: invItem.categories.map((c) => ({ name: cleanTaxonomyName(c.name), slug: c.slug })),
-      tags: invItem.tags.map((t) => ({ name: cleanTaxonomyName(t.name), slug: t.slug })),
+      categories,
+      tags,
       description,
       cover,
       inlineImages,
@@ -1239,16 +1523,8 @@ async function main() {
 
   // Run automated Quality Audit
   console.log('\n================ QUALITY AUDIT ================');
-  const audit = runQualityAudit(batchPayload, rawWpMetaById, inventoryById);
-  for (const r of audit.results) {
-    const status = r.passed ? 'PASS' : 'FAIL';
-    console.log(
-      `[${status}] #${r.wp_id} ${r.slug} | cover=${r.coverBytes}B | imgs=${r.extractedImgCount}/${r.wpImgCount} | cats=${r.categoriesCount} | tags=${r.tagsCount} | blocks=[${r.blockTypes.join(',')}]`
-    );
-    for (const err of r.errors) console.log(`   ERROR:   ${err}`);
-    for (const warn of r.warnings) console.log(`   WARNING: ${warn}`);
-  }
-  console.log(`\nAudit summary: ${audit.passedCount}/${audit.totalArticles} PASSED, ${audit.failedCount} FAILED.`);
+  const audit = runQualityAudit(batchPayload, rawWpMetaById, allInventoryById);
+  printAuditReport(audit);
 
   if (!audit.passedAll) {
     process.exitCode = 1;

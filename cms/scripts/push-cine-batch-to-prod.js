@@ -2,12 +2,14 @@
 'use strict';
 
 /**
- * Production Strapi v5 REST API Batch Uploader for `cine/[slug]` Articles.
+ * Production Strapi v5 REST API Batch Uploader for WordPress Articles.
  *
- * Reads a staged batch JSON from `cms/data/batches/batch-XX.json` (produced by
- * `cms/scripts/extract-cine-batch.js`) and pushes media, categories/tags,
- * author links, and published articles directly to the PRODUCTION Strapi v5
- * REST API.
+ * Reads a staged batch JSON from `cms/data/batches/batch-XX.json` (`--batch=<N>`)
+ * or any explicit batch JSON file (`--file=<path>`), and pushes media,
+ * categories/tags, author links, and published articles directly to the
+ * PRODUCTION Strapi v5 REST API.
+ *
+ * Supports per-article `mainCategorySlug` (defaults to `'cine'`).
  *
  * CRITICAL SAFETY GUARANTEES:
  * - Strictly targets PRODUCTION Strapi REST API only (refuses localhost/loopback).
@@ -15,11 +17,12 @@
  * - Never logs or exposes `STRAPI_PROD_API_TOKEN`.
  * - Idempotent media uploads, category creation, and article upserts.
  * - Automatic post-push verification (HTTP 200 media checks, relations, blocks).
- * - Syncs `cms/data/cine-inventory.json` only after live push + full verification pass.
+ * - Syncs `cms/data/cine-inventory.json` only for matched entries after live push + verification.
  *
  * Usage:
  *   node cms/scripts/push-cine-batch-to-prod.js --batch=1 --dry-run
  *   node cms/scripts/push-cine-batch-to-prod.js --batch=1
+ *   node cms/scripts/push-cine-batch-to-prod.js --file=cms/data/batches/cultura-pop-extra.json --dry-run
  *   node cms/scripts/push-cine-batch-to-prod.js --batch=1 --skip-existing
  *   node cms/scripts/push-cine-batch-to-prod.js --batch=1 --verify-only
  *   node cms/scripts/push-cine-batch-to-prod.js --batch=1 --limit=1
@@ -246,10 +249,11 @@ function loadConfig(args) {
 
 function printUsage() {
   console.log(`Usage:
-  node cms/scripts/push-cine-batch-to-prod.js --batch=<N> [options]
+  node cms/scripts/push-cine-batch-to-prod.js (--batch=<N> | --file=<path>) [options]
 
 Options:
-  --batch=<N>       Batch number to load from cms/data/batches/batch-XX.json (required)
+  --batch=<N>       Batch number to load from cms/data/batches/batch-XX.json
+  --file=<path>     Explicit path to a batch JSON file (alternative to --batch)
   --dry-run         Validate batch JSON, media files on disk, taxonomies & payloads offline (no network/writes)
   --verify-only     Skip uploads/writes; verify all batch articles live in production Strapi
   --skip-existing   Skip PUT updates for articles whose slug already exists in production
@@ -262,6 +266,7 @@ Options:
 function parseArgs(argv) {
   const args = {
     batch: null,
+    file: null,
     dryRun: false,
     verifyOnly: false,
     skipExisting: false,
@@ -285,6 +290,12 @@ function parseArgs(argv) {
         throw new Error(`Invalid --batch value: "${arg}" (expected positive integer)`);
       }
       args.batch = val;
+    } else if (arg.startsWith('--file=')) {
+      const val = arg.slice('--file='.length).trim();
+      if (!val) {
+        throw new Error(`Invalid --file value: "${arg}" (expected non-empty file path)`);
+      }
+      args.file = val;
     } else if (arg.startsWith('--limit=')) {
       const val = parseInt(arg.slice('--limit='.length), 10);
       if (Number.isNaN(val) || val < 1) {
@@ -332,9 +343,23 @@ function normalizeStrapiUid(slug, fallbackName = '') {
     .replace(/^-+|-+$/g, '') || 'sin-slug';
 }
 
+function getExpectedMainCategorySlug(article) {
+  return normalizeStrapiUid(article?.mainCategorySlug || 'cine', 'cine');
+}
+
+function defaultCategoryNameFromSlug(slug) {
+  return (
+    String(slug || '')
+      .split(/[-_]+/)
+      .filter(Boolean)
+      .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+      .join(' ') || String(slug || '')
+  );
+}
+
 /**
  * Combine WP categories and WP tags for an article, deduplicated case-insensitively by slug.
- * Always guarantees the `cine` category is present.
+ * Always guarantees the article's expected mainCategorySlug (default `'cine'`) is present.
  */
 function buildMergedCategoriesForArticle(article) {
   const seen = new Map(); // slugLower -> { name, slug }
@@ -354,9 +379,14 @@ function buildMergedCategoriesForArticle(article) {
   for (const cat of article.categories || []) addItem(cat);
   for (const tag of article.tags || []) addItem(tag);
 
-  // Guarantee `cine` is always included
-  if (!seen.has('cine')) {
-    seen.set('cine', { name: 'Cine', slug: 'cine' });
+  // Guarantee the article's expected mainCategorySlug (default 'cine') is always included
+  const expectedMainCatSlug = getExpectedMainCategorySlug(article);
+  const expectedMainCatKey = expectedMainCatSlug.toLowerCase();
+  if (!seen.has(expectedMainCatKey)) {
+    seen.set(expectedMainCatKey, {
+      name: defaultCategoryNameFromSlug(expectedMainCatSlug),
+      slug: expectedMainCatSlug,
+    });
   }
 
   return [...seen.values()];
@@ -463,10 +493,13 @@ function normalizeIsoDate(raw) {
  * - `publishedAt` is stripped by `draftAndPublish.filterDataPublishedAt` and stamped with
  *   `new Date()` on publish via `?status=published` (omitted from body).
  */
-function buildStrapiArticlePayload(article, { coverId, authorDocumentId, cineDocumentId, categoryDocumentIds, blocks }) {
+function buildStrapiArticlePayload(
+  article,
+  { coverId, authorDocumentId, mainCategoryDocumentId, categoryDocumentIds, blocks }
+) {
   const uniqueCategoryDocIds = [...new Set(categoryDocumentIds.filter(Boolean))];
-  if (cineDocumentId && !uniqueCategoryDocIds.includes(cineDocumentId)) {
-    uniqueCategoryDocIds.unshift(cineDocumentId);
+  if (mainCategoryDocumentId && !uniqueCategoryDocIds.includes(mainCategoryDocumentId)) {
+    uniqueCategoryDocIds.unshift(mainCategoryDocumentId);
   }
 
   const editorialDate = normalizeIsoDate(article.publishedAt || article.createdAt);
@@ -476,7 +509,7 @@ function buildStrapiArticlePayload(article, { coverId, authorDocumentId, cineDoc
     slug: normalizeStrapiUid(article.slug, article.title),
     description: article.description || '',
     author: { documentId: authorDocumentId },
-    mainCategory: { documentId: cineDocumentId },
+    mainCategory: { documentId: mainCategoryDocumentId },
     categories: {
       set: uniqueCategoryDocIds.map((documentId) => ({ documentId })),
     },
@@ -730,10 +763,12 @@ async function checkUrlHttp200(url, { timeoutMs = 20000 } = {}) {
 
 // ---------- Dry-Run Offline Validation ----------
 
-function runDryRun(batchData, articles, config) {
+function runDryRun(batchData, articles, config, batchPath) {
+  const batchLabel = batchData.batch || path.basename(batchPath);
   console.log(`\n================ DRY RUN (OFFLINE VALIDATION) ================`);
   console.log(`Target Prod URL: ${config.strapiUrl} (not contacted in --dry-run)`);
-  console.log(`Batch:           ${batchData.batch} (${articles.length} article(s))`);
+  console.log(`Batch:           ${batchLabel} (${articles.length} article(s))`);
+  console.log(`Source File:     ${path.relative(REPO_ROOT, batchPath)}`);
   console.log(`Token present:   ${config.apiToken ? `yes (${config.tokenSource})` : 'no (not required for --dry-run)'}\n`);
 
   let failureCount = 0;
@@ -805,6 +840,7 @@ function runDryRun(batchData, articles, config) {
     }
 
     // 4. Validate combined categories + tags deduplication
+    const expectedMainCatSlug = getExpectedMainCategorySlug(article);
     const mergedCats = buildMergedCategoriesForArticle(article);
     for (const c of mergedCats) {
       allUniqueTaxonomies.set(c.slug.toLowerCase(), c);
@@ -814,7 +850,7 @@ function runDryRun(batchData, articles, config) {
     const samplePayload = buildStrapiArticlePayload(article, {
       coverId: 9999,
       authorDocumentId: 'dryrun-author-doc-id',
-      cineDocumentId: 'dryrun-cine-doc-id',
+      mainCategoryDocumentId: `dryrun-cat-${expectedMainCatSlug}`,
       categoryDocumentIds: mergedCats.map((c) => `dryrun-cat-${c.slug}`),
       blocks: resolvedBlocks,
     });
@@ -835,8 +871,10 @@ function runDryRun(batchData, articles, config) {
     const status = errors.length === 0 ? 'OK' : 'FAIL';
     if (errors.length > 0) failureCount++;
 
+    const wpId = article.wp_id ?? article.wpId ?? 'N/A';
     console.log(
-      `[${status}] [${i + 1}/${articles.length}] #${article.wp_id} ${article.slug} | ` +
+      `[${status}] [${i + 1}/${articles.length}] #${wpId} ${article.slug} | ` +
+        `mainCat=${expectedMainCatSlug} | ` +
         `date=${samplePayload.data.date ? samplePayload.data.date.slice(0, 10) : 'MISSING'} | ` +
         `cover=${article.cover?.filename || 'NONE'} | inline=${(article.inlineImages || []).length} | ` +
         `mergedCats=${mergedCats.length} (${(article.categories || []).length} wpCats + ${(article.tags || []).length} wpTags) | ` +
@@ -854,7 +892,7 @@ function runDryRun(batchData, articles, config) {
   console.log(`  - date:         ISO 8601 datetime (original WordPress publishedAt)`);
   console.log(`  - cover:        numeric upload file id`);
   console.log(`  - author:       { documentId }`);
-  console.log(`  - mainCategory: { documentId } (always 'cine')`);
+  console.log(`  - mainCategory: { documentId } (per-article mainCategorySlug, default 'cine')`);
   console.log(`  - categories:   { set: [{ documentId }, ...] }`);
   console.log(`  - blocks:       dynamic zone with live Strapi upload URLs substituted`);
   console.log(`  - timestamps:   system createdAt/publishedAt omitted (original WP date saved to 'date')`);
@@ -883,6 +921,7 @@ async function verifyArticlesInProd(client, articles) {
   for (let i = 0; i < articles.length; i++) {
     const article = articles[i];
     const errors = [];
+    const expectedMainCatSlug = getExpectedMainCategorySlug(article);
     const expectedCats = buildMergedCategoriesForArticle(article);
     const expectedSlugs = expectedCats.map((c) => c.slug.toLowerCase());
 
@@ -912,10 +951,10 @@ async function verifyArticlesInProd(client, articles) {
         );
       }
 
-      // 2. mainCategory === 'cine'
-      if (doc.mainCategory?.slug !== 'cine') {
+      // 2. mainCategory matches expected mainCategorySlug (default 'cine')
+      if (doc.mainCategory?.slug !== expectedMainCatSlug) {
         errors.push(
-          `mainCategory mismatch: expected "cine", got "${doc.mainCategory?.slug || 'null'}"`
+          `mainCategory mismatch: expected "${expectedMainCatSlug}", got "${doc.mainCategory?.slug || 'null'}"`
         );
       }
 
@@ -979,8 +1018,10 @@ async function verifyArticlesInProd(client, articles) {
     }
 
     const passed = errors.length === 0;
+    const wpId = article.wp_id ?? article.wpId ?? null;
     results.push({
-      wp_id: article.wp_id,
+      wp_id: wpId,
+      wpId,
       slug: article.slug,
       documentId: doc?.documentId || null,
       publishedAt: doc?.publishedAt || null,
@@ -1017,24 +1058,40 @@ function syncCineInventory(verifiedResults) {
   const byWpId = new Map();
   const bySlug = new Map();
   for (const item of inventory.articles || []) {
-    byWpId.set(item.wp_id, item);
-    bySlug.set(item.slug, item);
+    const itemWpId = item.wp_id ?? item.wpId;
+    if (itemWpId !== undefined && itemWpId !== null) {
+      byWpId.set(itemWpId, item);
+    }
+    if (item.slug) {
+      bySlug.set(item.slug, item);
+    }
   }
 
   const migratedAt = new Date().toISOString();
   let updatedCount = 0;
+  let unmatchedCount = 0;
 
   for (const r of verifiedResults) {
     if (!r.passed || !r.documentId) continue;
-    const entry = byWpId.get(r.wp_id) || bySlug.get(r.slug);
+    const rWpId = r.wp_id ?? r.wpId;
+    const entry =
+      (rWpId !== undefined && rWpId !== null ? byWpId.get(rWpId) : null) ||
+      (r.slug ? bySlug.get(r.slug) : null);
     if (!entry) {
-      console.warn(`WARNING: Verified article #${r.wp_id} (${r.slug}) not found in cine-inventory.json`);
+      unmatchedCount++;
       continue;
     }
     entry.migrated = true;
     entry.strapiDocumentId = r.documentId;
     entry.migratedAt = migratedAt;
     updatedCount++;
+  }
+
+  if (updatedCount === 0) {
+    console.log(
+      `\nSkipping ${path.relative(REPO_ROOT, INVENTORY_PATH)} sync: 0 verified article(s) matched entries in cine-inventory.json.`
+    );
+    return 0;
   }
 
   // Keep summary counts consistent with articles array
@@ -1048,17 +1105,22 @@ function syncCineInventory(verifiedResults) {
   fs.writeFileSync(tmpPath, `${JSON.stringify(inventory, null, 2)}\n`, 'utf8');
   fs.renameSync(tmpPath, INVENTORY_PATH);
 
-  console.log(`\nSynced ${updatedCount} verified article(s) to ${path.relative(REPO_ROOT, INVENTORY_PATH)}.`);
+  console.log(
+    `\nSynced ${updatedCount} verified article(s) to ${path.relative(REPO_ROOT, INVENTORY_PATH)}` +
+      (unmatchedCount > 0 ? ` (${unmatchedCount} article(s) not in cine-inventory.json skipped).` : '.')
+  );
   console.log(`Run \`node cms/scripts/render-cine-tracker.js\` to refresh project/content-migration-cine.md.`);
   return updatedCount;
 }
 
 // ---------- Live Push Pipeline ----------
 
-async function runLivePush(client, batchData, articles, args) {
+async function runLivePush(client, batchData, articles, args, batchPath) {
+  const batchLabel = batchData.batch || path.basename(batchPath);
   console.log(`\n================ LIVE PUSH TO PRODUCTION STRAPI ================`);
   console.log(`Target Prod URL: ${client.baseUrl}`);
-  console.log(`Batch:           ${batchData.batch} (${articles.length} article(s))`);
+  console.log(`Batch:           ${batchLabel} (${articles.length} article(s))`);
+  console.log(`Source File:     ${path.relative(REPO_ROOT, batchPath)}`);
   console.log(`Skip existing:   ${args.skipExisting ? 'yes' : 'no'}`);
   console.log(
     `Note:            Original WordPress dates are persisted to the custom 'date' field (independent of Strapi's system publishedAt).\n`
@@ -1075,9 +1137,8 @@ async function runLivePush(client, batchData, articles, args) {
   }
   console.log(`  Loaded ${categoryCache.size} existing category/tag entries.`);
 
-  // Ensure every needed category + tag across the batch exists in production
+  // Ensure every needed category + tag (including each article's mainCategorySlug) exists in production
   const neededTaxonomies = new Map();
-  neededTaxonomies.set('cine', { name: 'Cine', slug: 'cine' });
   for (const article of articles) {
     for (const item of buildMergedCategoriesForArticle(article)) {
       const key = item.slug.toLowerCase();
@@ -1123,9 +1184,14 @@ async function runLivePush(client, batchData, articles, args) {
   }
   console.log(`  Categories ready: ${neededTaxonomies.size} required (${createdCatCount} newly created).`);
 
-  const cineCategory = categoryCache.get('cine');
-  if (!cineCategory?.documentId) {
-    throw new Error(`Critical: "cine" category not found or failed to create in production Strapi.`);
+  for (const article of articles) {
+    const expectedMainCatSlug = getExpectedMainCategorySlug(article);
+    const mainCat = categoryCache.get(expectedMainCatSlug.toLowerCase());
+    if (!mainCat?.documentId) {
+      throw new Error(
+        `Critical: mainCategory "${expectedMainCatSlug}" for article "${article.slug}" not found or failed to create in production Strapi.`
+      );
+    }
   }
 
   // 2. Pre-load authors into cache: nameLower -> author
@@ -1205,7 +1271,11 @@ async function runLivePush(client, batchData, articles, args) {
 
   for (let i = 0; i < articles.length; i++) {
     const article = articles[i];
-    console.log(`\n[${i + 1}/${articles.length}] WP #${article.wp_id}: "${article.title}" (${article.slug})`);
+    const wpId = article.wp_id ?? article.wpId ?? 'N/A';
+    const expectedMainCatSlug = getExpectedMainCategorySlug(article);
+    console.log(
+      `\n[${i + 1}/${articles.length}] WP #${wpId}: "${article.title}" (${article.slug}) [mainCategory=${expectedMainCatSlug}]`
+    );
 
     // Check existing article
     const existingArticle = await client.findArticleBySlug(article.slug);
@@ -1214,7 +1284,7 @@ async function runLivePush(client, batchData, articles, args) {
         `  -> SKIPPED (--skip-existing): already exists [docId=${existingArticle.doc.documentId}, status=${existingArticle.status}]`
       );
       pushOutcomes.push({
-        wp_id: article.wp_id,
+        wp_id: article.wp_id ?? article.wpId ?? null,
         slug: article.slug,
         action: 'skipped',
         documentId: existingArticle.doc.documentId,
@@ -1257,8 +1327,12 @@ async function runLivePush(client, batchData, articles, args) {
     // 4c. Substitute {{INLINE_IMAGE:<filename>}} tokens with exact live URLs
     const resolvedBlocks = resolveArticleBlocks(article, inlineUrlMap);
 
-    // 4d. Resolve author & combined categories+tags documentIds
+    // 4d. Resolve author, mainCategory, & combined categories+tags documentIds
     const authorDoc = await ensureAuthor(article.author);
+    const mainCategoryDoc = categoryCache.get(expectedMainCatSlug.toLowerCase());
+    if (!mainCategoryDoc?.documentId) {
+      throw new Error(`Missing cached mainCategory documentId for "${expectedMainCatSlug}"`);
+    }
     const mergedCats = buildMergedCategoriesForArticle(article);
     const categoryDocIds = mergedCats.map((c) => {
       const cached = categoryCache.get(c.slug.toLowerCase());
@@ -1272,7 +1346,7 @@ async function runLivePush(client, batchData, articles, args) {
     const payload = buildStrapiArticlePayload(article, {
       coverId: coverFile ? coverFile.id : null,
       authorDocumentId: authorDoc.documentId,
-      cineDocumentId: cineCategory.documentId,
+      mainCategoryDocumentId: mainCategoryDoc.documentId,
       categoryDocumentIds: categoryDocIds,
       blocks: resolvedBlocks,
     });
@@ -1302,11 +1376,11 @@ async function runLivePush(client, batchData, articles, args) {
     console.log(
       `  -> ${action.toUpperCase()} & PUBLISHED: docId=${savedDoc.documentId} | ` +
         `date=${savedDoc.date || payload.data.date || 'N/A'} | ` +
-        `mainCategory=cine | categories=${categoryDocIds.length} | blocks=${resolvedBlocks.length}`
+        `mainCategory=${expectedMainCatSlug} | categories=${categoryDocIds.length} | blocks=${resolvedBlocks.length}`
     );
 
     pushOutcomes.push({
-      wp_id: article.wp_id,
+      wp_id: article.wp_id ?? article.wpId ?? null,
       slug: article.slug,
       action,
       documentId: savedDoc.documentId,
@@ -1337,26 +1411,46 @@ async function runLivePush(client, batchData, articles, args) {
 
 // ---------- Main Entry Point ----------
 
+function resolveBatchFilePath(fileArg) {
+  if (path.isAbsolute(fileArg)) return fileArg;
+  const fromCwd = path.resolve(process.cwd(), fileArg);
+  if (fs.existsSync(fromCwd)) return fromCwd;
+  const fromRepoRoot = path.resolve(REPO_ROOT, fileArg);
+  if (fs.existsSync(fromRepoRoot)) return fromRepoRoot;
+  return fromCwd;
+}
+
 async function main() {
   const args = parseArgs(process.argv);
   if (args.help) {
     printUsage();
     process.exit(0);
   }
-  if (!args.batch) {
+  if (args.batch && args.file) {
     printUsage();
-    throw new Error('Missing required flag: --batch=<N>');
+    throw new Error('Cannot specify both --batch=<N> and --file=<path>. Choose one.');
+  }
+  if (!args.batch && !args.file) {
+    printUsage();
+    throw new Error('Missing required flag: --batch=<N> or --file=<path>');
   }
 
   const config = loadConfig(args);
-  const batchPadded = String(args.batch).padStart(2, '0');
-  const batchPath = path.join(BATCHES_DIR, `batch-${batchPadded}.json`);
-
-  if (!fs.existsSync(batchPath)) {
-    throw new Error(
-      `Batch file not found: ${batchPath}\n` +
-        `Run \`node cms/scripts/extract-cine-batch.js --batch=${args.batch}\` first.`
-    );
+  let batchPath;
+  if (args.file) {
+    batchPath = resolveBatchFilePath(args.file);
+    if (!fs.existsSync(batchPath)) {
+      throw new Error(`Batch file not found: ${batchPath}`);
+    }
+  } else {
+    const batchPadded = String(args.batch).padStart(2, '0');
+    batchPath = path.join(BATCHES_DIR, `batch-${batchPadded}.json`);
+    if (!fs.existsSync(batchPath)) {
+      throw new Error(
+        `Batch file not found: ${batchPath}\n` +
+          `Run \`node cms/scripts/extract-cine-batch.js --batch=${args.batch}\` first.`
+      );
+    }
   }
 
   const batchData = JSON.parse(fs.readFileSync(batchPath, 'utf8'));
@@ -1376,7 +1470,7 @@ async function main() {
   }
 
   if (args.dryRun) {
-    runDryRun(batchData, articles, config);
+    runDryRun(batchData, articles, config, batchPath);
     return;
   }
 
@@ -1395,7 +1489,7 @@ async function main() {
     return;
   }
 
-  await runLivePush(client, batchData, articles, args);
+  await runLivePush(client, batchData, articles, args, batchPath);
 }
 
 main().catch((err) => {
