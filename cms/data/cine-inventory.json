@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-03T13:36:33.073Z",
+  "generatedAt": "2026-12-16T19:20:28.000Z",
   "source": "https://elian.neftis.tv/wp-json/wp/v2/",
   "strapiProductionUrl": "https://geek-pop-cms-jnhshd7swa-uc.a.run.app/api",
   "summary": {
-    "totalWpPublishedPosts": 557,
-    "totalWpPostsReportedByHeader": 557,
+    "totalWpPublishedPosts": 564,
+    "totalWpPostsReportedByHeader": 564,
     "urlPrefixBreakdown": {
-      "cine": 329,
-      "cultura-pop": 173,
+      "cine": 335,
+      "cultura-pop": 174,
       "podcast": 24,
       "teatro": 1,
       "videojuegos": 14,
@@ -15,7 +15,7 @@
       "resenas": 10,
       "comics": 1
     },
-    "totalCineUrlPosts": 329,
+    "totalCineUrlPosts": 335,
     "nestedCineUrlPostsCount": 0,
     "nestedCineUrlExamples": [],
     "cineCategoryWithDifferentUrlCount": 47,
@@ -186,9 +186,9 @@
         "title": "Zona Cero: un desgaste natural"
       }
     ],
-    "alreadyMigratedCineCount": 329,
+    "alreadyMigratedCineCount": 335,
     "unmigratedCineCount": 0,
-    "totalUnmigratedBatchesOf10": 32,
+    "totalUnmigratedBatchesOf10": 33,
     "unmigratedYearBreakdown": {
       "2018": 3,
       "2019": 31,
@@ -234,7 +234,8 @@
       "Batch 29": 10,
       "Batch 30": 10,
       "Batch 31": 10,
-      "Batch 32": 9
+      "Batch 32": 9,
+      "Batch 33": 6
     }
   },
   "unmigratedTaxonomies": {
@@ -36026,6 +36027,560 @@
       "featured_media": 1264,
       "strapiDocumentId": "s2gkbqdkuzu3ropen6vp5lch",
       "migratedAt": "2026-12-10T18:38:21.699Z"
+    },
+    {
+      "wp_id": 15517,
+      "slug": "los-juegos-del-hambre-amanecer-en-la-cosecha",
+      "title": "Los juegos del hambre: Amanecer en la cosecha – Pasado que duele",
+      "link": "https://elian.neftis.tv/cine/los-juegos-del-hambre-amanecer-en-la-cosecha/",
+      "publishedAt": "2026-11-23T16:00:00.000Z",
+      "date_local": "2026-11-23T13:00:00",
+      "date_gmt": "2026-11-23T16:00:00",
+      "migrated": true,
+      "status": "DONE",
+      "in_latest_10_json": false,
+      "batch": "Batch 33",
+      "author": {
+        "id": 1,
+        "name": "Elian Aguilar"
+      },
+      "categories": [
+        {
+          "id": 48,
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "id": 50,
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "id": 2712,
+          "name": "Ben Wang",
+          "slug": "ben-wang"
+        },
+        {
+          "id": 2780,
+          "name": "Elle Fanning",
+          "slug": "elle-fanning-2"
+        },
+        {
+          "id": 2709,
+          "name": "Francis Lawrence",
+          "slug": "francis-lawrence"
+        },
+        {
+          "name": "glenn close",
+          "slug": "glenn-close"
+        },
+        {
+          "name": "Jennifer Lawrence",
+          "slug": "jennifer-lawrence"
+        },
+        {
+          "id": 1143,
+          "name": "Jesse Plemons",
+          "slug": "jesse-plemons"
+        },
+        {
+          "name": "Joseph Zada",
+          "slug": "joseph-zada"
+        },
+        {
+          "id": 70,
+          "name": "Josh Hutcherson",
+          "slug": "josh-hutcherson"
+        },
+        {
+          "name": "Kelvin Harrison Jr.",
+          "slug": "kelvin-harrison-jr"
+        },
+        {
+          "id": 1692,
+          "name": "Kieran Culkin",
+          "slug": "kieran-culkin"
+        },
+        {
+          "name": "Los juegos del hambre",
+          "slug": "los-juegos-del-hambre"
+        },
+        {
+          "name": "Los juegos del hambre: Amanecer en la cosecha",
+          "slug": "los-juegos-del-hambre-amanecer-en-la-cosecha"
+        },
+        {
+          "name": "Maya Hawke",
+          "slug": "maya-hawke"
+        },
+        {
+          "id": 1971,
+          "name": "Mckenna Grace",
+          "slug": "mckenna-grace"
+        },
+        {
+          "id": 2440,
+          "name": "Ralph Fiennes",
+          "slug": "ralph-fiennes"
+        },
+        {
+          "name": "The Hunger Games",
+          "slug": "the-hunger-games"
+        },
+        {
+          "name": "The Hunger Games: Sunrise on the Reaping",
+          "slug": "the-hunger-games-sunrise-on-the-reaping"
+        },
+        {
+          "name": "Whitney Peak",
+          "slug": "whitney-peak"
+        },
+        {
+          "id": 1084,
+          "name": "woody harrelson",
+          "slug": "woody-harrelson"
+        }
+      ],
+      "featured_media": null,
+      "strapiDocumentId": "ikr58cx1ybs2drvus7z1wz03",
+      "migratedAt": "2026-12-16T19:20:28.000Z"
+    },
+    {
+      "wp_id": 15512,
+      "slug": "yo-soy-rocky-stallone-farelly-ippolito",
+      "title": "Yo soy Rocky: el peso de seguir los sueños",
+      "link": "https://elian.neftis.tv/cine/yo-soy-rocky-stallone-farelly-ippolito/",
+      "publishedAt": "2026-11-17T15:00:00.000Z",
+      "date_local": "2026-11-17T12:00:00",
+      "date_gmt": "2026-11-17T15:00:00",
+      "migrated": true,
+      "status": "DONE",
+      "in_latest_10_json": false,
+      "batch": "Batch 33",
+      "author": {
+        "id": 1,
+        "name": "Elian Aguilar"
+      },
+      "categories": [
+        {
+          "id": 48,
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "id": 50,
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "AnnaSophia Robb",
+          "slug": "annasophia-robb"
+        },
+        {
+          "name": "Anthony Ippolito",
+          "slug": "anthony-ippolito"
+        },
+        {
+          "name": "Erik Palladino",
+          "slug": "erik-palladino"
+        },
+        {
+          "name": "I play Rocky",
+          "slug": "i-play-rocky"
+        },
+        {
+          "name": "Jay Duplass",
+          "slug": "jay-duplass"
+        },
+        {
+          "name": "Kiki Seto",
+          "slug": "kiki-seto"
+        },
+        {
+          "name": "Matt Dillon",
+          "slug": "matt-dillon"
+        },
+        {
+          "id": 437,
+          "name": "peter farrelly",
+          "slug": "peter-farrelly"
+        },
+        {
+          "name": "PJ Byrne",
+          "slug": "pj-byrne"
+        },
+        {
+          "name": "Robert Morgan",
+          "slug": "robert-morgan"
+        },
+        {
+          "name": "Rocky",
+          "slug": "rocky"
+        },
+        {
+          "id": 378,
+          "name": "Rocky Balboa",
+          "slug": "rocky-balboa"
+        },
+        {
+          "name": "Stephan James",
+          "slug": "stephan-james"
+        },
+        {
+          "id": 991,
+          "name": "Sylvester Stallone",
+          "slug": "sylvester-stallone"
+        },
+        {
+          "name": "Toby Kebbell",
+          "slug": "toby-kebbell"
+        },
+        {
+          "name": "Tracy Letts",
+          "slug": "tracy-letts"
+        },
+        {
+          "name": "Yo soy Rocky",
+          "slug": "yo-soy-rocky"
+        }
+      ],
+      "featured_media": null,
+      "strapiDocumentId": "oikc9hghv9k7oyzvzncz23c7",
+      "migratedAt": "2026-12-16T19:20:28.000Z"
+    },
+    {
+      "wp_id": 15499,
+      "slug": "godzilla-minus-zero-kaijus-takashi-yamazaki",
+      "title": "Godzilla Minus Zero: lucha de gigantes",
+      "link": "https://elian.neftis.tv/cine/godzilla-minus-zero-kaijus-takashi-yamazaki/",
+      "publishedAt": "2026-11-06T14:00:56.000Z",
+      "date_local": "2026-11-06T11:00:56",
+      "date_gmt": "2026-11-06T14:00:56",
+      "migrated": true,
+      "status": "DONE",
+      "in_latest_10_json": false,
+      "batch": "Batch 33",
+      "author": {
+        "id": 1,
+        "name": "Elian Aguilar"
+      },
+      "categories": [
+        {
+          "id": 48,
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "id": 50,
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "id": 576,
+          "name": "godzilla",
+          "slug": "godzilla"
+        },
+        {
+          "name": "Godzilla Minus Zero",
+          "slug": "godzilla-minus-zero"
+        },
+        {
+          "id": 62,
+          "name": "kaijus",
+          "slug": "kaijus"
+        },
+        {
+          "name": "Takashi Yamazaki",
+          "slug": "takashi-yamazaki"
+        }
+      ],
+      "featured_media": null,
+      "strapiDocumentId": "j1liy2g2luermvixmkfpz4kt",
+      "migratedAt": "2026-12-16T19:20:28.000Z"
+    },
+    {
+      "wp_id": 15495,
+      "slug": "clayface-terror-dc-comics-batman-rhys-harries",
+      "title": "Clayface: terror superheroíco",
+      "link": "https://elian.neftis.tv/cine/clayface-terror-dc-comics-batman-rhys-harries/",
+      "publishedAt": "2026-10-28T15:00:00.000Z",
+      "date_local": "2026-10-28T12:00:00",
+      "date_gmt": "2026-10-28T15:00:00",
+      "migrated": true,
+      "status": "DONE",
+      "in_latest_10_json": false,
+      "batch": "Batch 33",
+      "author": {
+        "id": 1,
+        "name": "Elian Aguilar"
+      },
+      "categories": [
+        {
+          "id": 48,
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "id": 50,
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Clayface",
+          "slug": "clayface"
+        },
+        {
+          "name": "David Dencik",
+          "slug": "david-dencik"
+        },
+        {
+          "id": 279,
+          "name": "dc",
+          "slug": "dc"
+        },
+        {
+          "name": "dc comic",
+          "slug": "dc-comic"
+        },
+        {
+          "id": 280,
+          "name": "dc comics",
+          "slug": "dc-comics"
+        },
+        {
+          "name": "Eddie Marsan",
+          "slug": "eddie-marsan"
+        },
+        {
+          "id": 694,
+          "name": "james gunn",
+          "slug": "james-gunn"
+        },
+        {
+          "name": "James Watkins",
+          "slug": "james-watkins"
+        },
+        {
+          "name": "Joshua James",
+          "slug": "joshua-james"
+        },
+        {
+          "name": "Max Minghella",
+          "slug": "max-minghella"
+        },
+        {
+          "id": 1066,
+          "name": "mike flanagan",
+          "slug": "mike-flanagan"
+        },
+        {
+          "name": "Nancy Carroll",
+          "slug": "nancy-carroll"
+        },
+        {
+          "id": 2268,
+          "name": "Naomi Ackie",
+          "slug": "naomi-ackie"
+        },
+        {
+          "id": 534,
+          "name": "superheroes",
+          "slug": "superheroes"
+        },
+        {
+          "id": 37,
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "Tom Rhys Harries",
+          "slug": "tom-rhys-harries"
+        }
+      ],
+      "featured_media": null,
+      "strapiDocumentId": "pppq7d7o8lk7t0g89s25aslg",
+      "migratedAt": "2026-12-16T19:20:28.000Z"
+    },
+    {
+      "wp_id": 15492,
+      "slug": "quiero-tu-sexo-wilde-hoffman-araki",
+      "title": "Quiero tu sexo: juego de roles",
+      "link": "https://elian.neftis.tv/cine/quiero-tu-sexo-wilde-hoffman-araki/",
+      "publishedAt": "2026-10-21T14:00:00.000Z",
+      "date_local": "2026-10-21T11:00:00",
+      "date_gmt": "2026-10-21T14:00:00",
+      "migrated": true,
+      "status": "DONE",
+      "in_latest_10_json": false,
+      "batch": "Batch 33",
+      "author": {
+        "id": 1,
+        "name": "Elian Aguilar"
+      },
+      "categories": [
+        {
+          "id": 48,
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "id": 50,
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "id": 2713,
+          "name": "Cooper Hoffman",
+          "slug": "cooper-hoffman"
+        },
+        {
+          "name": "Gregg Araki",
+          "slug": "gregg-araki"
+        },
+        {
+          "name": "I want your sex",
+          "slug": "i-want-your-sex"
+        },
+        {
+          "id": 1386,
+          "name": "Olivia Wilde",
+          "slug": "olivia-wilde"
+        },
+        {
+          "name": "Quiero tu sexo",
+          "slug": "quiero-tu-sexo"
+        }
+      ],
+      "featured_media": null,
+      "strapiDocumentId": "iplnf8n31sqv43d9zh3u5fgd",
+      "migratedAt": "2026-12-16T19:20:28.000Z"
+    },
+    {
+      "wp_id": 15489,
+      "slug": "street-fighter-noah-centineo-capcom",
+      "title": "Street Fighter: Sin miedo al ridículo",
+      "link": "https://elian.neftis.tv/cine/street-fighter-noah-centineo-capcom/",
+      "publishedAt": "2026-10-16T16:00:00.000Z",
+      "date_local": "2026-10-16T13:00:00",
+      "date_gmt": "2026-10-16T16:00:00",
+      "migrated": true,
+      "status": "DONE",
+      "in_latest_10_json": false,
+      "batch": "Batch 33",
+      "author": {
+        "id": 1,
+        "name": "Elian Aguilar"
+      },
+      "categories": [
+        {
+          "id": 48,
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "id": 50,
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Alexander Volkanovski",
+          "slug": "alexander-volkanovski"
+        },
+        {
+          "name": "Andrew Koji",
+          "slug": "andrew-koji"
+        },
+        {
+          "name": "Andrew Schulz",
+          "slug": "andrew-schulz"
+        },
+        {
+          "name": "Callina Liang",
+          "slug": "callina-liang"
+        },
+        {
+          "name": "capcom",
+          "slug": "capcom"
+        },
+        {
+          "name": "Cody Rhodes",
+          "slug": "cody-rhodes"
+        },
+        {
+          "name": "Curtis “50 Cent” Jackson",
+          "slug": "curtis-50-cent-jackson"
+        },
+        {
+          "id": 989,
+          "name": "David Dastmalchian",
+          "slug": "david-dastmalchian"
+        },
+        {
+          "name": "Eric André",
+          "slug": "eric-andre"
+        },
+        {
+          "name": "Hirooki Goto",
+          "slug": "hirooki-goto"
+        },
+        {
+          "id": 766,
+          "name": "jason momoa",
+          "slug": "jason-momoa"
+        },
+        {
+          "name": "Joe \"Roman Reigns\" Anoai",
+          "slug": "joe-roman-reigns-anoai"
+        },
+        {
+          "name": "Kitao Sakurai",
+          "slug": "kitao-sakurai"
+        },
+        {
+          "name": "Noah Centineo",
+          "slug": "noah-centineo"
+        },
+        {
+          "name": "Olivier Richters",
+          "slug": "olivier-richters"
+        },
+        {
+          "name": "Orville Peck",
+          "slug": "orville-peck"
+        },
+        {
+          "name": "Rayna Vallandingham",
+          "slug": "rayna-vallandingham"
+        },
+        {
+          "name": "street fighter",
+          "slug": "street-fighter"
+        },
+        {
+          "id": 2511,
+          "name": "videojuegos",
+          "slug": "videojuegos"
+        },
+        {
+          "name": "Vidyut Jammwal",
+          "slug": "vidyut-jammwal"
+        }
+      ],
+      "featured_media": null,
+      "strapiDocumentId": "rfpjhzrf4b6u2a2mirds7lyh",
+      "migratedAt": "2026-12-16T19:20:28.000Z"
     }
   ]
 }

@@ -1,0 +1,946 @@
+{
+  "batch": "Batch 33",
+  "batchNumber": 33,
+  "generatedAt": "2026-12-16T19:14:28.072Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-33",
+  "articleCount": 6,
+  "articles": [
+    {
+      "wp_id": 15517,
+      "title": "Los juegos del hambre: Amanecer en la cosecha – Pasado que duele",
+      "slug": "los-juegos-del-hambre-amanecer-en-la-cosecha",
+      "originalUrl": "https://elian.neftis.tv/cine/los-juegos-del-hambre-amanecer-en-la-cosecha/",
+      "mainCategorySlug": "cine",
+      "publishedAt": "2026-11-23T16:00:00.000Z",
+      "createdAt": "2026-11-23T16:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Ben Wang",
+          "slug": "ben-wang"
+        },
+        {
+          "name": "Elle Fanning",
+          "slug": "elle-fanning-2"
+        },
+        {
+          "name": "Francis Lawrence",
+          "slug": "francis-lawrence"
+        },
+        {
+          "name": "glenn close",
+          "slug": "glenn-close"
+        },
+        {
+          "name": "Jennifer Lawrence",
+          "slug": "jennifer-lawrence"
+        },
+        {
+          "name": "Jesse Plemons",
+          "slug": "jesse-plemons"
+        },
+        {
+          "name": "Joseph Zada",
+          "slug": "joseph-zada"
+        },
+        {
+          "name": "Josh Hutcherson",
+          "slug": "josh-hutcherson"
+        },
+        {
+          "name": "Kelvin Harrison Jr.",
+          "slug": "kelvin-harrison-jr"
+        },
+        {
+          "name": "Kieran Culkin",
+          "slug": "kieran-culkin"
+        },
+        {
+          "name": "Los juegos del hambre",
+          "slug": "los-juegos-del-hambre"
+        },
+        {
+          "name": "Los juegos del hambre: Amanecer en la cosecha",
+          "slug": "los-juegos-del-hambre-amanecer-en-la-cosecha"
+        },
+        {
+          "name": "Maya Hawke",
+          "slug": "maya-hawke"
+        },
+        {
+          "name": "Mckenna Grace",
+          "slug": "mckenna-grace"
+        },
+        {
+          "name": "Ralph Fiennes",
+          "slug": "ralph-fiennes"
+        },
+        {
+          "name": "The Hunger Games",
+          "slug": "the-hunger-games"
+        },
+        {
+          "name": "The Hunger Games: Sunrise on the Reaping",
+          "slug": "the-hunger-games-sunrise-on-the-reaping"
+        },
+        {
+          "name": "Whitney Peak",
+          "slug": "whitney-peak"
+        },
+        {
+          "name": "woody harrelson",
+          "slug": "woody-harrelson"
+        }
+      ],
+      "description": "¿Otro spin-off de esta saga? Los juegos del hambre: Amanecer en la cosecha conecta con lo que hizo grande a esta franquicia, a la vez que despide a lo grande a la «trilogía» original con una coda que cierra un círculo. Preparen sus corazones y ármense para la revolución.",
+      "cover": {
+        "filename": "los-juegos-del-hambre-amanecer-en-la-cosecha-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-33/los-juegos-del-hambre-amanecer-en-la-cosecha-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/los-juegos-del-hambre-amanecer-en-la-cosecha-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/los-juegos-del-hambre-amanecer-en-la-cosecha-thumbnail.jpg",
+        "alt": "",
+        "bytes": 112219
+      },
+      "inlineImages": [
+        {
+          "filename": "los-juegos-del-hambre-amanecer-en-la-cosecha-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/los-juegos-del-hambre-amanecer-en-la-cosecha-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/los-juegos-del-hambre-amanecer-en-la-cosecha-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/los-juegos-del-hambre-amanecer-en-la-cosecha-01-1024x576.jpg",
+          "bytes": 138928
+        },
+        {
+          "filename": "los-juegos-del-hambre-amanecer-en-la-cosecha-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/los-juegos-del-hambre-amanecer-en-la-cosecha-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/los-juegos-del-hambre-amanecer-en-la-cosecha-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/los-juegos-del-hambre-amanecer-en-la-cosecha-02-1024x576.jpg",
+          "bytes": 70240
+        },
+        {
+          "filename": "los-juegos-del-hambre-amanecer-en-la-cosecha-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/los-juegos-del-hambre-amanecer-en-la-cosecha-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/los-juegos-del-hambre-amanecer-en-la-cosecha-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/los-juegos-del-hambre-amanecer-en-la-cosecha-03-1024x576.jpg",
+          "bytes": 60250
+        },
+        {
+          "filename": "los-juegos-del-hambre-amanecer-en-la-cosecha-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/los-juegos-del-hambre-amanecer-en-la-cosecha-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/los-juegos-del-hambre-amanecer-en-la-cosecha-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/los-juegos-del-hambre-amanecer-en-la-cosecha-04-1024x576.jpg",
+          "bytes": 79099
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Se expande el universo de Hunger Games\n\n¿Otro spin-off de esta saga? ***Los juegos del hambre: Amanecer en la cosecha*** conecta con lo que hizo grande a esta franquicia, a la vez que despide a lo grande a la «trilogía» original con una coda que cierra un círculo. Preparen sus corazones y ármense para la revolución.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El film se sitúa 24 años antes de los acontecimientos protagonizados por Katniss Everdeen y muestra a Haymitch cuando todavía es un joven del Distrito 12. Antes de convertirse en el mentor de Katniss y Peeta que los espectadores conocieron en la saga original, deberá sobrevivir a una edición especialmente brutal de los Juegos, marcada por el llamado Segundo Vasallaje de los Veinticinco."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Estos tiempos franquiciales son oscuros, pero a veces se vislumbra un atisbo de luz. *Los juegos del hambre* fue la única saga del tipo *Young Adul*t que sobrevivió cuando estallaron en la pantalla grande: historias distópicas, protagonizadas por adolescentes o jóvenes *hot*, que terminaban siempre teniendo cosas de ciencia ficción y una pizca de sentimiento petardista. Con sus tres dedos dirigidos al cielo, se impuso ante las demás.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/los-juegos-del-hambre-amanecer-en-la-cosecha-01-1024x576.jpg)\n\nMientras otras sagas ni siquiera podían finalizar (te estoy mirando a vos, *Divergente*), *The Hunger Games* cerró a lo grande estrenando cuatro películas de su trilogía original, y luego un spin-off que explicaba el origen del villano principal. ¿Se podría haber quedado ahí? Si. Pero si lo analizamos por su *animal spirit*, ***Los juegos del hambre: Amanecer en la cosecha*** era necesaria.\n\nLa saga habla de cómo el poder normaliza y convierte en show un genocidio a menores con la justificación de «ustedes se me rebelaron, así que ustedes tienen la culpa». Un *gaslighting* gigante como una casa, una fotografía de los tiempos modernos. Con la saga original vimos como esa rebelión finalmente triunfaba, y en la precuela cómo los deseos de libertad del villano se volvían oscuros y dictatoriales. ¿Pero cómo se gestó todo para que terminara explotando en **Katniss** tomando el Capitolio?\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/los-juegos-del-hambre-amanecer-en-la-cosecha-02-1024x576.jpg)\n\nAcá vemos a **Joseph Zada** como **Haymitch Abernathy** (el papel que interpretó **Woody Harrelson** en la saga original), 24 años antes, explicando porqué se volvió un cínico alcohólico. **Ralph Fiennes** como el **Presidente Coriolanus Snow** representa al poder -en una interpretación algo diferente al original-, mientras que **Jesse Plemons** reemplaza al gran **Philip Seymour Hoffman** como **Plutarch Heavensbee**, el arquitecto del caos, el prestidigitador de la revolución.\n\nCada uno de los actores que representan las versiones jóvenes de sus personajes lo hacen con humanidad y efectividad, re-interpretando con ello también otro momento de la historia. Acá se ve el inicio del estallido, mientras que en la original todo estaba a punto de estallar. El arte, los peinados y el vestuario siguen siendo una marca de estilo de la saga, llenando los ojos de colores y exageración.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/los-juegos-del-hambre-amanecer-en-la-cosecha-03-1024x576.jpg)\n\nY todo parece rimar porque detrás de la cámara está **Francis Lawrence**, el mismo director de toda la franquicia, permitiendo una búsqueda y visión consistente y constante. Además de lo realizativo, la música sigue siendo un factor importante que viste de gala recurrentemente lo que sucede, y dándole una tónica *videoclipera* por lo bajo que se agradece.\n\nQuizás lo más criticable sea la sobre-población de personajes, porque al ser el festejo 50, se multiplican por dos los tributos de cada sector, haciendo que sea imposible concentrarse en todos. Algo similar a lo que sucede con las últimas películas de *Marvel*. A veces, concentrarse en menos, ayuda a construir mejor todo el universo, como bien nos enseñó **Denis Villeneuve** en *Dune*.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/los-juegos-del-hambre-amanecer-en-la-cosecha-04-1024x576.jpg)\n\n***Los juegos del hambre: Amanecer en la cosecha*** no se detiene un segundo, siempre está pasando algo, y el peligro se siente real y cercano. Pero quizás lo más fuerte de su esencia se evidencia hacia el final del metraje, cuando los tres protagonistas de la saga retoman sus papeles para cerrar el círculo aprovechando lo contado en esta precuela. Algo que se criticó como *spoiler* cuando los actores lo salieron a contar antes del estreno, pero que se siente completamente natural con lo que se narra.\n\nLa idea de liberación y lucha contra la servidumbre del poder, en un estado que constantemente busca adoctrinar y/o amansar con los medios, el entretenimiento y demás se siente como una contradicción en sí misma. Se puede ver de esa forma, pero con historias como estas algunos van a pensarlo dos veces y dejar de normalizar ciertas cosas… y así se gesta una revolución."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Se expande el universo de Hunger Games\n\n¿Otro spin-off de esta saga? ***Los juegos del hambre: Amanecer en la cosecha*** conecta con lo que hizo grande a esta franquicia, a la vez que despide a lo grande a la «trilogía» original con una coda que cierra un círculo. Preparen sus corazones y ármense para la revolución.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El film se sitúa 24 años antes de los acontecimientos protagonizados por Katniss Everdeen y muestra a Haymitch cuando todavía es un joven del Distrito 12. Antes de convertirse en el mentor de Katniss y Peeta que los espectadores conocieron en la saga original, deberá sobrevivir a una edición especialmente brutal de los Juegos, marcada por el llamado Segundo Vasallaje de los Veinticinco."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Estos tiempos franquiciales son oscuros, pero a veces se vislumbra un atisbo de luz. *Los juegos del hambre* fue la única saga del tipo *Young Adul*t que sobrevivió cuando estallaron en la pantalla grande: historias distópicas, protagonizadas por adolescentes o jóvenes *hot*, que terminaban siempre teniendo cosas de ciencia ficción y una pizca de sentimiento petardista. Con sus tres dedos dirigidos al cielo, se impuso ante las demás.\n\n![]({{INLINE_IMAGE:los-juegos-del-hambre-amanecer-en-la-cosecha-01-1024x576.jpg}})\n\nMientras otras sagas ni siquiera podían finalizar (te estoy mirando a vos, *Divergente*), *The Hunger Games* cerró a lo grande estrenando cuatro películas de su trilogía original, y luego un spin-off que explicaba el origen del villano principal. ¿Se podría haber quedado ahí? Si. Pero si lo analizamos por su *animal spirit*, ***Los juegos del hambre: Amanecer en la cosecha*** era necesaria.\n\nLa saga habla de cómo el poder normaliza y convierte en show un genocidio a menores con la justificación de «ustedes se me rebelaron, así que ustedes tienen la culpa». Un *gaslighting* gigante como una casa, una fotografía de los tiempos modernos. Con la saga original vimos como esa rebelión finalmente triunfaba, y en la precuela cómo los deseos de libertad del villano se volvían oscuros y dictatoriales. ¿Pero cómo se gestó todo para que terminara explotando en **Katniss** tomando el Capitolio?\n\n![]({{INLINE_IMAGE:los-juegos-del-hambre-amanecer-en-la-cosecha-02-1024x576.jpg}})\n\nAcá vemos a **Joseph Zada** como **Haymitch Abernathy** (el papel que interpretó **Woody Harrelson** en la saga original), 24 años antes, explicando porqué se volvió un cínico alcohólico. **Ralph Fiennes** como el **Presidente Coriolanus Snow** representa al poder -en una interpretación algo diferente al original-, mientras que **Jesse Plemons** reemplaza al gran **Philip Seymour Hoffman** como **Plutarch Heavensbee**, el arquitecto del caos, el prestidigitador de la revolución.\n\nCada uno de los actores que representan las versiones jóvenes de sus personajes lo hacen con humanidad y efectividad, re-interpretando con ello también otro momento de la historia. Acá se ve el inicio del estallido, mientras que en la original todo estaba a punto de estallar. El arte, los peinados y el vestuario siguen siendo una marca de estilo de la saga, llenando los ojos de colores y exageración.\n\n![]({{INLINE_IMAGE:los-juegos-del-hambre-amanecer-en-la-cosecha-03-1024x576.jpg}})\n\nY todo parece rimar porque detrás de la cámara está **Francis Lawrence**, el mismo director de toda la franquicia, permitiendo una búsqueda y visión consistente y constante. Además de lo realizativo, la música sigue siendo un factor importante que viste de gala recurrentemente lo que sucede, y dándole una tónica *videoclipera* por lo bajo que se agradece.\n\nQuizás lo más criticable sea la sobre-población de personajes, porque al ser el festejo 50, se multiplican por dos los tributos de cada sector, haciendo que sea imposible concentrarse en todos. Algo similar a lo que sucede con las últimas películas de *Marvel*. A veces, concentrarse en menos, ayuda a construir mejor todo el universo, como bien nos enseñó **Denis Villeneuve** en *Dune*.\n\n![]({{INLINE_IMAGE:los-juegos-del-hambre-amanecer-en-la-cosecha-04-1024x576.jpg}})\n\n***Los juegos del hambre: Amanecer en la cosecha*** no se detiene un segundo, siempre está pasando algo, y el peligro se siente real y cercano. Pero quizás lo más fuerte de su esencia se evidencia hacia el final del metraje, cuando los tres protagonistas de la saga retoman sus papeles para cerrar el círculo aprovechando lo contado en esta precuela. Algo que se criticó como *spoiler* cuando los actores lo salieron a contar antes del estreno, pero que se siente completamente natural con lo que se narra.\n\nLa idea de liberación y lucha contra la servidumbre del poder, en un estado que constantemente busca adoctrinar y/o amansar con los medios, el entretenimiento y demás se siente como una contradicción en sí misma. Se puede ver de esa forma, pero con historias como estas algunos van a pensarlo dos veces y dejar de normalizar ciertas cosas… y así se gesta una revolución."
+        }
+      ]
+    },
+    {
+      "wp_id": 15512,
+      "title": "Yo soy Rocky: el peso de seguir los sueños",
+      "slug": "yo-soy-rocky-stallone-farelly-ippolito",
+      "originalUrl": "https://elian.neftis.tv/cine/yo-soy-rocky-stallone-farelly-ippolito/",
+      "mainCategorySlug": "cine",
+      "publishedAt": "2026-11-17T15:00:00.000Z",
+      "createdAt": "2026-11-17T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "AnnaSophia Robb",
+          "slug": "annasophia-robb"
+        },
+        {
+          "name": "Anthony Ippolito",
+          "slug": "anthony-ippolito"
+        },
+        {
+          "name": "Erik Palladino",
+          "slug": "erik-palladino"
+        },
+        {
+          "name": "I play Rocky",
+          "slug": "i-play-rocky"
+        },
+        {
+          "name": "Jay Duplass",
+          "slug": "jay-duplass"
+        },
+        {
+          "name": "Kiki Seto",
+          "slug": "kiki-seto"
+        },
+        {
+          "name": "Matt Dillon",
+          "slug": "matt-dillon"
+        },
+        {
+          "name": "peter farrelly",
+          "slug": "peter-farrelly"
+        },
+        {
+          "name": "PJ Byrne",
+          "slug": "pj-byrne"
+        },
+        {
+          "name": "Robert Morgan",
+          "slug": "robert-morgan"
+        },
+        {
+          "name": "Rocky",
+          "slug": "rocky"
+        },
+        {
+          "name": "Rocky Balboa",
+          "slug": "rocky-balboa"
+        },
+        {
+          "name": "Stephan James",
+          "slug": "stephan-james"
+        },
+        {
+          "name": "Sylvester Stallone",
+          "slug": "sylvester-stallone"
+        },
+        {
+          "name": "Toby Kebbell",
+          "slug": "toby-kebbell"
+        },
+        {
+          "name": "Tracy Letts",
+          "slug": "tracy-letts"
+        },
+        {
+          "name": "Yo soy Rocky",
+          "slug": "yo-soy-rocky"
+        }
+      ],
+      "description": "Rocky Balboa, el semental italiano, fue y sigue siendo uno de los clásicos más importantes del cine occidental. Un milagro absoluto, la consagración de un actor que hacía sus primeros trabajos frente a cámara y que terminó ganando el Oscar a mejor guion. Una historia que es todas las historias, Yo soy Rocky.",
+      "cover": {
+        "filename": "yo-soy-rocky-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-33/yo-soy-rocky-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/yo-soy-rocky-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/yo-soy-rocky-thumbnail.jpg",
+        "alt": "",
+        "bytes": 72710
+      },
+      "inlineImages": [
+        {
+          "filename": "yo-soy-rocky-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/yo-soy-rocky-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/yo-soy-rocky-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/yo-soy-rocky-01-1024x576.jpg",
+          "bytes": 95707
+        },
+        {
+          "filename": "yo-soy-rocky-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/yo-soy-rocky-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/yo-soy-rocky-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/yo-soy-rocky-02-1024x576.jpg",
+          "bytes": 86906
+        },
+        {
+          "filename": "yo-soy-rocky-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/yo-soy-rocky-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/yo-soy-rocky-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/yo-soy-rocky-03-1024x576.jpg",
+          "bytes": 122699
+        },
+        {
+          "filename": "yo-soy-rocky-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/yo-soy-rocky-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/yo-soy-rocky-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/yo-soy-rocky-04-1024x576.jpg",
+          "bytes": 64432
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La historia detrás de LA HISTORIA\n\nUna historia que es todas las historias, ***Yo soy Rocky***. **Rocky Balboa**, el semental italiano, fue y sigue siendo uno de los clásicos más importantes del cine occidental. Un milagro absoluto, la consagración de un actor que hacía sus primeros trabajos frente a cámara y que terminó ganando el Oscar a mejor guion.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La inspiradora historia detrás de «Rocky», un actor fracasado escribe la historia definitiva de un perdedor y debe luchar por su oportunidad de interpretar el papel de su vida: Rocky Balboa."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Algo que el cine de este lado del mundo fue perdiendo es la capacidad de generar un cambio positivo. Las historias cada vez son más oscuras, más épicas y gigantes… y en su estructura seminal buscan vender la continuación, por lo que todo tiende siempre a terminar mal. La inspiración como valor de contagio ha salido de gira y nunca regresó.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/yo-soy-rocky-01-1024x576.jpg)\n\n***Yo soy Rocky*** es un oasis en medio de ese caos, es la historia «real» de cómo **Sylvester Stallone** se paró frente a un sistema, y lo modificó para siempre. Una suerte de reconstrucción en los setenta, dónde aún el cine era ese espacio para soñar en grande, y también un recordatorio de que las cosas siguen siendo más o menos igual.\n\nDirigida por **Peter Farrelly** (sí, uno de los dos hermanos de esas comedias bizarras que te hicieron reír cuando eras más jóven) y protagonizada por un sorprendente **Anthony Ippolito** (que también hizo de **Al Pacino** en *The Offer*) que se parece tanto a Stallone que da miedo. Pero no sólo eso, el reparto se completa con **Stephan James, AnnaSophia Robb, Matt Dillon, PJ Byrne, Toby Kebbell, Tracy Letts, Erik Palladino, Jay Duplass, Kiki Seto** y **Robert Morgan**, todo un elenco lleno de corazón y humanidad.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/yo-soy-rocky-02-1024x576.jpg)\n\nHumanidad es la palabra clave en ***Yo soy Rocky*** (que en el original sería más un «Yo hago de Rocky», que es la frase que usa muchísimo para no vender su guion), en tiempos de IA y guiones que se parecen todo el tiempo, una historia basada en hechos reales tan cargada de verdad y momentos cercanos, se convierte en una pieza de resistencia coyuntural. Y eso sin contar lo que significa para los que aman hacer cine, si no saliste de la sala con ganas de filmar algo, se ha perdido una parte de tu alma.\n\nEl protagonista pasa por todo: duerme en la calle, hace cine erótico, trabaja a destajo, vende a su perro para alimentar a su familia… cada una de las situaciones, que parecen un golpe bajo tras otro, se resignifican cuando constatás que son cosas que realmente ocurrieron. Y van construyendo el espíritu del film, que no termina mostrando TODO el rodaje del clásico, sino que se detiene en los momentos que pueden sumar al conflicto.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/yo-soy-rocky-03-1024x576.jpg)\n\nY tiene algo que muchas películas carecen hoy: es una cinta bondadosa, dónde los personajes son brillantes y no tienen malas intenciones. Incluso «los villanos» (los productores más importantes) se escudan en el humor y terminan rindiéndose al artificio humanista que desprende el estreno con público. Sí, el protagonista tiene que pasar situaciones problemáticas, pero todo tiene solución desde la amabilidad y el acompañamiento.\n\nLo dicho: el parecido de los actores a sus contrapartes es abrumador. Pero la búsqueda no es de imitación, no es de mímesis paródica, es un homenaje a cosas que ya conocemos y abrazamos, y con un instrumento narrativo que busca sopesar lo cercano al bullying de manera inteligente (cómo las dificultades de Stallone por hablar bien).\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/yo-soy-rocky-04-1024x576.jpg)\n\nTodo es humano: la relación de pareja, sana y compañera; la relación con su perro, el accionar de los dos productores, la crítica al maltrato del padre, los inconvenientes en el rodaje, el escondite a propósito de los sindicatos, el miedo del protagonista al día del estreno… todo está construido desde una pátina de humanidad que emociona y nos hace conectar al instante.\n\n***Yo soy Rocky*** es conmovedora, toca una fibra luminosa y esperanzadora en tiempos oscuros y aciagos. Es la hercúlea tarea de un hombre regular por imponer su arte en un mundo corporativista que cree arreglar todo con dinero, es **David** contra **Goliath**, es **Frodo** contra **Saurón**, son los **Ewoks** contra el Imperio, es la raíz de dónde nacen las grandes historias. Una luz que nos guía a través del cinismo con el que tenemos que lidiar día a día, no queda otra que subir corriendo escaleras y festejar con los brazos en alto."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## La historia detrás de LA HISTORIA\n\nUna historia que es todas las historias, ***Yo soy Rocky***. **Rocky Balboa**, el semental italiano, fue y sigue siendo uno de los clásicos más importantes del cine occidental. Un milagro absoluto, la consagración de un actor que hacía sus primeros trabajos frente a cámara y que terminó ganando el Oscar a mejor guion.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "La inspiradora historia detrás de «Rocky», un actor fracasado escribe la historia definitiva de un perdedor y debe luchar por su oportunidad de interpretar el papel de su vida: Rocky Balboa."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Algo que el cine de este lado del mundo fue perdiendo es la capacidad de generar un cambio positivo. Las historias cada vez son más oscuras, más épicas y gigantes… y en su estructura seminal buscan vender la continuación, por lo que todo tiende siempre a terminar mal. La inspiración como valor de contagio ha salido de gira y nunca regresó.\n\n![]({{INLINE_IMAGE:yo-soy-rocky-01-1024x576.jpg}})\n\n***Yo soy Rocky*** es un oasis en medio de ese caos, es la historia «real» de cómo **Sylvester Stallone** se paró frente a un sistema, y lo modificó para siempre. Una suerte de reconstrucción en los setenta, dónde aún el cine era ese espacio para soñar en grande, y también un recordatorio de que las cosas siguen siendo más o menos igual.\n\nDirigida por **Peter Farrelly** (sí, uno de los dos hermanos de esas comedias bizarras que te hicieron reír cuando eras más jóven) y protagonizada por un sorprendente **Anthony Ippolito** (que también hizo de **Al Pacino** en *The Offer*) que se parece tanto a Stallone que da miedo. Pero no sólo eso, el reparto se completa con **Stephan James, AnnaSophia Robb, Matt Dillon, PJ Byrne, Toby Kebbell, Tracy Letts, Erik Palladino, Jay Duplass, Kiki Seto** y **Robert Morgan**, todo un elenco lleno de corazón y humanidad.\n\n![]({{INLINE_IMAGE:yo-soy-rocky-02-1024x576.jpg}})\n\nHumanidad es la palabra clave en ***Yo soy Rocky*** (que en el original sería más un «Yo hago de Rocky», que es la frase que usa muchísimo para no vender su guion), en tiempos de IA y guiones que se parecen todo el tiempo, una historia basada en hechos reales tan cargada de verdad y momentos cercanos, se convierte en una pieza de resistencia coyuntural. Y eso sin contar lo que significa para los que aman hacer cine, si no saliste de la sala con ganas de filmar algo, se ha perdido una parte de tu alma.\n\nEl protagonista pasa por todo: duerme en la calle, hace cine erótico, trabaja a destajo, vende a su perro para alimentar a su familia… cada una de las situaciones, que parecen un golpe bajo tras otro, se resignifican cuando constatás que son cosas que realmente ocurrieron. Y van construyendo el espíritu del film, que no termina mostrando TODO el rodaje del clásico, sino que se detiene en los momentos que pueden sumar al conflicto.\n\n![]({{INLINE_IMAGE:yo-soy-rocky-03-1024x576.jpg}})\n\nY tiene algo que muchas películas carecen hoy: es una cinta bondadosa, dónde los personajes son brillantes y no tienen malas intenciones. Incluso «los villanos» (los productores más importantes) se escudan en el humor y terminan rindiéndose al artificio humanista que desprende el estreno con público. Sí, el protagonista tiene que pasar situaciones problemáticas, pero todo tiene solución desde la amabilidad y el acompañamiento.\n\nLo dicho: el parecido de los actores a sus contrapartes es abrumador. Pero la búsqueda no es de imitación, no es de mímesis paródica, es un homenaje a cosas que ya conocemos y abrazamos, y con un instrumento narrativo que busca sopesar lo cercano al bullying de manera inteligente (cómo las dificultades de Stallone por hablar bien).\n\n![]({{INLINE_IMAGE:yo-soy-rocky-04-1024x576.jpg}})\n\nTodo es humano: la relación de pareja, sana y compañera; la relación con su perro, el accionar de los dos productores, la crítica al maltrato del padre, los inconvenientes en el rodaje, el escondite a propósito de los sindicatos, el miedo del protagonista al día del estreno… todo está construido desde una pátina de humanidad que emociona y nos hace conectar al instante.\n\n***Yo soy Rocky*** es conmovedora, toca una fibra luminosa y esperanzadora en tiempos oscuros y aciagos. Es la hercúlea tarea de un hombre regular por imponer su arte en un mundo corporativista que cree arreglar todo con dinero, es **David** contra **Goliath**, es **Frodo** contra **Saurón**, son los **Ewoks** contra el Imperio, es la raíz de dónde nacen las grandes historias. Una luz que nos guía a través del cinismo con el que tenemos que lidiar día a día, no queda otra que subir corriendo escaleras y festejar con los brazos en alto."
+        }
+      ]
+    },
+    {
+      "wp_id": 15499,
+      "title": "Godzilla Minus Zero: lucha de gigantes",
+      "slug": "godzilla-minus-zero-kaijus-takashi-yamazaki",
+      "originalUrl": "https://elian.neftis.tv/cine/godzilla-minus-zero-kaijus-takashi-yamazaki/",
+      "mainCategorySlug": "cine",
+      "publishedAt": "2026-11-06T14:00:56.000Z",
+      "createdAt": "2026-11-06T14:00:56.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "godzilla",
+          "slug": "godzilla"
+        },
+        {
+          "name": "Godzilla Minus Zero",
+          "slug": "godzilla-minus-zero"
+        },
+        {
+          "name": "kaijus",
+          "slug": "kaijus"
+        },
+        {
+          "name": "Takashi Yamazaki",
+          "slug": "takashi-yamazaki"
+        }
+      ],
+      "description": "Luego del éxito absoluto y sorpresivo de Godzilla Minus One, llega una continuación con algunos personajes nuevos y efectos visuales nuevamente a la altura. Godzilla Minus Zero vuelve a discutir el síndrome del sobreviviente en el medio de una pelea contra kaijus.",
+      "cover": {
+        "filename": "godzilla-minus-zero-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-33/godzilla-minus-zero-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/godzilla-minus-zero-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/godzilla-minus-zero-thumbnail.jpg",
+        "alt": "",
+        "bytes": 110773
+      },
+      "inlineImages": [
+        {
+          "filename": "godzilla-minus-zero-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/godzilla-minus-zero-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/godzilla-minus-zero-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/godzilla-minus-zero-03-1024x576.jpg",
+          "bytes": 79356
+        },
+        {
+          "filename": "godzilla-minus-zero-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/godzilla-minus-zero-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/godzilla-minus-zero-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/godzilla-minus-zero-02-1024x576.jpg",
+          "bytes": 66944
+        },
+        {
+          "filename": "godzilla-minus-zero-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/godzilla-minus-zero-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/godzilla-minus-zero-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/godzilla-minus-zero-04-1024x576.jpg",
+          "bytes": 55165
+        },
+        {
+          "filename": "godzilla-minus-zero-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/godzilla-minus-zero-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/godzilla-minus-zero-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/godzilla-minus-zero-01-1024x576.jpg",
+          "bytes": 63583
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vuelve la versión de Yamazaki del monstruo japonés\n\nLuego del éxito absoluto y sorpresivo de *Godzilla Minus One*, llega una continuación con algunos personajes nuevos y efectos visuales nuevamente a la altura. ***Godzilla Minus Zero*** vuelve a discutir el síndrome del sobreviviente en el medio de una pelea contra kaijus.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En “Godzilla Minus Zero”, el legendario kaiju regresa dos años después de los acontecimientos de “Godzilla Minus One”. La historia se sitúa en 1949, cuando Japón intenta reconstruirse después de la devastación de la guerra. En medio de ese escenario de fragilidad, una nueva amenaza emerge desde el océano y vuelve a poner a la población frente a una pregunta esencial: cómo sobrevivir cuando lo que se enfrenta parece estar mucho más allá de cualquier escala humana."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El caso de **Godzilla** es emblemático: un monstruo cinematográfico venido de Oriente, producto del miedo a la bomba atómica, que luego de cientos de adaptaciones en su zona de origen termina convirtiéndose en una franquicia por estos lares, al unirse con su copia estadounidense, **King Kong**.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/godzilla-minus-zero-03-1024x576.jpg)\n\nPero la versión oriental nunca terminaba de salir del nicho, hasta hace tres años cuando comenzó a escucharse sobre el estreno de una película que para su presupuesto, tenía efectos visuales y un alcance que parecían no tener ningún sentido. Y así, en el modelo productivista actual de Hollywood -que salga poco y recupere mucho-, el monstruo golpeó Occidente nuevamente.\n\n*Godzilla Minus One* usaba al monstruo para contar como los que sobrevivían a su ataque tenían que lidiar con ser los sobrevivientes, como el gobierno se quedaba de manos atadas, como Estados Unidos luego de destruir con las bombas quería su participación… y como los seres humanos somos solo moscas para el gigante atómico.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/godzilla-minus-zero-02-1024x576.jpg)\n\nEl éxito arrollador, los premios y la buena recepción de la crítica apuró los planes de una secuela que mantiene el mismo espíritu, pero MÁS GRANDE. Nuevamente el modelo yanqui aplicado a un producto de Japón. ¿Entonces cómo lo hacemos más grande? Pues en IMAX. ***Godzilla Minus Zero*** nunca se vio tan grande, nunca fue tan inmersivo.\n\nLa historia sigue los hechos de la anterior, pero con la aparición de un nuevo kaiju, y también una explicación que puede llegar a ser incómoda para algunos. Apalancada cada vez más en el género de ciencia ficción, la cinta comienza a mostrar signos de orientalidad, con conceptos más arraigados al manga y el anime, sin olvidar el drama nivel coreano que te rompe el corazón.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/godzilla-minus-zero-04-1024x576.jpg)\n\nLos personajes siguen siendo el centro de la historia, con algunos agregados interesantes (la encargada del servicio meteorológico) y la plena sensación de que nadie está a salvo. También, una subtrama con el gobierno de Estados Unidos, y una venganza pura y paciente de uno de los protagonistas principales.\n\nEn el apartado gráfico, cada aparición de Godzilla (y otros monstruos) es un espectáculo visual: los efectos, el sonido, la búsqueda audiovisual para que el plano tenga presencia… es el sueño de cualquier niño que jugara con muñecos de kaijus comprados durante el menemismo, destruyendo todas sus figuras más pequeñas bajo el yugo monstruil del gigante.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/godzilla-minus-zero-01-1024x576.jpg)\n\nPero por sobre todas las cosas ***Godzilla Minus Zero*** es un tratado sobre personas, sobre el peso y la responsabilidad de cuidar a toda una sociedad de un mal imparable; sobre los horrores de la post-guerra, la mutación, y las muertes durante el ataque…y después también. Las secuencias con *kaijus* no funcionarían por sí solas, si no existieran posibles víctimas desarrolladas correctamente, y por las que tememos cada vez que *Gojira* avanza.\n\n***Godzilla Minus Zero*** es un sincretismo de Oriente y Occidente, la madre de todas las batallas de monstruos gigantes, la exageración y el dolor como cura para años de opresión, bichos gigantes con efectos visuales espectaculares, y la búsqueda por crear una franquicia que siga dando huevos de oro. Todos sabemos que Godzilla es un monstruo grande, y pisa fuerte."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Vuelve la versión de Yamazaki del monstruo japonés\n\nLuego del éxito absoluto y sorpresivo de *Godzilla Minus One*, llega una continuación con algunos personajes nuevos y efectos visuales nuevamente a la altura. ***Godzilla Minus Zero*** vuelve a discutir el síndrome del sobreviviente en el medio de una pelea contra kaijus.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "En “Godzilla Minus Zero”, el legendario kaiju regresa dos años después de los acontecimientos de “Godzilla Minus One”. La historia se sitúa en 1949, cuando Japón intenta reconstruirse después de la devastación de la guerra. En medio de ese escenario de fragilidad, una nueva amenaza emerge desde el océano y vuelve a poner a la población frente a una pregunta esencial: cómo sobrevivir cuando lo que se enfrenta parece estar mucho más allá de cualquier escala humana."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "El caso de **Godzilla** es emblemático: un monstruo cinematográfico venido de Oriente, producto del miedo a la bomba atómica, que luego de cientos de adaptaciones en su zona de origen termina convirtiéndose en una franquicia por estos lares, al unirse con su copia estadounidense, **King Kong**.\n\n![]({{INLINE_IMAGE:godzilla-minus-zero-03-1024x576.jpg}})\n\nPero la versión oriental nunca terminaba de salir del nicho, hasta hace tres años cuando comenzó a escucharse sobre el estreno de una película que para su presupuesto, tenía efectos visuales y un alcance que parecían no tener ningún sentido. Y así, en el modelo productivista actual de Hollywood -que salga poco y recupere mucho-, el monstruo golpeó Occidente nuevamente.\n\n*Godzilla Minus One* usaba al monstruo para contar como los que sobrevivían a su ataque tenían que lidiar con ser los sobrevivientes, como el gobierno se quedaba de manos atadas, como Estados Unidos luego de destruir con las bombas quería su participación… y como los seres humanos somos solo moscas para el gigante atómico.\n\n![]({{INLINE_IMAGE:godzilla-minus-zero-02-1024x576.jpg}})\n\nEl éxito arrollador, los premios y la buena recepción de la crítica apuró los planes de una secuela que mantiene el mismo espíritu, pero MÁS GRANDE. Nuevamente el modelo yanqui aplicado a un producto de Japón. ¿Entonces cómo lo hacemos más grande? Pues en IMAX. ***Godzilla Minus Zero*** nunca se vio tan grande, nunca fue tan inmersivo.\n\nLa historia sigue los hechos de la anterior, pero con la aparición de un nuevo kaiju, y también una explicación que puede llegar a ser incómoda para algunos. Apalancada cada vez más en el género de ciencia ficción, la cinta comienza a mostrar signos de orientalidad, con conceptos más arraigados al manga y el anime, sin olvidar el drama nivel coreano que te rompe el corazón.\n\n![]({{INLINE_IMAGE:godzilla-minus-zero-04-1024x576.jpg}})\n\nLos personajes siguen siendo el centro de la historia, con algunos agregados interesantes (la encargada del servicio meteorológico) y la plena sensación de que nadie está a salvo. También, una subtrama con el gobierno de Estados Unidos, y una venganza pura y paciente de uno de los protagonistas principales.\n\nEn el apartado gráfico, cada aparición de Godzilla (y otros monstruos) es un espectáculo visual: los efectos, el sonido, la búsqueda audiovisual para que el plano tenga presencia… es el sueño de cualquier niño que jugara con muñecos de kaijus comprados durante el menemismo, destruyendo todas sus figuras más pequeñas bajo el yugo monstruil del gigante.\n\n![]({{INLINE_IMAGE:godzilla-minus-zero-01-1024x576.jpg}})\n\nPero por sobre todas las cosas ***Godzilla Minus Zero*** es un tratado sobre personas, sobre el peso y la responsabilidad de cuidar a toda una sociedad de un mal imparable; sobre los horrores de la post-guerra, la mutación, y las muertes durante el ataque…y después también. Las secuencias con *kaijus* no funcionarían por sí solas, si no existieran posibles víctimas desarrolladas correctamente, y por las que tememos cada vez que *Gojira* avanza.\n\n***Godzilla Minus Zero*** es un sincretismo de Oriente y Occidente, la madre de todas las batallas de monstruos gigantes, la exageración y el dolor como cura para años de opresión, bichos gigantes con efectos visuales espectaculares, y la búsqueda por crear una franquicia que siga dando huevos de oro. Todos sabemos que Godzilla es un monstruo grande, y pisa fuerte."
+        }
+      ]
+    },
+    {
+      "wp_id": 15495,
+      "title": "Clayface: terror superheroíco",
+      "slug": "clayface-terror-dc-comics-batman-rhys-harries",
+      "originalUrl": "https://elian.neftis.tv/cine/clayface-terror-dc-comics-batman-rhys-harries/",
+      "mainCategorySlug": "cine",
+      "publishedAt": "2026-10-28T15:00:00.000Z",
+      "createdAt": "2026-10-28T15:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Clayface",
+          "slug": "clayface"
+        },
+        {
+          "name": "David Dencik",
+          "slug": "david-dencik"
+        },
+        {
+          "name": "dc",
+          "slug": "dc"
+        },
+        {
+          "name": "dc comic",
+          "slug": "dc-comic"
+        },
+        {
+          "name": "dc comics",
+          "slug": "dc-comics"
+        },
+        {
+          "name": "Eddie Marsan",
+          "slug": "eddie-marsan"
+        },
+        {
+          "name": "james gunn",
+          "slug": "james-gunn"
+        },
+        {
+          "name": "James Watkins",
+          "slug": "james-watkins"
+        },
+        {
+          "name": "Joshua James",
+          "slug": "joshua-james"
+        },
+        {
+          "name": "Max Minghella",
+          "slug": "max-minghella"
+        },
+        {
+          "name": "mike flanagan",
+          "slug": "mike-flanagan"
+        },
+        {
+          "name": "Nancy Carroll",
+          "slug": "nancy-carroll"
+        },
+        {
+          "name": "Naomi Ackie",
+          "slug": "naomi-ackie"
+        },
+        {
+          "name": "superheroes",
+          "slug": "superheroes"
+        },
+        {
+          "name": "terror",
+          "slug": "terror"
+        },
+        {
+          "name": "Tom Rhys Harries",
+          "slug": "tom-rhys-harries"
+        }
+      ],
+      "description": "DC Cómics, que se encuentra entre algodones luego de los rumores de salida de James Gunn, apunta a diversificar su portfolio con una película independiente de terror, basada en un villano de Batman, pero sin ninguna reminiscencia a éste. Llega Clayface a los cines para demostrar que se puede contar cualquier género con los superhéroes.",
+      "cover": {
+        "filename": "clayface-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-33/clayface-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/clayface-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/clayface-thumbnail.jpg",
+        "alt": "",
+        "bytes": 102114
+      },
+      "inlineImages": [
+        {
+          "filename": "clayface-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/clayface-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/clayface-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/clayface-04-1024x576.jpg",
+          "bytes": 63506
+        },
+        {
+          "filename": "clayface-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/clayface-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/clayface-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/clayface-03-1024x576.jpg",
+          "bytes": 44238
+        },
+        {
+          "filename": "clayface-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/clayface-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/clayface-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/clayface-01-1024x576.jpg",
+          "bytes": 53421
+        },
+        {
+          "filename": "clayface-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/clayface-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/clayface-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/clayface-02-1024x576.jpg",
+          "bytes": 56624
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Barro tal vez\n\nDC Cómics, que se encuentra entre algodones luego de los rumores de salida de **James Gunn**, apunta a diversificar su portfolio con una película independiente de terror, basada en un villano de *Batman*, pero sin ninguna reminiscencia a éste. Llega ***Clayface*** a los cines para demostrar que se puede contar cualquier género con los superhéroes.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El meteórico ascenso de Matt Hagen de chico callejero de Gotham a estrella de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe criminal local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt recurre a un tratamiento de vanguardia que milagrosamente le devuelve su aspecto original… pero que también altera inesperadamente su percepción de la realidad, precipitándolo por una senda destructiva de venganza obsesiva."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Todo empezó con una idea de **Mike Flanagan**: ¿y si hacemos una de terror con un villano del Encapuchado, en plan *Joker*?. Y así nació ***Clayface***, un proyecto atípico de *DC Comics*, que intenta contar una historia en solitario, sin dar espacio a la construcción de todo un universo compartido. Con una de las figuras más resonantes del terror en la escritura, se sumó **James Watkins** en la dirección.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/clayface-04-1024x576.jpg)\n\nCon experiencia en el terror, luego de dirigir *The Woman in Black* (2012) y la versión yanqui de *Speak No Evil* (2024), el nacido en Reino Unido decidió que el protagonista sería **Tom Rhys Harries**, sin muchos papiros en grandes producciones, pero con un rostro que remite al viejo Hollywood, un elemento importante en el universo propuesto.\n\nLa película presenta una *Gotham* dónde la corrupción y la mafia están a la orden del día, pero para combatir eso está Bat… ¿ah, no?. Bueno, tenemos a un actor en ascenso que se acuesta con la novia de un jefe de la mafia, lo que lleva a que lo desfiguren y tenga que entrar en un experimento con su cuerpo, que se termina volviendo voluble y capaz de imitar otros… un maniquí de arcilla.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/clayface-03-1024x576.jpg)\n\nAnte todo el caos, comienza un raid de venganza que pondrá a toda la ciudad patas para arriba, llegando hasta lo más alto del poder, pero ahí aparece Bat… ¿Ah, no?. Bueno, lo cierto es que como en Joker, el villano deberá probarse el traje de protagonista y hacer que uno empatice con su búsqueda, y dado todo lo que sucede, no es muy difícil.\n\nSí, hay un interés romántico, y un policía demasiado poco policía en su espíritu… y amigos que no son tan amigos, pero lo que más importa es el camino de **Matt Hagen** de haber sido nominado a los «Oscars» a ser un paria por haber perdido su belleza física. Una crítica al sistema capitalista y productivista dónde la imagen pesa más que el talento. De nuevo, imposible no empatizar.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/clayface-01-1024x576.jpg)\n\n**Clayface** es más una película de venganza y thriller que «una de terror». Mientras que los tropos de persona destruida por el poder, abandono de parte de familia y amigos, y la desprotección de los sistemas que te cuidan aparecen todo el tiempo, el horror se traduce más con el «body horror» que propone el personaje desde su concepción: una entidad capaz de transformar el cuerpo, deformarlo y moldearlo para sus propios fines.\n\nPero eso no quita lo celebrable de la experimentación. El nuevo escalón en el proyecto de DC Comics es una apuesta jugada y valiente, un pequeño oasis de autoría en tiempos de franquicias gigantes. Ante la falta de habitualidad, la sorpresa termina siendo parte del combo de disfrute cuando el proyector comienza a dibujar en las sombras.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/clayface-02-1024x576.jpg)\n\nHarries compone a un personaje tridimensional, verosímil, complejo y oscuro, pero que teniendo en cuenta el camino que le tocó, se siente lógico. Otra muestra de lo que puede sucederle a alguien si el sistema que existe para contenerlo, lo abandona a su propia suerte. Nuevamente, un hipervínculo potente a *Joker*.\n\nY cómo sucede últimamente, para el tercer acto -luego de un buen enfrentamiento con sus demonios, menos disfrutable de lo que esperábamos en término de venganza- todo se acomoda arbitrariamente para una continuación del personaje en un universo que no queda claro si responde a la visión de Gunn o a la de Reeves en *The Batman*. Un despropósito, para una construcción sólida que dejaron masticar por la maquinaria hollywoodense, como le pasó a Hagen en su historia."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Barro tal vez\n\nDC Cómics, que se encuentra entre algodones luego de los rumores de salida de **James Gunn**, apunta a diversificar su portfolio con una película independiente de terror, basada en un villano de *Batman*, pero sin ninguna reminiscencia a éste. Llega ***Clayface*** a los cines para demostrar que se puede contar cualquier género con los superhéroes.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "El meteórico ascenso de Matt Hagen de chico callejero de Gotham a estrella de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe criminal local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt recurre a un tratamiento de vanguardia que milagrosamente le devuelve su aspecto original… pero que también altera inesperadamente su percepción de la realidad, precipitándolo por una senda destructiva de venganza obsesiva."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Todo empezó con una idea de **Mike Flanagan**: ¿y si hacemos una de terror con un villano del Encapuchado, en plan *Joker*?. Y así nació ***Clayface***, un proyecto atípico de *DC Comics*, que intenta contar una historia en solitario, sin dar espacio a la construcción de todo un universo compartido. Con una de las figuras más resonantes del terror en la escritura, se sumó **James Watkins** en la dirección.\n\n![]({{INLINE_IMAGE:clayface-04-1024x576.jpg}})\n\nCon experiencia en el terror, luego de dirigir *The Woman in Black* (2012) y la versión yanqui de *Speak No Evil* (2024), el nacido en Reino Unido decidió que el protagonista sería **Tom Rhys Harries**, sin muchos papiros en grandes producciones, pero con un rostro que remite al viejo Hollywood, un elemento importante en el universo propuesto.\n\nLa película presenta una *Gotham* dónde la corrupción y la mafia están a la orden del día, pero para combatir eso está Bat… ¿ah, no?. Bueno, tenemos a un actor en ascenso que se acuesta con la novia de un jefe de la mafia, lo que lleva a que lo desfiguren y tenga que entrar en un experimento con su cuerpo, que se termina volviendo voluble y capaz de imitar otros… un maniquí de arcilla.\n\n![]({{INLINE_IMAGE:clayface-03-1024x576.jpg}})\n\nAnte todo el caos, comienza un raid de venganza que pondrá a toda la ciudad patas para arriba, llegando hasta lo más alto del poder, pero ahí aparece Bat… ¿Ah, no?. Bueno, lo cierto es que como en Joker, el villano deberá probarse el traje de protagonista y hacer que uno empatice con su búsqueda, y dado todo lo que sucede, no es muy difícil.\n\nSí, hay un interés romántico, y un policía demasiado poco policía en su espíritu… y amigos que no son tan amigos, pero lo que más importa es el camino de **Matt Hagen** de haber sido nominado a los «Oscars» a ser un paria por haber perdido su belleza física. Una crítica al sistema capitalista y productivista dónde la imagen pesa más que el talento. De nuevo, imposible no empatizar.\n\n![]({{INLINE_IMAGE:clayface-01-1024x576.jpg}})\n\n**Clayface** es más una película de venganza y thriller que «una de terror». Mientras que los tropos de persona destruida por el poder, abandono de parte de familia y amigos, y la desprotección de los sistemas que te cuidan aparecen todo el tiempo, el horror se traduce más con el «body horror» que propone el personaje desde su concepción: una entidad capaz de transformar el cuerpo, deformarlo y moldearlo para sus propios fines.\n\nPero eso no quita lo celebrable de la experimentación. El nuevo escalón en el proyecto de DC Comics es una apuesta jugada y valiente, un pequeño oasis de autoría en tiempos de franquicias gigantes. Ante la falta de habitualidad, la sorpresa termina siendo parte del combo de disfrute cuando el proyector comienza a dibujar en las sombras.\n\n![]({{INLINE_IMAGE:clayface-02-1024x576.jpg}})\n\nHarries compone a un personaje tridimensional, verosímil, complejo y oscuro, pero que teniendo en cuenta el camino que le tocó, se siente lógico. Otra muestra de lo que puede sucederle a alguien si el sistema que existe para contenerlo, lo abandona a su propia suerte. Nuevamente, un hipervínculo potente a *Joker*.\n\nY cómo sucede últimamente, para el tercer acto -luego de un buen enfrentamiento con sus demonios, menos disfrutable de lo que esperábamos en término de venganza- todo se acomoda arbitrariamente para una continuación del personaje en un universo que no queda claro si responde a la visión de Gunn o a la de Reeves en *The Batman*. Un despropósito, para una construcción sólida que dejaron masticar por la maquinaria hollywoodense, como le pasó a Hagen en su historia."
+        }
+      ]
+    },
+    {
+      "wp_id": 15492,
+      "title": "Quiero tu sexo: juego de roles",
+      "slug": "quiero-tu-sexo-wilde-hoffman-araki",
+      "originalUrl": "https://elian.neftis.tv/cine/quiero-tu-sexo-wilde-hoffman-araki/",
+      "mainCategorySlug": "cine",
+      "publishedAt": "2026-10-21T14:00:00.000Z",
+      "createdAt": "2026-10-21T14:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Cooper Hoffman",
+          "slug": "cooper-hoffman"
+        },
+        {
+          "name": "Gregg Araki",
+          "slug": "gregg-araki"
+        },
+        {
+          "name": "I want your sex",
+          "slug": "i-want-your-sex"
+        },
+        {
+          "name": "Olivia Wilde",
+          "slug": "olivia-wilde"
+        },
+        {
+          "name": "Quiero tu sexo",
+          "slug": "quiero-tu-sexo"
+        }
+      ],
+      "description": "Un jefe se aprovecha de una persona joven que ingresa en un trabajo. ¿Pensaste automáticamente en un varón acosando a una mujer? Bueno, Quiero tu sexo cuenta una historia dónde la mujer es la que aprovecha su lugar de poder para despertar el deseo de sumisión a un varón.",
+      "cover": {
+        "filename": "quiero-tu-sexo-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-33/quiero-tu-sexo-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/quiero-tu-sexo-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/quiero-tu-sexo-thumbnail.jpg",
+        "alt": "",
+        "bytes": 100617
+      },
+      "inlineImages": [
+        {
+          "filename": "quiero-tu-sexo-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/quiero-tu-sexo-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/quiero-tu-sexo-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/quiero-tu-sexo-04-1024x576.jpg",
+          "bytes": 99443
+        },
+        {
+          "filename": "quiero-tu-sexo-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/quiero-tu-sexo-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/quiero-tu-sexo-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/quiero-tu-sexo-02-1024x576.jpg",
+          "bytes": 72425
+        },
+        {
+          "filename": "quiero-tu-sexo-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/quiero-tu-sexo-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/quiero-tu-sexo-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/quiero-tu-sexo-01-1024x576.jpg",
+          "bytes": 61768
+        },
+        {
+          "filename": "quiero-tu-sexo-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/quiero-tu-sexo-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/quiero-tu-sexo-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/quiero-tu-sexo-03-1024x576.jpg",
+          "bytes": 94912
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Olivia Wilde solo quiere divertirse\n\nUn jefe se aprovecha de una persona joven que ingresa en un trabajo. ¿Pensaste automáticamente en un varón acosando a una mujer? Bueno, ***Quiero tu sexo*** cuenta una historia dónde la mujer es la que aprovecha su lugar de poder para despertar el deseo de sumisión a un varón.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cuando el joven Elliot consigue el trabajo de sus sueños con la reconocida artista Erika Tracy, se convierte en su musa sexual. Pero pronto descubre que quedó atrapado en un mundo de control, obsesión, traición y, posiblemente, asesinato."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Se han perdido las tradiciones de las películas eróticas mainstream, así que se celebra el nuevo opus de **Gregg Araki**, ***Quiero tu sexo***, protagonizado por **Olivia Wilde** y **Cooper Hoffman**, que no sólo abraza lo sexual sino que lo hace para denunciar naturalizaciones que tenemos en cuestiones de género.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/quiero-tu-sexo-04-1024x576.jpg)\n\nLa cinta en su hora y media se dedica a crear una picaresca alrededor de la figura del jefe poderoso y el empleado sumiso, subvirtiendo los roles y poniendo a **Olivia Wilde** (que se nota que se divierte como loca) como la artista sexópata y sin empatía relacional que se aprovecha de un joven **Cooper Hoffman**. Una suerte de **Florencia Peña** y **Guillermo Francella**, sin bigote de por medio.\n\nEl tono sigue la lógica de una comedia de situaciones dónde el protagonista va cayendo más y más en la telaraña de esta come-hombres, a la vez que comienza a enamorarse a sabiendas que ese camino nunca puede terminar bien. En el medio, intentan meter una historia secundaria que termina siendo el disparador del final, pero que termina ensuciando el producto total.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/quiero-tu-sexo-02-1024x576.jpg)\n\nLo dicho, Wilde parece divertirse a mares, componiendo un personaje desvergonzado, maleducado, pajero e inimputable, como cualquier hombre con poder, y haciendo que en ese acento quede más evidente la crítica que pretenden encarar. ¿No termina pareciendo más «natural» un hombre grande con una jovencita, aunque haya sido su empleada?\n\nHoffman, que ya demostró que puede encarar -como su padre- cualquier tipo de rol, sigue probándose el traje de comediante y lo hace de manera efectiva y tridimensional, con un personaje que se queja de que todo lo lleva, sin hacerse cargo de las decisiones que toma, y la gente que lastima en el camino.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/quiero-tu-sexo-01-1024x576.jpg)\n\nResponsabilidad afectiva parece ser la palabra clave en ***Quiero tu sexo***. Mientras que en la súper artista con ínfulas de come-hombres dominante eso está más claro, la construcción de la historia secundaria con la compañera de departamento del protagonista, demuestra que desde su lugar él tampoco supo leer lo que estaba sucediendo con las personas que lo rodeaban.\n\nUn acercamiento maduro, que no busca juzgar, y que se encuentra debajo de todos los chistes de bondage, pitos de plástico gigantes o ropa de bebé para adultos. La película de Araki podría ser de esas que abren conversaciones incómodas cuando la mirás con tu pareja, ya sea una nueva o la de toda la vida. Y quizás llevarse tarea para el hogar desde un sexshop…\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/quiero-tu-sexo-03-1024x576.jpg)\n\nGraciosa, incómoda, divertida, adulta, madura… ***Quiero tu sexo*** es de esas cintas que no se vuelven clásicas, pero cuando aparecen en el televisor te quedás mirando, ¿la censurarán cuando la pasen?. Hacia el tercer acto todo se vuelve más obvio y arbitrario, abriendo una línea argumentativa que choca con el tono de todo lo anterior, se nota la mano del productor queriendo algo «POTENTE PARA EL CIERRE».\n\nPero eso no empaña del todo lo que esta comedia trae a la mesa: la liberación del placer, prácticas sexuales que muchas veces se esconden bajo doce llaves, o las discusiones sobre la normalización en el poder del género masculino, que cuando se ve espejado incomoda, y demuestra lo poco que le discutimos a lo que damos por hecho. Más que suficiente para una película."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Olivia Wilde solo quiere divertirse\n\nUn jefe se aprovecha de una persona joven que ingresa en un trabajo. ¿Pensaste automáticamente en un varón acosando a una mujer? Bueno, ***Quiero tu sexo*** cuenta una historia dónde la mujer es la que aprovecha su lugar de poder para despertar el deseo de sumisión a un varón.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Cuando el joven Elliot consigue el trabajo de sus sueños con la reconocida artista Erika Tracy, se convierte en su musa sexual. Pero pronto descubre que quedó atrapado en un mundo de control, obsesión, traición y, posiblemente, asesinato."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "Se han perdido las tradiciones de las películas eróticas mainstream, así que se celebra el nuevo opus de **Gregg Araki**, ***Quiero tu sexo***, protagonizado por **Olivia Wilde** y **Cooper Hoffman**, que no sólo abraza lo sexual sino que lo hace para denunciar naturalizaciones que tenemos en cuestiones de género.\n\n![]({{INLINE_IMAGE:quiero-tu-sexo-04-1024x576.jpg}})\n\nLa cinta en su hora y media se dedica a crear una picaresca alrededor de la figura del jefe poderoso y el empleado sumiso, subvirtiendo los roles y poniendo a **Olivia Wilde** (que se nota que se divierte como loca) como la artista sexópata y sin empatía relacional que se aprovecha de un joven **Cooper Hoffman**. Una suerte de **Florencia Peña** y **Guillermo Francella**, sin bigote de por medio.\n\nEl tono sigue la lógica de una comedia de situaciones dónde el protagonista va cayendo más y más en la telaraña de esta come-hombres, a la vez que comienza a enamorarse a sabiendas que ese camino nunca puede terminar bien. En el medio, intentan meter una historia secundaria que termina siendo el disparador del final, pero que termina ensuciando el producto total.\n\n![]({{INLINE_IMAGE:quiero-tu-sexo-02-1024x576.jpg}})\n\nLo dicho, Wilde parece divertirse a mares, componiendo un personaje desvergonzado, maleducado, pajero e inimputable, como cualquier hombre con poder, y haciendo que en ese acento quede más evidente la crítica que pretenden encarar. ¿No termina pareciendo más «natural» un hombre grande con una jovencita, aunque haya sido su empleada?\n\nHoffman, que ya demostró que puede encarar -como su padre- cualquier tipo de rol, sigue probándose el traje de comediante y lo hace de manera efectiva y tridimensional, con un personaje que se queja de que todo lo lleva, sin hacerse cargo de las decisiones que toma, y la gente que lastima en el camino.\n\n![]({{INLINE_IMAGE:quiero-tu-sexo-01-1024x576.jpg}})\n\nResponsabilidad afectiva parece ser la palabra clave en ***Quiero tu sexo***. Mientras que en la súper artista con ínfulas de come-hombres dominante eso está más claro, la construcción de la historia secundaria con la compañera de departamento del protagonista, demuestra que desde su lugar él tampoco supo leer lo que estaba sucediendo con las personas que lo rodeaban.\n\nUn acercamiento maduro, que no busca juzgar, y que se encuentra debajo de todos los chistes de bondage, pitos de plástico gigantes o ropa de bebé para adultos. La película de Araki podría ser de esas que abren conversaciones incómodas cuando la mirás con tu pareja, ya sea una nueva o la de toda la vida. Y quizás llevarse tarea para el hogar desde un sexshop…\n\n![]({{INLINE_IMAGE:quiero-tu-sexo-03-1024x576.jpg}})\n\nGraciosa, incómoda, divertida, adulta, madura… ***Quiero tu sexo*** es de esas cintas que no se vuelven clásicas, pero cuando aparecen en el televisor te quedás mirando, ¿la censurarán cuando la pasen?. Hacia el tercer acto todo se vuelve más obvio y arbitrario, abriendo una línea argumentativa que choca con el tono de todo lo anterior, se nota la mano del productor queriendo algo «POTENTE PARA EL CIERRE».\n\nPero eso no empaña del todo lo que esta comedia trae a la mesa: la liberación del placer, prácticas sexuales que muchas veces se esconden bajo doce llaves, o las discusiones sobre la normalización en el poder del género masculino, que cuando se ve espejado incomoda, y demuestra lo poco que le discutimos a lo que damos por hecho. Más que suficiente para una película."
+        }
+      ]
+    },
+    {
+      "wp_id": 15489,
+      "title": "Street Fighter: Sin miedo al ridículo",
+      "slug": "street-fighter-noah-centineo-capcom",
+      "originalUrl": "https://elian.neftis.tv/cine/street-fighter-noah-centineo-capcom/",
+      "mainCategorySlug": "cine",
+      "publishedAt": "2026-10-16T16:00:00.000Z",
+      "createdAt": "2026-10-16T16:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cine",
+          "slug": "cine"
+        },
+        {
+          "name": "Reseñas",
+          "slug": "resenas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Alexander Volkanovski",
+          "slug": "alexander-volkanovski"
+        },
+        {
+          "name": "Andrew Koji",
+          "slug": "andrew-koji"
+        },
+        {
+          "name": "Andrew Schulz",
+          "slug": "andrew-schulz"
+        },
+        {
+          "name": "Callina Liang",
+          "slug": "callina-liang"
+        },
+        {
+          "name": "capcom",
+          "slug": "capcom"
+        },
+        {
+          "name": "Cody Rhodes",
+          "slug": "cody-rhodes"
+        },
+        {
+          "name": "Curtis “50 Cent” Jackson",
+          "slug": "curtis-50-cent-jackson"
+        },
+        {
+          "name": "David Dastmalchian",
+          "slug": "david-dastmalchian"
+        },
+        {
+          "name": "Eric André",
+          "slug": "eric-andre"
+        },
+        {
+          "name": "Hirooki Goto",
+          "slug": "hirooki-goto"
+        },
+        {
+          "name": "jason momoa",
+          "slug": "jason-momoa"
+        },
+        {
+          "name": "Joe \"Roman Reigns\" Anoai",
+          "slug": "joe-roman-reigns-anoai"
+        },
+        {
+          "name": "Kitao Sakurai",
+          "slug": "kitao-sakurai"
+        },
+        {
+          "name": "Noah Centineo",
+          "slug": "noah-centineo"
+        },
+        {
+          "name": "Olivier Richters",
+          "slug": "olivier-richters"
+        },
+        {
+          "name": "Orville Peck",
+          "slug": "orville-peck"
+        },
+        {
+          "name": "Rayna Vallandingham",
+          "slug": "rayna-vallandingham"
+        },
+        {
+          "name": "street fighter",
+          "slug": "street-fighter"
+        },
+        {
+          "name": "videojuegos",
+          "slug": "videojuegos"
+        },
+        {
+          "name": "Vidyut Jammwal",
+          "slug": "vidyut-jammwal"
+        }
+      ],
+      "description": "Personajes exagerados, golpes especiales y una adaptación anterior que se volvió un meme en tiempos analógicos es lo que tiene en su genoma Street Fighter, que vuelve a la pantalla grande con una propuesta que intenta ser un sincretismo del pasado y el presente.",
+      "cover": {
+        "filename": "street-fighter-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-33/street-fighter-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/street-fighter-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/street-fighter-thumbnail.jpg",
+        "alt": "",
+        "bytes": 195550
+      },
+      "inlineImages": [
+        {
+          "filename": "street-fighter-03-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/street-fighter-03-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/street-fighter-03-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/street-fighter-03-1024x576.jpg",
+          "bytes": 96397
+        },
+        {
+          "filename": "street-fighter-02-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/street-fighter-02-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/street-fighter-02-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/street-fighter-02-1024x576.jpg",
+          "bytes": 105556
+        },
+        {
+          "filename": "street-fighter-04-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/street-fighter-04-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/street-fighter-04-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/street-fighter-04-1024x576.jpg",
+          "bytes": 74462
+        },
+        {
+          "filename": "street-fighter-01-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/street-fighter-01-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/street-fighter-01-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-33/street-fighter-01-1024x576.jpg",
+          "bytes": 35663
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una nueva adaptación del fichín noventoso\n\nPersonajes exagerados, golpes especiales y una adaptación anterior que se volvió un meme en tiempos analógicos es lo que tiene en su genoma ***Street Fighter***, que vuelve a la pantalla grande con una propuesta que intenta ser un sincretismo del pasado y el presente.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Ambientada en 1993, la historia sigue a los distanciados luchadores de Street Fighter, Ryu (Andrew Koji) y Ken Masters (Noah Centineo), quienes se ven obligados a volver a la acción cuando la misteriosa Chun-Li (Callina Liang) los recluta para el próximo Torneo Mundial de Guerreros: un brutal choque de puños, destino y furia. Pero tras esta batalla campal se esconde una conspiración mortal que los obliga a enfrentarse entre sí y a los demonios de su pasado."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "A pesar de una historia desfavorable en sus primeros años, hoy el mundo de los fichines está viviendo una época de bonanza en la pantalla grande. Así que el director **Kitao Sakurai** pensó «¿y si lo intentamos una vez más con ***Street Fighter***?».\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/street-fighter-03-1024x576.jpg)\n\nEstamos en un momento histórico, donde las historias fantásticas con personas poderosas y trajes coloridos son moneda corriente. Y ese fue uno de los puntos nodales en esta adaptación. No se intentó «adaptar» los trajes de los protagonistas a «un estilo realista», ni se buscó explicar los poderes en un escenario dónde podría suceder. Eso permite un acercamiento más lúdico y relajado.\n\nPero esa falta de miedo al ridículo tiene que estar apalancada por una historia divertida e interesante, con personajes que se sientan tridimensionales y «jueguen» con la trama de manera orgánica. Bueno, nada de eso parece formar parte de la genética de esta adaptación, que con tanto desfile, se termina sintiendo como una cata de vinos.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/street-fighter-02-1024x576.jpg)\n\nEntre el extenso elenco encontramos a **Noah Centineo** como «Ken Masters», **Andrew Koji** como «Ryu», **Callina Liang** como «Chun-Li», **Joe «Roman Reigns» Anoai** como «Akuma», **David Dastmalchian** como «M. Bison», **Cody Rhodes** como «Guile», **Andrew Schulz** como «Dan Hibiki», **Eric André** como «Don Sauvage», **Vidyut Jammwal** como «Dhalsim», **Orville Peck** como «Vega», **Olivier Richters** como “Zangief”, **Hirooki Goto** como “E. Honda”, **Rayna Vallandingham** como “Juli”, **Alexander Volkanovski** como “Joe”, **Curtis “50 Cent” Jackson** como “Balrog” y **Jason Momoa** como “Blanka”.\n\nLa lista tiene algunos actores, otros peleadores, músicos, comediantes… una suerte de «*who is who*» que se basa en el parecido de la persona con el personaje en bits, y no tanto en la capacidad de conectar con el espíritu del luchador y ofrecer alguna particularidad narrativa o cinematográfica.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/street-fighter-04-1024x576.jpg)\n\nComo en la mayoría de las adaptaciones Bison es el villano total, y acá suma una pequeña búsqueda de conectar con la versión de **Raúl Julia**. Pero… ¿termina siendo un homenaje o una burla?. Su búsqueda de poder es el centro del conflicto, pero termina la estructura diversificándose para presentar más y más personajes que no suman a ese nudo narrativo. Y la actuación, intentando imitar algunas cosas del fallecido actor, termina quedando «rara».\n\n**Centineo** y **Koji** vendrían a ser los protagonistas principales, pero aunque el binomio es el único que reviste algún tipo de «cambio» entre el comienzo y el final del metraje, lo cierto es que tampoco termina de ser lo épico o emocionante que podíamos esperar. Y ni arranquemos con la Chun Li de **Liang**, que incomprensiblemente actúa de manera arbitraria en todas las decisiones que toma, haciendo que las cosas sucedan «porque así lo pide el guion».\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/street-fighter-01-1024x576.jpg)\n\n***Street Fighter*** partía de la base de «ser lo más cercano al videojuego», cayendo en la trampa que al principio tenían estas adaptaciones. El cine tiene otra estructura, y una construcción necesaria que elige un conflicto y desarrolla todo alrededor de eso. Y aunque esta versión tenga lindas ideas (por ejemplo, los momentos animados tipo «Alpha»), se pierde entre el muestrario de luchadores y… la falta de un torneo.\n\nPorque casi no vemos peleas, vemos a los personajes descubriendo cosas y preparando todo el terreno no para el final de la película, sino para las secuelas que vendrán después. Así, ***Street Fighter*** nació sin miedo al ridículo, aplicado a los trajes de sus personajes, y también a su valor audiovisual."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Una nueva adaptación del fichín noventoso\n\nPersonajes exagerados, golpes especiales y una adaptación anterior que se volvió un meme en tiempos analógicos es lo que tiene en su genoma ***Street Fighter***, que vuelve a la pantalla grande con una propuesta que intenta ser un sincretismo del pasado y el presente.\n\n¿De qué va?"
+        },
+        {
+          "__component": "shared.quote",
+          "title": "Cultura Geek & Pop",
+          "body": "Ambientada en 1993, la historia sigue a los distanciados luchadores de Street Fighter, Ryu (Andrew Koji) y Ken Masters (Noah Centineo), quienes se ven obligados a volver a la acción cuando la misteriosa Chun-Li (Callina Liang) los recluta para el próximo Torneo Mundial de Guerreros: un brutal choque de puños, destino y furia. Pero tras esta batalla campal se esconde una conspiración mortal que los obliga a enfrentarse entre sí y a los demonios de su pasado."
+        },
+        {
+          "__component": "shared.rich-text",
+          "body": "A pesar de una historia desfavorable en sus primeros años, hoy el mundo de los fichines está viviendo una época de bonanza en la pantalla grande. Así que el director **Kitao Sakurai** pensó «¿y si lo intentamos una vez más con ***Street Fighter***?».\n\n![]({{INLINE_IMAGE:street-fighter-03-1024x576.jpg}})\n\nEstamos en un momento histórico, donde las historias fantásticas con personas poderosas y trajes coloridos son moneda corriente. Y ese fue uno de los puntos nodales en esta adaptación. No se intentó «adaptar» los trajes de los protagonistas a «un estilo realista», ni se buscó explicar los poderes en un escenario dónde podría suceder. Eso permite un acercamiento más lúdico y relajado.\n\nPero esa falta de miedo al ridículo tiene que estar apalancada por una historia divertida e interesante, con personajes que se sientan tridimensionales y «jueguen» con la trama de manera orgánica. Bueno, nada de eso parece formar parte de la genética de esta adaptación, que con tanto desfile, se termina sintiendo como una cata de vinos.\n\n![]({{INLINE_IMAGE:street-fighter-02-1024x576.jpg}})\n\nEntre el extenso elenco encontramos a **Noah Centineo** como «Ken Masters», **Andrew Koji** como «Ryu», **Callina Liang** como «Chun-Li», **Joe «Roman Reigns» Anoai** como «Akuma», **David Dastmalchian** como «M. Bison», **Cody Rhodes** como «Guile», **Andrew Schulz** como «Dan Hibiki», **Eric André** como «Don Sauvage», **Vidyut Jammwal** como «Dhalsim», **Orville Peck** como «Vega», **Olivier Richters** como “Zangief”, **Hirooki Goto** como “E. Honda”, **Rayna Vallandingham** como “Juli”, **Alexander Volkanovski** como “Joe”, **Curtis “50 Cent” Jackson** como “Balrog” y **Jason Momoa** como “Blanka”.\n\nLa lista tiene algunos actores, otros peleadores, músicos, comediantes… una suerte de «*who is who*» que se basa en el parecido de la persona con el personaje en bits, y no tanto en la capacidad de conectar con el espíritu del luchador y ofrecer alguna particularidad narrativa o cinematográfica.\n\n![]({{INLINE_IMAGE:street-fighter-04-1024x576.jpg}})\n\nComo en la mayoría de las adaptaciones Bison es el villano total, y acá suma una pequeña búsqueda de conectar con la versión de **Raúl Julia**. Pero… ¿termina siendo un homenaje o una burla?. Su búsqueda de poder es el centro del conflicto, pero termina la estructura diversificándose para presentar más y más personajes que no suman a ese nudo narrativo. Y la actuación, intentando imitar algunas cosas del fallecido actor, termina quedando «rara».\n\n**Centineo** y **Koji** vendrían a ser los protagonistas principales, pero aunque el binomio es el único que reviste algún tipo de «cambio» entre el comienzo y el final del metraje, lo cierto es que tampoco termina de ser lo épico o emocionante que podíamos esperar. Y ni arranquemos con la Chun Li de **Liang**, que incomprensiblemente actúa de manera arbitraria en todas las decisiones que toma, haciendo que las cosas sucedan «porque así lo pide el guion».\n\n![]({{INLINE_IMAGE:street-fighter-01-1024x576.jpg}})\n\n***Street Fighter*** partía de la base de «ser lo más cercano al videojuego», cayendo en la trampa que al principio tenían estas adaptaciones. El cine tiene otra estructura, y una construcción necesaria que elige un conflicto y desarrolla todo alrededor de eso. Y aunque esta versión tenga lindas ideas (por ejemplo, los momentos animados tipo «Alpha»), se pierde entre el muestrario de luchadores y… la falta de un torneo.\n\nPorque casi no vemos peleas, vemos a los personajes descubriendo cosas y preparando todo el terreno no para el final de la película, sino para las secuelas que vendrán después. Así, ***Street Fighter*** nació sin miedo al ridículo, aplicado a los trajes de sus personajes, y también a su valor audiovisual."
+        }
+      ]
+    }
+  ]
+}

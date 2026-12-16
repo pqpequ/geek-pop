@@ -1,0 +1,254 @@
+{
+  "batch": "batch-cultura-pop-2026-12",
+  "batchNumber": null,
+  "generatedAt": "2026-12-16T19:14:39.231Z",
+  "gcsBaseUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/",
+  "uploadsDir": "cms/data/uploads/batch-cultura-pop-2026-12",
+  "articleCount": 1,
+  "articles": [
+    {
+      "wp_id": 15540,
+      "title": "Argentina Comic Con 2026: Una crónica en fotos",
+      "slug": "argentina-comic-con-2026-cronica-fotos",
+      "originalUrl": "https://elian.neftis.tv/cultura-pop/argentina-comic-con-2026-cronica-fotos/",
+      "mainCategorySlug": "cultura-pop",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "createdAt": "2026-12-08T18:00:00.000Z",
+      "author": {
+        "name": "Elian Aguilar",
+        "email": "elian_aguilar@yahoo.com"
+      },
+      "categories": [
+        {
+          "name": "Cultura Pop",
+          "slug": "cultura-pop"
+        }
+      ],
+      "tags": [
+        {
+          "name": "acc",
+          "slug": "acc"
+        },
+        {
+          "name": "acc 2026",
+          "slug": "acc-2026"
+        },
+        {
+          "name": "argentina comic con",
+          "slug": "argentina-comic-con"
+        },
+        {
+          "name": "comic con",
+          "slug": "comic-con"
+        },
+        {
+          "name": "comic con argentina",
+          "slug": "comic-con-argentina"
+        }
+      ],
+      "description": "Buenos Aires volvió a convertirse en uno de los grandes puntos de encuentro de la cultura pop de la región. Argentina Comic-Con celebró su edición número 21, los días 4, 5 y 6 de diciembre en BA Ferial",
+      "cover": {
+        "filename": "ACC26-thumbnail.jpg",
+        "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/ACC26-thumbnail.jpg",
+        "originalUrl": "https://elian.neftis.tv/wp-content/uploads/ACC26-thumbnail.jpg",
+        "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/ACC26-thumbnail.jpg",
+        "alt": "",
+        "bytes": 300052
+      },
+      "inlineImages": [
+        {
+          "filename": "DSC05646-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/DSC05646-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05646-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/DSC05646-1024x576.jpg",
+          "bytes": 50970
+        },
+        {
+          "filename": "DSC05634-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/DSC05634-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05634-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/DSC05634-1024x576.jpg",
+          "bytes": 106342
+        },
+        {
+          "filename": "DSC05633-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/DSC05633-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05633-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/DSC05633-1024x576.jpg",
+          "bytes": 65613
+        },
+        {
+          "filename": "DSC05625-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/DSC05625-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05625-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/DSC05625-1024x576.jpg",
+          "bytes": 70239
+        },
+        {
+          "filename": "DSC05621-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/DSC05621-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05621-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/DSC05621-1024x576.jpg",
+          "bytes": 113111
+        },
+        {
+          "filename": "DSC05620-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/DSC05620-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05620-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/DSC05620-1024x576.jpg",
+          "bytes": 117229
+        },
+        {
+          "filename": "DSC05619-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/DSC05619-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05619-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/DSC05619-1024x576.jpg",
+          "bytes": 106551
+        },
+        {
+          "filename": "DSC05615-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/DSC05615-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05615-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/DSC05615-1024x576.jpg",
+          "bytes": 109961
+        },
+        {
+          "filename": "DSC05608-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/DSC05608-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05608-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/DSC05608-1024x576.jpg",
+          "bytes": 90778
+        },
+        {
+          "filename": "DSC05593-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/DSC05593-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05593-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/DSC05593-1024x576.jpg",
+          "bytes": 111298
+        },
+        {
+          "filename": "DSC05592-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/DSC05592-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05592-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/DSC05592-1024x576.jpg",
+          "bytes": 131914
+        },
+        {
+          "filename": "DSC05590-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/DSC05590-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05590-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/DSC05590-1024x576.jpg",
+          "bytes": 85624
+        },
+        {
+          "filename": "DSC05585-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/DSC05585-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05585-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/DSC05585-1024x576.jpg",
+          "bytes": 64781
+        },
+        {
+          "filename": "DSC05581-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/DSC05581-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05581-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/DSC05581-1024x576.jpg",
+          "bytes": 73876
+        },
+        {
+          "filename": "DSC05575-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/DSC05575-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05575-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/DSC05575-1024x576.jpg",
+          "bytes": 107149
+        },
+        {
+          "filename": "DSC05567-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/DSC05567-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05567-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/DSC05567-1024x576.jpg",
+          "bytes": 73086
+        },
+        {
+          "filename": "DSC05558-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/DSC05558-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05558-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/DSC05558-1024x576.jpg",
+          "bytes": 117434
+        },
+        {
+          "filename": "DSC05550-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/DSC05550-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05550-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/DSC05550-1024x576.jpg",
+          "bytes": 101864
+        },
+        {
+          "filename": "DSC05543-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/DSC05543-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05543-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/DSC05543-1024x576.jpg",
+          "bytes": 98211
+        },
+        {
+          "filename": "DSC05542-1024x576.jpg",
+          "originalUrl": "https://elian.neftis.tv/wp-content/uploads/DSC05542-1024x576.jpg",
+          "gcsUrl": "https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05542-1024x576.jpg",
+          "alt": "",
+          "caption": "",
+          "localPath": "cms/data/uploads/batch-cultura-pop-2026-12/DSC05542-1024x576.jpg",
+          "bytes": 79032
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Diciembre se volvió a vestir de Geek&Pop\n\nBuenos Aires volvió a convertirse en uno de los grandes puntos de encuentro de la cultura pop de la región. Argentina Comic-Con celebró su edición número 21, los días 4, 5 y 6 de diciembre en BA Ferial (ex Costa Salguero), con una propuesta que reunió cine, series, cómics, animé, videojuegos, cosplay, animación, streaming, shows en vivo y entretenimiento.\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05646-1024x576.jpg)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05634-1024x576.jpg)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05633-1024x576.jpg)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05625-1024x576.jpg)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05621-1024x576.jpg)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05620-1024x576.jpg)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05619-1024x576.jpg)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05615-1024x576.jpg)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05608-1024x576.jpg)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05593-1024x576.jpg)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05592-1024x576.jpg)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05590-1024x576.jpg)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05585-1024x576.jpg)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05581-1024x576.jpg)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05575-1024x576.jpg)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05567-1024x576.jpg)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05558-1024x576.jpg)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05550-1024x576.jpg)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05543-1024x576.jpg)\n\n![](https://storage.googleapis.com/neftis-515917-geek-pop-media/DSC05542-1024x576.jpg)\n\nLa edición contó, entre otros invitados, con la presencia de dos grandes referentes internacionales: **Elijah Wood, Dominic Monaghan** (El señor de los anillos) y **Giancarlo Esposito** (Breaking bad). Ambos artistas participaron de firma de autógrafos, sesiones de fotos y paneles abiertos a todo el público, en el escenario principal.\n\nLa edición 2026 volvió a ofrecer paneles y entrevistas con artistas, encuentros con celebridades, experiencias de grandes marcas, exhibiciones, videojuegos, cosplay, shows en vivo, talleres y múltiples propuestas para públicos de todas las edades."
+        }
+      ],
+      "blocksTemplate": [
+        {
+          "__component": "shared.rich-text",
+          "body": "## Diciembre se volvió a vestir de Geek&Pop\n\nBuenos Aires volvió a convertirse en uno de los grandes puntos de encuentro de la cultura pop de la región. Argentina Comic-Con celebró su edición número 21, los días 4, 5 y 6 de diciembre en BA Ferial (ex Costa Salguero), con una propuesta que reunió cine, series, cómics, animé, videojuegos, cosplay, animación, streaming, shows en vivo y entretenimiento.\n\n![]({{INLINE_IMAGE:DSC05646-1024x576.jpg}})\n\n![]({{INLINE_IMAGE:DSC05634-1024x576.jpg}})\n\n![]({{INLINE_IMAGE:DSC05633-1024x576.jpg}})\n\n![]({{INLINE_IMAGE:DSC05625-1024x576.jpg}})\n\n![]({{INLINE_IMAGE:DSC05621-1024x576.jpg}})\n\n![]({{INLINE_IMAGE:DSC05620-1024x576.jpg}})\n\n![]({{INLINE_IMAGE:DSC05619-1024x576.jpg}})\n\n![]({{INLINE_IMAGE:DSC05615-1024x576.jpg}})\n\n![]({{INLINE_IMAGE:DSC05608-1024x576.jpg}})\n\n![]({{INLINE_IMAGE:DSC05593-1024x576.jpg}})\n\n![]({{INLINE_IMAGE:DSC05592-1024x576.jpg}})\n\n![]({{INLINE_IMAGE:DSC05590-1024x576.jpg}})\n\n![]({{INLINE_IMAGE:DSC05585-1024x576.jpg}})\n\n![]({{INLINE_IMAGE:DSC05581-1024x576.jpg}})\n\n![]({{INLINE_IMAGE:DSC05575-1024x576.jpg}})\n\n![]({{INLINE_IMAGE:DSC05567-1024x576.jpg}})\n\n![]({{INLINE_IMAGE:DSC05558-1024x576.jpg}})\n\n![]({{INLINE_IMAGE:DSC05550-1024x576.jpg}})\n\n![]({{INLINE_IMAGE:DSC05543-1024x576.jpg}})\n\n![]({{INLINE_IMAGE:DSC05542-1024x576.jpg}})\n\nLa edición contó, entre otros invitados, con la presencia de dos grandes referentes internacionales: **Elijah Wood, Dominic Monaghan** (El señor de los anillos) y **Giancarlo Esposito** (Breaking bad). Ambos artistas participaron de firma de autógrafos, sesiones de fotos y paneles abiertos a todo el público, en el escenario principal.\n\nLa edición 2026 volvió a ofrecer paneles y entrevistas con artistas, encuentros con celebridades, experiencias de grandes marcas, exhibiciones, videojuegos, cosplay, shows en vivo, talleres y múltiples propuestas para públicos de todas las edades."
+        }
+      ]
+    }
+  ]
+}
